@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/swift: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/swift/top/?t=month</link>
+    <description>The highest-scoring posts on r/swift over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/swift</category>
+    <lastBuildDate>Sat, 02 Jan 2027 09:00:29 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/swift/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>After 20+ years of building apps, I finally built the Git client I wanted, in Swift</title>
+      <link>https://www.reddit.com/r/swift/comments/1yh0qdj/after_20_years_of_building_apps_i_finally_built/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/swift/comments/1yh0qdj/after_20_years_of_building_apps_i_finally_built/</guid>
+      <comments>https://www.reddit.com/r/swift/comments/1yh0qdj/after_20_years_of_building_apps_i_finally_built/</comments>
+      <pubDate>Wed, 09 Dec 2026 20:57:16 +0000</pubDate>
+      <dc:creator>u/tmarkovski</dc:creator>
+      <description>After 20+ years of building apps, I finally built the Git client I wanted, in Swift</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/after-20-years-of-building-apps-i-finally-built-the-git-v0-wvw8yp1rkl6i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=117e7d3e0851829947870ba2b6179f8ef9055817" alt="After 20+ years of building apps, I finally built the Git client I wanted, in Swift"></p>
+<p><a href="https://www.reddit.com/r/swift/comments/1yh0qdj/after_20_years_of_building_apps_i_finally_built/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/after-20-years-of-building-apps-i-finally-built-the-git-v0-wvw8yp1rkl6i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=117e7d3e0851829947870ba2b6179f8ef9055817" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/after-20-years-of-building-apps-i-finally-built-the-git-v0-wvw8yp1rkl6i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=117e7d3e0851829947870ba2b6179f8ef9055817" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/after-20-years-of-building-apps-i-finally-built-the-git-v0-wvw8yp1rkl6i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=117e7d3e0851829947870ba2b6179f8ef9055817"/>
+    </item>
+    <item>
+      <title>Ada Engine - a Swift game engine got a new release 1.1.0</title>
+      <link>https://www.reddit.com/r/swift/comments/1yjugoh/ada_engine_a_swift_game_engine_got_a_new_release/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/swift/comments/1yjugoh/ada_engine_a_swift_game_engine_got_a_new_release/</guid>
+      <comments>https://www.reddit.com/r/swift/comments/1yjugoh/ada_engine_a_swift_game_engine_got_a_new_release/</comments>
+      <pubDate>Sun, 13 Dec 2026 13:02:14 +0000</pubDate>
+      <dc:creator>u/SpectralDragon_</dc:creator>
+      <category>Project</category>
+      <description>Ada Engine - a Swift game engine got a new release 1.1.0</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/pyd5lc1yrb7i1.png" alt="Ada Engine - a Swift game engine got a new release 1.1.0"></p>
+<p><a href="https://www.reddit.com/r/swift/comments/1yjugoh/ada_engine_a_swift_game_engine_got_a_new_release/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/pyd5lc1yrb7i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/pyd5lc1yrb7i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/pyd5lc1yrb7i1.png"/>
+    </item>
+    <item>
+      <title>The Official Swift SDK for MCP Reaches 1.0</title>
+      <link>https://www.reddit.com/r/swift/comments/1yne65x/the_official_swift_sdk_for_mcp_reaches_10/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/swift/comments/1yne65x/the_official_swift_sdk_for_mcp_reaches_10/</guid>
+      <comments>https://www.reddit.com/r/swift/comments/1yne65x/the_official_swift_sdk_for_mcp_reaches_10/</comments>
+      <pubDate>Thu, 17 Dec 2026 21:28:40 +0000</pubDate>
+      <dc:creator>u/dwaxe</dc:creator>
+      <description>The Official Swift SDK for MCP Reaches 1.0</description>
+      <content:encoded><![CDATA[<p><a href="https://www.swift.org/blog/swift-sdk-for-mcp-reaches-1.0/">swift.org</a></p>
+<p><a href="https://www.reddit.com/r/swift/comments/1yne65x/the_official_swift_sdk_for_mcp_reaches_10/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Can you feel Braille on a MacBook’s Taptic Engine? (single-file Swift + MultitouchSupport experiment)</title>
+      <link>https://www.reddit.com/r/swift/comments/1yfuyfi/can_you_feel_braille_on_a_macbooks_taptic_engine/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/swift/comments/1yfuyfi/can_you_feel_braille_on_a_macbooks_taptic_engine/</guid>
+      <comments>https://www.reddit.com/r/swift/comments/1yfuyfi/can_you_feel_braille_on_a_macbooks_taptic_engine/</comments>
+      <pubDate>Tue, 08 Dec 2026 11:17:43 +0000</pubDate>
+      <dc:creator>u/Harvist_2506</dc:creator>
+      <category>Project</category>
+      <description>Can you feel Braille on a MacBook’s Taptic Engine? (single-file Swift + MultitouchSupport experiment)</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/5q34g36wib6i1.gif" alt="Can you feel Braille on a MacBook’s Taptic Engine? (single-file Swift + MultitouchSupport experiment)"></p>
+<p><a href="https://www.reddit.com/r/swift/comments/1yfuyfi/can_you_feel_braille_on_a_macbooks_taptic_engine/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/5q34g36wib6i1.gif" length="0" type="image/gif"/>
+      <media:content url="https://i.redd.it/5q34g36wib6i1.gif" medium="image" type="image/gif"/>
+      <media:thumbnail url="https://i.redd.it/5q34g36wib6i1.gif"/>
+    </item>
+    <item>
+      <title>What made you stick with Swift instead of going cross-platform?</title>
+      <link>https://www.reddit.com/r/swift/comments/1ydemvl/what_made_you_stick_with_swift_instead_of_going/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/swift/comments/1ydemvl/what_made_you_stick_with_swift_instead_of_going/</guid>
+      <comments>https://www.reddit.com/r/swift/comments/1ydemvl/what_made_you_stick_with_swift_instead_of_going/</comments>
+      <pubDate>Sat, 05 Dec 2026 10:23:31 +0000</pubDate>
+      <dc:creator>u/FahadAppMaster</dc:creator>
+      <description>I build iOS apps in Swift, and I keep hearing about cross-platform tools. For those of you who stayed with Swift, what kept you here? Was it the tooling, performance, or something else?</description>
+      <content:encoded><![CDATA[<p>I build iOS apps in Swift, and I keep hearing about cross-platform tools. For those of you who stayed with Swift, what kept you here? Was it the tooling, performance, or something else?</p>
+<p><a href="https://www.reddit.com/r/swift/comments/1ydemvl/what_made_you_stick_with_swift_instead_of_going/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I got a swift (inspired) tattoo</title>
+      <link>https://www.reddit.com/r/swift/comments/1ybyi54/i_got_a_swift_inspired_tattoo/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/swift/comments/1ybyi54/i_got_a_swift_inspired_tattoo/</guid>
+      <comments>https://www.reddit.com/r/swift/comments/1ybyi54/i_got_a_swift_inspired_tattoo/</comments>
+      <pubDate>Thu, 03 Dec 2026 16:33:44 +0000</pubDate>
+      <dc:creator>u/spawnedhere</dc:creator>
+      <category>FYI</category>
+      <description>I got a swift (inspired) tattoo</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/zirlopqlgd5i1.jpeg" alt="I got a swift (inspired) tattoo"></p>
+<p><a href="https://www.reddit.com/r/swift/comments/1ybyi54/i_got_a_swift_inspired_tattoo/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/zirlopqlgd5i1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/zirlopqlgd5i1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/zirlopqlgd5i1.jpeg"/>
+    </item>
+    <item>
+      <title>Why SwiftUI Draws on Every Tick</title>
+      <link>https://www.reddit.com/r/swift/comments/1yopclv/why_swiftui_draws_on_every_tick/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/swift/comments/1yopclv/why_swiftui_draws_on_every_tick/</guid>
+      <comments>https://www.reddit.com/r/swift/comments/1yopclv/why_swiftui_draws_on_every_tick/</comments>
+      <pubDate>Sat, 19 Dec 2026 14:47:10 +0000</pubDate>
+      <dc:creator>u/Super-Storage6685</dc:creator>
+      <description>Why SwiftUI Draws on Every Tick</description>
+      <content:encoded><![CDATA[<p><a href="https://aleahim.com/blog/why-swiftui-draws-on-every-tick/">aleahim.com</a></p>
+<p><a href="https://www.reddit.com/r/swift/comments/1yopclv/why_swiftui_draws_on_every_tick/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Lazy loading for Swift web apps with @WasmSplit</title>
+      <link>https://www.reddit.com/r/swift/comments/1yqzbgk/lazy_loading_for_swift_web_apps_with_wasmsplit/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/swift/comments/1yqzbgk/lazy_loading_for_swift_web_apps_with_wasmsplit/</guid>
+      <comments>https://www.reddit.com/r/swift/comments/1yqzbgk/lazy_loading_for_swift_web_apps_with_wasmsplit/</comments>
+      <pubDate>Tue, 22 Dec 2026 12:38:37 +0000</pubDate>
+      <dc:creator>u/sliemeobn</dc:creator>
+      <description>Lazy loading for Swift web apps with @WasmSplit</description>
+      <content:encoded><![CDATA[<p><a href="https://wasm-split.examples.elementary.codes">wasm-split.examples.elementary.codes</a></p>
+<p><a href="https://www.reddit.com/r/swift/comments/1yqzbgk/lazy_loading_for_swift_web_apps_with_wasmsplit/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What's new in Swift: December 2026 Edition</title>
+      <link>https://www.reddit.com/r/swift/comments/1yo9rci/whats_new_in_swift_december_2026_edition/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/swift/comments/1yo9rci/whats_new_in_swift_december_2026_edition/</guid>
+      <comments>https://www.reddit.com/r/swift/comments/1yo9rci/whats_new_in_swift_december_2026_edition/</comments>
+      <pubDate>Fri, 18 Dec 2026 23:50:25 +0000</pubDate>
+      <dc:creator>u/dwaxe</dc:creator>
+      <description>What's new in Swift: December 2026 Edition</description>
+      <content:encoded><![CDATA[<p><a href="https://www.swift.org/blog/whats-new-in-swift-december-2026/">swift.org</a></p>
+<p><a href="https://www.reddit.com/r/swift/comments/1yo9rci/whats_new_in_swift_december_2026_edition/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Supervised agentic coding in Xcode</title>
+      <link>https://www.reddit.com/r/swift/comments/1ys5g2f/supervised_agentic_coding_in_xcode/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/swift/comments/1ys5g2f/supervised_agentic_coding_in_xcode/</guid>
+      <comments>https://www.reddit.com/r/swift/comments/1ys5g2f/supervised_agentic_coding_in_xcode/</comments>
+      <pubDate>Wed, 23 Dec 2026 22:06:09 +0000</pubDate>
+      <dc:creator>u/majid8</dc:creator>
+      <category>Tutorial</category>
+      <description>Supervised agentic coding in Xcode</description>
+      <content:encoded><![CDATA[<p><a href="https://swiftwithmajid.com/2026/12/09/supervised-agentic-coding-in-xcode/">swiftwithmajid.com</a></p>
+<p><a href="https://www.reddit.com/r/swift/comments/1ys5g2f/supervised_agentic_coding_in_xcode/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

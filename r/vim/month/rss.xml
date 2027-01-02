@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/vim: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/vim/top/?t=month</link>
+    <description>The highest-scoring posts on r/vim over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/vim</category>
+    <lastBuildDate>Sat, 02 Jan 2027 18:33:35 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/vim/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>VimTeX v3</title>
+      <link>https://www.reddit.com/r/vim/comments/1ywh121/vimtex_v3/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vim/comments/1ywh121/vimtex_v3/</guid>
+      <comments>https://www.reddit.com/r/vim/comments/1ywh121/vimtex_v3/</comments>
+      <pubDate>Tue, 29 Dec 2026 14:14:03 +0000</pubDate>
+      <dc:creator>u/lervag</dc:creator>
+      <category>Plugin</category>
+      <description>I've released VimTeX v3. VimTeX is a Vim and Neovim plugin for writing LaTeX.
+
+The new release brings a lot of improvements. Better performance, bug fixes, support for the Lektra PDF viewer, and more. See release notes for more info: https://github.com/NvimTeX/vimtex/releases/tag/v3.0.
+
+A couple of important announcements:
+
+I've moved VimTeX into an organisation on GitHub. This makes it possible to invite more people to help maintain it.
+
+I've moved VimTeX into an organisation on GitHub. This makes it possible to invite more people to help maintain it.
+
+I'm going to work on building NvimTeX. It's going to be a fresh plugin, not a fork, because I will base it on tree-sitter.
+
+I'm going to work on building NvimTeX. It's going to be a fresh plugin, not a fork, because I will base it on tree-sitter.
+
+I'm aware that NvimTeX is not interesting for the Vim community, so I'm now opening the door for anyone interested to step in and helping out with VimTeX. I'll personally not invest much more time in it, but I will be glad to help someone else maintain and improve it further. I think a reasonable approach is to move VimTeX forward as a Vim only plugin - this allows us to reduce the maintenance burden and make simplifications.
+
+I'm aware that NvimTeX is not interesting for the Vim community, so I'm now opening the door for anyone interested to step in and helping out with VimTeX. I'll personally not invest much more time in it, but I will be glad to help someone else maintain and improve it further. I think a reasonable approach is to move VimTeX forward as a Vim only plugin - this allows us to reduce the maintenance burden and make simplifications.</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve released VimTeX v3. VimTeX is a Vim and Neovim plugin for writing LaTeX.</p>
+<p>The new release brings a lot of improvements. Better performance, bug fixes, support for the Lektra PDF viewer, and more. See release notes for more info: https://github.com/NvimTeX/vimtex/releases/tag/v3.0.</p>
+<p>A couple of important announcements:</p>
+<p>I&#x27;ve moved VimTeX into an organisation on GitHub. This makes it possible to invite more people to help maintain it.</p>
+<p>I&#x27;ve moved VimTeX into an organisation on GitHub. This makes it possible to invite more people to help maintain it.</p>
+<p>I&#x27;m going to work on building NvimTeX. It&#x27;s going to be a fresh plugin, not a fork, because I will base it on tree-sitter.</p>
+<p>I&#x27;m going to work on building NvimTeX. It&#x27;s going to be a fresh plugin, not a fork, because I will base it on tree-sitter.</p>
+<p>I&#x27;m aware that NvimTeX is not interesting for the Vim community, so I&#x27;m now opening the door for anyone interested to step in and helping out with VimTeX. I&#x27;ll personally not invest much more time in it, but I will be glad to help someone else maintain and improve it further. I think a reasonable approach is to move VimTeX forward as a Vim only plugin - this allows us to reduce the maintenance burden and make simplifications.</p>
+<p>I&#x27;m aware that NvimTeX is not interesting for the Vim community, so I&#x27;m now opening the door for anyone interested to step in and helping out with VimTeX. I&#x27;ll personally not invest much more time in it, but I will be glad to help someone else maintain and improve it further. I think a reasonable approach is to move VimTeX forward as a Vim only plugin - this allows us to reduce the maintenance burden and make simplifications.</p>
+<p><a href="https://www.reddit.com/r/vim/comments/1ywh121/vimtex_v3/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>All you need to know to start using Vim</title>
+      <link>https://www.reddit.com/r/vim/comments/1ygkh27/all_you_need_to_know_to_start_using_vim/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vim/comments/1ygkh27/all_you_need_to_know_to_start_using_vim/</guid>
+      <comments>https://www.reddit.com/r/vim/comments/1ygkh27/all_you_need_to_know_to_start_using_vim/</comments>
+      <pubDate>Wed, 09 Dec 2026 07:39:21 +0000</pubDate>
+      <dc:creator>u/SunkanYT</dc:creator>
+      <category>Video</category>
+      <description>All you need to know to start using Vim</description>
+      <content:encoded><![CDATA[<p><a href="https://youtu.be/cwQvwMRfoZ8">youtu.be</a></p>
+<p><a href="https://www.reddit.com/r/vim/comments/1ygkh27/all_you_need_to_know_to_start_using_vim/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>After 6 years of vim, just learned about :earlier and :later for undo trees</title>
+      <link>https://www.reddit.com/r/vim/comments/1yon8pz/after_6_years_of_vim_just_learned_about_earlier/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vim/comments/1yon8pz/after_6_years_of_vim_just_learned_about_earlier/</guid>
+      <comments>https://www.reddit.com/r/vim/comments/1yon8pz/after_6_years_of_vim_just_learned_about_earlier/</comments>
+      <pubDate>Sat, 19 Dec 2026 13:03:02 +0000</pubDate>
+      <dc:creator>u/PortSteam319</dc:creator>
+      <category>Random</category>
+      <description>I spent an afternoon reworking some retry-logic in a config file, made a mess of it, and was about to just quit without saving and start over. A coworker glanced over and told me to try :earlier 30m, which rewinds the buffer's state to how it looked 30 minutes ago, undo history and all. :later brings you forward again, so you can effectively scrub through your edit timeline. It even accepts :earlier 3f to go back by file writes. Kind of embarrassed it took me this long, but sharing in case anyone else has been manually reconstructing old buffer states like a caveman.</description>
+      <content:encoded><![CDATA[<p>I spent an afternoon reworking some retry-logic in a config file, made a mess of it, and was about to just quit without saving and start over. A coworker glanced over and told me to try :earlier 30m, which rewinds the buffer&#x27;s state to how it looked 30 minutes ago, undo history and all. :later brings you forward again, so you can effectively scrub through your edit timeline. It even accepts :earlier 3f to go back by file writes. Kind of embarrassed it took me this long, but sharing in case anyone else has been manually reconstructing old buffer states like a caveman.</p>
+<p><a href="https://www.reddit.com/r/vim/comments/1yon8pz/after_6_years_of_vim_just_learned_about_earlier/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>TIL :g/pattern/ with a range only applies where you think after you understand :g's implicit cursor movement</title>
+      <link>https://www.reddit.com/r/vim/comments/1ytlaz0/til_gpattern_with_a_range_only_applies_where_you/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vim/comments/1ytlaz0/til_gpattern_with_a_range_only_applies_where_you/</guid>
+      <comments>https://www.reddit.com/r/vim/comments/1ytlaz0/til_gpattern_with_a_range_only_applies_where_you/</comments>
+      <pubDate>Fri, 25 Dec 2026 22:23:26 +0000</pubDate>
+      <dc:creator>u/macroKnoll37</dc:creator>
+      <category>Need Help</category>
+      <description>Spent way too long today wondering why `:g/foo/,+2d` was deleting chunks I didn't expect across a 40k-line log file. Turns out :g moves the cursor to each matching line before executing the command, so the `,` in `,+2` is relative to the match, not the range you might assume from the start of the file. What I actually wanted was `:g/foo/normal 2dd` or explicitly `:g/foo/.,+2d` to make it obvious. Reading `:h :g` closely would have saved me an undo-tree spelunking session. Small thing, but it finally made :g's execution model click for me after years of cargo-culting patterns off Stack Overflow.</description>
+      <content:encoded><![CDATA[<p>Spent way too long today wondering why `:g/foo/,+2d` was deleting chunks I didn&#x27;t expect across a 40k-line log file. Turns out :g moves the cursor to each matching line before executing the command, so the `,` in `,+2` is relative to the match, not the range you might assume from the start of the file. What I actually wanted was `:g/foo/normal 2dd` or explicitly `:g/foo/.,+2d` to make it obvious. Reading `:h :g` closely would have saved me an undo-tree spelunking session. Small thing, but it finally made :g&#x27;s execution model click for me after years of cargo-culting patterns off Stack Overflow.</p>
+<p><a href="https://www.reddit.com/r/vim/comments/1ytlaz0/til_gpattern_with_a_range_only_applies_where_you/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Monthly Thread: Tools with Vim-like Keybindings</title>
+      <link>https://www.reddit.com/r/vim/comments/1yfiry6/monthly_thread_tools_with_vimlike_keybindings/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vim/comments/1yfiry6/monthly_thread_tools_with_vimlike_keybindings/</guid>
+      <comments>https://www.reddit.com/r/vim/comments/1yfiry6/monthly_thread_tools_with_vimlike_keybindings/</comments>
+      <pubDate>Tue, 08 Dec 2026 00:05:08 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <category>Vim-adjacent</category>
+      <description>We regularly remove standalone posts about tools that use vim-inspired keybindings. There are too many of them, and individually they dilute the subreddit. But the content is valuable, and many of you want to know about these tools.
+
+So here's the place for it.
+
+Share any tool that uses vim-like keybindings, whether it's a browser extension, terminal emulator, IDE plugin, note-taking app, PDF reader, or anything else. If it has hjkl navigation, modal editing, or vim-inspired controls, it belongs here.
+
+For each tool you share, try to include:
+
+What it is and what problem it solves
+
+What it is and what problem it solves
+
+Which vim features it supports (navigation, modal editing, text objects, etc.)
+
+Which vim features it supports (navigation, modal editing, text objects, etc.)
+
+A link to the project
+
+A link to the project
+
+This thread is posted monthly. If you find something mid-month, save it for here rather than posting a standalone thread (which will be removed).</description>
+      <content:encoded><![CDATA[<p>We regularly remove standalone posts about tools that use vim-inspired keybindings. There are too many of them, and individually they dilute the subreddit. But the content is valuable, and many of you want to know about these tools.</p>
+<p>So here&#x27;s the place for it.</p>
+<p>Share any tool that uses vim-like keybindings, whether it&#x27;s a browser extension, terminal emulator, IDE plugin, note-taking app, PDF reader, or anything else. If it has hjkl navigation, modal editing, or vim-inspired controls, it belongs here.</p>
+<p>For each tool you share, try to include:</p>
+<p>What it is and what problem it solves</p>
+<p>What it is and what problem it solves</p>
+<p>Which vim features it supports (navigation, modal editing, text objects, etc.)</p>
+<p>Which vim features it supports (navigation, modal editing, text objects, etc.)</p>
+<p>A link to the project</p>
+<p>A link to the project</p>
+<p>This thread is posted monthly. If you find something mid-month, save it for here rather than posting a standalone thread (which will be removed).</p>
+<p><a href="https://www.reddit.com/r/vim/comments/1yfiry6/monthly_thread_tools_with_vimlike_keybindings/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>50 years of vi</title>
+      <link>https://www.reddit.com/r/vim/comments/1yz2xfu/50_years_of_vi/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vim/comments/1yz2xfu/50_years_of_vi/</guid>
+      <comments>https://www.reddit.com/r/vim/comments/1yz2xfu/50_years_of_vi/</comments>
+      <pubDate>Fri, 01 Jan 2027 19:44:18 +0000</pubDate>
+      <dc:creator>u/hansenabram</dc:creator>
+      <category>Random</category>
+      <description>50 years of vi</description>
+      <content:encoded><![CDATA[<p><a href="https://www.reddit.com/r/vim/comments/1yz2xfu/50_years_of_vi/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I made a colorscheme</title>
+      <link>https://www.reddit.com/r/vim/comments/1yp1wnl/i_made_a_colorscheme/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vim/comments/1yp1wnl/i_made_a_colorscheme/</guid>
+      <comments>https://www.reddit.com/r/vim/comments/1yp1wnl/i_made_a_colorscheme/</comments>
+      <pubDate>Sun, 20 Dec 2026 00:29:29 +0000</pubDate>
+      <dc:creator>u/davisamuel</dc:creator>
+      <category>Color Scheme</category>
+      <description>I made a colorscheme</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/davisssamuel/graphite.vim">github.com</a></p>
+<p><a href="https://www.reddit.com/r/vim/comments/1yp1wnl/i_made_a_colorscheme/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Stopped fighting quickfix, mapped grepprg to ripgrep with smart case</title>
+      <link>https://www.reddit.com/r/vim/comments/1ymn0sy/stopped_fighting_quickfix_mapped_grepprg_to/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vim/comments/1ymn0sy/stopped_fighting_quickfix_mapped_grepprg_to/</guid>
+      <comments>https://www.reddit.com/r/vim/comments/1ymn0sy/stopped_fighting_quickfix_mapped_grepprg_to/</comments>
+      <pubDate>Wed, 16 Dec 2026 22:50:27 +0000</pubDate>
+      <dc:creator>u/sonicLodge91</dc:creator>
+      <category>Need Help</category>
+      <description>After years of avoiding :grep because it spammed the screen and never had the flags I wanted, I finally set grepprg=rg\ --vimgrep\ --smart-case and nnoremap &lt;leader&gt;g :grep!&lt;space&gt; plus a binding to toggle the quickfix window. Searching logs and configs across dozens of exporter directories is now a two-keystroke flow instead of dropping to a terminal. The one gotcha: rg exits non-zero when there are no matches, so errorformat handling in older Vim versions would throw a fit until I wrapped it with set grepcmd. Small change, but it made quickfix an actual part of my workflow instead of a feature I only used for :make.</description>
+      <content:encoded><![CDATA[<p>After years of avoiding :grep because it spammed the screen and never had the flags I wanted, I finally set grepprg=rg\ --vimgrep\ --smart-case and nnoremap &lt;leader&gt;g :grep!&lt;space&gt; plus a binding to toggle the quickfix window. Searching logs and configs across dozens of exporter directories is now a two-keystroke flow instead of dropping to a terminal. The one gotcha: rg exits non-zero when there are no matches, so errorformat handling in older Vim versions would throw a fit until I wrapped it with set grepcmd. Small change, but it made quickfix an actual part of my workflow instead of a feature I only used for :make.</p>
+<p><a href="https://www.reddit.com/r/vim/comments/1ymn0sy/stopped_fighting_quickfix_mapped_grepprg_to/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>VimTeX now supports LEKTRA</title>
+      <link>https://www.reddit.com/r/vim/comments/1yy1i5x/vimtex_now_supports_lektra/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vim/comments/1yy1i5x/vimtex_now_supports_lektra/</guid>
+      <comments>https://www.reddit.com/r/vim/comments/1yy1i5x/vimtex_now_supports_lektra/</comments>
+      <pubDate>Thu, 31 Dec 2026 11:02:56 +0000</pubDate>
+      <dc:creator>u/dheerajshenoy22</dc:creator>
+      <category>Random</category>
+      <description>VimTeX now supports LEKTRA</description>
+      <content:encoded><![CDATA[<p><a href="https://dheerajshenoy.github.io/lektra">dheerajshenoy.github.io</a></p>
+<p><a href="https://www.reddit.com/r/vim/comments/1yy1i5x/vimtex_now_supports_lektra/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Just learned the hard way why :w !sudo tee % is better than chown-ing logs mid-debug</title>
+      <link>https://www.reddit.com/r/vim/comments/1yf330o/just_learned_the_hard_way_why_w_sudo_tee_is/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vim/comments/1yf330o/just_learned_the_hard_way_why_w_sudo_tee_is/</guid>
+      <comments>https://www.reddit.com/r/vim/comments/1yf330o/just_learned_the_hard_way_why_w_sudo_tee_is/</comments>
+      <pubDate>Mon, 07 Dec 2026 13:23:44 +0000</pubDate>
+      <dc:creator>u/portmint470</dc:creator>
+      <category>Random</category>
+      <description>Was deep in a kernel panic triage session, editing kdump configs and log excerpts as root in Vim when I fat-fingered a colon command and ended up with my whole .vimrc and swap files owned by root. Spent twenty minutes fixing permissions before I could edit anything as myself again. Now I open everything as my normal user and only use :w !sudo tee % when a file genuinely needs root writes. Bonus: it pipes through tee so you see the bytes being written, which is oddly reassuring when touching sysctl.conf at 2am. Curious if others have a cleaner workflow for the "mostly read, occasionally write" root-file problem.</description>
+      <content:encoded><![CDATA[<p>Was deep in a kernel panic triage session, editing kdump configs and log excerpts as root in Vim when I fat-fingered a colon command and ended up with my whole .vimrc and swap files owned by root. Spent twenty minutes fixing permissions before I could edit anything as myself again. Now I open everything as my normal user and only use :w !sudo tee % when a file genuinely needs root writes. Bonus: it pipes through tee so you see the bytes being written, which is oddly reassuring when touching sysctl.conf at 2am. Curious if others have a cleaner workflow for the &quot;mostly read, occasionally write&quot; root-file problem.</p>
+<p><a href="https://www.reddit.com/r/vim/comments/1yf330o/just_learned_the_hard_way_why_w_sudo_tee_is/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

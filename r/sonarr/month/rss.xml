@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/sonarr: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/sonarr/top/?t=month</link>
+    <description>The highest-scoring posts on r/sonarr over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/sonarr</category>
+    <lastBuildDate>Sat, 02 Jan 2027 08:51:36 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/sonarr/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Tiny Javascript plugin that adds MyAnimeList inspired season browser into Sonarr</title>
+      <link>https://www.reddit.com/r/sonarr/comments/1ywk0s2/tiny_javascript_plugin_that_adds_myanimelist/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/sonarr/comments/1ywk0s2/tiny_javascript_plugin_that_adds_myanimelist/</guid>
+      <comments>https://www.reddit.com/r/sonarr/comments/1ywk0s2/tiny_javascript_plugin_that_adds_myanimelist/</comments>
+      <pubDate>Tue, 29 Dec 2026 16:18:01 +0000</pubDate>
+      <dc:creator>u/felixm_pw</dc:creator>
+      <category>external app (ai coded)</category>
+      <description>Tiny Javascript plugin that adds MyAnimeList inspired season browser into Sonarr</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/cfbsdeebviai1.png" alt="Tiny Javascript plugin that adds MyAnimeList inspired season browser into Sonarr"></p>
+<p><a href="https://www.reddit.com/r/sonarr/comments/1ywk0s2/tiny_javascript_plugin_that_adds_myanimelist/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/cfbsdeebviai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/cfbsdeebviai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/cfbsdeebviai1.png"/>
+    </item>
+    <item>
+      <title>Simple guide for setting up an H.265 only profile.</title>
+      <link>https://www.reddit.com/r/sonarr/comments/1yxivcq/simple_guide_for_setting_up_an_h265_only_profile/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/sonarr/comments/1yxivcq/simple_guide_for_setting_up_an_h265_only_profile/</guid>
+      <comments>https://www.reddit.com/r/sonarr/comments/1yxivcq/simple_guide_for_setting_up_an_h265_only_profile/</comments>
+      <pubDate>Wed, 30 Dec 2026 19:21:24 +0000</pubDate>
+      <dc:creator>u/StevenG2757</dc:creator>
+      <category>unsolved</category>
+      <description>I have l lots of content that I want to replace with X.265 content to save space. I am not looking to use tdarr as I was just wanting to replace existing with new.
+
+I have tried to find a simple guide to setup a 265 only profile to download.= but can't seem to find anything simple and easy.
+
+I do keep seeing trashguides but everything in there seems overly complicated</description>
+      <content:encoded><![CDATA[<p>I have l lots of content that I want to replace with X.265 content to save space. I am not looking to use tdarr as I was just wanting to replace existing with new.</p>
+<p>I have tried to find a simple guide to setup a 265 only profile to download.= but can&#x27;t seem to find anything simple and easy.</p>
+<p>I do keep seeing trashguides but everything in there seems overly complicated</p>
+<p><a href="https://www.reddit.com/r/sonarr/comments/1yxivcq/simple_guide_for_setting_up_an_h265_only_profile/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Headstart: watch episodes in Jellyfin while Sonarr's download is still running</title>
+      <link>https://www.reddit.com/r/sonarr/comments/1yop9oc/headstart_watch_episodes_in_jellyfin_while/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/sonarr/comments/1yop9oc/headstart_watch_episodes_in_jellyfin_while/</guid>
+      <comments>https://www.reddit.com/r/sonarr/comments/1yop9oc/headstart_watch_episodes_in_jellyfin_while/</comments>
+      <pubDate>Sat, 19 Dec 2026 14:43:20 +0000</pubDate>
+      <dc:creator>u/NIRON78</dc:creator>
+      <category>external app (ai coded)</category>
+      <description>Headstart sits next to Sonarr/Radarr, qBittorrent and Jellyfin. It puts episodes and movies in Jellyfin as soon as enough has downloaded to watch without stalling. When Sonarr imports the finished file, the real file takes over and your place is kept.
+
+Season packs: each finished episode is imported into Sonarr right away instead of waiting for the whole pack. When the pack finishes, Headstart takes it off Sonarr's queue (Sonarr can't link the early imports to the download and would otherwise warn forever); the torrent keeps seeding.
+
+Season packs: each finished episode is imported into Sonarr right away instead of waiting for the whole pack. When the pack finishes, Headstart takes it off Sonarr's queue (Sonarr can't link the early imports to the download and would otherwise warn forever); the torrent keeps seeding.
+
+No Jellyfin plugin, no changes to your existing libraries
+
+No Jellyfin plugin, no changes to your existing libraries
+
+It only serves the parts that are really downloaded, so if playback catches up it buffers instead of playing garbage
+
+It only serves the parts that are really downloaded, so if playback catches up it buffers instead of playing garbage
+
+Node.js with zero npm packages; runs in Docker, on Linux or on Windows
+
+Node.js with zero npm packages; runs in Docker, on Linux or on Windows
+
+For now it needs qBittorrent (Transmission is the likely next one). I run it on Windows with Sonarr 4, Radarr 7 and Jellyfin 12.4. Docker and Linux pass CI but haven't been run on a real setup yet, so reports from those setups are very welcome.
+
+EDIT: It's now called Headstarr, thanks to u/aliexpress_case for the name.
+
+UPDATE (v0.4.1): Added experimental Plex and Emby support. Plex needs rclone and has only had light testing. Emby hasn't been run on a real server yet, so if you use either, let me know how it go
+
+https://github.com/Headstarr/Headstarr</description>
+      <content:encoded><![CDATA[<p>Headstart sits next to Sonarr/Radarr, qBittorrent and Jellyfin. It puts episodes and movies in Jellyfin as soon as enough has downloaded to watch without stalling. When Sonarr imports the finished file, the real file takes over and your place is kept.</p>
+<p>Season packs: each finished episode is imported into Sonarr right away instead of waiting for the whole pack. When the pack finishes, Headstart takes it off Sonarr&#x27;s queue (Sonarr can&#x27;t link the early imports to the download and would otherwise warn forever); the torrent keeps seeding.</p>
+<p>Season packs: each finished episode is imported into Sonarr right away instead of waiting for the whole pack. When the pack finishes, Headstart takes it off Sonarr&#x27;s queue (Sonarr can&#x27;t link the early imports to the download and would otherwise warn forever); the torrent keeps seeding.</p>
+<p>No Jellyfin plugin, no changes to your existing libraries</p>
+<p>No Jellyfin plugin, no changes to your existing libraries</p>
+<p>It only serves the parts that are really downloaded, so if playback catches up it buffers instead of playing garbage</p>
+<p>It only serves the parts that are really downloaded, so if playback catches up it buffers instead of playing garbage</p>
+<p>Node.js with zero npm packages; runs in Docker, on Linux or on Windows</p>
+<p>Node.js with zero npm packages; runs in Docker, on Linux or on Windows</p>
+<p>For now it needs qBittorrent (Transmission is the likely next one). I run it on Windows with Sonarr 4, Radarr 7 and Jellyfin 12.4. Docker and Linux pass CI but haven&#x27;t been run on a real setup yet, so reports from those setups are very welcome.</p>
+<p>EDIT: It&#x27;s now called Headstarr, thanks to u/aliexpress_case for the name.</p>
+<p>UPDATE (v0.4.1): Added experimental Plex and Emby support. Plex needs rclone and has only had light testing. Emby hasn&#x27;t been run on a real server yet, so if you use either, let me know how it go</p>
+<p>https://github.com/Headstarr/Headstarr</p>
+<p><a href="https://www.reddit.com/r/sonarr/comments/1yop9oc/headstart_watch_episodes_in_jellyfin_while/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>For Sonarr users with Bazarr: a tool that fixes out-of-sync episode subtitles</title>
+      <link>https://www.reddit.com/r/sonarr/comments/1yuyiqg/for_sonarr_users_with_bazarr_a_tool_that_fixes/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/sonarr/comments/1yuyiqg/for_sonarr_users_with_bazarr_a_tool_that_fixes/</guid>
+      <comments>https://www.reddit.com/r/sonarr/comments/1yuyiqg/for_sonarr_users_with_bazarr_a_tool_that_fixes/</comments>
+      <pubDate>Sun, 27 Dec 2026 17:58:05 +0000</pubDate>
+      <dc:creator>u/flikzzio</dc:creator>
+      <category>external app</category>
+      <description>If Bazarr grabs subtitles for your episodes and some don't line up, I made something for that. alass-dashboard re-times each one to the speech after it downloads, and you can see the results per show in a web dashboard.
+
+It's lightweight, runs in one container and needs Bazarr. It's new, so feedback is welcome.
+
+https://github.com/flikzzio/alass-dashboard</description>
+      <content:encoded><![CDATA[<p>If Bazarr grabs subtitles for your episodes and some don&#x27;t line up, I made something for that. alass-dashboard re-times each one to the speech after it downloads, and you can see the results per show in a web dashboard.</p>
+<p>It&#x27;s lightweight, runs in one container and needs Bazarr. It&#x27;s new, so feedback is welcome.</p>
+<p>https://github.com/flikzzio/alass-dashboard</p>
+<p><a href="https://www.reddit.com/r/sonarr/comments/1yuyiqg/for_sonarr_users_with_bazarr_a_tool_that_fixes/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>V5 isn't finding new episodes of Miss Scarlet</title>
+      <link>https://www.reddit.com/r/sonarr/comments/1yr39qa/v5_isnt_finding_new_episodes_of_miss_scarlet/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/sonarr/comments/1yr39qa/v5_isnt_finding_new_episodes_of_miss_scarlet/</guid>
+      <comments>https://www.reddit.com/r/sonarr/comments/1yr39qa/v5_isnt_finding_new_episodes_of_miss_scarlet/</comments>
+      <pubDate>Tue, 22 Dec 2026 15:37:59 +0000</pubDate>
+      <dc:creator>u/Tymanthius</dc:creator>
+      <category>solved</category>
+      <description>Is anyone else running into this?  I'm wondering if it's a naming issue?
+
+Edit:
+
+So with all the thoughts here, I went and used Prowlarr to find it. It found a Season Pack, but no individual episodes.  I suspect it's V5's prevention of bad downloads that stopped it.  As it's a 1 off so far, I'm not going to change anything (and this is ending).  But now I know what to look for next time.
+
+Thanks everyone!</description>
+      <content:encoded><![CDATA[<p>Is anyone else running into this?  I&#x27;m wondering if it&#x27;s a naming issue?</p>
+<p>Edit:</p>
+<p>So with all the thoughts here, I went and used Prowlarr to find it. It found a Season Pack, but no individual episodes.  I suspect it&#x27;s V5&#x27;s prevention of bad downloads that stopped it.  As it&#x27;s a 1 off so far, I&#x27;m not going to change anything (and this is ending).  But now I know what to look for next time.</p>
+<p>Thanks everyone!</p>
+<p><a href="https://www.reddit.com/r/sonarr/comments/1yr39qa/v5_isnt_finding_new_episodes_of_miss_scarlet/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>readme.mkv</title>
+      <link>https://www.reddit.com/r/sonarr/comments/1yq3ij0/readmemkv/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/sonarr/comments/1yq3ij0/readmemkv/</guid>
+      <comments>https://www.reddit.com/r/sonarr/comments/1yq3ij0/readmemkv/</comments>
+      <pubDate>Mon, 21 Dec 2026 10:16:39 +0000</pubDate>
+      <dc:creator>u/pmjwhelan</dc:creator>
+      <category>unsolved</category>
+      <description>Hi
+
+I realise this is not 100% a sonarr issue but is anyone else seeing readme.mkv sppof files for recent releases that haven't been released yet?
+
+I just got Bad Monkey and Nocturne episode that haven't been released yet.
+
+I block .exe and all other nefarious file extensions in qBittorrent.
+
+Thanks</description>
+      <content:encoded><![CDATA[<p>Hi</p>
+<p>I realise this is not 100% a sonarr issue but is anyone else seeing readme.mkv sppof files for recent releases that haven&#x27;t been released yet?</p>
+<p>I just got Bad Monkey and Nocturne episode that haven&#x27;t been released yet.</p>
+<p>I block .exe and all other nefarious file extensions in qBittorrent.</p>
+<p>Thanks</p>
+<p><a href="https://www.reddit.com/r/sonarr/comments/1yq3ij0/readmemkv/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[v5.0.0.3119] code = Busy (5), message = System.Data.SQLite.SQLiteException (0x87AF00AA): database is locked</title>
+      <link>https://www.reddit.com/r/sonarr/comments/1yg4jj7/v5003119_code_busy_5_message/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/sonarr/comments/1yg4jj7/v5003119_code_busy_5_message/</guid>
+      <comments>https://www.reddit.com/r/sonarr/comments/1yg4jj7/v5003119_code_busy_5_message/</comments>
+      <pubDate>Tue, 08 Dec 2026 18:28:56 +0000</pubDate>
+      <dc:creator>u/True_Wishbone5647</dc:creator>
+      <category>unsolved</category>
+      <description>Hi all.
+
+Been running the 5.0 betas in Docker for a few months now without issue.
+
+Getting these now
+
+[Warn] BasicRepository`1: Failed writing to database. Retry #0
+
+[v5.0.0.3119] code = Busy (5), message = System.Data.SQLite.SQLiteException (0x87AF00AA): database is locked
+
+database is locked
+
+at System.Data.SQLite.SQLite3.Step(SQLiteStatement stmt)
+
+at System.Data.SQLite.SQLiteDataReader.NextResult()
+
+at System.Data.SQLite.SQLiteCommand.ExecuteNonQuery()
+
+at StackExchange.Profiling.Data.ProfiledDbCommand.ExecuteNonQuery() in C:\projects\dotnet\src\MiniProfiler.Shared\Data\ProfiledDbCommand.cs:line 263
+
+at Dapper.SqlMapper.ExecuteCommand(IDbConnection cnn, CommandDefinition&amp; command, Action`2 paramReader) in /_/Dapper/SqlMapper.cs:line 3031
+
+at Dapper.SqlMapper.ExecuteImpl(IDbConnection cnn, CommandDefinition&amp; command) in /_/Dapper/SqlMapper.cs:line 710
+
+at Dapper.SqlMapper.Execute(IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 581
+
+at NzbDrone.Core.Datastore.BasicRepository`1.&lt;&gt;c.&lt;UpdateFields&gt;b__41_0(ValueTuple`4 state, CancellationToken _) in ./NzbDrone.Core/Datastore/BasicRepository.cs:line 414
+
+at Polly.ResiliencePipeline.&lt;&gt;c__36`2.&lt;Execute&gt;b__36_0(ResilienceContext context, ValueTuple`2 state)
+
+at Polly.Utils.Pipeline.PipelineComponent.&lt;&gt;c__8`2.&lt;ExecuteCoreSync&gt;b__8_0(ResilienceContext context, ValueTuple`2 state)
+
+[Warn] BasicRepository`1: Failed writing to database. Retry #0
+
+[v5.0.0.3119] code = Busy (5), message = System.Data.SQLite.SQLiteException (0x87AF00AA): database is locked
+
+database is locked
+
+at System.Data.SQLite.SQLite3.Step(SQLiteStatement stmt)
+
+at System.Data.SQLite.SQLiteDataReader.NextResult()
+
+at StackExchange.Profiling.Data.ProfiledDbCommand.ExecuteDbDataReader(CommandBehavior behavior) in C:\projects\dotnet\src\MiniProfiler.Shared\Data\ProfiledDbCommand.cs:line 206
+
+at Dapper.SqlMapper.ExecuteReaderWithFlagsFallback(IDbCommand cmd, Boolean wasClosed, CommandBehavior behavior) in /_/Dapper/SqlMapper.cs:line 1210
+
+at Dapper.SqlMapper.QueryMultipleImpl(IDbConnection cnn, CommandDefinition&amp; command) in /_/Dapper/SqlMapper.cs:line 1177
+
+at Dapper.SqlMapper.QueryMultiple(IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 1153
+
+at NzbDrone.Core.Datastore.BasicRepository`1.&lt;&gt;c.&lt;Insert&gt;b__24_0(ValueTuple`4 state, CancellationToken _) in ./NzbDrone.Core/Datastore/BasicRepository.cs:line 214
+
+at Polly.ResiliencePipeline.&lt;&gt;c__36`2.&lt;Execute&gt;b__36_0(ResilienceContext context, ValueTuple`2 state)
+
+at Polly.Utils.Pipeline.PipelineComponent.&lt;&gt;c__8`2.&lt;ExecuteCoreSync&gt;b__8_0(ResilienceContext context, ValueTuple`2 state)
+
+I did some cleanup after getting some AI advice:
+
+# Clean old commands (housekeeping is failing to do this itself)sqlite3 sonarr.db "DELETE FROM Commands WHERE Status != 0 OR StartTime &lt; datetime('now', '-1 day');"
+# Optional but recommended: trim historysqlite3 sonarr.db "DELETE FROM History WHERE Date &lt; datetime('now', '-90 days');"sqlite3 sonarr.db "DELETE FROM DownloadHistory WHERE Date &lt; datetime('now', '-90 days');"
+
+sqlite3 sonarr.db "DELETE FROM Commands WHERE Status != 0 OR QueuedAt &lt; datetime('now', '-1 day');"
+
+sqlite3 sonarr.db "PRAGMA page_size=65536; VACUUM;"
+
+Still getting these locked messages.
+
+Any other things to try to get these locked errors to go away?</description>
+      <content:encoded><![CDATA[<p>Hi all.</p>
+<p>Been running the 5.0 betas in Docker for a few months now without issue.</p>
+<p>Getting these now</p>
+<p>[Warn] BasicRepository`1: Failed writing to database. Retry #0</p>
+<p>[v5.0.0.3119] code = Busy (5), message = System.Data.SQLite.SQLiteException (0x87AF00AA): database is locked</p>
+<p>database is locked</p>
+<p>at System.Data.SQLite.SQLite3.Step(SQLiteStatement stmt)</p>
+<p>at System.Data.SQLite.SQLiteDataReader.NextResult()</p>
+<p>at System.Data.SQLite.SQLiteCommand.ExecuteNonQuery()</p>
+<p>at StackExchange.Profiling.Data.ProfiledDbCommand.ExecuteNonQuery() in C:\projects\dotnet\src\MiniProfiler.Shared\Data\ProfiledDbCommand.cs:line 263</p>
+<p>at Dapper.SqlMapper.ExecuteCommand(IDbConnection cnn, CommandDefinition&amp; command, Action`2 paramReader) in /_/Dapper/SqlMapper.cs:line 3031</p>
+<p>at Dapper.SqlMapper.ExecuteImpl(IDbConnection cnn, CommandDefinition&amp; command) in /_/Dapper/SqlMapper.cs:line 710</p>
+<p>at Dapper.SqlMapper.Execute(IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 581</p>
+<p>at NzbDrone.Core.Datastore.BasicRepository`1.&lt;&gt;c.&lt;UpdateFields&gt;b__41_0(ValueTuple`4 state, CancellationToken _) in ./NzbDrone.Core/Datastore/BasicRepository.cs:line 414</p>
+<p>at Polly.ResiliencePipeline.&lt;&gt;c__36`2.&lt;Execute&gt;b__36_0(ResilienceContext context, ValueTuple`2 state)</p>
+<p>at Polly.Utils.Pipeline.PipelineComponent.&lt;&gt;c__8`2.&lt;ExecuteCoreSync&gt;b__8_0(ResilienceContext context, ValueTuple`2 state)</p>
+<p>[Warn] BasicRepository`1: Failed writing to database. Retry #0</p>
+<p>[v5.0.0.3119] code = Busy (5), message = System.Data.SQLite.SQLiteException (0x87AF00AA): database is locked</p>
+<p>database is locked</p>
+<p>at System.Data.SQLite.SQLite3.Step(SQLiteStatement stmt)</p>
+<p>at System.Data.SQLite.SQLiteDataReader.NextResult()</p>
+<p>at StackExchange.Profiling.Data.ProfiledDbCommand.ExecuteDbDataReader(CommandBehavior behavior) in C:\projects\dotnet\src\MiniProfiler.Shared\Data\ProfiledDbCommand.cs:line 206</p>
+<p>at Dapper.SqlMapper.ExecuteReaderWithFlagsFallback(IDbCommand cmd, Boolean wasClosed, CommandBehavior behavior) in /_/Dapper/SqlMapper.cs:line 1210</p>
+<p>at Dapper.SqlMapper.QueryMultipleImpl(IDbConnection cnn, CommandDefinition&amp; command) in /_/Dapper/SqlMapper.cs:line 1177</p>
+<p>at Dapper.SqlMapper.QueryMultiple(IDbConnection cnn, String sql, Object param, IDbTransaction transaction, Nullable`1 commandTimeout, Nullable`1 commandType) in /_/Dapper/SqlMapper.cs:line 1153</p>
+<p>at NzbDrone.Core.Datastore.BasicRepository`1.&lt;&gt;c.&lt;Insert&gt;b__24_0(ValueTuple`4 state, CancellationToken _) in ./NzbDrone.Core/Datastore/BasicRepository.cs:line 214</p>
+<p>at Polly.ResiliencePipeline.&lt;&gt;c__36`2.&lt;Execute&gt;b__36_0(ResilienceContext context, ValueTuple`2 state)</p>
+<p>at Polly.Utils.Pipeline.PipelineComponent.&lt;&gt;c__8`2.&lt;ExecuteCoreSync&gt;b__8_0(ResilienceContext context, ValueTuple`2 state)</p>
+<p>I did some cleanup after getting some AI advice:</p>
+<p># Clean old commands (housekeeping is failing to do this itself)sqlite3 sonarr.db &quot;DELETE FROM Commands WHERE Status != 0 OR StartTime &lt; datetime(&#x27;now&#x27;, &#x27;-1 day&#x27;);&quot;
+# Optional but recommended: trim historysqlite3 sonarr.db &quot;DELETE FROM History WHERE Date &lt; datetime(&#x27;now&#x27;, &#x27;-90 days&#x27;);&quot;sqlite3 sonarr.db &quot;DELETE FROM DownloadHistory WHERE Date &lt; datetime(&#x27;now&#x27;, &#x27;-90 days&#x27;);&quot;</p>
+<p>sqlite3 sonarr.db &quot;DELETE FROM Commands WHERE Status != 0 OR QueuedAt &lt; datetime(&#x27;now&#x27;, &#x27;-1 day&#x27;);&quot;</p>
+<p>sqlite3 sonarr.db &quot;PRAGMA page_size=65536; VACUUM;&quot;</p>
+<p>Still getting these locked messages.</p>
+<p>Any other things to try to get these locked errors to go away?</p>
+<p><a href="https://www.reddit.com/r/sonarr/comments/1yg4jj7/v5003119_code_busy_5_message/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I need help with lists</title>
+      <link>https://www.reddit.com/r/sonarr/comments/1yiltfz/i_need_help_with_lists/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/sonarr/comments/1yiltfz/i_need_help_with_lists/</guid>
+      <comments>https://www.reddit.com/r/sonarr/comments/1yiltfz/i_need_help_with_lists/</comments>
+      <pubDate>Fri, 11 Dec 2026 20:39:03 +0000</pubDate>
+      <dc:creator>u/WonderfulDeer1521</dc:creator>
+      <category>unsolved</category>
+      <description>hi guys I currently use the stevenlu list for radarr and I was looking for something similar but like for seasonal anime, basically was looking for way to make sonarr auto download animes that are releasing.
+
+any help?</description>
+      <content:encoded><![CDATA[<p>hi guys I currently use the stevenlu list for radarr and I was looking for something similar but like for seasonal anime, basically was looking for way to make sonarr auto download animes that are releasing.</p>
+<p>any help?</p>
+<p><a href="https://www.reddit.com/r/sonarr/comments/1yiltfz/i_need_help_with_lists/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Episode ordering in v5</title>
+      <link>https://www.reddit.com/r/sonarr/comments/1ycftu8/episode_ordering_in_v5/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/sonarr/comments/1ycftu8/episode_ordering_in_v5/</guid>
+      <comments>https://www.reddit.com/r/sonarr/comments/1ycftu8/episode_ordering_in_v5/</comments>
+      <pubDate>Fri, 04 Dec 2026 05:11:47 +0000</pubDate>
+      <dc:creator>u/idontappearmissing</dc:creator>
+      <category>discussion</category>
+      <description>I'm wondering how alternate episode ordering is going to work in v5. Since DVD/streaming order is going to be available for TVDB and support for TMDB will be added, I assume that you'll be able to choose episode groups from TMDB.
+
+If you're using an alternate episode order, then would Sonarr still use the original episode numbers for searching/grabbing?
+
+I think it would be best if you could choose different orderings for saving to disk and for searching/grabbing.</description>
+      <content:encoded><![CDATA[<p>I&#x27;m wondering how alternate episode ordering is going to work in v5. Since DVD/streaming order is going to be available for TVDB and support for TMDB will be added, I assume that you&#x27;ll be able to choose episode groups from TMDB.</p>
+<p>If you&#x27;re using an alternate episode order, then would Sonarr still use the original episode numbers for searching/grabbing?</p>
+<p>I think it would be best if you could choose different orderings for saving to disk and for searching/grabbing.</p>
+<p><a href="https://www.reddit.com/r/sonarr/comments/1ycftu8/episode_ordering_in_v5/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Automated DDL setup for German movies/shows? Also H.264 vs H.265 on 2TB</title>
+      <link>https://www.reddit.com/r/sonarr/comments/1ywudj5/automated_ddl_setup_for_german_moviesshows_also/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/sonarr/comments/1ywudj5/automated_ddl_setup_for_german_moviesshows_also/</guid>
+      <comments>https://www.reddit.com/r/sonarr/comments/1ywudj5/automated_ddl_setup_for_german_moviesshows_also/</comments>
+      <pubDate>Tue, 29 Dec 2026 23:19:23 +0000</pubDate>
+      <dc:creator>u/ExcellentBottle261</dc:creator>
+      <category>unsolved</category>
+      <description>My used mini PC (i3-8100, UHD 630) is arriving tomorrow and I'm gonna set up Ubuntu Server + Jellyfin on it. Got 2TB of storage to start with.
+
+Since I'm in Germany I really don't want to mess with torrents. Is there a good way to automate movie/TV downloads via direct download (DDL) instead? Specifically looking for something that works well with German releases/audio.
+
+Also, with 2TB and an i3-8100, what quality makes the most sense? I'm leaning towards 1080p H.265 to save space without killing the bitrate, or would you just stick to H.264?
+
+Thanks in advance!</description>
+      <content:encoded><![CDATA[<p>My used mini PC (i3-8100, UHD 630) is arriving tomorrow and I&#x27;m gonna set up Ubuntu Server + Jellyfin on it. Got 2TB of storage to start with.</p>
+<p>Since I&#x27;m in Germany I really don&#x27;t want to mess with torrents. Is there a good way to automate movie/TV downloads via direct download (DDL) instead? Specifically looking for something that works well with German releases/audio.</p>
+<p>Also, with 2TB and an i3-8100, what quality makes the most sense? I&#x27;m leaning towards 1080p H.265 to save space without killing the bitrate, or would you just stick to H.264?</p>
+<p>Thanks in advance!</p>
+<p><a href="https://www.reddit.com/r/sonarr/comments/1ywudj5/automated_ddl_setup_for_german_moviesshows_also/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/SCCM: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/SCCM/top/?t=week</link>
+    <description>The highest-scoring posts on r/SCCM over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/SCCM</category>
+    <lastBuildDate>Sat, 02 Jan 2027 12:56:01 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/sccm/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>In-person SysAdmin meetups – Phoenix, Boston, NYC, DC, Dallas &amp; Houston</title>
+      <link>https://www.reddit.com/r/SCCM/comments/1yvnud0/inperson_sysadmin_meetups_phoenix_boston_nyc_dc/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SCCM/comments/1yvnud0/inperson_sysadmin_meetups_phoenix_boston_nyc_dc/</guid>
+      <comments>https://www.reddit.com/r/SCCM/comments/1yvnud0/inperson_sysadmin_meetups_phoenix_boston_nyc_dc/</comments>
+      <pubDate>Mon, 28 Dec 2026 15:05:23 +0000</pubDate>
+      <dc:creator>u/ChelseaEugster</dc:creator>
+      <description>The Recast team is hitting the road in early 2027 and we’d love to meet up in person. The goal is simple: connect with fellow sysadmins, talk Intune, ConfigMgr, patching and endpoint management, share experiences and learn from each other.
+
+It’s completely free, only a half day, and lunch is on Recast:
+
+Phoenix – Jan 14
+
+Phoenix – Jan 14
+
+Boston – Feb 23
+
+Boston – Feb 23
+
+NYC – Feb 24
+
+NYC – Feb 24
+
+DC/Arlington – Feb 25
+
+DC/Arlington – Feb 25
+
+Dallas – March 2
+
+Dallas – March 2
+
+Houston – March 3
+
+Houston – March 3
+
+Everyone is welcome, whether you use Recast or not.More info and registration: https://www.recastsoftware.com/resources/recast-roadshow/Hope to see some of you there.</description>
+      <content:encoded><![CDATA[<p>The Recast team is hitting the road in early 2027 and we’d love to meet up in person. The goal is simple: connect with fellow sysadmins, talk Intune, ConfigMgr, patching and endpoint management, share experiences and learn from each other.</p>
+<p>It’s completely free, only a half day, and lunch is on Recast:</p>
+<p>Phoenix – Jan 14</p>
+<p>Phoenix – Jan 14</p>
+<p>Boston – Feb 23</p>
+<p>Boston – Feb 23</p>
+<p>NYC – Feb 24</p>
+<p>NYC – Feb 24</p>
+<p>DC/Arlington – Feb 25</p>
+<p>DC/Arlington – Feb 25</p>
+<p>Dallas – March 2</p>
+<p>Dallas – March 2</p>
+<p>Houston – March 3</p>
+<p>Houston – March 3</p>
+<p>Everyone is welcome, whether you use Recast or not.More info and registration: https://www.recastsoftware.com/resources/recast-roadshow/Hope to see some of you there.</p>
+<p><a href="https://www.reddit.com/r/SCCM/comments/1yvnud0/inperson_sysadmin_meetups_phoenix_boston_nyc_dc/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Change Freeze Maintenance</title>
+      <link>https://www.reddit.com/r/SCCM/comments/1yy7ej0/change_freeze_maintenance/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SCCM/comments/1yy7ej0/change_freeze_maintenance/</guid>
+      <comments>https://www.reddit.com/r/SCCM/comments/1yy7ej0/change_freeze_maintenance/</comments>
+      <pubDate>Thu, 31 Dec 2026 16:02:36 +0000</pubDate>
+      <dc:creator>u/No_Split11911</dc:creator>
+      <description>I hope you all are doing well this fine day on the eve of the New Year, or day of for some I suppose!
+
+What tasks are you doing today, if any?
+
+I’m cleaning up old messes - specifically device collections, and wanted to share a little POC i had grok cook up for me. SQL query the db and then delete collections en masse, without the fuss of the GUI and slow security scope stripping, via safe native PowerShell cmdlts.
+
+https://github.com/jasonulbright/general-scripts/tree/master/ConfigMgr/CollectionAuditorGUI</description>
+      <content:encoded><![CDATA[<p>I hope you all are doing well this fine day on the eve of the New Year, or day of for some I suppose!</p>
+<p>What tasks are you doing today, if any?</p>
+<p>I’m cleaning up old messes - specifically device collections, and wanted to share a little POC i had grok cook up for me. SQL query the db and then delete collections en masse, without the fuss of the GUI and slow security scope stripping, via safe native PowerShell cmdlts.</p>
+<p>https://github.com/jasonulbright/general-scripts/tree/master/ConfigMgr/CollectionAuditorGUI</p>
+<p><a href="https://www.reddit.com/r/SCCM/comments/1yy7ej0/change_freeze_maintenance/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>User Application Approvals</title>
+      <link>https://www.reddit.com/r/SCCM/comments/1yxdpjh/user_application_approvals/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SCCM/comments/1yxdpjh/user_application_approvals/</guid>
+      <comments>https://www.reddit.com/r/SCCM/comments/1yxdpjh/user_application_approvals/</comments>
+      <pubDate>Wed, 30 Dec 2026 15:58:19 +0000</pubDate>
+      <dc:creator>u/xxiijm</dc:creator>
+      <description>How is everyone managing rude managers? We have set some applications up for approvals , the team receives a ticket for the approval. Roughly a few minutes for the request to come through Jira. We have putty , winscp , and some other applications we don't want the general population to download with out a reason.
+
+Well, the two days before Xmas holiday, manager freaks out because he had putty uninstalled (required) for his job , he was unaware it was uninstalled to begin with lol.. complains why it requires approval and argues it's an important application. Just curious how everyone is managing these type of users or just not using request approvals.</description>
+      <content:encoded><![CDATA[<p>How is everyone managing rude managers? We have set some applications up for approvals , the team receives a ticket for the approval. Roughly a few minutes for the request to come through Jira. We have putty , winscp , and some other applications we don&#x27;t want the general population to download with out a reason.</p>
+<p>Well, the two days before Xmas holiday, manager freaks out because he had putty uninstalled (required) for his job , he was unaware it was uninstalled to begin with lol.. complains why it requires approval and argues it&#x27;s an important application. Just curious how everyone is managing these type of users or just not using request approvals.</p>
+<p><a href="https://www.reddit.com/r/SCCM/comments/1yxdpjh/user_application_approvals/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>SCCM admins moving endpoints to Intune: what breaks first at branch offices on bad links?</title>
+      <link>https://www.reddit.com/r/SCCM/comments/1ywy3zy/sccm_admins_moving_endpoints_to_intune_what/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SCCM/comments/1ywy3zy/sccm_admins_moving_endpoints_to_intune_what/</guid>
+      <comments>https://www.reddit.com/r/SCCM/comments/1ywy3zy/sccm_admins_moving_endpoints_to_intune_what/</comments>
+      <pubDate>Wed, 30 Dec 2026 02:09:32 +0000</pubDate>
+      <dc:creator>u/seat_count_ray</dc:creator>
+      <category>Discussion</category>
+      <description>I look after infrastructure for five SMEs, Taipei head office plus factory offices in Thailand and Vietnam. We're moving endpoint management from on-prem ConfigMgr to Intune, and the branch links are the part I don't trust. SCCM admins who've done this with sites on poor links: what bit you first, and what would you sequence differently?</description>
+      <content:encoded><![CDATA[<p>I look after infrastructure for five SMEs, Taipei head office plus factory offices in Thailand and Vietnam. We&#x27;re moving endpoint management from on-prem ConfigMgr to Intune, and the branch links are the part I don&#x27;t trust. SCCM admins who&#x27;ve done this with sites on poor links: what bit you first, and what would you sequence differently?</p>
+<p><a href="https://www.reddit.com/r/SCCM/comments/1ywy3zy/sccm_admins_moving_endpoints_to_intune_what/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

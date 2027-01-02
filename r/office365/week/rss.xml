@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/Office365: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/Office365/top/?t=week</link>
+    <description>The highest-scoring posts on r/Office365 over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/Office365</category>
+    <lastBuildDate>Sat, 02 Jan 2027 16:08:37 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/office365/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How's Copilot adoption looking? Are you adding licenses or cutting back?</title>
+      <link>https://www.reddit.com/r/Office365/comments/1yvn3c5/hows_copilot_adoption_looking_are_you_adding/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Office365/comments/1yvn3c5/hows_copilot_adoption_looking_are_you_adding/</guid>
+      <comments>https://www.reddit.com/r/Office365/comments/1yvn3c5/hows_copilot_adoption_looking_are_you_adding/</comments>
+      <pubDate>Mon, 28 Dec 2026 14:33:14 +0000</pubDate>
+      <dc:creator>u/stratomaster</dc:creator>
+      <description>Wondering how Copilot adoption is going at different companies. For those of you managing M365 licenses, how many people are actually using it regularly?
+
+Are you adding more licenses or cutting back at renewal? Are employees asking for Claude or GPT instead?
+
+Wondering what's worked well and what hasn't</description>
+      <content:encoded><![CDATA[<p>Wondering how Copilot adoption is going at different companies. For those of you managing M365 licenses, how many people are actually using it regularly?</p>
+<p>Are you adding more licenses or cutting back at renewal? Are employees asking for Claude or GPT instead?</p>
+<p>Wondering what&#x27;s worked well and what hasn&#x27;t</p>
+<p><a href="https://www.reddit.com/r/Office365/comments/1yvn3c5/hows_copilot_adoption_looking_are_you_adding/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Microsoft 365 automatic mailbox storage alerts to IT admins</title>
+      <link>https://www.reddit.com/r/Office365/comments/1yuopzs/microsoft_365_automatic_mailbox_storage_alerts_to/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Office365/comments/1yuopzs/microsoft_365_automatic_mailbox_storage_alerts_to/</guid>
+      <comments>https://www.reddit.com/r/Office365/comments/1yuopzs/microsoft_365_automatic_mailbox_storage_alerts_to/</comments>
+      <pubDate>Sun, 27 Dec 2026 09:48:40 +0000</pubDate>
+      <dc:creator>u/No-Panda921</dc:creator>
+      <description>Is there a way to automatically send email notifications to IT admins when any user's mailbox reaches 70%, 80%, or 90% capacity in Microsoft 365?
+
+I've tested PowerShell and Microsoft Graph, but I'd prefer a native Microsoft 365 solution without running scripts on a local PC or server. How are you guys handling this in your organization? As I don't want people to say mail full at last minutes</description>
+      <content:encoded><![CDATA[<p>Is there a way to automatically send email notifications to IT admins when any user&#x27;s mailbox reaches 70%, 80%, or 90% capacity in Microsoft 365?</p>
+<p>I&#x27;ve tested PowerShell and Microsoft Graph, but I&#x27;d prefer a native Microsoft 365 solution without running scripts on a local PC or server. How are you guys handling this in your organization? As I don&#x27;t want people to say mail full at last minutes</p>
+<p><a href="https://www.reddit.com/r/Office365/comments/1yuopzs/microsoft_365_automatic_mailbox_storage_alerts_to/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>File Explorer kept freezing on Windows 11, and rebooting didn't help. A pending Office update may have been the cause.</title>
+      <link>https://www.reddit.com/r/Office365/comments/1yy86yl/file_explorer_kept_freezing_on_windows_11_and/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Office365/comments/1yy86yl/file_explorer_kept_freezing_on_windows_11_and/</guid>
+      <comments>https://www.reddit.com/r/Office365/comments/1yy86yl/file_explorer_kept_freezing_on_windows_11_and/</comments>
+      <pubDate>Thu, 31 Dec 2026 16:36:43 +0000</pubDate>
+      <dc:creator>u/Paulie_inSD</dc:creator>
+      <description>Posting this in case anyone else is hitting the same thing. I can't prove the cause, but the timing in my logs lines up closely. An AI assistant (Claude) helped me read the logs.
+
+I was trying to open Windows Explorer and everything started locking up. I could see files, but couldn't move them. I could drag them, but the Windows would just give me a continuous hourglass. At the End, I I tried to open my downloads folder, but the system couldn't display the files. In spite of this I had Grok and Claude examine my computer and nothing was showing as not working. In fact, they could see the files and that they'd been moved just fine. Root Cause, was a stealth MS Office update file that had apparently failed a couple hundred times over the previous six-ten days.
+
+I don't don't reboot but about once a week and have dozens of files usually open at the same time. I'm doing language translations and application building concurrently. So restarting the computer usually means 45-60 minutes of set up time to get everything back in place. I actually thought the memory on my computer was failing (HDD failed about a month ago, probably from over use. Took about 18 hours to get all my applications and files back in place. Fortunately, I suspected it was failing and had backed everything up. Still, one does not simply put the yoke back in the egg shell.)
+
+Anyway, once it was done and resolved, I had Claude examine all the logs, figure out what happened and what the apparent underlying issue was. Then, because I'm lazy, I had him write up the rest of this post. Just an FYI. The simple fix if you have this issue: Close everything out and go to bed. When you wake up in the morning, Microsoft will have "secretly" done what it had no intention of telling you about. What WAS the specific update? No F---ing idea. Just an MS Office update that couldn't run because word was open with between 2 &amp; 16 different windows at any given time. Finally, it decided to play hardball and just made the computer inoperative for me. THANKS MS!!!
+
+SYMPTOMS
+
+- File Explorer locked up every time I tried to move a file, for about an hour.- My Downloads folder got stuck loading and never finished.- Restarting Explorer several times didn't help.- Rebooting didn't help either.- CPU, memory and disk use all looked normal when checked, and Defender showed no detections.
+
+MY SETUP- Windows 11 Pro 26H2, build 26300.10251- Office 2024 Pro Plus (Click-to-Run), version 16.0.17932.21236
+
+WHAT THE LOGS SHOWED- Dec 24, 8:33 PM: Office downloaded an update.- Dec 30, 11:08 PM to Dec 31, 1:51 AM: Office tried to install it at least six times. Word was open and blocked it. Each time, Windows logged "Machine restart is required."- Dec 31, 1:23 to 1:28 AM: Explorer was restarted four times. No lasting fix.- 2:05 AM: I rebooted.- 2:07:37 AM: I signed in. Windows Search crashed and Explorer started in the same second.- 2:08:00 to 2:09:33 AM: The Office update finally installed, while Explorer was already running.- After that: Downloads was still stuck loading.- 2:33 AM: Both Explorer processes were force-closed and restarted. Downloads loaded right away, and moving files worked again.
+
+WHAT I THINK HAPPENEDThe stuck Explorer process had an Office add-on loaded (msoshext.dll). It started about 23 seconds before Office began installing the update, so I think it got caught in the middle. That would explain why the reboot didn't seem to work, but restarting Explorer after the update finished did. The Windows Search crash may have played a part too.
+
+I'm less sure why it was freezing before the reboot. The update was still waiting to install then.
+
+WHAT TO TRY
+
+Save your work and close Word, Excel, Outlook and any other Office programs.Word and go to File &gt; Account &gt; Update Options &gt; Update Now. Let it finish.OpenReboot, sign in, and wait about five minutes before opening any folders.If Explorer is still stuck, press Ctrl+Shift+Esc, find Windows Explorer, right-click it and choose Restart. If there's more than one, restart each of them.
+
+HOW TO CHECK IF YOURS IS THE SAME
+
+Open Event Viewer &gt; Windows Logs &gt; Application. Look for the source "RestartManager" with event IDs 10010 and 10005 around the time of the freezes. Mine named WINWORD.EXE and ai.exe, both part of Office.
+
+Has anyone else seen this? I'd especially like to hear from anyone who had the freezing without Office installed, since that would point to a different cause.</description>
+      <content:encoded><![CDATA[<p>Posting this in case anyone else is hitting the same thing. I can&#x27;t prove the cause, but the timing in my logs lines up closely. An AI assistant (Claude) helped me read the logs.</p>
+<p>I was trying to open Windows Explorer and everything started locking up. I could see files, but couldn&#x27;t move them. I could drag them, but the Windows would just give me a continuous hourglass. At the End, I I tried to open my downloads folder, but the system couldn&#x27;t display the files. In spite of this I had Grok and Claude examine my computer and nothing was showing as not working. In fact, they could see the files and that they&#x27;d been moved just fine. Root Cause, was a stealth MS Office update file that had apparently failed a couple hundred times over the previous six-ten days.</p>
+<p>I don&#x27;t don&#x27;t reboot but about once a week and have dozens of files usually open at the same time. I&#x27;m doing language translations and application building concurrently. So restarting the computer usually means 45-60 minutes of set up time to get everything back in place. I actually thought the memory on my computer was failing (HDD failed about a month ago, probably from over use. Took about 18 hours to get all my applications and files back in place. Fortunately, I suspected it was failing and had backed everything up. Still, one does not simply put the yoke back in the egg shell.)</p>
+<p>Anyway, once it was done and resolved, I had Claude examine all the logs, figure out what happened and what the apparent underlying issue was. Then, because I&#x27;m lazy, I had him write up the rest of this post. Just an FYI. The simple fix if you have this issue: Close everything out and go to bed. When you wake up in the morning, Microsoft will have &quot;secretly&quot; done what it had no intention of telling you about. What WAS the specific update? No F---ing idea. Just an MS Office update that couldn&#x27;t run because word was open with between 2 &amp; 16 different windows at any given time. Finally, it decided to play hardball and just made the computer inoperative for me. THANKS MS!!!</p>
+<p>SYMPTOMS</p>
+<p>- File Explorer locked up every time I tried to move a file, for about an hour.- My Downloads folder got stuck loading and never finished.- Restarting Explorer several times didn&#x27;t help.- Rebooting didn&#x27;t help either.- CPU, memory and disk use all looked normal when checked, and Defender showed no detections.</p>
+<p>MY SETUP- Windows 11 Pro 26H2, build 26300.10251- Office 2024 Pro Plus (Click-to-Run), version 16.0.17932.21236</p>
+<p>WHAT THE LOGS SHOWED- Dec 24, 8:33 PM: Office downloaded an update.- Dec 30, 11:08 PM to Dec 31, 1:51 AM: Office tried to install it at least six times. Word was open and blocked it. Each time, Windows logged &quot;Machine restart is required.&quot;- Dec 31, 1:23 to 1:28 AM: Explorer was restarted four times. No lasting fix.- 2:05 AM: I rebooted.- 2:07:37 AM: I signed in. Windows Search crashed and Explorer started in the same second.- 2:08:00 to 2:09:33 AM: The Office update finally installed, while Explorer was already running.- After that: Downloads was still stuck loading.- 2:33 AM: Both Explorer processes were force-closed and restarted. Downloads loaded right away, and moving files worked again.</p>
+<p>WHAT I THINK HAPPENEDThe stuck Explorer process had an Office add-on loaded (msoshext.dll). It started about 23 seconds before Office began installing the update, so I think it got caught in the middle. That would explain why the reboot didn&#x27;t seem to work, but restarting Explorer after the update finished did. The Windows Search crash may have played a part too.</p>
+<p>I&#x27;m less sure why it was freezing before the reboot. The update was still waiting to install then.</p>
+<p>WHAT TO TRY</p>
+<p>Save your work and close Word, Excel, Outlook and any other Office programs.Word and go to File &gt; Account &gt; Update Options &gt; Update Now. Let it finish.OpenReboot, sign in, and wait about five minutes before opening any folders.If Explorer is still stuck, press Ctrl+Shift+Esc, find Windows Explorer, right-click it and choose Restart. If there&#x27;s more than one, restart each of them.</p>
+<p>HOW TO CHECK IF YOURS IS THE SAME</p>
+<p>Open Event Viewer &gt; Windows Logs &gt; Application. Look for the source &quot;RestartManager&quot; with event IDs 10010 and 10005 around the time of the freezes. Mine named WINWORD.EXE and ai.exe, both part of Office.</p>
+<p>Has anyone else seen this? I&#x27;d especially like to hear from anyone who had the freezing without Office installed, since that would point to a different cause.</p>
+<p><a href="https://www.reddit.com/r/Office365/comments/1yy86yl/file_explorer_kept_freezing_on_windows_11_and/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Microsoft Teams Addin in Outlook</title>
+      <link>https://www.reddit.com/r/Office365/comments/1yxgrsf/microsoft_teams_addin_in_outlook/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Office365/comments/1yxgrsf/microsoft_teams_addin_in_outlook/</guid>
+      <comments>https://www.reddit.com/r/Office365/comments/1yxgrsf/microsoft_teams_addin_in_outlook/</comments>
+      <pubDate>Wed, 30 Dec 2026 17:59:53 +0000</pubDate>
+      <dc:creator>u/SxMDu</dc:creator>
+      <description>I am facing an issue with the Outlook of one user. Microsoft Teams addin automatically gets disabled with every restart of Outlook. I have reinstalled Microsoft Teams and the Outlook Addin but still the issue remains unresolved. Any idea how this can be solved? I have also modified its Load Behavior in the registry to 3 but this is not helping as well.</description>
+      <content:encoded><![CDATA[<p>I am facing an issue with the Outlook of one user. Microsoft Teams addin automatically gets disabled with every restart of Outlook. I have reinstalled Microsoft Teams and the Outlook Addin but still the issue remains unresolved. Any idea how this can be solved? I have also modified its Load Behavior in the registry to 3 but this is not helping as well.</p>
+<p><a href="https://www.reddit.com/r/Office365/comments/1yxgrsf/microsoft_teams_addin_in_outlook/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What actually broke for your clients when M365 went down in November?</title>
+      <link>https://www.reddit.com/r/Office365/comments/1yy0syf/what_actually_broke_for_your_clients_when_m365/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Office365/comments/1yy0syf/what_actually_broke_for_your_clients_when_m365/</guid>
+      <comments>https://www.reddit.com/r/Office365/comments/1yy0syf/what_actually_broke_for_your_clients_when_m365/</comments>
+      <pubDate>Thu, 31 Dec 2026 10:18:25 +0000</pubDate>
+      <dc:creator>u/Electronic_Quit4140</dc:creator>
+      <description>Been reading about the outage on Nov 12 and I'm curious what it was like for people who support small businesses. Did your clients just sit and wait, or did anyone have a backup plan that worked?Mostly wondering if something stopped that you didn't see coming, and how much of your day went into dealing with it. I'm asking because I'm thinking about building something for this, but I  don't know yet if it's a real problem or just annoying for a few hours. Don’t get me wrong this is not a sales post, I'd just like to hear how it went.</description>
+      <content:encoded><![CDATA[<p>Been reading about the outage on Nov 12 and I&#x27;m curious what it was like for people who support small businesses. Did your clients just sit and wait, or did anyone have a backup plan that worked?Mostly wondering if something stopped that you didn&#x27;t see coming, and how much of your day went into dealing with it. I&#x27;m asking because I&#x27;m thinking about building something for this, but I  don&#x27;t know yet if it&#x27;s a real problem or just annoying for a few hours. Don’t get me wrong this is not a sales post, I&#x27;d just like to hear how it went.</p>
+<p><a href="https://www.reddit.com/r/Office365/comments/1yy0syf/what_actually_broke_for_your_clients_when_m365/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Office LTSC 2024 vs Microsoft 365 — when does the fixed-feature version actually make sense?</title>
+      <link>https://www.reddit.com/r/Office365/comments/1yumjnx/office_ltsc_2024_vs_microsoft_365_when_does_the/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Office365/comments/1yumjnx/office_ltsc_2024_vs_microsoft_365_when_does_the/</guid>
+      <comments>https://www.reddit.com/r/Office365/comments/1yumjnx/office_ltsc_2024_vs_microsoft_365_when_does_the/</comments>
+      <pubDate>Sun, 27 Dec 2026 07:31:41 +0000</pubDate>
+      <dc:creator>u/guideora</dc:creator>
+      <description>I am trying to draw a clean line for small teams deciding between Microsoft 365 and Office LTSC 2024.
+
+My current take: LTSC makes sense when the work is mostly desktop Word/Excel/PowerPoint, the environment needs a stable validated build (regulated, offline, shared workstations), and nobody relies on real-time co-authoring, OneDrive, or the newest features. Security updates continue, but the feature set is intentionally frozen.
+
+Microsoft 365 wins when collaboration, cloud storage, Exchange/Teams, multi-device use, or AI features matter — even if the subscription costs more over time.
+
+Where I see people get burned is licensing: LTSC is commercial volume licensing, retail Office 2024 is different, and cheap keys often do not match the edition people think they bought.
+
+For admins who have deployed LTSC 2024, what tipped the decision, and what surprised you after rollout?</description>
+      <content:encoded><![CDATA[<p>I am trying to draw a clean line for small teams deciding between Microsoft 365 and Office LTSC 2024.</p>
+<p>My current take: LTSC makes sense when the work is mostly desktop Word/Excel/PowerPoint, the environment needs a stable validated build (regulated, offline, shared workstations), and nobody relies on real-time co-authoring, OneDrive, or the newest features. Security updates continue, but the feature set is intentionally frozen.</p>
+<p>Microsoft 365 wins when collaboration, cloud storage, Exchange/Teams, multi-device use, or AI features matter — even if the subscription costs more over time.</p>
+<p>Where I see people get burned is licensing: LTSC is commercial volume licensing, retail Office 2024 is different, and cheap keys often do not match the edition people think they bought.</p>
+<p>For admins who have deployed LTSC 2024, what tipped the decision, and what surprised you after rollout?</p>
+<p><a href="https://www.reddit.com/r/Office365/comments/1yumjnx/office_ltsc_2024_vs_microsoft_365_when_does_the/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>SharedMailboxSentItemsRoutingAgent Out of Disk Space?</title>
+      <link>https://www.reddit.com/r/Office365/comments/1yvu1lv/sharedmailboxsentitemsroutingagent_out_of_disk/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Office365/comments/1yvu1lv/sharedmailboxsentitemsroutingagent_out_of_disk/</guid>
+      <comments>https://www.reddit.com/r/Office365/comments/1yvu1lv/sharedmailboxsentitemsroutingagent_out_of_disk/</comments>
+      <pubDate>Mon, 28 Dec 2026 19:10:23 +0000</pubDate>
+      <dc:creator>u/MorbrosIT</dc:creator>
+      <description>SharedMailboxSentItemsRoutingAgent Out of Disk Space?</description>
+      <content:encoded><![CDATA[<p><a href="https://www.reddit.com/r/Office365/comments/1yvu1lv/sharedmailboxsentitemsroutingagent_out_of_disk/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Microsoft has closed issue MO1588495 but we continue to see the problem</title>
+      <link>https://www.reddit.com/r/Office365/comments/1yy5sw5/microsoft_has_closed_issue_mo1588495_but_we/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Office365/comments/1yy5sw5/microsoft_has_closed_issue_mo1588495_but_we/</guid>
+      <comments>https://www.reddit.com/r/Office365/comments/1yy5sw5/microsoft_has_closed_issue_mo1588495_but_we/</comments>
+      <pubDate>Thu, 31 Dec 2026 14:52:35 +0000</pubDate>
+      <dc:creator>u/Spiderrinaldi</dc:creator>
+      <description>Microsoft has closed issue MO1588495 but we continue to see the problem</description>
+      <content:encoded><![CDATA[<p><a href="https://www.reddit.com/r/Office365/comments/1yy5sw5/microsoft_has_closed_issue_mo1588495_but_we/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Outlook notifications for subfolders</title>
+      <link>https://www.reddit.com/r/Office365/comments/1yy4fmt/outlook_notifications_for_subfolders/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Office365/comments/1yy4fmt/outlook_notifications_for_subfolders/</guid>
+      <comments>https://www.reddit.com/r/Office365/comments/1yy4fmt/outlook_notifications_for_subfolders/</comments>
+      <pubDate>Thu, 31 Dec 2026 13:47:55 +0000</pubDate>
+      <dc:creator>u/No-Panda921</dc:creator>
+      <description>Our staff receive many emails and want to separate TO and CC emails into different folders to avoid missing important messages. While testing, Outlook Web showed a notification after changing the notification settings, but none afterward. I also tried the Desktop Alert rule in Outlook Classic today without success. I'll test again tomorrow.
+
+Is there a reliable way to receive subfolder notifications, preferably in Outlook Web? Can notifications also indicate which folder received the email, such as "New email in TO folder"?</description>
+      <content:encoded><![CDATA[<p>Our staff receive many emails and want to separate TO and CC emails into different folders to avoid missing important messages. While testing, Outlook Web showed a notification after changing the notification settings, but none afterward. I also tried the Desktop Alert rule in Outlook Classic today without success. I&#x27;ll test again tomorrow.</p>
+<p>Is there a reliable way to receive subfolder notifications, preferably in Outlook Web? Can notifications also indicate which folder received the email, such as &quot;New email in TO folder&quot;?</p>
+<p><a href="https://www.reddit.com/r/Office365/comments/1yy4fmt/outlook_notifications_for_subfolders/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Logins still failing</title>
+      <link>https://www.reddit.com/r/Office365/comments/1ywk3c5/logins_still_failing/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Office365/comments/1ywk3c5/logins_still_failing/</guid>
+      <comments>https://www.reddit.com/r/Office365/comments/1ywk3c5/logins_still_failing/</comments>
+      <pubDate>Tue, 29 Dec 2026 16:20:45 +0000</pubDate>
+      <dc:creator>u/Digimon54321</dc:creator>
+      <description>Logins still failing</description>
+      <content:encoded><![CDATA[<p><a href="https://www.reddit.com/r/Office365/comments/1ywk3c5/logins_still_failing/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

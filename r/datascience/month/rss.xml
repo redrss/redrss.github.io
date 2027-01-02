@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/datascience: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/datascience/top/?t=month</link>
+    <description>The highest-scoring posts on r/datascience over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/datascience</category>
+    <lastBuildDate>Sat, 02 Jan 2027 09:30:45 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/datascience/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI actually did take my job.</title>
+      <link>https://www.reddit.com/r/datascience/comments/1yy74pu/ai_actually_did_take_my_job/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/datascience/comments/1yy74pu/ai_actually_did_take_my_job/</guid>
+      <comments>https://www.reddit.com/r/datascience/comments/1yy74pu/ai_actually_did_take_my_job/</comments>
+      <pubDate>Thu, 31 Dec 2026 15:51:30 +0000</pubDate>
+      <dc:creator>u/takenorinvalid</dc:creator>
+      <category>Discussion</category>
+      <description>Dang, it's really happening.
+
+My title is Director of Data Science, but, over time, that became a role in the Product team, focused on collaborating with Engineering to build reusable tools to make our clients and our teams more effective, consistent, and efficient.
+
+This Christmas, my employer laid off the entire Product team. We were directly told that the plan was to replace us with AI.
+
+Pretty scary world we're going into.
+
+The worst part, though, is that I kinda get why they did it. After our company gave everyone Claude subscriptions, anything we made got lower adoption. We had to find a way to make a tool work for everybody, but Claude could make everyone a tool exactly how each person wants it to work without compromises.
+
+I mean, obviously, that approach doesn't make the team more consistent or enforce standards of quality, but "you should do things my way, not your way" is getting to be a tough sell even when you are the expert.
+
+I don't know, man. There's definitely still an argument to be made that we need experts to make sure that statistical and experimental rigor are set up correctly and that data processing is efficient -- and I still think that's a valid argument -- but it's getting hard as hell to persuade leadership to care.</description>
+      <content:encoded><![CDATA[<p>Dang, it&#x27;s really happening.</p>
+<p>My title is Director of Data Science, but, over time, that became a role in the Product team, focused on collaborating with Engineering to build reusable tools to make our clients and our teams more effective, consistent, and efficient.</p>
+<p>This Christmas, my employer laid off the entire Product team. We were directly told that the plan was to replace us with AI.</p>
+<p>Pretty scary world we&#x27;re going into.</p>
+<p>The worst part, though, is that I kinda get why they did it. After our company gave everyone Claude subscriptions, anything we made got lower adoption. We had to find a way to make a tool work for everybody, but Claude could make everyone a tool exactly how each person wants it to work without compromises.</p>
+<p>I mean, obviously, that approach doesn&#x27;t make the team more consistent or enforce standards of quality, but &quot;you should do things my way, not your way&quot; is getting to be a tough sell even when you are the expert.</p>
+<p>I don&#x27;t know, man. There&#x27;s definitely still an argument to be made that we need experts to make sure that statistical and experimental rigor are set up correctly and that data processing is efficient -- and I still think that&#x27;s a valid argument -- but it&#x27;s getting hard as hell to persuade leadership to care.</p>
+<p><a href="https://www.reddit.com/r/datascience/comments/1yy74pu/ai_actually_did_take_my_job/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Just absolutely bombed a tech interview feeling like shit</title>
+      <link>https://www.reddit.com/r/datascience/comments/1yfks6b/just_absolutely_bombed_a_tech_interview_feeling/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/datascience/comments/1yfks6b/just_absolutely_bombed_a_tech_interview_feeling/</guid>
+      <comments>https://www.reddit.com/r/datascience/comments/1yfks6b/just_absolutely_bombed_a_tech_interview_feeling/</comments>
+      <pubDate>Tue, 08 Dec 2026 01:42:23 +0000</pubDate>
+      <dc:creator>u/gengarvibes</dc:creator>
+      <category>Career | US</category>
+      <description>I just finished a proctored technical that took 2 hours. It was hard, and I crushed it. Moved on to the next round. Nobody told me what that round would be, and the interviewer had no LinkedIn, so I couldn't even look up what kind of background he had.
+
+He joins and immediately asks me to code in a Google Doc. No warning, no IDE, nothing. He promised the questions wouldn't be LeetCode. They were basically LeetCode. basically has the heaviest accent of all time by the way so I can’t understand a fucking thing either.
+
+First question was easy, fine. Second one: turn every row in this table into 30-day windows group by the window and give me the max value within a window. I blanked on the one function that does it. Great leetcode question meant to stump me with very little practical connection to the job. this is fun.
+
+Then he asks me to find the max 30-day window sum in a list of numbers… except there were no dates. None. I asked how you do a 30-day window with no dates, and he says the dates don't matter, it could be 30, 60, 90 days. I'm sitting there like, how do you have a date window with no dates?? Then he clarifies he just wants every possible sum of the list like a permutation and the max value. So it was a max subarray problem the whole time. Like sir… why bring up dates at all?
+
+The frustrating part is I had literally just proved I could do the work for 2 straight hours, and the proctored questions were actually pertinent to the job, and then got thrown into a round I had zero heads up about with a question that was framed in the most confusing way possible</description>
+      <content:encoded><![CDATA[<p>I just finished a proctored technical that took 2 hours. It was hard, and I crushed it. Moved on to the next round. Nobody told me what that round would be, and the interviewer had no LinkedIn, so I couldn&#x27;t even look up what kind of background he had.</p>
+<p>He joins and immediately asks me to code in a Google Doc. No warning, no IDE, nothing. He promised the questions wouldn&#x27;t be LeetCode. They were basically LeetCode. basically has the heaviest accent of all time by the way so I can’t understand a fucking thing either.</p>
+<p>First question was easy, fine. Second one: turn every row in this table into 30-day windows group by the window and give me the max value within a window. I blanked on the one function that does it. Great leetcode question meant to stump me with very little practical connection to the job. this is fun.</p>
+<p>Then he asks me to find the max 30-day window sum in a list of numbers… except there were no dates. None. I asked how you do a 30-day window with no dates, and he says the dates don&#x27;t matter, it could be 30, 60, 90 days. I&#x27;m sitting there like, how do you have a date window with no dates?? Then he clarifies he just wants every possible sum of the list like a permutation and the max value. So it was a max subarray problem the whole time. Like sir… why bring up dates at all?</p>
+<p>The frustrating part is I had literally just proved I could do the work for 2 straight hours, and the proctored questions were actually pertinent to the job, and then got thrown into a round I had zero heads up about with a question that was framed in the most confusing way possible</p>
+<p><a href="https://www.reddit.com/r/datascience/comments/1yfks6b/just_absolutely_bombed_a_tech_interview_feeling/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>AI &amp; Data Science in 2026</title>
+      <link>https://www.reddit.com/r/datascience/comments/1yqeq8k/ai_data_science_in_2026/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/datascience/comments/1yqeq8k/ai_data_science_in_2026/</guid>
+      <comments>https://www.reddit.com/r/datascience/comments/1yqeq8k/ai_data_science_in_2026/</comments>
+      <pubDate>Mon, 21 Dec 2026 18:54:28 +0000</pubDate>
+      <dc:creator>u/gonna_get_tossed</dc:creator>
+      <category>Discussion</category>
+      <description>I'm curious about how people are currently using AI as we approach 2027. How much manually coding are you doing these days vs reviewing AI generated code? How often are you actually spotting errors in AI code or re-writing AI code? If tasked with creating an ML model, what does your workflow look like? And most importantly, how do we feel about AI and our new workflows?</description>
+      <content:encoded><![CDATA[<p>I&#x27;m curious about how people are currently using AI as we approach 2027. How much manually coding are you doing these days vs reviewing AI generated code? How often are you actually spotting errors in AI code or re-writing AI code? If tasked with creating an ML model, what does your workflow look like? And most importantly, how do we feel about AI and our new workflows?</p>
+<p><a href="https://www.reddit.com/r/datascience/comments/1yqeq8k/ai_data_science_in_2026/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>MLOps for data scientists, free lessons + code on Github</title>
+      <link>https://www.reddit.com/r/datascience/comments/1ygsr06/mlops_for_data_scientists_free_lessons_code_on/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/datascience/comments/1ygsr06/mlops_for_data_scientists_free_lessons_code_on/</guid>
+      <comments>https://www.reddit.com/r/datascience/comments/1ygsr06/mlops_for_data_scientists_free_lessons_code_on/</comments>
+      <pubDate>Wed, 09 Dec 2026 15:30:22 +0000</pubDate>
+      <dc:creator>u/avourakis</dc:creator>
+      <category>Education</category>
+      <description>Over the summer I wrote a series of lessons on what happens to an ML model after the notebook: structuring it, deploying it, and keeping it working in production. I finally put it all together as a free mini course, with the code for every part in one Github repo.
+
+It has 5 parts, and each one is a written lesson plus code you run on your own laptop:
+
+Part 1: structuring an ML project for production with uv
+
+Part 1: structuring an ML project for production with uv
+
+Part 2: serving your model with FastAPI and Docker
+
+Part 2: serving your model with FastAPI and Docker
+
+Part 3: experiment tracking and a model registry with MLflow
+
+Part 3: experiment tracking and a model registry with MLflow
+
+Part 4: CI/CD for machine learning with GitHub Actions
+
+Part 4: CI/CD for machine learning with GitHub Actions
+
+Part 5: model monitoring and data drift detection with Evidently
+
+Part 5: model monitoring and data drift detection with Evidently
+
+Each part builds on the one before, so by the end you've seen the whole path from a notebook to a deployed model you're monitoring.
+
+https://github.com/Future-Proof-DS/mlops-for-data-scientists
+
+Everything runs locally, so you can follow along for free, and the lessons explain where the cloud comes in when you deploy for real.
+
+[UPDATE: I’ve made several improvements based on feedback, Part 5 now has its own uv setup with a lockfile, like the other parts, so you can run the notebook locally with uv sync (it still opens in Colab too). I'm also adding walkthrough videos for the remaining parts over the next week. If you have any other feedback, let me know so I can make this resource as valuable as possible.]</description>
+      <content:encoded><![CDATA[<p>Over the summer I wrote a series of lessons on what happens to an ML model after the notebook: structuring it, deploying it, and keeping it working in production. I finally put it all together as a free mini course, with the code for every part in one Github repo.</p>
+<p>It has 5 parts, and each one is a written lesson plus code you run on your own laptop:</p>
+<p>Part 1: structuring an ML project for production with uv</p>
+<p>Part 1: structuring an ML project for production with uv</p>
+<p>Part 2: serving your model with FastAPI and Docker</p>
+<p>Part 2: serving your model with FastAPI and Docker</p>
+<p>Part 3: experiment tracking and a model registry with MLflow</p>
+<p>Part 3: experiment tracking and a model registry with MLflow</p>
+<p>Part 4: CI/CD for machine learning with GitHub Actions</p>
+<p>Part 4: CI/CD for machine learning with GitHub Actions</p>
+<p>Part 5: model monitoring and data drift detection with Evidently</p>
+<p>Part 5: model monitoring and data drift detection with Evidently</p>
+<p>Each part builds on the one before, so by the end you&#x27;ve seen the whole path from a notebook to a deployed model you&#x27;re monitoring.</p>
+<p>https://github.com/Future-Proof-DS/mlops-for-data-scientists</p>
+<p>Everything runs locally, so you can follow along for free, and the lessons explain where the cloud comes in when you deploy for real.</p>
+<p>[UPDATE: I’ve made several improvements based on feedback, Part 5 now has its own uv setup with a lockfile, like the other parts, so you can run the notebook locally with uv sync (it still opens in Colab too). I&#x27;m also adding walkthrough videos for the remaining parts over the next week. If you have any other feedback, let me know so I can make this resource as valuable as possible.]</p>
+<p><a href="https://www.reddit.com/r/datascience/comments/1ygsr06/mlops_for_data_scientists_free_lessons_code_on/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What’s the pulse on the DS/ML job market?</title>
+      <link>https://www.reddit.com/r/datascience/comments/1ycv1jx/whats_the_pulse_on_the_dsml_job_market/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/datascience/comments/1ycv1jx/whats_the_pulse_on_the_dsml_job_market/</guid>
+      <comments>https://www.reddit.com/r/datascience/comments/1ycv1jx/whats_the_pulse_on_the_dsml_job_market/</comments>
+      <pubDate>Fri, 04 Dec 2026 18:08:41 +0000</pubDate>
+      <dc:creator>u/b_square17</dc:creator>
+      <category>Discussion</category>
+      <description>Now that we’re almost through the year, for those who have been in the job market how’s it feeling so far? What are the interview loops like, and dot it think they’re better/worse compared to 2023-2025? Any thoughts for what 2027 is gonna bring?</description>
+      <content:encoded><![CDATA[<p>Now that we’re almost through the year, for those who have been in the job market how’s it feeling so far? What are the interview loops like, and dot it think they’re better/worse compared to 2023-2025? Any thoughts for what 2027 is gonna bring?</p>
+<p><a href="https://www.reddit.com/r/datascience/comments/1ycv1jx/whats_the_pulse_on_the_dsml_job_market/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Andrew Gelman on a coding error that reversed a result in leadership research</title>
+      <link>https://www.reddit.com/r/datascience/comments/1yn941m/andrew_gelman_on_a_coding_error_that_reversed_a/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/datascience/comments/1yn941m/andrew_gelman_on_a_coding_error_that_reversed_a/</guid>
+      <comments>https://www.reddit.com/r/datascience/comments/1yn941m/andrew_gelman_on_a_coding_error_that_reversed_a/</comments>
+      <pubDate>Thu, 17 Dec 2026 18:00:24 +0000</pubDate>
+      <dc:creator>u/rhiever</dc:creator>
+      <category>Statistics</category>
+      <description>Andrew Gelman on a coding error that reversed a result in leadership research</description>
+      <content:encoded><![CDATA[<p><a href="https://statmodeling.stat.columbia.edu/2026/12/17/what-caused-the-bamboo-ceiling-fiasco-i-blame-belief-in-the-law-of-small-numbers/">statmodeling.stat.columbia.edu</a></p>
+<p><a href="https://www.reddit.com/r/datascience/comments/1yn941m/andrew_gelman_on_a_coding_error_that_reversed_a/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How’s working at Capital one?</title>
+      <link>https://www.reddit.com/r/datascience/comments/1yg0jds/hows_working_at_capital_one/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/datascience/comments/1yg0jds/hows_working_at_capital_one/</guid>
+      <comments>https://www.reddit.com/r/datascience/comments/1yg0jds/hows_working_at_capital_one/</comments>
+      <pubDate>Tue, 08 Dec 2026 15:50:24 +0000</pubDate>
+      <dc:creator>u/Fig_Towel_379</dc:creator>
+      <category>Discussion</category>
+      <description>I recently received a LinkedIn message from a recruiter about a Data Scientist opportunity at Capital One. The compensation is significantly higher than what I currently make, but I’ve heard mixed things about the work culture there.I personally know someone who was put on a PIP less than a year into their role, which makes me a little hesitant.
+
+For those currently working as Data Scientists at Capital One, what’s your experience been like? Is the PIP culture as prevalent as people make it out to be, or is it somewhat overblown?</description>
+      <content:encoded><![CDATA[<p>I recently received a LinkedIn message from a recruiter about a Data Scientist opportunity at Capital One. The compensation is significantly higher than what I currently make, but I’ve heard mixed things about the work culture there.I personally know someone who was put on a PIP less than a year into their role, which makes me a little hesitant.</p>
+<p>For those currently working as Data Scientists at Capital One, what’s your experience been like? Is the PIP culture as prevalent as people make it out to be, or is it somewhat overblown?</p>
+<p><a href="https://www.reddit.com/r/datascience/comments/1yg0jds/hows_working_at_capital_one/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Why do companies have recruiters conduct technical screenings in the first place, especially when they aren’t equipped to evaluate the answers?</title>
+      <link>https://www.reddit.com/r/datascience/comments/1yn7i9g/why_do_companies_have_recruiters_conduct/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/datascience/comments/1yn7i9g/why_do_companies_have_recruiters_conduct/</guid>
+      <comments>https://www.reddit.com/r/datascience/comments/1yn7i9g/why_do_companies_have_recruiters_conduct/</comments>
+      <pubDate>Thu, 17 Dec 2026 16:56:00 +0000</pubDate>
+      <dc:creator>u/Lamp_Shade_Head</dc:creator>
+      <category>Discussion</category>
+      <description>I had a recruiter call yesterday where the recruiter seemed to pick random technical terms from my resume and ask me to explain them. There were no follow-up questions, presumably because they weren’t particularly technical. The whole interaction felt like talking to AI: they would ask a question, I’d explain, and they’d simply respond with “sounds good” before moving on. To top it all off, the entire interview process consists of 7 rounds plus a take-home assignment.</description>
+      <content:encoded><![CDATA[<p>I had a recruiter call yesterday where the recruiter seemed to pick random technical terms from my resume and ask me to explain them. There were no follow-up questions, presumably because they weren’t particularly technical. The whole interaction felt like talking to AI: they would ask a question, I’d explain, and they’d simply respond with “sounds good” before moving on. To top it all off, the entire interview process consists of 7 rounds plus a take-home assignment.</p>
+<p><a href="https://www.reddit.com/r/datascience/comments/1yn7i9g/why_do_companies_have_recruiters_conduct/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hired for Computer Vision Enginner, got reorged into Embedded</title>
+      <link>https://www.reddit.com/r/datascience/comments/1ybtrva/hired_for_computer_vision_enginner_got_reorged/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/datascience/comments/1ybtrva/hired_for_computer_vision_enginner_got_reorged/</guid>
+      <comments>https://www.reddit.com/r/datascience/comments/1ybtrva/hired_for_computer_vision_enginner_got_reorged/</comments>
+      <pubDate>Thu, 03 Dec 2026 13:13:41 +0000</pubDate>
+      <dc:creator>u/Huge-Leek844</dc:creator>
+      <category>Career | Europe</category>
+      <description>Hello all,
+
+I was recently hired as Computer Vision Engineer. During onboarding, I was working on deep learming, linear algebra, field issues, data analysis.
+
+Our team just got reorganized, and the roles were split up. Each person is now responsible for one area. I was assigned to embedded because i have experience wuth coding.
+
+I just got hit with a classic corporate bait-and-switch. Instead of working on the math, i am reading datasheets and writing firmware.
+
+Should I push back immediately or start looking elsewhere? Do i need to start making side projects?
+
+Thank you</description>
+      <content:encoded><![CDATA[<p>Hello all,</p>
+<p>I was recently hired as Computer Vision Engineer. During onboarding, I was working on deep learming, linear algebra, field issues, data analysis.</p>
+<p>Our team just got reorganized, and the roles were split up. Each person is now responsible for one area. I was assigned to embedded because i have experience wuth coding.</p>
+<p>I just got hit with a classic corporate bait-and-switch. Instead of working on the math, i am reading datasheets and writing firmware.</p>
+<p>Should I push back immediately or start looking elsewhere? Do i need to start making side projects?</p>
+<p>Thank you</p>
+<p><a href="https://www.reddit.com/r/datascience/comments/1ybtrva/hired_for_computer_vision_enginner_got_reorged/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Any data scientists in the urban sector?</title>
+      <link>https://www.reddit.com/r/datascience/comments/1yma4q7/any_data_scientists_in_the_urban_sector/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/datascience/comments/1yma4q7/any_data_scientists_in_the_urban_sector/</guid>
+      <comments>https://www.reddit.com/r/datascience/comments/1yma4q7/any_data_scientists_in_the_urban_sector/</comments>
+      <pubDate>Wed, 16 Dec 2026 13:53:19 +0000</pubDate>
+      <dc:creator>u/early-earl</dc:creator>
+      <category>Discussion</category>
+      <description>Are there any data scientists (or data professionals in general) here in the urban sector? or work with urban problems a lot? those who work in places like The Lab @ DC or NYC's MODA
+
+how did you find your role? what did you do before?
+
+how did you find your role? what did you do before?
+
+is knowledge of urban planning/policies integral to obtaining a job?
+
+is knowledge of urban planning/policies integral to obtaining a job?
+
+what sort of projects have your worked on?
+
+what sort of projects have your worked on?
+
+for an analytics engineer who's only worked in e-commerce and banking, how can i break into this sector? i have some personal projects where i ask an urban problem and answer it with open data but that's about it.
+
+for an analytics engineer who's only worked in e-commerce and banking, how can i break into this sector? i have some personal projects where i ask an urban problem and answer it with open data but that's about it.
+
+if ever i take a master's in urban data science, would these places accept foreigners or do they prefer locals?
+
+if ever i take a master's in urban data science, would these places accept foreigners or do they prefer locals?</description>
+      <content:encoded><![CDATA[<p>Are there any data scientists (or data professionals in general) here in the urban sector? or work with urban problems a lot? those who work in places like The Lab @ DC or NYC&#x27;s MODA</p>
+<p>how did you find your role? what did you do before?</p>
+<p>how did you find your role? what did you do before?</p>
+<p>is knowledge of urban planning/policies integral to obtaining a job?</p>
+<p>is knowledge of urban planning/policies integral to obtaining a job?</p>
+<p>what sort of projects have your worked on?</p>
+<p>what sort of projects have your worked on?</p>
+<p>for an analytics engineer who&#x27;s only worked in e-commerce and banking, how can i break into this sector? i have some personal projects where i ask an urban problem and answer it with open data but that&#x27;s about it.</p>
+<p>for an analytics engineer who&#x27;s only worked in e-commerce and banking, how can i break into this sector? i have some personal projects where i ask an urban problem and answer it with open data but that&#x27;s about it.</p>
+<p>if ever i take a master&#x27;s in urban data science, would these places accept foreigners or do they prefer locals?</p>
+<p>if ever i take a master&#x27;s in urban data science, would these places accept foreigners or do they prefer locals?</p>
+<p><a href="https://www.reddit.com/r/datascience/comments/1yma4q7/any_data_scientists_in_the_urban_sector/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

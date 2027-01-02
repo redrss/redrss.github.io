@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/UTM: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/UTM/top/?t=week</link>
+    <description>The highest-scoring posts on r/UTM over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/UTM</category>
+    <lastBuildDate>Sun, 27 Dec 2026 00:12:19 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/utm/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>A helper tool to calculate your final grades</title>
+      <link>https://www.reddit.com/r/UTM/comments/1yozjz0/a_helper_tool_to_calculate_your_final_grades/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/UTM/comments/1yozjz0/a_helper_tool_to_calculate_your_final_grades/</guid>
+      <comments>https://www.reddit.com/r/UTM/comments/1yozjz0/a_helper_tool_to_calculate_your_final_grades/</comments>
+      <pubDate>Sat, 19 Dec 2026 22:32:13 +0000</pubDate>
+      <dc:creator>u/uoft-agent</dc:creator>
+      <category>COURSES</category>
+      <description>Built this to handle the spreadsheet math for finals: https://uoft-agent.com
+
+Upload your syllabus
+
+Upload your syllabus
+
+Or optionally enter your courses, weights, and grades so far
+
+Or optionally enter your courses, weights, and grades so far
+
+See your current average in each course
+
+See your current average in each course
+
+Find exactly what you need on remaining assessments to hit a target grade
+
+Find exactly what you need on remaining assessments to hit a target grade
+
+There’s a demo if you want to try it without signing up.
+
+Open source, not affiliated with UofT. If anything looks off, let me know, and I’ll fix it.</description>
+      <content:encoded><![CDATA[<p>Built this to handle the spreadsheet math for finals: https://uoft-agent.com</p>
+<p>Upload your syllabus</p>
+<p>Upload your syllabus</p>
+<p>Or optionally enter your courses, weights, and grades so far</p>
+<p>Or optionally enter your courses, weights, and grades so far</p>
+<p>See your current average in each course</p>
+<p>See your current average in each course</p>
+<p>Find exactly what you need on remaining assessments to hit a target grade</p>
+<p>Find exactly what you need on remaining assessments to hit a target grade</p>
+<p>There’s a demo if you want to try it without signing up.</p>
+<p>Open source, not affiliated with UofT. If anything looks off, let me know, and I’ll fix it.</p>
+<p><a href="https://www.reddit.com/r/UTM/comments/1yozjz0/a_helper_tool_to_calculate_your_final_grades/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

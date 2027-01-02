@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/statistics: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/statistics/top/?t=month</link>
+    <description>The highest-scoring posts on r/statistics over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/statistics</category>
+    <lastBuildDate>Fri, 01 Jan 2027 19:18:02 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/statistics/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Hundreds of science papers faking data via random number generators (out of a million papers checked) [Discussion]</title>
+      <link>https://www.reddit.com/r/statistics/comments/1ylyd0s/hundreds_of_science_papers_faking_data_via_random/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/statistics/comments/1ylyd0s/hundreds_of_science_papers_faking_data_via_random/</guid>
+      <comments>https://www.reddit.com/r/statistics/comments/1ylyd0s/hundreds_of_science_papers_faking_data_via_random/</comments>
+      <pubDate>Wed, 16 Dec 2026 02:30:29 +0000</pubDate>
+      <dc:creator>u/efrique</dc:creator>
+      <category>Discussion</category>
+      <description>The report here:
+
+https://blacklight.science/posts/papers-report-rng-data/
+
+(from 10 Dec 2026) finds hundreds of papers faking at least some data using common rngs and common seeds
+
+They list 500 papers, though it seems they found more.
+
+Some of the other identified problems with papers listed are not due to use of rngs, but also suggest further faked results in one way or another -- e.g. the second paper which has p values &lt; 0.0001 on Mann-Whitney tests with extremely small sample sizes*.
+
+They indicate that the problem is increasing, and suggest that's due to AI, since that makes it easier for people with little to no statistical-programming background to create some fake data.
+
+[Just to be clear: I have no affiliation of any kind with the site I link to, nor their product. Never having used it I don't have anything either way to say about it. I don't know anyone there and indeed have never had any contact with them.]
+
+Some of my thoughts and comments:
+
+While the percentage of papers where they identified the problem is very small, clearly this is a very serious issue. It's obviously scandalous, but TBH I am only suprised that the number of problems found wasn't higher (even with their pretty-easily-avoided criteria).
+
+While the percentage of papers where they identified the problem is very small, clearly this is a very serious issue. It's obviously scandalous, but TBH I am only suprised that the number of problems found wasn't higher (even with their pretty-easily-avoided criteria).
+
+Because the issues were most frequently identified in journals that require making the data available, it suggests that the problem is much, much bigger. All journals should require open data as a matter of urgency. In cases where it's impossible (for a sufficiently good reason), there needs to be requirements for very strong checks on any non-public data during the refereeing process.
+
+Because the issues were most frequently identified in journals that require making the data available, it suggests that the problem is much, much bigger. All journals should require open data as a matter of urgency. In cases where it's impossible (for a sufficiently good reason), there needs to be requirements for very strong checks on any non-public data during the refereeing process.
+
+We need methods for verifying the provenance of data from collection to publication, and even more so in cases where the data are not public. To some extent there are some efforts to enable or encourage things along these lines already but they're underutilized and often relatively narrow.
+    
+      Even if such methods were available and widely required, would this solve the problem? No, but it would help. Sadly it will make it more onerous for the honest researchers, but maybe they'll have a little more time for it when their work isn't competing for attention with quite so many dishonest researchers.
+
+We need methods for verifying the provenance of data from collection to publication, and even more so in cases where the data are not public. To some extent there are some efforts to enable or encourage things along these lines already but they're underutilized and often relatively narrow.
+
+Even if such methods were available and widely required, would this solve the problem? No, but it would help. Sadly it will make it more onerous for the honest researchers, but maybe they'll have a little more time for it when their work isn't competing for attention with quite so many dishonest researchers.
+
+It's interesting how basic so much of the fakery was. Like really, really dumb stuff. No doubt in large part that's a kind of bias, though, since the dumbest stuff is also going to tend to be the easiest to find. [On the other hand, I imagine many of the people who will feel the need to take such "shortcuts" with the truth will also tend to be more toward the lower end of competence in their subject, and that lower competence may also apply to the diligence and ingenuity used in engaging in such dubious methods.]
+
+It's interesting how basic so much of the fakery was. Like really, really dumb stuff. No doubt in large part that's a kind of bias, though, since the dumbest stuff is also going to tend to be the easiest to find. [On the other hand, I imagine many of the people who will feel the need to take such "shortcuts" with the truth will also tend to be more toward the lower end of competence in their subject, and that lower competence may also apply to the diligence and ingenuity used in engaging in such dubious methods.]
+
+This is the sort of thing that would normally show up for discussion on Gelman's blog, but given the 12-month backlog of posts they already have lined up, unless they decide to bump it up for present newsworthiness, it might not show up there quickly.
+    
+      [Edit: Andrew Gelman did post about it a few days later.]
+
+This is the sort of thing that would normally show up for discussion on Gelman's blog, but given the 12-month backlog of posts they already have lined up, unless they decide to bump it up for present newsworthiness, it might not show up there quickly.
+
+[Edit: Andrew Gelman did post about it a few days later.]
+
+I expect a whole lot of papers to pop up on retractionwatch over the next year or so. I expect there will be others which at least have to issue corrections.
+
+I expect a whole lot of papers to pop up on retractionwatch over the next year or so. I expect there will be others which at least have to issue corrections.
+
+I imagine this is going to evolve into increasing amounts of AI-aided detection pursuing AI-aided evasion-of-detection-of-fakery which will lead to running down some fairly involved rabbit holes.
+
+I imagine this is going to evolve into increasing amounts of AI-aided detection pursuing AI-aided evasion-of-detection-of-fakery which will lead to running down some fairly involved rabbit holes.
+
+Interested to hear other folks' take on this stuff.
+
+[minor edit above for clumsiness of expression]
+
+[Update 31/12] David Baker, Nobel prizewinner is a coauthor on one of the  papers (De novo design of quasisymmetric two-component protein cages) in the list, which included some data where a large fraction of it was identical to random numbers generated by NumPy (one of several papers in the list using np.random.seed(42)) has responded on behalf of his lab (Institute for Protein Design at the University of Washington) where a number of the coauthors on the paper work.   See here  for a series of what seem like appropriate updates during December on the lab's response to the issue. Among other things, a group at the lab has investigated 200 papers published by people at IPD and identified  four additional papers with potential concerns that they are also investigating.
+
+* I have posted answers many times here or on r/askstatistics with discussion related to how high the lowest possible p-values on rank tests with small samples can be; in many cases they are above typical significance levels (making rejection impossible at any effect size). The issue is worse (in the sense that it occurs at larger sample sizes) if there's any correction for multiple testing.</description>
+      <content:encoded><![CDATA[<p>The report here:</p>
+<p>https://blacklight.science/posts/papers-report-rng-data/</p>
+<p>(from 10 Dec 2026) finds hundreds of papers faking at least some data using common rngs and common seeds</p>
+<p>They list 500 papers, though it seems they found more.</p>
+<p>Some of the other identified problems with papers listed are not due to use of rngs, but also suggest further faked results in one way or another -- e.g. the second paper which has p values &lt; 0.0001 on Mann-Whitney tests with extremely small sample sizes*.</p>
+<p>They indicate that the problem is increasing, and suggest that&#x27;s due to AI, since that makes it easier for people with little to no statistical-programming background to create some fake data.</p>
+<p>[Just to be clear: I have no affiliation of any kind with the site I link to, nor their product. Never having used it I don&#x27;t have anything either way to say about it. I don&#x27;t know anyone there and indeed have never had any contact with them.]</p>
+<p>Some of my thoughts and comments:</p>
+<p>While the percentage of papers where they identified the problem is very small, clearly this is a very serious issue. It&#x27;s obviously scandalous, but TBH I am only suprised that the number of problems found wasn&#x27;t higher (even with their pretty-easily-avoided criteria).</p>
+<p>While the percentage of papers where they identified the problem is very small, clearly this is a very serious issue. It&#x27;s obviously scandalous, but TBH I am only suprised that the number of problems found wasn&#x27;t higher (even with their pretty-easily-avoided criteria).</p>
+<p>Because the issues were most frequently identified in journals that require making the data available, it suggests that the problem is much, much bigger. All journals should require open data as a matter of urgency. In cases where it&#x27;s impossible (for a sufficiently good reason), there needs to be requirements for very strong checks on any non-public data during the refereeing process.</p>
+<p>Because the issues were most frequently identified in journals that require making the data available, it suggests that the problem is much, much bigger. All journals should require open data as a matter of urgency. In cases where it&#x27;s impossible (for a sufficiently good reason), there needs to be requirements for very strong checks on any non-public data during the refereeing process.</p>
+<p>We need methods for verifying the provenance of data from collection to publication, and even more so in cases where the data are not public. To some extent there are some efforts to enable or encourage things along these lines already but they&#x27;re underutilized and often relatively narrow.
+    
+      Even if such methods were available and widely required, would this solve the problem? No, but it would help. Sadly it will make it more onerous for the honest researchers, but maybe they&#x27;ll have a little more time for it when their work isn&#x27;t competing for attention with quite so many dishonest researchers.</p>
+<p>We need methods for verifying the provenance of data from collection to publication, and even more so in cases where the data are not public. To some extent there are some efforts to enable or encourage things along these lines already but they&#x27;re underutilized and often relatively narrow.</p>
+<p>Even if such methods were available and widely required, would this solve the problem? No, but it would help. Sadly it will make it more onerous for the honest researchers, but maybe they&#x27;ll have a little more time for it when their work isn&#x27;t competing for attention with quite so many dishonest researchers.</p>
+<p>It&#x27;s interesting how basic so much of the fakery was. Like really, really dumb stuff. No doubt in large part that&#x27;s a kind of bias, though, since the dumbest stuff is also going to tend to be the easiest to find. [On the other hand, I imagine many of the people who will feel the need to take such &quot;shortcuts&quot; with the truth will also tend to be more toward the lower end of competence in their subject, and that lower competence may also apply to the diligence and ingenuity used in engaging in such dubious methods.]</p>
+<p>It&#x27;s interesting how basic so much of the fakery was. Like really, really dumb stuff. No doubt in large part that&#x27;s a kind of bias, though, since the dumbest stuff is also going to tend to be the easiest to find. [On the other hand, I imagine many of the people who will feel the need to take such &quot;shortcuts&quot; with the truth will also tend to be more toward the lower end of competence in their subject, and that lower competence may also apply to the diligence and ingenuity used in engaging in such dubious methods.]</p>
+<p>This is the sort of thing that would normally show up for discussion on Gelman&#x27;s blog, but given the 12-month backlog of posts they already have lined up, unless they decide to bump it up for present newsworthiness, it might not show up there quickly.
+    
+      [Edit: Andrew Gelman did post about it a few days later.]</p>
+<p>This is the sort of thing that would normally show up for discussion on Gelman&#x27;s blog, but given the 12-month backlog of posts they already have lined up, unless they decide to bump it up for present newsworthiness, it might not show up there quickly.</p>
+<p>[Edit: Andrew Gelman did post about it a few days later.]</p>
+<p>I expect a whole lot of papers to pop up on retractionwatch over the next year or so. I expect there will be others which at least have to issue corrections.</p>
+<p>I expect a whole lot of papers to pop up on retractionwatch over the next year or so. I expect there will be others which at least have to issue corrections.</p>
+<p>I imagine this is going to evolve into increasing amounts of AI-aided detection pursuing AI-aided evasion-of-detection-of-fakery which will lead to running down some fairly involved rabbit holes.</p>
+<p>I imagine this is going to evolve into increasing amounts of AI-aided detection pursuing AI-aided evasion-of-detection-of-fakery which will lead to running down some fairly involved rabbit holes.</p>
+<p>Interested to hear other folks&#x27; take on this stuff.</p>
+<p>[minor edit above for clumsiness of expression]</p>
+<p>[Update 31/12] David Baker, Nobel prizewinner is a coauthor on one of the  papers (De novo design of quasisymmetric two-component protein cages) in the list, which included some data where a large fraction of it was identical to random numbers generated by NumPy (one of several papers in the list using np.random.seed(42)) has responded on behalf of his lab (Institute for Protein Design at the University of Washington) where a number of the coauthors on the paper work.   See here  for a series of what seem like appropriate updates during December on the lab&#x27;s response to the issue. Among other things, a group at the lab has investigated 200 papers published by people at IPD and identified  four additional papers with potential concerns that they are also investigating.</p>
+<p>* I have posted answers many times here or on r/askstatistics with discussion related to how high the lowest possible p-values on rank tests with small samples can be; in many cases they are above typical significance levels (making rejection impossible at any effect size). The issue is worse (in the sense that it occurs at larger sample sizes) if there&#x27;s any correction for multiple testing.</p>
+<p><a href="https://www.reddit.com/r/statistics/comments/1ylyd0s/hundreds_of_science_papers_faking_data_via_random/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Education] Free Second Edition of Data Science and Machine Learning</title>
+      <link>https://www.reddit.com/r/statistics/comments/1yi42vq/education_free_second_edition_of_data_science_and/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/statistics/comments/1yi42vq/education_free_second_edition_of_data_science_and/</guid>
+      <comments>https://www.reddit.com/r/statistics/comments/1yi42vq/education_free_second_edition_of_data_science_and/</comments>
+      <pubDate>Fri, 11 Dec 2026 05:49:09 +0000</pubDate>
+      <dc:creator>u/BachFan63</dc:creator>
+      <category>Education</category>
+      <description>An early Christmas present for anyone interested in data science and machine learning: I have put the complete second edition of our book, Data Science and Machine Learning (2025), on my website:
+
+https://people.smp.uq.edu.au/DirkKroese/DSML/
+
+The PDF is completely free, with no registration, email address, or sign-up required.
+
+Compared with the first edition from 2019, the new edition contains brand-new chapters on reinforcement learning and model selection, including the KLIMAX method, which can outperform the lasso. It also includes many more examples, worked exercises, and accompanying GitHub code.
+
+We hope it will be useful to students, instructors, and independent learners. Please feel free to download it and share the link with anyone who might find it helpful.</description>
+      <content:encoded><![CDATA[<p>An early Christmas present for anyone interested in data science and machine learning: I have put the complete second edition of our book, Data Science and Machine Learning (2025), on my website:</p>
+<p>https://people.smp.uq.edu.au/DirkKroese/DSML/</p>
+<p>The PDF is completely free, with no registration, email address, or sign-up required.</p>
+<p>Compared with the first edition from 2019, the new edition contains brand-new chapters on reinforcement learning and model selection, including the KLIMAX method, which can outperform the lasso. It also includes many more examples, worked exercises, and accompanying GitHub code.</p>
+<p>We hope it will be useful to students, instructors, and independent learners. Please feel free to download it and share the link with anyone who might find it helpful.</p>
+<p><a href="https://www.reddit.com/r/statistics/comments/1yi42vq/education_free_second_edition_of_data_science_and/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Discussion] What statistics concept became much more useful after you left university?</title>
+      <link>https://www.reddit.com/r/statistics/comments/1yo19iv/discussion_what_statistics_concept_became_much/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/statistics/comments/1yo19iv/discussion_what_statistics_concept_became_much/</guid>
+      <comments>https://www.reddit.com/r/statistics/comments/1yo19iv/discussion_what_statistics_concept_became_much/</comments>
+      <pubDate>Fri, 18 Dec 2026 17:31:24 +0000</pubDate>
+      <dc:creator>u/Mammoth_Rice_295</dc:creator>
+      <category>Discussion</category>
+      <description>I graduated last week with a bachelor's degree in Applied Statistics with IT, and it’s made me think about which things I learned will actually matter most in practice.
+
+At university, I covered a lot; probability, hypothesis testing, regression, sampling, ANOVA, statistical modelling, etc.
+
+For those who work with statistics or data:
+
+What statistics concept did you underestimate as a student, but later realize was extremely useful in real-world work?
+
+It could be something simple or something advanced.
+
+I’d be interested to hear what you wish you had paid more attention to when you were learning statistics.</description>
+      <content:encoded><![CDATA[<p>I graduated last week with a bachelor&#x27;s degree in Applied Statistics with IT, and it’s made me think about which things I learned will actually matter most in practice.</p>
+<p>At university, I covered a lot; probability, hypothesis testing, regression, sampling, ANOVA, statistical modelling, etc.</p>
+<p>For those who work with statistics or data:</p>
+<p>What statistics concept did you underestimate as a student, but later realize was extremely useful in real-world work?</p>
+<p>It could be something simple or something advanced.</p>
+<p>I’d be interested to hear what you wish you had paid more attention to when you were learning statistics.</p>
+<p><a href="https://www.reddit.com/r/statistics/comments/1yo19iv/discussion_what_statistics_concept_became_much/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Is theoretical statistics more likely to be taken over by AI than applied statistics? [R]</title>
+      <link>https://www.reddit.com/r/statistics/comments/1yjv3oz/is_theoretical_statistics_more_likely_to_be_taken/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/statistics/comments/1yjv3oz/is_theoretical_statistics_more_likely_to_be_taken/</guid>
+      <comments>https://www.reddit.com/r/statistics/comments/1yjv3oz/is_theoretical_statistics_more_likely_to_be_taken/</comments>
+      <pubDate>Sun, 13 Dec 2026 13:35:36 +0000</pubDate>
+      <dc:creator>u/GayTwink-69</dc:creator>
+      <category>Research</category>
+      <description>With AI cracking millennium problems in mathematics, I start to think about the impact it would have on statistics.
+
+As we know statistics ranges from pure theory to applied work, where the former very closely resembles mathematics research. Proofs can now be done easily by AI with a few specfic prompts.
+
+On the other hand, for applied work, AI can now design, draft, and write up a simple applied analysis. However, applied work involves dealing with messy real-world data where there may sometimes not be a perfect solution. I feel like AI may struggle with this, though due to the relatively "easier" nature of applied work, I feel like AI might become good enough where it would be able to brute force a decent-sounding answer and impressive empirical analysis.
+
+Also in terms of computation, AI can now run your experiments (I have an AI agent right now running a grid analysis on one of my algorithms).
+
+What do you guys think?</description>
+      <content:encoded><![CDATA[<p>With AI cracking millennium problems in mathematics, I start to think about the impact it would have on statistics.</p>
+<p>As we know statistics ranges from pure theory to applied work, where the former very closely resembles mathematics research. Proofs can now be done easily by AI with a few specfic prompts.</p>
+<p>On the other hand, for applied work, AI can now design, draft, and write up a simple applied analysis. However, applied work involves dealing with messy real-world data where there may sometimes not be a perfect solution. I feel like AI may struggle with this, though due to the relatively &quot;easier&quot; nature of applied work, I feel like AI might become good enough where it would be able to brute force a decent-sounding answer and impressive empirical analysis.</p>
+<p>Also in terms of computation, AI can now run your experiments (I have an AI agent right now running a grid analysis on one of my algorithms).</p>
+<p>What do you guys think?</p>
+<p><a href="https://www.reddit.com/r/statistics/comments/1yjv3oz/is_theoretical_statistics_more_likely_to_be_taken/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Can we ban questions on careers? [Discussion]</title>
+      <link>https://www.reddit.com/r/statistics/comments/1yuykb1/can_we_ban_questions_on_careers_discussion/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/statistics/comments/1yuykb1/can_we_ban_questions_on_careers_discussion/</guid>
+      <comments>https://www.reddit.com/r/statistics/comments/1yuykb1/can_we_ban_questions_on_careers_discussion/</comments>
+      <pubDate>Sun, 27 Dec 2026 18:00:01 +0000</pubDate>
+      <dc:creator>u/jjelin</dc:creator>
+      <category>Discussion</category>
+      <description>It seems like every sub is inundated with questions of the form "what does [some current event, usually related to AI] mean for my career?" I'd really like to keep this sub focused on the practice of statistics. r/datascience is a big sub with plenty of career info.
+
+Clearly, we don't want to ban AI discussion on the statistics sub.</description>
+      <content:encoded><![CDATA[<p>It seems like every sub is inundated with questions of the form &quot;what does [some current event, usually related to AI] mean for my career?&quot; I&#x27;d really like to keep this sub focused on the practice of statistics. r/datascience is a big sub with plenty of career info.</p>
+<p>Clearly, we don&#x27;t want to ban AI discussion on the statistics sub.</p>
+<p><a href="https://www.reddit.com/r/statistics/comments/1yuykb1/can_we_ban_questions_on_careers_discussion/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Intermediate Bayesian textbooks? [E]</title>
+      <link>https://www.reddit.com/r/statistics/comments/1ygpmco/intermediate_bayesian_textbooks_e/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/statistics/comments/1ygpmco/intermediate_bayesian_textbooks_e/</guid>
+      <comments>https://www.reddit.com/r/statistics/comments/1ygpmco/intermediate_bayesian_textbooks_e/</comments>
+      <pubDate>Wed, 09 Dec 2026 13:07:09 +0000</pubDate>
+      <dc:creator>u/GayTwink-69</dc:creator>
+      <category>Education</category>
+      <description>I am looking for an intermediate Bayesian textbook that is intuitive and not too mathematically dense but still has enough mathematics to rigorously define everything. Maybe at the level of an advanced undergraduate or 1st year masters.
+
+Preferably also if the textbook has a section or two about Bayesian time series analysis/econometrics.
+
+Thank you very much!</description>
+      <content:encoded><![CDATA[<p>I am looking for an intermediate Bayesian textbook that is intuitive and not too mathematically dense but still has enough mathematics to rigorously define everything. Maybe at the level of an advanced undergraduate or 1st year masters.</p>
+<p>Preferably also if the textbook has a section or two about Bayesian time series analysis/econometrics.</p>
+<p>Thank you very much!</p>
+<p><a href="https://www.reddit.com/r/statistics/comments/1ygpmco/intermediate_bayesian_textbooks_e/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Self-study curriculum to rebuild my statistical foundations — looking for feedback [Discussion]</title>
+      <link>https://www.reddit.com/r/statistics/comments/1ylqocx/selfstudy_curriculum_to_rebuild_my_statistical/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/statistics/comments/1ylqocx/selfstudy_curriculum_to_rebuild_my_statistical/</guid>
+      <comments>https://www.reddit.com/r/statistics/comments/1ylqocx/selfstudy_curriculum_to_rebuild_my_statistical/</comments>
+      <pubDate>Tue, 15 Dec 2026 20:38:10 +0000</pubDate>
+      <dc:creator>u/AlbertaSpruceLover</dc:creator>
+      <category>Discussion</category>
+      <description>I'm a mother looking to reenter the workforce after several years of raising my children. I have a PhD in Operations Research. I got pregnant shortly after defending my dissertation, so I never really established a professional career. Apart from a couple of internships, I don't have much industry experience.
+
+My dissertation involved statistical modeling, and I took a couple of statistics courses during my graduate studies. However, I feel that my understanding of statistical foundations is rather incomplete. In particular, I would like to strengthen my knowledge of probability, statistical inference, hypothesis testing, regression, and time series analysis.
+
+I've put together the following self-study curriculum:
+
+Statistical Inference: Casella and Berger, Statistical Inference, supplemented by Freedman's Statistics.
+
+Statistical Inference: Casella and Berger, Statistical Inference, supplemented by Freedman's Statistics.
+
+Linear Regression: Seber and Lee, Linear Regression Analysis, supplemented by Faraway's Linear Models with R.
+
+Linear Regression: Seber and Lee, Linear Regression Analysis, supplemented by Faraway's Linear Models with R.
+
+Time Series: Brockwell and Davis, Time Series: Theory and Methods, supplemented by Tsay's Analysis of Financial Time Series.
+
+Time Series: Brockwell and Davis, Time Series: Theory and Methods, supplemented by Tsay's Analysis of Financial Time Series.
+
+Statistical Modeling: Freedman's Statistical Models: Theory and Practice.
+
+Statistical Modeling: Freedman's Statistical Models: Theory and Practice.
+
+I'd appreciate feedback on the following:
+
+Is this a reasonably comprehensive curriculum for rebuilding my statistical foundations?
+
+Is this a reasonably comprehensive curriculum for rebuilding my statistical foundations?
+
+Is there anything you would recommend adding, removing, or rearranging?
+
+Is there anything you would recommend adding, removing, or rearranging?
+
+I'd appreciate any advice.
+
+Edit: I'm from Applied Math background. I would say my math is at the level of using Laplace Transform, Fourier Series etc. to solve Laplace Equations, Bessel Functions. I hope I get it across clearly.</description>
+      <content:encoded><![CDATA[<p>I&#x27;m a mother looking to reenter the workforce after several years of raising my children. I have a PhD in Operations Research. I got pregnant shortly after defending my dissertation, so I never really established a professional career. Apart from a couple of internships, I don&#x27;t have much industry experience.</p>
+<p>My dissertation involved statistical modeling, and I took a couple of statistics courses during my graduate studies. However, I feel that my understanding of statistical foundations is rather incomplete. In particular, I would like to strengthen my knowledge of probability, statistical inference, hypothesis testing, regression, and time series analysis.</p>
+<p>I&#x27;ve put together the following self-study curriculum:</p>
+<p>Statistical Inference: Casella and Berger, Statistical Inference, supplemented by Freedman&#x27;s Statistics.</p>
+<p>Statistical Inference: Casella and Berger, Statistical Inference, supplemented by Freedman&#x27;s Statistics.</p>
+<p>Linear Regression: Seber and Lee, Linear Regression Analysis, supplemented by Faraway&#x27;s Linear Models with R.</p>
+<p>Linear Regression: Seber and Lee, Linear Regression Analysis, supplemented by Faraway&#x27;s Linear Models with R.</p>
+<p>Time Series: Brockwell and Davis, Time Series: Theory and Methods, supplemented by Tsay&#x27;s Analysis of Financial Time Series.</p>
+<p>Time Series: Brockwell and Davis, Time Series: Theory and Methods, supplemented by Tsay&#x27;s Analysis of Financial Time Series.</p>
+<p>Statistical Modeling: Freedman&#x27;s Statistical Models: Theory and Practice.</p>
+<p>Statistical Modeling: Freedman&#x27;s Statistical Models: Theory and Practice.</p>
+<p>I&#x27;d appreciate feedback on the following:</p>
+<p>Is this a reasonably comprehensive curriculum for rebuilding my statistical foundations?</p>
+<p>Is this a reasonably comprehensive curriculum for rebuilding my statistical foundations?</p>
+<p>Is there anything you would recommend adding, removing, or rearranging?</p>
+<p>Is there anything you would recommend adding, removing, or rearranging?</p>
+<p>I&#x27;d appreciate any advice.</p>
+<p>Edit: I&#x27;m from Applied Math background. I would say my math is at the level of using Laplace Transform, Fourier Series etc. to solve Laplace Equations, Bessel Functions. I hope I get it across clearly.</p>
+<p><a href="https://www.reddit.com/r/statistics/comments/1ylqocx/selfstudy_curriculum_to_rebuild_my_statistical/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Open-source (MIT) Linear Algebra &amp; Calculus foundation for Statistics &amp; ML: Least Squares, SVD, Cholesky, Positive Definite Matrices, PCA &amp; Python tests (730+ stars)[Career]</title>
+      <link>https://www.reddit.com/r/statistics/comments/1yy1x77/opensource_mit_linear_algebra_calculus_foundation/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/statistics/comments/1yy1x77/opensource_mit_linear_algebra_calculus_foundation/</guid>
+      <comments>https://www.reddit.com/r/statistics/comments/1yy1x77/opensource_mit_linear_algebra_calculus_foundation/</comments>
+      <pubDate>Thu, 31 Dec 2026 11:28:28 +0000</pubDate>
+      <dc:creator>u/FutureAsk5173</dc:creator>
+      <category>Career</category>
+      <description>Sharing ai-path (730+ stars, 62 forks, MIT License), an open-source reference repository organizing the linear algebra, calculus, and numerical foundations underneath statistics, machine learning, and estimation with verifiable material rather than plain link lists.
+
+GitHub: https://github.com/emrealtindag/ai-path
+
+For completed topics (such as math/linear-algebra/09-lu-and-svd/ and math/linear-algebra/08-orthogonality-and-least-squares/), each module pairs:
+
+Written derivations &amp; formula sheets (README.md)
+
+Written derivations &amp; formula sheets (README.md)
+
+Handwritten proof PDFs
+
+Handwritten proof PDFs
+
+Code-generated, reproducible Matplotlib plots (assets/)
+
+Code-generated, reproducible Matplotlib plots (assets/)
+
+Runnable Python (NumPy, SciPy, SymPy) verification code with tests (src/)
+
+Runnable Python (NumPy, SciPy, SymPy) verification code with tests (src/)
+
+Core tracks:
+
+Linear Algebra &amp; Calculus: foundational proofs, projections &amp; least squares, orthogonal/symmetric matrices, matrix exponential, LU/SVD (with geometric plots), Positive Definite Matrices &amp; Cholesky, matrix norms, Eckart-Young theorem, PCA, and single-variable Calculus with automated tests
+
+Linear Algebra &amp; Calculus: foundational proofs, projections &amp; least squares, orthogonal/symmetric matrices, matrix exponential, LU/SVD (with geometric plots), Positive Definite Matrices &amp; Cholesky, matrix norms, Eckart-Young theorem, PCA, and single-variable Calculus with automated tests
+
+Probability &amp; Optimization Roadmap: Multivariate Calculus, Probability &amp; Statistics, Bayesian inference, Numerical Optimization (Newton-Raphson, Gauss-Newton, Levenberg-Marquardt), ODEs
+
+Probability &amp; Optimization Roadmap: Multivariate Calculus, Probability &amp; Statistics, Bayesian inference, Numerical Optimization (Newton-Raphson, Gauss-Newton, Levenberg-Marquardt), ODEs
+
+Systems &amp; Applied Tracks: Modern C++17/20, Machine Learning, Deep Learning, 2D/3D Vision, Sensor Fusion (EKF/UKF) &amp; Control
+
+Systems &amp; Applied Tracks: Modern C++17/20, Machine Learning, Deep Learning, 2D/3D Vision, Sensor Fusion (EKF/UKF) &amp; Control
+
+Curated university lectures (MIT OCW, Gilbert Strang, 3Blue1Brown, etc.) and structured topic checklists are included alongside each track. Open to feedback or proof corrections!</description>
+      <content:encoded><![CDATA[<p>Sharing ai-path (730+ stars, 62 forks, MIT License), an open-source reference repository organizing the linear algebra, calculus, and numerical foundations underneath statistics, machine learning, and estimation with verifiable material rather than plain link lists.</p>
+<p>GitHub: https://github.com/emrealtindag/ai-path</p>
+<p>For completed topics (such as math/linear-algebra/09-lu-and-svd/ and math/linear-algebra/08-orthogonality-and-least-squares/), each module pairs:</p>
+<p>Written derivations &amp; formula sheets (README.md)</p>
+<p>Written derivations &amp; formula sheets (README.md)</p>
+<p>Handwritten proof PDFs</p>
+<p>Handwritten proof PDFs</p>
+<p>Code-generated, reproducible Matplotlib plots (assets/)</p>
+<p>Code-generated, reproducible Matplotlib plots (assets/)</p>
+<p>Runnable Python (NumPy, SciPy, SymPy) verification code with tests (src/)</p>
+<p>Runnable Python (NumPy, SciPy, SymPy) verification code with tests (src/)</p>
+<p>Core tracks:</p>
+<p>Linear Algebra &amp; Calculus: foundational proofs, projections &amp; least squares, orthogonal/symmetric matrices, matrix exponential, LU/SVD (with geometric plots), Positive Definite Matrices &amp; Cholesky, matrix norms, Eckart-Young theorem, PCA, and single-variable Calculus with automated tests</p>
+<p>Linear Algebra &amp; Calculus: foundational proofs, projections &amp; least squares, orthogonal/symmetric matrices, matrix exponential, LU/SVD (with geometric plots), Positive Definite Matrices &amp; Cholesky, matrix norms, Eckart-Young theorem, PCA, and single-variable Calculus with automated tests</p>
+<p>Probability &amp; Optimization Roadmap: Multivariate Calculus, Probability &amp; Statistics, Bayesian inference, Numerical Optimization (Newton-Raphson, Gauss-Newton, Levenberg-Marquardt), ODEs</p>
+<p>Probability &amp; Optimization Roadmap: Multivariate Calculus, Probability &amp; Statistics, Bayesian inference, Numerical Optimization (Newton-Raphson, Gauss-Newton, Levenberg-Marquardt), ODEs</p>
+<p>Systems &amp; Applied Tracks: Modern C++17/20, Machine Learning, Deep Learning, 2D/3D Vision, Sensor Fusion (EKF/UKF) &amp; Control</p>
+<p>Systems &amp; Applied Tracks: Modern C++17/20, Machine Learning, Deep Learning, 2D/3D Vision, Sensor Fusion (EKF/UKF) &amp; Control</p>
+<p>Curated university lectures (MIT OCW, Gilbert Strang, 3Blue1Brown, etc.) and structured topic checklists are included alongside each track. Open to feedback or proof corrections!</p>
+<p><a href="https://www.reddit.com/r/statistics/comments/1yy1x77/opensource_mit_linear_algebra_calculus_foundation/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>On being replaced by AI [Discussion]</title>
+      <link>https://www.reddit.com/r/statistics/comments/1ylvnqw/on_being_replaced_by_ai_discussion/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/statistics/comments/1ylvnqw/on_being_replaced_by_ai_discussion/</guid>
+      <comments>https://www.reddit.com/r/statistics/comments/1ylvnqw/on_being_replaced_by_ai_discussion/</comments>
+      <pubDate>Wed, 16 Dec 2026 00:16:14 +0000</pubDate>
+      <dc:creator>u/virtuolie</dc:creator>
+      <category>Discussion</category>
+      <description>This post is inspired by an earlier one asking about the comparative impact of AI on theoretical and applied statisticians, and in particular, the prospect of either being replaced entirely. Here's why I'm not worried for either group.
+
+A major difference between math and stats is that stats has only existed as an independent, cohesive field for a little over a century. Estimation theory is full of holes. Conditional inference alone hasn't seen deep progress in decades. Frequentists and Bayesians live in parallel universes.
+
+Theoreticians just aren't very good at theoretical statistics yet, any more than the ancient Greeks were very good at number theory. If AI's going to solve a bunch of important, open problems in theoretical statistics, it won't be able to build the answers from our literature alone. We've yet to articulate very many. Frankly, I'd be pretty excited if our robot overlords can kickstart the long-overdue paradigm shift!
+
+In contrast to the Greeks, statisticians happen to have devoted far more resources to building on top of our incomplete foundations than to exploring them. That points to another difference with math: the more direct link between statistics and applications. Andrew Gelman famously says that the theory of statistics is the theory of how to apply statistics. I disagree, but he illustrates the empirical bent of most statisticians, which I'd trace back to Fisher. Even theorists often sell our results in terms of practical implications.
+
+But most people who use statistics aren't statisticians. Many of them would happily have an agreeable AI condone their choice of methods, or do something superficially sound to get the desired results, rather than have an applied statistician tell them what they can't do. (Lots of hot takes here!) But that doesn't mean applied statisticians will be out of a job, either: someone will have to sort through the slop. That is, so long as substantive researchers continue to have incentives to produce results with reliability and validity. Most subject-matter experts know enough to create the slop but not to sort it. And who else but a quant would want to?</description>
+      <content:encoded><![CDATA[<p>This post is inspired by an earlier one asking about the comparative impact of AI on theoretical and applied statisticians, and in particular, the prospect of either being replaced entirely. Here&#x27;s why I&#x27;m not worried for either group.</p>
+<p>A major difference between math and stats is that stats has only existed as an independent, cohesive field for a little over a century. Estimation theory is full of holes. Conditional inference alone hasn&#x27;t seen deep progress in decades. Frequentists and Bayesians live in parallel universes.</p>
+<p>Theoreticians just aren&#x27;t very good at theoretical statistics yet, any more than the ancient Greeks were very good at number theory. If AI&#x27;s going to solve a bunch of important, open problems in theoretical statistics, it won&#x27;t be able to build the answers from our literature alone. We&#x27;ve yet to articulate very many. Frankly, I&#x27;d be pretty excited if our robot overlords can kickstart the long-overdue paradigm shift!</p>
+<p>In contrast to the Greeks, statisticians happen to have devoted far more resources to building on top of our incomplete foundations than to exploring them. That points to another difference with math: the more direct link between statistics and applications. Andrew Gelman famously says that the theory of statistics is the theory of how to apply statistics. I disagree, but he illustrates the empirical bent of most statisticians, which I&#x27;d trace back to Fisher. Even theorists often sell our results in terms of practical implications.</p>
+<p>But most people who use statistics aren&#x27;t statisticians. Many of them would happily have an agreeable AI condone their choice of methods, or do something superficially sound to get the desired results, rather than have an applied statistician tell them what they can&#x27;t do. (Lots of hot takes here!) But that doesn&#x27;t mean applied statisticians will be out of a job, either: someone will have to sort through the slop. That is, so long as substantive researchers continue to have incentives to produce results with reliability and validity. Most subject-matter experts know enough to create the slop but not to sort it. And who else but a quant would want to?</p>
+<p><a href="https://www.reddit.com/r/statistics/comments/1ylvnqw/on_being_replaced_by_ai_discussion/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Q] Have you found any use out of topological data analysis?</title>
+      <link>https://www.reddit.com/r/statistics/comments/1yfw363/q_have_you_found_any_use_out_of_topological_data/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/statistics/comments/1yfw363/q_have_you_found_any_use_out_of_topological_data/</guid>
+      <comments>https://www.reddit.com/r/statistics/comments/1yfw363/q_have_you_found_any_use_out_of_topological_data/</comments>
+      <pubDate>Tue, 08 Dec 2026 12:24:06 +0000</pubDate>
+      <dc:creator>u/Burgar_Obummer</dc:creator>
+      <category>Question</category>
+      <description>Fair warning, I'm new to more serious statistics. TDA was something I stumbled upon while working with financial time series.
+
+It did what it promised to do, help with regime detection and non-linear structures. Especially the information flow aspect was really nice for me because it captured the collapse of H_{1} and H_{2} voids and loops and changes in H_{0} clustering. I gave it my college try with persistent entropy too.
+
+But goddamn it was computationally expensive. And it only really had informative value when compared with or integrated into baseline statistics. Our quant guy called it "somewhat useful after controlling after every other method since the 1950's."
+
+Most of the GPU libraries had also been written for Nvidia CUDA. Ripser++, cuPH, TopoGPU, all of them.
+
+Have any of you been able to trim the fat down a bit and get real use out of TDA? Because it really feels like a big squeeze for marginally more juice.
+
+EDIT: Pardon my shoddiness. I've checked a few papers and people apparently do use it in optimal transport + empirical processes field. But, again, quite rarely.</description>
+      <content:encoded><![CDATA[<p>Fair warning, I&#x27;m new to more serious statistics. TDA was something I stumbled upon while working with financial time series.</p>
+<p>It did what it promised to do, help with regime detection and non-linear structures. Especially the information flow aspect was really nice for me because it captured the collapse of H_{1} and H_{2} voids and loops and changes in H_{0} clustering. I gave it my college try with persistent entropy too.</p>
+<p>But goddamn it was computationally expensive. And it only really had informative value when compared with or integrated into baseline statistics. Our quant guy called it &quot;somewhat useful after controlling after every other method since the 1950&#x27;s.&quot;</p>
+<p>Most of the GPU libraries had also been written for Nvidia CUDA. Ripser++, cuPH, TopoGPU, all of them.</p>
+<p>Have any of you been able to trim the fat down a bit and get real use out of TDA? Because it really feels like a big squeeze for marginally more juice.</p>
+<p>EDIT: Pardon my shoddiness. I&#x27;ve checked a few papers and people apparently do use it in optimal transport + empirical processes field. But, again, quite rarely.</p>
+<p><a href="https://www.reddit.com/r/statistics/comments/1yfw363/q_have_you_found_any_use_out_of_topological_data/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/HowToHack: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/HowToHack/top/?t=month</link>
+    <description>The highest-scoring posts on r/HowToHack over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/HowToHack</category>
+    <lastBuildDate>Sat, 02 Jan 2027 12:52:04 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/howtohack/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>what I look at in the first 10 minutes of recon (before scanning anything)</title>
+      <link>https://www.reddit.com/r/HowToHack/comments/1ythvjh/what_i_look_at_in_the_first_10_minutes_of_recon/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/HowToHack/comments/1ythvjh/what_i_look_at_in_the_first_10_minutes_of_recon/</guid>
+      <comments>https://www.reddit.com/r/HowToHack/comments/1ythvjh/what_i_look_at_in_the_first_10_minutes_of_recon/</comments>
+      <pubDate>Fri, 25 Dec 2026 19:28:13 +0000</pubDate>
+      <dc:creator>u/codeandclutchh</dc:creator>
+      <description>been doing pentests for a few years now and honestly, most of the time I know how the engagement is going to go within the first 10 minutes. not from scanning. just from looking.
+
+first thing I check is subdomains. if I find dev., staging., old., test. still resolving and reachable, that's usually where the real findings are. prod is hardened, staging has debug mode on and nobody rotated the creds since 2022.
+
+then JS files. people forget how much leaks in frontend code. I've found API keys, internal endpoint paths, even commented-out admin routes just by grepping the main bundle. source maps left enabled is another free gift, you basically get their original code structure.
+
+response headers next. missing CSP, no X-Frame-Options, server header screaming the exact version. none of these are critical alone, but together they tell me nobody did a security pass. and where there's no security pass, there's usually broken access control waiting somewhere.
+
+robots.txt and .well-known sometimes hand you a map too. disallowed paths are literally a list of things they don't want you to see.
+
+and my favourite: old versions. a forgotten WordPress on a subdomain, an outdated jQuery, a login page from a framework version with 3 known CVEs. attackers don't need zero-days when the patch cycle is 2 years behind.
+
+point is, recon isn't a formality before the "real" hacking. recon IS the hacking, most of the time. the exploit is just paperwork after.
+
+curious what other pentesters check first. what's your go-to recon move?</description>
+      <content:encoded><![CDATA[<p>been doing pentests for a few years now and honestly, most of the time I know how the engagement is going to go within the first 10 minutes. not from scanning. just from looking.</p>
+<p>first thing I check is subdomains. if I find dev., staging., old., test. still resolving and reachable, that&#x27;s usually where the real findings are. prod is hardened, staging has debug mode on and nobody rotated the creds since 2022.</p>
+<p>then JS files. people forget how much leaks in frontend code. I&#x27;ve found API keys, internal endpoint paths, even commented-out admin routes just by grepping the main bundle. source maps left enabled is another free gift, you basically get their original code structure.</p>
+<p>response headers next. missing CSP, no X-Frame-Options, server header screaming the exact version. none of these are critical alone, but together they tell me nobody did a security pass. and where there&#x27;s no security pass, there&#x27;s usually broken access control waiting somewhere.</p>
+<p>robots.txt and .well-known sometimes hand you a map too. disallowed paths are literally a list of things they don&#x27;t want you to see.</p>
+<p>and my favourite: old versions. a forgotten WordPress on a subdomain, an outdated jQuery, a login page from a framework version with 3 known CVEs. attackers don&#x27;t need zero-days when the patch cycle is 2 years behind.</p>
+<p>point is, recon isn&#x27;t a formality before the &quot;real&quot; hacking. recon IS the hacking, most of the time. the exploit is just paperwork after.</p>
+<p>curious what other pentesters check first. what&#x27;s your go-to recon move?</p>
+<p><a href="https://www.reddit.com/r/HowToHack/comments/1ythvjh/what_i_look_at_in_the_first_10_minutes_of_recon/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I bought several vending machines from Alibaba. 10 months in I reset my password and now unaffordable service charges have been added meaning I now lose money.</title>
+      <link>https://www.reddit.com/r/HowToHack/comments/1yu69k3/i_bought_several_vending_machines_from_alibaba_10/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/HowToHack/comments/1yu69k3/i_bought_several_vending_machines_from_alibaba_10/</guid>
+      <comments>https://www.reddit.com/r/HowToHack/comments/1yu69k3/i_bought_several_vending_machines_from_alibaba_10/</comments>
+      <pubDate>Sat, 26 Dec 2026 17:57:44 +0000</pubDate>
+      <dc:creator>u/theflyingfenman</dc:creator>
+      <description>Hi, I'm looking for help on how to copy/infiltrate the front and backend to gain access back to my vending machines. I bought 2 around 10 months in all was well so I have ordered 5 more (all my savings) and now whilst they are on the ocean a couple of weeks away I have reset my password and now in 25 days I have to pay a license for each machine at $120/month. It's pretty tough to swallow as my profit is just over this amount (around $200 over Christmas). If anyone has any information they would be able to help I would be truly very grateful. Thanks</description>
+      <content:encoded><![CDATA[<p>Hi, I&#x27;m looking for help on how to copy/infiltrate the front and backend to gain access back to my vending machines. I bought 2 around 10 months in all was well so I have ordered 5 more (all my savings) and now whilst they are on the ocean a couple of weeks away I have reset my password and now in 25 days I have to pay a license for each machine at $120/month. It&#x27;s pretty tough to swallow as my profit is just over this amount (around $200 over Christmas). If anyone has any information they would be able to help I would be truly very grateful. Thanks</p>
+<p><a href="https://www.reddit.com/r/HowToHack/comments/1yu69k3/i_bought_several_vending_machines_from_alibaba_10/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How do scammers steal money through just one link?</title>
+      <link>https://www.reddit.com/r/HowToHack/comments/1yq6x2b/how_do_scammers_steal_money_through_just_one_link/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/HowToHack/comments/1yq6x2b/how_do_scammers_steal_money_through_just_one_link/</guid>
+      <comments>https://www.reddit.com/r/HowToHack/comments/1yq6x2b/how_do_scammers_steal_money_through_just_one_link/</comments>
+      <pubDate>Mon, 21 Dec 2026 13:30:47 +0000</pubDate>
+      <dc:creator>u/cj27777</dc:creator>
+      <description>I recently watched a Brazilian Netflix series where someone could access another person’s bank account and steal money just by getting them to click a link.How does this actually work? I’d love to understand the technology behind it and how to protect myself from such scams. Just curious for cybersecurity awareness!</description>
+      <content:encoded><![CDATA[<p>I recently watched a Brazilian Netflix series where someone could access another person’s bank account and steal money just by getting them to click a link.How does this actually work? I’d love to understand the technology behind it and how to protect myself from such scams. Just curious for cybersecurity awareness!</p>
+<p><a href="https://www.reddit.com/r/HowToHack/comments/1yq6x2b/how_do_scammers_steal_money_through_just_one_link/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Has anyone successfully used REA to solve crackmes or license-check challenges?</title>
+      <link>https://www.reddit.com/r/HowToHack/comments/1ypjzl6/has_anyone_successfully_used_rea_to_solve/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/HowToHack/comments/1ypjzl6/has_anyone_successfully_used_rea_to_solve/</guid>
+      <comments>https://www.reddit.com/r/HowToHack/comments/1ypjzl6/has_anyone_successfully_used_rea_to_solve/</comments>
+      <pubDate>Sun, 20 Dec 2026 17:25:43 +0000</pubDate>
+      <dc:creator>u/Solid-Natural935</dc:creator>
+      <description>Hello everyone,
+
+I’m a software developer. When I was younger, I did a bit of reverse engineering and cracking back in the W32Dasm days :D
+
+That was a long time ago though, and to be honest, my reversing skills are fairly limited nowadays.
+
+Since I use AI extensively in my work, I recently came across REA. It looks like a really impressive tool.
+
+My goal was to test it on an authorized crackme or license-check challenge and see whether an AI agent could go beyond analysis and actually help produce a working patch or keygen.
+
+I tried REA with Claude and ChatGPT. They were able to analyze the binary and discuss its security, but they stopped as soon as I asked them to turn their findings into a working patch or keygen because of their safety restrictions.
+
+I also tried running Qwen locally on my laptop, but the setup and performance were a complete nightmare. After wasting quite a bit of time on it, I gave up.
+
+Has anyone found a practical REA workflow for legitimate crackmes or CTF-style license challenges?
+
+I’m particularly interested in local models that work well with REA, agent and tool combinations that can reliably use Ghidra, and examples where the agent managed to produce a complete solution instead of just a partial analysis.
+
+I’d be interested in hearing about actual experiences and working setups.
+
+Thanks :)</description>
+      <content:encoded><![CDATA[<p>Hello everyone,</p>
+<p>I’m a software developer. When I was younger, I did a bit of reverse engineering and cracking back in the W32Dasm days :D</p>
+<p>That was a long time ago though, and to be honest, my reversing skills are fairly limited nowadays.</p>
+<p>Since I use AI extensively in my work, I recently came across REA. It looks like a really impressive tool.</p>
+<p>My goal was to test it on an authorized crackme or license-check challenge and see whether an AI agent could go beyond analysis and actually help produce a working patch or keygen.</p>
+<p>I tried REA with Claude and ChatGPT. They were able to analyze the binary and discuss its security, but they stopped as soon as I asked them to turn their findings into a working patch or keygen because of their safety restrictions.</p>
+<p>I also tried running Qwen locally on my laptop, but the setup and performance were a complete nightmare. After wasting quite a bit of time on it, I gave up.</p>
+<p>Has anyone found a practical REA workflow for legitimate crackmes or CTF-style license challenges?</p>
+<p>I’m particularly interested in local models that work well with REA, agent and tool combinations that can reliably use Ghidra, and examples where the agent managed to produce a complete solution instead of just a partial analysis.</p>
+<p>I’d be interested in hearing about actual experiences and working setups.</p>
+<p>Thanks :)</p>
+<p><a href="https://www.reddit.com/r/HowToHack/comments/1ypjzl6/has_anyone_successfully_used_rea_to_solve/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hopefully not a repeat</title>
+      <link>https://www.reddit.com/r/HowToHack/comments/1yin1ld/hopefully_not_a_repeat/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/HowToHack/comments/1yin1ld/hopefully_not_a_repeat/</guid>
+      <comments>https://www.reddit.com/r/HowToHack/comments/1yin1ld/hopefully_not_a_repeat/</comments>
+      <pubDate>Fri, 11 Dec 2026 21:32:36 +0000</pubDate>
+      <dc:creator>u/WorkerOld5064</dc:creator>
+      <description>Hi,
+
+Thank you all for putting this place together. I’m a complete beginner. I’m learning the basics in Terminal, and doing stuff like Bandit (really good!) I’m still worrying about if any of the research I’m doing (or even being on here!) will get flagged somewhere 😅
+
+I want to learn my way up without putting the cart before the horse.
+
+However I do really want a Flipper Zero to have some fun with. One of my LLMs suggested getting an M5StickC Plus2 (~£15–£20) flashed with Bruce firmware and the Mini Flipper expansion.
+
+What do you guys think? Again I’m an absolute beginner</description>
+      <content:encoded><![CDATA[<p>Hi,</p>
+<p>Thank you all for putting this place together. I’m a complete beginner. I’m learning the basics in Terminal, and doing stuff like Bandit (really good!) I’m still worrying about if any of the research I’m doing (or even being on here!) will get flagged somewhere 😅</p>
+<p>I want to learn my way up without putting the cart before the horse.</p>
+<p>However I do really want a Flipper Zero to have some fun with. One of my LLMs suggested getting an M5StickC Plus2 (~£15–£20) flashed with Bruce firmware and the Mini Flipper expansion.</p>
+<p>What do you guys think? Again I’m an absolute beginner</p>
+<p><a href="https://www.reddit.com/r/HowToHack/comments/1yin1ld/hopefully_not_a_repeat/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How to determine if heap buffer overflow can lead to code execution?</title>
+      <link>https://www.reddit.com/r/HowToHack/comments/1youf3r/how_to_determine_if_heap_buffer_overflow_can_lead/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/HowToHack/comments/1youf3r/how_to_determine_if_heap_buffer_overflow_can_lead/</guid>
+      <comments>https://www.reddit.com/r/HowToHack/comments/1youf3r/how_to_determine_if_heap_buffer_overflow_can_lead/</comments>
+      <pubDate>Sat, 19 Dec 2026 18:34:05 +0000</pubDate>
+      <dc:creator>u/Admirable_Glass5577</dc:creator>
+      <description>I have found a heap buffer overflow in an audio decoding lib and would like to find out if ACE can be reached through that bug. All of the tutorials/articles I have seen only demo on stack buffers, inject shellcode, or use examples that are more for conceptual understanding rather than a real exploit walkthrough. If anybody has any resources that could teach me this I would appreciate it.</description>
+      <content:encoded><![CDATA[<p>I have found a heap buffer overflow in an audio decoding lib and would like to find out if ACE can be reached through that bug. All of the tutorials/articles I have seen only demo on stack buffers, inject shellcode, or use examples that are more for conceptual understanding rather than a real exploit walkthrough. If anybody has any resources that could teach me this I would appreciate it.</p>
+<p><a href="https://www.reddit.com/r/HowToHack/comments/1youf3r/how_to_determine_if_heap_buffer_overflow_can_lead/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>PoC and lab for NemesIIS (CVE-2026-142748), the pre-auth RCE in IIS with ASP.NET 4.x</title>
+      <link>https://www.reddit.com/r/HowToHack/comments/1yh33gd/poc_and_lab_for_nemesiis_cve2026142748_the/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/HowToHack/comments/1yh33gd/poc_and_lab_for_nemesiis_cve2026142748_the/</guid>
+      <comments>https://www.reddit.com/r/HowToHack/comments/1yh33gd/poc_and_lab_for_nemesiis_cve2026142748_the/</comments>
+      <pubDate>Wed, 09 Dec 2026 22:43:12 +0000</pubDate>
+      <dc:creator>u/luizvianap</dc:creator>
+      <description>Hey folks. Microsoft patched a critical bug in IIS with ASP.NET Framework 4.x yesterday, called NemesIIS (CVE-2026-142748). It's a pre-auth RCE, meaning the attacker doesn't need credentials to run commands on the server. Searchlight Cyber, who found it and published the writeup today, said it was already being exploited in the wild before the patch dropped.
+
+I'm Luiz Viana, partner and CTO at Solyd Offensive Security and Guardsi Cybersecurity. I took Adam Kues' writeup (Searchlight) and wrote a Python PoC for anyone who wants to check if their infra is actually vulnerable and see how it works in practice.
+
+Repo: https://github.com/luizviana/iis2shell
+
+Searchlight writeup: https://www.slcyber.io/research/nemesiis-writeup
+
+One script, no dependencies, Python 3. The repo also ships a lab, if you want to spin up a vulnerable IIS target and test safely.</description>
+      <content:encoded><![CDATA[<p>Hey folks. Microsoft patched a critical bug in IIS with ASP.NET Framework 4.x yesterday, called NemesIIS (CVE-2026-142748). It&#x27;s a pre-auth RCE, meaning the attacker doesn&#x27;t need credentials to run commands on the server. Searchlight Cyber, who found it and published the writeup today, said it was already being exploited in the wild before the patch dropped.</p>
+<p>I&#x27;m Luiz Viana, partner and CTO at Solyd Offensive Security and Guardsi Cybersecurity. I took Adam Kues&#x27; writeup (Searchlight) and wrote a Python PoC for anyone who wants to check if their infra is actually vulnerable and see how it works in practice.</p>
+<p>Repo: https://github.com/luizviana/iis2shell</p>
+<p>Searchlight writeup: https://www.slcyber.io/research/nemesiis-writeup</p>
+<p>One script, no dependencies, Python 3. The repo also ships a lab, if you want to spin up a vulnerable IIS target and test safely.</p>
+<p><a href="https://www.reddit.com/r/HowToHack/comments/1yh33gd/poc_and_lab_for_nemesiis_cve2026142748_the/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>all of my accounts were hacked and changed to new passwords</title>
+      <link>https://www.reddit.com/r/HowToHack/comments/1yyjn59/all_of_my_accounts_were_hacked_and_changed_to_new/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/HowToHack/comments/1yyjn59/all_of_my_accounts_were_hacked_and_changed_to_new/</guid>
+      <comments>https://www.reddit.com/r/HowToHack/comments/1yyjn59/all_of_my_accounts_were_hacked_and_changed_to_new/</comments>
+      <pubDate>Fri, 01 Jan 2027 02:06:23 +0000</pubDate>
+      <dc:creator>u/Nanosmiler</dc:creator>
+      <description>on all my emails somehow someone got into them and changed every email on all the websites roblox, steam, epic games somebody help URGENTLY</description>
+      <content:encoded><![CDATA[<p>on all my emails somehow someone got into them and changed every email on all the websites roblox, steam, epic games somebody help URGENTLY</p>
+<p><a href="https://www.reddit.com/r/HowToHack/comments/1yyjn59/all_of_my_accounts_were_hacked_and_changed_to_new/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Are there any known PHP vulnerabilities that can lead to defacement?</title>
+      <link>https://www.reddit.com/r/HowToHack/comments/1ytu0gt/are_there_any_known_php_vulnerabilities_that_can/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/HowToHack/comments/1ytu0gt/are_there_any_known_php_vulnerabilities_that_can/</guid>
+      <comments>https://www.reddit.com/r/HowToHack/comments/1ytu0gt/are_there_any_known_php_vulnerabilities_that_can/</comments>
+      <pubDate>Sat, 26 Dec 2026 06:34:27 +0000</pubDate>
+      <dc:creator>u/accuratelarper</dc:creator>
+      <description>Are there any known PHP vulnerabilities that can lead to defacement?</description>
+      <content:encoded><![CDATA[<p><a href="https://www.reddit.com/r/HowToHack/comments/1ytu0gt/are_there_any_known_php_vulnerabilities_that_can/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Are Google Pixel phones genuinely harder to hack than iPhones and Samsung, or is this just marketing?</title>
+      <link>https://www.reddit.com/r/HowToHack/comments/1yx99y9/are_google_pixel_phones_genuinely_harder_to_hack/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/HowToHack/comments/1yx99y9/are_google_pixel_phones_genuinely_harder_to_hack/</guid>
+      <comments>https://www.reddit.com/r/HowToHack/comments/1yx99y9/are_google_pixel_phones_genuinely_harder_to_hack/</comments>
+      <pubDate>Wed, 30 Dec 2026 12:41:56 +0000</pubDate>
+      <dc:creator>u/_selfaware_</dc:creator>
+      <description>I've been researching smartphone security lately, and I keep coming across claims that Google Pixel phones are among the most secure smartphones available, sometimes even more secure than iPhones and Samsung devices.
+
+Features like the Titan M security chip, Google's Android security updates and built-in protection seem impressive.
+
+But I want to hear from people who actually understand cybersecurity, ethical hacking or have experience with these devices.
+
+A few things I'd love to know:
+
+Is a Google Pixel genuinely harder to hack or compromise than an iPhone or Samsung?
+
+Is a Google Pixel genuinely harder to hack or compromise than an iPhone or Samsung?
+
+Can hackers remotely access your photos, messages, banking apps, microphone or camera without you knowing?
+
+Can hackers remotely access your photos, messages, banking apps, microphone or camera without you knowing?
+
+Are Pixel phones better at preventing spyware, malware and sophisticated attacks?
+
+Are Pixel phones better at preventing spyware, malware and sophisticated attacks?
+
+Does Android's more open ecosystem make Pixel inherently more vulnerable than iOS?
+
+Does Android's more open ecosystem make Pixel inherently more vulnerable than iOS?
+
+If you were choosing a phone purely based on privacy and security, which would you trust and why?
+
+If you were choosing a phone purely based on privacy and security, which would you trust and why?
+
+I'm looking for real-world experiences, technical explanations and evidence rather than brand loyalty or fanboy opinions.</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve been researching smartphone security lately, and I keep coming across claims that Google Pixel phones are among the most secure smartphones available, sometimes even more secure than iPhones and Samsung devices.</p>
+<p>Features like the Titan M security chip, Google&#x27;s Android security updates and built-in protection seem impressive.</p>
+<p>But I want to hear from people who actually understand cybersecurity, ethical hacking or have experience with these devices.</p>
+<p>A few things I&#x27;d love to know:</p>
+<p>Is a Google Pixel genuinely harder to hack or compromise than an iPhone or Samsung?</p>
+<p>Is a Google Pixel genuinely harder to hack or compromise than an iPhone or Samsung?</p>
+<p>Can hackers remotely access your photos, messages, banking apps, microphone or camera without you knowing?</p>
+<p>Can hackers remotely access your photos, messages, banking apps, microphone or camera without you knowing?</p>
+<p>Are Pixel phones better at preventing spyware, malware and sophisticated attacks?</p>
+<p>Are Pixel phones better at preventing spyware, malware and sophisticated attacks?</p>
+<p>Does Android&#x27;s more open ecosystem make Pixel inherently more vulnerable than iOS?</p>
+<p>Does Android&#x27;s more open ecosystem make Pixel inherently more vulnerable than iOS?</p>
+<p>If you were choosing a phone purely based on privacy and security, which would you trust and why?</p>
+<p>If you were choosing a phone purely based on privacy and security, which would you trust and why?</p>
+<p>I&#x27;m looking for real-world experiences, technical explanations and evidence rather than brand loyalty or fanboy opinions.</p>
+<p><a href="https://www.reddit.com/r/HowToHack/comments/1yx99y9/are_google_pixel_phones_genuinely_harder_to_hack/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

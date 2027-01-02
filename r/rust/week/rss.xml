@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/rust: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/rust/top/?t=week</link>
+    <description>The highest-scoring posts on r/rust over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/rust</category>
+    <lastBuildDate>Sat, 02 Jan 2027 13:40:02 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/rust/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Blood and Rattle are the best things to happen to Rust this month.</title>
+      <link>https://www.reddit.com/r/rust/comments/1yv0c64/blood_and_rattle_are_the_best_things_to_happen_to/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rust/comments/1yv0c64/blood_and_rattle_are_the_best_things_to_happen_to/</guid>
+      <comments>https://www.reddit.com/r/rust/comments/1yv0c64/blood_and_rattle_are_the_best_things_to_happen_to/</comments>
+      <pubDate>Sun, 27 Dec 2026 19:12:54 +0000</pubDate>
+      <dc:creator>u/TheAtlasMonkey</dc:creator>
+      <description>The AI bros moved there like flies.. rewriting their old rewrite and benchmarking the void.
+
+I'm the maintainer of the state machines ruby gem, then i wrote the crate when i was learning rust. Every feature i have there, i use it in one of my project or someone does. When it break , my app stop compiling.
+
+Today i received an email from someone asking me if i'm willing to adopt his port o the FSM pattern to the org .
+
+His reason : the blood version is 54x faster than rust...
+
+let that sink... code that flip in 10ns got a speed up of 5400% :D ...
+
+I wish he opened a PR telling me for some double allocation or something i can improve code.</description>
+      <content:encoded><![CDATA[<p>The AI bros moved there like flies.. rewriting their old rewrite and benchmarking the void.</p>
+<p>I&#x27;m the maintainer of the state machines ruby gem, then i wrote the crate when i was learning rust. Every feature i have there, i use it in one of my project or someone does. When it break , my app stop compiling.</p>
+<p>Today i received an email from someone asking me if i&#x27;m willing to adopt his port o the FSM pattern to the org .</p>
+<p>His reason : the blood version is 54x faster than rust...</p>
+<p>let that sink... code that flip in 10ns got a speed up of 5400% :D ...</p>
+<p>I wish he opened a PR telling me for some double allocation or something i can improve code.</p>
+<p><a href="https://www.reddit.com/r/rust/comments/1yv0c64/blood_and_rattle_are_the_best_things_to_happen_to/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>fasterthanlime leaves the rust community; various thoughts on mental health and on AI</title>
+      <link>https://www.reddit.com/r/rust/comments/1yxylna/fasterthanlime_leaves_the_rust_community_various/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rust/comments/1yxylna/fasterthanlime_leaves_the_rust_community_various/</guid>
+      <comments>https://www.reddit.com/r/rust/comments/1yxylna/fasterthanlime_leaves_the_rust_community_various/</comments>
+      <pubDate>Thu, 31 Dec 2026 07:56:28 +0000</pubDate>
+      <dc:creator>u/ZAKMagnus</dc:creator>
+      <description>fasterthanlime leaves the rust community; various thoughts on mental health and on AI</description>
+      <content:encoded><![CDATA[<p><a href="https://fasterthanli.me/articles/where-to-find-me-2027">fasterthanli.me</a></p>
+<p><a href="https://www.reddit.com/r/rust/comments/1yxylna/fasterthanlime_leaves_the_rust_community_various/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Reverse engineering an ancient Java hardware accelerator using Rust</title>
+      <link>https://www.reddit.com/r/rust/comments/1yuuyhc/reverse_engineering_an_ancient_java_hardware/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rust/comments/1yuuyhc/reverse_engineering_an_ancient_java_hardware/</guid>
+      <comments>https://www.reddit.com/r/rust/comments/1yuuyhc/reverse_engineering_an_ancient_java_hardware/</comments>
+      <pubDate>Sun, 27 Dec 2026 15:26:24 +0000</pubDate>
+      <dc:creator>u/FractalFir</dc:creator>
+      <category>🧠 educational</category>
+      <description>Reverse engineering an ancient Java hardware accelerator using Rust</description>
+      <content:encoded><![CDATA[<p><a href="https://fractalfir.github.io/generated_html/jazelle.html">fractalfir.github.io</a></p>
+<p><a href="https://www.reddit.com/r/rust/comments/1yuuyhc/reverse_engineering_an_ancient_java_hardware/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Reylo for Rust: A better sqlx::query! macro</title>
+      <link>https://www.reddit.com/r/rust/comments/1yu7oji/reylo_for_rust_a_better_sqlxquery_macro/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rust/comments/1yu7oji/reylo_for_rust_a_better_sqlxquery_macro/</guid>
+      <comments>https://www.reddit.com/r/rust/comments/1yu7oji/reylo_for_rust_a_better_sqlxquery_macro/</comments>
+      <pubDate>Sat, 26 Dec 2026 18:59:01 +0000</pubDate>
+      <dc:creator>u/vriad</dc:creator>
+      <category>🛠️ project</category>
+      <description>Reylo for Rust: A better sqlx::query! macro</description>
+      <content:encoded><![CDATA[<p><a href="https://reylo.dev/blog/reylo-for-rust">reylo.dev</a></p>
+<p><a href="https://www.reddit.com/r/rust/comments/1yu7oji/reylo_for_rust_a_better_sqlxquery_macro/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cool enum size optimisation</title>
+      <link>https://www.reddit.com/r/rust/comments/1yxacb7/cool_enum_size_optimisation/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rust/comments/1yxacb7/cool_enum_size_optimisation/</guid>
+      <comments>https://www.reddit.com/r/rust/comments/1yxacb7/cool_enum_size_optimisation/</comments>
+      <pubDate>Wed, 30 Dec 2026 13:34:27 +0000</pubDate>
+      <dc:creator>u/InternationalFee3911</dc:creator>
+      <category>🧠 educational</category>
+      <description>Just discovered something. It was unclear at least to me. Since &amp;str is non-null, it has exactly one niche. So the 1st enum is as big as &amp;str (usually 16 bytes.) But the 2nd needs to store a discriminant – on my PC another whopping 8 bytes:
+
+enum E16 {
+    Literal(&amp;'static str),
+    A,
+}
+enum E24 {
+    Literal(&amp;'static str),
+    A,
+    B,
+}
+
+Whereas if I split it out, I get all my variants for still 16 bytes:
+
+enum E16 {
+    Literal(&amp;'static str),
+    Other(Other),
+}
+enum Other {
+    A,
+    B,
+    C,
+    D, // no matter how many
+}
+
+I find this huge! And since it is so trivially possible, should the compiler maybe do this transparently, in those cases where it gives a benefit? I.e. let me write E24 as above without any outward change. But it would internally be represented the 2nd way, with an anonymous subtype.</description>
+      <content:encoded><![CDATA[<p>Just discovered something. It was unclear at least to me. Since &amp;str is non-null, it has exactly one niche. So the 1st enum is as big as &amp;str (usually 16 bytes.) But the 2nd needs to store a discriminant – on my PC another whopping 8 bytes:</p>
+<p>enum E16 {
+    Literal(&amp;&#x27;static str),
+    A,
+}
+enum E24 {
+    Literal(&amp;&#x27;static str),
+    A,
+    B,
+}</p>
+<p>Whereas if I split it out, I get all my variants for still 16 bytes:</p>
+<p>enum E16 {
+    Literal(&amp;&#x27;static str),
+    Other(Other),
+}
+enum Other {
+    A,
+    B,
+    C,
+    D, // no matter how many
+}</p>
+<p>I find this huge! And since it is so trivially possible, should the compiler maybe do this transparently, in those cases where it gives a benefit? I.e. let me write E24 as above without any outward change. But it would internally be represented the 2nd way, with an anonymous subtype.</p>
+<p><a href="https://www.reddit.com/r/rust/comments/1yxacb7/cool_enum_size_optimisation/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>almost every new project i see on reddit these days is built with claude+rust</title>
+      <link>https://www.reddit.com/r/rust/comments/1yzg3fs/almost_every_new_project_i_see_on_reddit_these/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rust/comments/1yzg3fs/almost_every_new_project_i_see_on_reddit_these/</guid>
+      <comments>https://www.reddit.com/r/rust/comments/1yzg3fs/almost_every_new_project_i_see_on_reddit_these/</comments>
+      <pubDate>Sat, 02 Jan 2027 06:24:37 +0000</pubDate>
+      <dc:creator>u/bbobinsky</dc:creator>
+      <category>🙋 seeking help &amp; advice</category>
+      <description>all those "I build ..." browsers, OS and whatnot i looked up GPUI and almost all projects on its website that are using GPUI are claude-coded
+
+what should i learn about rust now ? im new here. only know c but hate that i have to use so many compiler flagsssss just to make it useful("modern")
+
+i have these TEXT resources they are too much which one to pick or WHICH ORDER SHOULD I FOLLOW THESE IN
+
+[x]
+
+https://learnxinyminutes.com/rust
+
+https://learnxinyminutes.com/rust
+
+[youtube/r]
+
+https://dev.letsgetrusty.com/
+
+https://dev.letsgetrusty.com/
+
+[official]
+
+https://doc.rust-lang.org/book/
+
+https://doc.rust-lang.org/book/
+
+https://doc.rust-lang.org/rust-by-example/
+
+https://doc.rust-lang.org/rust-by-example/
+
+https://github.com/rust-lang/rustlings/
+
+https://github.com/rust-lang/rustlings/
+
+https://rust-lang.org/learn/
+
+https://rust-lang.org/learn/
+
+https://rust-lang.org/
+
+https://rust-lang.org/
+
+[from this comment section]
+
+•	⁠https://www.oreilly.com/library/view/programming-rust-3rd/9781098176228/
+
+•	⁠https://rustcurious.com
+
+https://github.com/harudagondi/rust-roadmap
+
+https://github.com/harudagondi/rust-roadmap
+
+or i should just not learn rust atp bcoz its too late and only look at its fundamentals like 'theory', 'what makes it different' and let claude do the work ( ive never built any projects other than webdev and a lexer for a small programming lang in c )</description>
+      <content:encoded><![CDATA[<p>all those &quot;I build ...&quot; browsers, OS and whatnot i looked up GPUI and almost all projects on its website that are using GPUI are claude-coded</p>
+<p>what should i learn about rust now ? im new here. only know c but hate that i have to use so many compiler flagsssss just to make it useful(&quot;modern&quot;)</p>
+<p>i have these TEXT resources they are too much which one to pick or WHICH ORDER SHOULD I FOLLOW THESE IN</p>
+<p>[x]</p>
+<p>https://learnxinyminutes.com/rust</p>
+<p>https://learnxinyminutes.com/rust</p>
+<p>[youtube/r]</p>
+<p>https://dev.letsgetrusty.com/</p>
+<p>https://dev.letsgetrusty.com/</p>
+<p>[official]</p>
+<p>https://doc.rust-lang.org/book/</p>
+<p>https://doc.rust-lang.org/book/</p>
+<p>https://doc.rust-lang.org/rust-by-example/</p>
+<p>https://doc.rust-lang.org/rust-by-example/</p>
+<p>https://github.com/rust-lang/rustlings/</p>
+<p>https://github.com/rust-lang/rustlings/</p>
+<p>https://rust-lang.org/learn/</p>
+<p>https://rust-lang.org/learn/</p>
+<p>https://rust-lang.org/</p>
+<p>https://rust-lang.org/</p>
+<p>[from this comment section]</p>
+<p>•	⁠https://www.oreilly.com/library/view/programming-rust-3rd/9781098176228/</p>
+<p>•	⁠https://rustcurious.com</p>
+<p>https://github.com/harudagondi/rust-roadmap</p>
+<p>https://github.com/harudagondi/rust-roadmap</p>
+<p>or i should just not learn rust atp bcoz its too late and only look at its fundamentals like &#x27;theory&#x27;, &#x27;what makes it different&#x27; and let claude do the work ( ive never built any projects other than webdev and a lexer for a small programming lang in c )</p>
+<p><a href="https://www.reddit.com/r/rust/comments/1yzg3fs/almost_every_new_project_i_see_on_reddit_these/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Why is Crabtime used so little?</title>
+      <link>https://www.reddit.com/r/rust/comments/1ywf8ww/why_is_crabtime_used_so_little/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rust/comments/1ywf8ww/why_is_crabtime_used_so_little/</guid>
+      <comments>https://www.reddit.com/r/rust/comments/1ywf8ww/why_is_crabtime_used_so_little/</comments>
+      <pubDate>Tue, 29 Dec 2026 12:49:20 +0000</pubDate>
+      <dc:creator>u/InternationalFee3911</dc:creator>
+      <category>🙋 seeking help &amp; advice</category>
+      <description>From perusing the doc, crabtime hits the sweet spot between the burden of a proc macro and the limitations of macro_rules. Do people not like the concept, or is it too buggy or lacking?
+
+I hope it’s not abandonware, as there hasn’t been a release in a year. 3 PRs over a year old, and several old issues reporting bugs is a shame!</description>
+      <content:encoded><![CDATA[<p>From perusing the doc, crabtime hits the sweet spot between the burden of a proc macro and the limitations of macro_rules. Do people not like the concept, or is it too buggy or lacking?</p>
+<p>I hope it’s not abandonware, as there hasn’t been a release in a year. 3 PRs over a year old, and several old issues reporting bugs is a shame!</p>
+<p><a href="https://www.reddit.com/r/rust/comments/1ywf8ww/why_is_crabtime_used_so_little/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>The State of Rust in 2026: What Changed, What’s Next?</title>
+      <link>https://www.reddit.com/r/rust/comments/1ywmnch/the_state_of_rust_in_2026_what_changed_whats_next/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rust/comments/1ywmnch/the_state_of_rust_in_2026_what_changed_whats_next/</guid>
+      <comments>https://www.reddit.com/r/rust/comments/1ywmnch/the_state_of_rust_in_2026_what_changed_whats_next/</comments>
+      <pubDate>Tue, 29 Dec 2026 18:01:53 +0000</pubDate>
+      <dc:creator>u/ebenjamingb</dc:creator>
+      <description>If I had to sum up Rust's year, I'd highlight these five points and a sixth one that divides the community:
+
+Linux stopped treating Rust as an experiment.
+
+Linux stopped treating Rust as an experiment.
+
+Rust 1.100 stabilized the never type (!) after nearly a decade of design work.
+
+Rust 1.100 stabilized the never type (!) after nearly a decade of design work.
+
+Rust as a tooling engine for other languages (Python, JS/TS).
+
+Rust as a tooling engine for other languages (Python, JS/TS).
+
+Supply chain incidents: memory safety won't protect you from a malicious package.
+
+Supply chain incidents: memory safety won't protect you from a malicious package.
+
+Official Rust/C++ interoperability.
+
+Official Rust/C++ interoperability.
+
+The AI effect (good or bad?): the explosion of AI-generated code and crates.
+
+The AI effect (good or bad?): the explosion of AI-generated code and crates.
+
+What do you think was the most significant thing that happened to Rust this year, and what are you looking forward to in 2027?</description>
+      <content:encoded><![CDATA[<p>If I had to sum up Rust&#x27;s year, I&#x27;d highlight these five points and a sixth one that divides the community:</p>
+<p>Linux stopped treating Rust as an experiment.</p>
+<p>Linux stopped treating Rust as an experiment.</p>
+<p>Rust 1.100 stabilized the never type (!) after nearly a decade of design work.</p>
+<p>Rust 1.100 stabilized the never type (!) after nearly a decade of design work.</p>
+<p>Rust as a tooling engine for other languages (Python, JS/TS).</p>
+<p>Rust as a tooling engine for other languages (Python, JS/TS).</p>
+<p>Supply chain incidents: memory safety won&#x27;t protect you from a malicious package.</p>
+<p>Supply chain incidents: memory safety won&#x27;t protect you from a malicious package.</p>
+<p>Official Rust/C++ interoperability.</p>
+<p>Official Rust/C++ interoperability.</p>
+<p>The AI effect (good or bad?): the explosion of AI-generated code and crates.</p>
+<p>The AI effect (good or bad?): the explosion of AI-generated code and crates.</p>
+<p>What do you think was the most significant thing that happened to Rust this year, and what are you looking forward to in 2027?</p>
+<p><a href="https://www.reddit.com/r/rust/comments/1ywmnch/the_state_of_rust_in_2026_what_changed_whats_next/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>rootcause v1.0.0: error handling with opt-in type safety</title>
+      <link>https://www.reddit.com/r/rust/comments/1yvppc5/rootcause_v100_error_handling_with_optin_type/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rust/comments/1yvppc5/rootcause_v100_error_handling_with_optin_type/</guid>
+      <comments>https://www.reddit.com/r/rust/comments/1yvppc5/rootcause_v100_error_handling_with_optin_type/</comments>
+      <pubDate>Mon, 28 Dec 2026 16:20:05 +0000</pubDate>
+      <dc:creator>u/TethysSvensson</dc:creator>
+      <category>🛠️ project</category>
+      <description>I'm happy to announce that rootcause 1.0 has been released!
+
+The goal of rootcause is to be as ergonomic to use as untyped error libraries like anyhow or eyre while still having a full-featured API that supports typed errors, cloning, errors with several causes and much more.
+
+Rootcause was first announced in November last year, and now I feel like it's finally time to commit to the stability of a 1.0 release.
+
+Here is a small example that shows off some of what rootcause can do: human readable output that still allows you to handle the original error in a type-safe way:
+
+use std::fs;
+use rootcause::prelude::*;
+
+fn count_users(path: &amp;str) -&gt; Result&lt;usize, Report&gt; {
+    let users = fs::read_to_string(path)
+        .context("Failed to read the user list")
+        .attach_with(|| format!("Path: {path}"))?;
+    Ok(users.lines().count())
+}
+
+fn main() {
+    if let Err(report) = count_users("users.txt") {
+        eprintln!("{report}");
+
+        for report in report.iter_reports() {
+            if let Some(error) = report.downcast_current_context::&lt;std::io::Error&gt;() {
+                eprintln!("Found I/O error kind: {:?}", error.kind());
+            }
+        }
+    }
+}
+
+Running this example gives this output:
+
+● Failed to read the user list
+ ├ src/main.rs:6
+ ├ Path: users.txt
+ │
+ ● No such file or directory (os error 2)
+ ╰ src/main.rs:6
+
+Found I/O error kind: NotFound
+
+For more information see:
+
+The repository page
+
+The repository page
+
+Our comparison to other libraries
+
+Our comparison to other libraries
+
+The documentation
+
+The documentation
+
+The release page with a migration guide
+
+The release page with a migration guide
+
+If you've been waiting for a stable release, now is a good time to try it out. Questions and feedback are very welcome, especially about anything that's confusing or missing when you're getting started.
+
+AI disclosure: The vision behind rootcause and most of the code has been written by me. Significant parts of the documentation is AI generated, though with a lot of human supervision. I have used AI code review heavily as well.</description>
+      <content:encoded><![CDATA[<p>I&#x27;m happy to announce that rootcause 1.0 has been released!</p>
+<p>The goal of rootcause is to be as ergonomic to use as untyped error libraries like anyhow or eyre while still having a full-featured API that supports typed errors, cloning, errors with several causes and much more.</p>
+<p>Rootcause was first announced in November last year, and now I feel like it&#x27;s finally time to commit to the stability of a 1.0 release.</p>
+<p>Here is a small example that shows off some of what rootcause can do: human readable output that still allows you to handle the original error in a type-safe way:</p>
+<p>use std::fs;
+use rootcause::prelude::*;</p>
+<p>fn count_users(path: &amp;str) -&gt; Result&lt;usize, Report&gt; {
+    let users = fs::read_to_string(path)
+        .context(&quot;Failed to read the user list&quot;)
+        .attach_with(|| format!(&quot;Path: {path}&quot;))?;
+    Ok(users.lines().count())
+}</p>
+<p>fn main() {
+    if let Err(report) = count_users(&quot;users.txt&quot;) {
+        eprintln!(&quot;{report}&quot;);</p>
+<p>for report in report.iter_reports() {
+            if let Some(error) = report.downcast_current_context::&lt;std::io::Error&gt;() {
+                eprintln!(&quot;Found I/O error kind: {:?}&quot;, error.kind());
+            }
+        }
+    }
+}</p>
+<p>Running this example gives this output:</p>
+<p>● Failed to read the user list
+ ├ src/main.rs:6
+ ├ Path: users.txt
+ │
+ ● No such file or directory (os error 2)
+ ╰ src/main.rs:6</p>
+<p>Found I/O error kind: NotFound</p>
+<p>For more information see:</p>
+<p>The repository page</p>
+<p>The repository page</p>
+<p>Our comparison to other libraries</p>
+<p>Our comparison to other libraries</p>
+<p>The documentation</p>
+<p>The documentation</p>
+<p>The release page with a migration guide</p>
+<p>The release page with a migration guide</p>
+<p>If you&#x27;ve been waiting for a stable release, now is a good time to try it out. Questions and feedback are very welcome, especially about anything that&#x27;s confusing or missing when you&#x27;re getting started.</p>
+<p>AI disclosure: The vision behind rootcause and most of the code has been written by me. Significant parts of the documentation is AI generated, though with a lot of human supervision. I have used AI code review heavily as well.</p>
+<p><a href="https://www.reddit.com/r/rust/comments/1yvppc5/rootcause_v100_error_handling_with_optin_type/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>lz4_flex 1.0: unsafe left the chat</title>
+      <link>https://www.reddit.com/r/rust/comments/1yuuckm/lz4_flex_10_unsafe_left_the_chat/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rust/comments/1yuuckm/lz4_flex_10_unsafe_left_the_chat/</guid>
+      <comments>https://www.reddit.com/r/rust/comments/1yuuckm/lz4_flex_10_unsafe_left_the_chat/</comments>
+      <pubDate>Sun, 27 Dec 2026 14:59:47 +0000</pubDate>
+      <dc:creator>u/Pascalius</dc:creator>
+      <description>I just released lz4_flex 1.0.
+
+The big change is no unsafe anymore, while improving the performance. 1.0 beats both 0.14 unsafe and lz4 C90 (lzzzz) on almost every benchmark on x86_64 and ARM64.
+
+The post has the benchmarks, the before/after fast-path assembly, and a breakdown of the changes to close the gap.
+
+https://flexineering.com/posts/lz4-1-0/</description>
+      <content:encoded><![CDATA[<p>I just released lz4_flex 1.0.</p>
+<p>The big change is no unsafe anymore, while improving the performance. 1.0 beats both 0.14 unsafe and lz4 C90 (lzzzz) on almost every benchmark on x86_64 and ARM64.</p>
+<p>The post has the benchmarks, the before/after fast-path assembly, and a breakdown of the changes to close the gap.</p>
+<p>https://flexineering.com/posts/lz4-1-0/</p>
+<p><a href="https://www.reddit.com/r/rust/comments/1yuuckm/lz4_flex_10_unsafe_left_the_chat/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

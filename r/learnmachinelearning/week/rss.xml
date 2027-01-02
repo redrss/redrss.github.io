@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/learnmachinelearning: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/learnmachinelearning/top/?t=week</link>
+    <description>The highest-scoring posts on r/learnmachinelearning over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/learnmachinelearning</category>
+    <lastBuildDate>Fri, 01 Jan 2027 19:05:00 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/learnmachinelearning/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Every machine learning algorithm you'll meet belongs to one of 4 families. Here's how to tell which one fits your data</title>
+      <link>https://www.reddit.com/r/learnmachinelearning/comments/1yts4af/every_machine_learning_algorithm_youll_meet/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnmachinelearning/comments/1yts4af/every_machine_learning_algorithm_youll_meet/</guid>
+      <comments>https://www.reddit.com/r/learnmachinelearning/comments/1yts4af/every_machine_learning_algorithm_youll_meet/</comments>
+      <pubDate>Sat, 26 Dec 2026 04:41:52 +0000</pubDate>
+      <dc:creator>u/AI_Guy_456</dc:creator>
+      <description>Every machine learning algorithm you'll meet belongs to one of 4 families. Here's how to tell which one fits your data</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/bx3pfouh2u9i1.jpeg" alt="Every machine learning algorithm you&#x27;ll meet belongs to one of 4 families. Here&#x27;s how to tell which one fits your data"></p>
+<p><a href="https://www.reddit.com/r/learnmachinelearning/comments/1yts4af/every_machine_learning_algorithm_youll_meet/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/bx3pfouh2u9i1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/bx3pfouh2u9i1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/bx3pfouh2u9i1.jpeg"/>
+    </item>
+    <item>
+      <title>Just had the worst ML interview performance of my entire life</title>
+      <link>https://www.reddit.com/r/learnmachinelearning/comments/1yvtbj9/just_had_the_worst_ml_interview_performance_of_my/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnmachinelearning/comments/1yvtbj9/just_had_the_worst_ml_interview_performance_of_my/</guid>
+      <comments>https://www.reddit.com/r/learnmachinelearning/comments/1yvtbj9/just_had_the_worst_ml_interview_performance_of_my/</comments>
+      <pubDate>Mon, 28 Dec 2026 18:41:50 +0000</pubDate>
+      <dc:creator>u/secondandmany</dc:creator>
+      <category>Discussion</category>
+      <description>Well, I already know Im not getting the job, this is more of a post mortem than anything
+
+I applied to an AI research scientist position about a month back, not expecting to hear anything since it preferred a PhD and I only have a bachelors and a couple years experience in my current ML role. I surprisingly did hear back, and the recruiter screen went fairly well. I was told i’d have an ML fundamentals interview, and I scheduled it a little under 2 weeks out, not only to brush up on my conceptual knowledge but to wait until after the holiday season.
+
+Come the day of the interview, im feeling pretty good. We do intros, and the interviewer tells me we’re going to cover some “super basic concepts” then go into a design question.
+
+I do not think I got a single question correct.
+
+I was struggling so hard with every question, I was shocked at my performance. I think it was a mix of increasing anxiety from doing bad and doing much more learning than practicing. Tokenization, encoder/decoder models, ROC AUC and eval metrics, I COULD NOT recall any of the concepts or answer follow up questions for the life of me. It was so embarrassing and demoralizing and I could tell the interviewer was starting to get frustrated. By the time we got to the design question (which I assume was going to expand into a full ML system design), I started talking about the first portion of data gathering, and they ended up just cutting it short.
+
+Im glad this was a random startup and not some dream company, but this was probably the strongest wake up call I could have had.
+
+I hope this makes anyone in their own process feel better, but wondering where I can go from here? I can clearly tell my method of studying was wrong, I used AI way too much and it gave me a false sense of confidence that I understood concepts when in reality I did not.
+
+I think i’m going to put a lot more focus on flashcards and practicing explaining concepts with everything closed,  but curious to know what worked for others, or if anyone has tips</description>
+      <content:encoded><![CDATA[<p>Well, I already know Im not getting the job, this is more of a post mortem than anything</p>
+<p>I applied to an AI research scientist position about a month back, not expecting to hear anything since it preferred a PhD and I only have a bachelors and a couple years experience in my current ML role. I surprisingly did hear back, and the recruiter screen went fairly well. I was told i’d have an ML fundamentals interview, and I scheduled it a little under 2 weeks out, not only to brush up on my conceptual knowledge but to wait until after the holiday season.</p>
+<p>Come the day of the interview, im feeling pretty good. We do intros, and the interviewer tells me we’re going to cover some “super basic concepts” then go into a design question.</p>
+<p>I do not think I got a single question correct.</p>
+<p>I was struggling so hard with every question, I was shocked at my performance. I think it was a mix of increasing anxiety from doing bad and doing much more learning than practicing. Tokenization, encoder/decoder models, ROC AUC and eval metrics, I COULD NOT recall any of the concepts or answer follow up questions for the life of me. It was so embarrassing and demoralizing and I could tell the interviewer was starting to get frustrated. By the time we got to the design question (which I assume was going to expand into a full ML system design), I started talking about the first portion of data gathering, and they ended up just cutting it short.</p>
+<p>Im glad this was a random startup and not some dream company, but this was probably the strongest wake up call I could have had.</p>
+<p>I hope this makes anyone in their own process feel better, but wondering where I can go from here? I can clearly tell my method of studying was wrong, I used AI way too much and it gave me a false sense of confidence that I understood concepts when in reality I did not.</p>
+<p>I think i’m going to put a lot more focus on flashcards and practicing explaining concepts with everything closed,  but curious to know what worked for others, or if anyone has tips</p>
+<p><a href="https://www.reddit.com/r/learnmachinelearning/comments/1yvtbj9/just_had_the_worst_ml_interview_performance_of_my/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>8 years in data science: the order I'd work through any new dataset, before touching a fancy model (and why)</title>
+      <link>https://www.reddit.com/r/learnmachinelearning/comments/1yvgwja/8_years_in_data_science_the_order_id_work_through/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnmachinelearning/comments/1yvgwja/8_years_in_data_science_the_order_id_work_through/</guid>
+      <comments>https://www.reddit.com/r/learnmachinelearning/comments/1yvgwja/8_years_in_data_science_the_order_id_work_through/</comments>
+      <pubDate>Mon, 28 Dec 2026 08:55:10 +0000</pubDate>
+      <dc:creator>u/yashwatwani28</dc:creator>
+      <category>Discussion</category>
+      <description>A lot of beginners finish a course, open a fresh CSV and freeze. This is the order I'd follow for a normal table of data. Every tool in it is free.
+
+1. Write down what one row means. One customer? One order? One customer per month? Why: if you get this wrong, every average and join after it is wrong too.
+
+2. Write down the decision. What will someone do differently because of your prediction, and when? Why: this tells you which columns you're allowed to use. Anything you'd only know after that moment can't be a feature.
+
+3. Look for the boring problems. Duplicates, missing values, impossible dates, the same city spelled three ways. Why: a model won't warn you about any of these. It just learns from them.
+
+4. Split the data before you explore deeply. Use a time-based split if the data has time in it. If the same person appears many times, keep all their rows on one side. Why: a careless random split can make a useless model look great.
+
+5. Build the dumbest baseline. Predict the average, the most common class, or last week's value. Why: without it, you can't tell if your model's score is good.
+
+6. Fit one simple model. Linear or logistic regression, then gradient boosting. Why: if boosting barely beats the simple one, better features will probably help you more than a bigger model.
+
+7. Read the worst mistakes by hand. Sort by error and look at the top 20 rows. Why: you'll often find a data bug or a missing feature here, faster than by tuning.
+
+3 things I wish someone had told me:
+
+If the score looks too good, look for leakage before you celebrate.
+
+If the score looks too good, look for leakage before you celebrate.
+
+Pick the metric before you see results, or you'll pick the one that flatters you.
+
+Pick the metric before you see results, or you'll pick the one that flatters you.
+
+Tuning comes last. It's the most fun and usually the smallest gain.
+
+Tuning comes last. It's the most fun and usually the smallest gain.
+
+Which step do you usually skip?
+
+(Disclosure: I also built Stepwise ML, 126 free interactive lessons where each ML concept is a diagram you can play with: https://stepwiseml.com/?utm_source=reddit&amp;utm_medium=social&amp;utm_campaign=261226-rlml-new-dataset)</description>
+      <content:encoded><![CDATA[<p>A lot of beginners finish a course, open a fresh CSV and freeze. This is the order I&#x27;d follow for a normal table of data. Every tool in it is free.</p>
+<p>1. Write down what one row means. One customer? One order? One customer per month? Why: if you get this wrong, every average and join after it is wrong too.</p>
+<p>2. Write down the decision. What will someone do differently because of your prediction, and when? Why: this tells you which columns you&#x27;re allowed to use. Anything you&#x27;d only know after that moment can&#x27;t be a feature.</p>
+<p>3. Look for the boring problems. Duplicates, missing values, impossible dates, the same city spelled three ways. Why: a model won&#x27;t warn you about any of these. It just learns from them.</p>
+<p>4. Split the data before you explore deeply. Use a time-based split if the data has time in it. If the same person appears many times, keep all their rows on one side. Why: a careless random split can make a useless model look great.</p>
+<p>5. Build the dumbest baseline. Predict the average, the most common class, or last week&#x27;s value. Why: without it, you can&#x27;t tell if your model&#x27;s score is good.</p>
+<p>6. Fit one simple model. Linear or logistic regression, then gradient boosting. Why: if boosting barely beats the simple one, better features will probably help you more than a bigger model.</p>
+<p>7. Read the worst mistakes by hand. Sort by error and look at the top 20 rows. Why: you&#x27;ll often find a data bug or a missing feature here, faster than by tuning.</p>
+<p>3 things I wish someone had told me:</p>
+<p>If the score looks too good, look for leakage before you celebrate.</p>
+<p>If the score looks too good, look for leakage before you celebrate.</p>
+<p>Pick the metric before you see results, or you&#x27;ll pick the one that flatters you.</p>
+<p>Pick the metric before you see results, or you&#x27;ll pick the one that flatters you.</p>
+<p>Tuning comes last. It&#x27;s the most fun and usually the smallest gain.</p>
+<p>Tuning comes last. It&#x27;s the most fun and usually the smallest gain.</p>
+<p>Which step do you usually skip?</p>
+<p>(Disclosure: I also built Stepwise ML, 126 free interactive lessons where each ML concept is a diagram you can play with: https://stepwiseml.com/?utm_source=reddit&amp;utm_medium=social&amp;utm_campaign=261226-rlml-new-dataset)</p>
+<p><a href="https://www.reddit.com/r/learnmachinelearning/comments/1yvgwja/8_years_in_data_science_the_order_id_work_through/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How an AI agent works under the hood</title>
+      <link>https://www.reddit.com/r/learnmachinelearning/comments/1yxt5jg/how_an_ai_agent_works_under_the_hood/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnmachinelearning/comments/1yxt5jg/how_an_ai_agent_works_under_the_hood/</guid>
+      <comments>https://www.reddit.com/r/learnmachinelearning/comments/1yxt5jg/how_an_ai_agent_works_under_the_hood/</comments>
+      <pubDate>Thu, 31 Dec 2026 02:58:36 +0000</pubDate>
+      <dc:creator>u/Opening-Round5528</dc:creator>
+      <category>Tutorial</category>
+      <description>How an AI agent works under the hood</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/how-an-ai-agent-works-under-the-hood-v0-rs9sor1h8tai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=34e53e80906a5d335525e14cd31b3c86f2d14e77" alt="How an AI agent works under the hood"></p>
+<p><a href="https://www.reddit.com/r/learnmachinelearning/comments/1yxt5jg/how_an_ai_agent_works_under_the_hood/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/how-an-ai-agent-works-under-the-hood-v0-rs9sor1h8tai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=34e53e80906a5d335525e14cd31b3c86f2d14e77" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/how-an-ai-agent-works-under-the-hood-v0-rs9sor1h8tai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=34e53e80906a5d335525e14cd31b3c86f2d14e77" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/how-an-ai-agent-works-under-the-hood-v0-rs9sor1h8tai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=34e53e80906a5d335525e14cd31b3c86f2d14e77"/>
+    </item>
+    <item>
+      <title>Looking for AI/ML Internships but Barely Finding Openings – How Do I Land One?</title>
+      <link>https://www.reddit.com/r/learnmachinelearning/comments/1yvmxsi/looking_for_aiml_internships_but_barely_finding/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnmachinelearning/comments/1yvmxsi/looking_for_aiml_internships_but_barely_finding/</guid>
+      <comments>https://www.reddit.com/r/learnmachinelearning/comments/1yvmxsi/looking_for_aiml_internships_but_barely_finding/</comments>
+      <pubDate>Mon, 28 Dec 2026 14:26:33 +0000</pubDate>
+      <dc:creator>u/rugveed</dc:creator>
+      <description>Looking for AI/ML Internships but Barely Finding Openings – How Do I Land One?</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/iqlqnu7p8bai1.jpeg" alt="Looking for AI/ML Internships but Barely Finding Openings – How Do I Land One?"></p>
+<p><a href="https://www.reddit.com/r/learnmachinelearning/comments/1yvmxsi/looking_for_aiml_internships_but_barely_finding/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/iqlqnu7p8bai1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/iqlqnu7p8bai1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/iqlqnu7p8bai1.jpeg"/>
+    </item>
+    <item>
+      <title>Open-source (MIT) first-principles Math &amp; Systems curriculum for ML, 2D/3D Vision &amp; Robotics — handwritten proofs, SVD/Cholesky/PCA, plots &amp; Python tests (730+ stars)</title>
+      <link>https://www.reddit.com/r/learnmachinelearning/comments/1yy0z21/opensource_mit_firstprinciples_math_systems/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnmachinelearning/comments/1yy0z21/opensource_mit_firstprinciples_math_systems/</guid>
+      <comments>https://www.reddit.com/r/learnmachinelearning/comments/1yy0z21/opensource_mit_firstprinciples_math_systems/</comments>
+      <pubDate>Thu, 31 Dec 2026 10:29:28 +0000</pubDate>
+      <dc:creator>u/FutureAsk5173</dc:creator>
+      <category>Career</category>
+      <description>Open-source (MIT) first-principles Math &amp; Systems curriculum for ML, 2D/3D Vision &amp; Robotics — handwritten proofs, SVD/Cholesky/PCA, plots &amp; Python tests (730+ stars)</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/open-source-mit-first-principles-math-systems-curriculum-v0-zk50m234hvai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=166aa83d7cabd8710cea40c630fba84a59953fc6" alt="Open-source (MIT) first-principles Math &amp; Systems curriculum for ML, 2D/3D Vision &amp; Robotics — handwritten proofs, SVD/Cholesky/PCA, plots &amp; Python tests (730+ stars)"></p>
+<p><a href="https://www.reddit.com/r/learnmachinelearning/comments/1yy0z21/opensource_mit_firstprinciples_math_systems/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/open-source-mit-first-principles-math-systems-curriculum-v0-zk50m234hvai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=166aa83d7cabd8710cea40c630fba84a59953fc6" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/open-source-mit-first-principles-math-systems-curriculum-v0-zk50m234hvai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=166aa83d7cabd8710cea40c630fba84a59953fc6" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/open-source-mit-first-principles-math-systems-curriculum-v0-zk50m234hvai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=166aa83d7cabd8710cea40c630fba84a59953fc6"/>
+    </item>
+    <item>
+      <title>I think this ml job market is cooked, especially in the US</title>
+      <link>https://www.reddit.com/r/learnmachinelearning/comments/1yxalfi/i_think_this_ml_job_market_is_cooked_especially/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnmachinelearning/comments/1yxalfi/i_think_this_ml_job_market_is_cooked_especially/</guid>
+      <comments>https://www.reddit.com/r/learnmachinelearning/comments/1yxalfi/i_think_this_ml_job_market_is_cooked_especially/</comments>
+      <pubDate>Wed, 30 Dec 2026 13:46:25 +0000</pubDate>
+      <dc:creator>u/UnderstandingOwn2913</dc:creator>
+      <description>or, it is gonna get worse and worse to be honest</description>
+      <content:encoded><![CDATA[<p>or, it is gonna get worse and worse to be honest</p>
+<p><a href="https://www.reddit.com/r/learnmachinelearning/comments/1yxalfi/i_think_this_ml_job_market_is_cooked_especially/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I wanted to understand Deep Learning visually, so I made something for learners like me</title>
+      <link>https://www.reddit.com/r/learnmachinelearning/comments/1ywd1il/i_wanted_to_understand_deep_learning_visually_so/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnmachinelearning/comments/1ywd1il/i_wanted_to_understand_deep_learning_visually_so/</guid>
+      <comments>https://www.reddit.com/r/learnmachinelearning/comments/1ywd1il/i_wanted_to_understand_deep_learning_visually_so/</comments>
+      <pubDate>Tue, 29 Dec 2026 10:44:35 +0000</pubDate>
+      <dc:creator>u/charan-009</dc:creator>
+      <description>I've been learning Deep Learning through YouTube tutorials, and honestly, some concepts were difficult for me to visualize initially.
+
+I could follow the explanations, understand the mathematics, and write down the notes. But I still had questions like:
+
+What is actually happening inside a neural network?
+
+How does a CNN detect features step by step?
+
+How does information flow through an RNN?
+
+What exactly happens inside attention and transformers?
+
+I eventually realized that understanding the theory and actually visualizing how things work are two different experiences.
+
+I felt that interactive visual explanations could make learning easier, especially for beginners.
+
+That's what motivated me to build neuroMotion. It's my attempt to explain Deep Learning concepts using animations, camera movements, interactive diagrams, and step-by-step visualizations.
+
+I'm sharing it here because I thought others learning Deep Learning might find it useful too.
+
+Website: https://neuromotion.pages.dev/
+
+I'd genuinely appreciate feedback from other learners.
+
+Does visualizing the internal workings of these models help you understand them better? What would you improve or add?</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve been learning Deep Learning through YouTube tutorials, and honestly, some concepts were difficult for me to visualize initially.</p>
+<p>I could follow the explanations, understand the mathematics, and write down the notes. But I still had questions like:</p>
+<p>What is actually happening inside a neural network?</p>
+<p>How does a CNN detect features step by step?</p>
+<p>How does information flow through an RNN?</p>
+<p>What exactly happens inside attention and transformers?</p>
+<p>I eventually realized that understanding the theory and actually visualizing how things work are two different experiences.</p>
+<p>I felt that interactive visual explanations could make learning easier, especially for beginners.</p>
+<p>That&#x27;s what motivated me to build neuroMotion. It&#x27;s my attempt to explain Deep Learning concepts using animations, camera movements, interactive diagrams, and step-by-step visualizations.</p>
+<p>I&#x27;m sharing it here because I thought others learning Deep Learning might find it useful too.</p>
+<p>Website: https://neuromotion.pages.dev/</p>
+<p>I&#x27;d genuinely appreciate feedback from other learners.</p>
+<p>Does visualizing the internal workings of these models help you understand them better? What would you improve or add?</p>
+<p><a href="https://www.reddit.com/r/learnmachinelearning/comments/1ywd1il/i_wanted_to_understand_deep_learning_visually_so/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>2027 resolution as MLE - what should we master in 2027?</title>
+      <link>https://www.reddit.com/r/learnmachinelearning/comments/1ywg2d5/2027_resolution_as_mle_what_should_we_master_in/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnmachinelearning/comments/1ywg2d5/2027_resolution_as_mle_what_should_we_master_in/</guid>
+      <comments>https://www.reddit.com/r/learnmachinelearning/comments/1ywg2d5/2027_resolution_as_mle_what_should_we_master_in/</comments>
+      <pubDate>Tue, 29 Dec 2026 13:30:04 +0000</pubDate>
+      <dc:creator>u/Specialist-7770</dc:creator>
+      <category>Request</category>
+      <description>I am an ML engineer - this year, I just realize that coding agents take over my job esp DS part.
+
+What do you think we should master in 2027 (as MLE)?
+
+I'm thinking -
+
+Agent-driven building - incorporate coding agents to MLOps etc.
+
+Agent-driven building - incorporate coding agents to MLOps etc.
+
+AI systems engineering – deploy advanced AI system (RAG, model tuning, multi-agent etc) in production.
+
+AI systems engineering – deploy advanced AI system (RAG, model tuning, multi-agent etc) in production.
+
+AI workflows &amp; automation – wire AI agent tools to kill repetitive works.
+
+AI workflows &amp; automation – wire AI agent tools to kill repetitive works.
+
+... but did I miss something?</description>
+      <content:encoded><![CDATA[<p>I am an ML engineer - this year, I just realize that coding agents take over my job esp DS part.</p>
+<p>What do you think we should master in 2027 (as MLE)?</p>
+<p>I&#x27;m thinking -</p>
+<p>Agent-driven building - incorporate coding agents to MLOps etc.</p>
+<p>Agent-driven building - incorporate coding agents to MLOps etc.</p>
+<p>AI systems engineering – deploy advanced AI system (RAG, model tuning, multi-agent etc) in production.</p>
+<p>AI systems engineering – deploy advanced AI system (RAG, model tuning, multi-agent etc) in production.</p>
+<p>AI workflows &amp; automation – wire AI agent tools to kill repetitive works.</p>
+<p>AI workflows &amp; automation – wire AI agent tools to kill repetitive works.</p>
+<p>... but did I miss something?</p>
+<p><a href="https://www.reddit.com/r/learnmachinelearning/comments/1ywg2d5/2027_resolution_as_mle_what_should_we_master_in/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I trained an RL agent for Clash of Clans. It solved an Esports Mode Town Hall 19 base in 25k simulations!</title>
+      <link>https://www.reddit.com/r/learnmachinelearning/comments/1yus1j1/i_trained_an_rl_agent_for_clash_of_clans_it/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnmachinelearning/comments/1yus1j1/i_trained_an_rl_agent_for_clash_of_clans_it/</guid>
+      <comments>https://www.reddit.com/r/learnmachinelearning/comments/1yus1j1/i_trained_an_rl_agent_for_clash_of_clans_it/</comments>
+      <pubDate>Sun, 27 Dec 2026 13:07:39 +0000</pubDate>
+      <dc:creator>u/Zeqtx</dc:creator>
+      <category>Project</category>
+      <description>I trained an RL agent for Clash of Clans. It solved an Esports Mode Town Hall 19 base in 25k simulations!</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/i-trained-an-rl-agent-for-clash-of-clans-it-solved-an-v0-a3NkaGxzZzdwM2FpMVcSq03dKKqh9OjsB3eS6z7_xz5G3610VSVXzskE7Nuf.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=17ef29bf23ad1ef57a55bd41549b928dbf04fa74" alt="I trained an RL agent for Clash of Clans. It solved an Esports Mode Town Hall 19 base in 25k simulations!"></p>
+<p><a href="https://www.reddit.com/r/learnmachinelearning/comments/1yus1j1/i_trained_an_rl_agent_for_clash_of_clans_it/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/i-trained-an-rl-agent-for-clash-of-clans-it-solved-an-v0-a3NkaGxzZzdwM2FpMVcSq03dKKqh9OjsB3eS6z7_xz5G3610VSVXzskE7Nuf.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=17ef29bf23ad1ef57a55bd41549b928dbf04fa74" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/i-trained-an-rl-agent-for-clash-of-clans-it-solved-an-v0-a3NkaGxzZzdwM2FpMVcSq03dKKqh9OjsB3eS6z7_xz5G3610VSVXzskE7Nuf.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=17ef29bf23ad1ef57a55bd41549b928dbf04fa74" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/i-trained-an-rl-agent-for-clash-of-clans-it-solved-an-v0-a3NkaGxzZzdwM2FpMVcSq03dKKqh9OjsB3eS6z7_xz5G3610VSVXzskE7Nuf.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=17ef29bf23ad1ef57a55bd41549b928dbf04fa74"/>
+    </item>
+  </channel>
+</rss>

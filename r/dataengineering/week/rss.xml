@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/dataengineering: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/dataengineering/top/?t=week</link>
+    <description>The highest-scoring posts on r/dataengineering over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/dataengineering</category>
+    <lastBuildDate>Fri, 01 Jan 2027 22:52:01 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/dataengineering/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Learning how to be a better data engineer in this AI world</title>
+      <link>https://www.reddit.com/r/dataengineering/comments/1ywnnbb/learning_how_to_be_a_better_data_engineer_in_this/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/dataengineering/comments/1ywnnbb/learning_how_to_be_a_better_data_engineer_in_this/</guid>
+      <comments>https://www.reddit.com/r/dataengineering/comments/1ywnnbb/learning_how_to_be_a_better_data_engineer_in_this/</comments>
+      <pubDate>Tue, 29 Dec 2026 18:41:08 +0000</pubDate>
+      <dc:creator>u/FuzzyCraft68</dc:creator>
+      <category>Career</category>
+      <description>I have been questioning my career choices for months now. My team lead wants to do everything agentically because he couldn't decide on a strategy for nine months. He's a kiss-ass, and somehow, it works out for him.
+
+This applies to everything, from prompting agents to build things through multiple layers to reviewing the code they produce.
+
+I've always pushed my team to maintain good structure when raising PRs and reviewing code. But if agents are producing 3,000 lines of code, forget about reviewing it properly. I simply wouldn't have enough time to do my own work.
+
+How am I supposed to learn engineering concepts such as building data models and data warehouses, understanding warehouse complexity and scalability, or figuring out the best way to build a pipeline?
+
+These are just some of the many questions that keep coming back to me.
+
+If we're going all-in on agentic coding, I might as well give up on becoming a better engineer.
+
+As someone relatively new to the field who genuinely wants to understand and learn these engineering concepts, it feels like we're being pushed towards a way of working that discourages us from using our own brains.
+
+Edit: I realised that the enemies are closer than I thought</description>
+      <content:encoded><![CDATA[<p>I have been questioning my career choices for months now. My team lead wants to do everything agentically because he couldn&#x27;t decide on a strategy for nine months. He&#x27;s a kiss-ass, and somehow, it works out for him.</p>
+<p>This applies to everything, from prompting agents to build things through multiple layers to reviewing the code they produce.</p>
+<p>I&#x27;ve always pushed my team to maintain good structure when raising PRs and reviewing code. But if agents are producing 3,000 lines of code, forget about reviewing it properly. I simply wouldn&#x27;t have enough time to do my own work.</p>
+<p>How am I supposed to learn engineering concepts such as building data models and data warehouses, understanding warehouse complexity and scalability, or figuring out the best way to build a pipeline?</p>
+<p>These are just some of the many questions that keep coming back to me.</p>
+<p>If we&#x27;re going all-in on agentic coding, I might as well give up on becoming a better engineer.</p>
+<p>As someone relatively new to the field who genuinely wants to understand and learn these engineering concepts, it feels like we&#x27;re being pushed towards a way of working that discourages us from using our own brains.</p>
+<p>Edit: I realised that the enemies are closer than I thought</p>
+<p><a href="https://www.reddit.com/r/dataengineering/comments/1ywnnbb/learning_how_to_be_a_better_data_engineer_in_this/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Is it a good idea to double down on Snowflake+dbt?</title>
+      <link>https://www.reddit.com/r/dataengineering/comments/1yvr7tr/is_it_a_good_idea_to_double_down_on_snowflakedbt/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/dataengineering/comments/1yvr7tr/is_it_a_good_idea_to_double_down_on_snowflakedbt/</guid>
+      <comments>https://www.reddit.com/r/dataengineering/comments/1yvr7tr/is_it_a_good_idea_to_double_down_on_snowflakedbt/</comments>
+      <pubDate>Mon, 28 Dec 2026 17:19:11 +0000</pubDate>
+      <dc:creator>u/vatsan_106</dc:creator>
+      <category>Career</category>
+      <description>I have been working as an Analytics Engineer for 1.10 years mainly with sf and dbt, but I can see the market prefers spark, databricks, ADF, etc more.
+
+But learning those would mean starting from scratch for me, so I'm thinking doubling down on what I know is the best way forward.
+
+Is Snowflake becoming obsolete? Or is it still relevant?</description>
+      <content:encoded><![CDATA[<p>I have been working as an Analytics Engineer for 1.10 years mainly with sf and dbt, but I can see the market prefers spark, databricks, ADF, etc more.</p>
+<p>But learning those would mean starting from scratch for me, so I&#x27;m thinking doubling down on what I know is the best way forward.</p>
+<p>Is Snowflake becoming obsolete? Or is it still relevant?</p>
+<p><a href="https://www.reddit.com/r/dataengineering/comments/1yvr7tr/is_it_a_good_idea_to_double_down_on_snowflakedbt/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Databricks hands on learning by Thomas Hass</title>
+      <link>https://www.reddit.com/r/dataengineering/comments/1ywyzii/databricks_hands_on_learning_by_thomas_hass/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/dataengineering/comments/1ywyzii/databricks_hands_on_learning_by_thomas_hass/</guid>
+      <comments>https://www.reddit.com/r/dataengineering/comments/1ywyzii/databricks_hands_on_learning_by_thomas_hass/</comments>
+      <pubDate>Wed, 30 Dec 2026 02:52:24 +0000</pubDate>
+      <dc:creator>u/jappy2002</dc:creator>
+      <category>Open Source</category>
+      <description>I don’t know if this is helpful to all or not but I found well explained concepts and hands-on for databricks on YouTube by Thomas Hass. Just sharing along.https://youtube.com/@datamyselfai?si=tY9H2e7EczE-gHyK</description>
+      <content:encoded><![CDATA[<p>I don’t know if this is helpful to all or not but I found well explained concepts and hands-on for databricks on YouTube by Thomas Hass. Just sharing along.https://youtube.com/@datamyselfai?si=tY9H2e7EczE-gHyK</p>
+<p><a href="https://www.reddit.com/r/dataengineering/comments/1ywyzii/databricks_hands_on_learning_by_thomas_hass/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>dbt with transactions on DBMS engines</title>
+      <link>https://www.reddit.com/r/dataengineering/comments/1yubwbl/dbt_with_transactions_on_dbms_engines/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/dataengineering/comments/1yubwbl/dbt_with_transactions_on_dbms_engines/</guid>
+      <comments>https://www.reddit.com/r/dataengineering/comments/1yubwbl/dbt_with_transactions_on_dbms_engines/</comments>
+      <pubDate>Sat, 26 Dec 2026 22:09:48 +0000</pubDate>
+      <dc:creator>u/SmallAd3697</dc:creator>
+      <category>Discussion</category>
+      <description>I'm trying to understand the goals and culture of dbt better.  It may sound reductive, but lets say I have a complex silver layer, and want to publish three simple models to gold in a quick 30 second dbt run.
+
+For some reason this can't be done in a transactional/atomic way by dbt-sqlserver or dbt-databricks. And, based on my googling, it seems very unlikely that it will be possible any time in the next decade.
+
+Why does dbt put something so far out of reach, even though it seems like it would be a minor variation on the same basic theme?  Yes I know that dbt can do DDL too, but that is not its core purpose. Transforming and publishing data is the core purpose, but the tool seems pretty inflexible at it, considering it can't wrap a short dbt-run with an atomic transaction (OLTP on Sql, or MST on databricks).  I appreciate this tool but it often seems like a very rigid tool that won't let anyone color outside the lines.  And in this instance it won't let me use a slightly different shade of paint, even when I'm staying inside the lines.</description>
+      <content:encoded><![CDATA[<p>I&#x27;m trying to understand the goals and culture of dbt better.  It may sound reductive, but lets say I have a complex silver layer, and want to publish three simple models to gold in a quick 30 second dbt run.</p>
+<p>For some reason this can&#x27;t be done in a transactional/atomic way by dbt-sqlserver or dbt-databricks. And, based on my googling, it seems very unlikely that it will be possible any time in the next decade.</p>
+<p>Why does dbt put something so far out of reach, even though it seems like it would be a minor variation on the same basic theme?  Yes I know that dbt can do DDL too, but that is not its core purpose. Transforming and publishing data is the core purpose, but the tool seems pretty inflexible at it, considering it can&#x27;t wrap a short dbt-run with an atomic transaction (OLTP on Sql, or MST on databricks).  I appreciate this tool but it often seems like a very rigid tool that won&#x27;t let anyone color outside the lines.  And in this instance it won&#x27;t let me use a slightly different shade of paint, even when I&#x27;m staying inside the lines.</p>
+<p><a href="https://www.reddit.com/r/dataengineering/comments/1yubwbl/dbt_with_transactions_on_dbms_engines/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Detailed benchmarks + dataset for choosing what EC2 instance type you should use for DuckDB</title>
+      <link>https://www.reddit.com/r/dataengineering/comments/1ywirop/detailed_benchmarks_dataset_for_choosing_what_ec2/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/dataengineering/comments/1ywirop/detailed_benchmarks_dataset_for_choosing_what_ec2/</guid>
+      <comments>https://www.reddit.com/r/dataengineering/comments/1ywirop/detailed_benchmarks_dataset_for_choosing_what_ec2/</comments>
+      <pubDate>Tue, 29 Dec 2026 15:27:20 +0000</pubDate>
+      <dc:creator>u/RobinL</dc:creator>
+      <category>Blog</category>
+      <description>Hi all.  I'm a big DuckDB fan, but have struggled to find detailed/precise advice on choosing the best EC2 instance for different workloads.  Over the holiday I've burned over $500 in AWS credit on EC2 benchmarking DuckDB against a variety of huge instance types.  I've written the results up in a blog post, and published a full dataset of results (CC by 4.0 licence):
+
+https://www.robinlinacre.com/duckdb_2_ec2_scaling/
+
+https://github.com/RobinL/duckdb-ec2-scaling-benchmarks
+
+There's more detail in the blog, but headline findings are:
+
+- A good default choice for large workloads is m9gd.16xlarge (Graviton5 with 64 physical cores, 256 GiB of RAM and 3.8 TB of local NVMe SSD storage)
+
+- DuckDB can suffer from 'over parallelisation' - don't assume that bigger machines with more cores will necessarily be much faster.  Sometimes it can even be slower to use more threads.
+
+- Windows is slower than Linux
+
+- Intel is much more expensive than AMD or Graviton
+
+- Avoiding spill to disk is critical, and if you are getting spill to disk, ensure you're using an SSD or at least you've set EBS throughput to much higher than the default
+
+Hope you find this useful!</description>
+      <content:encoded><![CDATA[<p>Hi all.  I&#x27;m a big DuckDB fan, but have struggled to find detailed/precise advice on choosing the best EC2 instance for different workloads.  Over the holiday I&#x27;ve burned over $500 in AWS credit on EC2 benchmarking DuckDB against a variety of huge instance types.  I&#x27;ve written the results up in a blog post, and published a full dataset of results (CC by 4.0 licence):</p>
+<p>https://www.robinlinacre.com/duckdb_2_ec2_scaling/</p>
+<p>https://github.com/RobinL/duckdb-ec2-scaling-benchmarks</p>
+<p>There&#x27;s more detail in the blog, but headline findings are:</p>
+<p>- A good default choice for large workloads is m9gd.16xlarge (Graviton5 with 64 physical cores, 256 GiB of RAM and 3.8 TB of local NVMe SSD storage)</p>
+<p>- DuckDB can suffer from &#x27;over parallelisation&#x27; - don&#x27;t assume that bigger machines with more cores will necessarily be much faster.  Sometimes it can even be slower to use more threads.</p>
+<p>- Windows is slower than Linux</p>
+<p>- Intel is much more expensive than AMD or Graviton</p>
+<p>- Avoiding spill to disk is critical, and if you are getting spill to disk, ensure you&#x27;re using an SSD or at least you&#x27;ve set EBS throughput to much higher than the default</p>
+<p>Hope you find this useful!</p>
+<p><a href="https://www.reddit.com/r/dataengineering/comments/1ywirop/detailed_benchmarks_dataset_for_choosing_what_ec2/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How can we prevent security issues in the AI era?</title>
+      <link>https://www.reddit.com/r/dataengineering/comments/1yvb0yo/how_can_we_prevent_security_issues_in_the_ai_era/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/dataengineering/comments/1yvb0yo/how_can_we_prevent_security_issues_in_the_ai_era/</guid>
+      <comments>https://www.reddit.com/r/dataengineering/comments/1yvb0yo/how_can_we_prevent_security_issues_in_the_ai_era/</comments>
+      <pubDate>Mon, 28 Dec 2026 03:23:55 +0000</pubDate>
+      <dc:creator>u/No-Acanthisitta9390</dc:creator>
+      <category>Discussion</category>
+      <description>Since October this year, hacker attacks have been very frequent. We offten receive news all the time that customers are being attacked.
+
+Some commonly used methods at present are disabling the ak/sk role swap IAM role; Take the network offline from the public network. But it is very likely that a certain employee of the company’s laptop. This in turn leads to being scanned frantically. Does anyone have any other cases or solutions?
+
+Although a recent major sleep theory has attracted a lot of attention, in fact I haven’t enjoyed quiet sleep for more than a month recently</description>
+      <content:encoded><![CDATA[<p>Since October this year, hacker attacks have been very frequent. We offten receive news all the time that customers are being attacked.</p>
+<p>Some commonly used methods at present are disabling the ak/sk role swap IAM role; Take the network offline from the public network. But it is very likely that a certain employee of the company’s laptop. This in turn leads to being scanned frantically. Does anyone have any other cases or solutions?</p>
+<p>Although a recent major sleep theory has attracted a lot of attention, in fact I haven’t enjoyed quiet sleep for more than a month recently</p>
+<p><a href="https://www.reddit.com/r/dataengineering/comments/1yvb0yo/how_can_we_prevent_security_issues_in_the_ai_era/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Data Quality - Quarantine vs. Whole-Batch Hold</title>
+      <link>https://www.reddit.com/r/dataengineering/comments/1ywce2z/data_quality_quarantine_vs_wholebatch_hold/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/dataengineering/comments/1ywce2z/data_quality_quarantine_vs_wholebatch_hold/</guid>
+      <comments>https://www.reddit.com/r/dataengineering/comments/1ywce2z/data_quality_quarantine_vs_wholebatch_hold/</comments>
+      <pubDate>Tue, 29 Dec 2026 10:05:03 +0000</pubDate>
+      <dc:creator>u/MysteriousIncome6174</dc:creator>
+      <category>Discussion</category>
+      <description>I am a data engineer with 5.6 years of experience and started learning AI. I am a beginner designing one small SAP-to-databricks data quality decision project. I have one doubt regarding this :
+
+If there are missing customer id's for 1% of rows . How to decide between quarantining just those 1% rows vs. holding the whole data.
+
+We can also do partial splitting but as this is sales data, there will be issues on total sales while showcasing in the dashboard. So how to decide between holding whole data  or quarantining just those missing customer id records</description>
+      <content:encoded><![CDATA[<p>I am a data engineer with 5.6 years of experience and started learning AI. I am a beginner designing one small SAP-to-databricks data quality decision project. I have one doubt regarding this :</p>
+<p>If there are missing customer id&#x27;s for 1% of rows . How to decide between quarantining just those 1% rows vs. holding the whole data.</p>
+<p>We can also do partial splitting but as this is sales data, there will be issues on total sales while showcasing in the dashboard. So how to decide between holding whole data  or quarantining just those missing customer id records</p>
+<p><a href="https://www.reddit.com/r/dataengineering/comments/1ywce2z/data_quality_quarantine_vs_wholebatch_hold/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Anyone miss Luigi? I built Gooigi to run Luigi-style pipelines on Temporal!</title>
+      <link>https://www.reddit.com/r/dataengineering/comments/1yw52ow/anyone_miss_luigi_i_built_gooigi_to_run/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/dataengineering/comments/1yw52ow/anyone_miss_luigi_i_built_gooigi_to_run/</guid>
+      <comments>https://www.reddit.com/r/dataengineering/comments/1yw52ow/anyone_miss_luigi_i_built_gooigi_to_run/</comments>
+      <pubDate>Tue, 29 Dec 2026 03:13:21 +0000</pubDate>
+      <dc:creator>u/andrewdanks</dc:creator>
+      <category>Personal Project Showcase</category>
+      <description>Not sure if anyone else still has a soft spot for Luigi, but after dealing with it at an unfortunately large, convoluted scale, I ended up building something I really wish I'd had a year ago: Gooigi.
+
+The idea is to keep Luigi's simple intuitive model, modernize the API (dataclasses, asyncio,target versioning, built-in backfills/schedules), and swap out the centralized scheduler for Temporal underneath.  (In theory most DE frameworks could work here)
+
+Also, if you're already on Luigi, you can keep most of your pipeline code and move onto a much more scalable foundation.
+
+I feel like the current state of data orchestration frameworks is a bit messy, and I suspect there's still a place for a simple intuitive engine with a good philosophy that scales.
+
+I do also think Luigi had a better philosophy than some newer frameworks today where a task's completion is coupled with the existence of data.
+
+As for why I built it on Temporal / Durable Execution: I don't think there's much value in writing yet another distributed scheduler and worker fleet from scratch, and not to reinvent the wheel. DE is a solid primitive to build off of you get retries, heartbeats, crash recovery, and persistent run history out of the box, which makes extending the framework a lot easier.
+
+There's still plenty of room for improvement. If there's real interest, I'm happy to maintain it or partner with anyone who wants to improve it. If not, hopefully it's at least an educational example of layering a data orchestrator on top of Temporal!</description>
+      <content:encoded><![CDATA[<p>Not sure if anyone else still has a soft spot for Luigi, but after dealing with it at an unfortunately large, convoluted scale, I ended up building something I really wish I&#x27;d had a year ago: Gooigi.</p>
+<p>The idea is to keep Luigi&#x27;s simple intuitive model, modernize the API (dataclasses, asyncio,target versioning, built-in backfills/schedules), and swap out the centralized scheduler for Temporal underneath.  (In theory most DE frameworks could work here)</p>
+<p>Also, if you&#x27;re already on Luigi, you can keep most of your pipeline code and move onto a much more scalable foundation.</p>
+<p>I feel like the current state of data orchestration frameworks is a bit messy, and I suspect there&#x27;s still a place for a simple intuitive engine with a good philosophy that scales.</p>
+<p>I do also think Luigi had a better philosophy than some newer frameworks today where a task&#x27;s completion is coupled with the existence of data.</p>
+<p>As for why I built it on Temporal / Durable Execution: I don&#x27;t think there&#x27;s much value in writing yet another distributed scheduler and worker fleet from scratch, and not to reinvent the wheel. DE is a solid primitive to build off of you get retries, heartbeats, crash recovery, and persistent run history out of the box, which makes extending the framework a lot easier.</p>
+<p>There&#x27;s still plenty of room for improvement. If there&#x27;s real interest, I&#x27;m happy to maintain it or partner with anyone who wants to improve it. If not, hopefully it&#x27;s at least an educational example of layering a data orchestrator on top of Temporal!</p>
+<p><a href="https://www.reddit.com/r/dataengineering/comments/1yw52ow/anyone_miss_luigi_i_built_gooigi_to_run/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>unitycatalog-rs:  an independent Rust reimplementation of Unity Catalog OSS that you can pip install</title>
+      <link>https://www.reddit.com/r/dataengineering/comments/1yywg37/unitycatalogrs_an_independent_rust/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/dataengineering/comments/1yywg37/unitycatalogrs_an_independent_rust/</guid>
+      <comments>https://www.reddit.com/r/dataengineering/comments/1yywg37/unitycatalogrs_an_independent_rust/</comments>
+      <pubDate>Fri, 01 Jan 2027 15:09:30 +0000</pubDate>
+      <dc:creator>u/elgreco_14</dc:creator>
+      <category>Open Source</category>
+      <description>unitycatalog-rs:  an independent Rust reimplementation of Unity Catalog OSS that you can pip install</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/rsl0oqsuz3bi1.gif" alt="unitycatalog-rs:  an independent Rust reimplementation of Unity Catalog OSS that you can pip install"></p>
+<p><a href="https://www.reddit.com/r/dataengineering/comments/1yywg37/unitycatalogrs_an_independent_rust/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/rsl0oqsuz3bi1.gif" length="0" type="image/gif"/>
+      <media:content url="https://i.redd.it/rsl0oqsuz3bi1.gif" medium="image" type="image/gif"/>
+      <media:thumbnail url="https://i.redd.it/rsl0oqsuz3bi1.gif"/>
+    </item>
+    <item>
+      <title>How are you running bulk LLM extraction in production?</title>
+      <link>https://www.reddit.com/r/dataengineering/comments/1yyboj0/how_are_you_running_bulk_llm_extraction_in/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/dataengineering/comments/1yyboj0/how_are_you_running_bulk_llm_extraction_in/</guid>
+      <comments>https://www.reddit.com/r/dataengineering/comments/1yyboj0/how_are_you_running_bulk_llm_extraction_in/</comments>
+      <pubDate>Thu, 31 Dec 2026 19:10:31 +0000</pubDate>
+      <dc:creator>u/Imaginary-Issue-718</dc:creator>
+      <category>Discussion</category>
+      <description>What stack is your data / infra team running for bulk LLM extraction/classification pipelines over unstructured data?
+
+I often see:- Warehouse-native AI SQL- Custom Python + Airflow jobs hitting batch provider APIs- Self-hosted batch inference
+
+For anyone running bulk LLM pipelines in production:
+
+What have you learned?
+
+What have you learned?
+
+What's been the most painful in practice?- dual billing (warehouse native)- garbage outputs- stateful conditionals to prevent wasted tokens- iteration / high signal feature discovery- evals
+
+What's been the most painful in practice?- dual billing (warehouse native)- garbage outputs- stateful conditionals to prevent wasted tokens- iteration / high signal feature discovery- evals
+
+Any managed tools worth using?
+
+Any managed tools worth using?</description>
+      <content:encoded><![CDATA[<p>What stack is your data / infra team running for bulk LLM extraction/classification pipelines over unstructured data?</p>
+<p>I often see:- Warehouse-native AI SQL- Custom Python + Airflow jobs hitting batch provider APIs- Self-hosted batch inference</p>
+<p>For anyone running bulk LLM pipelines in production:</p>
+<p>What have you learned?</p>
+<p>What have you learned?</p>
+<p>What&#x27;s been the most painful in practice?- dual billing (warehouse native)- garbage outputs- stateful conditionals to prevent wasted tokens- iteration / high signal feature discovery- evals</p>
+<p>What&#x27;s been the most painful in practice?- dual billing (warehouse native)- garbage outputs- stateful conditionals to prevent wasted tokens- iteration / high signal feature discovery- evals</p>
+<p>Any managed tools worth using?</p>
+<p>Any managed tools worth using?</p>
+<p><a href="https://www.reddit.com/r/dataengineering/comments/1yyboj0/how_are_you_running_bulk_llm_extraction_in/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

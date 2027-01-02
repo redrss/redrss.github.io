@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/gamedesign: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/gamedesign/top/?t=month</link>
+    <description>The highest-scoring posts on r/gamedesign over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/gamedesign</category>
+    <lastBuildDate>Fri, 01 Jan 2027 17:26:44 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/gamedesign/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Design 101: Design Goals</title>
+      <link>https://www.reddit.com/r/gamedesign/comments/1yrevq9/design_101_design_goals/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gamedesign/comments/1yrevq9/design_101_design_goals/</guid>
+      <comments>https://www.reddit.com/r/gamedesign/comments/1yrevq9/design_101_design_goals/</comments>
+      <pubDate>Tue, 22 Dec 2026 23:49:17 +0000</pubDate>
+      <dc:creator>u/Dan_Felder</dc:creator>
+      <category>Article</category>
+      <description>By Dan Felder
+
+Here's a scenario: You’re the lead designer of a turn-based war game. Two of your senior designers, John and Kate, are arguing about the combat mechanics.
+
+John wants to make combat swingy and random - based on dice rolls - so that a weaker unit has a chance of beating much stronger units when they fight.
+
+Kate wants the opposite. She wants combat to be deterministic; so that stronger units will always defeat weaker ones.
+
+John claims that his suggestion will make each combat a lot more exciting, and give players hope for a comeback.
+
+Kate claims that players will find losing stronger units to weaker ones frustrating and that it will suck the skill out of the game.
+
+Who's right?
+
+Without a Design Goal, deciding between John’s and Kate’s suggestions is impossible. It’s like trying to decide whether water is better than wine. Are we trying to impress a date? Are we trying to move to a healthier diet? Are we trying to pick beverages for an elegant party? Are we filling a sports bottle with a refreshing drink? What’s our goal?
+
+The fact is that all mechanics are correct for SOME game. All mechanics create different experiences for the players. What matters is which support your design goal.
+
+Game design is a bit like chemistry. You figure out what reaction you want to create in the players, then pick mechanics that work to create that reaction. And yes, if you pick the wrong ones the result will probably blow up in your face.
+
+To figure out whether John or Kate is right, let’s apply a hypothetical design goal. For this game, your design goal is, “Create a fast-paced, casual war game that makes players feel like gung-ho, brawling berserkers”.
+
+Clearly John’s mechanic supports this design goal. Making combat swingy and semi-unpredictable creates excitement, tension, and thrilling comebacks against all odds. Chaotic, brawling vikings feel appropriate to chaotic mechanics. RNG also gives casual players permission to stop thinking ahead and just "see what happens."
+
+Katie's mechanic would be great for some game, but not THIS game.
+
+My advice:
+
+Write out your design goal as early as possible, and as specifically as possible, for everything you’re working on. Spend a full day clarifying your design goal if you have to, and get everyone’s buy-in. It’s well worth it in how much time you’ll save later in arguments. Write it on a note card and tape it to your monitor.
+
+Write out your design goal as early as possible, and as specifically as possible, for everything you’re working on. Spend a full day clarifying your design goal if you have to, and get everyone’s buy-in. It’s well worth it in how much time you’ll save later in arguments. Write it on a note card and tape it to your monitor.
+
+Good Goals are written in ways that help you make decisions. Many studios reach some vague aspirational statement like, "Genre-defining, visceral combat that seamlessly melds retro gameplay with modern sensibilities." That's near-useless in telling me what kind of enemies or weapons to design. Something like, "You are the DOOM Marine, hell's worst nightmare, beating back the relentless assault of unimaginable evil." is so much better (it's the goal that the team behind the 2016 doom reboot used).
+
+Good Goals are written in ways that help you make decisions. Many studios reach some vague aspirational statement like, "Genre-defining, visceral combat that seamlessly melds retro gameplay with modern sensibilities." That's near-useless in telling me what kind of enemies or weapons to design. Something like, "You are the DOOM Marine, hell's worst nightmare, beating back the relentless assault of unimaginable evil." is so much better (it's the goal that the team behind the 2016 doom reboot used).
+
+Tactics aren't Goals. When I worked on legends of runeterra, we had a champion design that struggled because the goal was "Make [specific cool mechanic] work." Goals tell you whether a mechanic or other design choice is working in the first place.
+
+Tactics aren't Goals. When I worked on legends of runeterra, we had a champion design that struggled because the goal was "Make [specific cool mechanic] work." Goals tell you whether a mechanic or other design choice is working in the first place.
+
+Base new projects on a clear Design Thesis. A Design Thesis goes, "By doing X, we'll create the experience Y." X is the tactic, Y is the design goal.
+
+Base new projects on a clear Design Thesis. A Design Thesis goes, "By doing X, we'll create the experience Y." X is the tactic, Y is the design goal.
+
+For example, "Removing cards from your deck in a deckbuilder is very important, but many players feel a little bad about cutiting cards from their deck. It triggers 'loss aversion'. By changing the mechanic to 'promoting' cards, which still gets them out of you deck but also means they're worth bonus victory points at the end of the game, it will feel more satisfying mechanically and thematically."
+
+This is a mechanic I quite like in Tyrants of the Underdark, one of my favorite deckbuilders to bring to a boardgame night. New players tend to get way more excited about Promoting cards out of their deck than Banishing or Scrapping them.</description>
+      <content:encoded><![CDATA[<p>By Dan Felder</p>
+<p>Here&#x27;s a scenario: You’re the lead designer of a turn-based war game. Two of your senior designers, John and Kate, are arguing about the combat mechanics.</p>
+<p>John wants to make combat swingy and random - based on dice rolls - so that a weaker unit has a chance of beating much stronger units when they fight.</p>
+<p>Kate wants the opposite. She wants combat to be deterministic; so that stronger units will always defeat weaker ones.</p>
+<p>John claims that his suggestion will make each combat a lot more exciting, and give players hope for a comeback.</p>
+<p>Kate claims that players will find losing stronger units to weaker ones frustrating and that it will suck the skill out of the game.</p>
+<p>Who&#x27;s right?</p>
+<p>Without a Design Goal, deciding between John’s and Kate’s suggestions is impossible. It’s like trying to decide whether water is better than wine. Are we trying to impress a date? Are we trying to move to a healthier diet? Are we trying to pick beverages for an elegant party? Are we filling a sports bottle with a refreshing drink? What’s our goal?</p>
+<p>The fact is that all mechanics are correct for SOME game. All mechanics create different experiences for the players. What matters is which support your design goal.</p>
+<p>Game design is a bit like chemistry. You figure out what reaction you want to create in the players, then pick mechanics that work to create that reaction. And yes, if you pick the wrong ones the result will probably blow up in your face.</p>
+<p>To figure out whether John or Kate is right, let’s apply a hypothetical design goal. For this game, your design goal is, “Create a fast-paced, casual war game that makes players feel like gung-ho, brawling berserkers”.</p>
+<p>Clearly John’s mechanic supports this design goal. Making combat swingy and semi-unpredictable creates excitement, tension, and thrilling comebacks against all odds. Chaotic, brawling vikings feel appropriate to chaotic mechanics. RNG also gives casual players permission to stop thinking ahead and just &quot;see what happens.&quot;</p>
+<p>Katie&#x27;s mechanic would be great for some game, but not THIS game.</p>
+<p>My advice:</p>
+<p>Write out your design goal as early as possible, and as specifically as possible, for everything you’re working on. Spend a full day clarifying your design goal if you have to, and get everyone’s buy-in. It’s well worth it in how much time you’ll save later in arguments. Write it on a note card and tape it to your monitor.</p>
+<p>Write out your design goal as early as possible, and as specifically as possible, for everything you’re working on. Spend a full day clarifying your design goal if you have to, and get everyone’s buy-in. It’s well worth it in how much time you’ll save later in arguments. Write it on a note card and tape it to your monitor.</p>
+<p>Good Goals are written in ways that help you make decisions. Many studios reach some vague aspirational statement like, &quot;Genre-defining, visceral combat that seamlessly melds retro gameplay with modern sensibilities.&quot; That&#x27;s near-useless in telling me what kind of enemies or weapons to design. Something like, &quot;You are the DOOM Marine, hell&#x27;s worst nightmare, beating back the relentless assault of unimaginable evil.&quot; is so much better (it&#x27;s the goal that the team behind the 2016 doom reboot used).</p>
+<p>Good Goals are written in ways that help you make decisions. Many studios reach some vague aspirational statement like, &quot;Genre-defining, visceral combat that seamlessly melds retro gameplay with modern sensibilities.&quot; That&#x27;s near-useless in telling me what kind of enemies or weapons to design. Something like, &quot;You are the DOOM Marine, hell&#x27;s worst nightmare, beating back the relentless assault of unimaginable evil.&quot; is so much better (it&#x27;s the goal that the team behind the 2016 doom reboot used).</p>
+<p>Tactics aren&#x27;t Goals. When I worked on legends of runeterra, we had a champion design that struggled because the goal was &quot;Make [specific cool mechanic] work.&quot; Goals tell you whether a mechanic or other design choice is working in the first place.</p>
+<p>Tactics aren&#x27;t Goals. When I worked on legends of runeterra, we had a champion design that struggled because the goal was &quot;Make [specific cool mechanic] work.&quot; Goals tell you whether a mechanic or other design choice is working in the first place.</p>
+<p>Base new projects on a clear Design Thesis. A Design Thesis goes, &quot;By doing X, we&#x27;ll create the experience Y.&quot; X is the tactic, Y is the design goal.</p>
+<p>Base new projects on a clear Design Thesis. A Design Thesis goes, &quot;By doing X, we&#x27;ll create the experience Y.&quot; X is the tactic, Y is the design goal.</p>
+<p>For example, &quot;Removing cards from your deck in a deckbuilder is very important, but many players feel a little bad about cutiting cards from their deck. It triggers &#x27;loss aversion&#x27;. By changing the mechanic to &#x27;promoting&#x27; cards, which still gets them out of you deck but also means they&#x27;re worth bonus victory points at the end of the game, it will feel more satisfying mechanically and thematically.&quot;</p>
+<p>This is a mechanic I quite like in Tyrants of the Underdark, one of my favorite deckbuilders to bring to a boardgame night. New players tend to get way more excited about Promoting cards out of their deck than Banishing or Scrapping them.</p>
+<p><a href="https://www.reddit.com/r/gamedesign/comments/1yrevq9/design_101_design_goals/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Reverse Lanchester’s law in tactical games?</title>
+      <link>https://www.reddit.com/r/gamedesign/comments/1yvatg0/reverse_lanchesters_law_in_tactical_games/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gamedesign/comments/1yvatg0/reverse_lanchesters_law_in_tactical_games/</guid>
+      <comments>https://www.reddit.com/r/gamedesign/comments/1yvatg0/reverse_lanchesters_law_in_tactical_games/</comments>
+      <pubDate>Mon, 28 Dec 2026 03:13:01 +0000</pubDate>
+      <dc:creator>u/LiquidZebra</dc:creator>
+      <category>Discussion</category>
+      <description>The law says “focus fire wins”, and in tactical turn-based games this also translates into “alpha strike team turn with focus fire wins”. XCom, Jagged Alliance, darkest Dungeon, many war games all have this meta. In a ranged combat heavy game that means most fights play out very similarly. Letting the enemy take a full team turn means the enemy can run the same tactic and likely kill some of your troops.
+
+This law works IRL, but I’m looking for examples of games which reversed the Lanchesters law for gameplay purposes - “Focus fire loses”. Given: both sides can exchange fire of perform actions (no backwards kiting)
+
+Think XCom where keeping the entire pod alive somehow is a winning strategy? battle brothers has Ghouls (nachos) that eat corpses and grow stronger as a sort of attempt at doing this - routing them without killing and denying them corpses is the winning strategy.
+
+I think chess may be one, where “focus fire” doesn’t always win, but that is too drawn-out over too many turns. Different “last hit” MOBA also punish the player for pushing creeps into enemy tower, as opposed to spacing out last hits, but those are not turn based games.
+
+The law:https://en.wikipedia.org/wiki/Lanchester%27s_laws
+
+Mathematically it’s pretty easy to invert, but I can’t think of games that do that successfully. “Terminator: dark fate - defiance” lets me keep some snipers on “do not fire” mode to watch the flanks, but that is far from “spread your fire to win”.
+
+“Into the breach” is an example of a game where protecting objectives is more important than killing enemies, but that’s hyper-specific to the setting, and those enemies do not change their intents - they are “dumb” enemies that explicitly can not run the focus fire meta.</description>
+      <content:encoded><![CDATA[<p>The law says “focus fire wins”, and in tactical turn-based games this also translates into “alpha strike team turn with focus fire wins”. XCom, Jagged Alliance, darkest Dungeon, many war games all have this meta. In a ranged combat heavy game that means most fights play out very similarly. Letting the enemy take a full team turn means the enemy can run the same tactic and likely kill some of your troops.</p>
+<p>This law works IRL, but I’m looking for examples of games which reversed the Lanchesters law for gameplay purposes - “Focus fire loses”. Given: both sides can exchange fire of perform actions (no backwards kiting)</p>
+<p>Think XCom where keeping the entire pod alive somehow is a winning strategy? battle brothers has Ghouls (nachos) that eat corpses and grow stronger as a sort of attempt at doing this - routing them without killing and denying them corpses is the winning strategy.</p>
+<p>I think chess may be one, where “focus fire” doesn’t always win, but that is too drawn-out over too many turns. Different “last hit” MOBA also punish the player for pushing creeps into enemy tower, as opposed to spacing out last hits, but those are not turn based games.</p>
+<p>The law:https://en.wikipedia.org/wiki/Lanchester%27s_laws</p>
+<p>Mathematically it’s pretty easy to invert, but I can’t think of games that do that successfully. “Terminator: dark fate - defiance” lets me keep some snipers on “do not fire” mode to watch the flanks, but that is far from “spread your fire to win”.</p>
+<p>“Into the breach” is an example of a game where protecting objectives is more important than killing enemies, but that’s hyper-specific to the setting, and those enemies do not change their intents - they are “dumb” enemies that explicitly can not run the focus fire meta.</p>
+<p><a href="https://www.reddit.com/r/gamedesign/comments/1yvatg0/reverse_lanchesters_law_in_tactical_games/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Game designers who left the industry, what do you do now?</title>
+      <link>https://www.reddit.com/r/gamedesign/comments/1yo0k7n/game_designers_who_left_the_industry_what_do_you/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gamedesign/comments/1yo0k7n/game_designers_who_left_the_industry_what_do_you/</guid>
+      <comments>https://www.reddit.com/r/gamedesign/comments/1yo0k7n/game_designers_who_left_the_industry_what_do_you/</comments>
+      <pubDate>Fri, 18 Dec 2026 17:03:48 +0000</pubDate>
+      <dc:creator>u/Temporary-Concert199</dc:creator>
+      <category>Question</category>
+      <description>Hi! A bit of context: I've been a game designer for almost 5 years, always remote, currently on contract.
+
+Over these years i realized what i'm best at isn't really the creative part but everything around it: writing clear, organized documentation, thinking in systems and how they connect, balancing with numbers and spreadsheets, Spotting inconsistencies or rules that don't add up, and understanding how players think and behave. I'm also fluent in english, used to working remotely with international teams, and i know some 2D/3D art and a bit of programming, nothing too serious
+
+I honestly love making games but i'm tired of the instability, of having to defend my ideas all the time, and of not knowing where the industry is going (plus AI on top of everything). i'd like to keep gamedev as a hobby and find something more stable, and eventually move abroad
+
+What i enjoy most about my job is writing docs, building systems and balancing, so i guess some of that should transfer, but i don't really know where to start
+
+So for those of you who switched careers: what do you do now? how was the transition, did you have to study something from scratch? any regrets?
+
+Any experience helps, thanks!!</description>
+      <content:encoded><![CDATA[<p>Hi! A bit of context: I&#x27;ve been a game designer for almost 5 years, always remote, currently on contract.</p>
+<p>Over these years i realized what i&#x27;m best at isn&#x27;t really the creative part but everything around it: writing clear, organized documentation, thinking in systems and how they connect, balancing with numbers and spreadsheets, Spotting inconsistencies or rules that don&#x27;t add up, and understanding how players think and behave. I&#x27;m also fluent in english, used to working remotely with international teams, and i know some 2D/3D art and a bit of programming, nothing too serious</p>
+<p>I honestly love making games but i&#x27;m tired of the instability, of having to defend my ideas all the time, and of not knowing where the industry is going (plus AI on top of everything). i&#x27;d like to keep gamedev as a hobby and find something more stable, and eventually move abroad</p>
+<p>What i enjoy most about my job is writing docs, building systems and balancing, so i guess some of that should transfer, but i don&#x27;t really know where to start</p>
+<p>So for those of you who switched careers: what do you do now? how was the transition, did you have to study something from scratch? any regrets?</p>
+<p>Any experience helps, thanks!!</p>
+<p><a href="https://www.reddit.com/r/gamedesign/comments/1yo0k7n/game_designers_who_left_the_industry_what_do_you/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Why do drag-to-swing sword mechanics seem rare?</title>
+      <link>https://www.reddit.com/r/gamedesign/comments/1ys24b6/why_do_dragtoswing_sword_mechanics_seem_rare/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gamedesign/comments/1ys24b6/why_do_dragtoswing_sword_mechanics_seem_rare/</guid>
+      <comments>https://www.reddit.com/r/gamedesign/comments/1ys24b6/why_do_dragtoswing_sword_mechanics_seem_rare/</comments>
+      <pubDate>Wed, 23 Dec 2026 19:38:33 +0000</pubDate>
+      <dc:creator>u/Subaruuuuuuu</dc:creator>
+      <category>Discussion</category>
+      <description>The only games I've seen where you drag your mouse or controller stick to swing melee weapons, is Dead Island, and Half Sword.
+
+In Half Sword, holding an attack button changes your mouse to control your hand (and held weapon) instead of the camera (camera does not move unless you swing your weapon out of sight, and at this point the camera moves to keep sight on your weapon).
+
+In Dead Island, Analog control scheme switches you from pressing a button to attack, to instead holding a button to ready your weapon, and dragging your mouse or right stick to one side to wind up, then to the opposite side to swing, or halfway across to thrust.
+
+Mordhau and Chivalry have release-to-swing or click-to-swing attacks, with directionality, but no dragging to initiate the swing.
+
+What are your opinions of drag-to-swing mechanics? I think there's potential to increase immersion beyond "I clicked and now my sword swings and I don't feel very connected", to instead "I swung my mouse and the sword came with it - it feels like I'm doing the swinging", and it doesnt have to use wiggly physics like Half Sword.
+
+Is there a need for mechanics that more closely connect the player's arm to the sword?</description>
+      <content:encoded><![CDATA[<p>The only games I&#x27;ve seen where you drag your mouse or controller stick to swing melee weapons, is Dead Island, and Half Sword.</p>
+<p>In Half Sword, holding an attack button changes your mouse to control your hand (and held weapon) instead of the camera (camera does not move unless you swing your weapon out of sight, and at this point the camera moves to keep sight on your weapon).</p>
+<p>In Dead Island, Analog control scheme switches you from pressing a button to attack, to instead holding a button to ready your weapon, and dragging your mouse or right stick to one side to wind up, then to the opposite side to swing, or halfway across to thrust.</p>
+<p>Mordhau and Chivalry have release-to-swing or click-to-swing attacks, with directionality, but no dragging to initiate the swing.</p>
+<p>What are your opinions of drag-to-swing mechanics? I think there&#x27;s potential to increase immersion beyond &quot;I clicked and now my sword swings and I don&#x27;t feel very connected&quot;, to instead &quot;I swung my mouse and the sword came with it - it feels like I&#x27;m doing the swinging&quot;, and it doesnt have to use wiggly physics like Half Sword.</p>
+<p>Is there a need for mechanics that more closely connect the player&#x27;s arm to the sword?</p>
+<p><a href="https://www.reddit.com/r/gamedesign/comments/1ys24b6/why_do_dragtoswing_sword_mechanics_seem_rare/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Is there a way to realistically represent a whole RPG party instead of just the 3 or 4 members in the active battle party?</title>
+      <link>https://www.reddit.com/r/gamedesign/comments/1ycn6s4/is_there_a_way_to_realistically_represent_a_whole/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gamedesign/comments/1ycn6s4/is_there_a_way_to_realistically_represent_a_whole/</guid>
+      <comments>https://www.reddit.com/r/gamedesign/comments/1ycn6s4/is_there_a_way_to_realistically_represent_a_whole/</comments>
+      <pubDate>Fri, 04 Dec 2026 12:41:25 +0000</pubDate>
+      <dc:creator>u/Soapy_Illusion_13</dc:creator>
+      <category>Question</category>
+      <description>So most RPG games you have an active party of 3 or 4, but you still have a few extra members who you can swap out for different strategies.  Usually you are walking around the map as one character (or sometimes the other active party members trail behind you) and the other members come out during cutscenes.  It got me thinking if there were any games that better represent traveling around with a whole group of people?
+
+An example would be in battle.  Say you have 10 party members, and 4 that participate in battle.  If those 4 active members get wiped out, it's usually a game over.  But what are those other 6 people doing?  Why can't they continue on?  I know one way is to allow you to swap out party members in battle so you can mix and match synergies, which is cool, but you still game over when the active 3 die, even if you have reserve members.
+
+So yeah, are there any good examples of games that do something like this?</description>
+      <content:encoded><![CDATA[<p>So most RPG games you have an active party of 3 or 4, but you still have a few extra members who you can swap out for different strategies.  Usually you are walking around the map as one character (or sometimes the other active party members trail behind you) and the other members come out during cutscenes.  It got me thinking if there were any games that better represent traveling around with a whole group of people?</p>
+<p>An example would be in battle.  Say you have 10 party members, and 4 that participate in battle.  If those 4 active members get wiped out, it&#x27;s usually a game over.  But what are those other 6 people doing?  Why can&#x27;t they continue on?  I know one way is to allow you to swap out party members in battle so you can mix and match synergies, which is cool, but you still game over when the active 3 die, even if you have reserve members.</p>
+<p>So yeah, are there any good examples of games that do something like this?</p>
+<p><a href="https://www.reddit.com/r/gamedesign/comments/1ycn6s4/is_there_a_way_to_realistically_represent_a_whole/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>In my game, levelling up gave you knowledge instead of power. Players didn't like it. Did I give up on it too early?</title>
+      <link>https://www.reddit.com/r/gamedesign/comments/1ydv62i/in_my_game_levelling_up_gave_you_knowledge/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gamedesign/comments/1ydv62i/in_my_game_levelling_up_gave_you_knowledge/</guid>
+      <comments>https://www.reddit.com/r/gamedesign/comments/1ydv62i/in_my_game_levelling_up_gave_you_knowledge/</comments>
+      <pubDate>Sat, 05 Dec 2026 23:24:17 +0000</pubDate>
+      <dc:creator>u/-niyr-</dc:creator>
+      <category>Question</category>
+      <description>I'm working on a co-op tower defense game on the back of a walking castle, and levelling up used to work differently from most roguelikes.
+
+You still got the familiar choice of three power-up cards. But picking a card didn't make you stronger - it unlocked the blueprint for that upgrade, and you then had to go to the matching building on the castle and build that upgrade with resources you'd gathered. Once you had a blueprint, you could buy it as many times as you could afford, and picking the same unlock again later made it stronger.
+
+I really liked it. It tied levelling, gathering and building together, so no single system carried a run on its own. It also suited the game's theme, because the castle carries a library and the cards were knowledge (new things to build) rather than an immediate power increase. It felt like a small tech tree that grew differently every run.
+
+BUT, players were confused by it and didn't enjoy the multiple steps to apply an upgrade. When people see three cards in a roguelike, they expect to pick one and get stronger straight away, and the extra steps got in the way of that. So instead, I made the upgrades instant - now you pick a card and the power-up applies instantly.
+
+I'm still not sure it was the right call. Is there a version of the roguelike tech tree that could work, and are there games you've played or built that do something like this well?</description>
+      <content:encoded><![CDATA[<p>I&#x27;m working on a co-op tower defense game on the back of a walking castle, and levelling up used to work differently from most roguelikes.</p>
+<p>You still got the familiar choice of three power-up cards. But picking a card didn&#x27;t make you stronger - it unlocked the blueprint for that upgrade, and you then had to go to the matching building on the castle and build that upgrade with resources you&#x27;d gathered. Once you had a blueprint, you could buy it as many times as you could afford, and picking the same unlock again later made it stronger.</p>
+<p>I really liked it. It tied levelling, gathering and building together, so no single system carried a run on its own. It also suited the game&#x27;s theme, because the castle carries a library and the cards were knowledge (new things to build) rather than an immediate power increase. It felt like a small tech tree that grew differently every run.</p>
+<p>BUT, players were confused by it and didn&#x27;t enjoy the multiple steps to apply an upgrade. When people see three cards in a roguelike, they expect to pick one and get stronger straight away, and the extra steps got in the way of that. So instead, I made the upgrades instant - now you pick a card and the power-up applies instantly.</p>
+<p>I&#x27;m still not sure it was the right call. Is there a version of the roguelike tech tree that could work, and are there games you&#x27;ve played or built that do something like this well?</p>
+<p><a href="https://www.reddit.com/r/gamedesign/comments/1ydv62i/in_my_game_levelling_up_gave_you_knowledge/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How do you make a persistent multiplayer strategy game fair for people who have jobs?</title>
+      <link>https://www.reddit.com/r/gamedesign/comments/1yr9o96/how_do_you_make_a_persistent_multiplayer_strategy/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gamedesign/comments/1yr9o96/how_do_you_make_a_persistent_multiplayer_strategy/</guid>
+      <comments>https://www.reddit.com/r/gamedesign/comments/1yr9o96/how_do_you_make_a_persistent_multiplayer_strategy/</comments>
+      <pubDate>Tue, 22 Dec 2026 19:54:56 +0000</pubDate>
+      <dc:creator>u/Warfrontline_game</dc:creator>
+      <category>Discussion</category>
+      <description>We’re working on a real-time WWII strategy game where players share a map. Here’s the situation I keep coming back to.
+
+You’re holding a bridge. You log off at 11 pm and come back at 7 am. Losing the bridge overnight seems fair to me. Losing the entire army you spent a week building feels like a good reason to quit. But if logging out protects your units, the best move when you see an attack coming is to close the tab.
+
+One option I’m considering is letting players set a fallback position before they leave. If the defenders take enough losses, they try to retreat there. The attacker still gets the bridge, and cutting off the escape route still matters. I’d let online players use the same order.
+
+Where would you draw the line between a useful standing order and the game doing too much for you? Have you played a game where you were happy to leave a front unattended overnight, even though you knew it might move?</description>
+      <content:encoded><![CDATA[<p>We’re working on a real-time WWII strategy game where players share a map. Here’s the situation I keep coming back to.</p>
+<p>You’re holding a bridge. You log off at 11 pm and come back at 7 am. Losing the bridge overnight seems fair to me. Losing the entire army you spent a week building feels like a good reason to quit. But if logging out protects your units, the best move when you see an attack coming is to close the tab.</p>
+<p>One option I’m considering is letting players set a fallback position before they leave. If the defenders take enough losses, they try to retreat there. The attacker still gets the bridge, and cutting off the escape route still matters. I’d let online players use the same order.</p>
+<p>Where would you draw the line between a useful standing order and the game doing too much for you? Have you played a game where you were happy to leave a front unattended overnight, even though you knew it might move?</p>
+<p><a href="https://www.reddit.com/r/gamedesign/comments/1yr9o96/how_do_you_make_a_persistent_multiplayer_strategy/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>JRR Tolkien on what we now call immersion</title>
+      <link>https://www.reddit.com/r/gamedesign/comments/1ymjw3y/jrr_tolkien_on_what_we_now_call_immersion/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gamedesign/comments/1ymjw3y/jrr_tolkien_on_what_we_now_call_immersion/</guid>
+      <comments>https://www.reddit.com/r/gamedesign/comments/1ymjw3y/jrr_tolkien_on_what_we_now_call_immersion/</comments>
+      <pubDate>Wed, 16 Dec 2026 20:33:20 +0000</pubDate>
+      <dc:creator>u/Salamanticormorant</dc:creator>
+      <category>Discussion</category>
+      <description>The context is that he's explaining why he doesn’t like the phrase “willing suspension of disbelief”, or at least not the way it was (and still is) usually used, but a friend of mine pointed out that he's talking about immersion:
+
+What really happens is that the story-maker proves a successful 'sub-creator'. He makes a Secondary World which your mind can enter. Inside it, what he relates is 'true': it accords with the laws of that world. The moment disbelief arises, the spell is broken; the magic, or rather art, has failed. You are then out in the Primary World again, looking at the little abortive Secondary World from outside. If you are obliged, by kindliness or circumstance, to stay, then disbelief must be suspended (or stifled), otherwise listening and looking would become intolerable. But this suspension of disbelief is a substitute for the genuine thing, a subterfuge we use when condescending to games or make-believe, or when trying (more or less willingly) to find what virtue we can in the work of an art that has for us failed.
+
+What really happens is that the story-maker proves a successful 'sub-creator'. He makes a Secondary World which your mind can enter. Inside it, what he relates is 'true': it accords with the laws of that world. The moment disbelief arises, the spell is broken; the magic, or rather art, has failed. You are then out in the Primary World again, looking at the little abortive Secondary World from outside. If you are obliged, by kindliness or circumstance, to stay, then disbelief must be suspended (or stifled), otherwise listening and looking would become intolerable. But this suspension of disbelief is a substitute for the genuine thing, a subterfuge we use when condescending to games or make-believe, or when trying (more or less willingly) to find what virtue we can in the work of an art that has for us failed.
+
+That said, immersion is usually not the, or one of the, primary goal/s of a game. Immersion requires realism, or the equivalent of realism for a game that has futuristic, magical, or supernatural, etc. elements. Making a game too realistic can make it less fun or less entertaining, can make it more difficult but less of a good challenge.
+
+"The equivalent of realism" reminds me of something said about Terry Pratchett:
+
+It was the way his mind worked: the urge to take it all apart, and put it back together in a different way, to see how it all fit together. It was the engine that drove Discworld—it’s not a ‘what if…’ or an ‘if only…’ or even an ‘if this goes on…’; it was the far more subtle and dangerous ‘If there was really a…, what would that mean? How would it work?’
+
+It was the way his mind worked: the urge to take it all apart, and put it back together in a different way, to see how it all fit together. It was the engine that drove Discworld—it’s not a ‘what if…’ or an ‘if only…’ or even an ‘if this goes on…’; it was the far more subtle and dangerous ‘If there was really a…, what would that mean? How would it work?’</description>
+      <content:encoded><![CDATA[<p>The context is that he&#x27;s explaining why he doesn’t like the phrase “willing suspension of disbelief”, or at least not the way it was (and still is) usually used, but a friend of mine pointed out that he&#x27;s talking about immersion:</p>
+<p>What really happens is that the story-maker proves a successful &#x27;sub-creator&#x27;. He makes a Secondary World which your mind can enter. Inside it, what he relates is &#x27;true&#x27;: it accords with the laws of that world. The moment disbelief arises, the spell is broken; the magic, or rather art, has failed. You are then out in the Primary World again, looking at the little abortive Secondary World from outside. If you are obliged, by kindliness or circumstance, to stay, then disbelief must be suspended (or stifled), otherwise listening and looking would become intolerable. But this suspension of disbelief is a substitute for the genuine thing, a subterfuge we use when condescending to games or make-believe, or when trying (more or less willingly) to find what virtue we can in the work of an art that has for us failed.</p>
+<p>What really happens is that the story-maker proves a successful &#x27;sub-creator&#x27;. He makes a Secondary World which your mind can enter. Inside it, what he relates is &#x27;true&#x27;: it accords with the laws of that world. The moment disbelief arises, the spell is broken; the magic, or rather art, has failed. You are then out in the Primary World again, looking at the little abortive Secondary World from outside. If you are obliged, by kindliness or circumstance, to stay, then disbelief must be suspended (or stifled), otherwise listening and looking would become intolerable. But this suspension of disbelief is a substitute for the genuine thing, a subterfuge we use when condescending to games or make-believe, or when trying (more or less willingly) to find what virtue we can in the work of an art that has for us failed.</p>
+<p>That said, immersion is usually not the, or one of the, primary goal/s of a game. Immersion requires realism, or the equivalent of realism for a game that has futuristic, magical, or supernatural, etc. elements. Making a game too realistic can make it less fun or less entertaining, can make it more difficult but less of a good challenge.</p>
+<p>&quot;The equivalent of realism&quot; reminds me of something said about Terry Pratchett:</p>
+<p>It was the way his mind worked: the urge to take it all apart, and put it back together in a different way, to see how it all fit together. It was the engine that drove Discworld—it’s not a ‘what if…’ or an ‘if only…’ or even an ‘if this goes on…’; it was the far more subtle and dangerous ‘If there was really a…, what would that mean? How would it work?’</p>
+<p>It was the way his mind worked: the urge to take it all apart, and put it back together in a different way, to see how it all fit together. It was the engine that drove Discworld—it’s not a ‘what if…’ or an ‘if only…’ or even an ‘if this goes on…’; it was the far more subtle and dangerous ‘If there was really a…, what would that mean? How would it work?’</p>
+<p><a href="https://www.reddit.com/r/gamedesign/comments/1ymjw3y/jrr_tolkien_on_what_we_now_call_immersion/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How do I argue that exploits are bad?</title>
+      <link>https://www.reddit.com/r/gamedesign/comments/1yncu8f/how_do_i_argue_that_exploits_are_bad/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gamedesign/comments/1yncu8f/how_do_i_argue_that_exploits_are_bad/</guid>
+      <comments>https://www.reddit.com/r/gamedesign/comments/1yncu8f/how_do_i_argue_that_exploits_are_bad/</comments>
+      <pubDate>Thu, 17 Dec 2026 20:31:47 +0000</pubDate>
+      <dc:creator>u/LostThyme</dc:creator>
+      <category>Question</category>
+      <description>Every time I post about an exploit in a game, someone will chime in with: "Well just don't do that! Can't you restrain yourself? LOLOLOL!" Like I'm the bad guy. Especially bizarre when that's someone who's (another) tester and should know why an exploit is bad, that games are supposed to push back against you winning, that basic features shouldn't function like a cheat menu etc. I could ramble on with examples but I'll restrain myself this time.
+
+How do I argue something this obvious? Or am I the a-hole here?
+
+Edit: I didn't want to ramble, but the exploit most toubling me is this: In a 4x strategy game, AI empires don't value bases or money properly. It's not a "tech", just base values being low. Any human can rob the AI. First to do it gets cheep expansion and a crippled opponent. You can buy up their space infrastructure for peanuts. Buy the military bases in their own territory, or culture bases and flip their planets, or their economic boosters. It trivializes the "land grab" aspect, and makes diplomacy strategy not nescessary because anyone (even with negative diplomacy modifiers) can buy out an empire, and the AI will willingly ruin themselves without pushback. So you can't use diplomatic trade unless you want to choose to overpay just cuz. Should I make up a formula for fair price to voluntarily use? What if they're in dire need? Should I lower my offer because they're desperate? Seems like something the game should calculate for me.Also, one can trade for 90 credits giving them 50 credits total back over time. Which is not how loans should work, so can't use per turn payments.So the whole inter-empire trade screen is a cheat menu.
+
+I'd really like to engage with trade deals, and I've thought of good ways to calculate value for these things, but as is its broken.
+
+One argument I think is to ask to imagine the game works the way I want. Things are valued well, and important stuff costs big money. Make the argument why the AI should be changed to give away valuable infrastructure for pocket change. If they can't argue it would be a good change, it's not good as the status quo either. But that requires them to engage with the idea in good faith rather than dismiss the discussion itself.</description>
+      <content:encoded><![CDATA[<p>Every time I post about an exploit in a game, someone will chime in with: &quot;Well just don&#x27;t do that! Can&#x27;t you restrain yourself? LOLOLOL!&quot; Like I&#x27;m the bad guy. Especially bizarre when that&#x27;s someone who&#x27;s (another) tester and should know why an exploit is bad, that games are supposed to push back against you winning, that basic features shouldn&#x27;t function like a cheat menu etc. I could ramble on with examples but I&#x27;ll restrain myself this time.</p>
+<p>How do I argue something this obvious? Or am I the a-hole here?</p>
+<p>Edit: I didn&#x27;t want to ramble, but the exploit most toubling me is this: In a 4x strategy game, AI empires don&#x27;t value bases or money properly. It&#x27;s not a &quot;tech&quot;, just base values being low. Any human can rob the AI. First to do it gets cheep expansion and a crippled opponent. You can buy up their space infrastructure for peanuts. Buy the military bases in their own territory, or culture bases and flip their planets, or their economic boosters. It trivializes the &quot;land grab&quot; aspect, and makes diplomacy strategy not nescessary because anyone (even with negative diplomacy modifiers) can buy out an empire, and the AI will willingly ruin themselves without pushback. So you can&#x27;t use diplomatic trade unless you want to choose to overpay just cuz. Should I make up a formula for fair price to voluntarily use? What if they&#x27;re in dire need? Should I lower my offer because they&#x27;re desperate? Seems like something the game should calculate for me.Also, one can trade for 90 credits giving them 50 credits total back over time. Which is not how loans should work, so can&#x27;t use per turn payments.So the whole inter-empire trade screen is a cheat menu.</p>
+<p>I&#x27;d really like to engage with trade deals, and I&#x27;ve thought of good ways to calculate value for these things, but as is its broken.</p>
+<p>One argument I think is to ask to imagine the game works the way I want. Things are valued well, and important stuff costs big money. Make the argument why the AI should be changed to give away valuable infrastructure for pocket change. If they can&#x27;t argue it would be a good change, it&#x27;s not good as the status quo either. But that requires them to engage with the idea in good faith rather than dismiss the discussion itself.</p>
+<p><a href="https://www.reddit.com/r/gamedesign/comments/1yncu8f/how_do_i_argue_that_exploits_are_bad/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How do you stop defenders from camping the exits without a rule that forbids it?</title>
+      <link>https://www.reddit.com/r/gamedesign/comments/1yxfmgb/how_do_you_stop_defenders_from_camping_the_exits/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gamedesign/comments/1yxfmgb/how_do_you_stop_defenders_from_camping_the_exits/</guid>
+      <comments>https://www.reddit.com/r/gamedesign/comments/1yxfmgb/how_do_you_stop_defenders_from_camping_the_exits/</comments>
+      <pubDate>Wed, 30 Dec 2026 17:14:11 +0000</pubDate>
+      <dc:creator>u/Last_Peach_5331</dc:creator>
+      <category>Question</category>
+      <description>I'm working on an asymmetric multiplayer game: up to 8 prisoners against up to 4 guards, several ways out, and at least half of the prisoners have to escape. The boring best move for the guards is obvious: stand at the exits and wait.
+
+What I have against it so far:
+
+The prisoners can break things, for example set a bin on fire or flood a toilet. When two things are broken at the same time, a two minute countdown starts. If no guard repairs one of them in time, the guards are fired and the prisoners win without anybody escaping.
+
+One guard can stop the countdown, but the next one is 15 seconds shorter, and so on down to 25 seconds.
+
+The guards also have duties: cell searches, cameras, the daily schedule.
+
+The hole somebody pointed out to me: one guard can run the repairs while the other three keep standing at the exits. The shrinking timer makes that harder and harder, but it only bites late in the round.
+
+What would you try first: a repair that needs two guards, a real cost for standing in one place, or a way for the prisoners to find out which exit is covered? And do you know a game that solved this without telling the defenders "you may not stand here"?
+
+Edit: thank you, this is far more than I hoped for. Several answers depend on how the exits work, so I wrote down the three current ones, and which game this is, in a comment.</description>
+      <content:encoded><![CDATA[<p>I&#x27;m working on an asymmetric multiplayer game: up to 8 prisoners against up to 4 guards, several ways out, and at least half of the prisoners have to escape. The boring best move for the guards is obvious: stand at the exits and wait.</p>
+<p>What I have against it so far:</p>
+<p>The prisoners can break things, for example set a bin on fire or flood a toilet. When two things are broken at the same time, a two minute countdown starts. If no guard repairs one of them in time, the guards are fired and the prisoners win without anybody escaping.</p>
+<p>One guard can stop the countdown, but the next one is 15 seconds shorter, and so on down to 25 seconds.</p>
+<p>The guards also have duties: cell searches, cameras, the daily schedule.</p>
+<p>The hole somebody pointed out to me: one guard can run the repairs while the other three keep standing at the exits. The shrinking timer makes that harder and harder, but it only bites late in the round.</p>
+<p>What would you try first: a repair that needs two guards, a real cost for standing in one place, or a way for the prisoners to find out which exit is covered? And do you know a game that solved this without telling the defenders &quot;you may not stand here&quot;?</p>
+<p>Edit: thank you, this is far more than I hoped for. Several answers depend on how the exits work, so I wrote down the three current ones, and which game this is, in a comment.</p>
+<p><a href="https://www.reddit.com/r/gamedesign/comments/1yxfmgb/how_do_you_stop_defenders_from_camping_the_exits/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

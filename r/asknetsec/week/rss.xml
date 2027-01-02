@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/AskNetsec: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/AskNetsec/top/?t=week</link>
+    <description>The highest-scoring posts on r/AskNetsec over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/AskNetsec</category>
+    <lastBuildDate>Sat, 02 Jan 2027 15:54:15 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/asknetsec/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>What's a security measure that looks great in an audit but does almost nothing in practice?</title>
+      <link>https://www.reddit.com/r/AskNetsec/comments/1yy1sbd/whats_a_security_measure_that_looks_great_in_an/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskNetsec/comments/1yy1sbd/whats_a_security_measure_that_looks_great_in_an/</guid>
+      <comments>https://www.reddit.com/r/AskNetsec/comments/1yy1sbd/whats_a_security_measure_that_looks_great_in_an/</comments>
+      <pubDate>Thu, 31 Dec 2026 11:20:10 +0000</pubDate>
+      <dc:creator>u/BitReiter</dc:creator>
+      <category>Education</category>
+      <description>Security is one of the areas where I still have a lot to learn, so correct me if I'm off here. My first pick would be the policy document that everyone signs on day one and nobody ever opens again. Close second is a SIEM that collects everything while no one looks at the alerts. I get that audits need something they can check, and a bad control might still be better than none. What would you put on the list, and what would you spend that time on instead?</description>
+      <content:encoded><![CDATA[<p>Security is one of the areas where I still have a lot to learn, so correct me if I&#x27;m off here. My first pick would be the policy document that everyone signs on day one and nobody ever opens again. Close second is a SIEM that collects everything while no one looks at the alerts. I get that audits need something they can check, and a bad control might still be better than none. What would you put on the list, and what would you spend that time on instead?</p>
+<p><a href="https://www.reddit.com/r/AskNetsec/comments/1yy1sbd/whats_a_security_measure_that_looks_great_in_an/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Risk-based vulnerability management in financial services</title>
+      <link>https://www.reddit.com/r/AskNetsec/comments/1ywjdog/riskbased_vulnerability_management_in_financial/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskNetsec/comments/1ywjdog/riskbased_vulnerability_management_in_financial/</guid>
+      <comments>https://www.reddit.com/r/AskNetsec/comments/1ywjdog/riskbased_vulnerability_management_in_financial/</comments>
+      <pubDate>Tue, 29 Dec 2026 15:52:24 +0000</pubDate>
+      <dc:creator>u/georgeyj</dc:creator>
+      <category>Concepts</category>
+      <description>A lot of VM programmes in regulated + multi-region finance still come down to scan, export, chase. The scanner throws out way more criticals than anyone could ever patch and audit SLAs don't care that a lot of them sit on older systems that can't be touched outside a change window
+
+The alternative is proper risk-based VM, prioritising on what is actually exploited and what the asset matters for rather than raw CVSS. SO: Has anyone in financial services made that move? What did you go with and did it actually help get things fixed? (not just ranked)</description>
+      <content:encoded><![CDATA[<p>A lot of VM programmes in regulated + multi-region finance still come down to scan, export, chase. The scanner throws out way more criticals than anyone could ever patch and audit SLAs don&#x27;t care that a lot of them sit on older systems that can&#x27;t be touched outside a change window</p>
+<p>The alternative is proper risk-based VM, prioritising on what is actually exploited and what the asset matters for rather than raw CVSS. SO: Has anyone in financial services made that move? What did you go with and did it actually help get things fixed? (not just ranked)</p>
+<p><a href="https://www.reddit.com/r/AskNetsec/comments/1ywjdog/riskbased_vulnerability_management_in_financial/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How would you test a tool for discovering identity dark matter?</title>
+      <link>https://www.reddit.com/r/AskNetsec/comments/1yx3tmd/how_would_you_test_a_tool_for_discovering/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskNetsec/comments/1yx3tmd/how_would_you_test_a_tool_for_discovering/</guid>
+      <comments>https://www.reddit.com/r/AskNetsec/comments/1yx3tmd/how_would_you_test_a_tool_for_discovering/</comments>
+      <pubDate>Wed, 30 Dec 2026 07:10:45 +0000</pubDate>
+      <dc:creator>u/Felix_Norton52</dc:creator>
+      <category>Concepts</category>
+      <description>For a controlled test, I'd set up a few undocumented service accounts, credentials stored in application configurations and identities with no directory association. That would give us a known baseline for testing discovery coverage with orchid or cyberark.
+
+Anyone designed a discovery test like this? Particularly interested in how you measure missed identities when the production environment has no reliable baseline to begin with.</description>
+      <content:encoded><![CDATA[<p>For a controlled test, I&#x27;d set up a few undocumented service accounts, credentials stored in application configurations and identities with no directory association. That would give us a known baseline for testing discovery coverage with orchid or cyberark.</p>
+<p>Anyone designed a discovery test like this? Particularly interested in how you measure missed identities when the production environment has no reliable baseline to begin with.</p>
+<p><a href="https://www.reddit.com/r/AskNetsec/comments/1yx3tmd/how_would_you_test_a_tool_for_discovering/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Question on management vlans</title>
+      <link>https://www.reddit.com/r/AskNetsec/comments/1yuu5nj/question_on_management_vlans/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskNetsec/comments/1yuu5nj/question_on_management_vlans/</guid>
+      <comments>https://www.reddit.com/r/AskNetsec/comments/1yuu5nj/question_on_management_vlans/</comments>
+      <pubDate>Sun, 27 Dec 2026 14:50:57 +0000</pubDate>
+      <dc:creator>u/SubstantialAnybody95</dc:creator>
+      <category>Architecture</category>
+      <description>Suppose I had multiple network devices (L2/L3 switches, routers, firewalls) and I couldn't get a separate physical switch purely for a management network. I want to create a single management vlan, but I am unable to as these devices have a firewall in between them and my firewall is operating in NAT/route mode. Is my only option to create multiple management vlans or what alternatives would there be?</description>
+      <content:encoded><![CDATA[<p>Suppose I had multiple network devices (L2/L3 switches, routers, firewalls) and I couldn&#x27;t get a separate physical switch purely for a management network. I want to create a single management vlan, but I am unable to as these devices have a firewall in between them and my firewall is operating in NAT/route mode. Is my only option to create multiple management vlans or what alternatives would there be?</p>
+<p><a href="https://www.reddit.com/r/AskNetsec/comments/1yuu5nj/question_on_management_vlans/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dev here, got asked to security test our web app. Where do I start?</title>
+      <link>https://www.reddit.com/r/AskNetsec/comments/1yur28o/dev_here_got_asked_to_security_test_our_web_app/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskNetsec/comments/1yur28o/dev_here_got_asked_to_security_test_our_web_app/</guid>
+      <comments>https://www.reddit.com/r/AskNetsec/comments/1yur28o/dev_here_got_asked_to_security_test_our_web_app/</comments>
+      <pubDate>Sun, 27 Dec 2026 12:12:42 +0000</pubDate>
+      <dc:creator>u/ComfortableMain8377</dc:creator>
+      <category>Work</category>
+      <description>I'm a developer, and at work I've been asked to do security testing on our web app. I have permission, and I've set up everything locally (frontend, backend and the database also), so I can break things without affecting anyone. But I've never done this properly before.
+
+It's a normal business app with a login, different user roles and an API behind it. So far I'm using Postman and Burp Suite, mostly checking if a user can do things through the API that are hidden from them in the UI.
+
+It feels a bit random right now though, like I'm just trying things. So I wanted to ask people who actually do this:
+
+What stages do you follow, from start to finish?
+
+What stages do you follow, from start to finish?
+
+Which tools are worth learning besides Burp and Postman?
+
+Which tools are worth learning besides Burp and Postman?
+
+Which attacks would you test first on an app like this?
+
+Which attacks would you test first on an app like this?
+
+Also, what's one thing you've seen devs miss again and again?
+
+Even a short answer would help.
+
+Thanks!</description>
+      <content:encoded><![CDATA[<p>I&#x27;m a developer, and at work I&#x27;ve been asked to do security testing on our web app. I have permission, and I&#x27;ve set up everything locally (frontend, backend and the database also), so I can break things without affecting anyone. But I&#x27;ve never done this properly before.</p>
+<p>It&#x27;s a normal business app with a login, different user roles and an API behind it. So far I&#x27;m using Postman and Burp Suite, mostly checking if a user can do things through the API that are hidden from them in the UI.</p>
+<p>It feels a bit random right now though, like I&#x27;m just trying things. So I wanted to ask people who actually do this:</p>
+<p>What stages do you follow, from start to finish?</p>
+<p>What stages do you follow, from start to finish?</p>
+<p>Which tools are worth learning besides Burp and Postman?</p>
+<p>Which tools are worth learning besides Burp and Postman?</p>
+<p>Which attacks would you test first on an app like this?</p>
+<p>Which attacks would you test first on an app like this?</p>
+<p>Also, what&#x27;s one thing you&#x27;ve seen devs miss again and again?</p>
+<p>Even a short answer would help.</p>
+<p>Thanks!</p>
+<p><a href="https://www.reddit.com/r/AskNetsec/comments/1yur28o/dev_here_got_asked_to_security_test_our_web_app/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Has anyone experimented with physical fibre tapping, mass data collection and metadata analysis in their homelab?</title>
+      <link>https://www.reddit.com/r/AskNetsec/comments/1yyxb3k/has_anyone_experimented_with_physical_fibre/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskNetsec/comments/1yyxb3k/has_anyone_experimented_with_physical_fibre/</guid>
+      <comments>https://www.reddit.com/r/AskNetsec/comments/1yyxb3k/has_anyone_experimented_with_physical_fibre/</comments>
+      <pubDate>Fri, 01 Jan 2027 15:49:12 +0000</pubDate>
+      <dc:creator>u/Own-Case-893</dc:creator>
+      <category>Architecture</category>
+      <description>I'm currently conducting research into network privacy, metadata exposure and the capabilities of adversaries, particularly those who conduct large scale passive network surveillance.
+
+I'm trying to build a dedicated fibre optic network within my homelab to investigate this. The main area I want to understand is the entire end to end process, from observing the optical signal at the physical layer, through optical - electrical conversion, signal processing, decoding, frame reconstruction, packet capture, storage and traffic analysis.
+
+I'd appreciate recommendations on:
+
+Equipment suitable for optical networking research
+
+Equipment suitable for optical networking research
+
+Hardware and software needed for large scale traffic collection and analysis
+
+Hardware and software needed for large scale traffic collection and analysis
+
+Whether second hand enterprise or telecommunications equipment is worth considering
+
+Whether second hand enterprise or telecommunications equipment is worth considering
+
+Limitations regarding signal integrity, collection fidelity, throughput, processing and storage
+
+Limitations regarding signal integrity, collection fidelity, throughput, processing and storage
+
+The approximate costs involved in establishing a capable research environment
+
+The approximate costs involved in establishing a capable research environment
+
+How close can a homelab environment be to real world telecommunications infrastructure and where would limitations arise.</description>
+      <content:encoded><![CDATA[<p>I&#x27;m currently conducting research into network privacy, metadata exposure and the capabilities of adversaries, particularly those who conduct large scale passive network surveillance.</p>
+<p>I&#x27;m trying to build a dedicated fibre optic network within my homelab to investigate this. The main area I want to understand is the entire end to end process, from observing the optical signal at the physical layer, through optical - electrical conversion, signal processing, decoding, frame reconstruction, packet capture, storage and traffic analysis.</p>
+<p>I&#x27;d appreciate recommendations on:</p>
+<p>Equipment suitable for optical networking research</p>
+<p>Equipment suitable for optical networking research</p>
+<p>Hardware and software needed for large scale traffic collection and analysis</p>
+<p>Hardware and software needed for large scale traffic collection and analysis</p>
+<p>Whether second hand enterprise or telecommunications equipment is worth considering</p>
+<p>Whether second hand enterprise or telecommunications equipment is worth considering</p>
+<p>Limitations regarding signal integrity, collection fidelity, throughput, processing and storage</p>
+<p>Limitations regarding signal integrity, collection fidelity, throughput, processing and storage</p>
+<p>The approximate costs involved in establishing a capable research environment</p>
+<p>The approximate costs involved in establishing a capable research environment</p>
+<p>How close can a homelab environment be to real world telecommunications infrastructure and where would limitations arise.</p>
+<p><a href="https://www.reddit.com/r/AskNetsec/comments/1yyxb3k/has_anyone_experimented_with_physical_fibre/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>finding every account a lost security key was registered to.</title>
+      <link>https://www.reddit.com/r/AskNetsec/comments/1yvhtv1/finding_every_account_a_lost_security_key_was/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskNetsec/comments/1yvhtv1/finding_every_account_a_lost_security_key_was/</guid>
+      <comments>https://www.reddit.com/r/AskNetsec/comments/1yvhtv1/finding_every_account_a_lost_security_key_was/</comments>
+      <pubDate>Mon, 28 Dec 2026 09:53:39 +0000</pubDate>
+      <dc:creator>u/Sam_Ormond06</dc:creator>
+      <category>Compliance</category>
+      <description>Employee loses a key, has a spare, signs back in. Help desk closes the ticket, the cleanup is the part i don't have a good answer for. The company IdP is easy enough, an admin can see the registration and remove it but that key could also be registered as a hardware passkey on github and a couple of vendor portals that never went behind SSO and security has no list of those. Best i have come up with is starting the list on day one. When IT hands out a replacement, a tokencore portable+ or whatever the standard is, the asset record gets a line for each service outside SSO it's registered with. It still depends on people keeping it up to date.
+
+Is there a log or report that gets you closer than that?</description>
+      <content:encoded><![CDATA[<p>Employee loses a key, has a spare, signs back in. Help desk closes the ticket, the cleanup is the part i don&#x27;t have a good answer for. The company IdP is easy enough, an admin can see the registration and remove it but that key could also be registered as a hardware passkey on github and a couple of vendor portals that never went behind SSO and security has no list of those. Best i have come up with is starting the list on day one. When IT hands out a replacement, a tokencore portable+ or whatever the standard is, the asset record gets a line for each service outside SSO it&#x27;s registered with. It still depends on people keeping it up to date.</p>
+<p>Is there a log or report that gets you closer than that?</p>
+<p><a href="https://www.reddit.com/r/AskNetsec/comments/1yvhtv1/finding_every_account_a_lost_security_key_was/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Core Technical Research Scope</title>
+      <link>https://www.reddit.com/r/AskNetsec/comments/1yyms1c/core_technical_research_scope/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskNetsec/comments/1yyms1c/core_technical_research_scope/</guid>
+      <comments>https://www.reddit.com/r/AskNetsec/comments/1yyms1c/core_technical_research_scope/</comments>
+      <pubDate>Fri, 01 Jan 2027 05:18:36 +0000</pubDate>
+      <dc:creator>u/Radiant_Meeting_600</dc:creator>
+      <category>Architecture</category>
+      <description>The primary objective of this initiative is to collaboratively research and develop an independent, secure, and resilient communication architecture for environments where internet access is subject to sophisticated Deep Packet Inspection (DPI), protocol interference, and infrastructure-level restrictions.
+
+The intended outcome is a communication system capable of maintaining reliable, encrypted data transmission under restrictive network conditions while protecting the confidentiality of communications, securing participating servers against unauthorized access, and minimizing service disruption.
+
+Rather than relying exclusively on conventional VPN architectures or existing proxy frameworks, I would like to investigate the fundamental engineering challenges involved in designing such a system, from packet structures, header architecture, and cryptographic integrity to transport reliability, infrastructure security, and automated recovery.
+
+This research is particularly relevant to environments such as Iran and Russia, where increasingly sophisticated network restrictions create significant challenges for reliable and private communication.
+
+The ultimate goal is to bring together specialists from different technical disciplines to investigate these challenges collectively and develop an architecture whose security, reliability, and practical feasibility can be independently evaluated.
+
+The initiative should go substantially deeper than conventional VPN deployment, configuration tuning, or combining existing proxy frameworks.
+
+I'm interested in bringing together specialists capable of investigating communication systems at the protocol, packet, cryptographic, transport, and infrastructure levels.
+
+The proposed research scope includes:
+
+Wire-Level Protocol Engineering
+
+Binary wire-format architecture
+
+Binary wire-format architecture
+
+Packet and header semantics
+
+Packet and header semantics
+
+Frame lifecycle and validation
+
+Frame lifecycle and validation
+
+Protocol state machines
+
+Protocol state machines
+
+Serialization and memory-safe parsing
+
+Serialization and memory-safe parsing
+
+Protocol versioning and interoperability
+
+Protocol versioning and interoperability
+
+Applied Cryptographic Engineering
+
+Authenticated encryption
+
+Authenticated encryption
+
+Cryptographic framing and integrity
+
+Cryptographic framing and integrity
+
+Secure session establishment
+
+Secure session establishment
+
+Key lifecycle management
+
+Key lifecycle management
+
+Forward secrecy
+
+Forward secrecy
+
+Replay protection
+
+Replay protection
+
+Cryptographic failure handling
+
+Cryptographic failure handling
+
+Transport and Performance Engineering
+
+Stream multiplexing
+
+Stream multiplexing
+
+Congestion and flow control
+
+Congestion and flow control
+
+Packet-loss recovery
+
+Packet-loss recovery
+
+Latency and jitter analysis
+
+Latency and jitter analysis
+
+Resource isolation
+
+Resource isolation
+
+Kernel-level networking research
+
+Kernel-level networking research
+
+Communication Privacy and Network Resilience
+
+Deep Packet Inspection research
+
+Deep Packet Inspection research
+
+Traffic analysis and communication privacy
+
+Traffic analysis and communication privacy
+
+Protocol behavior under network degradation
+
+Protocol behavior under network degradation
+
+Controlled network restriction simulations
+
+Controlled network restriction simulations
+
+Internet measurement and connectivity research
+
+Internet measurement and connectivity research
+
+Distributed Infrastructure
+
+Control-plane and data-plane separation
+
+Control-plane and data-plane separation
+
+Automated infrastructure orchestration
+
+Automated infrastructure orchestration
+
+Secure node identity
+
+Secure node identity
+
+Distributed observability
+
+Distributed observability
+
+Cross-platform client architecture
+
+Cross-platform client architecture
+
+Fault isolation and recovery
+
+Fault isolation and recovery
+
+Protocol Assurance and Validation
+
+Formal protocol specifications
+
+Formal protocol specifications
+
+Property-based testing
+
+Property-based testing
+
+Protocol fuzzing
+
+Protocol fuzzing
+
+Differential testing
+
+Differential testing
+
+Independent security audits
+
+Independent security audits
+
+Reproducible performance benchmarks
+
+Reproducible performance benchmarks
+
+The intention is not to rebrand an existing VPN stack or introduce complexity without measurable benefits.
+
+I would like to explore whether a genuinely independent communication architecture can emerge through collaborative research, careful engineering, and experimental validation.
+
+Existing technologies should serve as research references and performance baselines, rather than predetermined architectural constraints.</description>
+      <content:encoded><![CDATA[<p>The primary objective of this initiative is to collaboratively research and develop an independent, secure, and resilient communication architecture for environments where internet access is subject to sophisticated Deep Packet Inspection (DPI), protocol interference, and infrastructure-level restrictions.</p>
+<p>The intended outcome is a communication system capable of maintaining reliable, encrypted data transmission under restrictive network conditions while protecting the confidentiality of communications, securing participating servers against unauthorized access, and minimizing service disruption.</p>
+<p>Rather than relying exclusively on conventional VPN architectures or existing proxy frameworks, I would like to investigate the fundamental engineering challenges involved in designing such a system, from packet structures, header architecture, and cryptographic integrity to transport reliability, infrastructure security, and automated recovery.</p>
+<p>This research is particularly relevant to environments such as Iran and Russia, where increasingly sophisticated network restrictions create significant challenges for reliable and private communication.</p>
+<p>The ultimate goal is to bring together specialists from different technical disciplines to investigate these challenges collectively and develop an architecture whose security, reliability, and practical feasibility can be independently evaluated.</p>
+<p>The initiative should go substantially deeper than conventional VPN deployment, configuration tuning, or combining existing proxy frameworks.</p>
+<p>I&#x27;m interested in bringing together specialists capable of investigating communication systems at the protocol, packet, cryptographic, transport, and infrastructure levels.</p>
+<p>The proposed research scope includes:</p>
+<p>Wire-Level Protocol Engineering</p>
+<p>Binary wire-format architecture</p>
+<p>Binary wire-format architecture</p>
+<p>Packet and header semantics</p>
+<p>Packet and header semantics</p>
+<p>Frame lifecycle and validation</p>
+<p>Frame lifecycle and validation</p>
+<p>Protocol state machines</p>
+<p>Protocol state machines</p>
+<p>Serialization and memory-safe parsing</p>
+<p>Serialization and memory-safe parsing</p>
+<p>Protocol versioning and interoperability</p>
+<p>Protocol versioning and interoperability</p>
+<p>Applied Cryptographic Engineering</p>
+<p>Authenticated encryption</p>
+<p>Authenticated encryption</p>
+<p>Cryptographic framing and integrity</p>
+<p>Cryptographic framing and integrity</p>
+<p>Secure session establishment</p>
+<p>Secure session establishment</p>
+<p>Key lifecycle management</p>
+<p>Key lifecycle management</p>
+<p>Forward secrecy</p>
+<p>Forward secrecy</p>
+<p>Replay protection</p>
+<p>Replay protection</p>
+<p>Cryptographic failure handling</p>
+<p>Cryptographic failure handling</p>
+<p>Transport and Performance Engineering</p>
+<p>Stream multiplexing</p>
+<p>Stream multiplexing</p>
+<p>Congestion and flow control</p>
+<p>Congestion and flow control</p>
+<p>Packet-loss recovery</p>
+<p>Packet-loss recovery</p>
+<p>Latency and jitter analysis</p>
+<p>Latency and jitter analysis</p>
+<p>Resource isolation</p>
+<p>Resource isolation</p>
+<p>Kernel-level networking research</p>
+<p>Kernel-level networking research</p>
+<p>Communication Privacy and Network Resilience</p>
+<p>Deep Packet Inspection research</p>
+<p>Deep Packet Inspection research</p>
+<p>Traffic analysis and communication privacy</p>
+<p>Traffic analysis and communication privacy</p>
+<p>Protocol behavior under network degradation</p>
+<p>Protocol behavior under network degradation</p>
+<p>Controlled network restriction simulations</p>
+<p>Controlled network restriction simulations</p>
+<p>Internet measurement and connectivity research</p>
+<p>Internet measurement and connectivity research</p>
+<p>Distributed Infrastructure</p>
+<p>Control-plane and data-plane separation</p>
+<p>Control-plane and data-plane separation</p>
+<p>Automated infrastructure orchestration</p>
+<p>Automated infrastructure orchestration</p>
+<p>Secure node identity</p>
+<p>Secure node identity</p>
+<p>Distributed observability</p>
+<p>Distributed observability</p>
+<p>Cross-platform client architecture</p>
+<p>Cross-platform client architecture</p>
+<p>Fault isolation and recovery</p>
+<p>Fault isolation and recovery</p>
+<p>Protocol Assurance and Validation</p>
+<p>Formal protocol specifications</p>
+<p>Formal protocol specifications</p>
+<p>Property-based testing</p>
+<p>Property-based testing</p>
+<p>Protocol fuzzing</p>
+<p>Protocol fuzzing</p>
+<p>Differential testing</p>
+<p>Differential testing</p>
+<p>Independent security audits</p>
+<p>Independent security audits</p>
+<p>Reproducible performance benchmarks</p>
+<p>Reproducible performance benchmarks</p>
+<p>The intention is not to rebrand an existing VPN stack or introduce complexity without measurable benefits.</p>
+<p>I would like to explore whether a genuinely independent communication architecture can emerge through collaborative research, careful engineering, and experimental validation.</p>
+<p>Existing technologies should serve as research references and performance baselines, rather than predetermined architectural constraints.</p>
+<p><a href="https://www.reddit.com/r/AskNetsec/comments/1yyms1c/core_technical_research_scope/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Denied MFA prompts mean someone already has the password</title>
+      <link>https://www.reddit.com/r/AskNetsec/comments/1yxze99/denied_mfa_prompts_mean_someone_already_has_the/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskNetsec/comments/1yxze99/denied_mfa_prompts_mean_someone_already_has_the/</guid>
+      <comments>https://www.reddit.com/r/AskNetsec/comments/1yxze99/denied_mfa_prompts_mean_someone_already_has_the/</comments>
+      <pubDate>Thu, 31 Dec 2026 08:46:50 +0000</pubDate>
+      <dc:creator>u/Noah_Merritt08</dc:creator>
+      <category>Other</category>
+      <description>at 5am our own Entra sign in alert caught a site manager at a construction client denying about 40 Authenticator prompts. Before the crew started, we reset their password even though nothing was approved. On their setup, a prompt only shows up after the password works, which is what I told the site manager when they asked why. We went with Guardz over Sophos for token theft and MFA fatigue detection, and it covers what can happen after a tap, while our alert watches the flood. How many denied prompts before you reset?</description>
+      <content:encoded><![CDATA[<p>at 5am our own Entra sign in alert caught a site manager at a construction client denying about 40 Authenticator prompts. Before the crew started, we reset their password even though nothing was approved. On their setup, a prompt only shows up after the password works, which is what I told the site manager when they asked why. We went with Guardz over Sophos for token theft and MFA fatigue detection, and it covers what can happen after a tap, while our alert watches the flood. How many denied prompts before you reset?</p>
+<p><a href="https://www.reddit.com/r/AskNetsec/comments/1yxze99/denied_mfa_prompts_mean_someone_already_has_the/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

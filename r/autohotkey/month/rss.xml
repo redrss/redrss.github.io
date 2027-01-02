@@ -1,0 +1,820 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/AutoHotkey: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/AutoHotkey/top/?t=month</link>
+    <description>The highest-scoring posts on r/AutoHotkey over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/AutoHotkey</category>
+    <lastBuildDate>Fri, 01 Jan 2027 15:22:01 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/autohotkey/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Learn AHK: a new YouTube channel for AutoHotkey v2 beginners (10 videos up!)</title>
+      <link>https://www.reddit.com/r/AutoHotkey/comments/1yq6agv/learn_ahk_a_new_youtube_channel_for_autohotkey_v2/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AutoHotkey/comments/1yq6agv/learn_ahk_a_new_youtube_channel_for_autohotkey_v2/</guid>
+      <comments>https://www.reddit.com/r/AutoHotkey/comments/1yq6agv/learn_ahk_a_new_youtube_channel_for_autohotkey_v2/</comments>
+      <pubDate>Mon, 21 Dec 2026 12:59:42 +0000</pubDate>
+      <dc:creator>u/xyzzy0</dc:creator>
+      <category>Resource</category>
+      <description>Hello r/AutoHotkey!
+
+Today I'm announcing my AutoHotkey v2 education channel, Learn AHK, which you can find at: youtube.com/@learnahk
+
+The channel will focus on AutoHotkey v2 scripting for absolute beginners. My plan is to create short, focused videos covering individual topics: bite-sized lessons for beginners and quick references for people looking for something specific.
+
+I started using AHKv1 several years ago and found it incredibly useful for automating office work. I benefitted a ton from the older v1 channels, like CivReborn/Hellbent for GUIs and Juho Lee's channel for basics. I wanted to build on the resources they created and help make AHK v2 equally approachable for newcomers.
+
+I'm an office professional with teaching experience who has used AHKv1 to automate Word, Excel, email correspondence, and even some "legacy" (read: old) standalone Windows applications with the fantastic UI Automation (aka UIA) external library. I plan to bring that practical experience to the channel after I cover the basics. I'm not a professional programmer, so I'll be more of a guide, not a guru, for people just getting started.
+
+I plan to cover the fundamentals, from variables all the way through to classes, GUIs, window automation, mouse movement, interaction with Word and Excel, HTTP requests, and more. My approach centers on structured instruction, practical examples, and very simple projects a bit later on.
+
+AVAILABLE NOW
+
+The first 10 videos are available now:
+
+Install AutoHotkey v2
+
+Install AutoHotkey v2
+
+VS Code Setup (with AHK extensions)
+
+VS Code Setup (with AHK extensions)
+
+Hotstrings
+
+Hotstrings
+
+Hotkeys
+
+Hotkeys
+
+Variables and Data Types
+
+Variables and Data Types
+
+Object Properties
+
+Object Properties
+
+Functions
+
+Functions
+
+Math
+
+Math
+
+GUI text controls and SetFont
+
+GUI text controls and SetFont
+
+GUI buttons
+
+GUI buttons
+
+COMING SOON
+
+Starting the first week of January, I plan to post about once per week with a new video. Upcoming videos will cover:
+
+Conditional logic and control flow
+
+Conditional logic and control flow
+
+Objects, arrays, and maps
+
+Objects, arrays, and maps
+
+Loops and timers
+
+Loops and timers
+
+Most GUI controls including radio buttons, checkboxes, and dropdowns
+
+Most GUI controls including radio buttons, checkboxes, and dropdowns
+
+Toggles
+
+Toggles
+
+I'm looking forward to contributing to the community and I'd love to hear your suggestions and ideas. If there's something you'd like to see a video on or wish you'd had for when you were learning AHK, let me know!</description>
+      <content:encoded><![CDATA[<p>Hello r/AutoHotkey!</p>
+<p>Today I&#x27;m announcing my AutoHotkey v2 education channel, Learn AHK, which you can find at: youtube.com/@learnahk</p>
+<p>The channel will focus on AutoHotkey v2 scripting for absolute beginners. My plan is to create short, focused videos covering individual topics: bite-sized lessons for beginners and quick references for people looking for something specific.</p>
+<p>I started using AHKv1 several years ago and found it incredibly useful for automating office work. I benefitted a ton from the older v1 channels, like CivReborn/Hellbent for GUIs and Juho Lee&#x27;s channel for basics. I wanted to build on the resources they created and help make AHK v2 equally approachable for newcomers.</p>
+<p>I&#x27;m an office professional with teaching experience who has used AHKv1 to automate Word, Excel, email correspondence, and even some &quot;legacy&quot; (read: old) standalone Windows applications with the fantastic UI Automation (aka UIA) external library. I plan to bring that practical experience to the channel after I cover the basics. I&#x27;m not a professional programmer, so I&#x27;ll be more of a guide, not a guru, for people just getting started.</p>
+<p>I plan to cover the fundamentals, from variables all the way through to classes, GUIs, window automation, mouse movement, interaction with Word and Excel, HTTP requests, and more. My approach centers on structured instruction, practical examples, and very simple projects a bit later on.</p>
+<p>AVAILABLE NOW</p>
+<p>The first 10 videos are available now:</p>
+<p>Install AutoHotkey v2</p>
+<p>Install AutoHotkey v2</p>
+<p>VS Code Setup (with AHK extensions)</p>
+<p>VS Code Setup (with AHK extensions)</p>
+<p>Hotstrings</p>
+<p>Hotstrings</p>
+<p>Hotkeys</p>
+<p>Hotkeys</p>
+<p>Variables and Data Types</p>
+<p>Variables and Data Types</p>
+<p>Object Properties</p>
+<p>Object Properties</p>
+<p>Functions</p>
+<p>Functions</p>
+<p>Math</p>
+<p>Math</p>
+<p>GUI text controls and SetFont</p>
+<p>GUI text controls and SetFont</p>
+<p>GUI buttons</p>
+<p>GUI buttons</p>
+<p>COMING SOON</p>
+<p>Starting the first week of January, I plan to post about once per week with a new video. Upcoming videos will cover:</p>
+<p>Conditional logic and control flow</p>
+<p>Conditional logic and control flow</p>
+<p>Objects, arrays, and maps</p>
+<p>Objects, arrays, and maps</p>
+<p>Loops and timers</p>
+<p>Loops and timers</p>
+<p>Most GUI controls including radio buttons, checkboxes, and dropdowns</p>
+<p>Most GUI controls including radio buttons, checkboxes, and dropdowns</p>
+<p>Toggles</p>
+<p>Toggles</p>
+<p>I&#x27;m looking forward to contributing to the community and I&#x27;d love to hear your suggestions and ideas. If there&#x27;s something you&#x27;d like to see a video on or wish you&#x27;d had for when you were learning AHK, let me know!</p>
+<p><a href="https://www.reddit.com/r/AutoHotkey/comments/1yq6agv/learn_ahk_a_new_youtube_channel_for_autohotkey_v2/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I finally did it! Just automated 3 hours of my work-from-home job every day.</title>
+      <link>https://www.reddit.com/r/AutoHotkey/comments/1yutvk0/i_finally_did_it_just_automated_3_hours_of_my/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AutoHotkey/comments/1yutvk0/i_finally_did_it_just_automated_3_hours_of_my/</guid>
+      <comments>https://www.reddit.com/r/AutoHotkey/comments/1yutvk0/i_finally_did_it_just_automated_3_hours_of_my/</comments>
+      <pubDate>Sun, 27 Dec 2026 14:37:59 +0000</pubDate>
+      <dc:creator>u/LonNosiop</dc:creator>
+      <category>General Question</category>
+      <description>I've been stuck on a 14-month project where I have to gather fleet equipment info from two different places and then make sure the entries in source B align with those in source A within a database. I started off with a few basic shortcuts for clicking, copying, and pasting. Then I linked them with some if WinActive and WinWaitActive commands, plus added actions to skip to the next line if something goes wrong. There’s still a bunch of manual work and some tricky parts that require thought, but the grind is mostly gone! Now, I can dedicate hours each day to learning new scripting languages, doing household chores, or just chilling with a nap or some video games when I want!
+
+I really appreciate this community for all the support over the last couple of years. AHK is incredible, and I'm so thankful I stumbled upon it!
+
+For anyone thinking about doing something similar: just a heads up, keep this to yourself. Seriously, don’t bring it up with your coworkers or boss. They probably won’t take it well and you definitely won’t see any financial rewards. I learned that the hard way last time. It’s better to use that extra time to improve your work-life balance or pick up new skills.</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve been stuck on a 14-month project where I have to gather fleet equipment info from two different places and then make sure the entries in source B align with those in source A within a database. I started off with a few basic shortcuts for clicking, copying, and pasting. Then I linked them with some if WinActive and WinWaitActive commands, plus added actions to skip to the next line if something goes wrong. There’s still a bunch of manual work and some tricky parts that require thought, but the grind is mostly gone! Now, I can dedicate hours each day to learning new scripting languages, doing household chores, or just chilling with a nap or some video games when I want!</p>
+<p>I really appreciate this community for all the support over the last couple of years. AHK is incredible, and I&#x27;m so thankful I stumbled upon it!</p>
+<p>For anyone thinking about doing something similar: just a heads up, keep this to yourself. Seriously, don’t bring it up with your coworkers or boss. They probably won’t take it well and you definitely won’t see any financial rewards. I learned that the hard way last time. It’s better to use that extra time to improve your work-life balance or pick up new skills.</p>
+<p><a href="https://www.reddit.com/r/AutoHotkey/comments/1yutvk0/i_finally_did_it_just_automated_3_hours_of_my/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I built a visual keyboard and mouse map to organize my growing collection of AutoHotkey shortcuts</title>
+      <link>https://www.reddit.com/r/AutoHotkey/comments/1yc0rpn/i_built_a_visual_keyboard_and_mouse_map_to/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AutoHotkey/comments/1yc0rpn/i_built_a_visual_keyboard_and_mouse_map_to/</guid>
+      <comments>https://www.reddit.com/r/AutoHotkey/comments/1yc0rpn/i_built_a_visual_keyboard_and_mouse_map_to/</comments>
+      <pubDate>Thu, 03 Dec 2026 18:01:09 +0000</pubDate>
+      <dc:creator>u/Trial4life</dc:creator>
+      <category>Resource</category>
+      <description>Hi everyone!
+
+A quick disclaimer for transparency: I'm not a professional software developer, and most of the code in this project was written with the help of ChatGPT. I defined the requirements, guided the development, made the design decisions, and extensively tested the application on Windows over the course of two months. I'm sharing this project primarily because I hope it can be useful to other AutoHotkey users who have encountered the same challenges I have, and because I'd love to gather feedback and discover new ideas for improvement. I'm also aware that there is room for improvement in the codebase itself, and constructive technical feedback is welcome.
+
+For years, I've enjoyed customizing my keyboard and making it work exactly the way I want.
+
+I originally started with the old Keyboard Layout Manager, which was rather cumbersome to configure and limited to character outputs. Then I discovered AutoHotkey, and that changed everything.
+
+AHK gave me the flexibility I had always wanted, but as my collection of hotkeys kept growing, I ran into a different problem: organizing them and remembering what I had assigned to each key.
+
+At one point, I was even keeping track of my shortcuts in an Excel spreadsheet. As you can imagine, that didn't scale particularly well.
+
+Eventually, I decided to build the tool I had always wanted for myself.
+
+The result is AutoHotkey Map, a free and open-source application for visually organizing and editing AutoHotkey shortcuts.
+
+Some of its main features:
+
+Interactive keyboard and mouse maps showing your assigned shortcuts.
+
+Interactive keyboard and mouse maps showing your assigned shortcuts.
+
+Support for both AHK v1.1 and v2.0.
+
+Support for both AHK v1.1 and v2.0.
+
+Custom keyboard and mouse layouts.
+
+Custom keyboard and mouse layouts.
+
+Visual layers, key remapping and application-specific hotkeys.
+
+Visual layers, key remapping and application-specific hotkeys.
+
+Keyboard-layout-specific remapping, allowing you to maintain a single AutoHotkey project across multiple PCs while sharing the same hotkeys and layers.
+
+Keyboard-layout-specific remapping, allowing you to maintain a single AutoHotkey project across multiple PCs while sharing the same hotkeys and layers.
+
+Custom character outputs and hotstrings.
+
+Custom character outputs and hotstrings.
+
+Project management, snapshots, backups and import/export.
+
+Project management, snapshots, backups and import/export.
+
+Fully local and portable operation.
+
+Fully local and portable operation.
+
+One thing that was particularly important to me is that the underlying scripts remain native AutoHotkey files. You can still edit them externally and run them independently of the application.
+
+Since the project grew out of my own needs and years of using AHK, some design decisions might not suit everyone's workflow, and there are probably things that could have been implemented differently.
+
+I've now reached a point where I'm satisfied with the project and feel comfortable sharing it publicly. It's currently in its 1.0.0 release candidate stage.
+
+GitHub: https://github.com/Trial4life/AutoHotkey-Map
+
+Download: https://github.com/Trial4life/AutoHotkey-Map/releases
+
+I'd love to hear from other AHK users, especially those who maintain large collections of shortcuts.
+
+Is this something you would find useful? How do you currently organize your hotkeys? Are there any limitations or design choices that you think could be improved?
+
+Any feedback, suggestions or bug reports would be greatly appreciated before moving to the stable 1.0.0 release.
+
+Thanks!</description>
+      <content:encoded><![CDATA[<p>Hi everyone!</p>
+<p>A quick disclaimer for transparency: I&#x27;m not a professional software developer, and most of the code in this project was written with the help of ChatGPT. I defined the requirements, guided the development, made the design decisions, and extensively tested the application on Windows over the course of two months. I&#x27;m sharing this project primarily because I hope it can be useful to other AutoHotkey users who have encountered the same challenges I have, and because I&#x27;d love to gather feedback and discover new ideas for improvement. I&#x27;m also aware that there is room for improvement in the codebase itself, and constructive technical feedback is welcome.</p>
+<p>For years, I&#x27;ve enjoyed customizing my keyboard and making it work exactly the way I want.</p>
+<p>I originally started with the old Keyboard Layout Manager, which was rather cumbersome to configure and limited to character outputs. Then I discovered AutoHotkey, and that changed everything.</p>
+<p>AHK gave me the flexibility I had always wanted, but as my collection of hotkeys kept growing, I ran into a different problem: organizing them and remembering what I had assigned to each key.</p>
+<p>At one point, I was even keeping track of my shortcuts in an Excel spreadsheet. As you can imagine, that didn&#x27;t scale particularly well.</p>
+<p>Eventually, I decided to build the tool I had always wanted for myself.</p>
+<p>The result is AutoHotkey Map, a free and open-source application for visually organizing and editing AutoHotkey shortcuts.</p>
+<p>Some of its main features:</p>
+<p>Interactive keyboard and mouse maps showing your assigned shortcuts.</p>
+<p>Interactive keyboard and mouse maps showing your assigned shortcuts.</p>
+<p>Support for both AHK v1.1 and v2.0.</p>
+<p>Support for both AHK v1.1 and v2.0.</p>
+<p>Custom keyboard and mouse layouts.</p>
+<p>Custom keyboard and mouse layouts.</p>
+<p>Visual layers, key remapping and application-specific hotkeys.</p>
+<p>Visual layers, key remapping and application-specific hotkeys.</p>
+<p>Keyboard-layout-specific remapping, allowing you to maintain a single AutoHotkey project across multiple PCs while sharing the same hotkeys and layers.</p>
+<p>Keyboard-layout-specific remapping, allowing you to maintain a single AutoHotkey project across multiple PCs while sharing the same hotkeys and layers.</p>
+<p>Custom character outputs and hotstrings.</p>
+<p>Custom character outputs and hotstrings.</p>
+<p>Project management, snapshots, backups and import/export.</p>
+<p>Project management, snapshots, backups and import/export.</p>
+<p>Fully local and portable operation.</p>
+<p>Fully local and portable operation.</p>
+<p>One thing that was particularly important to me is that the underlying scripts remain native AutoHotkey files. You can still edit them externally and run them independently of the application.</p>
+<p>Since the project grew out of my own needs and years of using AHK, some design decisions might not suit everyone&#x27;s workflow, and there are probably things that could have been implemented differently.</p>
+<p>I&#x27;ve now reached a point where I&#x27;m satisfied with the project and feel comfortable sharing it publicly. It&#x27;s currently in its 1.0.0 release candidate stage.</p>
+<p>GitHub: https://github.com/Trial4life/AutoHotkey-Map</p>
+<p>Download: https://github.com/Trial4life/AutoHotkey-Map/releases</p>
+<p>I&#x27;d love to hear from other AHK users, especially those who maintain large collections of shortcuts.</p>
+<p>Is this something you would find useful? How do you currently organize your hotkeys? Are there any limitations or design choices that you think could be improved?</p>
+<p>Any feedback, suggestions or bug reports would be greatly appreciated before moving to the stable 1.0.0 release.</p>
+<p>Thanks!</p>
+<p><a href="https://www.reddit.com/r/AutoHotkey/comments/1yc0rpn/i_built_a_visual_keyboard_and_mouse_map_to/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I turned my AutoHotkey v2 setup into an open-source modular Windows Command Center + local WebUI (InfaHub-AHK v4.0.0)</title>
+      <link>https://www.reddit.com/r/AutoHotkey/comments/1yi90va/i_turned_my_autohotkey_v2_setup_into_an/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AutoHotkey/comments/1yi90va/i_turned_my_autohotkey_v2_setup_into_an/</guid>
+      <comments>https://www.reddit.com/r/AutoHotkey/comments/1yi90va/i_turned_my_autohotkey_v2_setup_into_an/</comments>
+      <pubDate>Fri, 11 Dec 2026 11:12:34 +0000</pubDate>
+      <dc:creator>u/infamousmykol</dc:creator>
+      <category>v1 Tool / Script Share</category>
+      <description>Hey everyone! After months of building and refining my personal AutoHotkey v2 scripts, I cleaned everything up, stripped out all personal configs, and released InfaHub-AHK v4.0.0 (MIT License) for anyone to use or customize. Instead of juggling dozens of separate .ahk scripts, it bundles 122+ hotkeys &amp; text-expansion hotstrings, themed native Windows popups (Dark Obsidian / Light Modern, synced live), and a single-window local Node.js WebUI (--app mode) organized into 7 workspaces:
+
+⚡ Commands Palette (Ctrl + Win + A): Browse, search, launch, and rebind every hotkey/hotstring in the suite, capture physical key combos (including Win + mouse wheel), detect conflicts, create new .ahk modules right from the sidebar (+ New .ahk), or import existing external .ahk scripts dynamically (Ctrl + Win + I) with automatic #Include + reload.
+
+⚡ Commands Palette (Ctrl + Win + A): Browse, search, launch, and rebind every hotkey/hotstring in the suite, capture physical key combos (including Win + mouse wheel), detect conflicts, create new .ahk modules right from the sidebar (+ New .ahk), or import existing external .ahk scripts dynamically (Ctrl + Win + I) with automatic #Include + reload.
+
+✅ Unified Productivity Hub:
+
+✅ Unified Productivity Hub:
+
+Tasks &amp; Watchlist: List, drag-and-drop Kanban, Calendar, natural quick-add (#tag, !high, @today), and browser tab smart-capture.
+
+Tasks &amp; Watchlist: List, drag-and-drop Kanban, Calendar, natural quick-add (#tag, !high, @today), and browser tab smart-capture.
+
+Focus Timer: Wall-clock Pomodoro &amp; Stopwatch with daily cycle tracking, customizable breaks/chimes, 7-day analytics, and automatic Obsidian export.
+
+Focus Timer: Wall-clock Pomodoro &amp; Stopwatch with daily cycle tracking, customizable breaks/chimes, 7-day analytics, and automatic Obsidian export.
+
+Obsidian Integration: Quick Capture to Inbox.md, Daily Logger, Study Note generator, live Snippets.md viewer, and configurable Markdown export formats (bullet, table, checklist).
+
+Obsidian Integration: Quick Capture to Inbox.md, Daily Logger, Study Note generator, live Snippets.md viewer, and configurable Markdown export formats (bullet, table, checklist).
+
+🎧 Media &amp; Streaming Hub: Global Windows Media controls + customizable Audio/Video streaming dock + optional LAN/VPN Media Server card (Jellyfin/Plex).
+
+🎧 Media &amp; Streaming Hub: Global Windows Media controls + customizable Audio/Video streaming dock + optional LAN/VPN Media Server card (Jellyfin/Plex).
+
+🖥️ Devices &amp; Services Monitor: Track unlimited devices (Android via ADB/scrcpy, Linux/Raspberry Pi/NAS via SSH/Docker, Windows via RDP/Wake-on-LAN, Routers), 20 1-click service templates, and a local Dev Port Killer.
+
+🖥️ Devices &amp; Services Monitor: Track unlimited devices (Android via ADB/scrcpy, Linux/Raspberry Pi/NAS via SSH/Docker, Windows via RDP/Wake-on-LAN, Routers), 20 1-click service templates, and a local Dev Port Killer.
+
+💻 Shell &amp; SSH Manager: Card &amp; raw editor for PowerShell $PROFILE (auto .bak backups) + ~/.ssh/config manager + 16 universal presets.
+
+💻 Shell &amp; SSH Manager: Card &amp; raw editor for PowerShell $PROFILE (auto .bak backups) + ~/.ssh/config manager + 16 universal presets.
+
+🔋 PC, Processes &amp; Disks: Battery health/wear &amp; calibration tracker, 1-click powercfg reports (Battery, SleepStudy, Energy Report), Live Process Manager, and disk/temp cleanup tools.
+
+🔋 PC, Processes &amp; Disks: Battery health/wear &amp; calibration tracker, 1-click powercfg reports (Battery, SleepStudy, Energy Report), Live Process Manager, and disk/temp cleanup tools.
+
+⚙️ Settings &amp; Backup: Live Dark / Light theme toggle (applies to both WebUI and native AHK popups/context menus), EN / IT bilingual UI, dependency checklist, and scheduled .zip + optional rclone cloud backups. Everything is 100% local-first and .gitignore-safe (personal hotstrings live in private/Personal.ahk, with *.example.ahk templates provided).
+
+⚙️ Settings &amp; Backup: Live Dark / Light theme toggle (applies to both WebUI and native AHK popups/context menus), EN / IT bilingual UI, dependency checklist, and scheduled .zip + optional rclone cloud backups. Everything is 100% local-first and .gitignore-safe (personal hotstrings live in private/Personal.ahk, with *.example.ahk templates provided).
+
+GitHub Repo: https://github.com/Infamousmick/InfaHub-AHK
+
+GitHub Repo: https://github.com/Infamousmick/InfaHub-AHK
+
+Latest Release: https://github.com/Infamousmick/InfaHub-AHK/releases/latest
+
+Latest Release: https://github.com/Infamousmick/InfaHub-AHK/releases/latest
+
+Would love any feedback, bug reports, or ideas for future modules!</description>
+      <content:encoded><![CDATA[<p>Hey everyone! After months of building and refining my personal AutoHotkey v2 scripts, I cleaned everything up, stripped out all personal configs, and released InfaHub-AHK v4.0.0 (MIT License) for anyone to use or customize. Instead of juggling dozens of separate .ahk scripts, it bundles 122+ hotkeys &amp; text-expansion hotstrings, themed native Windows popups (Dark Obsidian / Light Modern, synced live), and a single-window local Node.js WebUI (--app mode) organized into 7 workspaces:</p>
+<p>⚡ Commands Palette (Ctrl + Win + A): Browse, search, launch, and rebind every hotkey/hotstring in the suite, capture physical key combos (including Win + mouse wheel), detect conflicts, create new .ahk modules right from the sidebar (+ New .ahk), or import existing external .ahk scripts dynamically (Ctrl + Win + I) with automatic #Include + reload.</p>
+<p>⚡ Commands Palette (Ctrl + Win + A): Browse, search, launch, and rebind every hotkey/hotstring in the suite, capture physical key combos (including Win + mouse wheel), detect conflicts, create new .ahk modules right from the sidebar (+ New .ahk), or import existing external .ahk scripts dynamically (Ctrl + Win + I) with automatic #Include + reload.</p>
+<p>✅ Unified Productivity Hub:</p>
+<p>✅ Unified Productivity Hub:</p>
+<p>Tasks &amp; Watchlist: List, drag-and-drop Kanban, Calendar, natural quick-add (#tag, !high, @today), and browser tab smart-capture.</p>
+<p>Tasks &amp; Watchlist: List, drag-and-drop Kanban, Calendar, natural quick-add (#tag, !high, @today), and browser tab smart-capture.</p>
+<p>Focus Timer: Wall-clock Pomodoro &amp; Stopwatch with daily cycle tracking, customizable breaks/chimes, 7-day analytics, and automatic Obsidian export.</p>
+<p>Focus Timer: Wall-clock Pomodoro &amp; Stopwatch with daily cycle tracking, customizable breaks/chimes, 7-day analytics, and automatic Obsidian export.</p>
+<p>Obsidian Integration: Quick Capture to Inbox.md, Daily Logger, Study Note generator, live Snippets.md viewer, and configurable Markdown export formats (bullet, table, checklist).</p>
+<p>Obsidian Integration: Quick Capture to Inbox.md, Daily Logger, Study Note generator, live Snippets.md viewer, and configurable Markdown export formats (bullet, table, checklist).</p>
+<p>🎧 Media &amp; Streaming Hub: Global Windows Media controls + customizable Audio/Video streaming dock + optional LAN/VPN Media Server card (Jellyfin/Plex).</p>
+<p>🎧 Media &amp; Streaming Hub: Global Windows Media controls + customizable Audio/Video streaming dock + optional LAN/VPN Media Server card (Jellyfin/Plex).</p>
+<p>🖥️ Devices &amp; Services Monitor: Track unlimited devices (Android via ADB/scrcpy, Linux/Raspberry Pi/NAS via SSH/Docker, Windows via RDP/Wake-on-LAN, Routers), 20 1-click service templates, and a local Dev Port Killer.</p>
+<p>🖥️ Devices &amp; Services Monitor: Track unlimited devices (Android via ADB/scrcpy, Linux/Raspberry Pi/NAS via SSH/Docker, Windows via RDP/Wake-on-LAN, Routers), 20 1-click service templates, and a local Dev Port Killer.</p>
+<p>💻 Shell &amp; SSH Manager: Card &amp; raw editor for PowerShell $PROFILE (auto .bak backups) + ~/.ssh/config manager + 16 universal presets.</p>
+<p>💻 Shell &amp; SSH Manager: Card &amp; raw editor for PowerShell $PROFILE (auto .bak backups) + ~/.ssh/config manager + 16 universal presets.</p>
+<p>🔋 PC, Processes &amp; Disks: Battery health/wear &amp; calibration tracker, 1-click powercfg reports (Battery, SleepStudy, Energy Report), Live Process Manager, and disk/temp cleanup tools.</p>
+<p>🔋 PC, Processes &amp; Disks: Battery health/wear &amp; calibration tracker, 1-click powercfg reports (Battery, SleepStudy, Energy Report), Live Process Manager, and disk/temp cleanup tools.</p>
+<p>⚙️ Settings &amp; Backup: Live Dark / Light theme toggle (applies to both WebUI and native AHK popups/context menus), EN / IT bilingual UI, dependency checklist, and scheduled .zip + optional rclone cloud backups. Everything is 100% local-first and .gitignore-safe (personal hotstrings live in private/Personal.ahk, with *.example.ahk templates provided).</p>
+<p>⚙️ Settings &amp; Backup: Live Dark / Light theme toggle (applies to both WebUI and native AHK popups/context menus), EN / IT bilingual UI, dependency checklist, and scheduled .zip + optional rclone cloud backups. Everything is 100% local-first and .gitignore-safe (personal hotstrings live in private/Personal.ahk, with *.example.ahk templates provided).</p>
+<p>GitHub Repo: https://github.com/Infamousmick/InfaHub-AHK</p>
+<p>GitHub Repo: https://github.com/Infamousmick/InfaHub-AHK</p>
+<p>Latest Release: https://github.com/Infamousmick/InfaHub-AHK/releases/latest</p>
+<p>Latest Release: https://github.com/Infamousmick/InfaHub-AHK/releases/latest</p>
+<p>Would love any feedback, bug reports, or ideas for future modules!</p>
+<p><a href="https://www.reddit.com/r/AutoHotkey/comments/1yi90va/i_turned_my_autohotkey_v2_setup_into_an/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>The small things I can do with AHK matter the most</title>
+      <link>https://www.reddit.com/r/AutoHotkey/comments/1yrrfkv/the_small_things_i_can_do_with_ahk_matter_the_most/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AutoHotkey/comments/1yrrfkv/the_small_things_i_can_do_with_ahk_matter_the_most/</guid>
+      <comments>https://www.reddit.com/r/AutoHotkey/comments/1yrrfkv/the_small_things_i_can_do_with_ahk_matter_the_most/</comments>
+      <pubDate>Wed, 23 Dec 2026 11:45:16 +0000</pubDate>
+      <dc:creator>u/von_Elsewhere</dc:creator>
+      <category>Meta / Discussion</category>
+      <description>I've noticed that the most use among all scripts I've written with AHKv2 goes to very small and simple things that make my interaction with my OS and apps easier, especially with mouse. Like these are my most used stuff that AHK allows me to do:
+
+open File Explorer on middle click on the taskbar where there are no icons
+
+open File Explorer on middle click on the taskbar where there are no icons
+
+fixed most of right click menus so that I only need one click - opens on downclick, chooses an option on upclick
+
+fixed most of right click menus so that I only need one click - opens on downclick, chooses an option on upclick
+
+minimize a window on mmb click on the title bar
+
+minimize a window on mmb click on the title bar
+
+switch virtual desktops with xb1 drag left/right
+
+switch virtual desktops with xb1 drag left/right
+
+bring mouse cursor to upper left corner of the screen with a proper velocity to open Task View (so called hot corners, disabled for full screen apps)
+
+bring mouse cursor to upper left corner of the screen with a proper velocity to open Task View (so called hot corners, disabled for full screen apps)
+
+hide/show task bar completely with mmb click at the very bottom of the screen
+
+hide/show task bar completely with mmb click at the very bottom of the screen
+
+copy text with mmb click when holding lmb and the cursor is a caret (drag to select and click mmb to copy), paste where the mouse cursor is with a stationary mmb click when the cursor is a caret (lmb click + ctrl-v)
+
+copy text with mmb click when holding lmb and the cursor is a caret (drag to select and click mmb to copy), paste where the mouse cursor is with a stationary mmb click when the cursor is a caret (lmb click + ctrl-v)
+
+Mouse integrations for everyday tools, e.g.
+    
+        
+      
+      win-ctrl-mmb -&gt; PowerToys text extractor
+    
+    
+      
+      win-shift-mmb -&gt; ShareX screen snip
+    
+    
+      
+      win-mmb -&gt; PowerToys mouse crosshairs
+    
+    
+      
+      win-rmb -&gt; PowerToys set always on top, for the window under the mouse cursor
+
+Mouse integrations for everyday tools, e.g.
+
+win-ctrl-mmb -&gt; PowerToys text extractor
+
+win-ctrl-mmb -&gt; PowerToys text extractor
+
+win-shift-mmb -&gt; ShareX screen snip
+
+win-shift-mmb -&gt; ShareX screen snip
+
+win-mmb -&gt; PowerToys mouse crosshairs
+
+win-mmb -&gt; PowerToys mouse crosshairs
+
+win-rmb -&gt; PowerToys set always on top, for the window under the mouse cursor
+
+win-rmb -&gt; PowerToys set always on top, for the window under the mouse cursor
+
+Most of these have been totally improvised with procedural programming when I got the idea and then honed as I use them when necessary.
+
+What are your little things done with AHK that bring you joy?</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve noticed that the most use among all scripts I&#x27;ve written with AHKv2 goes to very small and simple things that make my interaction with my OS and apps easier, especially with mouse. Like these are my most used stuff that AHK allows me to do:</p>
+<p>open File Explorer on middle click on the taskbar where there are no icons</p>
+<p>open File Explorer on middle click on the taskbar where there are no icons</p>
+<p>fixed most of right click menus so that I only need one click - opens on downclick, chooses an option on upclick</p>
+<p>fixed most of right click menus so that I only need one click - opens on downclick, chooses an option on upclick</p>
+<p>minimize a window on mmb click on the title bar</p>
+<p>minimize a window on mmb click on the title bar</p>
+<p>switch virtual desktops with xb1 drag left/right</p>
+<p>switch virtual desktops with xb1 drag left/right</p>
+<p>bring mouse cursor to upper left corner of the screen with a proper velocity to open Task View (so called hot corners, disabled for full screen apps)</p>
+<p>bring mouse cursor to upper left corner of the screen with a proper velocity to open Task View (so called hot corners, disabled for full screen apps)</p>
+<p>hide/show task bar completely with mmb click at the very bottom of the screen</p>
+<p>hide/show task bar completely with mmb click at the very bottom of the screen</p>
+<p>copy text with mmb click when holding lmb and the cursor is a caret (drag to select and click mmb to copy), paste where the mouse cursor is with a stationary mmb click when the cursor is a caret (lmb click + ctrl-v)</p>
+<p>copy text with mmb click when holding lmb and the cursor is a caret (drag to select and click mmb to copy), paste where the mouse cursor is with a stationary mmb click when the cursor is a caret (lmb click + ctrl-v)</p>
+<p>Mouse integrations for everyday tools, e.g.
+    
+        
+      
+      win-ctrl-mmb -&gt; PowerToys text extractor
+    
+    
+      
+      win-shift-mmb -&gt; ShareX screen snip
+    
+    
+      
+      win-mmb -&gt; PowerToys mouse crosshairs
+    
+    
+      
+      win-rmb -&gt; PowerToys set always on top, for the window under the mouse cursor</p>
+<p>Mouse integrations for everyday tools, e.g.</p>
+<p>win-ctrl-mmb -&gt; PowerToys text extractor</p>
+<p>win-ctrl-mmb -&gt; PowerToys text extractor</p>
+<p>win-shift-mmb -&gt; ShareX screen snip</p>
+<p>win-shift-mmb -&gt; ShareX screen snip</p>
+<p>win-mmb -&gt; PowerToys mouse crosshairs</p>
+<p>win-mmb -&gt; PowerToys mouse crosshairs</p>
+<p>win-rmb -&gt; PowerToys set always on top, for the window under the mouse cursor</p>
+<p>win-rmb -&gt; PowerToys set always on top, for the window under the mouse cursor</p>
+<p>Most of these have been totally improvised with procedural programming when I got the idea and then honed as I use them when necessary.</p>
+<p>What are your little things done with AHK that bring you joy?</p>
+<p><a href="https://www.reddit.com/r/AutoHotkey/comments/1yrrfkv/the_small_things_i_can_do_with_ahk_matter_the_most/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>v2.0.36 has released</title>
+      <link>https://www.reddit.com/r/AutoHotkey/comments/1ywgo70/v2036_has_released/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AutoHotkey/comments/1ywgo70/v2036_has_released/</guid>
+      <comments>https://www.reddit.com/r/AutoHotkey/comments/1ywgo70/v2036_has_released/</comments>
+      <pubDate>Tue, 29 Dec 2026 13:58:45 +0000</pubDate>
+      <dc:creator>u/UndeadPacer1987</dc:creator>
+      <category>Resource</category>
+      <description>Download: https://www.autohotkey.com/download/ahk-v2.exe
+
+Fixed StatusBarGetText/Wait crashing if the bar part is owner-drawn.Fixed undefined behavior or crashes on exit if a Menu is referenced only by its item's callback.Fixed undefined behavior or crashes in Format when:
+
+A width/precision specifier exceeds 2**31.
+
+A width/precision specifier exceeds 2**31.
+
+Total length exceeds 2**31 characters on x64 or 2**31-1 characters on x86.
+
+Total length exceeds 2**31 characters on x64 or 2**31-1 characters on x86.
+
+The precision specifier for an integer exceeds the available memory (4 bytes per digit). There is now an upper limit of 256 digits to guarantee safe behavior in low memory conditions. This applies only when the type specifier is any of "diouxX". It does not apply to the width specifier.
+
+The precision specifier for an integer exceeds the available memory (4 bytes per digit). There is now an upper limit of 256 digits to guarantee safe behavior in low memory conditions. This applies only when the type specifier is any of "diouxX". It does not apply to the width specifier.
+
+Fixes contributed by HotKeyIt in PR #393:
+
+Fixed file functions using an undefined path if GetFullPathName fails, such as if the path is too long or consists of only spaces. This affected FileCopy, FileMove, DirMove, DirCopy, DirDelete, FileRecycle, FileCreateShortcut, FileInstall, TraySetIcon, #Include and the Ini functions.Fixed RegDeleteKey failing if a subkey's name has 255 characters.Fixed RegCreateKey() overwriting the current value of a registry loop (and potentially crashing).Fixed SoundGetName crashing if the component's index is 0 (which is invalid).Fixed a memory leak in the Sound functions when searching for a component by name.Fixed StatusBarWait leaking a process handle and memory if the text matched or the wait timed out.Fixed StatusBarWait to throw instead of returning 1 if the text couldn't be read.Fixed ComObjConnect to release the event sink immediately if connecting fails, so that subsequent attempts are not silently ignored.Fixed ImageSearch destroying the icon of "HICON:*handle", and not deleting the temporary bitmap created from the icon.Fixed ControlGetItems writing one character past the end of its buffer if the control returned a string longer than expected.Fixed Drive functions to not accept "ax\" as a drive letter.Fixed a buffer overrun in the Drive functions when the path is exactly 259 characters.Fixed A_Clipboard containing undefined characters after a file name if it exceeds 998 characters.Fixed Shutdown leaking a token handle.Fixed DirSelect leaking memory if a root directory is specified or the dialog is cancelled.Fixed LoadPicture loading and not freeing gdiplus.dll if the image had already been loaded by other means.Fixed Round overflowing a buffer if the result has more than 255 characters.Fixed Min and Max not properly validating the type of each parameter after the first parameter.Fixed SubStr, StrReplace and RegExReplace returning a pointer to volatile stack memory if the haystack is a number which isn't in a variable and no replacements are made.Fixed SplitPath reading past the end of the input string if it is empty.Fixed FileRead returning no value for text larger than 2 GB.Fixed OnMessage and similar functions skipping a callback if one callback added and removed another callback.Fixed Gui events allowing a second thread after a callback removes itself.Fixed crashes when a Gui is destroyed by one of its own events or messages.Fixed static variable initializers being evaluated more than once if used as the target of a gotoor break out of a nested loop above it, or if the function had called itself in a loop above it.Fixed a crash at load time if a fat arrow function has a non-constant parameter default. This happened if the statement which contains the function is directly under If/Else/Loop or similar (without braces) or is the condition of else if.Fixed CallbackCreate erroneously releasing the function if ParamCount exceeds 31 on x86 (immediately prior to throwing the expected error).Fixed Sort crashing or mixing up options if its sorting callback recursively calls Sort.Fixed a dangling pointer after a temporary breakpoint is hit in a fat arrow function.Fixed use of freed memory if __Delete is called at exit and a reference to a global or static variable had been taken with &amp;amp;var.
+
+lexikos cooked again. 👀</description>
+      <content:encoded><![CDATA[<p>Download: https://www.autohotkey.com/download/ahk-v2.exe</p>
+<p>Fixed StatusBarGetText/Wait crashing if the bar part is owner-drawn.Fixed undefined behavior or crashes on exit if a Menu is referenced only by its item&#x27;s callback.Fixed undefined behavior or crashes in Format when:</p>
+<p>A width/precision specifier exceeds 2**31.</p>
+<p>A width/precision specifier exceeds 2**31.</p>
+<p>Total length exceeds 2**31 characters on x64 or 2**31-1 characters on x86.</p>
+<p>Total length exceeds 2**31 characters on x64 or 2**31-1 characters on x86.</p>
+<p>The precision specifier for an integer exceeds the available memory (4 bytes per digit). There is now an upper limit of 256 digits to guarantee safe behavior in low memory conditions. This applies only when the type specifier is any of &quot;diouxX&quot;. It does not apply to the width specifier.</p>
+<p>The precision specifier for an integer exceeds the available memory (4 bytes per digit). There is now an upper limit of 256 digits to guarantee safe behavior in low memory conditions. This applies only when the type specifier is any of &quot;diouxX&quot;. It does not apply to the width specifier.</p>
+<p>Fixes contributed by HotKeyIt in PR #393:</p>
+<p>Fixed file functions using an undefined path if GetFullPathName fails, such as if the path is too long or consists of only spaces. This affected FileCopy, FileMove, DirMove, DirCopy, DirDelete, FileRecycle, FileCreateShortcut, FileInstall, TraySetIcon, #Include and the Ini functions.Fixed RegDeleteKey failing if a subkey&#x27;s name has 255 characters.Fixed RegCreateKey() overwriting the current value of a registry loop (and potentially crashing).Fixed SoundGetName crashing if the component&#x27;s index is 0 (which is invalid).Fixed a memory leak in the Sound functions when searching for a component by name.Fixed StatusBarWait leaking a process handle and memory if the text matched or the wait timed out.Fixed StatusBarWait to throw instead of returning 1 if the text couldn&#x27;t be read.Fixed ComObjConnect to release the event sink immediately if connecting fails, so that subsequent attempts are not silently ignored.Fixed ImageSearch destroying the icon of &quot;HICON:*handle&quot;, and not deleting the temporary bitmap created from the icon.Fixed ControlGetItems writing one character past the end of its buffer if the control returned a string longer than expected.Fixed Drive functions to not accept &quot;ax\&quot; as a drive letter.Fixed a buffer overrun in the Drive functions when the path is exactly 259 characters.Fixed A_Clipboard containing undefined characters after a file name if it exceeds 998 characters.Fixed Shutdown leaking a token handle.Fixed DirSelect leaking memory if a root directory is specified or the dialog is cancelled.Fixed LoadPicture loading and not freeing gdiplus.dll if the image had already been loaded by other means.Fixed Round overflowing a buffer if the result has more than 255 characters.Fixed Min and Max not properly validating the type of each parameter after the first parameter.Fixed SubStr, StrReplace and RegExReplace returning a pointer to volatile stack memory if the haystack is a number which isn&#x27;t in a variable and no replacements are made.Fixed SplitPath reading past the end of the input string if it is empty.Fixed FileRead returning no value for text larger than 2 GB.Fixed OnMessage and similar functions skipping a callback if one callback added and removed another callback.Fixed Gui events allowing a second thread after a callback removes itself.Fixed crashes when a Gui is destroyed by one of its own events or messages.Fixed static variable initializers being evaluated more than once if used as the target of a gotoor break out of a nested loop above it, or if the function had called itself in a loop above it.Fixed a crash at load time if a fat arrow function has a non-constant parameter default. This happened if the statement which contains the function is directly under If/Else/Loop or similar (without braces) or is the condition of else if.Fixed CallbackCreate erroneously releasing the function if ParamCount exceeds 31 on x86 (immediately prior to throwing the expected error).Fixed Sort crashing or mixing up options if its sorting callback recursively calls Sort.Fixed a dangling pointer after a temporary breakpoint is hit in a fat arrow function.Fixed use of freed memory if __Delete is called at exit and a reference to a global or static variable had been taken with &amp;amp;var.</p>
+<p>lexikos cooked again. 👀</p>
+<p><a href="https://www.reddit.com/r/AutoHotkey/comments/1ywgo70/v2036_has_released/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>2.0.34 has been released</title>
+      <link>https://www.reddit.com/r/AutoHotkey/comments/1yi6cnl/2034_has_been_released/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AutoHotkey/comments/1yi6cnl/2034_has_been_released/</guid>
+      <comments>https://www.reddit.com/r/AutoHotkey/comments/1yi6cnl/2034_has_been_released/</comments>
+      <pubDate>Fri, 11 Dec 2026 08:14:05 +0000</pubDate>
+      <dc:creator>u/Keeyra_</dc:creator>
+      <category>Meta / Discussion</category>
+      <description>Fixed setup.exe failing on systems where ZIP folder support is disabled (since v2.0.33).
+
+Fixed setup.exe failing on systems where ZIP folder support is disabled (since v2.0.33).
+
+Fixed UX\install-ahk2exe.ahk and UX\install-version.ahk to fall back to Expand-Archive (PowerShell 5.0+) on systems where ZIP folder support is disabled. This is expected to work by default on Windows 10 and later. Earlier OS versions are not fully supported and may require specific updates.
+
+Fixed UX\install-ahk2exe.ahk and UX\install-version.ahk to fall back to Expand-Archive (PowerShell 5.0+) on systems where ZIP folder support is disabled. This is expected to work by default on Windows 10 and later. Earlier OS versions are not fully supported and may require specific updates.</description>
+      <content:encoded><![CDATA[<p>Fixed setup.exe failing on systems where ZIP folder support is disabled (since v2.0.33).</p>
+<p>Fixed setup.exe failing on systems where ZIP folder support is disabled (since v2.0.33).</p>
+<p>Fixed UX\install-ahk2exe.ahk and UX\install-version.ahk to fall back to Expand-Archive (PowerShell 5.0+) on systems where ZIP folder support is disabled. This is expected to work by default on Windows 10 and later. Earlier OS versions are not fully supported and may require specific updates.</p>
+<p>Fixed UX\install-ahk2exe.ahk and UX\install-version.ahk to fall back to Expand-Archive (PowerShell 5.0+) on systems where ZIP folder support is disabled. This is expected to work by default on Windows 10 and later. Earlier OS versions are not fully supported and may require specific updates.</p>
+<p><a href="https://www.reddit.com/r/AutoHotkey/comments/1yi6cnl/2034_has_been_released/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>2.0.35 has been released</title>
+      <link>https://www.reddit.com/r/AutoHotkey/comments/1yoh2o7/2035_has_been_released/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AutoHotkey/comments/1yoh2o7/2035_has_been_released/</guid>
+      <comments>https://www.reddit.com/r/AutoHotkey/comments/1yoh2o7/2035_has_been_released/</comments>
+      <pubDate>Sat, 19 Dec 2026 06:27:01 +0000</pubDate>
+      <dc:creator>u/Keeyra_</dc:creator>
+      <category>Meta / Discussion</category>
+      <description>Fixed FileExist returning blank when file is locked.
+
+Fixed FileExist returning blank when file is locked.
+
+Fixed FileGetTime and FileGetSize to reject paths with wildcards.
+
+Fixed FileGetTime and FileGetSize to reject paths with wildcards.
+
+Fixed FileGetAttrib failing when file is locked.
+
+Fixed FileGetAttrib failing when file is locked.
+
+Fixed Mod(-0x8000000000000000, -1) raising a Critical Error on x64.
+
+Fixed Mod(-0x8000000000000000, -1) raising a Critical Error on x64.</description>
+      <content:encoded><![CDATA[<p>Fixed FileExist returning blank when file is locked.</p>
+<p>Fixed FileExist returning blank when file is locked.</p>
+<p>Fixed FileGetTime and FileGetSize to reject paths with wildcards.</p>
+<p>Fixed FileGetTime and FileGetSize to reject paths with wildcards.</p>
+<p>Fixed FileGetAttrib failing when file is locked.</p>
+<p>Fixed FileGetAttrib failing when file is locked.</p>
+<p>Fixed Mod(-0x8000000000000000, -1) raising a Critical Error on x64.</p>
+<p>Fixed Mod(-0x8000000000000000, -1) raising a Critical Error on x64.</p>
+<p><a href="https://www.reddit.com/r/AutoHotkey/comments/1yoh2o7/2035_has_been_released/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What's the smallest script you use every single day?</title>
+      <link>https://www.reddit.com/r/AutoHotkey/comments/1yve9j1/whats_the_smallest_script_you_use_every_single_day/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AutoHotkey/comments/1yve9j1/whats_the_smallest_script_you_use_every_single_day/</guid>
+      <comments>https://www.reddit.com/r/AutoHotkey/comments/1yve9j1/whats_the_smallest_script_you_use_every_single_day/</comments>
+      <pubDate>Mon, 28 Dec 2026 06:17:13 +0000</pubDate>
+      <dc:creator>u/Unlucky-Drink-4454</dc:creator>
+      <category>Meta / Discussion</category>
+      <description>The tiny one, a few lines at most, that you'd miss within an hour if it stopped running. Post the code if it's short.</description>
+      <content:encoded><![CDATA[<p>The tiny one, a few lines at most, that you&#x27;d miss within an hour if it stopped running. Post the code if it&#x27;s short.</p>
+<p><a href="https://www.reddit.com/r/AutoHotkey/comments/1yve9j1/whats_the_smallest_script_you_use_every_single_day/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Unified Assist based on AHK V2</title>
+      <link>https://www.reddit.com/r/AutoHotkey/comments/1ytv8n7/unified_assist_based_on_ahk_v2/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AutoHotkey/comments/1ytv8n7/unified_assist_based_on_ahk_v2/</guid>
+      <comments>https://www.reddit.com/r/AutoHotkey/comments/1ytv8n7/unified_assist_based_on_ahk_v2/</comments>
+      <pubDate>Sat, 26 Dec 2026 07:53:34 +0000</pubDate>
+      <dc:creator>u/rabbit_says</dc:creator>
+      <category>v2 Tool / Script Share</category>
+      <description>So I have been using the ahk v1 for fair amount of years and there were multiple scripts in daily simple automations. Which was fine and cool but why stop why ai can do more.
+
+With the availabilty of the AI I could make or experiement which weren't possible so here I'm presenting Unified Assist V2. V2 is the iteration of my earlier v1 scripts now remde in the v2 and actually nicesly packaged and integrated in one program rather then 10 scripts running.
+
+So the goal is simple, make a automation tool entirely based on the ahk or the built in windows dll / calls. Never duplicate the feature which already exist in another program like Powertoys or Sharex so there won't be any screenshot feature in this.
+
+This tool is to compliment the other tools rather then doing replacing them.
+
+Repo Link: https://github.com/AneesAmjad/Unified-Assist-V2/
+
+Current Modules at this momemt:
+
+Action Chains
+
+Action Chains
+
+Action Palette
+
+Action Palette
+
+Advanced Calculator
+
+Advanced Calculator
+
+Archive Files
+
+Archive Files
+
+Automation
+
+Automation
+
+Clipboard Queue
+
+Clipboard Queue
+
+Explorer Context Menu
+
+Explorer Context Menu
+
+External Run
+
+External Run
+
+File Triage Mode
+
+File Triage Mode
+
+Floater
+
+Floater
+
+Folder Management
+
+Folder Management
+
+Git Sync
+
+Git Sync
+
+GitHub Quick Issue
+
+GitHub Quick Issue
+
+Hot Corners
+
+Hot Corners
+
+Idle Mouse
+
+Idle Mouse
+
+Input Lock
+
+Input Lock
+
+Instant Switching
+
+Instant Switching
+
+Local Al
+
+Local Al
+
+Minimize To Tray
+
+Minimize To Tray
+
+Pie Launcher
+
+Pie Launcher
+
+Quick Access Popup
+
+Quick Access Popup
+
+Quick Capture Inbox
+
+Quick Capture Inbox
+
+Quick Lookup
+
+Quick Lookup
+
+Running Programs
+
+Running Programs
+
+Scroll Anywhere
+
+Scroll Anywhere
+
+Shelf
+
+Shelf
+
+Text Actions
+
+Text Actions
+
+Text Cleanup
+
+Text Cleanup
+
+Text Snippets
+
+Text Snippets
+
+Tree View
+
+Tree View
+
+Wheel Volume
+
+Wheel Volume
+
+Window Dock
+
+Window Dock
+
+Window Management
+
+Window Management</description>
+      <content:encoded><![CDATA[<p>So I have been using the ahk v1 for fair amount of years and there were multiple scripts in daily simple automations. Which was fine and cool but why stop why ai can do more.</p>
+<p>With the availabilty of the AI I could make or experiement which weren&#x27;t possible so here I&#x27;m presenting Unified Assist V2. V2 is the iteration of my earlier v1 scripts now remde in the v2 and actually nicesly packaged and integrated in one program rather then 10 scripts running.</p>
+<p>So the goal is simple, make a automation tool entirely based on the ahk or the built in windows dll / calls. Never duplicate the feature which already exist in another program like Powertoys or Sharex so there won&#x27;t be any screenshot feature in this.</p>
+<p>This tool is to compliment the other tools rather then doing replacing them.</p>
+<p>Repo Link: https://github.com/AneesAmjad/Unified-Assist-V2/</p>
+<p>Current Modules at this momemt:</p>
+<p>Action Chains</p>
+<p>Action Chains</p>
+<p>Action Palette</p>
+<p>Action Palette</p>
+<p>Advanced Calculator</p>
+<p>Advanced Calculator</p>
+<p>Archive Files</p>
+<p>Archive Files</p>
+<p>Automation</p>
+<p>Automation</p>
+<p>Clipboard Queue</p>
+<p>Clipboard Queue</p>
+<p>Explorer Context Menu</p>
+<p>Explorer Context Menu</p>
+<p>External Run</p>
+<p>External Run</p>
+<p>File Triage Mode</p>
+<p>File Triage Mode</p>
+<p>Floater</p>
+<p>Floater</p>
+<p>Folder Management</p>
+<p>Folder Management</p>
+<p>Git Sync</p>
+<p>Git Sync</p>
+<p>GitHub Quick Issue</p>
+<p>GitHub Quick Issue</p>
+<p>Hot Corners</p>
+<p>Hot Corners</p>
+<p>Idle Mouse</p>
+<p>Idle Mouse</p>
+<p>Input Lock</p>
+<p>Input Lock</p>
+<p>Instant Switching</p>
+<p>Instant Switching</p>
+<p>Local Al</p>
+<p>Local Al</p>
+<p>Minimize To Tray</p>
+<p>Minimize To Tray</p>
+<p>Pie Launcher</p>
+<p>Pie Launcher</p>
+<p>Quick Access Popup</p>
+<p>Quick Access Popup</p>
+<p>Quick Capture Inbox</p>
+<p>Quick Capture Inbox</p>
+<p>Quick Lookup</p>
+<p>Quick Lookup</p>
+<p>Running Programs</p>
+<p>Running Programs</p>
+<p>Scroll Anywhere</p>
+<p>Scroll Anywhere</p>
+<p>Shelf</p>
+<p>Shelf</p>
+<p>Text Actions</p>
+<p>Text Actions</p>
+<p>Text Cleanup</p>
+<p>Text Cleanup</p>
+<p>Text Snippets</p>
+<p>Text Snippets</p>
+<p>Tree View</p>
+<p>Tree View</p>
+<p>Wheel Volume</p>
+<p>Wheel Volume</p>
+<p>Window Dock</p>
+<p>Window Dock</p>
+<p>Window Management</p>
+<p>Window Management</p>
+<p><a href="https://www.reddit.com/r/AutoHotkey/comments/1ytv8n7/unified_assist_based_on_ahk_v2/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

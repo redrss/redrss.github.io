@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/admincraft: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/admincraft/top/?t=month</link>
+    <description>The highest-scoring posts on r/admincraft over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/admincraft</category>
+    <lastBuildDate>Sat, 02 Jan 2027 19:23:28 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/admincraft/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Port more servers to rust, please</title>
+      <link>https://www.reddit.com/r/admincraft/comments/1ykaum1/port_more_servers_to_rust_please/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/admincraft/comments/1ykaum1/port_more_servers_to_rust_please/</guid>
+      <comments>https://www.reddit.com/r/admincraft/comments/1ykaum1/port_more_servers_to_rust_please/</comments>
+      <pubDate>Mon, 14 Dec 2026 01:36:20 +0000</pubDate>
+      <dc:creator>u/PM_ME_YOUR_REPO</dc:creator>
+      <category>Meme/Humor</category>
+      <description>Port more servers to rust, please</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/rewriteinrustbro-v0-xan4uatsq97i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=c6ac1f292091bb485bbcf119732cdc2b720203d4" alt="Port more servers to rust, please"></p>
+<p><a href="https://www.reddit.com/r/admincraft/comments/1ykaum1/port_more_servers_to_rust_please/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/rewriteinrustbro-v0-xan4uatsq97i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=c6ac1f292091bb485bbcf119732cdc2b720203d4" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/rewriteinrustbro-v0-xan4uatsq97i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=c6ac1f292091bb485bbcf119732cdc2b720203d4" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/rewriteinrustbro-v0-xan4uatsq97i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=c6ac1f292091bb485bbcf119732cdc2b720203d4"/>
+    </item>
+    <item>
+      <title>Zerotier compromised. Re-create your networks; migrate all devices. And reset your MFA.</title>
+      <link>https://www.reddit.com/r/admincraft/comments/1ytatvn/zerotier_compromised_recreate_your_networks/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/admincraft/comments/1ytatvn/zerotier_compromised_recreate_your_networks/</guid>
+      <comments>https://www.reddit.com/r/admincraft/comments/1ytatvn/zerotier_compromised_recreate_your_networks/</comments>
+      <pubDate>Fri, 25 Dec 2026 13:28:06 +0000</pubDate>
+      <dc:creator>u/TheG0AT0fAllTime</dc:creator>
+      <category>News</category>
+      <description>https://status.zerotier.com/posts/details/PEAUZTB
+
+Context/Source thread: https://www.reddit.com/r/sysadmin/comments/1yt159k/zerotier_compromise/
+
+Not sure if this is an entirely relevant post here - but I see threads asking about private solutions often here and zerotier gets, itself, often mentioned in response to those threads.</description>
+      <content:encoded><![CDATA[<p>https://status.zerotier.com/posts/details/PEAUZTB</p>
+<p>Context/Source thread: https://www.reddit.com/r/sysadmin/comments/1yt159k/zerotier_compromise/</p>
+<p>Not sure if this is an entirely relevant post here - but I see threads asking about private solutions often here and zerotier gets, itself, often mentioned in response to those threads.</p>
+<p><a href="https://www.reddit.com/r/admincraft/comments/1ytatvn/zerotier_compromised_recreate_your_networks/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>PumpkinMC 0.3.0 is out, Minecraft 26.4 &amp; Bedrock 1.26.70</title>
+      <link>https://www.reddit.com/r/admincraft/comments/1yj3rj1/pumpkinmc_030_is_out_minecraft_264_bedrock_12670/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/admincraft/comments/1yj3rj1/pumpkinmc_030_is_out_minecraft_264_bedrock_12670/</guid>
+      <comments>https://www.reddit.com/r/admincraft/comments/1yj3rj1/pumpkinmc_030_is_out_minecraft_264_bedrock_12670/</comments>
+      <pubDate>Sat, 12 Dec 2026 13:23:32 +0000</pubDate>
+      <dc:creator>u/Alex_Medvedev_</dc:creator>
+      <category>News</category>
+      <description>Highlights/Breaking
+
+Minecraft 26.4 &amp; Bedrock 1.26.70: Ported the server to Minecraft 26.4 and added Bedrock 1.26.70 support.
+
+Minecraft 26.4 &amp; Bedrock 1.26.70: Ported the server to Minecraft 26.4 and added Bedrock 1.26.70 support.
+
+Plugin API v0.2: New native-WIT runtime, guest SDK, and many new events. The v0.1 API and WASI 0.2 host bindings were removed, so existing plugins must migrate.
+
+Plugin API v0.2: New native-WIT runtime, guest SDK, and many new events. The v0.1 API and WASI 0.2 host bindings were removed, so existing plugins must migrate.
+
+New Lighting Engine: Rewritten lighting with flood-fill propagation, shape occlusion, and sky cut height, plus faster chunk I/O and compression.
+
+New Lighting Engine: Rewritten lighting with flood-fill propagation, shape occlusion, and sky cut height, plus faster chunk I/O and compression.
+
+Mob Parity Expansion: Full vanilla behaviors for Pillager, Vindicator, Evoker &amp; Vex, Ravager, Witch, Illusioner, Blaze, Strider, Stray, Bogged &amp; Parched, Skeleton &amp; Wither Skeleton, Fox, Goat, Panda, Axolotl, Bee, Armadillo, Sniffer, Ocelot, Polar Bear, Happy Ghast, Nautilus &amp; Drowned, Phantom, Turtle, Zombie family, Copper Golem, Snow Golem, Spiders and Pig. Also includes raids, a patrol spawner, leads, the mace, and the trident.
+
+Mob Parity Expansion: Full vanilla behaviors for Pillager, Vindicator, Evoker &amp; Vex, Ravager, Witch, Illusioner, Blaze, Strider, Stray, Bogged &amp; Parched, Skeleton &amp; Wither Skeleton, Fox, Goat, Panda, Axolotl, Bee, Armadillo, Sniffer, Ocelot, Polar Bear, Happy Ghast, Nautilus &amp; Drowned, Phantom, Turtle, Zombie family, Copper Golem, Snow Golem, Spiders and Pig. Also includes raids, a patrol spawner, leads, the mace, and the trident.
+
+/pumpkin link Command: New console-only command that links your server to a Pumpkin Account.
+
+/pumpkin link Command: New console-only command that links your server to a Pumpkin Account.
+
+/perf Command: New built-in profiler. Use /perf start and /perf stop to measure server performance.
+
+/perf Command: New built-in profiler. Use /perf start and /perf stop to measure server performance.
+
+Core &amp; Builds: Data-driven fluids and block properties, an upgraded in-game GameTest system , and much more.
+
+Core &amp; Builds: Data-driven fluids and block properties, an upgraded in-game GameTest system , and much more.
+
+Download &amp; Full Release Notes:https://github.com/Pumpkin-MC/Pumpkin/releases/tag/0.3.0%2B26.4-26.70---Support PumpkinHuge thanks to our 15 active sponsors for keeping Pumpkin moving forward. As contributor activity grows, GitHub's free CI runners have started slowing down PR checks, if you'd like to help us move to fast, independent CI hardware without taking strings-attached host deals, you can support the project here: https://pumpkinmc.org/sponsor/
+
+Note on Rule 9 (AI Disclosure): Pumpkin’s core architecture and code are human-engineered and strictly reviewed by our maintainers. However, because we have hundreds of open-source contributors, we cannot audit whether individual contributors use AI tools in their local workflows.</description>
+      <content:encoded><![CDATA[<p>Highlights/Breaking</p>
+<p>Minecraft 26.4 &amp; Bedrock 1.26.70: Ported the server to Minecraft 26.4 and added Bedrock 1.26.70 support.</p>
+<p>Minecraft 26.4 &amp; Bedrock 1.26.70: Ported the server to Minecraft 26.4 and added Bedrock 1.26.70 support.</p>
+<p>Plugin API v0.2: New native-WIT runtime, guest SDK, and many new events. The v0.1 API and WASI 0.2 host bindings were removed, so existing plugins must migrate.</p>
+<p>Plugin API v0.2: New native-WIT runtime, guest SDK, and many new events. The v0.1 API and WASI 0.2 host bindings were removed, so existing plugins must migrate.</p>
+<p>New Lighting Engine: Rewritten lighting with flood-fill propagation, shape occlusion, and sky cut height, plus faster chunk I/O and compression.</p>
+<p>New Lighting Engine: Rewritten lighting with flood-fill propagation, shape occlusion, and sky cut height, plus faster chunk I/O and compression.</p>
+<p>Mob Parity Expansion: Full vanilla behaviors for Pillager, Vindicator, Evoker &amp; Vex, Ravager, Witch, Illusioner, Blaze, Strider, Stray, Bogged &amp; Parched, Skeleton &amp; Wither Skeleton, Fox, Goat, Panda, Axolotl, Bee, Armadillo, Sniffer, Ocelot, Polar Bear, Happy Ghast, Nautilus &amp; Drowned, Phantom, Turtle, Zombie family, Copper Golem, Snow Golem, Spiders and Pig. Also includes raids, a patrol spawner, leads, the mace, and the trident.</p>
+<p>Mob Parity Expansion: Full vanilla behaviors for Pillager, Vindicator, Evoker &amp; Vex, Ravager, Witch, Illusioner, Blaze, Strider, Stray, Bogged &amp; Parched, Skeleton &amp; Wither Skeleton, Fox, Goat, Panda, Axolotl, Bee, Armadillo, Sniffer, Ocelot, Polar Bear, Happy Ghast, Nautilus &amp; Drowned, Phantom, Turtle, Zombie family, Copper Golem, Snow Golem, Spiders and Pig. Also includes raids, a patrol spawner, leads, the mace, and the trident.</p>
+<p>/pumpkin link Command: New console-only command that links your server to a Pumpkin Account.</p>
+<p>/pumpkin link Command: New console-only command that links your server to a Pumpkin Account.</p>
+<p>/perf Command: New built-in profiler. Use /perf start and /perf stop to measure server performance.</p>
+<p>/perf Command: New built-in profiler. Use /perf start and /perf stop to measure server performance.</p>
+<p>Core &amp; Builds: Data-driven fluids and block properties, an upgraded in-game GameTest system , and much more.</p>
+<p>Core &amp; Builds: Data-driven fluids and block properties, an upgraded in-game GameTest system , and much more.</p>
+<p>Download &amp; Full Release Notes:https://github.com/Pumpkin-MC/Pumpkin/releases/tag/0.3.0%2B26.4-26.70---Support PumpkinHuge thanks to our 15 active sponsors for keeping Pumpkin moving forward. As contributor activity grows, GitHub&#x27;s free CI runners have started slowing down PR checks, if you&#x27;d like to help us move to fast, independent CI hardware without taking strings-attached host deals, you can support the project here: https://pumpkinmc.org/sponsor/</p>
+<p>Note on Rule 9 (AI Disclosure): Pumpkin’s core architecture and code are human-engineered and strictly reviewed by our maintainers. However, because we have hundreds of open-source contributors, we cannot audit whether individual contributors use AI tools in their local workflows.</p>
+<p><a href="https://www.reddit.com/r/admincraft/comments/1yj3rj1/pumpkinmc_030_is_out_minecraft_264_bedrock_12670/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What can I do to keep death a punishment when enabeling keep_inventory?</title>
+      <link>https://www.reddit.com/r/admincraft/comments/1yz3hr2/what_can_i_do_to_keep_death_a_punishment_when/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/admincraft/comments/1yz3hr2/what_can_i_do_to_keep_death_a_punishment_when/</guid>
+      <comments>https://www.reddit.com/r/admincraft/comments/1yz3hr2/what_can_i_do_to_keep_death_a_punishment_when/</comments>
+      <pubDate>Fri, 01 Jan 2027 20:08:07 +0000</pubDate>
+      <dc:creator>u/1_hele_euro</dc:creator>
+      <category>Help/Question</category>
+      <description>I run a small server for my friends, where we decided to enable keep_inventory as we didn't want to lose our items in the lava anymore. But because of that, some players have started using it as fast traveling, which I'm not too fond off.
+
+I did have it announced as a "rule", but realistically, no one is getting punished by me for breaking the "don't use death to fast travel" rule because 1: How do I determine what is and isn't an accidental death and 2: I'm not gonna ban my friends from my server.
+
+So, I need something to keep it interesting. Using datapacks, I did create a semi-interesting dynamic health system, where players lose a heart permanently when they die, and can re-obtain said heart by crafting a Diamond Heart item to restore lost hearts. If they're already at 10 hearts, they can consume an additional 10 diamond hearts to gain double the base health.
+
+This was received very positively, but it's not quite what I am looking for. Players still sometimes jump in the lava to fast travel back to base, because the recipe is too cheap. I did try making it more expensive, but then the players who were not as skilled eventually ran out of Diamond Hearts to consume, causing a chain reaction of death and continuously loosing more hearts.
+
+What else can I do to either incentivize players to stop using death as fast travel, or create an alternative punishment for death?</description>
+      <content:encoded><![CDATA[<p>I run a small server for my friends, where we decided to enable keep_inventory as we didn&#x27;t want to lose our items in the lava anymore. But because of that, some players have started using it as fast traveling, which I&#x27;m not too fond off.</p>
+<p>I did have it announced as a &quot;rule&quot;, but realistically, no one is getting punished by me for breaking the &quot;don&#x27;t use death to fast travel&quot; rule because 1: How do I determine what is and isn&#x27;t an accidental death and 2: I&#x27;m not gonna ban my friends from my server.</p>
+<p>So, I need something to keep it interesting. Using datapacks, I did create a semi-interesting dynamic health system, where players lose a heart permanently when they die, and can re-obtain said heart by crafting a Diamond Heart item to restore lost hearts. If they&#x27;re already at 10 hearts, they can consume an additional 10 diamond hearts to gain double the base health.</p>
+<p>This was received very positively, but it&#x27;s not quite what I am looking for. Players still sometimes jump in the lava to fast travel back to base, because the recipe is too cheap. I did try making it more expensive, but then the players who were not as skilled eventually ran out of Diamond Hearts to consume, causing a chain reaction of death and continuously loosing more hearts.</p>
+<p>What else can I do to either incentivize players to stop using death as fast travel, or create an alternative punishment for death?</p>
+<p><a href="https://www.reddit.com/r/admincraft/comments/1yz3hr2/what_can_i_do_to_keep_death_a_punishment_when/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Minecraft-MP told me to remove my server after I questioned their voting restrictions</title>
+      <link>https://www.reddit.com/r/admincraft/comments/1ys9o9j/minecraftmp_told_me_to_remove_my_server_after_i/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/admincraft/comments/1ys9o9j/minecraftmp_told_me_to_remove_my_server_after_i/</guid>
+      <comments>https://www.reddit.com/r/admincraft/comments/1ys9o9j/minecraftmp_told_me_to_remove_my_server_after_i/</comments>
+      <pubDate>Thu, 24 Dec 2026 01:33:11 +0000</pubDate>
+      <dc:creator>u/RefinedVanillaMC</dc:creator>
+      <category>Discussion</category>
+      <description>Today I noticed Minecraft-MP had disabled voting for our server. Apparently around 70% of our votes were fake, which was news to me.
+
+They removed the fake votes and blocked all VPN/proxy voting for our listing.
+
+I told them I thought the blanket restriction was unreasonable and asked what would stop someone from deliberately doing this to another server.
+
+This was the response I got.
+
+Who do you think you are? Have you ever run a server list?
+    
+      A single vote can perfectly use a proxy/VPN, Linux and firefox all together and be perfectly legit. When a massive votes number of votes are all using the same, these are no longer legit votes.
+    
+      We don't care about your lesson and it's the last time you speak to us like this. Is that clear?
+
+Who do you think you are? Have you ever run a server list?
+
+A single vote can perfectly use a proxy/VPN, Linux and firefox all together and be perfectly legit. When a massive votes number of votes are all using the same, these are no longer legit votes.
+
+We don't care about your lesson and it's the last time you speak to us like this. Is that clear?
+
+I asked them to keep things professional.
+
+It's the last time I will accept remark on my behavior. If you are not happy, there are plenty of other server list.
+
+It's the last time I will accept remark on my behavior. If you are not happy, there are plenty of other server list.
+
+They suggested one of my staff or players was responsible. I'd also asked for a date range so I could investigate this myself.
+
+We will not provide you date range. Pulling this kind of data take time and you are using our server list for free.
+
+We will not provide you date range. Pulling this kind of data take time and you are using our server list for free.
+
+They did eventually restore voting and explain their reasoning. I pushed back a bit more and got this before they closed the ticket.
+
+You seems determined to make me loose my time and I'm done with you.
+    
+      On one side you are saying that you can't stop people from doing that and on the other side you complain that we are taking measures to stop them.
+    
+      Remove your server and go use another server list. We will not answer any more question from you.
+
+You seems determined to make me loose my time and I'm done with you.
+
+On one side you are saying that you can't stop people from doing that and on the other side you complain that we are taking measures to stop them.
+
+Remove your server and go use another server list. We will not answer any more question from you.
+
+Honestly, I couldn't care less about the VPN restriction at this point. I'm just baffled that this is how they speak to server owners.
+
+Has anyone else dealt with Minecraft-MP support? Is this normal for them?</description>
+      <content:encoded><![CDATA[<p>Today I noticed Minecraft-MP had disabled voting for our server. Apparently around 70% of our votes were fake, which was news to me.</p>
+<p>They removed the fake votes and blocked all VPN/proxy voting for our listing.</p>
+<p>I told them I thought the blanket restriction was unreasonable and asked what would stop someone from deliberately doing this to another server.</p>
+<p>This was the response I got.</p>
+<p>Who do you think you are? Have you ever run a server list?
+    
+      A single vote can perfectly use a proxy/VPN, Linux and firefox all together and be perfectly legit. When a massive votes number of votes are all using the same, these are no longer legit votes.
+    
+      We don&#x27;t care about your lesson and it&#x27;s the last time you speak to us like this. Is that clear?</p>
+<p>Who do you think you are? Have you ever run a server list?</p>
+<p>A single vote can perfectly use a proxy/VPN, Linux and firefox all together and be perfectly legit. When a massive votes number of votes are all using the same, these are no longer legit votes.</p>
+<p>We don&#x27;t care about your lesson and it&#x27;s the last time you speak to us like this. Is that clear?</p>
+<p>I asked them to keep things professional.</p>
+<p>It&#x27;s the last time I will accept remark on my behavior. If you are not happy, there are plenty of other server list.</p>
+<p>It&#x27;s the last time I will accept remark on my behavior. If you are not happy, there are plenty of other server list.</p>
+<p>They suggested one of my staff or players was responsible. I&#x27;d also asked for a date range so I could investigate this myself.</p>
+<p>We will not provide you date range. Pulling this kind of data take time and you are using our server list for free.</p>
+<p>We will not provide you date range. Pulling this kind of data take time and you are using our server list for free.</p>
+<p>They did eventually restore voting and explain their reasoning. I pushed back a bit more and got this before they closed the ticket.</p>
+<p>You seems determined to make me loose my time and I&#x27;m done with you.
+    
+      On one side you are saying that you can&#x27;t stop people from doing that and on the other side you complain that we are taking measures to stop them.
+    
+      Remove your server and go use another server list. We will not answer any more question from you.</p>
+<p>You seems determined to make me loose my time and I&#x27;m done with you.</p>
+<p>On one side you are saying that you can&#x27;t stop people from doing that and on the other side you complain that we are taking measures to stop them.</p>
+<p>Remove your server and go use another server list. We will not answer any more question from you.</p>
+<p>Honestly, I couldn&#x27;t care less about the VPN restriction at this point. I&#x27;m just baffled that this is how they speak to server owners.</p>
+<p>Has anyone else dealt with Minecraft-MP support? Is this normal for them?</p>
+<p><a href="https://www.reddit.com/r/admincraft/comments/1ys9o9j/minecraftmp_told_me_to_remove_my_server_after_i/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How do you guys earn money? do you all have a job?</title>
+      <link>https://www.reddit.com/r/admincraft/comments/1yd58fz/how_do_you_guys_earn_money_do_you_all_have_a_job/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/admincraft/comments/1yd58fz/how_do_you_guys_earn_money_do_you_all_have_a_job/</guid>
+      <comments>https://www.reddit.com/r/admincraft/comments/1yd58fz/how_do_you_guys_earn_money_do_you_all_have_a_job/</comments>
+      <pubDate>Sat, 05 Dec 2026 01:29:56 +0000</pubDate>
+      <dc:creator>u/Any-Landscape434</dc:creator>
+      <category>Discussion</category>
+      <description>Is there really a way to earn from mine craft, what have you tried? or do you all have some sort of 9-5 job?
+
+Ive heard the only real way to earn from this game is to be a content creator, but also that seems slim.
+
+Im just wondering whats possible and what you all do?</description>
+      <content:encoded><![CDATA[<p>Is there really a way to earn from mine craft, what have you tried? or do you all have some sort of 9-5 job?</p>
+<p>Ive heard the only real way to earn from this game is to be a content creator, but also that seems slim.</p>
+<p>Im just wondering whats possible and what you all do?</p>
+<p><a href="https://www.reddit.com/r/admincraft/comments/1yd58fz/how_do_you_guys_earn_money_do_you_all_have_a_job/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>i want a mini pc/server to host a modded minecraft server for my friends, any suggestions?</title>
+      <link>https://www.reddit.com/r/admincraft/comments/1yv8xm4/i_want_a_mini_pcserver_to_host_a_modded_minecraft/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/admincraft/comments/1yv8xm4/i_want_a_mini_pcserver_to_host_a_modded_minecraft/</guid>
+      <comments>https://www.reddit.com/r/admincraft/comments/1yv8xm4/i_want_a_mini_pcserver_to_host_a_modded_minecraft/</comments>
+      <pubDate>Mon, 28 Dec 2026 01:38:14 +0000</pubDate>
+      <dc:creator>u/ManonGaming</dc:creator>
+      <category>Help/Question</category>
+      <description>Hi! I need help. i know barely anything about IT, im more of a programmer and hardware is completely black magic to me. i was thinking about getting some kind of mini pc/server/insert some other technical term for a thingamajig that i can host a minecraft server on that could reliably hold up a pretty solid server.
+
+im not making the next hypixel but im not making an aternos server eithermy idea was to get a bunch of mods that would make minecraft feel new and fun and i would get preferably as many friends of mine as possible and we could just play together, maybe make groups and do some kind of roleplay even? i have no super specific expectations. (maybe something like a more closed, smaller and private QSMP?) my budget would be preferably up to ~150 usd, hopefully thats possible.
+
+also id appreciate if you managed to answer with something i could ctrl c ctrl v into a tech store search bar rather than "oh you want a single double X core RAM WAM ABC LGBT 682858rpm" where it makes sense to someone who knows what theyre doing but would lead your grandma to a stroke if she tried to analyze the words that you just said haha
+
+thanks in advance!! &lt;3</description>
+      <content:encoded><![CDATA[<p>Hi! I need help. i know barely anything about IT, im more of a programmer and hardware is completely black magic to me. i was thinking about getting some kind of mini pc/server/insert some other technical term for a thingamajig that i can host a minecraft server on that could reliably hold up a pretty solid server.</p>
+<p>im not making the next hypixel but im not making an aternos server eithermy idea was to get a bunch of mods that would make minecraft feel new and fun and i would get preferably as many friends of mine as possible and we could just play together, maybe make groups and do some kind of roleplay even? i have no super specific expectations. (maybe something like a more closed, smaller and private QSMP?) my budget would be preferably up to ~150 usd, hopefully thats possible.</p>
+<p>also id appreciate if you managed to answer with something i could ctrl c ctrl v into a tech store search bar rather than &quot;oh you want a single double X core RAM WAM ABC LGBT 682858rpm&quot; where it makes sense to someone who knows what theyre doing but would lead your grandma to a stroke if she tried to analyze the words that you just said haha</p>
+<p>thanks in advance!! &lt;3</p>
+<p><a href="https://www.reddit.com/r/admincraft/comments/1yv8xm4/i_want_a_mini_pcserver_to_host_a_modded_minecraft/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dell Optiplex 3060 with an Intel i5-8500</title>
+      <link>https://www.reddit.com/r/admincraft/comments/1ysum81/dell_optiplex_3060_with_an_intel_i58500/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/admincraft/comments/1ysum81/dell_optiplex_3060_with_an_intel_i58500/</guid>
+      <comments>https://www.reddit.com/r/admincraft/comments/1ysum81/dell_optiplex_3060_with_an_intel_i58500/</comments>
+      <pubDate>Thu, 24 Dec 2026 20:25:56 +0000</pubDate>
+      <dc:creator>u/Pengii1298</dc:creator>
+      <category>Help/Question</category>
+      <description>Can this computer paired with Ubuntu and 8gb run a Minecraft server for me and my friends? Should I use Paper or Fabric for my Java Minecraft server, I know how to use fabric but with Paper I have a friend who knows how to use it so I won't be needing support with setting it up.
+
+Edit: Thank you all for helping me out! The advice given was really helpful and I've learnt a few new things too!</description>
+      <content:encoded><![CDATA[<p>Can this computer paired with Ubuntu and 8gb run a Minecraft server for me and my friends? Should I use Paper or Fabric for my Java Minecraft server, I know how to use fabric but with Paper I have a friend who knows how to use it so I won&#x27;t be needing support with setting it up.</p>
+<p>Edit: Thank you all for helping me out! The advice given was really helpful and I&#x27;ve learnt a few new things too!</p>
+<p><a href="https://www.reddit.com/r/admincraft/comments/1ysum81/dell_optiplex_3060_with_an_intel_i58500/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Is it better to use a bunch of smaller plugins or one big one</title>
+      <link>https://www.reddit.com/r/admincraft/comments/1yl2uws/is_it_better_to_use_a_bunch_of_smaller_plugins_or/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/admincraft/comments/1yl2uws/is_it_better_to_use_a_bunch_of_smaller_plugins_or/</guid>
+      <comments>https://www.reddit.com/r/admincraft/comments/1yl2uws/is_it_better_to_use_a_bunch_of_smaller_plugins_or/</comments>
+      <pubDate>Tue, 15 Dec 2026 00:33:03 +0000</pubDate>
+      <dc:creator>u/52134682</dc:creator>
+      <category>Help/Question</category>
+      <description>Looking at it overhauling my clubs Minecraft server.
+
+Currently we use a bunch of plugins for things like tpa, sign shops, admin tools such as vanish etc
+
+Since Essentials and paid alternatives like CMI exist I was wondering if it's better to replace the current plugins with it or not</description>
+      <content:encoded><![CDATA[<p>Looking at it overhauling my clubs Minecraft server.</p>
+<p>Currently we use a bunch of plugins for things like tpa, sign shops, admin tools such as vanish etc</p>
+<p>Since Essentials and paid alternatives like CMI exist I was wondering if it&#x27;s better to replace the current plugins with it or not</p>
+<p><a href="https://www.reddit.com/r/admincraft/comments/1yl2uws/is_it_better_to_use_a_bunch_of_smaller_plugins_or/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Your preferred land claiming plugin is..?</title>
+      <link>https://www.reddit.com/r/admincraft/comments/1yxv5oc/your_preferred_land_claiming_plugin_is/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/admincraft/comments/1yxv5oc/your_preferred_land_claiming_plugin_is/</guid>
+      <comments>https://www.reddit.com/r/admincraft/comments/1yxv5oc/your_preferred_land_claiming_plugin_is/</comments>
+      <pubDate>Thu, 31 Dec 2026 04:41:37 +0000</pubDate>
+      <dc:creator>u/elispython</dc:creator>
+      <category>Discussion</category>
+      <description>I'm in group discussion and feel the need for some experienced Minecrafters to give their two cents..
+
+When joining a server to play survival, which landn claiming plugin do you hope for and prefer? My personal favorite is Lands, i know lots of people like the golden shovel system (Grief Prevention).
+
+Please let me know 💞💞</description>
+      <content:encoded><![CDATA[<p>I&#x27;m in group discussion and feel the need for some experienced Minecrafters to give their two cents..</p>
+<p>When joining a server to play survival, which landn claiming plugin do you hope for and prefer? My personal favorite is Lands, i know lots of people like the golden shovel system (Grief Prevention).</p>
+<p>Please let me know 💞💞</p>
+<p><a href="https://www.reddit.com/r/admincraft/comments/1yxv5oc/your_preferred_land_claiming_plugin_is/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

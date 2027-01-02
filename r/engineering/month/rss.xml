@@ -1,0 +1,555 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/engineering: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/engineering/top/?t=month</link>
+    <description>The highest-scoring posts on r/engineering over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/engineering</category>
+    <lastBuildDate>Sat, 02 Jan 2027 01:28:10 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/engineering/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>BOM management for growing hardware teams, comparing Duro and Arena once 15 engineers edit it</title>
+      <link>https://www.reddit.com/r/engineering/comments/1yd1sh5/bom_management_for_growing_hardware_teams/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/engineering/comments/1yd1sh5/bom_management_for_growing_hardware_teams/</guid>
+      <comments>https://www.reddit.com/r/engineering/comments/1yd1sh5/bom_management_for_growing_hardware_teams/</comments>
+      <pubDate>Fri, 04 Dec 2026 22:49:34 +0000</pubDate>
+      <dc:creator>u/Different_Pain5781</dc:creator>
+      <description>We went from 4 to 15 engineers this year building agricultural sensors and our BOM process didn't scale with us. Mechanical keeps one sheet out of SolidWorks while electrical exports from Altium, and nobody owns the merged version that goes to the CM. Our last build had 2 different part numbers for the same enclosure screw. We have demos booked with Duro, Arena and OpenBOM, and I mainly care how they merge a mechanical and electrical BOM into one structure, plus who can release what. For hardware teams that grew past 10 engineers, which one kept BOM management sane?</description>
+      <content:encoded><![CDATA[<p>We went from 4 to 15 engineers this year building agricultural sensors and our BOM process didn&#x27;t scale with us. Mechanical keeps one sheet out of SolidWorks while electrical exports from Altium, and nobody owns the merged version that goes to the CM. Our last build had 2 different part numbers for the same enclosure screw. We have demos booked with Duro, Arena and OpenBOM, and I mainly care how they merge a mechanical and electrical BOM into one structure, plus who can release what. For hardware teams that grew past 10 engineers, which one kept BOM management sane?</p>
+<p><a href="https://www.reddit.com/r/engineering/comments/1yd1sh5/bom_management_for_growing_hardware_teams/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>r/engineering's Monthly Dec 2026 Hiring Thread for Engineering Professionals</title>
+      <link>https://www.reddit.com/r/engineering/comments/1ygjvlh/rengineerings_monthly_dec_2026_hiring_thread_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/engineering/comments/1ygjvlh/rengineerings_monthly_dec_2026_hiring_thread_for/</guid>
+      <comments>https://www.reddit.com/r/engineering/comments/1ygjvlh/rengineerings_monthly_dec_2026_hiring_thread_for/</comments>
+      <pubDate>Wed, 09 Dec 2026 07:00:06 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <category>Hiring Thread</category>
+      <description># Overview
+
+If you have open positions at your company for engineering professionals (including technologists, fabricators, and technicians) and would like to hire from the r/engineering user base, please leave a comment detailing any open job listings at your company.
+
+We also encourage you to post internship positions as well. Many of our readers are currently in school or are just finishing their education.
+
+**Please don't post duplicate comments.** This thread uses Contest Mode, which means all comments are forced to randomly sort with scores hidden. If you want to advertise new positions, edit your original comment.
+
+&gt; [Archive of old hiring threads](https://www.reddit.com/r/engineering/search?q=flair%3A"hiring+thread"&amp;restrict_sr=on&amp;sort=relevance&amp;t=all)
+
+## Top-level comments are reserved for posting open positions!
+
+Any top-level comments that are not a job posting will be removed. However, I will sticky a comment that you can reply to for discussion related to hiring and the job market. Alternatively, feel free to use the [Weekly Career Discussion Thread.](https://www.reddit.com/r/engineering/search?q=flair%3A%22Weekly+Discussion%22&amp;sort=new&amp;restrict_sr=on&amp;t=all)
+
+## Feedback
+
+Feedback and suggestions are welcome, but please [**message us**](https://www.reddit.com/message/compose?to=%2Fr%2Fengineering&amp;subject=Feedback:%20Quarterly%20Hiring%20Thread) instead of posting them here.
+
+---
+
+# READ THIS BEFORE POSTING
+
+## Rules &amp; Guidelines
+
+Include the company name in your post.
+
+Include the company name in your post.
+
+Include the geographic location of the position along with any availability of relocation assistance.
+
+Include the geographic location of the position along with any availability of relocation assistance.
+
+Clearly list citizenship, visa, and security clearance requirements.
+
+Clearly list citizenship, visa, and security clearance requirements.
+
+State whether the position is *Full Time*, *Part Time*, or *Contract*. For contract positions, include the duration of the contract and any details on contract renewal / extension.
+
+State whether the position is *Full Time*, *Part Time*, or *Contract*. For contract positions, include the duration of the contract and any details on contract renewal / extension.
+
+Mention if applicants should apply officially through HR, or directly through you.
+
+Mention if applicants should apply officially through HR, or directly through you.
+
+* **If you are a third-party recruiter, you must disclose this in your posting.**
+
+* While it's fine to link to the position on your company website, provide the important details in your comment.
+
+* Please be thorough and upfront with the position details. Use of non-HR'd (realistic) requirements is encouraged.
+
+**Pandemic Guidelines:**
+
+**Pandemic Guidelines:**
+
+* Include a percent estimate of how much of the job can be done remotely, OR how many days each week the hire is expected to show up at the office.
+
+* Include your company's policy on Paid Time Off (PTO), Flex Time Off (FTO), and/or another form of sick leave compensation, and details of how much of this is available on Day 1 of employment. **If this type of compensation is unknown or not provided, you must state this in your posting.**
+
+* Include what type of health insurance is offered by the company as part of the position.
+
+## TEMPLATE
+
+### !!! NOTE: Turn on Markdown Mode for this to format correctly!
+
+**Company Name:**
+
+**Location (City/State/Country):**
+
+**Citizenship / Visa Requirement:**
+
+**Position Type:** (Full Time / Part Time / Contract)
+
+**Contract Duration (if applicable):**
+
+**Third-Party Recruiter:** (YES / NO)
+
+**Remote Work (%):**
+
+**Paid Time Off Policy:**
+
+**Health Insurance Compensation:**
+
+**Position Details:**
+
+(Describe the details of the open position here. Please be thorough and upfront with the position details. Use of non-HR'd (realistic) requirements is encouraged.)</description>
+      <content:encoded><![CDATA[<p># Overview</p>
+<p>If you have open positions at your company for engineering professionals (including technologists, fabricators, and technicians) and would like to hire from the r/engineering user base, please leave a comment detailing any open job listings at your company.</p>
+<p>We also encourage you to post internship positions as well. Many of our readers are currently in school or are just finishing their education.</p>
+<p>**Please don&#x27;t post duplicate comments.** This thread uses Contest Mode, which means all comments are forced to randomly sort with scores hidden. If you want to advertise new positions, edit your original comment.</p>
+<p>&gt; [Archive of old hiring threads](https://www.reddit.com/r/engineering/search?q=flair%3A&quot;hiring+thread&quot;&amp;restrict_sr=on&amp;sort=relevance&amp;t=all)</p>
+<p>## Top-level comments are reserved for posting open positions!</p>
+<p>Any top-level comments that are not a job posting will be removed. However, I will sticky a comment that you can reply to for discussion related to hiring and the job market. Alternatively, feel free to use the [Weekly Career Discussion Thread.](https://www.reddit.com/r/engineering/search?q=flair%3A%22Weekly+Discussion%22&amp;sort=new&amp;restrict_sr=on&amp;t=all)</p>
+<p>## Feedback</p>
+<p>Feedback and suggestions are welcome, but please [**message us**](https://www.reddit.com/message/compose?to=%2Fr%2Fengineering&amp;subject=Feedback:%20Quarterly%20Hiring%20Thread) instead of posting them here.</p>
+<p>---</p>
+<p># READ THIS BEFORE POSTING</p>
+<p>## Rules &amp; Guidelines</p>
+<p>Include the company name in your post.</p>
+<p>Include the company name in your post.</p>
+<p>Include the geographic location of the position along with any availability of relocation assistance.</p>
+<p>Include the geographic location of the position along with any availability of relocation assistance.</p>
+<p>Clearly list citizenship, visa, and security clearance requirements.</p>
+<p>Clearly list citizenship, visa, and security clearance requirements.</p>
+<p>State whether the position is *Full Time*, *Part Time*, or *Contract*. For contract positions, include the duration of the contract and any details on contract renewal / extension.</p>
+<p>State whether the position is *Full Time*, *Part Time*, or *Contract*. For contract positions, include the duration of the contract and any details on contract renewal / extension.</p>
+<p>Mention if applicants should apply officially through HR, or directly through you.</p>
+<p>Mention if applicants should apply officially through HR, or directly through you.</p>
+<p>* **If you are a third-party recruiter, you must disclose this in your posting.**</p>
+<p>* While it&#x27;s fine to link to the position on your company website, provide the important details in your comment.</p>
+<p>* Please be thorough and upfront with the position details. Use of non-HR&#x27;d (realistic) requirements is encouraged.</p>
+<p>**Pandemic Guidelines:**</p>
+<p>**Pandemic Guidelines:**</p>
+<p>* Include a percent estimate of how much of the job can be done remotely, OR how many days each week the hire is expected to show up at the office.</p>
+<p>* Include your company&#x27;s policy on Paid Time Off (PTO), Flex Time Off (FTO), and/or another form of sick leave compensation, and details of how much of this is available on Day 1 of employment. **If this type of compensation is unknown or not provided, you must state this in your posting.**</p>
+<p>* Include what type of health insurance is offered by the company as part of the position.</p>
+<p>## TEMPLATE</p>
+<p>### !!! NOTE: Turn on Markdown Mode for this to format correctly!</p>
+<p>**Company Name:**</p>
+<p>**Location (City/State/Country):**</p>
+<p>**Citizenship / Visa Requirement:**</p>
+<p>**Position Type:** (Full Time / Part Time / Contract)</p>
+<p>**Contract Duration (if applicable):**</p>
+<p>**Third-Party Recruiter:** (YES / NO)</p>
+<p>**Remote Work (%):**</p>
+<p>**Paid Time Off Policy:**</p>
+<p>**Health Insurance Compensation:**</p>
+<p>**Position Details:**</p>
+<p>(Describe the details of the open position here. Please be thorough and upfront with the position details. Use of non-HR&#x27;d (realistic) requirements is encouraged.)</p>
+<p><a href="https://www.reddit.com/r/engineering/comments/1ygjvlh/rengineerings_monthly_dec_2026_hiring_thread_for/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Weekly Career Discussion Thread (21 Dec 2026)</title>
+      <link>https://www.reddit.com/r/engineering/comments/1ypzhcw/weekly_career_discussion_thread_21_dec_2026/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/engineering/comments/1ypzhcw/weekly_career_discussion_thread_21_dec_2026/</guid>
+      <comments>https://www.reddit.com/r/engineering/comments/1ypzhcw/weekly_career_discussion_thread_21_dec_2026/</comments>
+      <pubDate>Mon, 21 Dec 2026 06:01:05 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <category>Weekly Discussion</category>
+      <description># Intro
+
+Welcome to the weekly career discussion thread, where you can talk about all career &amp; professional topics. Topics may include:
+
+* Professional career guidance &amp; questions; e.g. job hunting advice, job offers comparisons, how to network
+
+* Educational guidance &amp; questions; e.g. what engineering discipline to major in, which university is good,
+
+* Feedback on your résumé, CV, cover letter, etc.
+
+* The job market, compensation, relocation, and other topics on the economics of engineering.
+
+&gt; [Archive of past threads](https://www.reddit.com/r/engineering/search?q=flair%3A%22weekly+discussion%22&amp;restrict_sr=on&amp;sort=new&amp;t=all)
+
+---
+
+## Guidelines
+
+**Before asking any questions, consult [the AskEngineers wiki.](https://new.reddit.com/r/askengineers/wiki/faq)** There are detailed answers to common questions on:
+
+**Before asking any questions, consult [the AskEngineers wiki.](https://new.reddit.com/r/askengineers/wiki/faq)** There are detailed answers to common questions on:
+
+* Job compensation
+
+* Cost of Living adjustments
+
+* Advice for how to decide on an engineering major
+
+* How to choose which university to attend
+
+Most subreddit rules still apply and will be enforced, especially R7 and R9 (with the obvious exceptions of R1 and R3)
+
+Most subreddit rules still apply and will be enforced, especially R7 and R9 (with the obvious exceptions of R1 and R3)
+
+Job POSTINGS must go into the latest [**Monthly Hiring Thread.**]((https://www.reddit.com/r/engineering/search?q=flair%3A%22hiring+thread%22&amp;restrict_sr=on&amp;sort=new&amp;t=all)) Any that are posted here will be removed, and you'll be kindly redirected to the hiring thread.
+
+Job POSTINGS must go into the latest [**Monthly Hiring Thread.**]((https://www.reddit.com/r/engineering/search?q=flair%3A%22hiring+thread%22&amp;restrict_sr=on&amp;sort=new&amp;t=all)) Any that are posted here will be removed, and you'll be kindly redirected to the hiring thread.
+
+**Do not request interviews in this thread!** If you need to interview an engineer for your school assignment, use the list in the sidebar.
+
+**Do not request interviews in this thread!** If you need to interview an engineer for your school assignment, use the list in the sidebar.
+
+## Resources
+
+* [The AskEngineers wiki](https://new.reddit.com/r/askengineers/wiki/faq)
+
+* [The AskEngineers Quarterly Salary Survey](https://www.reddit.com/r/AskEngineers/search/?q=flair%3A%22salary+survey%22&amp;include_over_18=on&amp;restrict_sr=on&amp;t=all&amp;sort=new)
+
+* **For students:** [*"What's your average day like as an engineer?"*](https://www.reddit.com/r/AskEngineers/wiki/faq#wiki_what.27s_your_average_day_like_as_an_engineer.3F) We recommend that you spend an hour or so reading about what engineers actually do at work. This will help you make a more informed decision on which major to choose, or at least give you enough info to ask follow-up questions here.
+
+* For those of you interested in a career in software development / Computer Science, go to r/cscareerquestions.</description>
+      <content:encoded><![CDATA[<p># Intro</p>
+<p>Welcome to the weekly career discussion thread, where you can talk about all career &amp; professional topics. Topics may include:</p>
+<p>* Professional career guidance &amp; questions; e.g. job hunting advice, job offers comparisons, how to network</p>
+<p>* Educational guidance &amp; questions; e.g. what engineering discipline to major in, which university is good,</p>
+<p>* Feedback on your résumé, CV, cover letter, etc.</p>
+<p>* The job market, compensation, relocation, and other topics on the economics of engineering.</p>
+<p>&gt; [Archive of past threads](https://www.reddit.com/r/engineering/search?q=flair%3A%22weekly+discussion%22&amp;restrict_sr=on&amp;sort=new&amp;t=all)</p>
+<p>---</p>
+<p>## Guidelines</p>
+<p>**Before asking any questions, consult [the AskEngineers wiki.](https://new.reddit.com/r/askengineers/wiki/faq)** There are detailed answers to common questions on:</p>
+<p>**Before asking any questions, consult [the AskEngineers wiki.](https://new.reddit.com/r/askengineers/wiki/faq)** There are detailed answers to common questions on:</p>
+<p>* Job compensation</p>
+<p>* Cost of Living adjustments</p>
+<p>* Advice for how to decide on an engineering major</p>
+<p>* How to choose which university to attend</p>
+<p>Most subreddit rules still apply and will be enforced, especially R7 and R9 (with the obvious exceptions of R1 and R3)</p>
+<p>Most subreddit rules still apply and will be enforced, especially R7 and R9 (with the obvious exceptions of R1 and R3)</p>
+<p>Job POSTINGS must go into the latest [**Monthly Hiring Thread.**]((https://www.reddit.com/r/engineering/search?q=flair%3A%22hiring+thread%22&amp;restrict_sr=on&amp;sort=new&amp;t=all)) Any that are posted here will be removed, and you&#x27;ll be kindly redirected to the hiring thread.</p>
+<p>Job POSTINGS must go into the latest [**Monthly Hiring Thread.**]((https://www.reddit.com/r/engineering/search?q=flair%3A%22hiring+thread%22&amp;restrict_sr=on&amp;sort=new&amp;t=all)) Any that are posted here will be removed, and you&#x27;ll be kindly redirected to the hiring thread.</p>
+<p>**Do not request interviews in this thread!** If you need to interview an engineer for your school assignment, use the list in the sidebar.</p>
+<p>**Do not request interviews in this thread!** If you need to interview an engineer for your school assignment, use the list in the sidebar.</p>
+<p>## Resources</p>
+<p>* [The AskEngineers wiki](https://new.reddit.com/r/askengineers/wiki/faq)</p>
+<p>* [The AskEngineers Quarterly Salary Survey](https://www.reddit.com/r/AskEngineers/search/?q=flair%3A%22salary+survey%22&amp;include_over_18=on&amp;restrict_sr=on&amp;t=all&amp;sort=new)</p>
+<p>* **For students:** [*&quot;What&#x27;s your average day like as an engineer?&quot;*](https://www.reddit.com/r/AskEngineers/wiki/faq#wiki_what.27s_your_average_day_like_as_an_engineer.3F) We recommend that you spend an hour or so reading about what engineers actually do at work. This will help you make a more informed decision on which major to choose, or at least give you enough info to ask follow-up questions here.</p>
+<p>* For those of you interested in a career in software development / Computer Science, go to r/cscareerquestions.</p>
+<p><a href="https://www.reddit.com/r/engineering/comments/1ypzhcw/weekly_career_discussion_thread_21_dec_2026/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Weekly Career Discussion Thread (28 Dec 2026)</title>
+      <link>https://www.reddit.com/r/engineering/comments/1yvdz4d/weekly_career_discussion_thread_28_dec_2026/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/engineering/comments/1yvdz4d/weekly_career_discussion_thread_28_dec_2026/</guid>
+      <comments>https://www.reddit.com/r/engineering/comments/1yvdz4d/weekly_career_discussion_thread_28_dec_2026/</comments>
+      <pubDate>Mon, 28 Dec 2026 06:01:06 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <category>Weekly Discussion</category>
+      <description># Intro
+
+Welcome to the weekly career discussion thread, where you can talk about all career &amp; professional topics. Topics may include:
+
+* Professional career guidance &amp; questions; e.g. job hunting advice, job offers comparisons, how to network
+
+* Educational guidance &amp; questions; e.g. what engineering discipline to major in, which university is good,
+
+* Feedback on your résumé, CV, cover letter, etc.
+
+* The job market, compensation, relocation, and other topics on the economics of engineering.
+
+&gt; [Archive of past threads](https://www.reddit.com/r/engineering/search?q=flair%3A%22weekly+discussion%22&amp;restrict_sr=on&amp;sort=new&amp;t=all)
+
+---
+
+## Guidelines
+
+**Before asking any questions, consult [the AskEngineers wiki.](https://new.reddit.com/r/askengineers/wiki/faq)** There are detailed answers to common questions on:
+
+**Before asking any questions, consult [the AskEngineers wiki.](https://new.reddit.com/r/askengineers/wiki/faq)** There are detailed answers to common questions on:
+
+* Job compensation
+
+* Cost of Living adjustments
+
+* Advice for how to decide on an engineering major
+
+* How to choose which university to attend
+
+Most subreddit rules still apply and will be enforced, especially R7 and R9 (with the obvious exceptions of R1 and R3)
+
+Most subreddit rules still apply and will be enforced, especially R7 and R9 (with the obvious exceptions of R1 and R3)
+
+Job POSTINGS must go into the latest [**Monthly Hiring Thread.**]((https://www.reddit.com/r/engineering/search?q=flair%3A%22hiring+thread%22&amp;restrict_sr=on&amp;sort=new&amp;t=all)) Any that are posted here will be removed, and you'll be kindly redirected to the hiring thread.
+
+Job POSTINGS must go into the latest [**Monthly Hiring Thread.**]((https://www.reddit.com/r/engineering/search?q=flair%3A%22hiring+thread%22&amp;restrict_sr=on&amp;sort=new&amp;t=all)) Any that are posted here will be removed, and you'll be kindly redirected to the hiring thread.
+
+**Do not request interviews in this thread!** If you need to interview an engineer for your school assignment, use the list in the sidebar.
+
+**Do not request interviews in this thread!** If you need to interview an engineer for your school assignment, use the list in the sidebar.
+
+## Resources
+
+* [The AskEngineers wiki](https://new.reddit.com/r/askengineers/wiki/faq)
+
+* [The AskEngineers Quarterly Salary Survey](https://www.reddit.com/r/AskEngineers/search/?q=flair%3A%22salary+survey%22&amp;include_over_18=on&amp;restrict_sr=on&amp;t=all&amp;sort=new)
+
+* **For students:** [*"What's your average day like as an engineer?"*](https://www.reddit.com/r/AskEngineers/wiki/faq#wiki_what.27s_your_average_day_like_as_an_engineer.3F) We recommend that you spend an hour or so reading about what engineers actually do at work. This will help you make a more informed decision on which major to choose, or at least give you enough info to ask follow-up questions here.
+
+* For those of you interested in a career in software development / Computer Science, go to r/cscareerquestions.</description>
+      <content:encoded><![CDATA[<p># Intro</p>
+<p>Welcome to the weekly career discussion thread, where you can talk about all career &amp; professional topics. Topics may include:</p>
+<p>* Professional career guidance &amp; questions; e.g. job hunting advice, job offers comparisons, how to network</p>
+<p>* Educational guidance &amp; questions; e.g. what engineering discipline to major in, which university is good,</p>
+<p>* Feedback on your résumé, CV, cover letter, etc.</p>
+<p>* The job market, compensation, relocation, and other topics on the economics of engineering.</p>
+<p>&gt; [Archive of past threads](https://www.reddit.com/r/engineering/search?q=flair%3A%22weekly+discussion%22&amp;restrict_sr=on&amp;sort=new&amp;t=all)</p>
+<p>---</p>
+<p>## Guidelines</p>
+<p>**Before asking any questions, consult [the AskEngineers wiki.](https://new.reddit.com/r/askengineers/wiki/faq)** There are detailed answers to common questions on:</p>
+<p>**Before asking any questions, consult [the AskEngineers wiki.](https://new.reddit.com/r/askengineers/wiki/faq)** There are detailed answers to common questions on:</p>
+<p>* Job compensation</p>
+<p>* Cost of Living adjustments</p>
+<p>* Advice for how to decide on an engineering major</p>
+<p>* How to choose which university to attend</p>
+<p>Most subreddit rules still apply and will be enforced, especially R7 and R9 (with the obvious exceptions of R1 and R3)</p>
+<p>Most subreddit rules still apply and will be enforced, especially R7 and R9 (with the obvious exceptions of R1 and R3)</p>
+<p>Job POSTINGS must go into the latest [**Monthly Hiring Thread.**]((https://www.reddit.com/r/engineering/search?q=flair%3A%22hiring+thread%22&amp;restrict_sr=on&amp;sort=new&amp;t=all)) Any that are posted here will be removed, and you&#x27;ll be kindly redirected to the hiring thread.</p>
+<p>Job POSTINGS must go into the latest [**Monthly Hiring Thread.**]((https://www.reddit.com/r/engineering/search?q=flair%3A%22hiring+thread%22&amp;restrict_sr=on&amp;sort=new&amp;t=all)) Any that are posted here will be removed, and you&#x27;ll be kindly redirected to the hiring thread.</p>
+<p>**Do not request interviews in this thread!** If you need to interview an engineer for your school assignment, use the list in the sidebar.</p>
+<p>**Do not request interviews in this thread!** If you need to interview an engineer for your school assignment, use the list in the sidebar.</p>
+<p>## Resources</p>
+<p>* [The AskEngineers wiki](https://new.reddit.com/r/askengineers/wiki/faq)</p>
+<p>* [The AskEngineers Quarterly Salary Survey](https://www.reddit.com/r/AskEngineers/search/?q=flair%3A%22salary+survey%22&amp;include_over_18=on&amp;restrict_sr=on&amp;t=all&amp;sort=new)</p>
+<p>* **For students:** [*&quot;What&#x27;s your average day like as an engineer?&quot;*](https://www.reddit.com/r/AskEngineers/wiki/faq#wiki_what.27s_your_average_day_like_as_an_engineer.3F) We recommend that you spend an hour or so reading about what engineers actually do at work. This will help you make a more informed decision on which major to choose, or at least give you enough info to ask follow-up questions here.</p>
+<p>* For those of you interested in a career in software development / Computer Science, go to r/cscareerquestions.</p>
+<p><a href="https://www.reddit.com/r/engineering/comments/1yvdz4d/weekly_career_discussion_thread_28_dec_2026/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Weekly Career Discussion Thread (14 Dec 2026)</title>
+      <link>https://www.reddit.com/r/engineering/comments/1ykfn3o/weekly_career_discussion_thread_14_dec_2026/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/engineering/comments/1ykfn3o/weekly_career_discussion_thread_14_dec_2026/</guid>
+      <comments>https://www.reddit.com/r/engineering/comments/1ykfn3o/weekly_career_discussion_thread_14_dec_2026/</comments>
+      <pubDate>Mon, 14 Dec 2026 06:01:07 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <category>Weekly Discussion</category>
+      <description># Intro
+
+Welcome to the weekly career discussion thread, where you can talk about all career &amp; professional topics. Topics may include:
+
+* Professional career guidance &amp; questions; e.g. job hunting advice, job offers comparisons, how to network
+
+* Educational guidance &amp; questions; e.g. what engineering discipline to major in, which university is good,
+
+* Feedback on your résumé, CV, cover letter, etc.
+
+* The job market, compensation, relocation, and other topics on the economics of engineering.
+
+&gt; [Archive of past threads](https://www.reddit.com/r/engineering/search?q=flair%3A%22weekly+discussion%22&amp;restrict_sr=on&amp;sort=new&amp;t=all)
+
+---
+
+## Guidelines
+
+**Before asking any questions, consult [the AskEngineers wiki.](https://new.reddit.com/r/askengineers/wiki/faq)** There are detailed answers to common questions on:
+
+**Before asking any questions, consult [the AskEngineers wiki.](https://new.reddit.com/r/askengineers/wiki/faq)** There are detailed answers to common questions on:
+
+* Job compensation
+
+* Cost of Living adjustments
+
+* Advice for how to decide on an engineering major
+
+* How to choose which university to attend
+
+Most subreddit rules still apply and will be enforced, especially R7 and R9 (with the obvious exceptions of R1 and R3)
+
+Most subreddit rules still apply and will be enforced, especially R7 and R9 (with the obvious exceptions of R1 and R3)
+
+Job POSTINGS must go into the latest [**Monthly Hiring Thread.**]((https://www.reddit.com/r/engineering/search?q=flair%3A%22hiring+thread%22&amp;restrict_sr=on&amp;sort=new&amp;t=all)) Any that are posted here will be removed, and you'll be kindly redirected to the hiring thread.
+
+Job POSTINGS must go into the latest [**Monthly Hiring Thread.**]((https://www.reddit.com/r/engineering/search?q=flair%3A%22hiring+thread%22&amp;restrict_sr=on&amp;sort=new&amp;t=all)) Any that are posted here will be removed, and you'll be kindly redirected to the hiring thread.
+
+**Do not request interviews in this thread!** If you need to interview an engineer for your school assignment, use the list in the sidebar.
+
+**Do not request interviews in this thread!** If you need to interview an engineer for your school assignment, use the list in the sidebar.
+
+## Resources
+
+* [The AskEngineers wiki](https://new.reddit.com/r/askengineers/wiki/faq)
+
+* [The AskEngineers Quarterly Salary Survey](https://www.reddit.com/r/AskEngineers/search/?q=flair%3A%22salary+survey%22&amp;include_over_18=on&amp;restrict_sr=on&amp;t=all&amp;sort=new)
+
+* **For students:** [*"What's your average day like as an engineer?"*](https://www.reddit.com/r/AskEngineers/wiki/faq#wiki_what.27s_your_average_day_like_as_an_engineer.3F) We recommend that you spend an hour or so reading about what engineers actually do at work. This will help you make a more informed decision on which major to choose, or at least give you enough info to ask follow-up questions here.
+
+* For those of you interested in a career in software development / Computer Science, go to r/cscareerquestions.</description>
+      <content:encoded><![CDATA[<p># Intro</p>
+<p>Welcome to the weekly career discussion thread, where you can talk about all career &amp; professional topics. Topics may include:</p>
+<p>* Professional career guidance &amp; questions; e.g. job hunting advice, job offers comparisons, how to network</p>
+<p>* Educational guidance &amp; questions; e.g. what engineering discipline to major in, which university is good,</p>
+<p>* Feedback on your résumé, CV, cover letter, etc.</p>
+<p>* The job market, compensation, relocation, and other topics on the economics of engineering.</p>
+<p>&gt; [Archive of past threads](https://www.reddit.com/r/engineering/search?q=flair%3A%22weekly+discussion%22&amp;restrict_sr=on&amp;sort=new&amp;t=all)</p>
+<p>---</p>
+<p>## Guidelines</p>
+<p>**Before asking any questions, consult [the AskEngineers wiki.](https://new.reddit.com/r/askengineers/wiki/faq)** There are detailed answers to common questions on:</p>
+<p>**Before asking any questions, consult [the AskEngineers wiki.](https://new.reddit.com/r/askengineers/wiki/faq)** There are detailed answers to common questions on:</p>
+<p>* Job compensation</p>
+<p>* Cost of Living adjustments</p>
+<p>* Advice for how to decide on an engineering major</p>
+<p>* How to choose which university to attend</p>
+<p>Most subreddit rules still apply and will be enforced, especially R7 and R9 (with the obvious exceptions of R1 and R3)</p>
+<p>Most subreddit rules still apply and will be enforced, especially R7 and R9 (with the obvious exceptions of R1 and R3)</p>
+<p>Job POSTINGS must go into the latest [**Monthly Hiring Thread.**]((https://www.reddit.com/r/engineering/search?q=flair%3A%22hiring+thread%22&amp;restrict_sr=on&amp;sort=new&amp;t=all)) Any that are posted here will be removed, and you&#x27;ll be kindly redirected to the hiring thread.</p>
+<p>Job POSTINGS must go into the latest [**Monthly Hiring Thread.**]((https://www.reddit.com/r/engineering/search?q=flair%3A%22hiring+thread%22&amp;restrict_sr=on&amp;sort=new&amp;t=all)) Any that are posted here will be removed, and you&#x27;ll be kindly redirected to the hiring thread.</p>
+<p>**Do not request interviews in this thread!** If you need to interview an engineer for your school assignment, use the list in the sidebar.</p>
+<p>**Do not request interviews in this thread!** If you need to interview an engineer for your school assignment, use the list in the sidebar.</p>
+<p>## Resources</p>
+<p>* [The AskEngineers wiki](https://new.reddit.com/r/askengineers/wiki/faq)</p>
+<p>* [The AskEngineers Quarterly Salary Survey](https://www.reddit.com/r/AskEngineers/search/?q=flair%3A%22salary+survey%22&amp;include_over_18=on&amp;restrict_sr=on&amp;t=all&amp;sort=new)</p>
+<p>* **For students:** [*&quot;What&#x27;s your average day like as an engineer?&quot;*](https://www.reddit.com/r/AskEngineers/wiki/faq#wiki_what.27s_your_average_day_like_as_an_engineer.3F) We recommend that you spend an hour or so reading about what engineers actually do at work. This will help you make a more informed decision on which major to choose, or at least give you enough info to ask follow-up questions here.</p>
+<p>* For those of you interested in a career in software development / Computer Science, go to r/cscareerquestions.</p>
+<p><a href="https://www.reddit.com/r/engineering/comments/1ykfn3o/weekly_career_discussion_thread_14_dec_2026/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Weekly Career Discussion Thread (07 Dec 2026)</title>
+      <link>https://www.reddit.com/r/engineering/comments/1yevnbo/weekly_career_discussion_thread_07_dec_2026/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/engineering/comments/1yevnbo/weekly_career_discussion_thread_07_dec_2026/</guid>
+      <comments>https://www.reddit.com/r/engineering/comments/1yevnbo/weekly_career_discussion_thread_07_dec_2026/</comments>
+      <pubDate>Mon, 07 Dec 2026 06:01:07 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <category>Weekly Discussion</category>
+      <description># Intro
+
+Welcome to the weekly career discussion thread, where you can talk about all career &amp; professional topics. Topics may include:
+
+* Professional career guidance &amp; questions; e.g. job hunting advice, job offers comparisons, how to network
+
+* Educational guidance &amp; questions; e.g. what engineering discipline to major in, which university is good,
+
+* Feedback on your résumé, CV, cover letter, etc.
+
+* The job market, compensation, relocation, and other topics on the economics of engineering.
+
+&gt; [Archive of past threads](https://www.reddit.com/r/engineering/search?q=flair%3A%22weekly+discussion%22&amp;restrict_sr=on&amp;sort=new&amp;t=all)
+
+---
+
+## Guidelines
+
+**Before asking any questions, consult [the AskEngineers wiki.](https://new.reddit.com/r/askengineers/wiki/faq)** There are detailed answers to common questions on:
+
+**Before asking any questions, consult [the AskEngineers wiki.](https://new.reddit.com/r/askengineers/wiki/faq)** There are detailed answers to common questions on:
+
+* Job compensation
+
+* Cost of Living adjustments
+
+* Advice for how to decide on an engineering major
+
+* How to choose which university to attend
+
+Most subreddit rules still apply and will be enforced, especially R7 and R9 (with the obvious exceptions of R1 and R3)
+
+Most subreddit rules still apply and will be enforced, especially R7 and R9 (with the obvious exceptions of R1 and R3)
+
+Job POSTINGS must go into the latest [**Monthly Hiring Thread.**]((https://www.reddit.com/r/engineering/search?q=flair%3A%22hiring+thread%22&amp;restrict_sr=on&amp;sort=new&amp;t=all)) Any that are posted here will be removed, and you'll be kindly redirected to the hiring thread.
+
+Job POSTINGS must go into the latest [**Monthly Hiring Thread.**]((https://www.reddit.com/r/engineering/search?q=flair%3A%22hiring+thread%22&amp;restrict_sr=on&amp;sort=new&amp;t=all)) Any that are posted here will be removed, and you'll be kindly redirected to the hiring thread.
+
+**Do not request interviews in this thread!** If you need to interview an engineer for your school assignment, use the list in the sidebar.
+
+**Do not request interviews in this thread!** If you need to interview an engineer for your school assignment, use the list in the sidebar.
+
+## Resources
+
+* [The AskEngineers wiki](https://new.reddit.com/r/askengineers/wiki/faq)
+
+* [The AskEngineers Quarterly Salary Survey](https://www.reddit.com/r/AskEngineers/search/?q=flair%3A%22salary+survey%22&amp;include_over_18=on&amp;restrict_sr=on&amp;t=all&amp;sort=new)
+
+* **For students:** [*"What's your average day like as an engineer?"*](https://www.reddit.com/r/AskEngineers/wiki/faq#wiki_what.27s_your_average_day_like_as_an_engineer.3F) We recommend that you spend an hour or so reading about what engineers actually do at work. This will help you make a more informed decision on which major to choose, or at least give you enough info to ask follow-up questions here.
+
+* For those of you interested in a career in software development / Computer Science, go to r/cscareerquestions.</description>
+      <content:encoded><![CDATA[<p># Intro</p>
+<p>Welcome to the weekly career discussion thread, where you can talk about all career &amp; professional topics. Topics may include:</p>
+<p>* Professional career guidance &amp; questions; e.g. job hunting advice, job offers comparisons, how to network</p>
+<p>* Educational guidance &amp; questions; e.g. what engineering discipline to major in, which university is good,</p>
+<p>* Feedback on your résumé, CV, cover letter, etc.</p>
+<p>* The job market, compensation, relocation, and other topics on the economics of engineering.</p>
+<p>&gt; [Archive of past threads](https://www.reddit.com/r/engineering/search?q=flair%3A%22weekly+discussion%22&amp;restrict_sr=on&amp;sort=new&amp;t=all)</p>
+<p>---</p>
+<p>## Guidelines</p>
+<p>**Before asking any questions, consult [the AskEngineers wiki.](https://new.reddit.com/r/askengineers/wiki/faq)** There are detailed answers to common questions on:</p>
+<p>**Before asking any questions, consult [the AskEngineers wiki.](https://new.reddit.com/r/askengineers/wiki/faq)** There are detailed answers to common questions on:</p>
+<p>* Job compensation</p>
+<p>* Cost of Living adjustments</p>
+<p>* Advice for how to decide on an engineering major</p>
+<p>* How to choose which university to attend</p>
+<p>Most subreddit rules still apply and will be enforced, especially R7 and R9 (with the obvious exceptions of R1 and R3)</p>
+<p>Most subreddit rules still apply and will be enforced, especially R7 and R9 (with the obvious exceptions of R1 and R3)</p>
+<p>Job POSTINGS must go into the latest [**Monthly Hiring Thread.**]((https://www.reddit.com/r/engineering/search?q=flair%3A%22hiring+thread%22&amp;restrict_sr=on&amp;sort=new&amp;t=all)) Any that are posted here will be removed, and you&#x27;ll be kindly redirected to the hiring thread.</p>
+<p>Job POSTINGS must go into the latest [**Monthly Hiring Thread.**]((https://www.reddit.com/r/engineering/search?q=flair%3A%22hiring+thread%22&amp;restrict_sr=on&amp;sort=new&amp;t=all)) Any that are posted here will be removed, and you&#x27;ll be kindly redirected to the hiring thread.</p>
+<p>**Do not request interviews in this thread!** If you need to interview an engineer for your school assignment, use the list in the sidebar.</p>
+<p>**Do not request interviews in this thread!** If you need to interview an engineer for your school assignment, use the list in the sidebar.</p>
+<p>## Resources</p>
+<p>* [The AskEngineers wiki](https://new.reddit.com/r/askengineers/wiki/faq)</p>
+<p>* [The AskEngineers Quarterly Salary Survey](https://www.reddit.com/r/AskEngineers/search/?q=flair%3A%22salary+survey%22&amp;include_over_18=on&amp;restrict_sr=on&amp;t=all&amp;sort=new)</p>
+<p>* **For students:** [*&quot;What&#x27;s your average day like as an engineer?&quot;*](https://www.reddit.com/r/AskEngineers/wiki/faq#wiki_what.27s_your_average_day_like_as_an_engineer.3F) We recommend that you spend an hour or so reading about what engineers actually do at work. This will help you make a more informed decision on which major to choose, or at least give you enough info to ask follow-up questions here.</p>
+<p>* For those of you interested in a career in software development / Computer Science, go to r/cscareerquestions.</p>
+<p><a href="https://www.reddit.com/r/engineering/comments/1yevnbo/weekly_career_discussion_thread_07_dec_2026/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Postmortem breakdown: How a silent race condition in FirstEnergy's XA/21 alarm system turned a sagging line into the 2003 Northeast Blackout</title>
+      <link>https://www.reddit.com/r/engineering/comments/1yq8no8/postmortem_breakdown_how_a_silent_race_condition/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/engineering/comments/1yq8no8/postmortem_breakdown_how_a_silent_race_condition/</guid>
+      <comments>https://www.reddit.com/r/engineering/comments/1yq8no8/postmortem_breakdown_how_a_silent_race_condition/</comments>
+      <pubDate>Mon, 21 Dec 2026 14:48:42 +0000</pubDate>
+      <dc:creator>u/CausalScope</dc:creator>
+      <category>[ELECTRICAL]</category>
+      <description>On August 14, 2003, 55 million people across the US and Canada lost power. What makes the 2003 Northeast Blackout fascinating from a systems engineering standpoint isn't just the tree branch that contacted the Chamberlin-Harding 345 kV line — it's that the control room operators didn't know it was happening for over an hour.
+
+The silent failure: FirstEnergy's GE Energy Management System (XA/21) had a subtle race condition in its alarm processing subsystem. When multiple grid events queued up, the alarm processor stalled silently: it stopped updating operator consoles, didn't trigger a watchdog failover to the backup server, and left the HMI looking completely normal.
+
+Physics takes over (Kirchhoff's Law): Because AC power doesn't wait for human intervention, the current from the tripped Chamberlin-Harding line instantly redistributed onto adjacent 345 kV lines (Hanna-Juniper and Star-South Canton). Those lines overheated, sagged into trees, and tripped in sequence. Once the Sammis-Star line tripped at 16:05 EDT, the cascade became unstoppable: 256 power plants tripped offline in about 9 seconds to protect their turbines from frequency and voltage instability.
+
+The takeaway: The hardest failures in critical infrastructure are rarely loud crashes — they're silent monitoring failures where the telemetry freezes while the physical system diverges.
+
+For those who work on SCADA, grid ops, or distributed monitoring: what's the worst 'silent alarm' or frozen-dashboard failure mode you've seen in production, and how do you test that your alerting pipeline itself is still alive?
+
+(Disclosure: I run CausalScope, an engineering failure explainer project — sharing this breakdown here for the technical discussion.)</description>
+      <content:encoded><![CDATA[<p>On August 14, 2003, 55 million people across the US and Canada lost power. What makes the 2003 Northeast Blackout fascinating from a systems engineering standpoint isn&#x27;t just the tree branch that contacted the Chamberlin-Harding 345 kV line — it&#x27;s that the control room operators didn&#x27;t know it was happening for over an hour.</p>
+<p>The silent failure: FirstEnergy&#x27;s GE Energy Management System (XA/21) had a subtle race condition in its alarm processing subsystem. When multiple grid events queued up, the alarm processor stalled silently: it stopped updating operator consoles, didn&#x27;t trigger a watchdog failover to the backup server, and left the HMI looking completely normal.</p>
+<p>Physics takes over (Kirchhoff&#x27;s Law): Because AC power doesn&#x27;t wait for human intervention, the current from the tripped Chamberlin-Harding line instantly redistributed onto adjacent 345 kV lines (Hanna-Juniper and Star-South Canton). Those lines overheated, sagged into trees, and tripped in sequence. Once the Sammis-Star line tripped at 16:05 EDT, the cascade became unstoppable: 256 power plants tripped offline in about 9 seconds to protect their turbines from frequency and voltage instability.</p>
+<p>The takeaway: The hardest failures in critical infrastructure are rarely loud crashes — they&#x27;re silent monitoring failures where the telemetry freezes while the physical system diverges.</p>
+<p>For those who work on SCADA, grid ops, or distributed monitoring: what&#x27;s the worst &#x27;silent alarm&#x27; or frozen-dashboard failure mode you&#x27;ve seen in production, and how do you test that your alerting pipeline itself is still alive?</p>
+<p>(Disclosure: I run CausalScope, an engineering failure explainer project — sharing this breakdown here for the technical discussion.)</p>
+<p><a href="https://www.reddit.com/r/engineering/comments/1yq8no8/postmortem_breakdown_how_a_silent_race_condition/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How does a jet engine survive 1,607 °C gas when its turbine blades melt at 1,320 °C? I built an interactive 3D cutaway with a live thermodynamic model</title>
+      <link>https://www.reddit.com/r/engineering/comments/1yxedqh/how_does_a_jet_engine_survive_1607_c_gas_when_its/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/engineering/comments/1yxedqh/how_does_a_jet_engine_survive_1607_c_gas_when_its/</guid>
+      <comments>https://www.reddit.com/r/engineering/comments/1yxedqh/how_does_a_jet_engine_survive_1607_c_gas_when_its/</comments>
+      <pubDate>Wed, 30 Dec 2026 16:24:56 +0000</pubDate>
+      <dc:creator>u/astrophk</dc:creator>
+      <description>How does a jet engine survive 1,607 °C gas when its turbine blades melt at 1,320 °C? I built an interactive 3D cutaway with a live thermodynamic model</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/ic2dtfb61qai1.png" alt="How does a jet engine survive 1,607 °C gas when its turbine blades melt at 1,320 °C? I built an interactive 3D cutaway with a live thermodynamic model"></p>
+<p><a href="https://www.reddit.com/r/engineering/comments/1yxedqh/how_does_a_jet_engine_survive_1607_c_gas_when_its/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/ic2dtfb61qai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/ic2dtfb61qai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/ic2dtfb61qai1.png"/>
+    </item>
+  </channel>
+</rss>

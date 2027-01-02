@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/typescript: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/typescript/top/?t=month</link>
+    <description>The highest-scoring posts on r/typescript over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/typescript</category>
+    <lastBuildDate>Sat, 02 Jan 2027 16:40:44 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/typescript/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Announcing TypeScript 7.1</title>
+      <link>https://www.reddit.com/r/typescript/comments/1yne00v/announcing_typescript_71/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/typescript/comments/1yne00v/announcing_typescript_71/</guid>
+      <comments>https://www.reddit.com/r/typescript/comments/1yne00v/announcing_typescript_71/</comments>
+      <pubDate>Thu, 17 Dec 2026 21:21:14 +0000</pubDate>
+      <dc:creator>u/DanielRosenwasser</dc:creator>
+      <description>Announcing TypeScript 7.1</description>
+      <content:encoded><![CDATA[<p><a href="https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/?r">devblogs.microsoft.com</a></p>
+<p><a href="https://www.reddit.com/r/typescript/comments/1yne00v/announcing_typescript_71/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Announcing TypeScript 7.1 RC</title>
+      <link>https://www.reddit.com/r/typescript/comments/1ycw3l7/announcing_typescript_71_rc/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/typescript/comments/1ycw3l7/announcing_typescript_71_rc/</guid>
+      <comments>https://www.reddit.com/r/typescript/comments/1ycw3l7/announcing_typescript_71_rc/</comments>
+      <pubDate>Fri, 04 Dec 2026 18:50:46 +0000</pubDate>
+      <dc:creator>u/DanielRosenwasser</dc:creator>
+      <description>Announcing TypeScript 7.1 RC</description>
+      <content:encoded><![CDATA[<p><a href="https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/?r">devblogs.microsoft.com</a></p>
+<p><a href="https://www.reddit.com/r/typescript/comments/1ycw3l7/announcing_typescript_71_rc/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Just saw this in production</title>
+      <link>https://www.reddit.com/r/typescript/comments/1yjpda4/just_saw_this_in_production/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/typescript/comments/1yjpda4/just_saw_this_in_production/</guid>
+      <comments>https://www.reddit.com/r/typescript/comments/1yjpda4/just_saw_this_in_production/</comments>
+      <pubDate>Sun, 13 Dec 2026 07:37:24 +0000</pubDate>
+      <dc:creator>u/OwO_JoY</dc:creator>
+      <description>Someone managed to combine an infinite request loop, a broken Promise, a state update during rendering, and an XSS vulnerability in approximately four lines of code. 😭</description>
+      <content:encoded><![CDATA[<p>Someone managed to combine an infinite request loop, a broken Promise, a state update during rendering, and an XSS vulnerability in approximately four lines of code. 😭</p>
+<p><a href="https://www.reddit.com/r/typescript/comments/1yjpda4/just_saw_this_in_production/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>One year after our TypeScript team went agent first, the numbers</title>
+      <link>https://www.reddit.com/r/typescript/comments/1yn4462/one_year_after_our_typescript_team_went_agent/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/typescript/comments/1yn4462/one_year_after_our_typescript_team_went_agent/</guid>
+      <comments>https://www.reddit.com/r/typescript/comments/1yn4462/one_year_after_our_typescript_team_went_agent/</comments>
+      <pubDate>Thu, 17 Dec 2026 14:34:50 +0000</pubDate>
+      <dc:creator>u/Specialist_Agent3599</dc:creator>
+      <description>We're 8 devs on a TypeScript monorepo, Next.js and a Node API. In December 2025 we went agent first. I pulled numbers for the year because everyone has opinions and nobody had data.
+
+- lines of TypeScript: 180k to 410k
+
+- any and as unknown as casts: 140 to about 900
+
+- @ts-expect-error comments: 12 to 160
+
+- duplicate type definitions for the same concept: we found 31
+
+- coderabbit comments per PR: roughly 3 to 7, partly because PRs doubled in size
+
+- production incidents: 14 to 19, so not the disaster some predicted
+
+The surprise was the types. We have strict mode on and still, the type system got a lot weaker, because the fastest way for an agent to make an error go away is to loosen a type. Nobody decided that. It happened one PR at a time.
+
+We're now adding lint rules that fail on new casts and ignores, and a quarterly "type debt" day.
+
+Has anyone else measured what agents did to their type safety over a year?</description>
+      <content:encoded><![CDATA[<p>We&#x27;re 8 devs on a TypeScript monorepo, Next.js and a Node API. In December 2025 we went agent first. I pulled numbers for the year because everyone has opinions and nobody had data.</p>
+<p>- lines of TypeScript: 180k to 410k</p>
+<p>- any and as unknown as casts: 140 to about 900</p>
+<p>- @ts-expect-error comments: 12 to 160</p>
+<p>- duplicate type definitions for the same concept: we found 31</p>
+<p>- coderabbit comments per PR: roughly 3 to 7, partly because PRs doubled in size</p>
+<p>- production incidents: 14 to 19, so not the disaster some predicted</p>
+<p>The surprise was the types. We have strict mode on and still, the type system got a lot weaker, because the fastest way for an agent to make an error go away is to loosen a type. Nobody decided that. It happened one PR at a time.</p>
+<p>We&#x27;re now adding lint rules that fail on new casts and ignores, and a quarterly &quot;type debt&quot; day.</p>
+<p>Has anyone else measured what agents did to their type safety over a year?</p>
+<p><a href="https://www.reddit.com/r/typescript/comments/1yn4462/one_year_after_our_typescript_team_went_agent/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Branded types vs. nominal typing workarounds overview</title>
+      <link>https://www.reddit.com/r/typescript/comments/1yozafm/branded_types_vs_nominal_typing_workarounds/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/typescript/comments/1yozafm/branded_types_vs_nominal_typing_workarounds/</guid>
+      <comments>https://www.reddit.com/r/typescript/comments/1yozafm/branded_types_vs_nominal_typing_workarounds/</comments>
+      <pubDate>Sat, 19 Dec 2026 22:18:45 +0000</pubDate>
+      <dc:creator>u/swe129</dc:creator>
+      <description>Branded types vs. nominal typing workarounds overview</description>
+      <content:encoded><![CDATA[<p><a href="https://typescript.slicker.me/branded_types_vs_nominal_typing_workarounds.htm">typescript.slicker.me</a></p>
+<p><a href="https://www.reddit.com/r/typescript/comments/1yozafm/branded_types_vs_nominal_typing_workarounds/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Multiple Return Values, Without Boxing</title>
+      <link>https://www.reddit.com/r/typescript/comments/1yjv9rr/multiple_return_values_without_boxing/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/typescript/comments/1yjv9rr/multiple_return_values_without_boxing/</guid>
+      <comments>https://www.reddit.com/r/typescript/comments/1yjv9rr/multiple_return_values_without_boxing/</comments>
+      <pubDate>Sun, 13 Dec 2026 13:44:19 +0000</pubDate>
+      <dc:creator>u/josephjnk</dc:creator>
+      <description>Multiple Return Values, Without Boxing</description>
+      <content:encoded><![CDATA[<p><a href="https://jnkr.tech/blog/unboxed-multiple-returns">jnkr.tech</a></p>
+<p><a href="https://www.reddit.com/r/typescript/comments/1yjv9rr/multiple_return_values_without_boxing/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>ArkType 3.0: TypeScript's smallest, fastest validator</title>
+      <link>https://www.reddit.com/r/typescript/comments/1ybyt9r/arktype_30_typescripts_smallest_fastest_validator/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/typescript/comments/1ybyt9r/arktype_30_typescripts_smallest_fastest_validator/</guid>
+      <comments>https://www.reddit.com/r/typescript/comments/1ybyt9r/arktype_30_typescripts_smallest_fastest_validator/</comments>
+      <pubDate>Thu, 03 Dec 2026 16:46:01 +0000</pubDate>
+      <dc:creator>u/ssalbdivad</dc:creator>
+      <description>ArkType 3.0 is out with @ark/aot, an optional build-time precompiler that compiles your type() definitions straight into standalone JS — no parser shipped, no new Function, and zero-build dynamic mode still works identically.
+
+You write:
+
+import { type } from "arktype"
+
+const Shape = type({
+	kind: "'circle'",
+	radius: "number &gt; 0"
+}).or({
+	kind: "'square'",
+	side: "number &gt; 0"
+})
+
+type Shape = typeof Shape.infer
+
+And @ark/aot emits plain JS checks like:
+
+const isPositive = n =&gt; Number.isFinite(n) &amp;&amp; n &gt; 0
+
+const checkShape = data =&gt; {
+	switch (data?.kind) {
+		case "circle": return isPositive(data.radius)
+		case "square": return isPositive(data.side)
+	}
+	return false
+}
+
+Set algebra runs before codegen: unions auto-discriminate into a switch without declaring a discriminator, overlapping ranges collapse (&gt; 0 &amp; &gt;= 10 -&gt; &gt;= 10), and contradictory intersections fail the build.
+
+15x faster validation (median across 32 scenarios; #1 on public speed benchmarks)
+
+15x faster validation (median across 32 scenarios; #1 on public speed benchmarks)
+
+21x smaller bundles (1.21 kB vs 25.1 kB gz on Valibot's login form — smaller than Valibot's 1.56 kB too)
+
+21x smaller bundles (1.21 kB vs 25.1 kB gz on Valibot's login form — smaller than Valibot's 1.56 kB too)
+
+63x lighter startup on Node 24
+
+63x lighter startup on Node 24
+
+One-prompt migration: npx skills add arktypeio/arktype for moving from Zod or upgrading from 2.x, plus npx arktype init and npx arktype check
+
+One-prompt migration: npx skills add arktypeio/arktype for moving from Zod or upgrading from 2.x, plus npx arktype init and npx arktype check
+
+Bundlers &amp; runtimes: @ark/aot/unplugin (Vite, esbuild, Rolldown, Rollup, webpack, Rspack, Rsbuild, Bun, Farm), @ark/aot/turbopack (Next.js 16), @ark/aot/node, @ark/aot/bun, and tsc &amp;&amp; ark emit — powered by oxc, no ts-patch
+
+Bundlers &amp; runtimes: @ark/aot/unplugin (Vite, esbuild, Rolldown, Rollup, webpack, Rspack, Rsbuild, Bun, Farm), @ark/aot/turbopack (Next.js 16), @ark/aot/node, @ark/aot/bun, and tsc &amp;&amp; ark emit — powered by oxc, no ts-patch
+
+Codecs, JSON Schema &amp; i18n: arktype/codecs (.encode), Standard Schema + auto-baked Standard JSON Schema, built-in fromJsonSchema (compare/compose Zod schemas directly with .extends() / .overlaps()), and arktype/i18n
+
+Codecs, JSON Schema &amp; i18n: arktype/codecs (.encode), Standard Schema + auto-baked Standard JSON Schema, built-in fromJsonSchema (compare/compose Zod schemas directly with .extends() / .overlaps()), and arktype/i18n
+
+Cross-editor support: highlighting and inline errors in VS Code/Cursor/Windsurf, JetBrains IDEs, and Neovim (arktype.nvim), plus Helix Tree-sitter highlighting (Zed in review)
+
+Cross-editor support: highlighting and inline errors in VS Code/Cursor/Windsurf, JetBrains IDEs, and Neovim (arktype.nvim), plus Helix Tree-sitter highlighting (Zed in review)
+
+Release post: https://arktype.io/docs/blog/3.0
+
+Release post: https://arktype.io/docs/blog/3.0
+
+Precompile docs: https://arktype.io/docs/precompile
+
+Precompile docs: https://arktype.io/docs/precompile
+
+Benchmarks: https://arktype.io/docs/precompile/benchmarks
+
+Benchmarks: https://arktype.io/docs/precompile/benchmarks
+
+GitHub (MIT): https://github.com/arktypeio/arktype
+
+GitHub (MIT): https://github.com/arktypeio/arktype
+
+Happy to answer any questions!</description>
+      <content:encoded><![CDATA[<p>ArkType 3.0 is out with @ark/aot, an optional build-time precompiler that compiles your type() definitions straight into standalone JS — no parser shipped, no new Function, and zero-build dynamic mode still works identically.</p>
+<p>You write:</p>
+<p>import { type } from &quot;arktype&quot;</p>
+<p>const Shape = type({
+	kind: &quot;&#x27;circle&#x27;&quot;,
+	radius: &quot;number &gt; 0&quot;
+}).or({
+	kind: &quot;&#x27;square&#x27;&quot;,
+	side: &quot;number &gt; 0&quot;
+})</p>
+<p>type Shape = typeof Shape.infer</p>
+<p>And @ark/aot emits plain JS checks like:</p>
+<p>const isPositive = n =&gt; Number.isFinite(n) &amp;&amp; n &gt; 0</p>
+<p>const checkShape = data =&gt; {
+	switch (data?.kind) {
+		case &quot;circle&quot;: return isPositive(data.radius)
+		case &quot;square&quot;: return isPositive(data.side)
+	}
+	return false
+}</p>
+<p>Set algebra runs before codegen: unions auto-discriminate into a switch without declaring a discriminator, overlapping ranges collapse (&gt; 0 &amp; &gt;= 10 -&gt; &gt;= 10), and contradictory intersections fail the build.</p>
+<p>15x faster validation (median across 32 scenarios; #1 on public speed benchmarks)</p>
+<p>15x faster validation (median across 32 scenarios; #1 on public speed benchmarks)</p>
+<p>21x smaller bundles (1.21 kB vs 25.1 kB gz on Valibot&#x27;s login form — smaller than Valibot&#x27;s 1.56 kB too)</p>
+<p>21x smaller bundles (1.21 kB vs 25.1 kB gz on Valibot&#x27;s login form — smaller than Valibot&#x27;s 1.56 kB too)</p>
+<p>63x lighter startup on Node 24</p>
+<p>63x lighter startup on Node 24</p>
+<p>One-prompt migration: npx skills add arktypeio/arktype for moving from Zod or upgrading from 2.x, plus npx arktype init and npx arktype check</p>
+<p>One-prompt migration: npx skills add arktypeio/arktype for moving from Zod or upgrading from 2.x, plus npx arktype init and npx arktype check</p>
+<p>Bundlers &amp; runtimes: @ark/aot/unplugin (Vite, esbuild, Rolldown, Rollup, webpack, Rspack, Rsbuild, Bun, Farm), @ark/aot/turbopack (Next.js 16), @ark/aot/node, @ark/aot/bun, and tsc &amp;&amp; ark emit — powered by oxc, no ts-patch</p>
+<p>Bundlers &amp; runtimes: @ark/aot/unplugin (Vite, esbuild, Rolldown, Rollup, webpack, Rspack, Rsbuild, Bun, Farm), @ark/aot/turbopack (Next.js 16), @ark/aot/node, @ark/aot/bun, and tsc &amp;&amp; ark emit — powered by oxc, no ts-patch</p>
+<p>Codecs, JSON Schema &amp; i18n: arktype/codecs (.encode), Standard Schema + auto-baked Standard JSON Schema, built-in fromJsonSchema (compare/compose Zod schemas directly with .extends() / .overlaps()), and arktype/i18n</p>
+<p>Codecs, JSON Schema &amp; i18n: arktype/codecs (.encode), Standard Schema + auto-baked Standard JSON Schema, built-in fromJsonSchema (compare/compose Zod schemas directly with .extends() / .overlaps()), and arktype/i18n</p>
+<p>Cross-editor support: highlighting and inline errors in VS Code/Cursor/Windsurf, JetBrains IDEs, and Neovim (arktype.nvim), plus Helix Tree-sitter highlighting (Zed in review)</p>
+<p>Cross-editor support: highlighting and inline errors in VS Code/Cursor/Windsurf, JetBrains IDEs, and Neovim (arktype.nvim), plus Helix Tree-sitter highlighting (Zed in review)</p>
+<p>Release post: https://arktype.io/docs/blog/3.0</p>
+<p>Release post: https://arktype.io/docs/blog/3.0</p>
+<p>Precompile docs: https://arktype.io/docs/precompile</p>
+<p>Precompile docs: https://arktype.io/docs/precompile</p>
+<p>Benchmarks: https://arktype.io/docs/precompile/benchmarks</p>
+<p>Benchmarks: https://arktype.io/docs/precompile/benchmarks</p>
+<p>GitHub (MIT): https://github.com/arktypeio/arktype</p>
+<p>GitHub (MIT): https://github.com/arktypeio/arktype</p>
+<p>Happy to answer any questions!</p>
+<p><a href="https://www.reddit.com/r/typescript/comments/1ybyt9r/arktype_30_typescripts_smallest_fastest_validator/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>TypeScript, C# and Turbo Pascal with Anders Hejlsberg</title>
+      <link>https://www.reddit.com/r/typescript/comments/1yg77jl/typescript_c_and_turbo_pascal_with_anders/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/typescript/comments/1yg77jl/typescript_c_and_turbo_pascal_with_anders/</guid>
+      <comments>https://www.reddit.com/r/typescript/comments/1yg77jl/typescript_c_and_turbo_pascal_with_anders/</comments>
+      <pubDate>Tue, 08 Dec 2026 20:17:33 +0000</pubDate>
+      <dc:creator>u/VegetableRadiant3965</dc:creator>
+      <description>TypeScript, C# and Turbo Pascal with Anders Hejlsberg</description>
+      <content:encoded><![CDATA[<p><a href="https://newsletter.pragmaticengineer.com/p/typescript-c-and-turbo-pascal-with">newsletter.pragmaticengineer.com</a></p>
+<p><a href="https://www.reddit.com/r/typescript/comments/1yg77jl/typescript_c_and_turbo_pascal_with_anders/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>ZOZO engineers moved an 8,000-file Next.js codebase to Oxc tools and cut local checks from 6m11s to 1m25s</title>
+      <link>https://www.reddit.com/r/typescript/comments/1yskx3f/zozo_engineers_moved_an_8000file_nextjs_codebase/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/typescript/comments/1yskx3f/zozo_engineers_moved_an_8000file_nextjs_codebase/</guid>
+      <comments>https://www.reddit.com/r/typescript/comments/1yskx3f/zozo_engineers_moved_an_8000file_nextjs_codebase/</comments>
+      <pubDate>Thu, 24 Dec 2026 12:44:07 +0000</pubDate>
+      <dc:creator>u/Fluid-Ad7421</dc:creator>
+      <description>Read a migration post from ZOZO engineers in Japan today about moving an 8,000-file Next.js 16 repo onto parts of the Oxc toolchain.
+
+Their local check numbers dropped from 6m 11s down to 1m 25s, and peak RAM went from 7.8 GB to 1.9 GB.
+
+Type checking with tsrs 7.1 went from 90s to 3.6s. Swapping Prettier for Oxfmt dropped formatting from 46s to 1s, and CI formatting went from 128s to 5s. They kept ESLint for custom rules and moved the heavy rules over to Oxlint, which cut linting from 191s to 59s.
+
+The Prettier to Oxfmt swap apparently only took three commands, which seems like the easiest place to start if you do not want to rewrite your whole ESLint config.
+
+For anyone maintaining a big TypeScript repo, have you tried Oxfmt yet? Did it cause any annoying formatting diffs?</description>
+      <content:encoded><![CDATA[<p>Read a migration post from ZOZO engineers in Japan today about moving an 8,000-file Next.js 16 repo onto parts of the Oxc toolchain.</p>
+<p>Their local check numbers dropped from 6m 11s down to 1m 25s, and peak RAM went from 7.8 GB to 1.9 GB.</p>
+<p>Type checking with tsrs 7.1 went from 90s to 3.6s. Swapping Prettier for Oxfmt dropped formatting from 46s to 1s, and CI formatting went from 128s to 5s. They kept ESLint for custom rules and moved the heavy rules over to Oxlint, which cut linting from 191s to 59s.</p>
+<p>The Prettier to Oxfmt swap apparently only took three commands, which seems like the easiest place to start if you do not want to rewrite your whole ESLint config.</p>
+<p>For anyone maintaining a big TypeScript repo, have you tried Oxfmt yet? Did it cause any annoying formatting diffs?</p>
+<p><a href="https://www.reddit.com/r/typescript/comments/1yskx3f/zozo_engineers_moved_an_8000file_nextjs_codebase/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Reconstructing Transducers</title>
+      <link>https://www.reddit.com/r/typescript/comments/1yqzzg1/reconstructing_transducers/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/typescript/comments/1yqzzg1/reconstructing_transducers/</guid>
+      <comments>https://www.reddit.com/r/typescript/comments/1yqzzg1/reconstructing_transducers/</comments>
+      <pubDate>Tue, 22 Dec 2026 13:12:19 +0000</pubDate>
+      <dc:creator>u/josephjnk</dc:creator>
+      <description>Reconstructing Transducers</description>
+      <content:encoded><![CDATA[<p><a href="https://jnkr.tech/blog/reconstructing-transducers">jnkr.tech</a></p>
+<p><a href="https://www.reddit.com/r/typescript/comments/1yqzzg1/reconstructing_transducers/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

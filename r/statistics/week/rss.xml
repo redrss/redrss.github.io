@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/statistics: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/statistics/top/?t=week</link>
+    <description>The highest-scoring posts on r/statistics over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/statistics</category>
+    <lastBuildDate>Sat, 02 Jan 2027 05:51:02 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/statistics/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Can we ban questions on careers? [Discussion]</title>
+      <link>https://www.reddit.com/r/statistics/comments/1yuykb1/can_we_ban_questions_on_careers_discussion/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/statistics/comments/1yuykb1/can_we_ban_questions_on_careers_discussion/</guid>
+      <comments>https://www.reddit.com/r/statistics/comments/1yuykb1/can_we_ban_questions_on_careers_discussion/</comments>
+      <pubDate>Sun, 27 Dec 2026 18:00:01 +0000</pubDate>
+      <dc:creator>u/jjelin</dc:creator>
+      <category>Discussion</category>
+      <description>It seems like every sub is inundated with questions of the form "what does [some current event, usually related to AI] mean for my career?" I'd really like to keep this sub focused on the practice of statistics. r/datascience is a big sub with plenty of career info.
+
+Clearly, we don't want to ban AI discussion on the statistics sub.</description>
+      <content:encoded><![CDATA[<p>It seems like every sub is inundated with questions of the form &quot;what does [some current event, usually related to AI] mean for my career?&quot; I&#x27;d really like to keep this sub focused on the practice of statistics. r/datascience is a big sub with plenty of career info.</p>
+<p>Clearly, we don&#x27;t want to ban AI discussion on the statistics sub.</p>
+<p><a href="https://www.reddit.com/r/statistics/comments/1yuykb1/can_we_ban_questions_on_careers_discussion/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Open-source (MIT) Linear Algebra &amp; Calculus foundation for Statistics &amp; ML: Least Squares, SVD, Cholesky, Positive Definite Matrices, PCA &amp; Python tests (730+ stars)[Career]</title>
+      <link>https://www.reddit.com/r/statistics/comments/1yy1x77/opensource_mit_linear_algebra_calculus_foundation/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/statistics/comments/1yy1x77/opensource_mit_linear_algebra_calculus_foundation/</guid>
+      <comments>https://www.reddit.com/r/statistics/comments/1yy1x77/opensource_mit_linear_algebra_calculus_foundation/</comments>
+      <pubDate>Thu, 31 Dec 2026 11:28:28 +0000</pubDate>
+      <dc:creator>u/FutureAsk5173</dc:creator>
+      <category>Career</category>
+      <description>Sharing ai-path (730+ stars, 62 forks, MIT License), an open-source reference repository organizing the linear algebra, calculus, and numerical foundations underneath statistics, machine learning, and estimation with verifiable material rather than plain link lists.
+
+GitHub: https://github.com/emrealtindag/ai-path
+
+For completed topics (such as math/linear-algebra/09-lu-and-svd/ and math/linear-algebra/08-orthogonality-and-least-squares/), each module pairs:
+
+Written derivations &amp; formula sheets (README.md)
+
+Written derivations &amp; formula sheets (README.md)
+
+Handwritten proof PDFs
+
+Handwritten proof PDFs
+
+Code-generated, reproducible Matplotlib plots (assets/)
+
+Code-generated, reproducible Matplotlib plots (assets/)
+
+Runnable Python (NumPy, SciPy, SymPy) verification code with tests (src/)
+
+Runnable Python (NumPy, SciPy, SymPy) verification code with tests (src/)
+
+Core tracks:
+
+Linear Algebra &amp; Calculus: foundational proofs, projections &amp; least squares, orthogonal/symmetric matrices, matrix exponential, LU/SVD (with geometric plots), Positive Definite Matrices &amp; Cholesky, matrix norms, Eckart-Young theorem, PCA, and single-variable Calculus with automated tests
+
+Linear Algebra &amp; Calculus: foundational proofs, projections &amp; least squares, orthogonal/symmetric matrices, matrix exponential, LU/SVD (with geometric plots), Positive Definite Matrices &amp; Cholesky, matrix norms, Eckart-Young theorem, PCA, and single-variable Calculus with automated tests
+
+Probability &amp; Optimization Roadmap: Multivariate Calculus, Probability &amp; Statistics, Bayesian inference, Numerical Optimization (Newton-Raphson, Gauss-Newton, Levenberg-Marquardt), ODEs
+
+Probability &amp; Optimization Roadmap: Multivariate Calculus, Probability &amp; Statistics, Bayesian inference, Numerical Optimization (Newton-Raphson, Gauss-Newton, Levenberg-Marquardt), ODEs
+
+Systems &amp; Applied Tracks: Modern C++17/20, Machine Learning, Deep Learning, 2D/3D Vision, Sensor Fusion (EKF/UKF) &amp; Control
+
+Systems &amp; Applied Tracks: Modern C++17/20, Machine Learning, Deep Learning, 2D/3D Vision, Sensor Fusion (EKF/UKF) &amp; Control
+
+Curated university lectures (MIT OCW, Gilbert Strang, 3Blue1Brown, etc.) and structured topic checklists are included alongside each track. Open to feedback or proof corrections!</description>
+      <content:encoded><![CDATA[<p>Sharing ai-path (730+ stars, 62 forks, MIT License), an open-source reference repository organizing the linear algebra, calculus, and numerical foundations underneath statistics, machine learning, and estimation with verifiable material rather than plain link lists.</p>
+<p>GitHub: https://github.com/emrealtindag/ai-path</p>
+<p>For completed topics (such as math/linear-algebra/09-lu-and-svd/ and math/linear-algebra/08-orthogonality-and-least-squares/), each module pairs:</p>
+<p>Written derivations &amp; formula sheets (README.md)</p>
+<p>Written derivations &amp; formula sheets (README.md)</p>
+<p>Handwritten proof PDFs</p>
+<p>Handwritten proof PDFs</p>
+<p>Code-generated, reproducible Matplotlib plots (assets/)</p>
+<p>Code-generated, reproducible Matplotlib plots (assets/)</p>
+<p>Runnable Python (NumPy, SciPy, SymPy) verification code with tests (src/)</p>
+<p>Runnable Python (NumPy, SciPy, SymPy) verification code with tests (src/)</p>
+<p>Core tracks:</p>
+<p>Linear Algebra &amp; Calculus: foundational proofs, projections &amp; least squares, orthogonal/symmetric matrices, matrix exponential, LU/SVD (with geometric plots), Positive Definite Matrices &amp; Cholesky, matrix norms, Eckart-Young theorem, PCA, and single-variable Calculus with automated tests</p>
+<p>Linear Algebra &amp; Calculus: foundational proofs, projections &amp; least squares, orthogonal/symmetric matrices, matrix exponential, LU/SVD (with geometric plots), Positive Definite Matrices &amp; Cholesky, matrix norms, Eckart-Young theorem, PCA, and single-variable Calculus with automated tests</p>
+<p>Probability &amp; Optimization Roadmap: Multivariate Calculus, Probability &amp; Statistics, Bayesian inference, Numerical Optimization (Newton-Raphson, Gauss-Newton, Levenberg-Marquardt), ODEs</p>
+<p>Probability &amp; Optimization Roadmap: Multivariate Calculus, Probability &amp; Statistics, Bayesian inference, Numerical Optimization (Newton-Raphson, Gauss-Newton, Levenberg-Marquardt), ODEs</p>
+<p>Systems &amp; Applied Tracks: Modern C++17/20, Machine Learning, Deep Learning, 2D/3D Vision, Sensor Fusion (EKF/UKF) &amp; Control</p>
+<p>Systems &amp; Applied Tracks: Modern C++17/20, Machine Learning, Deep Learning, 2D/3D Vision, Sensor Fusion (EKF/UKF) &amp; Control</p>
+<p>Curated university lectures (MIT OCW, Gilbert Strang, 3Blue1Brown, etc.) and structured topic checklists are included alongside each track. Open to feedback or proof corrections!</p>
+<p><a href="https://www.reddit.com/r/statistics/comments/1yy1x77/opensource_mit_linear_algebra_calculus_foundation/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Career] Unemployed/Underemployed stats grads of 2026, what are you doing?</title>
+      <link>https://www.reddit.com/r/statistics/comments/1yw8yeq/career_unemployedunderemployed_stats_grads_of/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/statistics/comments/1yw8yeq/career_unemployedunderemployed_stats_grads_of/</guid>
+      <comments>https://www.reddit.com/r/statistics/comments/1yw8yeq/career_unemployedunderemployed_stats_grads_of/</comments>
+      <pubDate>Tue, 29 Dec 2026 06:36:33 +0000</pubDate>
+      <dc:creator>u/InviteConfident6966</dc:creator>
+      <category>Career</category>
+      <description>I’m based in Vancouver, CAN. Working in a seasonal retail job. Trying for insurance/financial services, “data” jobs etc, nothing seems to be working out. Life is hell for me, I regret getting a degree, never thought it would be this bad.</description>
+      <content:encoded><![CDATA[<p>I’m based in Vancouver, CAN. Working in a seasonal retail job. Trying for insurance/financial services, “data” jobs etc, nothing seems to be working out. Life is hell for me, I regret getting a degree, never thought it would be this bad.</p>
+<p><a href="https://www.reddit.com/r/statistics/comments/1yw8yeq/career_unemployedunderemployed_stats_grads_of/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Career] Is a PhD in Statistics or Biostatistics still worth pursuing in the age of AI? Realistic advice needed</title>
+      <link>https://www.reddit.com/r/statistics/comments/1yu7kld/career_is_a_phd_in_statistics_or_biostatistics/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/statistics/comments/1yu7kld/career_is_a_phd_in_statistics_or_biostatistics/</guid>
+      <comments>https://www.reddit.com/r/statistics/comments/1yu7kld/career_is_a_phd_in_statistics_or_biostatistics/</comments>
+      <pubDate>Sat, 26 Dec 2026 18:54:04 +0000</pubDate>
+      <dc:creator>u/wkualidz</dc:creator>
+      <category>Career</category>
+      <description>I was planning to apply for PhD programs in Statistics and Biostatistics, but with how rapidly things are changing EVERY SINGLE DAY because of AI, I’m seriously questioning whether it’s worth investing 5+ years of my life in a PhD.
+
+My original dream was to be in academia and become a professor, but I feel like everything will have changed (in a negativr way) by the time I finish a PhD. Honestly I’m even questioning whether what I’m studying in uni right now will be of any value in the future and I no longer dream of becoming a professor.
+
+Even if I pursue a PhD and go into industry afterward, wouldn’t I be overqualified for many positions?
+
+The ILO has reported computer and mathematical occupations as among those most vulnerable to AI.
+
+I also came across the open letter to Faculty on AI written by MIT math PhD students expressing concerns about their future careers because of AI. This makes me worried since statistics is essentially applied mathematics.
+
+I’ve been feeling extremely lost and depressed. I don’t know what to do with my life anymore. It feels like all my dreams have disappeared. I’m also kind of losing the motivation to keep going.
+
+I know nobody can accurately predict what will happen in 5-10 years, and that’s what scares me.
+
+What’s the job market currently like for recent PhD graduates in Statistics and Biostatistics? Are even entry-level research jobs being replaced by AI at this point?</description>
+      <content:encoded><![CDATA[<p>I was planning to apply for PhD programs in Statistics and Biostatistics, but with how rapidly things are changing EVERY SINGLE DAY because of AI, I’m seriously questioning whether it’s worth investing 5+ years of my life in a PhD.</p>
+<p>My original dream was to be in academia and become a professor, but I feel like everything will have changed (in a negativr way) by the time I finish a PhD. Honestly I’m even questioning whether what I’m studying in uni right now will be of any value in the future and I no longer dream of becoming a professor.</p>
+<p>Even if I pursue a PhD and go into industry afterward, wouldn’t I be overqualified for many positions?</p>
+<p>The ILO has reported computer and mathematical occupations as among those most vulnerable to AI.</p>
+<p>I also came across the open letter to Faculty on AI written by MIT math PhD students expressing concerns about their future careers because of AI. This makes me worried since statistics is essentially applied mathematics.</p>
+<p>I’ve been feeling extremely lost and depressed. I don’t know what to do with my life anymore. It feels like all my dreams have disappeared. I’m also kind of losing the motivation to keep going.</p>
+<p>I know nobody can accurately predict what will happen in 5-10 years, and that’s what scares me.</p>
+<p>What’s the job market currently like for recent PhD graduates in Statistics and Biostatistics? Are even entry-level research jobs being replaced by AI at this point?</p>
+<p><a href="https://www.reddit.com/r/statistics/comments/1yu7kld/career_is_a_phd_in_statistics_or_biostatistics/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Education] Should I get a Master in Statistics?</title>
+      <link>https://www.reddit.com/r/statistics/comments/1yw34pl/education_should_i_get_a_master_in_statistics/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/statistics/comments/1yw34pl/education_should_i_get_a_master_in_statistics/</guid>
+      <comments>https://www.reddit.com/r/statistics/comments/1yw34pl/education_should_i_get_a_master_in_statistics/</comments>
+      <pubDate>Tue, 29 Dec 2026 01:38:24 +0000</pubDate>
+      <dc:creator>u/CapitalCoast999</dc:creator>
+      <category>Education</category>
+      <description>Hi everyone, I recently graduated with 3.9 GPA in Applied Statistics at Houston with a hand-on experience working with data assessment and analysis as a student worker. I am really struggling to find a career in Stat (entry-level), should I continue to get a master in Stat? Will it open more opportunities for me? Thank you so much!</description>
+      <content:encoded><![CDATA[<p>Hi everyone, I recently graduated with 3.9 GPA in Applied Statistics at Houston with a hand-on experience working with data assessment and analysis as a student worker. I am really struggling to find a career in Stat (entry-level), should I continue to get a master in Stat? Will it open more opportunities for me? Thank you so much!</p>
+<p><a href="https://www.reddit.com/r/statistics/comments/1yw34pl/education_should_i_get_a_master_in_statistics/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Some community wiki pages and updates</title>
+      <link>https://www.reddit.com/r/statistics/comments/1yxkbln/some_community_wiki_pages_and_updates/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/statistics/comments/1yxkbln/some_community_wiki_pages_and_updates/</guid>
+      <comments>https://www.reddit.com/r/statistics/comments/1yxkbln/some_community_wiki_pages_and_updates/</comments>
+      <pubDate>Wed, 30 Dec 2026 20:19:38 +0000</pubDate>
+      <dc:creator>u/Statman12</dc:creator>
+      <category>Meta</category>
+      <description>Hey folks, in light of this thread, I took a few minutes to make two community wiki pages. They're link in the sidebar / "About" section.
+
+Textbook Recommendations
+
+Textbook Recommendations
+
+Data Sources
+
+Data Sources
+
+Data Sources: These were already in the sidebar, but some were dead links, and the number of them was overflowing the new reddit format, so migrating that to a wiki page simplifies the sidebar, especially for old reddit format. If there are other good data sources, feel free to drop a link. Since it's in a wiki page instead of the sidebar, if more instructions are needed, that's easily possible.
+
+Textbooks: Please add more recommendations here. I did this over morning tea and I know that I didn't hit all the main categories or commonly used/recommended books. Try to follow the same format, and grab the link if possible to help me out. If there are lecture series that go along with a book, I'm happy to add a link to those as well.
+
+Recurring posts:
+
+There seemed to be a fair bit of support for trying to curtail the number of [career] threads asking about the impact of [thing] on Statistics careers (often AI), or grad school advice. There was some talk of having a recurring sticky thread to collect some of these.
+
+Seeking opinions on this. Yes/no for a sticky thread? Monthly cadence sound reasonable? One each for career concerns and school recommendations? What threshold? Send all to a sticky thread? Or only low-effort ones? Okay with mod subjectivity to determine which to direct to a sticky thread and which to allow as stand-alone?
+
+And if anyone has ideas of some reasonable text matching that I could put into the automod to grab some of these and direct them to sticky threads, I'm all ears. For textbooks I'm thinking if the title includes "textbook" or "book" and "recommend" or "suggest".
+
+I've also now scheduled two monthly threads. This means that there will always be two pinned threads. Please feel free to offer feedback here or in modmail or make a meta post if there are updates to the opening text you think should be made, etc. We can see how these go over the next month or three.
+
+I'm going to try to get the automod to detect some posts and direct the user to the monthly thread, but I'm sure there will be many that slip through. I'll try to add a report reason "Belongs in monthly thread".</description>
+      <content:encoded><![CDATA[<p>Hey folks, in light of this thread, I took a few minutes to make two community wiki pages. They&#x27;re link in the sidebar / &quot;About&quot; section.</p>
+<p>Textbook Recommendations</p>
+<p>Textbook Recommendations</p>
+<p>Data Sources</p>
+<p>Data Sources</p>
+<p>Data Sources: These were already in the sidebar, but some were dead links, and the number of them was overflowing the new reddit format, so migrating that to a wiki page simplifies the sidebar, especially for old reddit format. If there are other good data sources, feel free to drop a link. Since it&#x27;s in a wiki page instead of the sidebar, if more instructions are needed, that&#x27;s easily possible.</p>
+<p>Textbooks: Please add more recommendations here. I did this over morning tea and I know that I didn&#x27;t hit all the main categories or commonly used/recommended books. Try to follow the same format, and grab the link if possible to help me out. If there are lecture series that go along with a book, I&#x27;m happy to add a link to those as well.</p>
+<p>Recurring posts:</p>
+<p>There seemed to be a fair bit of support for trying to curtail the number of [career] threads asking about the impact of [thing] on Statistics careers (often AI), or grad school advice. There was some talk of having a recurring sticky thread to collect some of these.</p>
+<p>Seeking opinions on this. Yes/no for a sticky thread? Monthly cadence sound reasonable? One each for career concerns and school recommendations? What threshold? Send all to a sticky thread? Or only low-effort ones? Okay with mod subjectivity to determine which to direct to a sticky thread and which to allow as stand-alone?</p>
+<p>And if anyone has ideas of some reasonable text matching that I could put into the automod to grab some of these and direct them to sticky threads, I&#x27;m all ears. For textbooks I&#x27;m thinking if the title includes &quot;textbook&quot; or &quot;book&quot; and &quot;recommend&quot; or &quot;suggest&quot;.</p>
+<p>I&#x27;ve also now scheduled two monthly threads. This means that there will always be two pinned threads. Please feel free to offer feedback here or in modmail or make a meta post if there are updates to the opening text you think should be made, etc. We can see how these go over the next month or three.</p>
+<p>I&#x27;m going to try to get the automod to detect some posts and direct the user to the monthly thread, but I&#x27;m sure there will be many that slip through. I&#x27;ll try to add a report reason &quot;Belongs in monthly thread&quot;.</p>
+<p><a href="https://www.reddit.com/r/statistics/comments/1yxkbln/some_community_wiki_pages_and_updates/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Career] How to best learn how regression analysis works for my career as an analyst?</title>
+      <link>https://www.reddit.com/r/statistics/comments/1yx35zv/career_how_to_best_learn_how_regression_analysis/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/statistics/comments/1yx35zv/career_how_to_best_learn_how_regression_analysis/</guid>
+      <comments>https://www.reddit.com/r/statistics/comments/1yx35zv/career_how_to_best_learn_how_regression_analysis/</comments>
+      <pubDate>Wed, 30 Dec 2026 06:31:56 +0000</pubDate>
+      <dc:creator>u/iloverentmusical</dc:creator>
+      <category>Career</category>
+      <description>Hi! I currently work as a research (more like consulting) analyst (I started as an intern so I am still very early in my career) and got asked to help in exploring triggers that could impact employment for a specific industry (not predicting employment count, just potential indicators). This is obviously kind of hard as a young analyst, and I’m not expected to solve the world’s issues on this industry, but I want to get a bit better and I feel like where I am struggling is understanding how regressions and lagged regressions work. What are some ways you guys recommend to learn more about this and practice? My company has a Claude account which conducts some of these but since I don’t really understand the concepts it’s very hard for me to follow through what the AI is doing. Thanks so much in advance!!</description>
+      <content:encoded><![CDATA[<p>Hi! I currently work as a research (more like consulting) analyst (I started as an intern so I am still very early in my career) and got asked to help in exploring triggers that could impact employment for a specific industry (not predicting employment count, just potential indicators). This is obviously kind of hard as a young analyst, and I’m not expected to solve the world’s issues on this industry, but I want to get a bit better and I feel like where I am struggling is understanding how regressions and lagged regressions work. What are some ways you guys recommend to learn more about this and practice? My company has a Claude account which conducts some of these but since I don’t really understand the concepts it’s very hard for me to follow through what the AI is doing. Thanks so much in advance!!</p>
+<p><a href="https://www.reddit.com/r/statistics/comments/1yx35zv/career_how_to_best_learn_how_regression_analysis/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Are the non-probability theory related areas of measure theory relevant at all? [Q]</title>
+      <link>https://www.reddit.com/r/statistics/comments/1yxa99x/are_the_nonprobability_theory_related_areas_of/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/statistics/comments/1yxa99x/are_the_nonprobability_theory_related_areas_of/</guid>
+      <comments>https://www.reddit.com/r/statistics/comments/1yxa99x/are_the_nonprobability_theory_related_areas_of/</comments>
+      <pubDate>Wed, 30 Dec 2026 13:30:30 +0000</pubDate>
+      <dc:creator>u/GayTwink-69</dc:creator>
+      <category>Question</category>
+      <description>If you have taken measure-theoretic probability theory do you need to know the rest of measure theory?
+
+This is for someone aiming for a career in academic theoretical statistics (but not probability)</description>
+      <content:encoded><![CDATA[<p>If you have taken measure-theoretic probability theory do you need to know the rest of measure theory?</p>
+<p>This is for someone aiming for a career in academic theoretical statistics (but not probability)</p>
+<p><a href="https://www.reddit.com/r/statistics/comments/1yxa99x/are_the_nonprobability_theory_related_areas_of/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Monthly Career Concerns Thread</title>
+      <link>https://www.reddit.com/r/statistics/comments/1yz63dz/monthly_career_concerns_thread/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/statistics/comments/1yz63dz/monthly_career_concerns_thread/</guid>
+      <comments>https://www.reddit.com/r/statistics/comments/1yz63dz/monthly_career_concerns_thread/</comments>
+      <pubDate>Fri, 01 Jan 2027 22:01:32 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <category>Career</category>
+      <description>What developments, technologies, or trends might affect careers in statistics?
+
+We've been seeing an increasing number of concerns or anxiety about the impact of [thing] on a career in Statistics. While the [thing] is often AI, there have been and will continue to be different developments which could impact Statistical careers.
+
+Please use this thread to discuss concerns or thoughts about how some developments might impact a person's career in Statistics, from who does or can do Statistical work, the nature of the work, and more.
+
+Some potential topics include:
+
+The impact of AI and automation on statistical careers.
+
+The impact of AI and automation on statistical careers.
+
+Changes in demand for statisticians and data scientists.
+
+Changes in demand for statisticians and data scientists.
+
+The future of academic and industry positions.
+
+The future of academic and industry positions.
+
+The value of particular skills, degrees, and specializations.
+
+The value of particular skills, degrees, and specializations.
+
+Emerging technologies and their implications for statistical practice.
+
+Emerging technologies and their implications for statistical practice.
+
+What are you concerned about? What developments are you optimistic about? Share your thoughts and experiences!</description>
+      <content:encoded><![CDATA[<p>What developments, technologies, or trends might affect careers in statistics?</p>
+<p>We&#x27;ve been seeing an increasing number of concerns or anxiety about the impact of [thing] on a career in Statistics. While the [thing] is often AI, there have been and will continue to be different developments which could impact Statistical careers.</p>
+<p>Please use this thread to discuss concerns or thoughts about how some developments might impact a person&#x27;s career in Statistics, from who does or can do Statistical work, the nature of the work, and more.</p>
+<p>Some potential topics include:</p>
+<p>The impact of AI and automation on statistical careers.</p>
+<p>The impact of AI and automation on statistical careers.</p>
+<p>Changes in demand for statisticians and data scientists.</p>
+<p>Changes in demand for statisticians and data scientists.</p>
+<p>The future of academic and industry positions.</p>
+<p>The future of academic and industry positions.</p>
+<p>The value of particular skills, degrees, and specializations.</p>
+<p>The value of particular skills, degrees, and specializations.</p>
+<p>Emerging technologies and their implications for statistical practice.</p>
+<p>Emerging technologies and their implications for statistical practice.</p>
+<p>What are you concerned about? What developments are you optimistic about? Share your thoughts and experiences!</p>
+<p><a href="https://www.reddit.com/r/statistics/comments/1yz63dz/monthly_career_concerns_thread/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Best textbook for financial econometrics and stochastic processes? [Q]</title>
+      <link>https://www.reddit.com/r/statistics/comments/1yu5ajr/best_textbook_for_financial_econometrics_and/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/statistics/comments/1yu5ajr/best_textbook_for_financial_econometrics_and/</guid>
+      <comments>https://www.reddit.com/r/statistics/comments/1yu5ajr/best_textbook_for_financial_econometrics_and/</comments>
+      <pubDate>Sat, 26 Dec 2026 17:15:16 +0000</pubDate>
+      <dc:creator>u/GayTwink-69</dc:creator>
+      <category>Question</category>
+      <description>Emphasizing time series more than things like option pricing</description>
+      <content:encoded><![CDATA[<p>Emphasizing time series more than things like option pricing</p>
+<p><a href="https://www.reddit.com/r/statistics/comments/1yu5ajr/best_textbook_for_financial_econometrics_and/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

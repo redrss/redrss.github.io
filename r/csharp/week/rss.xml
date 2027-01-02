@@ -1,0 +1,466 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/csharp: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/csharp/top/?t=week</link>
+    <description>The highest-scoring posts on r/csharp over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/csharp</category>
+    <lastBuildDate>Sat, 02 Jan 2027 03:35:43 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/csharp/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Are WPF developers actually migrating to WinUI?</title>
+      <link>https://www.reddit.com/r/csharp/comments/1yvh5ln/are_wpf_developers_actually_migrating_to_winui/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/csharp/comments/1yvh5ln/are_wpf_developers_actually_migrating_to_winui/</guid>
+      <comments>https://www.reddit.com/r/csharp/comments/1yvh5ln/are_wpf_developers_actually_migrating_to_winui/</comments>
+      <pubDate>Mon, 28 Dec 2026 09:10:44 +0000</pubDate>
+      <dc:creator>u/DesktopDev</dc:creator>
+      <description>I started out building WinForms and WPF apps. Recently I have seen a trend toward WinUI because of its tighter integration with Windows 11 OS APIs. However, weighing the pros and cons, WPF still seems like the better choice to me. It feels more customizable and has more mature controls, while WinUI still does not seem as mature.
+
+For those of you building desktop apps, are you sticking with WPF or moving to WinUI?</description>
+      <content:encoded><![CDATA[<p>I started out building WinForms and WPF apps. Recently I have seen a trend toward WinUI because of its tighter integration with Windows 11 OS APIs. However, weighing the pros and cons, WPF still seems like the better choice to me. It feels more customizable and has more mature controls, while WinUI still does not seem as mature.</p>
+<p>For those of you building desktop apps, are you sticking with WPF or moving to WinUI?</p>
+<p><a href="https://www.reddit.com/r/csharp/comments/1yvh5ln/are_wpf_developers_actually_migrating_to_winui/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I made a library that runs WinForms apps in the terminal, using the same forms, designer files and event handlers</title>
+      <link>https://www.reddit.com/r/csharp/comments/1yu235g/i_made_a_library_that_runs_winforms_apps_in_the/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/csharp/comments/1yu235g/i_made_a_library_that_runs_winforms_apps_in_the/</guid>
+      <comments>https://www.reddit.com/r/csharp/comments/1yu235g/i_made_a_library_that_runs_winforms_apps_in_the/</comments>
+      <pubDate>Sat, 26 Dec 2026 14:50:20 +0000</pubDate>
+      <dc:creator>u/sailorcm</dc:creator>
+      <description>I made a library that runs WinForms apps in the terminal, using the same forms, designer files and event handlers</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/BRUNOsys-UG/TextForms">github.com</a></p>
+<p><a href="https://www.reddit.com/r/csharp/comments/1yu235g/i_made_a_library_that_runs_winforms_apps_in_the/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>OpenDevelop v6.0.0 release</title>
+      <link>https://www.reddit.com/r/csharp/comments/1yx99sw/opendevelop_v600_release/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/csharp/comments/1yx99sw/opendevelop_v600_release/</guid>
+      <comments>https://www.reddit.com/r/csharp/comments/1yx99sw/opendevelop_v600_release/</comments>
+      <pubDate>Wed, 30 Dec 2026 12:41:43 +0000</pubDate>
+      <dc:creator>u/_Sharp_</dc:creator>
+      <category>News</category>
+      <description>OpenDevelop v6.0.0 release</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/lextudio/OpenDevelop/releases/tag/v6.0.0">github.com</a></p>
+<p><a href="https://www.reddit.com/r/csharp/comments/1yx99sw/opendevelop_v600_release/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Come discuss your side projects! [January 2027]</title>
+      <link>https://www.reddit.com/r/csharp/comments/1yymgpc/come_discuss_your_side_projects_january_2027/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/csharp/comments/1yymgpc/come_discuss_your_side_projects_january_2027/</guid>
+      <comments>https://www.reddit.com/r/csharp/comments/1yymgpc/come_discuss_your_side_projects_january_2027/</comments>
+      <pubDate>Fri, 01 Jan 2027 05:00:36 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <category>Discussion</category>
+      <description>Hello everyone!
+
+This is the monthly thread for sharing and discussing side-projects created by r/csharp's community.
+
+Feel free to create standalone threads for your side-projects if you so desire. This thread's goal is simply to spark discussion within our community that otherwise would not exist.
+
+Previous threads here.</description>
+      <content:encoded><![CDATA[<p>Hello everyone!</p>
+<p>This is the monthly thread for sharing and discussing side-projects created by r/csharp&#x27;s community.</p>
+<p>Feel free to create standalone threads for your side-projects if you so desire. This thread&#x27;s goal is simply to spark discussion within our community that otherwise would not exist.</p>
+<p>Previous threads here.</p>
+<p><a href="https://www.reddit.com/r/csharp/comments/1yymgpc/come_discuss_your_side_projects_january_2027/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>C# Job Fair! [January 2027]</title>
+      <link>https://www.reddit.com/r/csharp/comments/1yync5f/c_job_fair_january_2027/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/csharp/comments/1yync5f/c_job_fair_january_2027/</guid>
+      <comments>https://www.reddit.com/r/csharp/comments/1yync5f/c_job_fair_january_2027/</comments>
+      <pubDate>Fri, 01 Jan 2027 05:55:09 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <description>Hello everyone!
+
+This is a monthly thread for posting jobs, internships, freelancing, or your own qualifications looking for a job! Basically it's a "Hiring" and "For Hire" thread.
+
+If you're looking for other hiring resources, check out r/forhire and the information available on their sidebar.
+
+Rule 1 is not enforced in this thread.
+
+Rule 1 is not enforced in this thread.
+
+Do not any post personally identifying information; don't accidentally dox yourself!
+
+Do not any post personally identifying information; don't accidentally dox yourself!
+
+Under no circumstances are there to be solicitations for anything that might fall under Rule 2: no malicious software, piracy-related, or generally harmful development.
+
+Under no circumstances are there to be solicitations for anything that might fall under Rule 2: no malicious software, piracy-related, or generally harmful development.</description>
+      <content:encoded><![CDATA[<p>Hello everyone!</p>
+<p>This is a monthly thread for posting jobs, internships, freelancing, or your own qualifications looking for a job! Basically it&#x27;s a &quot;Hiring&quot; and &quot;For Hire&quot; thread.</p>
+<p>If you&#x27;re looking for other hiring resources, check out r/forhire and the information available on their sidebar.</p>
+<p>Rule 1 is not enforced in this thread.</p>
+<p>Rule 1 is not enforced in this thread.</p>
+<p>Do not any post personally identifying information; don&#x27;t accidentally dox yourself!</p>
+<p>Do not any post personally identifying information; don&#x27;t accidentally dox yourself!</p>
+<p>Under no circumstances are there to be solicitations for anything that might fall under Rule 2: no malicious software, piracy-related, or generally harmful development.</p>
+<p>Under no circumstances are there to be solicitations for anything that might fall under Rule 2: no malicious software, piracy-related, or generally harmful development.</p>
+<p><a href="https://www.reddit.com/r/csharp/comments/1yync5f/c_job_fair_january_2027/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Programming Learning Curve (Experience Question)</title>
+      <link>https://www.reddit.com/r/csharp/comments/1yvqls6/programming_learning_curve_experience_question/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/csharp/comments/1yvqls6/programming_learning_curve_experience_question/</guid>
+      <comments>https://www.reddit.com/r/csharp/comments/1yvqls6/programming_learning_curve_experience_question/</comments>
+      <pubDate>Mon, 28 Dec 2026 16:55:50 +0000</pubDate>
+      <dc:creator>u/de_budi</dc:creator>
+      <category>Discussion</category>
+      <description>Hey guys I have started with my C# journey about like 2 weeks ago maybe. I've been meaning to learn programming the last couple years but had issues with staying motivated. I figured something at the ripe old unc age of 30 to break the loop.
+
+It's going well I've been learning a lot of new things. OOP to some degree I was already a little familiar with especially through my attempts of learning Java.Talking about OOP I was going over the heap and stack today. How referencing works aka instantiating an object and then creating references to said object. For example:
+
+Computer pc_obj = new Computer();
+
+Computer pc_obj2 = pc_obj;
+
+cw(pc_obj2.Brand);
+
+Furthermore using methods, return types, classes. Will get into interfaces and such at a later point.
+
+I am getting distracted. I am having quite a few aha moments during my studies and I am slowly feeling more confident with the concepts as I go, I am reading words such as references, parameters, arguments, null statements, conditional statements and the words make sense now. It's not just words on the screen. I am able to conceptualize the things I am reading.
+
+My question is when yall where studying at what point did you guys simply get it. Was it gradually like a loading bar filling up or did you guys feel clueless until it happened.</description>
+      <content:encoded><![CDATA[<p>Hey guys I have started with my C# journey about like 2 weeks ago maybe. I&#x27;ve been meaning to learn programming the last couple years but had issues with staying motivated. I figured something at the ripe old unc age of 30 to break the loop.</p>
+<p>It&#x27;s going well I&#x27;ve been learning a lot of new things. OOP to some degree I was already a little familiar with especially through my attempts of learning Java.Talking about OOP I was going over the heap and stack today. How referencing works aka instantiating an object and then creating references to said object. For example:</p>
+<p>Computer pc_obj = new Computer();</p>
+<p>Computer pc_obj2 = pc_obj;</p>
+<p>cw(pc_obj2.Brand);</p>
+<p>Furthermore using methods, return types, classes. Will get into interfaces and such at a later point.</p>
+<p>I am getting distracted. I am having quite a few aha moments during my studies and I am slowly feeling more confident with the concepts as I go, I am reading words such as references, parameters, arguments, null statements, conditional statements and the words make sense now. It&#x27;s not just words on the screen. I am able to conceptualize the things I am reading.</p>
+<p>My question is when yall where studying at what point did you guys simply get it. Was it gradually like a loading bar filling up or did you guys feel clueless until it happened.</p>
+<p><a href="https://www.reddit.com/r/csharp/comments/1yvqls6/programming_learning_curve_experience_question/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What laptop for running C#?</title>
+      <link>https://www.reddit.com/r/csharp/comments/1ytxl4c/what_laptop_for_running_c/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/csharp/comments/1ytxl4c/what_laptop_for_running_c/</guid>
+      <comments>https://www.reddit.com/r/csharp/comments/1ytxl4c/what_laptop_for_running_c/</comments>
+      <pubDate>Sat, 26 Dec 2026 10:30:57 +0000</pubDate>
+      <dc:creator>u/Zellow_Z</dc:creator>
+      <description>So I really want to get into C# just for fun (I haven’t done C# before) but I don’t have a computer. I wanna get a MacBook Neo but i‘m not sure if it can run C# well. If anyone has a Neo and does C# please tell me how it runs. Thanks a lot
+
+Edit: Remember, I’m not using my laptop just for C#, it’s just that I would like to have it run C#, I’m not going to completely chance my setup for a bit of better C# software that a causal person won’t need</description>
+      <content:encoded><![CDATA[<p>So I really want to get into C# just for fun (I haven’t done C# before) but I don’t have a computer. I wanna get a MacBook Neo but i‘m not sure if it can run C# well. If anyone has a Neo and does C# please tell me how it runs. Thanks a lot</p>
+<p>Edit: Remember, I’m not using my laptop just for C#, it’s just that I would like to have it run C#, I’m not going to completely chance my setup for a bit of better C# software that a causal person won’t need</p>
+<p><a href="https://www.reddit.com/r/csharp/comments/1ytxl4c/what_laptop_for_running_c/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What do you usually include in a new C# repository? Here's my starting point.</title>
+      <link>https://www.reddit.com/r/csharp/comments/1yu49au/what_do_you_usually_include_in_a_new_c_repository/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/csharp/comments/1yu49au/what_do_you_usually_include_in_a_new_c_repository/</guid>
+      <comments>https://www.reddit.com/r/csharp/comments/1yu49au/what_do_you_usually_include_in_a_new_c_repository/</comments>
+      <pubDate>Sat, 26 Dec 2026 16:30:04 +0000</pubDate>
+      <dc:creator>u/jdotmrx</dc:creator>
+      <category>Tip</category>
+      <description>Hi everyone!
+
+I've been putting together a reusable template for my C#/.NET projects and thought some of you might find it useful.
+
+I've tried to pay particular attention to the development experience and repository-level configuration:
+
+Centralized package versions
+
+Centralized package versions
+
+Consistent build outputs under artifacts/
+
+Consistent build outputs under artifacts/
+
+Warnings treated as errors
+
+Warnings treated as errors
+
+Code style and analyzer rules enforced at build time
+
+Code style and analyzer rules enforced at build time
+
+Automated testing and coverage reporting
+
+Automated testing and coverage reporting
+
+CI, dependency updates and static analysis
+
+CI, dependency updates and static analysis
+
+It also includes a small .NET Minimal API, a class library, and their respective tests as a working example.
+
+https://github.com/joeltankam/dotnet-template
+
+You're more than welcome to reuse it, fork it, or cherry-pick individual configuration files. And if you find it helpful, feel free to leave a star ⭐
+
+I'd love to see how other C# developers approach this. What are your must-haves when setting up a new repository?</description>
+      <content:encoded><![CDATA[<p>Hi everyone!</p>
+<p>I&#x27;ve been putting together a reusable template for my C#/.NET projects and thought some of you might find it useful.</p>
+<p>I&#x27;ve tried to pay particular attention to the development experience and repository-level configuration:</p>
+<p>Centralized package versions</p>
+<p>Centralized package versions</p>
+<p>Consistent build outputs under artifacts/</p>
+<p>Consistent build outputs under artifacts/</p>
+<p>Warnings treated as errors</p>
+<p>Warnings treated as errors</p>
+<p>Code style and analyzer rules enforced at build time</p>
+<p>Code style and analyzer rules enforced at build time</p>
+<p>Automated testing and coverage reporting</p>
+<p>Automated testing and coverage reporting</p>
+<p>CI, dependency updates and static analysis</p>
+<p>CI, dependency updates and static analysis</p>
+<p>It also includes a small .NET Minimal API, a class library, and their respective tests as a working example.</p>
+<p>https://github.com/joeltankam/dotnet-template</p>
+<p>You&#x27;re more than welcome to reuse it, fork it, or cherry-pick individual configuration files. And if you find it helpful, feel free to leave a star ⭐</p>
+<p>I&#x27;d love to see how other C# developers approach this. What are your must-haves when setting up a new repository?</p>
+<p><a href="https://www.reddit.com/r/csharp/comments/1yu49au/what_do_you_usually_include_in_a_new_c_repository/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Am I the only one who thinks C# 12 primary constructors on regular classes are a bit overrated?</title>
+      <link>https://www.reddit.com/r/csharp/comments/1yvefvc/am_i_the_only_one_who_thinks_c_12_primary/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/csharp/comments/1yvefvc/am_i_the_only_one_who_thinks_c_12_primary/</guid>
+      <comments>https://www.reddit.com/r/csharp/comments/1yvefvc/am_i_the_only_one_who_thinks_c_12_primary/</comments>
+      <pubDate>Mon, 28 Dec 2026 06:27:25 +0000</pubDate>
+      <dc:creator>u/hirebirhan</dc:creator>
+      <description>Am I the only one who thinks C# 12 primary constructors on regular classes are a bit overrated?</description>
+      <content:encoded><![CDATA[<p><a href="https://www.reddit.com/r/csharp/comments/1yvefvc/am_i_the_only_one_who_thinks_c_12_primary/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Substrate WPF Preview.4 &amp; Kitten.V Preview.2 — Runtime binding inspection, async overlays, and XAML-driven MVVM</title>
+      <link>https://www.reddit.com/r/csharp/comments/1yujjg7/substrate_wpf_preview4_kittenv_preview2_runtime/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/csharp/comments/1yujjg7/substrate_wpf_preview4_kittenv_preview2_runtime/</guid>
+      <comments>https://www.reddit.com/r/csharp/comments/1yujjg7/substrate_wpf_preview4_kittenv_preview2_runtime/</comments>
+      <pubDate>Sun, 27 Dec 2026 04:37:38 +0000</pubDate>
+      <dc:creator>u/SubstrateWPF</dc:creator>
+      <description>I've spent the last couple of weeks expanding Substrate, my free WPF framework, and Kitten.V, its optional XAML-driven MVVM source generator.
+
+Both new previews are now available on NuGet.
+
+Substrate and Kitten are independent products. You can use Substrate without Kitten, and Kitten does not require Substrate's presentation framework.
+
+One of the more interesting additions is a runtime Binding Explorer, available alongside structured logging in the optional Developer Console.
+
+Registration is straightforward:
+
+services.AddSubstrateDeveloperTools()
+
+.AddSubstrateLogTool()
+
+.AddSubstrateBindingTool();
+
+Press F12 in your configured application to inspect:
+
+* Live binding instances and target values.
+
+* Binding paths, sources and DataContexts.
+
+* Binding status and validation errors.
+
+* Multiple instances of the same ViewModel type.
+
+* ElementName and RelativeSource bindings.
+
+* MultiBinding and PriorityBinding.
+
+* Source values where safely accessible.
+
+The explorer uses native WPF runtime inspection rather than requiring source generator metadata. It's read-only and remains optional.
+
+Substrate's overlay service now supports Toasts, InfoBars, Dialogs and Prompts, integrated into the existing window infrastructure.
+
+For example, requesting input, confirming an action and displaying a notification from a ViewModel:
+
+var name = await OverlayService.ShowPromptAsync(
+
+message: "Please enter a name:",
+
+title: "New customer");
+
+if (name is null)
+
+return;
+
+if (await OverlayService.ShowDialogAsync(
+
+$"Add {name} to customers?",
+
+"Confirm",
+
+DialogButtons.YesNo,
+
+NotificationSeverity.Information) == DialogResult.Yes)
+
+{
+
+OverlayService.ShowToast(
+
+$"{name} added.",
+
+NotificationSeverity.Success,
+
+"Customer added");
+
+}
+
+A new `SubstrateConditionalControl` supports true, false and null content, with independent DataTemplates for each state.
+
+Computed properties can now automatically observe collection membership changes:
+
+public static readonly ComputedProperty HasItemsProperty =
+
+ObservableProperty.RegisterComputed&lt;MainViewModel&gt;(
+
+[nameof(Items)]);
+
+public ObservableCollection&lt;string&gt; Items { get; } = [];
+
+public bool HasItems =&gt; Items.Count &gt; 0;
+
+&lt;s:SubstrateConditionalControl
+
+Predicate="{Binding HasItems}"
+
+TrueContent="Results available"
+
+FalseContent="No results" /&gt;
+
+Adding, removing or clearing items automatically updates the conditional content without handwritten collection event subscriptions.
+
+`SubstrateModernTextBox` now supports debounced editing natively:
+
+&lt;s:SubstrateModernTextBox
+
+Placeholder="Search..."
+
+EditMode="Debounced"
+
+DebounceDelay="0:0:0.5"
+
+CommittedText="{Binding SearchQuery,
+
+Mode=TwoWay,
+
+UpdateSourceTrigger=PropertyChanged}" /&gt;
+
+The normal `Text` property remains available for immediate updates, while `CommittedText` provides the debounced value.
+
+Kitten's semantic resolution pipeline now supports custom content/template relationships, including third-party WPF controls.
+
+This allows it to discover generation ownership within custom DataTemplate properties, rather than relying exclusively on standard WPF template conventions.
+
+Existing handwritten properties and commands retain precedence. Developers remain free to take ownership of generated members whenever additional behaviour is required.
+
+The intention is not to replace conventional MVVM, but to reduce the repetitive implementation work associated with it.
+
+I've also published a technical specification explaining the stages of the generator, from XAML parsing through semantic resolution, generation planning and C# emission.
+
+The coordinated release passed 738 tests in each of Debug and Release, plus another 617 isolated test executions.
+
+That's 2,093 successful test executions across the final engineering verification.
+
+Both products have also been exercised in independent WPF consumer applications using packaged dependencies, including the newly published NuGet releases.
+
+|Product|Version|
+
+|:-|:-|
+
+|Substrate|`0.1.0-preview.4`|
+
+|Kitten.V|`0.1.0-preview.2`|
+
+Substrate is open source, and Kitten.V is currently available under its free preview licence.
+
+* Website and documentation: https://substratesolutions.co.uk/
+
+* Substrate GitHub: https://github.com/rharrison891/Substrate.PresentationFramework
+
+* Substrate NuGet: https://www.nuget.org/packages/Substrate.PresentationFramework
+
+* Kitten.V NuGet: https://www.nuget.org/packages/Kitten.V
+
+Both are still early-stage projects, and I'm interested in constructive feedback, particularly from developers working on real-world WPF applications.
+
+Which parts would you find useful, and what would prevent you from adopting either library?</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve spent the last couple of weeks expanding Substrate, my free WPF framework, and Kitten.V, its optional XAML-driven MVVM source generator.</p>
+<p>Both new previews are now available on NuGet.</p>
+<p>Substrate and Kitten are independent products. You can use Substrate without Kitten, and Kitten does not require Substrate&#x27;s presentation framework.</p>
+<p>One of the more interesting additions is a runtime Binding Explorer, available alongside structured logging in the optional Developer Console.</p>
+<p>Registration is straightforward:</p>
+<p>services.AddSubstrateDeveloperTools()</p>
+<p>.AddSubstrateLogTool()</p>
+<p>.AddSubstrateBindingTool();</p>
+<p>Press F12 in your configured application to inspect:</p>
+<p>* Live binding instances and target values.</p>
+<p>* Binding paths, sources and DataContexts.</p>
+<p>* Binding status and validation errors.</p>
+<p>* Multiple instances of the same ViewModel type.</p>
+<p>* ElementName and RelativeSource bindings.</p>
+<p>* MultiBinding and PriorityBinding.</p>
+<p>* Source values where safely accessible.</p>
+<p>The explorer uses native WPF runtime inspection rather than requiring source generator metadata. It&#x27;s read-only and remains optional.</p>
+<p>Substrate&#x27;s overlay service now supports Toasts, InfoBars, Dialogs and Prompts, integrated into the existing window infrastructure.</p>
+<p>For example, requesting input, confirming an action and displaying a notification from a ViewModel:</p>
+<p>var name = await OverlayService.ShowPromptAsync(</p>
+<p>message: &quot;Please enter a name:&quot;,</p>
+<p>title: &quot;New customer&quot;);</p>
+<p>if (name is null)</p>
+<p>return;</p>
+<p>if (await OverlayService.ShowDialogAsync(</p>
+<p>$&quot;Add {name} to customers?&quot;,</p>
+<p>&quot;Confirm&quot;,</p>
+<p>DialogButtons.YesNo,</p>
+<p>NotificationSeverity.Information) == DialogResult.Yes)</p>
+<p>{</p>
+<p>OverlayService.ShowToast(</p>
+<p>$&quot;{name} added.&quot;,</p>
+<p>NotificationSeverity.Success,</p>
+<p>&quot;Customer added&quot;);</p>
+<p>}</p>
+<p>A new `SubstrateConditionalControl` supports true, false and null content, with independent DataTemplates for each state.</p>
+<p>Computed properties can now automatically observe collection membership changes:</p>
+<p>public static readonly ComputedProperty HasItemsProperty =</p>
+<p>ObservableProperty.RegisterComputed&lt;MainViewModel&gt;(</p>
+<p>[nameof(Items)]);</p>
+<p>public ObservableCollection&lt;string&gt; Items { get; } = [];</p>
+<p>public bool HasItems =&gt; Items.Count &gt; 0;</p>
+<p>&lt;s:SubstrateConditionalControl</p>
+<p>Predicate=&quot;{Binding HasItems}&quot;</p>
+<p>TrueContent=&quot;Results available&quot;</p>
+<p>FalseContent=&quot;No results&quot; /&gt;</p>
+<p>Adding, removing or clearing items automatically updates the conditional content without handwritten collection event subscriptions.</p>
+<p>`SubstrateModernTextBox` now supports debounced editing natively:</p>
+<p>&lt;s:SubstrateModernTextBox</p>
+<p>Placeholder=&quot;Search...&quot;</p>
+<p>EditMode=&quot;Debounced&quot;</p>
+<p>DebounceDelay=&quot;0:0:0.5&quot;</p>
+<p>CommittedText=&quot;{Binding SearchQuery,</p>
+<p>Mode=TwoWay,</p>
+<p>UpdateSourceTrigger=PropertyChanged}&quot; /&gt;</p>
+<p>The normal `Text` property remains available for immediate updates, while `CommittedText` provides the debounced value.</p>
+<p>Kitten&#x27;s semantic resolution pipeline now supports custom content/template relationships, including third-party WPF controls.</p>
+<p>This allows it to discover generation ownership within custom DataTemplate properties, rather than relying exclusively on standard WPF template conventions.</p>
+<p>Existing handwritten properties and commands retain precedence. Developers remain free to take ownership of generated members whenever additional behaviour is required.</p>
+<p>The intention is not to replace conventional MVVM, but to reduce the repetitive implementation work associated with it.</p>
+<p>I&#x27;ve also published a technical specification explaining the stages of the generator, from XAML parsing through semantic resolution, generation planning and C# emission.</p>
+<p>The coordinated release passed 738 tests in each of Debug and Release, plus another 617 isolated test executions.</p>
+<p>That&#x27;s 2,093 successful test executions across the final engineering verification.</p>
+<p>Both products have also been exercised in independent WPF consumer applications using packaged dependencies, including the newly published NuGet releases.</p>
+<p>|Product|Version|</p>
+<p>|:-|:-|</p>
+<p>|Substrate|`0.1.0-preview.4`|</p>
+<p>|Kitten.V|`0.1.0-preview.2`|</p>
+<p>Substrate is open source, and Kitten.V is currently available under its free preview licence.</p>
+<p>* Website and documentation: https://substratesolutions.co.uk/</p>
+<p>* Substrate GitHub: https://github.com/rharrison891/Substrate.PresentationFramework</p>
+<p>* Substrate NuGet: https://www.nuget.org/packages/Substrate.PresentationFramework</p>
+<p>* Kitten.V NuGet: https://www.nuget.org/packages/Kitten.V</p>
+<p>Both are still early-stage projects, and I&#x27;m interested in constructive feedback, particularly from developers working on real-world WPF applications.</p>
+<p>Which parts would you find useful, and what would prevent you from adopting either library?</p>
+<p><a href="https://www.reddit.com/r/csharp/comments/1yujjg7/substrate_wpf_preview4_kittenv_preview2_runtime/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

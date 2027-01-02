@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/vuejs: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/vuejs/top/?t=month</link>
+    <description>The highest-scoring posts on r/vuejs over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/vuejs</category>
+    <lastBuildDate>Sat, 02 Jan 2027 13:01:34 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/vuejs/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenVue 2.0 RC is out: the PrimeVue fork now runs on the Composition API</title>
+      <link>https://www.reddit.com/r/vuejs/comments/1yvsr8r/openvue_20_rc_is_out_the_primevue_fork_now_runs/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vuejs/comments/1yvsr8r/openvue_20_rc_is_out_the_primevue_fork_now_runs/</guid>
+      <comments>https://www.reddit.com/r/vuejs/comments/1yvsr8r/openvue_20_rc_is_out_the_primevue_fork_now_runs/</comments>
+      <pubDate>Mon, 28 Dec 2026 18:19:33 +0000</pubDate>
+      <dc:creator>u/sane6120</dc:creator>
+      <description>It's been a quiet three months from us here, but not in the repo. Five releases later, 2.0 is close. For context if you missed the previous threads: OpenVue is an MIT licensed fork of PrimeVue 4.5.5, with 80+ components for Vue 3 and Nuxt. The first 2.0 release candidate is now on npm, with about 160 component files rewritten in the Composition API. If you only use them in templates, very little should change, and your own code can stay on the Options API.
+
+What we promised in the 1.0 post, and where it is now
+
+Volt. Back as OpenVolt.
+
+Volt. Back as OpenVolt.
+
+A new theme (Nide).
+
+A new theme (Nide).
+
+Composition API. Done, and in the RC.
+
+Composition API. Done, and in the RC.
+
+TypeScript source and Vapor. Not there yet. The rewrite had to come first.
+
+TypeScript source and Vapor. Not there yet. The rewrite had to come first.
+
+Performance This was our other big focus, and it's already in stable 1.3:
+
+Selecting all of 100,000 options in MultiSelect no longer freezes the page.
+
+Selecting all of 100,000 options in MultiSelect no longer freezes the page.
+
+DataTable, PickList and OrderList stay fast with many selected rows.
+
+DataTable, PickList and OrderList stay fast with many selected rows.
+
+MultiSelect, TreeSelect and Tree open faster with large lists.
+
+MultiSelect, TreeSelect and Tree open faster with large lists.
+
+We also fixed a lot of bugs.
+
+The project keeps growing
+
+Help us test the RC
+
+Before 2.0 becomes latest, we want it tested in as many real projects as possible. If you have one, try it on a branch:
+
+npm install vue@^3.5 openvue@rc u/openvue/themes@rc
+
+Tell us what broke, or that nothing did. Both help. For production, stay on 1.3.
+
+Thank you
+
+A huge thank you to everyone who has sent a PR, reported a bug, tested an early build or shared an idea, and to everyone who trusted OpenVue enough to use it in their own project. More than 20 people have contributed so far, and many of the fixes in these releases came from you.
+
+We're not stopping at 2.0. A lot of what we've shipped started as somebody's issue or comment, so tell us what you'd like to see next.
+
+Docs: https://openvue.dev
+
+Docs: https://openvue.dev
+
+Release notes (2.0 RC): https://github.com/openvi-foundation/openvue/releases/tag/2.0.0-rc.0
+
+Release notes (2.0 RC): https://github.com/openvi-foundation/openvue/releases/tag/2.0.0-rc.0
+
+Release notes (1.3): https://github.com/openvi-foundation/openvue/releases/tag/1.3.0
+
+Release notes (1.3): https://github.com/openvi-foundation/openvue/releases/tag/1.3.0
+
+Discussion: https://github.com/orgs/openvi-foundation/discussions/778
+
+Discussion: https://github.com/orgs/openvi-foundation/discussions/778
+
+Article about the 2.0 RC: https://openvi.dev/articles/openvue-2-0-0-rc-composition-api
+
+Article about the 2.0 RC: https://openvi.dev/articles/openvue-2-0-0-rc-composition-api</description>
+      <content:encoded><![CDATA[<p>It&#x27;s been a quiet three months from us here, but not in the repo. Five releases later, 2.0 is close. For context if you missed the previous threads: OpenVue is an MIT licensed fork of PrimeVue 4.5.5, with 80+ components for Vue 3 and Nuxt. The first 2.0 release candidate is now on npm, with about 160 component files rewritten in the Composition API. If you only use them in templates, very little should change, and your own code can stay on the Options API.</p>
+<p>What we promised in the 1.0 post, and where it is now</p>
+<p>Volt. Back as OpenVolt.</p>
+<p>Volt. Back as OpenVolt.</p>
+<p>A new theme (Nide).</p>
+<p>A new theme (Nide).</p>
+<p>Composition API. Done, and in the RC.</p>
+<p>Composition API. Done, and in the RC.</p>
+<p>TypeScript source and Vapor. Not there yet. The rewrite had to come first.</p>
+<p>TypeScript source and Vapor. Not there yet. The rewrite had to come first.</p>
+<p>Performance This was our other big focus, and it&#x27;s already in stable 1.3:</p>
+<p>Selecting all of 100,000 options in MultiSelect no longer freezes the page.</p>
+<p>Selecting all of 100,000 options in MultiSelect no longer freezes the page.</p>
+<p>DataTable, PickList and OrderList stay fast with many selected rows.</p>
+<p>DataTable, PickList and OrderList stay fast with many selected rows.</p>
+<p>MultiSelect, TreeSelect and Tree open faster with large lists.</p>
+<p>MultiSelect, TreeSelect and Tree open faster with large lists.</p>
+<p>We also fixed a lot of bugs.</p>
+<p>The project keeps growing</p>
+<p>Help us test the RC</p>
+<p>Before 2.0 becomes latest, we want it tested in as many real projects as possible. If you have one, try it on a branch:</p>
+<p>npm install vue@^3.5 openvue@rc u/openvue/themes@rc</p>
+<p>Tell us what broke, or that nothing did. Both help. For production, stay on 1.3.</p>
+<p>Thank you</p>
+<p>A huge thank you to everyone who has sent a PR, reported a bug, tested an early build or shared an idea, and to everyone who trusted OpenVue enough to use it in their own project. More than 20 people have contributed so far, and many of the fixes in these releases came from you.</p>
+<p>We&#x27;re not stopping at 2.0. A lot of what we&#x27;ve shipped started as somebody&#x27;s issue or comment, so tell us what you&#x27;d like to see next.</p>
+<p>Docs: https://openvue.dev</p>
+<p>Docs: https://openvue.dev</p>
+<p>Release notes (2.0 RC): https://github.com/openvi-foundation/openvue/releases/tag/2.0.0-rc.0</p>
+<p>Release notes (2.0 RC): https://github.com/openvi-foundation/openvue/releases/tag/2.0.0-rc.0</p>
+<p>Release notes (1.3): https://github.com/openvi-foundation/openvue/releases/tag/1.3.0</p>
+<p>Release notes (1.3): https://github.com/openvi-foundation/openvue/releases/tag/1.3.0</p>
+<p>Discussion: https://github.com/orgs/openvi-foundation/discussions/778</p>
+<p>Discussion: https://github.com/orgs/openvi-foundation/discussions/778</p>
+<p>Article about the 2.0 RC: https://openvi.dev/articles/openvue-2-0-0-rc-composition-api</p>
+<p>Article about the 2.0 RC: https://openvi.dev/articles/openvue-2-0-0-rc-composition-api</p>
+<p><a href="https://www.reddit.com/r/vuejs/comments/1yvsr8r/openvue_20_rc_is_out_the_primevue_fork_now_runs/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I ported 50+ TanStack Table examples to Vue (shadcn-vue)</title>
+      <link>https://www.reddit.com/r/vuejs/comments/1yq9t48/i_ported_50_tanstack_table_examples_to_vue/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vuejs/comments/1yq9t48/i_ported_50_tanstack_table_examples_to_vue/</guid>
+      <comments>https://www.reddit.com/r/vuejs/comments/1yq9t48/i_ported_50_tanstack_table_examples_to_vue/</comments>
+      <pubDate>Mon, 21 Dec 2026 15:36:57 +0000</pubDate>
+      <dc:creator>u/Asta-2777</dc:creator>
+      <description>I ported 50+ TanStack Table examples to Vue (shadcn-vue)</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/kcr7xhpxcx8i1.png" alt="I ported 50+ TanStack Table examples to Vue (shadcn-vue)"></p>
+<p><a href="https://www.reddit.com/r/vuejs/comments/1yq9t48/i_ported_50_tanstack_table_examples_to_vue/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/kcr7xhpxcx8i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/kcr7xhpxcx8i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/kcr7xhpxcx8i1.png"/>
+    </item>
+    <item>
+      <title>Toolbox grid celebrating 1 year today</title>
+      <link>https://www.reddit.com/r/vuejs/comments/1yqybt5/toolbox_grid_celebrating_1_year_today/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vuejs/comments/1yqybt5/toolbox_grid_celebrating_1_year_today/</guid>
+      <comments>https://www.reddit.com/r/vuejs/comments/1yqybt5/toolbox_grid_celebrating_1_year_today/</comments>
+      <pubDate>Tue, 22 Dec 2026 11:43:45 +0000</pubDate>
+      <dc:creator>u/Ok_Trip_4684</dc:creator>
+      <description>Toolbox grid celebrating 1 year today</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/toolbox-grid-celebrating-1-year-today-v0-eXN6OW5hczVtMzlpMRpUNecA1AGqUrQSz0WdcVjBnoVtXFTlHc4MDnfsxC2E.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=858942a6e45706fba905ad81521720fca2ecac64" alt="Toolbox grid celebrating 1 year today"></p>
+<p><a href="https://www.reddit.com/r/vuejs/comments/1yqybt5/toolbox_grid_celebrating_1_year_today/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/toolbox-grid-celebrating-1-year-today-v0-eXN6OW5hczVtMzlpMRpUNecA1AGqUrQSz0WdcVjBnoVtXFTlHc4MDnfsxC2E.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=858942a6e45706fba905ad81521720fca2ecac64" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/toolbox-grid-celebrating-1-year-today-v0-eXN6OW5hczVtMzlpMRpUNecA1AGqUrQSz0WdcVjBnoVtXFTlHc4MDnfsxC2E.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=858942a6e45706fba905ad81521720fca2ecac64" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/toolbox-grid-celebrating-1-year-today-v0-eXN6OW5hczVtMzlpMRpUNecA1AGqUrQSz0WdcVjBnoVtXFTlHc4MDnfsxC2E.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=858942a6e45706fba905ad81521720fca2ecac64"/>
+    </item>
+    <item>
+      <title>AnimatedDialog v1.0.1 is out: a native, animated dialog for React and Vue</title>
+      <link>https://www.reddit.com/r/vuejs/comments/1yocxnd/animateddialog_v101_is_out_a_native_animated/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vuejs/comments/1yocxnd/animateddialog_v101_is_out_a_native_animated/</guid>
+      <comments>https://www.reddit.com/r/vuejs/comments/1yocxnd/animateddialog_v101_is_out_a_native_animated/</comments>
+      <pubDate>Sat, 19 Dec 2026 02:31:23 +0000</pubDate>
+      <dc:creator>u/colx-</dc:creator>
+      <description>AnimatedDialog v1.0.1 is out: a native, animated dialog for React and Vue</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/animateddialog-v1-0-1-is-out-a-native-animated-dialog-for-v0-a3hrdWh2MmhnZjhpMZxgFDaHHYrWXq4Iduqt9k3XQ9eHHOvBV4y2RKJ27tW_.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=cba8d297ff17e3b69f6217b6d6a12971599ce58d" alt="AnimatedDialog v1.0.1 is out: a native, animated dialog for React and Vue"></p>
+<p><a href="https://www.reddit.com/r/vuejs/comments/1yocxnd/animateddialog_v101_is_out_a_native_animated/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/animateddialog-v1-0-1-is-out-a-native-animated-dialog-for-v0-a3hrdWh2MmhnZjhpMZxgFDaHHYrWXq4Iduqt9k3XQ9eHHOvBV4y2RKJ27tW_.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=cba8d297ff17e3b69f6217b6d6a12971599ce58d" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/animateddialog-v1-0-1-is-out-a-native-animated-dialog-for-v0-a3hrdWh2MmhnZjhpMZxgFDaHHYrWXq4Iduqt9k3XQ9eHHOvBV4y2RKJ27tW_.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=cba8d297ff17e3b69f6217b6d6a12971599ce58d" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/animateddialog-v1-0-1-is-out-a-native-animated-dialog-for-v0-a3hrdWh2MmhnZjhpMZxgFDaHHYrWXq4Iduqt9k3XQ9eHHOvBV4y2RKJ27tW_.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=cba8d297ff17e3b69f6217b6d6a12971599ce58d"/>
+    </item>
+    <item>
+      <title>Our 1 page rules file for agents writing Vue 3, feedback welcome</title>
+      <link>https://www.reddit.com/r/vuejs/comments/1ynrpg2/our_1_page_rules_file_for_agents_writing_vue_3/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vuejs/comments/1ynrpg2/our_1_page_rules_file_for_agents_writing_vue_3/</guid>
+      <comments>https://www.reddit.com/r/vuejs/comments/1ynrpg2/our_1_page_rules_file_for_agents_writing_vue_3/</comments>
+      <pubDate>Fri, 18 Dec 2026 09:48:22 +0000</pubDate>
+      <dc:creator>u/Worried_Candidate275</dc:creator>
+      <description>After a few months of agents slowly turning our Vue 3 app into something React shaped, we wrote a short rules file. Our agents read it before every task. Sharing it in case it's useful.
+
+Composition API with script setup only. No Options API in new code.
+
+Composition API with script setup only. No Options API in new code.
+
+Never mutate props. Emit an event or use defineModel.
+
+Never mutate props. Emit an event or use defineModel.
+
+Use computed for derived state. A watch needs a comment explaining why.
+
+Use computed for derived state. A watch needs a comment explaining why.
+
+Shared state goes in Pinia. No new global reactive objects.
+
+Shared state goes in Pinia. No new global reactive objects.
+
+No new composable if one with the same purpose exists in /composables.
+
+No new composable if one with the same purpose exists in /composables.
+
+Use v-model on our form components, don't wire value and input by hand.
+
+Use v-model on our form components, don't wire value and input by hand.
+
+Never call fetch in a component, use the api layer.
+
+Never call fetch in a component, use the api layer.
+
+We give the same list to coderabbit as path instructions for the components folder, so review flags rule breaks. It catches what's on the list and nothing more, which is the point.
+
+Since we added it, rule breaks in review dropped from roughly 15 to 4 per week.
+
+What would you add? What do agents get wrong in your Vue code that isn't here?</description>
+      <content:encoded><![CDATA[<p>After a few months of agents slowly turning our Vue 3 app into something React shaped, we wrote a short rules file. Our agents read it before every task. Sharing it in case it&#x27;s useful.</p>
+<p>Composition API with script setup only. No Options API in new code.</p>
+<p>Composition API with script setup only. No Options API in new code.</p>
+<p>Never mutate props. Emit an event or use defineModel.</p>
+<p>Never mutate props. Emit an event or use defineModel.</p>
+<p>Use computed for derived state. A watch needs a comment explaining why.</p>
+<p>Use computed for derived state. A watch needs a comment explaining why.</p>
+<p>Shared state goes in Pinia. No new global reactive objects.</p>
+<p>Shared state goes in Pinia. No new global reactive objects.</p>
+<p>No new composable if one with the same purpose exists in /composables.</p>
+<p>No new composable if one with the same purpose exists in /composables.</p>
+<p>Use v-model on our form components, don&#x27;t wire value and input by hand.</p>
+<p>Use v-model on our form components, don&#x27;t wire value and input by hand.</p>
+<p>Never call fetch in a component, use the api layer.</p>
+<p>Never call fetch in a component, use the api layer.</p>
+<p>We give the same list to coderabbit as path instructions for the components folder, so review flags rule breaks. It catches what&#x27;s on the list and nothing more, which is the point.</p>
+<p>Since we added it, rule breaks in review dropped from roughly 15 to 4 per week.</p>
+<p>What would you add? What do agents get wrong in your Vue code that isn&#x27;t here?</p>
+<p><a href="https://www.reddit.com/r/vuejs/comments/1ynrpg2/our_1_page_rules_file_for_agents_writing_vue_3/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hyvector - a free, fast and powerful SVG editor built with Vue and Pinia</title>
+      <link>https://www.reddit.com/r/vuejs/comments/1yqvxbw/hyvector_a_free_fast_and_powerful_svg_editor/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vuejs/comments/1yqvxbw/hyvector_a_free_fast_and_powerful_svg_editor/</guid>
+      <comments>https://www.reddit.com/r/vuejs/comments/1yqvxbw/hyvector_a_free_fast_and_powerful_svg_editor/</comments>
+      <pubDate>Tue, 22 Dec 2026 09:12:31 +0000</pubDate>
+      <dc:creator>u/waruyamaZero</dc:creator>
+      <description>Six years ago I started building the SVG editor I always wanted to have, as a side project. The first version of Hyvector is now finished, and I thought it might be interesting here as an example of a larger real-world app built with Vue and Pinia.
+
+Looking back, Vue was absolutely the right choice. It stays in the back, provides fine gained reactiviy, is lightning fast, stable and the Vue project is managed professionally. There was never a moment when I doubted my decision. Pinia was the natural choice, and it just works. Thanks to everyone involved.
+
+So if you're wondering whether Vue is a good fit for a complex, highly interactive app: for me, it clearly was.
+
+What can Hyvector can do?
+
+Almost all of static SVG 2: masks, clip paths, symbols, patterns, blend modes, gradients
+
+Non-destructive extras beyond the spec: variable-width strokes, corner rounding, vector effects, parametric shapes
+
+A text engine with bidirectional text and complex scripts, text on a path, and a LaTeX formula editor
+
+Adjusting and fine-tuning complex SVGs, including AI-generated ones
+
+It runs in the browser, needs no account, and your files never leave your machine. This first version is free and stays free, with no ads, watermarks or export limits. I'm also working on a Pro version.
+
+Try it (no signup): https://hyvector.com/app/?example=pelican
+
+Follow the discussion on Hackernews: https://news.ycombinator.com/item?id=51003559</description>
+      <content:encoded><![CDATA[<p>Six years ago I started building the SVG editor I always wanted to have, as a side project. The first version of Hyvector is now finished, and I thought it might be interesting here as an example of a larger real-world app built with Vue and Pinia.</p>
+<p>Looking back, Vue was absolutely the right choice. It stays in the back, provides fine gained reactiviy, is lightning fast, stable and the Vue project is managed professionally. There was never a moment when I doubted my decision. Pinia was the natural choice, and it just works. Thanks to everyone involved.</p>
+<p>So if you&#x27;re wondering whether Vue is a good fit for a complex, highly interactive app: for me, it clearly was.</p>
+<p>What can Hyvector can do?</p>
+<p>Almost all of static SVG 2: masks, clip paths, symbols, patterns, blend modes, gradients</p>
+<p>Non-destructive extras beyond the spec: variable-width strokes, corner rounding, vector effects, parametric shapes</p>
+<p>A text engine with bidirectional text and complex scripts, text on a path, and a LaTeX formula editor</p>
+<p>Adjusting and fine-tuning complex SVGs, including AI-generated ones</p>
+<p>It runs in the browser, needs no account, and your files never leave your machine. This first version is free and stays free, with no ads, watermarks or export limits. I&#x27;m also working on a Pro version.</p>
+<p>Try it (no signup): https://hyvector.com/app/?example=pelican</p>
+<p>Follow the discussion on Hackernews: https://news.ycombinator.com/item?id=51003559</p>
+<p><a href="https://www.reddit.com/r/vuejs/comments/1yqvxbw/hyvector_a_free_fast_and_powerful_svg_editor/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Toastflow 1.4: a notification library for Vue and Nuxt</title>
+      <link>https://www.reddit.com/r/vuejs/comments/1ybvsgu/toastflow_14_a_notification_library_for_vue_and/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vuejs/comments/1ybvsgu/toastflow_14_a_notification_library_for_vue_and/</guid>
+      <comments>https://www.reddit.com/r/vuejs/comments/1ybvsgu/toastflow_14_a_notification_library_for_vue_and/</comments>
+      <pubDate>Thu, 03 Dec 2026 14:43:43 +0000</pubDate>
+      <dc:creator>u/Ill_Swan_4265</dc:creator>
+      <description>Toastflow 1.4: a notification library for Vue and Nuxt</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/toastflow-1-4-a-notification-library-for-vue-and-nuxt-v0-YnFiOWVmZW12YzVpMdDN7bCFmoX-H70OwOhSdMUqFOmvA6JSM1rRLlGH17gz.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=8ae5d7e5b04843249862283c1783c5cea2dc014d" alt="Toastflow 1.4: a notification library for Vue and Nuxt"></p>
+<p><a href="https://www.reddit.com/r/vuejs/comments/1ybvsgu/toastflow_14_a_notification_library_for_vue_and/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/toastflow-1-4-a-notification-library-for-vue-and-nuxt-v0-YnFiOWVmZW12YzVpMdDN7bCFmoX-H70OwOhSdMUqFOmvA6JSM1rRLlGH17gz.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=8ae5d7e5b04843249862283c1783c5cea2dc014d" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/toastflow-1-4-a-notification-library-for-vue-and-nuxt-v0-YnFiOWVmZW12YzVpMdDN7bCFmoX-H70OwOhSdMUqFOmvA6JSM1rRLlGH17gz.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=8ae5d7e5b04843249862283c1783c5cea2dc014d" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/toastflow-1-4-a-notification-library-for-vue-and-nuxt-v0-YnFiOWVmZW12YzVpMdDN7bCFmoX-H70OwOhSdMUqFOmvA6JSM1rRLlGH17gz.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=8ae5d7e5b04843249862283c1783c5cea2dc014d"/>
+    </item>
+    <item>
+      <title>Domternal Pro is now free for small organizations (Vue 3 rich text editor)</title>
+      <link>https://www.reddit.com/r/vuejs/comments/1yliyp6/domternal_pro_is_now_free_for_small_organizations/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vuejs/comments/1yliyp6/domternal_pro_is_now_free_for_small_organizations/</guid>
+      <comments>https://www.reddit.com/r/vuejs/comments/1yliyp6/domternal_pro_is_now_free_for_small_organizations/</comments>
+      <pubDate>Tue, 15 Dec 2026 15:26:39 +0000</pubDate>
+      <dc:creator>u/Thomas_17188</dc:creator>
+      <description>Domternal Pro is now free for small organizations (Vue 3 rich text editor)</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/domternal-pro-is-now-free-for-small-organizations-vue-3-v0-Zjdhb3luaGtycTdpMTDBEYy6T6qErpAmp4G0NpoZmKKInd_Uen_Fg3F7DfIJ.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=b20959e3a2b8679bb30ae3c4112ebf0e5dc7261b" alt="Domternal Pro is now free for small organizations (Vue 3 rich text editor)"></p>
+<p><a href="https://www.reddit.com/r/vuejs/comments/1yliyp6/domternal_pro_is_now_free_for_small_organizations/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/domternal-pro-is-now-free-for-small-organizations-vue-3-v0-Zjdhb3luaGtycTdpMTDBEYy6T6qErpAmp4G0NpoZmKKInd_Uen_Fg3F7DfIJ.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=b20959e3a2b8679bb30ae3c4112ebf0e5dc7261b" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/domternal-pro-is-now-free-for-small-organizations-vue-3-v0-Zjdhb3luaGtycTdpMTDBEYy6T6qErpAmp4G0NpoZmKKInd_Uen_Fg3F7DfIJ.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=b20959e3a2b8679bb30ae3c4112ebf0e5dc7261b" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/domternal-pro-is-now-free-for-small-organizations-vue-3-v0-Zjdhb3luaGtycTdpMTDBEYy6T6qErpAmp4G0NpoZmKKInd_Uen_Fg3F7DfIJ.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=b20959e3a2b8679bb30ae3c4112ebf0e5dc7261b"/>
+    </item>
+    <item>
+      <title>dark mode version of the ripple effect i made for my icon library</title>
+      <link>https://www.reddit.com/r/vuejs/comments/1yyd1yi/dark_mode_version_of_the_ripple_effect_i_made_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vuejs/comments/1yyd1yi/dark_mode_version_of_the_ripple_effect_i_made_for/</guid>
+      <comments>https://www.reddit.com/r/vuejs/comments/1yyd1yi/dark_mode_version_of_the_ripple_effect_i_made_for/</comments>
+      <pubDate>Thu, 31 Dec 2026 20:13:56 +0000</pubDate>
+      <dc:creator>u/Low_Cable2610</dc:creator>
+      <description>dark mode version of the ripple effect i made for my icon library</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/dark-mode-version-of-the-ripple-effect-i-made-for-my-icon-v0-Y3liaDZpam1jeWFpMXrdwSKJxEpEwQzDXi2AyK1OMm1ZtB7EpwCVaJyYFOQe.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=cc22ec6136f3279e156db3b0df87d6d03ec6bd4f" alt="dark mode version of the ripple effect i made for my icon library"></p>
+<p><a href="https://www.reddit.com/r/vuejs/comments/1yyd1yi/dark_mode_version_of_the_ripple_effect_i_made_for/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/dark-mode-version-of-the-ripple-effect-i-made-for-my-icon-v0-Y3liaDZpam1jeWFpMXrdwSKJxEpEwQzDXi2AyK1OMm1ZtB7EpwCVaJyYFOQe.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=cc22ec6136f3279e156db3b0df87d6d03ec6bd4f" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/dark-mode-version-of-the-ripple-effect-i-made-for-my-icon-v0-Y3liaDZpam1jeWFpMXrdwSKJxEpEwQzDXi2AyK1OMm1ZtB7EpwCVaJyYFOQe.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=cc22ec6136f3279e156db3b0df87d6d03ec6bd4f" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/dark-mode-version-of-the-ripple-effect-i-made-for-my-icon-v0-Y3liaDZpam1jeWFpMXrdwSKJxEpEwQzDXi2AyK1OMm1ZtB7EpwCVaJyYFOQe.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=cc22ec6136f3279e156db3b0df87d6d03ec6bd4f"/>
+    </item>
+    <item>
+      <title>I ported Liquid Glass to Vue 3 and Nuxt (34 components, MIT)</title>
+      <link>https://www.reddit.com/r/vuejs/comments/1yj0gag/i_ported_liquid_glass_to_vue_3_and_nuxt_34/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vuejs/comments/1yj0gag/i_ported_liquid_glass_to_vue_3_and_nuxt_34/</guid>
+      <comments>https://www.reddit.com/r/vuejs/comments/1yj0gag/i_ported_liquid_glass_to_vue_3_and_nuxt_34/</comments>
+      <pubDate>Sat, 12 Dec 2026 09:58:10 +0000</pubDate>
+      <dc:creator>u/Separate-Advice3999</dc:creator>
+      <description>Try dragging from Week to Year in the tabs demo. Watch what happens to the word “Month” as the glass passes over it.
+
+That’s the detail that got me hooked on Bilal Gürşen’s original React library. I wanted to use it in Vue, so I ported it and added 12 more components, including a dock, a magnifier and a Dynamic Island.
+
+The tabs work with a regular Vue ref and v-model. In Nuxt, you can render them without a &lt;ClientOnly&gt; wrapper.
+
+Under the hood, the glass surfaces share a single WebGL 2 context. Nuxt renders the controls with CSS on the server, and the refraction kicks in after mount. Browsers without WebGL 2 keep the CSS version.
+
+Demos and docs · GitHub · npm i nuxt-vue-liquid-glass
+
+If you try the tabs on your phone, does the lens keep up with your thumb? If it feels sluggish, I’d love to know which device and browser you’re using.</description>
+      <content:encoded><![CDATA[<p>Try dragging from Week to Year in the tabs demo. Watch what happens to the word “Month” as the glass passes over it.</p>
+<p>That’s the detail that got me hooked on Bilal Gürşen’s original React library. I wanted to use it in Vue, so I ported it and added 12 more components, including a dock, a magnifier and a Dynamic Island.</p>
+<p>The tabs work with a regular Vue ref and v-model. In Nuxt, you can render them without a &lt;ClientOnly&gt; wrapper.</p>
+<p>Under the hood, the glass surfaces share a single WebGL 2 context. Nuxt renders the controls with CSS on the server, and the refraction kicks in after mount. Browsers without WebGL 2 keep the CSS version.</p>
+<p>Demos and docs · GitHub · npm i nuxt-vue-liquid-glass</p>
+<p>If you try the tabs on your phone, does the lens keep up with your thumb? If it feels sluggish, I’d love to know which device and browser you’re using.</p>
+<p><a href="https://www.reddit.com/r/vuejs/comments/1yj0gag/i_ported_liquid_glass_to_vue_3_and_nuxt_34/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

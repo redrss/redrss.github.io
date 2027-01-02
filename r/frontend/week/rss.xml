@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/Frontend: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/Frontend/top/?t=week</link>
+    <description>The highest-scoring posts on r/Frontend over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/Frontend</category>
+    <lastBuildDate>Fri, 01 Jan 2027 22:33:18 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/frontend/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Flop-a-Prop on Scroll</title>
+      <link>https://www.reddit.com/r/Frontend/comments/1yvgym7/flopaprop_on_scroll/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Frontend/comments/1yvgym7/flopaprop_on_scroll/</guid>
+      <comments>https://www.reddit.com/r/Frontend/comments/1yvgym7/flopaprop_on_scroll/</comments>
+      <pubDate>Mon, 28 Dec 2026 08:58:56 +0000</pubDate>
+      <dc:creator>u/bogdanelcs</dc:creator>
+      <description>Flop-a-Prop on Scroll</description>
+      <content:encoded><![CDATA[<p><a href="https://nerdy.dev/scroll-flips-a-prop">nerdy.dev</a></p>
+<p><a href="https://www.reddit.com/r/Frontend/comments/1yvgym7/flopaprop_on_scroll/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>3D loaders in with WebGPU</title>
+      <link>https://www.reddit.com/r/Frontend/comments/1yxbvh0/3d_loaders_in_with_webgpu/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Frontend/comments/1yxbvh0/3d_loaders_in_with_webgpu/</guid>
+      <comments>https://www.reddit.com/r/Frontend/comments/1yxbvh0/3d_loaders_in_with_webgpu/</comments>
+      <pubDate>Wed, 30 Dec 2026 14:43:25 +0000</pubDate>
+      <dc:creator>u/BobiDaGreat</dc:creator>
+      <description>Hey, small side thing I did for my frontend. I wanted loaders for my AI agent that feel like little characters, so I made a bunch in React.
+
+They're made with shaders and vgpu webgpu library from vercel. Each shader is written once in WGSL and converted to GLSL, so browsers without WebGPU get the same thing in WebGL.
+
+Source: https://github.com/kochjar/orbling (the shaders are in src/orbling/engine/shaders)
+
+Demo: orbling.vercel.app
+
+Free to use, also in commercial projects</description>
+      <content:encoded><![CDATA[<p>Hey, small side thing I did for my frontend. I wanted loaders for my AI agent that feel like little characters, so I made a bunch in React.</p>
+<p>They&#x27;re made with shaders and vgpu webgpu library from vercel. Each shader is written once in WGSL and converted to GLSL, so browsers without WebGPU get the same thing in WebGL.</p>
+<p>Source: https://github.com/kochjar/orbling (the shaders are in src/orbling/engine/shaders)</p>
+<p>Demo: orbling.vercel.app</p>
+<p>Free to use, also in commercial projects</p>
+<p><a href="https://www.reddit.com/r/Frontend/comments/1yxbvh0/3d_loaders_in_with_webgpu/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Wildcard Agency Domains for Multi-Client Localhost Previews</title>
+      <link>https://www.reddit.com/r/Frontend/comments/1yumt29/wildcard_agency_domains_for_multiclient_localhost/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Frontend/comments/1yumt29/wildcard_agency_domains_for_multiclient_localhost/</guid>
+      <comments>https://www.reddit.com/r/Frontend/comments/1yumt29/wildcard_agency_domains_for_multiclient_localhost/</comments>
+      <pubDate>Sun, 27 Dec 2026 07:48:28 +0000</pubDate>
+      <dc:creator>u/JadeLuxe</dc:creator>
+      <description>Wildcard Agency Domains for Multi-Client Localhost Previews</description>
+      <content:encoded><![CDATA[<p><a href="https://instawormhole.com/blog/wildcard-agency-domains-for-multi-client-localhost-previews">instawormhole.com</a></p>
+<p><a href="https://www.reddit.com/r/Frontend/comments/1yumt29/wildcard_agency_domains_for_multiclient_localhost/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>CSS or not CSS?</title>
+      <link>https://www.reddit.com/r/Frontend/comments/1yvj3ke/css_or_not_css/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Frontend/comments/1yvj3ke/css_or_not_css/</guid>
+      <comments>https://www.reddit.com/r/Frontend/comments/1yvj3ke/css_or_not_css/</comments>
+      <pubDate>Mon, 28 Dec 2026 11:10:04 +0000</pubDate>
+      <dc:creator>u/bogdanelcs</dc:creator>
+      <description>CSS or not CSS?</description>
+      <content:encoded><![CDATA[<p><a href="https://wpdean.com/t/css-game/">wpdean.com</a></p>
+<p><a href="https://www.reddit.com/r/Frontend/comments/1yvj3ke/css_or_not_css/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

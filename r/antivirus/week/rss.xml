@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/antivirus: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/antivirus/top/?t=week</link>
+    <description>The highest-scoring posts on r/antivirus over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/antivirus</category>
+    <lastBuildDate>Sat, 02 Jan 2027 02:37:22 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/antivirus/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>THE F++++++ VIRUS!!!!!!!</title>
+      <link>https://www.reddit.com/r/antivirus/comments/1yy5d0h/the_f_virus/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/antivirus/comments/1yy5d0h/the_f_virus/</guid>
+      <comments>https://www.reddit.com/r/antivirus/comments/1yy5d0h/the_f_virus/</comments>
+      <pubDate>Thu, 31 Dec 2026 14:31:43 +0000</pubDate>
+      <dc:creator>u/mimra-dance</dc:creator>
+      <category>INDUSTRY NEWS</category>
+      <description>Hi guys. Last days i catched so silly virus. Its again me, russian man, who told about games. And i am again asking you about forgiving my english. I think u all know about virus, that starts casino or other webs when you open the PC. It was too hard for me and i want to help you:)
+
+Turns out it was hiding in two places:
+
+Task Scheduler (taskschd.msc): Found a task named pavel (it copied my Windows username so I'd be scared to delete it). On every boot, it ran a hidden cmd.exe /c REG ADD... command to re-create a startup key in the registry.
+
+Task Scheduler (taskschd.msc): Found a task named pavel (it copied my Windows username so I'd be scared to delete it). On every boot, it ran a hidden cmd.exe /c REG ADD... command to re-create a startup key in the registry.
+
+Registry Editor (regedit): After poking around the wrong folders for a bit, I went to HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run and found another pavel entry running explorer.exe http://vengvenger.org.
+
+Registry Editor (regedit): After poking around the wrong folders for a bit, I went to HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run and found another pavel entry running explorer.exe http://vengvenger.org.
+
+Deleting only the task didn't work at first because the registry key was already sitting there. Once I deleted both the task and the Run registry entry, the pop-ups stopped for good. Hope this helps someone!</description>
+      <content:encoded><![CDATA[<p>Hi guys. Last days i catched so silly virus. Its again me, russian man, who told about games. And i am again asking you about forgiving my english. I think u all know about virus, that starts casino or other webs when you open the PC. It was too hard for me and i want to help you:)</p>
+<p>Turns out it was hiding in two places:</p>
+<p>Task Scheduler (taskschd.msc): Found a task named pavel (it copied my Windows username so I&#x27;d be scared to delete it). On every boot, it ran a hidden cmd.exe /c REG ADD... command to re-create a startup key in the registry.</p>
+<p>Task Scheduler (taskschd.msc): Found a task named pavel (it copied my Windows username so I&#x27;d be scared to delete it). On every boot, it ran a hidden cmd.exe /c REG ADD... command to re-create a startup key in the registry.</p>
+<p>Registry Editor (regedit): After poking around the wrong folders for a bit, I went to HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run and found another pavel entry running explorer.exe http://vengvenger.org.</p>
+<p>Registry Editor (regedit): After poking around the wrong folders for a bit, I went to HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run and found another pavel entry running explorer.exe http://vengvenger.org.</p>
+<p>Deleting only the task didn&#x27;t work at first because the registry key was already sitting there. Once I deleted both the task and the Run registry entry, the pop-ups stopped for good. Hope this helps someone!</p>
+<p><a href="https://www.reddit.com/r/antivirus/comments/1yy5d0h/the_f_virus/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Wallpaper Engine Trojan and Miner??????</title>
+      <link>https://www.reddit.com/r/antivirus/comments/1yuybmc/wallpaper_engine_trojan_and_miner/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/antivirus/comments/1yuybmc/wallpaper_engine_trojan_and_miner/</guid>
+      <comments>https://www.reddit.com/r/antivirus/comments/1yuybmc/wallpaper_engine_trojan_and_miner/</comments>
+      <pubDate>Sun, 27 Dec 2026 17:49:51 +0000</pubDate>
+      <dc:creator>u/Tapukepapa-</dc:creator>
+      <category>MALWARE REMOVAL Q&amp;A</category>
+      <description>Wallpaper Engine Trojan and Miner??????</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/ix594ey145ai1.png" alt="Wallpaper Engine Trojan and Miner??????"></p>
+<p><a href="https://www.reddit.com/r/antivirus/comments/1yuybmc/wallpaper_engine_trojan_and_miner/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/ix594ey145ai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/ix594ey145ai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/ix594ey145ai1.png"/>
+    </item>
+    <item>
+      <title>Found this random file on my pc, not sure what it is</title>
+      <link>https://www.reddit.com/r/antivirus/comments/1yw6umi/found_this_random_file_on_my_pc_not_sure_what_it/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/antivirus/comments/1yw6umi/found_this_random_file_on_my_pc_not_sure_what_it/</guid>
+      <comments>https://www.reddit.com/r/antivirus/comments/1yw6umi/found_this_random_file_on_my_pc_not_sure_what_it/</comments>
+      <pubDate>Tue, 29 Dec 2026 04:43:03 +0000</pubDate>
+      <dc:creator>u/Mr_Jhingoor</dc:creator>
+      <description>Found this random file on my pc, not sure what it is</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/found-this-random-file-on-my-pc-not-sure-what-it-is-v0-m2tx9hnbhfai1.png?width=441&amp;format=png&amp;auto=webp&amp;s=41b8ad5c6311f2eac56c16f5244fc367b9da0506" alt="Found this random file on my pc, not sure what it is"></p>
+<p><a href="https://www.reddit.com/r/antivirus/comments/1yw6umi/found_this_random_file_on_my_pc_not_sure_what_it/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/found-this-random-file-on-my-pc-not-sure-what-it-is-v0-m2tx9hnbhfai1.png?width=441&amp;format=png&amp;auto=webp&amp;s=41b8ad5c6311f2eac56c16f5244fc367b9da0506" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/found-this-random-file-on-my-pc-not-sure-what-it-is-v0-m2tx9hnbhfai1.png?width=441&amp;format=png&amp;auto=webp&amp;s=41b8ad5c6311f2eac56c16f5244fc367b9da0506" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/found-this-random-file-on-my-pc-not-sure-what-it-is-v0-m2tx9hnbhfai1.png?width=441&amp;format=png&amp;auto=webp&amp;s=41b8ad5c6311f2eac56c16f5244fc367b9da0506"/>
+    </item>
+    <item>
+      <title>I extracted a file containing a Trojan, am I safe?</title>
+      <link>https://www.reddit.com/r/antivirus/comments/1yxya4n/i_extracted_a_file_containing_a_trojan_am_i_safe/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/antivirus/comments/1yxya4n/i_extracted_a_file_containing_a_trojan_am_i_safe/</guid>
+      <comments>https://www.reddit.com/r/antivirus/comments/1yxya4n/i_extracted_a_file_containing_a_trojan_am_i_safe/</comments>
+      <pubDate>Thu, 31 Dec 2026 07:36:18 +0000</pubDate>
+      <dc:creator>u/Inevitable-Trouble20</dc:creator>
+      <description>Hey all, I just extracted a file I got from my customer. I was in kind of a dazed since I have a lot of tasks to do today, and I just extracted this zip file she sent me from WhatsApp without much thought. She's from a pretty big company after all so I thought its safe..
+
+During the process, avast (anti virus that is used in my office) quarantine a file and I immediately delete the said file in quarantine + the zip file. I never run the .exe file inside the zip. However, since I quickly delete everything I'm not sure what specific types of virus is detected by avast. I only see that it's Trojan.
+
+I use this computer to open bank accounts and haven't seen any signs of anything attempting to log into my accounts.
+
+Am I safe since I never run the .exe file?</description>
+      <content:encoded><![CDATA[<p>Hey all, I just extracted a file I got from my customer. I was in kind of a dazed since I have a lot of tasks to do today, and I just extracted this zip file she sent me from WhatsApp without much thought. She&#x27;s from a pretty big company after all so I thought its safe..</p>
+<p>During the process, avast (anti virus that is used in my office) quarantine a file and I immediately delete the said file in quarantine + the zip file. I never run the .exe file inside the zip. However, since I quickly delete everything I&#x27;m not sure what specific types of virus is detected by avast. I only see that it&#x27;s Trojan.</p>
+<p>I use this computer to open bank accounts and haven&#x27;t seen any signs of anything attempting to log into my accounts.</p>
+<p>Am I safe since I never run the .exe file?</p>
+<p><a href="https://www.reddit.com/r/antivirus/comments/1yxya4n/i_extracted_a_file_containing_a_trojan_am_i_safe/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>UAC Prompt when visiting a site</title>
+      <link>https://www.reddit.com/r/antivirus/comments/1ywvjq1/uac_prompt_when_visiting_a_site/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/antivirus/comments/1ywvjq1/uac_prompt_when_visiting_a_site/</guid>
+      <comments>https://www.reddit.com/r/antivirus/comments/1ywvjq1/uac_prompt_when_visiting_a_site/</comments>
+      <pubDate>Wed, 30 Dec 2026 00:08:25 +0000</pubDate>
+      <dc:creator>u/Any-Reserve4508</dc:creator>
+      <category>QUESTION</category>
+      <description>Ok so I was visiting a site and I got an UAC prompt, it wasn't fake since the new icon actually appeared in my taskbar, I immediately clicked cancel and closed the site, however before I did that I quickly skimmed the prompt and the source was Firefox (it's the browser I use), I checked downloads and nothing new appeared, I did a full defender scan and an offline scan and nothing showed up. I also checked if Firefox was up to date and it already was.
+
+But I am mostly confused by this, it never happened before and IF it were a virus or something malicious, this would be a site exploit, which as far as I know it's rare. Still, it's freaking me out a bit and I don't know what I should do
+
+(I copied this from another post I made in another community)</description>
+      <content:encoded><![CDATA[<p>Ok so I was visiting a site and I got an UAC prompt, it wasn&#x27;t fake since the new icon actually appeared in my taskbar, I immediately clicked cancel and closed the site, however before I did that I quickly skimmed the prompt and the source was Firefox (it&#x27;s the browser I use), I checked downloads and nothing new appeared, I did a full defender scan and an offline scan and nothing showed up. I also checked if Firefox was up to date and it already was.</p>
+<p>But I am mostly confused by this, it never happened before and IF it were a virus or something malicious, this would be a site exploit, which as far as I know it&#x27;s rare. Still, it&#x27;s freaking me out a bit and I don&#x27;t know what I should do</p>
+<p>(I copied this from another post I made in another community)</p>
+<p><a href="https://www.reddit.com/r/antivirus/comments/1ywvjq1/uac_prompt_when_visiting_a_site/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Is it normal for Kaspersky to detect 133 trojans?</title>
+      <link>https://www.reddit.com/r/antivirus/comments/1yyz1nm/is_it_normal_for_kaspersky_to_detect_133_trojans/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/antivirus/comments/1yyz1nm/is_it_normal_for_kaspersky_to_detect_133_trojans/</guid>
+      <comments>https://www.reddit.com/r/antivirus/comments/1yyz1nm/is_it_normal_for_kaspersky_to_detect_133_trojans/</comments>
+      <pubDate>Fri, 01 Jan 2027 17:03:09 +0000</pubDate>
+      <dc:creator>u/NoPersimmon3848</dc:creator>
+      <description>Is it normal for Kaspersky to detect 133 trojans?</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/is-it-normal-for-kaspersky-to-detect-133-trojans-v0-sv3ofh59k4bi1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=c7da715a8b1605e038a3b4a7b4b46f61fc6df971" alt="Is it normal for Kaspersky to detect 133 trojans?"></p>
+<p><a href="https://www.reddit.com/r/antivirus/comments/1yyz1nm/is_it_normal_for_kaspersky_to_detect_133_trojans/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/is-it-normal-for-kaspersky-to-detect-133-trojans-v0-sv3ofh59k4bi1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=c7da715a8b1605e038a3b4a7b4b46f61fc6df971" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/is-it-normal-for-kaspersky-to-detect-133-trojans-v0-sv3ofh59k4bi1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=c7da715a8b1605e038a3b4a7b4b46f61fc6df971" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/is-it-normal-for-kaspersky-to-detect-133-trojans-v0-sv3ofh59k4bi1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=c7da715a8b1605e038a3b4a7b4b46f61fc6df971"/>
+    </item>
+    <item>
+      <title>How can I identify a virus if VirusTotal won't accept the file?</title>
+      <link>https://www.reddit.com/r/antivirus/comments/1ywbymh/how_can_i_identify_a_virus_if_virustotal_wont/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/antivirus/comments/1ywbymh/how_can_i_identify_a_virus_if_virustotal_wont/</guid>
+      <comments>https://www.reddit.com/r/antivirus/comments/1ywbymh/how_can_i_identify_a_virus_if_virustotal_wont/</comments>
+      <pubDate>Tue, 29 Dec 2026 09:38:11 +0000</pubDate>
+      <dc:creator>u/Commercial_Pear_8062</dc:creator>
+      <description>file&gt; 650mb</description>
+      <content:encoded><![CDATA[<p>file&gt; 650mb</p>
+<p><a href="https://www.reddit.com/r/antivirus/comments/1ywbymh/how_can_i_identify_a_virus_if_virustotal_wont/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Any risk of persistent malware when given a free pc to a normal user?</title>
+      <link>https://www.reddit.com/r/antivirus/comments/1yvul4z/any_risk_of_persistent_malware_when_given_a_free/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/antivirus/comments/1yvul4z/any_risk_of_persistent_malware_when_given_a_free/</guid>
+      <comments>https://www.reddit.com/r/antivirus/comments/1yvul4z/any_risk_of_persistent_malware_when_given_a_free/</comments>
+      <pubDate>Mon, 28 Dec 2026 19:32:19 +0000</pubDate>
+      <dc:creator>u/Max_Roc</dc:creator>
+      <description>I've been offered a free optiplex from an IT guy that I only met online but is local. Planned on flashing bios and running dell datawipe and a clean OS install. Would that suffice? Isn't it too expensive and complex to infect it with something that can survive that?</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve been offered a free optiplex from an IT guy that I only met online but is local. Planned on flashing bios and running dell datawipe and a clean OS install. Would that suffice? Isn&#x27;t it too expensive and complex to infect it with something that can survive that?</p>
+<p><a href="https://www.reddit.com/r/antivirus/comments/1yvul4z/any_risk_of_persistent_malware_when_given_a_free/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Vírus alojados no celular Android! ⛔⛔</title>
+      <link>https://www.reddit.com/r/antivirus/comments/1yv83jr/vírus_alojados_no_celular_android/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/antivirus/comments/1yv83jr/vírus_alojados_no_celular_android/</guid>
+      <comments>https://www.reddit.com/r/antivirus/comments/1yv83jr/vírus_alojados_no_celular_android/</comments>
+      <pubDate>Mon, 28 Dec 2026 00:57:13 +0000</pubDate>
+      <dc:creator>u/Marciel3393</dc:creator>
+      <description>Vírus alojados no celular Android! ⛔⛔</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/3p2ubd2b87ai1.jpeg" alt="Vírus alojados no celular Android! ⛔⛔"></p>
+<p><a href="https://www.reddit.com/r/antivirus/comments/1yv83jr/vírus_alojados_no_celular_android/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/3p2ubd2b87ai1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/3p2ubd2b87ai1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/3p2ubd2b87ai1.jpeg"/>
+    </item>
+    <item>
+      <title>Avast junk files popup on Windows, but Avast isn't installed</title>
+      <link>https://www.reddit.com/r/antivirus/comments/1yudpnf/avast_junk_files_popup_on_windows_but_avast_isnt/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/antivirus/comments/1yudpnf/avast_junk_files_popup_on_windows_but_avast_isnt/</guid>
+      <comments>https://www.reddit.com/r/antivirus/comments/1yudpnf/avast_junk_files_popup_on_windows_but_avast_isnt/</comments>
+      <pubDate>Sat, 26 Dec 2026 23:37:24 +0000</pubDate>
+      <dc:creator>u/IReAPeR20</dc:creator>
+      <description>Avast junk files popup on Windows, but Avast isn't installed</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/8hsltopuoz9i1.png" alt="Avast junk files popup on Windows, but Avast isn&#x27;t installed"></p>
+<p><a href="https://www.reddit.com/r/antivirus/comments/1yudpnf/avast_junk_files_popup_on_windows_but_avast_isnt/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/8hsltopuoz9i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/8hsltopuoz9i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/8hsltopuoz9i1.png"/>
+    </item>
+  </channel>
+</rss>

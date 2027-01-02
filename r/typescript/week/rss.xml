@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/typescript: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/typescript/top/?t=week</link>
+    <description>The highest-scoring posts on r/typescript over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/typescript</category>
+    <lastBuildDate>Sat, 02 Jan 2027 01:07:24 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/typescript/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Who's hiring Typescript developers January</title>
+      <link>https://www.reddit.com/r/typescript/comments/1yyhf79/whos_hiring_typescript_developers_january/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/typescript/comments/1yyhf79/whos_hiring_typescript_developers_january/</guid>
+      <comments>https://www.reddit.com/r/typescript/comments/1yyhf79/whos_hiring_typescript_developers_january/</comments>
+      <pubDate>Fri, 01 Jan 2027 00:00:19 +0000</pubDate>
+      <dc:creator>u/PUSH_AX</dc:creator>
+      <category>Monthly Hiring Thread</category>
+      <description>The monthly thread for people to post openings at their companies.
+
+* Please state the job location and include the keywords REMOTE, INTERNS and/or VISA when the corresponding sort of candidate is welcome. When remote work is not an option, include ONSITE.
+
+* Please only post if you personally are part of the hiring company—no recruiting firms or job boards **Please report recruiters or job boards**.
+
+* Only one post per company.
+
+* If it isn't a household name, explain what your company does. Sell it.
+
+* Please add the company email that applications should be sent to, or the companies application web form/job posting (needless to say this should be on the company website, not a third party site).
+
+Commenters: please don't reply to job posts to complain about something. It's off topic here.
+
+Readers: please only email if you are personally interested in the job.
+
+Posting BS top level comments that aren't job postings, eg "It's quiet in here" etc is a ban.</description>
+      <content:encoded><![CDATA[<p>The monthly thread for people to post openings at their companies.</p>
+<p>* Please state the job location and include the keywords REMOTE, INTERNS and/or VISA when the corresponding sort of candidate is welcome. When remote work is not an option, include ONSITE.</p>
+<p>* Please only post if you personally are part of the hiring company—no recruiting firms or job boards **Please report recruiters or job boards**.</p>
+<p>* Only one post per company.</p>
+<p>* If it isn&#x27;t a household name, explain what your company does. Sell it.</p>
+<p>* Please add the company email that applications should be sent to, or the companies application web form/job posting (needless to say this should be on the company website, not a third party site).</p>
+<p>Commenters: please don&#x27;t reply to job posts to complain about something. It&#x27;s off topic here.</p>
+<p>Readers: please only email if you are personally interested in the job.</p>
+<p>Posting BS top level comments that aren&#x27;t job postings, eg &quot;It&#x27;s quiet in here&quot; etc is a ban.</p>
+<p><a href="https://www.reddit.com/r/typescript/comments/1yyhf79/whos_hiring_typescript_developers_january/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>strict-TypeScript parser for a small animation DSL. Would like some guidance</title>
+      <link>https://www.reddit.com/r/typescript/comments/1yx3vjl/stricttypescript_parser_for_a_small_animation_dsl/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/typescript/comments/1yx3vjl/stricttypescript_parser_for_a_small_animation_dsl/</guid>
+      <comments>https://www.reddit.com/r/typescript/comments/1yx3vjl/stricttypescript_parser_for_a_small_animation_dsl/</comments>
+      <pubDate>Wed, 30 Dec 2026 07:13:58 +0000</pubDate>
+      <dc:creator>u/Reddit-ka-pilla</dc:creator>
+      <description>**What it is**
+
+mocode is a small text format for describing human movement, plus a parser, a Three.js renderer and exporters (glTF/BVH/JSON). You write:
+
+```step "Descend" 1.6s settle:  knees: flex 92  hips: flex 80```
+
+and a low-poly character performs it. It's an npm-workspaces monorepo in strict TypeScript. The animation is the excuse; what I'd like eyes on is how it's built.
+
+Live demo: https://atul-koundal.github.io/Mocode/Repo: https://github.com/Atul-Koundal/Mocode
+
+**TypeScript things I tried to do on purpose**
+
+- `strict` + `noUncheckedIndexedAccess` + `verbatimModuleSyntax` everywhere.- The parser has **zero dependencies** and **never throws**: every bad line becomes a diagnostic with a line, column and a stable code. There's a fuzz test plus hostile-input tests.- **One source of truth:** the joint table (groups, channels, ranges) is a `const` object. Diagnostic codes are an `as const` array with the union type derived from it (`(typeof DIAGNOSTIC_CODES)[number]`).- **Docs can't drift:** a test parses the markdown tables out of `SPEC.md` and compares them with the code, so editing one without the other fails CI. I mutated the spec on purpose to check it actually fails.- **No build step for tests:** Vitest and Vite alias package names to `src`, so `npm test` works on a fresh clone. Builds use project references.- A pure-text editing module (set a value, mirror a step, duplicate) that preserves comments and formatting, with a fuzz test that runs hundreds of random edits and checks the output always still parses.
+
+I am open to feedbacks and criticism as this was kinda one of my first typescript project on this scale.i also want someone to confirm the exported files in a game engine, and it can't do run or jump. Details are in the README,Issues and PRs are welcome too, and I tagged a few as good first issues that i could find.</description>
+      <content:encoded><![CDATA[<p>**What it is**</p>
+<p>mocode is a small text format for describing human movement, plus a parser, a Three.js renderer and exporters (glTF/BVH/JSON). You write:</p>
+<p>```step &quot;Descend&quot; 1.6s settle:  knees: flex 92  hips: flex 80```</p>
+<p>and a low-poly character performs it. It&#x27;s an npm-workspaces monorepo in strict TypeScript. The animation is the excuse; what I&#x27;d like eyes on is how it&#x27;s built.</p>
+<p>Live demo: https://atul-koundal.github.io/Mocode/Repo: https://github.com/Atul-Koundal/Mocode</p>
+<p>**TypeScript things I tried to do on purpose**</p>
+<p>- `strict` + `noUncheckedIndexedAccess` + `verbatimModuleSyntax` everywhere.- The parser has **zero dependencies** and **never throws**: every bad line becomes a diagnostic with a line, column and a stable code. There&#x27;s a fuzz test plus hostile-input tests.- **One source of truth:** the joint table (groups, channels, ranges) is a `const` object. Diagnostic codes are an `as const` array with the union type derived from it (`(typeof DIAGNOSTIC_CODES)[number]`).- **Docs can&#x27;t drift:** a test parses the markdown tables out of `SPEC.md` and compares them with the code, so editing one without the other fails CI. I mutated the spec on purpose to check it actually fails.- **No build step for tests:** Vitest and Vite alias package names to `src`, so `npm test` works on a fresh clone. Builds use project references.- A pure-text editing module (set a value, mirror a step, duplicate) that preserves comments and formatting, with a fuzz test that runs hundreds of random edits and checks the output always still parses.</p>
+<p>I am open to feedbacks and criticism as this was kinda one of my first typescript project on this scale.i also want someone to confirm the exported files in a game engine, and it can&#x27;t do run or jump. Details are in the README,Issues and PRs are welcome too, and I tagged a few as good first issues that i could find.</p>
+<p><a href="https://www.reddit.com/r/typescript/comments/1yx3vjl/stricttypescript_parser_for_a_small_animation_dsl/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Maybe faster unit tests for node?</title>
+      <link>https://www.reddit.com/r/typescript/comments/1yu6gq2/maybe_faster_unit_tests_for_node/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/typescript/comments/1yu6gq2/maybe_faster_unit_tests_for_node/</guid>
+      <comments>https://www.reddit.com/r/typescript/comments/1yu6gq2/maybe_faster_unit_tests_for_node/</comments>
+      <pubDate>Sat, 26 Dec 2026 18:05:48 +0000</pubDate>
+      <dc:creator>u/No_Bodybuilder_2110</dc:creator>
+      <description>Maybe faster unit tests for node?</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/DonaldMurillo/edge-test">github.com</a></p>
+<p><a href="https://www.reddit.com/r/typescript/comments/1yu6gq2/maybe_faster_unit_tests_for_node/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Introducing VerifyScript - Formal verification for JavaScript and TypeScript</title>
+      <link>https://www.reddit.com/r/typescript/comments/1yymof6/introducing_verifyscript_formal_verification_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/typescript/comments/1yymof6/introducing_verifyscript_formal_verification_for/</guid>
+      <comments>https://www.reddit.com/r/typescript/comments/1yymof6/introducing_verifyscript_formal_verification_for/</comments>
+      <pubDate>Fri, 01 Jan 2027 05:12:25 +0000</pubDate>
+      <dc:creator>u/Insensibilities</dc:creator>
+      <description>Introducing VerifyScript - Formal verification for JavaScript and TypeScript</description>
+      <content:encoded><![CDATA[<p><a href="https://verifyscript.org">verifyscript.org</a></p>
+<p><a href="https://www.reddit.com/r/typescript/comments/1yymof6/introducing_verifyscript_formal_verification_for/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

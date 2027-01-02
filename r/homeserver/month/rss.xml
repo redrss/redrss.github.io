@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/HomeServer: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/HomeServer/top/?t=month</link>
+    <description>The highest-scoring posts on r/HomeServer over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/HomeServer</category>
+    <lastBuildDate>Sat, 02 Jan 2027 10:12:37 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/homeserver/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>My First home Server</title>
+      <link>https://www.reddit.com/r/HomeServer/comments/1ywn1ic/my_first_home_server/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/HomeServer/comments/1ywn1ic/my_first_home_server/</guid>
+      <comments>https://www.reddit.com/r/HomeServer/comments/1ywn1ic/my_first_home_server/</comments>
+      <pubDate>Tue, 29 Dec 2026 18:17:00 +0000</pubDate>
+      <dc:creator>u/Fivein1Kay</dc:creator>
+      <description>My First home Server</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/awgw3gheijai1.jpeg" alt="My First home Server"></p>
+<p><a href="https://www.reddit.com/r/HomeServer/comments/1ywn1ic/my_first_home_server/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/awgw3gheijai1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/awgw3gheijai1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/awgw3gheijai1.jpeg"/>
+    </item>
+    <item>
+      <title>Time to tidy up my Rack</title>
+      <link>https://www.reddit.com/r/HomeServer/comments/1yi7aw6/time_to_tidy_up_my_rack/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/HomeServer/comments/1yi7aw6/time_to_tidy_up_my_rack/</guid>
+      <comments>https://www.reddit.com/r/HomeServer/comments/1yi7aw6/time_to_tidy_up_my_rack/</comments>
+      <pubDate>Fri, 11 Dec 2026 09:19:23 +0000</pubDate>
+      <dc:creator>u/NiceCantaloupe1625</dc:creator>
+      <description>Time to tidy up my Rack</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/time-to-tidy-up-my-rack-v0-tjeud7ieew6i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=06017756303c70047be018a80dd42217298bb279" alt="Time to tidy up my Rack"></p>
+<p><a href="https://www.reddit.com/r/HomeServer/comments/1yi7aw6/time_to_tidy_up_my_rack/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/time-to-tidy-up-my-rack-v0-tjeud7ieew6i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=06017756303c70047be018a80dd42217298bb279" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/time-to-tidy-up-my-rack-v0-tjeud7ieew6i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=06017756303c70047be018a80dd42217298bb279" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/time-to-tidy-up-my-rack-v0-tjeud7ieew6i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=06017756303c70047be018a80dd42217298bb279"/>
+    </item>
+    <item>
+      <title>Local Dumbass Attempts to Build a Home Server Despite Having the Technical Qualifications of a Gas Station Hot Dog</title>
+      <link>https://www.reddit.com/r/HomeServer/comments/1yew4nq/local_dumbass_attempts_to_build_a_home_server/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/HomeServer/comments/1yew4nq/local_dumbass_attempts_to_build_a_home_server/</guid>
+      <comments>https://www.reddit.com/r/HomeServer/comments/1yew4nq/local_dumbass_attempts_to_build_a_home_server/</comments>
+      <pubDate>Mon, 07 Dec 2026 06:28:41 +0000</pubDate>
+      <dc:creator>u/adam0824</dc:creator>
+      <description>​
+
+First off, if this has already been covered a thousand times, I apologize. I did attempt to research this myself, but somewhere between RAID configurations and network protocols, the two brain cells fighting for third place in my skull called it quits.
+
+I'm looking to eliminate my streaming subscriptions and build my own home media server. I currently own roughly 1,000 DVDs and 350 Blu-rays because apparently my coping mechanism is collecting physical media instead of addressing my underlying psychological issues.
+
+I'm fairly competent with technology, but I'm also the kind of guy who watches four YouTube videos, skips the fifth because it's too long, and confidently orders $1,500 worth of equipment that may or may not be compatible.
+
+I'm also exceptionally lazy. Not lazy enough to abandon this project, but certainly lazy enough to spend hundreds of dollars avoiding a minor inconvenience.
+
+Here's what I've managed to comprehend without overheating my government-issued brain cell:
+
+- Storage: Four 12TB NAS hard drives configured in RAID 5 or RAIDZ1. Until recently, I thought RAID was exclusively used to commit war crimes against cockroaches. I have no idea which configuration is preferable, but I'd like protection against drive failure because ripping 1,350 discs a second time would be my villain origin story.
+
+- Software: Plex and Jellyfin appear to be the preferred options. I understand they're different. How they're different remains classified information as far as my smooth brain is concerned.
+
+- Hardware: A mini PC paired with dedicated storage seems to be a popular approach. I'm assuming I don't need enough computing power to overthrow a small government just to watch Shrek.
+
+- Disc ripping: Is there anything resembling those old-school multi-disc CD changers we had in our cars that can automatically load and rip multiple discs? I would prefer not to spend the next geological epoch inserting and ejecting DVDs like a minimum-wage employee at a Blockbuster that refuses to die.
+
+- Local playback: I'd like to connect directly to my TV via HDMI 2.1 and use local playback software. My understanding is that this requires graphics output rather than just a storage-only NAS. Please correct me if I've already managed to misunderstand something this basic.
+
+- Remote access: I'm an over-the-road truck driver, so I'd also like to securely access my movie collection while traveling. This will allow me to browse 1,350 movies for 45 minutes, decide there's nothing to watch, put on the same movie I've seen 37 times, and fall asleep before the opening credits finish.
+
+- Photo storage and automatic backups: I'd like my Android phone to automatically upload every picture, video, and screenshot to the server as I take them. I have an astronomical collection of screenshots that I took for future reference, despite overwhelming historical evidence that I will never reference them. Nevertheless, deleting any of them is apparently a violation of my constitutional rights. I'd like to access everything remotely, similar to Google Photos.
+
+- Security: I'd prefer not to accidentally grant some teenager in Eastern Europe administrative access to my entire digital existence because I followed a networking tutorial made by a guy named xX_DarkLord420_Xx in 2014.
+
+- Backups: I understand RAID isn't a backup, which is unfortunate because I was really hoping redundancy was a fancy word for not having to spend more money.
+
+Ultimately, I'm trying to build my own Netflix and Google Photos, primarily because I'm tired of paying corporations monthly fees for the privilege of accessing things I already own.
+
+Yes, I'm aware that my solution to saving money involves spending a considerable amount of money upfront. Financial literacy is apparently another skill tree I haven't unlocked.
+
+I'm looking for hardware recommendations, software suggestions, alternative configurations, and constructive criticism.
+
+Please explain things as though you're trying to teach a raccoon with a debit card, unrestricted internet access, and an absolutely catastrophic level of self-confidence.
+
+Don't worry about hurting my feelings. I'm voluntarily asking for help on Reddit. Clearly, self-preservation isn't one of my stronger instincts.</description>
+      <content:encoded><![CDATA[<p>​</p>
+<p>First off, if this has already been covered a thousand times, I apologize. I did attempt to research this myself, but somewhere between RAID configurations and network protocols, the two brain cells fighting for third place in my skull called it quits.</p>
+<p>I&#x27;m looking to eliminate my streaming subscriptions and build my own home media server. I currently own roughly 1,000 DVDs and 350 Blu-rays because apparently my coping mechanism is collecting physical media instead of addressing my underlying psychological issues.</p>
+<p>I&#x27;m fairly competent with technology, but I&#x27;m also the kind of guy who watches four YouTube videos, skips the fifth because it&#x27;s too long, and confidently orders $1,500 worth of equipment that may or may not be compatible.</p>
+<p>I&#x27;m also exceptionally lazy. Not lazy enough to abandon this project, but certainly lazy enough to spend hundreds of dollars avoiding a minor inconvenience.</p>
+<p>Here&#x27;s what I&#x27;ve managed to comprehend without overheating my government-issued brain cell:</p>
+<p>- Storage: Four 12TB NAS hard drives configured in RAID 5 or RAIDZ1. Until recently, I thought RAID was exclusively used to commit war crimes against cockroaches. I have no idea which configuration is preferable, but I&#x27;d like protection against drive failure because ripping 1,350 discs a second time would be my villain origin story.</p>
+<p>- Software: Plex and Jellyfin appear to be the preferred options. I understand they&#x27;re different. How they&#x27;re different remains classified information as far as my smooth brain is concerned.</p>
+<p>- Hardware: A mini PC paired with dedicated storage seems to be a popular approach. I&#x27;m assuming I don&#x27;t need enough computing power to overthrow a small government just to watch Shrek.</p>
+<p>- Disc ripping: Is there anything resembling those old-school multi-disc CD changers we had in our cars that can automatically load and rip multiple discs? I would prefer not to spend the next geological epoch inserting and ejecting DVDs like a minimum-wage employee at a Blockbuster that refuses to die.</p>
+<p>- Local playback: I&#x27;d like to connect directly to my TV via HDMI 2.1 and use local playback software. My understanding is that this requires graphics output rather than just a storage-only NAS. Please correct me if I&#x27;ve already managed to misunderstand something this basic.</p>
+<p>- Remote access: I&#x27;m an over-the-road truck driver, so I&#x27;d also like to securely access my movie collection while traveling. This will allow me to browse 1,350 movies for 45 minutes, decide there&#x27;s nothing to watch, put on the same movie I&#x27;ve seen 37 times, and fall asleep before the opening credits finish.</p>
+<p>- Photo storage and automatic backups: I&#x27;d like my Android phone to automatically upload every picture, video, and screenshot to the server as I take them. I have an astronomical collection of screenshots that I took for future reference, despite overwhelming historical evidence that I will never reference them. Nevertheless, deleting any of them is apparently a violation of my constitutional rights. I&#x27;d like to access everything remotely, similar to Google Photos.</p>
+<p>- Security: I&#x27;d prefer not to accidentally grant some teenager in Eastern Europe administrative access to my entire digital existence because I followed a networking tutorial made by a guy named xX_DarkLord420_Xx in 2014.</p>
+<p>- Backups: I understand RAID isn&#x27;t a backup, which is unfortunate because I was really hoping redundancy was a fancy word for not having to spend more money.</p>
+<p>Ultimately, I&#x27;m trying to build my own Netflix and Google Photos, primarily because I&#x27;m tired of paying corporations monthly fees for the privilege of accessing things I already own.</p>
+<p>Yes, I&#x27;m aware that my solution to saving money involves spending a considerable amount of money upfront. Financial literacy is apparently another skill tree I haven&#x27;t unlocked.</p>
+<p>I&#x27;m looking for hardware recommendations, software suggestions, alternative configurations, and constructive criticism.</p>
+<p>Please explain things as though you&#x27;re trying to teach a raccoon with a debit card, unrestricted internet access, and an absolutely catastrophic level of self-confidence.</p>
+<p>Don&#x27;t worry about hurting my feelings. I&#x27;m voluntarily asking for help on Reddit. Clearly, self-preservation isn&#x27;t one of my stronger instincts.</p>
+<p><a href="https://www.reddit.com/r/HomeServer/comments/1yew4nq/local_dumbass_attempts_to_build_a_home_server/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>New to me Server!</title>
+      <link>https://www.reddit.com/r/HomeServer/comments/1yuiu1e/new_to_me_server/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/HomeServer/comments/1yuiu1e/new_to_me_server/</guid>
+      <comments>https://www.reddit.com/r/HomeServer/comments/1yuiu1e/new_to_me_server/</comments>
+      <pubDate>Sun, 27 Dec 2026 03:59:31 +0000</pubDate>
+      <dc:creator>u/Self_pierce_bear</dc:creator>
+      <description>New to me Server!</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/new-to-me-server-v0-6igiy93xz0ai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=7d6e0dd41d71bb5ae285f45276eaa746ba86f192" alt="New to me Server!"></p>
+<p><a href="https://www.reddit.com/r/HomeServer/comments/1yuiu1e/new_to_me_server/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/new-to-me-server-v0-6igiy93xz0ai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=7d6e0dd41d71bb5ae285f45276eaa746ba86f192" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/new-to-me-server-v0-6igiy93xz0ai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=7d6e0dd41d71bb5ae285f45276eaa746ba86f192" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/new-to-me-server-v0-6igiy93xz0ai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=7d6e0dd41d71bb5ae285f45276eaa746ba86f192"/>
+    </item>
+    <item>
+      <title>Ice Lake Home Server</title>
+      <link>https://www.reddit.com/r/HomeServer/comments/1yt6b0b/ice_lake_home_server/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/HomeServer/comments/1yt6b0b/ice_lake_home_server/</guid>
+      <comments>https://www.reddit.com/r/HomeServer/comments/1yt6b0b/ice_lake_home_server/</comments>
+      <pubDate>Fri, 25 Dec 2026 08:18:57 +0000</pubDate>
+      <dc:creator>u/Awongy00</dc:creator>
+      <description>Ice Lake Home Server</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/ice-lake-home-server-v0-rebefhqc0o9i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=44764770636c5aeb361b5fee9e78acee48657165" alt="Ice Lake Home Server"></p>
+<p><a href="https://www.reddit.com/r/HomeServer/comments/1yt6b0b/ice_lake_home_server/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/ice-lake-home-server-v0-rebefhqc0o9i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=44764770636c5aeb361b5fee9e78acee48657165" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/ice-lake-home-server-v0-rebefhqc0o9i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=44764770636c5aeb361b5fee9e78acee48657165" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/ice-lake-home-server-v0-rebefhqc0o9i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=44764770636c5aeb361b5fee9e78acee48657165"/>
+    </item>
+    <item>
+      <title>Retired my old server of 12 years, migrated to the newer rack behind it.</title>
+      <link>https://www.reddit.com/r/HomeServer/comments/1ycctqi/retired_my_old_server_of_12_years_migrated_to_the/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/HomeServer/comments/1ycctqi/retired_my_old_server_of_12_years_migrated_to_the/</guid>
+      <comments>https://www.reddit.com/r/HomeServer/comments/1ycctqi/retired_my_old_server_of_12_years_migrated_to_the/</comments>
+      <pubDate>Fri, 04 Dec 2026 02:38:54 +0000</pubDate>
+      <dc:creator>u/daerogami</dc:creator>
+      <description>Retired my old server of 12 years, migrated to the newer rack behind it.</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/3ee7i995gg5i1.jpeg" alt="Retired my old server of 12 years, migrated to the newer rack behind it."></p>
+<p><a href="https://www.reddit.com/r/HomeServer/comments/1ycctqi/retired_my_old_server_of_12_years_migrated_to_the/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/3ee7i995gg5i1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/3ee7i995gg5i1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/3ee7i995gg5i1.jpeg"/>
+    </item>
+    <item>
+      <title>Rosewill R4200U</title>
+      <link>https://www.reddit.com/r/HomeServer/comments/1yg4z4c/rosewill_r4200u/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/HomeServer/comments/1yg4z4c/rosewill_r4200u/</guid>
+      <comments>https://www.reddit.com/r/HomeServer/comments/1yg4z4c/rosewill_r4200u/</comments>
+      <pubDate>Tue, 08 Dec 2026 18:46:22 +0000</pubDate>
+      <dc:creator>u/jahdiel503</dc:creator>
+      <description>Rosewill R4200U</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/rosewill-r4200u-v0-zm8s1qatsd6i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=b0b469baa1aaee7e5cfd286e0dfa90abe827b4d6" alt="Rosewill R4200U"></p>
+<p><a href="https://www.reddit.com/r/HomeServer/comments/1yg4z4c/rosewill_r4200u/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/rosewill-r4200u-v0-zm8s1qatsd6i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=b0b469baa1aaee7e5cfd286e0dfa90abe827b4d6" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/rosewill-r4200u-v0-zm8s1qatsd6i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=b0b469baa1aaee7e5cfd286e0dfa90abe827b4d6" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/rosewill-r4200u-v0-zm8s1qatsd6i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=b0b469baa1aaee7e5cfd286e0dfa90abe827b4d6"/>
+    </item>
+    <item>
+      <title>Updates on my server!</title>
+      <link>https://www.reddit.com/r/HomeServer/comments/1yxqdgm/updates_on_my_server/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/HomeServer/comments/1yxqdgm/updates_on_my_server/</guid>
+      <comments>https://www.reddit.com/r/HomeServer/comments/1yxqdgm/updates_on_my_server/</comments>
+      <pubDate>Thu, 31 Dec 2026 00:42:49 +0000</pubDate>
+      <dc:creator>u/Soft-Ad4932</dc:creator>
+      <description>Updates on my server!</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/updates-on-my-server-v0-fjvpwy2hksai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=830b01dcfb95c0eb96e3528cd282efa1e5e31a9f" alt="Updates on my server!"></p>
+<p><a href="https://www.reddit.com/r/HomeServer/comments/1yxqdgm/updates_on_my_server/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/updates-on-my-server-v0-fjvpwy2hksai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=830b01dcfb95c0eb96e3528cd282efa1e5e31a9f" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/updates-on-my-server-v0-fjvpwy2hksai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=830b01dcfb95c0eb96e3528cd282efa1e5e31a9f" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/updates-on-my-server-v0-fjvpwy2hksai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=830b01dcfb95c0eb96e3528cd282efa1e5e31a9f"/>
+    </item>
+    <item>
+      <title>Did I pick the worst time to try and get into the hobby</title>
+      <link>https://www.reddit.com/r/HomeServer/comments/1ylm3ss/did_i_pick_the_worst_time_to_try_and_get_into_the/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/HomeServer/comments/1ylm3ss/did_i_pick_the_worst_time_to_try_and_get_into_the/</guid>
+      <comments>https://www.reddit.com/r/HomeServer/comments/1ylm3ss/did_i_pick_the_worst_time_to_try_and_get_into_the/</comments>
+      <pubDate>Tue, 15 Dec 2026 17:33:44 +0000</pubDate>
+      <dc:creator>u/vcG34</dc:creator>
+      <description>I feel like last time I looked HDDs were reasonable, the prices seem ignorant right now, or is it just me?
+
+Anyone have some tips on where to get reasonably priced stuff, I’m not opposed to used / refurbished.
+
+Thinking about starting a home server with a used business class PC and a 2 or 3 HDDs, running Unraid, doesn’t need to be huge, it’s not going to be a media server for plex or anything. Audiobookshelf will be the main thing, and I’d like to try out a home ad blocker and I’ve seen where people somehow connect their security cameras to their own server, so any tips would be awesome</description>
+      <content:encoded><![CDATA[<p>I feel like last time I looked HDDs were reasonable, the prices seem ignorant right now, or is it just me?</p>
+<p>Anyone have some tips on where to get reasonably priced stuff, I’m not opposed to used / refurbished.</p>
+<p>Thinking about starting a home server with a used business class PC and a 2 or 3 HDDs, running Unraid, doesn’t need to be huge, it’s not going to be a media server for plex or anything. Audiobookshelf will be the main thing, and I’d like to try out a home ad blocker and I’ve seen where people somehow connect their security cameras to their own server, so any tips would be awesome</p>
+<p><a href="https://www.reddit.com/r/HomeServer/comments/1ylm3ss/did_i_pick_the_worst_time_to_try_and_get_into_the/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>"First" Home server</title>
+      <link>https://www.reddit.com/r/HomeServer/comments/1yj998h/first_home_server/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/HomeServer/comments/1yj998h/first_home_server/</guid>
+      <comments>https://www.reddit.com/r/HomeServer/comments/1yj998h/first_home_server/</comments>
+      <pubDate>Sat, 12 Dec 2026 17:39:56 +0000</pubDate>
+      <dc:creator>u/indertejus</dc:creator>
+      <description>"First" Home server</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/first-home-server-v0-l0broi20067i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=b6c3199d52e972e05aeb82c2b18dc9ab27ab90bc" alt="&quot;First&quot; Home server"></p>
+<p><a href="https://www.reddit.com/r/HomeServer/comments/1yj998h/first_home_server/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/first-home-server-v0-l0broi20067i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=b6c3199d52e972e05aeb82c2b18dc9ab27ab90bc" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/first-home-server-v0-l0broi20067i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=b6c3199d52e972e05aeb82c2b18dc9ab27ab90bc" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/first-home-server-v0-l0broi20067i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=b6c3199d52e972e05aeb82c2b18dc9ab27ab90bc"/>
+    </item>
+  </channel>
+</rss>

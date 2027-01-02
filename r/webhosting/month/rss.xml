@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/webhosting: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/webhosting/top/?t=month</link>
+    <description>The highest-scoring posts on r/webhosting over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/webhosting</category>
+    <lastBuildDate>Sat, 02 Jan 2027 01:00:47 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/webhosting/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ZeroSSL 20x their pricing</title>
+      <link>https://www.reddit.com/r/webhosting/comments/1yng22g/zerossl_20x_their_pricing/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/webhosting/comments/1yng22g/zerossl_20x_their_pricing/</guid>
+      <comments>https://www.reddit.com/r/webhosting/comments/1yng22g/zerossl_20x_their_pricing/</comments>
+      <pubDate>Thu, 17 Dec 2026 22:53:32 +0000</pubDate>
+      <dc:creator>u/christv011</dc:creator>
+      <category>Advice Needed</category>
+      <description>Did zerossl lose their minds today? 20x pricing. As if lets encrypt isn't free. Anyone else severely annoyed or have another provider they use?
+
+Update: zerossl (HID) sold and the new PE firm is trying to milk their already 90% margin business for more. ZeroSSL (HID) does the certificate authority work for Let's Encrypt and charges them $40k per month for 300million ssl certs a month. Bizarre.</description>
+      <content:encoded><![CDATA[<p>Did zerossl lose their minds today? 20x pricing. As if lets encrypt isn&#x27;t free. Anyone else severely annoyed or have another provider they use?</p>
+<p>Update: zerossl (HID) sold and the new PE firm is trying to milk their already 90% margin business for more. ZeroSSL (HID) does the certificate authority work for Let&#x27;s Encrypt and charges them $40k per month for 300million ssl certs a month. Bizarre.</p>
+<p><a href="https://www.reddit.com/r/webhosting/comments/1yng22g/zerossl_20x_their_pricing/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Let's Encrypt might be in trouble</title>
+      <link>https://www.reddit.com/r/webhosting/comments/1ynx1vx/lets_encrypt_might_be_in_trouble/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/webhosting/comments/1ynx1vx/lets_encrypt_might_be_in_trouble/</guid>
+      <comments>https://www.reddit.com/r/webhosting/comments/1ynx1vx/lets_encrypt_might_be_in_trouble/</comments>
+      <pubDate>Fri, 18 Dec 2026 14:38:58 +0000</pubDate>
+      <dc:creator>u/christv011</dc:creator>
+      <category>News or Announcement</category>
+      <description>It appears that Vista Equity acquired ZeroSSL and identrust, and are trying to capitalize on their new investment by raising rates 20x+.
+
+Let's Encrypt currently pays $30k per month for 300million ssl certificates to Identrust per their audit by BDO. ISRG keeps almost none of their donations as it goes to expenses.
+
+Does this mean Let's Encrypt is in for a whirlwind? Will someone have to bail them out? (Google?). Will Let's Encrypt be the new Wikipedia begging for donations to pay their new Identrust bill?
+
+Tune in next time to "wt* is happening to the Internet".
+
+Edit:
+
+https://projects.propublica.org/nonprofits/organizations/463344200- look at each years filings for IRS 990, top vendor each year identrust
+
+https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=e3f1b15f-7c8a-4c93-b582-7edb1157f22b- audit shows identrust still doing the certificate authority for let's encrypt- page 7 "Let’s Encrypt uses IdenTrust Services, LLC (“IdenTrust”), an independent subservice organization, to provide Certification Authority (“CA”) ..." November 2 2026
+
+To be clear: identrust provides the hosting, the network, servers, software, PKI, token storage and access for the LE root CA. Does that mean identrust signs their CAs for them? You can decide your own semantics.</description>
+      <content:encoded><![CDATA[<p>It appears that Vista Equity acquired ZeroSSL and identrust, and are trying to capitalize on their new investment by raising rates 20x+.</p>
+<p>Let&#x27;s Encrypt currently pays $30k per month for 300million ssl certificates to Identrust per their audit by BDO. ISRG keeps almost none of their donations as it goes to expenses.</p>
+<p>Does this mean Let&#x27;s Encrypt is in for a whirlwind? Will someone have to bail them out? (Google?). Will Let&#x27;s Encrypt be the new Wikipedia begging for donations to pay their new Identrust bill?</p>
+<p>Tune in next time to &quot;wt* is happening to the Internet&quot;.</p>
+<p>Edit:</p>
+<p>https://projects.propublica.org/nonprofits/organizations/463344200- look at each years filings for IRS 990, top vendor each year identrust</p>
+<p>https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=e3f1b15f-7c8a-4c93-b582-7edb1157f22b- audit shows identrust still doing the certificate authority for let&#x27;s encrypt- page 7 &quot;Let’s Encrypt uses IdenTrust Services, LLC (“IdenTrust”), an independent subservice organization, to provide Certification Authority (“CA”) ...&quot; November 2 2026</p>
+<p>To be clear: identrust provides the hosting, the network, servers, software, PKI, token storage and access for the LE root CA. Does that mean identrust signs their CAs for them? You can decide your own semantics.</p>
+<p><a href="https://www.reddit.com/r/webhosting/comments/1ynx1vx/lets_encrypt_might_be_in_trouble/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>FYI: Antitrust lawsuit filed against Verisign and ICANN over .com pricing</title>
+      <link>https://www.reddit.com/r/webhosting/comments/1yhnqg7/fyi_antitrust_lawsuit_filed_against_verisign_and/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/webhosting/comments/1yhnqg7/fyi_antitrust_lawsuit_filed_against_verisign_and/</guid>
+      <comments>https://www.reddit.com/r/webhosting/comments/1yhnqg7/fyi_antitrust_lawsuit_filed_against_verisign_and/</comments>
+      <pubDate>Thu, 10 Dec 2026 17:03:33 +0000</pubDate>
+      <dc:creator>u/weeef</dc:creator>
+      <category>News or Announcement</category>
+      <description>Came across this news while I was doing some research this morning and thought the sub would wanna know: https://domainnamewire.com/2026/09/04/antitrust-lawsuit-filed-against-verisign-and-icann-over-com-pricing/
+
+Here's more info from the people filing the suit: https://www.hbsslaw.com/cases/verisign-com-domain-name-registry-consumer-class-action</description>
+      <content:encoded><![CDATA[<p>Came across this news while I was doing some research this morning and thought the sub would wanna know: https://domainnamewire.com/2026/09/04/antitrust-lawsuit-filed-against-verisign-and-icann-over-com-pricing/</p>
+<p>Here&#x27;s more info from the people filing the suit: https://www.hbsslaw.com/cases/verisign-com-domain-name-registry-consumer-class-action</p>
+<p><a href="https://www.reddit.com/r/webhosting/comments/1yhnqg7/fyi_antitrust_lawsuit_filed_against_verisign_and/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>HostDime Global Corp. CEO arrested in Orange County</title>
+      <link>https://www.reddit.com/r/webhosting/comments/1yrrms9/hostdime_global_corp_ceo_arrested_in_orange_county/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/webhosting/comments/1yrrms9/hostdime_global_corp_ceo_arrested_in_orange_county/</guid>
+      <comments>https://www.reddit.com/r/webhosting/comments/1yrrms9/hostdime_global_corp_ceo_arrested_in_orange_county/</comments>
+      <pubDate>Wed, 23 Dec 2026 11:57:13 +0000</pubDate>
+      <dc:creator>u/xendr0me</dc:creator>
+      <category>News or Announcement</category>
+      <description>Emmanuel Vivar, CEO of HostDime Global Corp. — the company behind the data center off Interstate 4 in Eatonville — was arrested Monday to face a charge of contempt of court in Orange County, records show.
+
+The charge against Vivar, 46, appears to involve HostDime and another company.
+
+According to court documents filed in October of last year, HostDime Global Corp. was deemed in "willful contempt of court" for failure to comply with an order to come up with a Fact Information Sheet, which provides information about a company's finances.
+
+November to mark ten years since construction began on HostDime's multi-story data center in Eatonville. Town residents and business owners remain increasingly concerned about the data center's impact and the promises made by the developer.</description>
+      <content:encoded><![CDATA[<p>Emmanuel Vivar, CEO of HostDime Global Corp. — the company behind the data center off Interstate 4 in Eatonville — was arrested Monday to face a charge of contempt of court in Orange County, records show.</p>
+<p>The charge against Vivar, 46, appears to involve HostDime and another company.</p>
+<p>According to court documents filed in October of last year, HostDime Global Corp. was deemed in &quot;willful contempt of court&quot; for failure to comply with an order to come up with a Fact Information Sheet, which provides information about a company&#x27;s finances.</p>
+<p>November to mark ten years since construction began on HostDime&#x27;s multi-story data center in Eatonville. Town residents and business owners remain increasingly concerned about the data center&#x27;s impact and the promises made by the developer.</p>
+<p><a href="https://www.reddit.com/r/webhosting/comments/1yrrms9/hostdime_global_corp_ceo_arrested_in_orange_county/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Crucial Hosting Shutting Down</title>
+      <link>https://www.reddit.com/r/webhosting/comments/1yeqwcf/crucial_hosting_shutting_down/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/webhosting/comments/1yeqwcf/crucial_hosting_shutting_down/</guid>
+      <comments>https://www.reddit.com/r/webhosting/comments/1yeqwcf/crucial_hosting_shutting_down/</comments>
+      <pubDate>Mon, 07 Dec 2026 01:51:59 +0000</pubDate>
+      <dc:creator>u/Beelzabubbah</dc:creator>
+      <category>News or Announcement</category>
+      <description>I've been a happy customer of Crucial Web Hosting  (https://www.crucialhosting.com/) for over a decade:
+
+more bandwidth than my puny sites need
+
+more bandwidth than my puny sites need
+
+unlimited websites
+
+unlimited websites
+
+unlimited email accounts
+
+unlimited email accounts
+
+perfectly fine cPanel
+
+perfectly fine cPanel
+
+SSH, SFTP, and cPanel access to files
+
+SSH, SFTP, and cPanel access to files
+
+cheap shared hosting
+
+cheap shared hosting
+
+But sadly they sent me news that they're shutting at the end of the month. So now I'm on the hunt for another host.
+
+I'm in the US so leaning towards Cloudwayz but don't know what I'll do about a couple of dozen email addresses.
+
+Looks like I can't attach an image here so here's the link to their notice:https://www.crucialhosting.com/login</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve been a happy customer of Crucial Web Hosting  (https://www.crucialhosting.com/) for over a decade:</p>
+<p>more bandwidth than my puny sites need</p>
+<p>more bandwidth than my puny sites need</p>
+<p>unlimited websites</p>
+<p>unlimited websites</p>
+<p>unlimited email accounts</p>
+<p>unlimited email accounts</p>
+<p>perfectly fine cPanel</p>
+<p>perfectly fine cPanel</p>
+<p>SSH, SFTP, and cPanel access to files</p>
+<p>SSH, SFTP, and cPanel access to files</p>
+<p>cheap shared hosting</p>
+<p>cheap shared hosting</p>
+<p>But sadly they sent me news that they&#x27;re shutting at the end of the month. So now I&#x27;m on the hunt for another host.</p>
+<p>I&#x27;m in the US so leaning towards Cloudwayz but don&#x27;t know what I&#x27;ll do about a couple of dozen email addresses.</p>
+<p>Looks like I can&#x27;t attach an image here so here&#x27;s the link to their notice:https://www.crucialhosting.com/login</p>
+<p><a href="https://www.reddit.com/r/webhosting/comments/1yeqwcf/crucial_hosting_shutting_down/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>20 years of Nexcess... now 4 DAYS waiting for a response</title>
+      <link>https://www.reddit.com/r/webhosting/comments/1yr69n5/20_years_of_nexcess_now_4_days_waiting_for_a/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/webhosting/comments/1yr69n5/20_years_of_nexcess_now_4_days_waiting_for_a/</guid>
+      <comments>https://www.reddit.com/r/webhosting/comments/1yr69n5/20_years_of_nexcess_now_4_days_waiting_for_a/</comments>
+      <pubDate>Tue, 22 Dec 2026 17:37:24 +0000</pubDate>
+      <dc:creator>u/Inevitable_Syrup_732</dc:creator>
+      <category>Rant</category>
+      <description>Having used nexcess since 2007 and hosting hundreds of sites with them directly or through recommend clients with hosting billing totalling well over $750,000 worth of business I have found myself in a position i am truly flabagsterd by.
+
+A simple new task of provisioning two new cloud servers turns into
+
+- Servers are issued with incorrect SSH details- Console access across ALL my hosting (not just the new VPS) via the control panel is broken
+
+When reaching out to customer support customer support i get told "that as these are VPS unmanaged its my responsibility to solve." - How on earth is that my responsibility as A you haven't even provisioned them correctly as the SSH credentials are incorrect and B the entire portal for ALL my cloud sites (including critical ones in production) have no console access to the VPS machines so even if i wanted to access the servers I can't. I fully get that they are unmanaged but if you can't even access them to start its pretty obvious its Nexcess / Liquid web issue.
+
+After then sending a ticket Friday afternoon, then a follow up, then another, then another ticket, then ANOTHER follow up I finally get a response the following Tuesday... 4 days later. Thats two tickets, open for 4 days, with me asking for an update once per day (not unreasonable) and nothing. Whats even worse is the time of year. Its a critical trading period so the whole "Christmas holiday low staff" is not an excuse i would accept
+
+The nexcess I knew and beloved for almost 20 years is no more. The response time use to be minutes and cases like this (even being known by the staff due to the volume of business i would pass) resolved in hours not 4 DAYS... and to top if off no real apology just "we are looking into it"... the issue is STILL ongoing
+
+Safe to say, and as sad as it is, I will be moving all my hosting away now and recommending to existing clients and new clients to do the same. I have never received any financial reward for the amount of business i have given Nexcess over the years but all i can say is whatever has happened to the support team has destroyed your reputation.
+
+Overall i just want to know and find out other peoples experiences of Nexcess / Liquid web and if they have run into similar issues over the last year or so
+
+Also looks like im not alone in the SSH side of things (see below) having the same experiences -https://uk.trustpilot.com/reviews/6b1966b411abe573bcb349f1</description>
+      <content:encoded><![CDATA[<p>Having used nexcess since 2007 and hosting hundreds of sites with them directly or through recommend clients with hosting billing totalling well over $750,000 worth of business I have found myself in a position i am truly flabagsterd by.</p>
+<p>A simple new task of provisioning two new cloud servers turns into</p>
+<p>- Servers are issued with incorrect SSH details- Console access across ALL my hosting (not just the new VPS) via the control panel is broken</p>
+<p>When reaching out to customer support customer support i get told &quot;that as these are VPS unmanaged its my responsibility to solve.&quot; - How on earth is that my responsibility as A you haven&#x27;t even provisioned them correctly as the SSH credentials are incorrect and B the entire portal for ALL my cloud sites (including critical ones in production) have no console access to the VPS machines so even if i wanted to access the servers I can&#x27;t. I fully get that they are unmanaged but if you can&#x27;t even access them to start its pretty obvious its Nexcess / Liquid web issue.</p>
+<p>After then sending a ticket Friday afternoon, then a follow up, then another, then another ticket, then ANOTHER follow up I finally get a response the following Tuesday... 4 days later. Thats two tickets, open for 4 days, with me asking for an update once per day (not unreasonable) and nothing. Whats even worse is the time of year. Its a critical trading period so the whole &quot;Christmas holiday low staff&quot; is not an excuse i would accept</p>
+<p>The nexcess I knew and beloved for almost 20 years is no more. The response time use to be minutes and cases like this (even being known by the staff due to the volume of business i would pass) resolved in hours not 4 DAYS... and to top if off no real apology just &quot;we are looking into it&quot;... the issue is STILL ongoing</p>
+<p>Safe to say, and as sad as it is, I will be moving all my hosting away now and recommending to existing clients and new clients to do the same. I have never received any financial reward for the amount of business i have given Nexcess over the years but all i can say is whatever has happened to the support team has destroyed your reputation.</p>
+<p>Overall i just want to know and find out other peoples experiences of Nexcess / Liquid web and if they have run into similar issues over the last year or so</p>
+<p>Also looks like im not alone in the SSH side of things (see below) having the same experiences -https://uk.trustpilot.com/reviews/6b1966b411abe573bcb349f1</p>
+<p><a href="https://www.reddit.com/r/webhosting/comments/1yr69n5/20_years_of_nexcess_now_4_days_waiting_for_a/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How do big movie piracy websites stay online for years?</title>
+      <link>https://www.reddit.com/r/webhosting/comments/1yq3hjm/how_do_big_movie_piracy_websites_stay_online_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/webhosting/comments/1yq3hjm/how_do_big_movie_piracy_websites_stay_online_for/</guid>
+      <comments>https://www.reddit.com/r/webhosting/comments/1yq3hjm/how_do_big_movie_piracy_websites_stay_online_for/</comments>
+      <pubDate>Mon, 21 Dec 2026 10:14:59 +0000</pubDate>
+      <dc:creator>u/Michaelparker37</dc:creator>
+      <category>Technical Questions</category>
+      <description>I've always wondered how some major movie piracy websites manage to stay online for 5–10+ years despite constant copyright complaints.
+
+Most seem to use Cloudflare, and their actual hosting providers are often hidden.
+
+- Where do they usually host their servers?
+
+- How do they keep their origin servers hidden?
+
+- Why don't DMCA complaints get them taken down?
+
+- Who can actually shut them down: Cloudflare, the registrar, or the hosting provider?
+
+- What makes these websites so difficult to take offline?
+
+Just curious about the technical side and how their infrastructure works. Would love to hear from people experienced in hosting and server management.</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve always wondered how some major movie piracy websites manage to stay online for 5–10+ years despite constant copyright complaints.</p>
+<p>Most seem to use Cloudflare, and their actual hosting providers are often hidden.</p>
+<p>- Where do they usually host their servers?</p>
+<p>- How do they keep their origin servers hidden?</p>
+<p>- Why don&#x27;t DMCA complaints get them taken down?</p>
+<p>- Who can actually shut them down: Cloudflare, the registrar, or the hosting provider?</p>
+<p>- What makes these websites so difficult to take offline?</p>
+<p>Just curious about the technical side and how their infrastructure works. Would love to hear from people experienced in hosting and server management.</p>
+<p><a href="https://www.reddit.com/r/webhosting/comments/1yq3hjm/how_do_big_movie_piracy_websites_stay_online_for/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What on Earth is going on with HostGator?</title>
+      <link>https://www.reddit.com/r/webhosting/comments/1yfd00r/what_on_earth_is_going_on_with_hostgator/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/webhosting/comments/1yfd00r/what_on_earth_is_going_on_with_hostgator/</guid>
+      <comments>https://www.reddit.com/r/webhosting/comments/1yfd00r/what_on_earth_is_going_on_with_hostgator/</comments>
+      <pubDate>Mon, 07 Dec 2026 19:59:26 +0000</pubDate>
+      <dc:creator>u/Substantial_Chef3250</dc:creator>
+      <category>Advice Needed</category>
+      <description>Good afternoon. I've been with HostGator for probably 14 years or so maybe longer off and on but consistently for about 12 years or so. They have changed so much and I don't understand. Didn't they just recently merge with bluehost?
+
+I wanted to attach a screenshot of what I was recently sent by them via email. Their rates keep going up every couple of months. I remember back when you could have unlimited websites for like $8 a month. Then it went up a few dollars and then eventually got up to 1999. Depending on the plan. Then now it's $32 for business hosting and that's up to 50 websites but they also now charge you almost $11 extra for unlimited emails. So they basically charging you like $45 a month. It never used to be like this. It would definitely cost less than half that but now every couple of months is going up and up. It seems like they are nickel and diming for everything and I don't know why? I like to have some new features and stuff but it's just that everything is expensive now and then never used to be this way. They have this new package that you can add on for an extra $20 for 4 AI add-ons I think the pro versions of claude, chat gpt, grock, and I think Gemini if I'm right? I already have at least three of those. But I'm just wondering why they're charging so much now every couple of months they go up higher? It will get to the point where it's going to be too expensive to even afford web hosting. Any recommendations on other web hosts that are reliable with similar features unlimited websites etc but that doesn't cost an arm and a leg? I definitely have to have cpanel and softalculus. I'm just concerned about the nickel and diming because this is crazy. I can see every couple of years but every couple of months they go up and add more charges for things that were already included in the free plan. I don't understand?</description>
+      <content:encoded><![CDATA[<p>Good afternoon. I&#x27;ve been with HostGator for probably 14 years or so maybe longer off and on but consistently for about 12 years or so. They have changed so much and I don&#x27;t understand. Didn&#x27;t they just recently merge with bluehost?</p>
+<p>I wanted to attach a screenshot of what I was recently sent by them via email. Their rates keep going up every couple of months. I remember back when you could have unlimited websites for like $8 a month. Then it went up a few dollars and then eventually got up to 1999. Depending on the plan. Then now it&#x27;s $32 for business hosting and that&#x27;s up to 50 websites but they also now charge you almost $11 extra for unlimited emails. So they basically charging you like $45 a month. It never used to be like this. It would definitely cost less than half that but now every couple of months is going up and up. It seems like they are nickel and diming for everything and I don&#x27;t know why? I like to have some new features and stuff but it&#x27;s just that everything is expensive now and then never used to be this way. They have this new package that you can add on for an extra $20 for 4 AI add-ons I think the pro versions of claude, chat gpt, grock, and I think Gemini if I&#x27;m right? I already have at least three of those. But I&#x27;m just wondering why they&#x27;re charging so much now every couple of months they go up higher? It will get to the point where it&#x27;s going to be too expensive to even afford web hosting. Any recommendations on other web hosts that are reliable with similar features unlimited websites etc but that doesn&#x27;t cost an arm and a leg? I definitely have to have cpanel and softalculus. I&#x27;m just concerned about the nickel and diming because this is crazy. I can see every couple of years but every couple of months they go up and add more charges for things that were already included in the free plan. I don&#x27;t understand?</p>
+<p><a href="https://www.reddit.com/r/webhosting/comments/1yfd00r/what_on_earth_is_going_on_with_hostgator/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Email accounts for own domain</title>
+      <link>https://www.reddit.com/r/webhosting/comments/1yvriwu/email_accounts_for_own_domain/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/webhosting/comments/1yvriwu/email_accounts_for_own_domain/</guid>
+      <comments>https://www.reddit.com/r/webhosting/comments/1yvriwu/email_accounts_for_own_domain/</comments>
+      <pubDate>Mon, 28 Dec 2026 17:31:34 +0000</pubDate>
+      <dc:creator>u/DiskBytes</dc:creator>
+      <category>Looking for Hosting</category>
+      <description>Hello, looks like Zoho have pulled the free tier account for own domain emails. What alternatives are out there? This isn't for business, but for a history web site. I have a domain on Cloudflare. Thanks.</description>
+      <content:encoded><![CDATA[<p>Hello, looks like Zoho have pulled the free tier account for own domain emails. What alternatives are out there? This isn&#x27;t for business, but for a history web site. I have a domain on Cloudflare. Thanks.</p>
+<p><a href="https://www.reddit.com/r/webhosting/comments/1yvriwu/email_accounts_for_own_domain/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>FairyHosting took my money and never delivered any VPS nor refund</title>
+      <link>https://www.reddit.com/r/webhosting/comments/1ym0h5p/fairyhosting_took_my_money_and_never_delivered/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/webhosting/comments/1ym0h5p/fairyhosting_took_my_money_and_never_delivered/</guid>
+      <comments>https://www.reddit.com/r/webhosting/comments/1ym0h5p/fairyhosting_took_my_money_and_never_delivered/</comments>
+      <pubDate>Wed, 16 Dec 2026 04:18:28 +0000</pubDate>
+      <dc:creator>u/alsifr</dc:creator>
+      <category>Rant</category>
+      <description>​
+
+I ordered a VPS, paid for it, and they accepted the order. But instead of provisioning the server, they asked whether I intended to use it for VPN-related activities. Their TOS never stated that VPN usage was prohibited, yet they refused to provide the service and told me to request a refund.
+
+It's now been an ENTIRE MONTH, and I still haven't received my refund. No VPS was ever provisioned, yet they are holding my money and taking days to respond to messages.
+
+Accepting payment, refusing to deliver the service, and then failing to return the money for a month is outright scam behavior.
+
+FairyHosting, refund my money. This is absolutely unacceptable.</description>
+      <content:encoded><![CDATA[<p>​</p>
+<p>I ordered a VPS, paid for it, and they accepted the order. But instead of provisioning the server, they asked whether I intended to use it for VPN-related activities. Their TOS never stated that VPN usage was prohibited, yet they refused to provide the service and told me to request a refund.</p>
+<p>It&#x27;s now been an ENTIRE MONTH, and I still haven&#x27;t received my refund. No VPS was ever provisioned, yet they are holding my money and taking days to respond to messages.</p>
+<p>Accepting payment, refusing to deliver the service, and then failing to return the money for a month is outright scam behavior.</p>
+<p>FairyHosting, refund my money. This is absolutely unacceptable.</p>
+<p><a href="https://www.reddit.com/r/webhosting/comments/1ym0h5p/fairyhosting_took_my_money_and_never_delivered/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

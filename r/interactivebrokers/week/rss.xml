@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/interactivebrokers: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/interactivebrokers/top/?t=week</link>
+    <description>The highest-scoring posts on r/interactivebrokers over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/interactivebrokers</category>
+    <lastBuildDate>Sat, 02 Jan 2027 02:25:34 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/interactivebrokers/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>PSA: enable “Transfer Lock” to protect against ACATS fraud</title>
+      <link>https://www.reddit.com/r/interactivebrokers/comments/1yx126q/psa_enable_transfer_lock_to_protect_against_acats/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/interactivebrokers/comments/1yx126q/psa_enable_transfer_lock_to_protect_against_acats/</guid>
+      <comments>https://www.reddit.com/r/interactivebrokers/comments/1yx126q/psa_enable_transfer_lock_to_protect_against_acats/</comments>
+      <pubDate>Wed, 30 Dec 2026 04:36:53 +0000</pubDate>
+      <dc:creator>u/Huge-Albatross9284</dc:creator>
+      <category>Deposits, Withdrawals, Transfers</category>
+      <description>Enable this in your account settings to protect your account from fraudulent transfers!
+
+In web: Account Management -&gt; User Settings -&gt; Security -&gt; Transfer Lock
+
+ACATS/transfer fraud is a growing problem. There have been cases reported in the media.
+
+Someone who steals your identity and your IBKR account number can fraudulently transfer your assets away without needing to access your account, without knowing your IBKR username/password/IB key/2FA etc.
+
+With the lock enabled no transfer is possible. And the lock can only be disabled with access to the IBKR account.</description>
+      <content:encoded><![CDATA[<p>Enable this in your account settings to protect your account from fraudulent transfers!</p>
+<p>In web: Account Management -&gt; User Settings -&gt; Security -&gt; Transfer Lock</p>
+<p>ACATS/transfer fraud is a growing problem. There have been cases reported in the media.</p>
+<p>Someone who steals your identity and your IBKR account number can fraudulently transfer your assets away without needing to access your account, without knowing your IBKR username/password/IB key/2FA etc.</p>
+<p>With the lock enabled no transfer is possible. And the lock can only be disabled with access to the IBKR account.</p>
+<p><a href="https://www.reddit.com/r/interactivebrokers/comments/1yx126q/psa_enable_transfer_lock_to_protect_against_acats/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>IBKR Canada: Has anyone else had unauthorized trades despite having 2FA enabled? I had to call to stop the activity.</title>
+      <link>https://www.reddit.com/r/interactivebrokers/comments/1ywlae2/ibkr_canada_has_anyone_else_had_unauthorized/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/interactivebrokers/comments/1ywlae2/ibkr_canada_has_anyone_else_had_unauthorized/</guid>
+      <comments>https://www.reddit.com/r/interactivebrokers/comments/1ywlae2/ibkr_canada_has_anyone_else_had_unauthorized/</comments>
+      <pubDate>Tue, 29 Dec 2026 17:08:27 +0000</pubDate>
+      <dc:creator>u/Physical_Escape_3424</dc:creator>
+      <category>General Question</category>
+      <description>i’m an Interactive Brokers customer in Canada. Early on December 11, while I was asleep, more than 670 transactions took place in my account without my authorization in my TFSA account. My registered email address was also changed without my consent. I had two-factor authentication (2FA) enabled and normally used Face ID to access IBKR on my iPhone.
+
+I strongly believe i did not click on any phishing emails , i don't access my emails regularly and as part of my job i do get training on cyberattacks every quarter so i am full aware of these incidents.
+
+I did not shared my passwords with anyone either.
+
+I was the one who noticed the activity and called IBKR to ask them to stop it. I hadn’t received a warning from IBKR about the trading before I called. Around the same time, I received a Google notification about a denied login attempt ( i already had both passkey and 2fa on my gmail account back in 2017) . I don’t know whether the two events were connected.
+
+Later  after this incident i also got gmail login activity for last 1 year through google takeouts and i did not find any unauthorized logins on gmail. I also had other bank apps on same phone but not of them got hacked.
+
+I’m concerned that IBKR may have been negligent in monitoring and responding to the activity. Three questions in particular remain unanswered for me:
+
+- How did someone gain access to my account with 2FA enabled? Do IBKR’s records show a new login and a 2FA approval, or activity through an existing session?
+
+- What verification took place when my registered email address was changed, and was any notice sent to my original address?
+
+- Did the volume of transactions trigger an internal alert? If so, when did IBKR act on it? If it didn’t, why did this activity go unflagged until I called?
+
+I’ve reported the incident to IBKR, the Canadian Investment Regulatory Organization (CIRO), and the police. I’ve also spoken with a litigation lawyer. I’m still looking for an explanation of what happened.
+
+Few days later after reporting this incident to IBKR , i got call from IBKR security team and asked me if i click on any phishing emails with WEQ  or did i receive any verification code to my email on Nov 23rd?
+
+i have verified all my gmail activity. i did not receive any verification on Nov 23rd, is it possible verification code might not delivered to email? how can i prove this incase they blame me ?
+
+with all these questions from them  , where do you think their investigation is leading to ?
+
+i am very confident i did not click on any phishing emails or did not received verification code on email.
+
+Further actions:
+
+i want to take this matter to my own hand and start investigation from my end  while waiting for IBKR to conclude on their investigation, any further leads on what else i should verify ?
+
+i will report to OBSI once IBKR concludes their investigation and if i am not satisfactory
+
+i am planning to escalate this to media.
+
+i am also planning to take this to court.
+
+what's your prediction on this outcome ? do you think IBKR tries to reject/partial or full settlement?
+
+If you’ve personally experienced unauthorized trading in an IBKR account, I’d like to hear from you, even if your case is already resolved. What first alerted you? Did IBKR contact you or did you have to call them? Did you receive a written explanation or reimbursement, either directly or after taking your complaint to the Ombudsman for Banking Services and Investments (OBSI)?
+
+Please comment or send me a Reddit message if you’re comfortable comparing experiences.</description>
+      <content:encoded><![CDATA[<p>i’m an Interactive Brokers customer in Canada. Early on December 11, while I was asleep, more than 670 transactions took place in my account without my authorization in my TFSA account. My registered email address was also changed without my consent. I had two-factor authentication (2FA) enabled and normally used Face ID to access IBKR on my iPhone.</p>
+<p>I strongly believe i did not click on any phishing emails , i don&#x27;t access my emails regularly and as part of my job i do get training on cyberattacks every quarter so i am full aware of these incidents.</p>
+<p>I did not shared my passwords with anyone either.</p>
+<p>I was the one who noticed the activity and called IBKR to ask them to stop it. I hadn’t received a warning from IBKR about the trading before I called. Around the same time, I received a Google notification about a denied login attempt ( i already had both passkey and 2fa on my gmail account back in 2017) . I don’t know whether the two events were connected.</p>
+<p>Later  after this incident i also got gmail login activity for last 1 year through google takeouts and i did not find any unauthorized logins on gmail. I also had other bank apps on same phone but not of them got hacked.</p>
+<p>I’m concerned that IBKR may have been negligent in monitoring and responding to the activity. Three questions in particular remain unanswered for me:</p>
+<p>- How did someone gain access to my account with 2FA enabled? Do IBKR’s records show a new login and a 2FA approval, or activity through an existing session?</p>
+<p>- What verification took place when my registered email address was changed, and was any notice sent to my original address?</p>
+<p>- Did the volume of transactions trigger an internal alert? If so, when did IBKR act on it? If it didn’t, why did this activity go unflagged until I called?</p>
+<p>I’ve reported the incident to IBKR, the Canadian Investment Regulatory Organization (CIRO), and the police. I’ve also spoken with a litigation lawyer. I’m still looking for an explanation of what happened.</p>
+<p>Few days later after reporting this incident to IBKR , i got call from IBKR security team and asked me if i click on any phishing emails with WEQ  or did i receive any verification code to my email on Nov 23rd?</p>
+<p>i have verified all my gmail activity. i did not receive any verification on Nov 23rd, is it possible verification code might not delivered to email? how can i prove this incase they blame me ?</p>
+<p>with all these questions from them  , where do you think their investigation is leading to ?</p>
+<p>i am very confident i did not click on any phishing emails or did not received verification code on email.</p>
+<p>Further actions:</p>
+<p>i want to take this matter to my own hand and start investigation from my end  while waiting for IBKR to conclude on their investigation, any further leads on what else i should verify ?</p>
+<p>i will report to OBSI once IBKR concludes their investigation and if i am not satisfactory</p>
+<p>i am planning to escalate this to media.</p>
+<p>i am also planning to take this to court.</p>
+<p>what&#x27;s your prediction on this outcome ? do you think IBKR tries to reject/partial or full settlement?</p>
+<p>If you’ve personally experienced unauthorized trading in an IBKR account, I’d like to hear from you, even if your case is already resolved. What first alerted you? Did IBKR contact you or did you have to call them? Did you receive a written explanation or reimbursement, either directly or after taking your complaint to the Ombudsman for Banking Services and Investments (OBSI)?</p>
+<p>Please comment or send me a Reddit message if you’re comfortable comparing experiences.</p>
+<p><a href="https://www.reddit.com/r/interactivebrokers/comments/1ywlae2/ibkr_canada_has_anyone_else_had_unauthorized/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cybersecurity and IBKR</title>
+      <link>https://www.reddit.com/r/interactivebrokers/comments/1yurbsk/cybersecurity_and_ibkr/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/interactivebrokers/comments/1yurbsk/cybersecurity_and_ibkr/</guid>
+      <comments>https://www.reddit.com/r/interactivebrokers/comments/1yurbsk/cybersecurity_and_ibkr/</comments>
+      <pubDate>Sun, 27 Dec 2026 12:28:25 +0000</pubDate>
+      <dc:creator>u/Ok_Knowledge_4977</dc:creator>
+      <category>General Question</category>
+      <description>With the rampant cybersecurity breach happening worldwide, banks, gov services getting hacked, how is IBKR responding to These threats?
+
+I am not sure but it is only a matter of time.
+
+Btw I am outside the US if that matters.</description>
+      <content:encoded><![CDATA[<p>With the rampant cybersecurity breach happening worldwide, banks, gov services getting hacked, how is IBKR responding to These threats?</p>
+<p>I am not sure but it is only a matter of time.</p>
+<p>Btw I am outside the US if that matters.</p>
+<p><a href="https://www.reddit.com/r/interactivebrokers/comments/1yurbsk/cybersecurity_and_ibkr/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Just did my first purchase</title>
+      <link>https://www.reddit.com/r/interactivebrokers/comments/1yx7a43/just_did_my_first_purchase/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/interactivebrokers/comments/1yx7a43/just_did_my_first_purchase/</guid>
+      <comments>https://www.reddit.com/r/interactivebrokers/comments/1yx7a43/just_did_my_first_purchase/</comments>
+      <pubDate>Wed, 30 Dec 2026 10:47:59 +0000</pubDate>
+      <dc:creator>u/anvorguesa1</dc:creator>
+      <category>Fees, Commissions, Market Data</category>
+      <description>Just did my first purchase</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/xbbzdc0jfoai1.jpeg" alt="Just did my first purchase"></p>
+<p><a href="https://www.reddit.com/r/interactivebrokers/comments/1yx7a43/just_did_my_first_purchase/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/xbbzdc0jfoai1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/xbbzdc0jfoai1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/xbbzdc0jfoai1.jpeg"/>
+    </item>
+    <item>
+      <title>Au10tix hack</title>
+      <link>https://www.reddit.com/r/interactivebrokers/comments/1yyptxx/au10tix_hack/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/interactivebrokers/comments/1yyptxx/au10tix_hack/</guid>
+      <comments>https://www.reddit.com/r/interactivebrokers/comments/1yyptxx/au10tix_hack/</comments>
+      <pubDate>Fri, 01 Jan 2027 08:37:39 +0000</pubDate>
+      <dc:creator>u/Fawne</dc:creator>
+      <category>General Question</category>
+      <description>Does anyone know whether Interactive Brokers was impacted by the Au10tix hack? I'm wondering whether I need to cancel my identification documents and get new ones. I haven't heard anything, but I did verify my identity with IKBR a few months ago.
+
+(For reference for anyone who isn't aware: Au10tix is an identity verification service that was hacked in November, and images of customer identification documents along with customer selfies were stolen.)</description>
+      <content:encoded><![CDATA[<p>Does anyone know whether Interactive Brokers was impacted by the Au10tix hack? I&#x27;m wondering whether I need to cancel my identification documents and get new ones. I haven&#x27;t heard anything, but I did verify my identity with IKBR a few months ago.</p>
+<p>(For reference for anyone who isn&#x27;t aware: Au10tix is an identity verification service that was hacked in November, and images of customer identification documents along with customer selfies were stolen.)</p>
+<p><a href="https://www.reddit.com/r/interactivebrokers/comments/1yyptxx/au10tix_hack/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cash account vs. margin account for security: does the T+1 settlement delay actually protect against a hacked account?</title>
+      <link>https://www.reddit.com/r/interactivebrokers/comments/1yxim12/cash_account_vs_margin_account_for_security_does/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/interactivebrokers/comments/1yxim12/cash_account_vs_margin_account_for_security_does/</guid>
+      <comments>https://www.reddit.com/r/interactivebrokers/comments/1yxim12/cash_account_vs_margin_account_for_security_does/</comments>
+      <pubDate>Wed, 30 Dec 2026 19:11:08 +0000</pubDate>
+      <dc:creator>u/NaturalSecurity931</dc:creator>
+      <category>General Question</category>
+      <description>I've been thinking about this for a while, if someone gains access to my IBKR account. In a margin account, even though they cannot do withdrawals, they could theoretically use buying power to make large, reckless trades, short things, or buy deep OTM options and the damage could exceed my account equity before IBKR’s systems intervene.I've already seen someone on this sub who got attacked and over 600 trades where performed on his account while he was asleep.
+
+In a cash account, the constraint is that you can only trade with settled cash. US equities settle T+1 (next business day), so this will give me ample time to react... even if the attacker sells my equities they won't be able to buy anything else until the next day !
+
+also, since borrowing isn't possible, it means I'm safe from margin calls
+
+what do you guys think ? should I downgrade to cash ?</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve been thinking about this for a while, if someone gains access to my IBKR account. In a margin account, even though they cannot do withdrawals, they could theoretically use buying power to make large, reckless trades, short things, or buy deep OTM options and the damage could exceed my account equity before IBKR’s systems intervene.I&#x27;ve already seen someone on this sub who got attacked and over 600 trades where performed on his account while he was asleep.</p>
+<p>In a cash account, the constraint is that you can only trade with settled cash. US equities settle T+1 (next business day), so this will give me ample time to react... even if the attacker sells my equities they won&#x27;t be able to buy anything else until the next day !</p>
+<p>also, since borrowing isn&#x27;t possible, it means I&#x27;m safe from margin calls</p>
+<p>what do you guys think ? should I downgrade to cash ?</p>
+<p><a href="https://www.reddit.com/r/interactivebrokers/comments/1yxim12/cash_account_vs_margin_account_for_security_does/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Interactive Brokers Referral Links</title>
+      <link>https://www.reddit.com/r/interactivebrokers/comments/1yz3c6s/interactive_brokers_referral_links/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/interactivebrokers/comments/1yz3c6s/interactive_brokers_referral_links/</guid>
+      <comments>https://www.reddit.com/r/interactivebrokers/comments/1yz3c6s/interactive_brokers_referral_links/</comments>
+      <pubDate>Fri, 01 Jan 2027 20:01:32 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <category>Referral Links</category>
+      <description>IBKR has a referral program, which you can find more information here: https://www.interactivebrokers.com/en/trading/referral-member-to-member.php
+
+Feel free to comment your referral links here. This post will be auto-renewed every 6 months, and the old one will be archived. Good luck in the markets, everyone!
+
+Instructions:
+
+You must have an unpublished amount of positive karma on the r/interactivebrokers subreddit to be eligible to post a referral link; Reddit-wide karma and karma earned from other subreddits do not count for this purpose. The intention of this instruction is to ensure that regular members are prioritized for referral post eligibility relative to those who may visit this sub solely to post a referral link. If you do not have enough r/interactivebrokers karma, your submission will be automatically removed by the automoderator.
+
+You must have an unpublished amount of positive karma on the r/interactivebrokers subreddit to be eligible to post a referral link; Reddit-wide karma and karma earned from other subreddits do not count for this purpose. The intention of this instruction is to ensure that regular members are prioritized for referral post eligibility relative to those who may visit this sub solely to post a referral link. If you do not have enough r/interactivebrokers karma, your submission will be automatically removed by the automoderator.
+
+Post exactly one comment per monthly referral thread. Multiple comments will be systematically removed.
+
+Post exactly one comment per monthly referral thread. Multiple comments will be systematically removed.
+
+Do not offer direct compensation for referrals. Any offer to “split” the referral bonus is not allowed. Similarly, do not offer compensation in forms other than currency, such as favors, gift cards, awards, Reddit Premium, NFTs, etc.
+
+Do not offer direct compensation for referrals. Any offer to “split” the referral bonus is not allowed. Similarly, do not offer compensation in forms other than currency, such as favors, gift cards, awards, Reddit Premium, NFTs, etc.
+
+Do not deceive anyone. Lying or misleading anyone about any of the referral terms is prohibited.
+
+Do not deceive anyone. Lying or misleading anyone about any of the referral terms is prohibited.
+
+Do not attempt to attract any unfair attention. List your promotion and your link.
+
+Do not attempt to attract any unfair attention. List your promotion and your link.
+
+Comments not related to referrals are not allowed in this thread and will be treated as spam.
+
+Comments not related to referrals are not allowed in this thread and will be treated as spam.
+
+DO NOT request for any DMs. Comments soliciting DMs of any kind will be removed.
+
+DO NOT request for any DMs. Comments soliciting DMs of any kind will be removed.
+
+This post has contest mode enabled. Comments are in random ordering and vote scores are hidden to non-mods.</description>
+      <content:encoded><![CDATA[<p>IBKR has a referral program, which you can find more information here: https://www.interactivebrokers.com/en/trading/referral-member-to-member.php</p>
+<p>Feel free to comment your referral links here. This post will be auto-renewed every 6 months, and the old one will be archived. Good luck in the markets, everyone!</p>
+<p>Instructions:</p>
+<p>You must have an unpublished amount of positive karma on the r/interactivebrokers subreddit to be eligible to post a referral link; Reddit-wide karma and karma earned from other subreddits do not count for this purpose. The intention of this instruction is to ensure that regular members are prioritized for referral post eligibility relative to those who may visit this sub solely to post a referral link. If you do not have enough r/interactivebrokers karma, your submission will be automatically removed by the automoderator.</p>
+<p>You must have an unpublished amount of positive karma on the r/interactivebrokers subreddit to be eligible to post a referral link; Reddit-wide karma and karma earned from other subreddits do not count for this purpose. The intention of this instruction is to ensure that regular members are prioritized for referral post eligibility relative to those who may visit this sub solely to post a referral link. If you do not have enough r/interactivebrokers karma, your submission will be automatically removed by the automoderator.</p>
+<p>Post exactly one comment per monthly referral thread. Multiple comments will be systematically removed.</p>
+<p>Post exactly one comment per monthly referral thread. Multiple comments will be systematically removed.</p>
+<p>Do not offer direct compensation for referrals. Any offer to “split” the referral bonus is not allowed. Similarly, do not offer compensation in forms other than currency, such as favors, gift cards, awards, Reddit Premium, NFTs, etc.</p>
+<p>Do not offer direct compensation for referrals. Any offer to “split” the referral bonus is not allowed. Similarly, do not offer compensation in forms other than currency, such as favors, gift cards, awards, Reddit Premium, NFTs, etc.</p>
+<p>Do not deceive anyone. Lying or misleading anyone about any of the referral terms is prohibited.</p>
+<p>Do not deceive anyone. Lying or misleading anyone about any of the referral terms is prohibited.</p>
+<p>Do not attempt to attract any unfair attention. List your promotion and your link.</p>
+<p>Do not attempt to attract any unfair attention. List your promotion and your link.</p>
+<p>Comments not related to referrals are not allowed in this thread and will be treated as spam.</p>
+<p>Comments not related to referrals are not allowed in this thread and will be treated as spam.</p>
+<p>DO NOT request for any DMs. Comments soliciting DMs of any kind will be removed.</p>
+<p>DO NOT request for any DMs. Comments soliciting DMs of any kind will be removed.</p>
+<p>This post has contest mode enabled. Comments are in random ordering and vote scores are hidden to non-mods.</p>
+<p><a href="https://www.reddit.com/r/interactivebrokers/comments/1yz3c6s/interactive_brokers_referral_links/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>IBKR App/Website Monthly Discovery and Promotion Thread</title>
+      <link>https://www.reddit.com/r/interactivebrokers/comments/1yypb9a/ibkr_appwebsite_monthly_discovery_and_promotion/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/interactivebrokers/comments/1yypb9a/ibkr_appwebsite_monthly_discovery_and_promotion/</guid>
+      <comments>https://www.reddit.com/r/interactivebrokers/comments/1yypb9a/ibkr_appwebsite_monthly_discovery_and_promotion/</comments>
+      <pubDate>Fri, 01 Jan 2027 08:03:22 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <category>Promotion Thread</category>
+      <description>This monthly thread is intended for the self-promotion of IBKR software (apps, tools, websites, etc.).
+
+Caveat lector. Use these apps at your own risk.
+
+The mods of this sub do NOT work for IBKR and do NOT endorse any app posted.
+
+Content promoted in this thread may not contain any elements of gambling and/or betting features.
+
+Content promoted in this thread may not contain any elements of gambling and/or betting features.
+
+The promotion of social/visual/auditory media and physical goods is prohibited.
+
+The promotion of social/visual/auditory media and physical goods is prohibited.
+
+If your software contains monetization of any kind, you are required to fully disclose how the software is monetized in the promotional post.
+
+If your software contains monetization of any kind, you are required to fully disclose how the software is monetized in the promotional post.
+
+If your software is open source, please post to github and the bot should rate it in the comments below.
+
+If your software is open source, please post to github and the bot should rate it in the comments below.
+
+If you have any questions or concerns, please contact us here.
+
+Please help us moderate this thread!
+
+Pleases report comments which violate our rules.
+
+Pleases report comments which violate our rules.
+
+Please upvote posts which you find interesting or useful, and if something looks like exceptionally low-quality slop, please downvote it.
+
+Please upvote posts which you find interesting or useful, and if something looks like exceptionally low-quality slop, please downvote it.
+
+If something appears in this thread that you believe shouldn't be permitted, please report it contact us here.
+
+If something appears in this thread that you believe shouldn't be permitted, please report it contact us here.</description>
+      <content:encoded><![CDATA[<p>This monthly thread is intended for the self-promotion of IBKR software (apps, tools, websites, etc.).</p>
+<p>Caveat lector. Use these apps at your own risk.</p>
+<p>The mods of this sub do NOT work for IBKR and do NOT endorse any app posted.</p>
+<p>Content promoted in this thread may not contain any elements of gambling and/or betting features.</p>
+<p>Content promoted in this thread may not contain any elements of gambling and/or betting features.</p>
+<p>The promotion of social/visual/auditory media and physical goods is prohibited.</p>
+<p>The promotion of social/visual/auditory media and physical goods is prohibited.</p>
+<p>If your software contains monetization of any kind, you are required to fully disclose how the software is monetized in the promotional post.</p>
+<p>If your software contains monetization of any kind, you are required to fully disclose how the software is monetized in the promotional post.</p>
+<p>If your software is open source, please post to github and the bot should rate it in the comments below.</p>
+<p>If your software is open source, please post to github and the bot should rate it in the comments below.</p>
+<p>If you have any questions or concerns, please contact us here.</p>
+<p>Please help us moderate this thread!</p>
+<p>Pleases report comments which violate our rules.</p>
+<p>Pleases report comments which violate our rules.</p>
+<p>Please upvote posts which you find interesting or useful, and if something looks like exceptionally low-quality slop, please downvote it.</p>
+<p>Please upvote posts which you find interesting or useful, and if something looks like exceptionally low-quality slop, please downvote it.</p>
+<p>If something appears in this thread that you believe shouldn&#x27;t be permitted, please report it contact us here.</p>
+<p>If something appears in this thread that you believe shouldn&#x27;t be permitted, please report it contact us here.</p>
+<p><a href="https://www.reddit.com/r/interactivebrokers/comments/1yypb9a/ibkr_appwebsite_monthly_discovery_and_promotion/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>chart isnt loading</title>
+      <link>https://www.reddit.com/r/interactivebrokers/comments/1yvklk1/chart_isnt_loading/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/interactivebrokers/comments/1yvklk1/chart_isnt_loading/</guid>
+      <comments>https://www.reddit.com/r/interactivebrokers/comments/1yvklk1/chart_isnt_loading/</comments>
+      <pubDate>Mon, 28 Dec 2026 12:35:22 +0000</pubDate>
+      <dc:creator>u/PurpleDurian7220</dc:creator>
+      <category>Trading &amp; Technicals</category>
+      <description>chart isnt loading</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/8r9ekw8roaai1.png" alt="chart isnt loading"></p>
+<p><a href="https://www.reddit.com/r/interactivebrokers/comments/1yvklk1/chart_isnt_loading/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/8r9ekw8roaai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/8r9ekw8roaai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/8r9ekw8roaai1.png"/>
+    </item>
+    <item>
+      <title>Fractional Shares fee IBKR EU</title>
+      <link>https://www.reddit.com/r/interactivebrokers/comments/1yx3kyg/fractional_shares_fee_ibkr_eu/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/interactivebrokers/comments/1yx3kyg/fractional_shares_fee_ibkr_eu/</guid>
+      <comments>https://www.reddit.com/r/interactivebrokers/comments/1yx3kyg/fractional_shares_fee_ibkr_eu/</comments>
+      <pubDate>Wed, 30 Dec 2026 06:56:29 +0000</pubDate>
+      <dc:creator>u/Final_Floor_3085</dc:creator>
+      <category>Fees, Commissions, Market Data</category>
+      <description>Hello guys!I have one question..When I buy 1 whole share of SPYL on IBKR (IBIS2, Tiered), the fee is usually €1.25. If I buy fractional shares instead (e.g., 1.5 shares or €250 worth), what will the fee be? Still €1.25 or higher?</description>
+      <content:encoded><![CDATA[<p>Hello guys!I have one question..When I buy 1 whole share of SPYL on IBKR (IBIS2, Tiered), the fee is usually €1.25. If I buy fractional shares instead (e.g., 1.5 shares or €250 worth), what will the fee be? Still €1.25 or higher?</p>
+<p><a href="https://www.reddit.com/r/interactivebrokers/comments/1yx3kyg/fractional_shares_fee_ibkr_eu/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

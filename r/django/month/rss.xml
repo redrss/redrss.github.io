@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/django: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/django/top/?t=month</link>
+    <description>The highest-scoring posts on r/django over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/django</category>
+    <lastBuildDate>Sat, 02 Jan 2027 16:28:36 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/django/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Simon Willison on why agents are good at Django: 20 years of not breaking things, the admin, and async vs FastAPI</title>
+      <link>https://www.reddit.com/r/django/comments/1yllhzw/simon_willison_on_why_agents_are_good_at_django/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/django/comments/1yllhzw/simon_willison_on_why_agents_are_good_at_django/</guid>
+      <comments>https://www.reddit.com/r/django/comments/1yllhzw/simon_willison_on_why_agents_are_good_at_django/</comments>
+      <pubDate>Tue, 15 Dec 2026 17:09:31 +0000</pubDate>
+      <dc:creator>u/miabajic</dc:creator>
+      <category>News</category>
+      <description>Simon Willison on why agents are good at Django: 20 years of not breaking things, the admin, and async vs FastAPI</description>
+      <content:encoded><![CDATA[<p><a href="https://youtu.be/oWF_G5O8Z2I">youtu.be</a></p>
+<p><a href="https://www.reddit.com/r/django/comments/1yllhzw/simon_willison_on_why_agents_are_good_at_django/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Intro to Wagtail - Python's most-popular CMS!</title>
+      <link>https://www.reddit.com/r/django/comments/1yqe305/intro_to_wagtail_pythons_mostpopular_cms/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/django/comments/1yqe305/intro_to_wagtail_pythons_mostpopular_cms/</guid>
+      <comments>https://www.reddit.com/r/django/comments/1yqe305/intro_to_wagtail_pythons_mostpopular_cms/</comments>
+      <pubDate>Mon, 21 Dec 2026 18:28:30 +0000</pubDate>
+      <dc:creator>u/Lokrea</dc:creator>
+      <description>Intro to Wagtail - Python's most-popular CMS!</description>
+      <content:encoded><![CDATA[<p><a href="https://www.youtube.com/watch?v=tVpOsedrMQo">youtube.com</a></p>
+<p><a href="https://www.reddit.com/r/django/comments/1yqe305/intro_to_wagtail_pythons_mostpopular_cms/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>From a full Django web app to a Django-powered mobile app and my first paying customer</title>
+      <link>https://www.reddit.com/r/django/comments/1yktfhq/from_a_full_django_web_app_to_a_djangopowered/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/django/comments/1yktfhq/from_a_full_django_web_app_to_a_djangopowered/</guid>
+      <comments>https://www.reddit.com/r/django/comments/1yktfhq/from_a_full_django_web_app_to_a_djangopowered/</comments>
+      <pubDate>Mon, 14 Dec 2026 17:55:47 +0000</pubDate>
+      <dc:creator>u/Ravdar</dc:creator>
+      <category>Apps</category>
+      <description>From a full Django web app to a Django-powered mobile app and my first paying customer</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/from-a-full-django-web-app-to-a-django-powered-mobile-app-v0-4x47rzyiak7i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=ac569288becbdcb21ebc8b15d48c3b5f5ecdfa3b" alt="From a full Django web app to a Django-powered mobile app and my first paying customer"></p>
+<p><a href="https://www.reddit.com/r/django/comments/1yktfhq/from_a_full_django_web_app_to_a_djangopowered/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/from-a-full-django-web-app-to-a-django-powered-mobile-app-v0-4x47rzyiak7i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=ac569288becbdcb21ebc8b15d48c3b5f5ecdfa3b" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/from-a-full-django-web-app-to-a-django-powered-mobile-app-v0-4x47rzyiak7i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=ac569288becbdcb21ebc8b15d48c3b5f5ecdfa3b" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/from-a-full-django-web-app-to-a-django-powered-mobile-app-v0-4x47rzyiak7i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=ac569288becbdcb21ebc8b15d48c3b5f5ecdfa3b"/>
+    </item>
+    <item>
+      <title>How do I get all the parents from a queryset of children efficiently?</title>
+      <link>https://www.reddit.com/r/django/comments/1yo85j3/how_do_i_get_all_the_parents_from_a_queryset_of/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/django/comments/1yo85j3/how_do_i_get_all_the_parents_from_a_queryset_of/</guid>
+      <comments>https://www.reddit.com/r/django/comments/1yo85j3/how_do_i_get_all_the_parents_from_a_queryset_of/</comments>
+      <pubDate>Fri, 18 Dec 2026 22:30:58 +0000</pubDate>
+      <dc:creator>u/gignosko</dc:creator>
+      <description>Let's say I have these models.
+
+class Author(models.Model): 
+  name = models.CharField(max_length=100) 
+
+class Book(models.Model): 
+  title = models.CharField(max_length=100) 
+  language = models.CharField(max_length=100)
+  author = models.ForeignKey(Author, on_delete=models.CASCADE, related_name="books")
+
+I need to get a distinct queryset of all the Authors who have books in English. I don't need the actual Book objects. So far I've got this
+
+books = Book.objects.filter(language="English")
+authors = Authors.objects.filter(id__in=books.values_list("author__id"))
+
+This is giving me what I want, but is that the best/most efficient/most pythonic way of getting what I need?</description>
+      <content:encoded><![CDATA[<p>Let&#x27;s say I have these models.</p>
+<p>class Author(models.Model): 
+  name = models.CharField(max_length=100)</p>
+<p>class Book(models.Model): 
+  title = models.CharField(max_length=100) 
+  language = models.CharField(max_length=100)
+  author = models.ForeignKey(Author, on_delete=models.CASCADE, related_name=&quot;books&quot;)</p>
+<p>I need to get a distinct queryset of all the Authors who have books in English. I don&#x27;t need the actual Book objects. So far I&#x27;ve got this</p>
+<p>books = Book.objects.filter(language=&quot;English&quot;)
+authors = Authors.objects.filter(id__in=books.values_list(&quot;author__id&quot;))</p>
+<p>This is giving me what I want, but is that the best/most efficient/most pythonic way of getting what I need?</p>
+<p><a href="https://www.reddit.com/r/django/comments/1yo85j3/how_do_i_get_all_the_parents_from_a_queryset_of/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I open-sourced django-sastry — a zero-config Django admin alternative with interactive visual ER diagrams &amp; multi-tenant CRUD</title>
+      <link>https://www.reddit.com/r/django/comments/1yu3vdv/i_opensourced_djangosastry_a_zeroconfig_django/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/django/comments/1yu3vdv/i_opensourced_djangosastry_a_zeroconfig_django/</guid>
+      <comments>https://www.reddit.com/r/django/comments/1yu3vdv/i_opensourced_djangosastry_a_zeroconfig_django/</comments>
+      <pubDate>Sat, 26 Dec 2026 16:12:45 +0000</pubDate>
+      <dc:creator>u/Technical-Sand-6139</dc:creator>
+      <description>I open-sourced django-sastry — a zero-config Django admin alternative with interactive visual ER diagrams &amp; multi-tenant CRUD</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/vyvhzwxshx9i1.png" alt="I open-sourced django-sastry — a zero-config Django admin alternative with interactive visual ER diagrams &amp; multi-tenant CRUD"></p>
+<p><a href="https://www.reddit.com/r/django/comments/1yu3vdv/i_opensourced_djangosastry_a_zeroconfig_django/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/vyvhzwxshx9i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/vyvhzwxshx9i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/vyvhzwxshx9i1.png"/>
+    </item>
+    <item>
+      <title>Asyncopation – Django ORM on native async drivers without sync_to_async</title>
+      <link>https://www.reddit.com/r/django/comments/1ytp2dj/asyncopation_django_orm_on_native_async_drivers/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/django/comments/1ytp2dj/asyncopation_django_orm_on_native_async_drivers/</guid>
+      <comments>https://www.reddit.com/r/django/comments/1ytp2dj/asyncopation_django_orm_on_native_async_drivers/</comments>
+      <pubDate>Sat, 26 Dec 2026 01:45:16 +0000</pubDate>
+      <dc:creator>u/devgyurak</dc:creator>
+      <category>Models/ORM</category>
+      <description>Asyncopation – Django ORM on native async drivers without sync_to_async</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/devgyurak/asyncopation">github.com</a></p>
+<p><a href="https://www.reddit.com/r/django/comments/1ytp2dj/asyncopation_django_orm_on_native_async_drivers/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tell HN: Everyone is building something and no one is using anything</title>
+      <link>https://www.reddit.com/r/django/comments/1yxneis/tell_hn_everyone_is_building_something_and_no_one/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/django/comments/1yxneis/tell_hn_everyone_is_building_something_and_no_one/</guid>
+      <comments>https://www.reddit.com/r/django/comments/1yxneis/tell_hn_everyone_is_building_something_and_no_one/</comments>
+      <pubDate>Wed, 30 Dec 2026 22:32:32 +0000</pubDate>
+      <dc:creator>u/zadiq</dc:creator>
+      <description>Tell HN: Everyone is building something and no one is using anything</description>
+      <content:encoded><![CDATA[<p><a href="https://news.ycombinator.com/item?id=51061881">news.ycombinator.com</a></p>
+<p><a href="https://www.reddit.com/r/django/comments/1yxneis/tell_hn_everyone_is_building_something_and_no_one/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Is Python a good choice for a backend development career?</title>
+      <link>https://www.reddit.com/r/django/comments/1ykou65/is_python_a_good_choice_for_a_backend_development/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/django/comments/1ykou65/is_python_a_good_choice_for_a_backend_development/</guid>
+      <comments>https://www.reddit.com/r/django/comments/1ykou65/is_python_a_good_choice_for_a_backend_development/</comments>
+      <pubDate>Mon, 14 Dec 2026 14:53:29 +0000</pubDate>
+      <dc:creator>u/vBecky_J</dc:creator>
+      <description>I'm interested in becoming a backend developer, which is why I started learning Python with the intention of moving on to Django.
+
+I've spent around 9 months learning Python, including OOP. During that time, I've also worked on projects and coding exercises to practice what I've learned.
+
+My long-term goal is to get an international job, so before investing more time in Django and the Python backend ecosystem, I want to understand how competitive Python actually is in the global job market.
+
+I often see JavaScript/TypeScript, Java, and C# mentioned in backend job requirements, and it makes me wonder whether Python is equally relevant for professional backend development.
+
+I'd appreciate honest opinions from experienced developers:
+
+Is Python a strong choice for a long-term backend development career?
+
+Is Python a strong choice for a long-term backend development career?
+
+How does its international job market compare with Java, C#/.NET, and Node.js?
+
+How does its international job market compare with Java, C#/.NET, and Node.js?
+
+Are there realistic opportunities for junior Python backend developers seeking international jobs?
+
+Are there realistic opportunities for junior Python backend developers seeking international jobs?
+
+Is Django still widely used in real-world production systems?
+
+Is Django still widely used in real-world production systems?
+
+If you were a Python developer aiming for an international career, what field or specialization would you pursue, and why?
+
+If you were a Python developer aiming for an international career, what field or specialization would you pursue, and why?
+
+I'm not looking for motivation. I want an honest assessment of the industry before deciding where to invest my time.</description>
+      <content:encoded><![CDATA[<p>I&#x27;m interested in becoming a backend developer, which is why I started learning Python with the intention of moving on to Django.</p>
+<p>I&#x27;ve spent around 9 months learning Python, including OOP. During that time, I&#x27;ve also worked on projects and coding exercises to practice what I&#x27;ve learned.</p>
+<p>My long-term goal is to get an international job, so before investing more time in Django and the Python backend ecosystem, I want to understand how competitive Python actually is in the global job market.</p>
+<p>I often see JavaScript/TypeScript, Java, and C# mentioned in backend job requirements, and it makes me wonder whether Python is equally relevant for professional backend development.</p>
+<p>I&#x27;d appreciate honest opinions from experienced developers:</p>
+<p>Is Python a strong choice for a long-term backend development career?</p>
+<p>Is Python a strong choice for a long-term backend development career?</p>
+<p>How does its international job market compare with Java, C#/.NET, and Node.js?</p>
+<p>How does its international job market compare with Java, C#/.NET, and Node.js?</p>
+<p>Are there realistic opportunities for junior Python backend developers seeking international jobs?</p>
+<p>Are there realistic opportunities for junior Python backend developers seeking international jobs?</p>
+<p>Is Django still widely used in real-world production systems?</p>
+<p>Is Django still widely used in real-world production systems?</p>
+<p>If you were a Python developer aiming for an international career, what field or specialization would you pursue, and why?</p>
+<p>If you were a Python developer aiming for an international career, what field or specialization would you pursue, and why?</p>
+<p>I&#x27;m not looking for motivation. I want an honest assessment of the industry before deciding where to invest my time.</p>
+<p><a href="https://www.reddit.com/r/django/comments/1ykou65/is_python_a_good_choice_for_a_backend_development/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>DCR Community: New panel for inspecting migrations</title>
+      <link>https://www.reddit.com/r/django/comments/1yfa2yc/dcr_community_new_panel_for_inspecting_migrations/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/django/comments/1yfa2yc/dcr_community_new_panel_for_inspecting_migrations/</guid>
+      <comments>https://www.reddit.com/r/django/comments/1yfa2yc/dcr_community_new_panel_for_inspecting_migrations/</comments>
+      <pubDate>Mon, 07 Dec 2026 18:07:02 +0000</pubDate>
+      <dc:creator>u/yassi_dev</dc:creator>
+      <description>DCR Community: New panel for inspecting migrations</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/7uhz8xndd66i1.png" alt="DCR Community: New panel for inspecting migrations"></p>
+<p><a href="https://www.reddit.com/r/django/comments/1yfa2yc/dcr_community_new_panel_for_inspecting_migrations/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/7uhz8xndd66i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/7uhz8xndd66i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/7uhz8xndd66i1.png"/>
+    </item>
+    <item>
+      <title>Solo dev with a small budget: how would you host a Django + Postgres business app with minimal ops?</title>
+      <link>https://www.reddit.com/r/django/comments/1yf0t9e/solo_dev_with_a_small_budget_how_would_you_host_a/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/django/comments/1yf0t9e/solo_dev_with_a_small_budget_how_would_you_host_a/</guid>
+      <comments>https://www.reddit.com/r/django/comments/1yf0t9e/solo_dev_with_a_small_budget_how_would_you_host_a/</comments>
+      <pubDate>Mon, 07 Dec 2026 11:22:49 +0000</pubDate>
+      <dc:creator>u/ResortCandid6030</dc:creator>
+      <category>Hosting and deployment</category>
+      <description>I'm a solo developer building internal business apps (applications, user management, invoicing) for a small organization. I've built several Django + PostgreSQL + Docker systems before, but this time I'll be the only person running everything, so I want to minimize ops work — especially OS/middleware patching and DB maintenance.
+
+Constraints:
+
+Client requirements limit me to major cloud providers (AWS / Google Cloud / Azure)
+
+Client requirements limit me to major cloud providers (AWS / Google Cloud / Azure)
+
+Low traffic (internal users + a few hundred external applicants)
+
+Low traffic (internal users + a few hundred external applicants)
+
+Small budget
+
+Small budget
+
+Need transactions and row locking (e.g., capacity-limited sign-ups)
+
+Need transactions and row locking (e.g., capacity-limited sign-ups)
+
+I'm currently leaning toward Cloud Run + Cloud SQL, with Cloudflare in front for WAF and Access. But I'd like to hear how others would approach this.
+
+If you were in my position, what would you pick, and what would you watch out for (cost surprises, backups, cold starts, migrations)?
+
+Not affiliated with any vendor mentioned.
+
+Edit: Thanks for all the replies! To clarify the provider constraint: the client requires services registered under ISMAP (Japan's government cloud security program, roughly the Japanese equivalent of FedRAMP), which in practice means AWS / GCP / Azure. So DigitalOcean, Hetzner, Contabo etc. are off the table even though they'd be cheaper. Main question is managed (Cloud Run + Cloud SQL / ECS + RDS) vs. a single VM with docker compose inside one of those.
+
+Update: I'm going with Cloud Run + Cloud SQL (small instance to start), with Cloudflare in front. Thanks especially for the tips on min instances, connection pooling, and PITR.</description>
+      <content:encoded><![CDATA[<p>I&#x27;m a solo developer building internal business apps (applications, user management, invoicing) for a small organization. I&#x27;ve built several Django + PostgreSQL + Docker systems before, but this time I&#x27;ll be the only person running everything, so I want to minimize ops work — especially OS/middleware patching and DB maintenance.</p>
+<p>Constraints:</p>
+<p>Client requirements limit me to major cloud providers (AWS / Google Cloud / Azure)</p>
+<p>Client requirements limit me to major cloud providers (AWS / Google Cloud / Azure)</p>
+<p>Low traffic (internal users + a few hundred external applicants)</p>
+<p>Low traffic (internal users + a few hundred external applicants)</p>
+<p>Small budget</p>
+<p>Small budget</p>
+<p>Need transactions and row locking (e.g., capacity-limited sign-ups)</p>
+<p>Need transactions and row locking (e.g., capacity-limited sign-ups)</p>
+<p>I&#x27;m currently leaning toward Cloud Run + Cloud SQL, with Cloudflare in front for WAF and Access. But I&#x27;d like to hear how others would approach this.</p>
+<p>If you were in my position, what would you pick, and what would you watch out for (cost surprises, backups, cold starts, migrations)?</p>
+<p>Not affiliated with any vendor mentioned.</p>
+<p>Edit: Thanks for all the replies! To clarify the provider constraint: the client requires services registered under ISMAP (Japan&#x27;s government cloud security program, roughly the Japanese equivalent of FedRAMP), which in practice means AWS / GCP / Azure. So DigitalOcean, Hetzner, Contabo etc. are off the table even though they&#x27;d be cheaper. Main question is managed (Cloud Run + Cloud SQL / ECS + RDS) vs. a single VM with docker compose inside one of those.</p>
+<p>Update: I&#x27;m going with Cloud Run + Cloud SQL (small instance to start), with Cloudflare in front. Thanks especially for the tips on min instances, connection pooling, and PITR.</p>
+<p><a href="https://www.reddit.com/r/django/comments/1yf0t9e/solo_dev_with_a_small_budget_how_would_you_host_a/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

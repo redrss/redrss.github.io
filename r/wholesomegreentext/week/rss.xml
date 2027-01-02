@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/wholesomegreentext: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/wholesomegreentext/top/?t=week</link>
+    <description>The highest-scoring posts on r/wholesomegreentext over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/wholesomegreentext</category>
+    <lastBuildDate>Sat, 02 Jan 2027 11:03:50 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/wholesomegreentext/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Anon plays minecraft</title>
+      <link>https://www.reddit.com/r/wholesomegreentext/comments/1ywyj6h/anon_plays_minecraft/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/wholesomegreentext/comments/1ywyj6h/anon_plays_minecraft/</guid>
+      <comments>https://www.reddit.com/r/wholesomegreentext/comments/1ywyj6h/anon_plays_minecraft/</comments>
+      <pubDate>Wed, 30 Dec 2026 02:30:08 +0000</pubDate>
+      <dc:creator>u/GamingHax</dc:creator>
+      <category>Greentext</category>
+      <description>Anon plays minecraft</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/3hdgffvoylai1.png" alt="Anon plays minecraft"></p>
+<p><a href="https://www.reddit.com/r/wholesomegreentext/comments/1ywyj6h/anon_plays_minecraft/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/3hdgffvoylai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/3hdgffvoylai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/3hdgffvoylai1.png"/>
+    </item>
+  </channel>
+</rss>

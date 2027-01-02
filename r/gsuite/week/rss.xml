@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/gsuite: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/gsuite/top/?t=week</link>
+    <description>The highest-scoring posts on r/gsuite over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/gsuite</category>
+    <lastBuildDate>Sat, 02 Jan 2027 15:15:24 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/gsuite/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>IMAP with MODSEQ is 10-20x slower on my legacy G Suite accounts than on gmail.com. Anyone else?</title>
+      <link>https://www.reddit.com/r/gsuite/comments/1yun39t/imap_with_modseq_is_1020x_slower_on_my_legacy_g/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gsuite/comments/1yun39t/imap_with_modseq_is_1020x_slower_on_my_legacy_g/</guid>
+      <comments>https://www.reddit.com/r/gsuite/comments/1yun39t/imap_with_modseq_is_1020x_slower_on_my_legacy_g/</comments>
+      <pubDate>Sun, 27 Dec 2026 08:05:33 +0000</pubDate>
+      <dc:creator>u/Born_Beyond6745</dc:creator>
+      <description>I would appreciate your thoughts!
+
+I have two accounts on a G Suite legacy free edition domain. Apple Mail (latest MacOS) is often stalling while syncing both, and after sleeping older mail (often 2-4 years worth of mail) temporarily disappear from Apple Mail altogether. Only restarting Apple Mail makes them appear again. A support ticket with Apple has been open for 6 months now, but no progress so far. Issue happens on two GSuite accounts on two different Macs. No user profile settings have been imported on either Mac.
+
+Personal gmail.com accounts work fine on both Macs. Also interesting: the two GSuite accounts work fine on iPhones.
+
+I took the mail client out of the picture and tested imap.gmail.com directly with curl and OAuth, using the newest 4,000 messages in the inbox:
+
+FETCH (FLAGS UID)
+
+- All three accounts: 0 to 3 seconds
+
+FETCH (FLAGS UID MODSEQ)
+
+- Workspace account 1: 18 to 42 seconds (6 runs)
+
+- Workspace account 2: 39 to 42 seconds (3 runs)
+
+- gmail.com account: 2 seconds in 8 of 9 runs, 6 seconds once
+
+Already checked: few labels, no IMAP folder size limit, no warnings in the Admin console, and the gmail.com inbox is about as large (13,000 messages). The legacy edition has no Google support.
+
+Does anyone else see this on a Workspace or legacy account?
+
+Does anyone else see this on a Workspace or legacy account?
+
+Is there a known cause or fix, other than limiting the folder size?
+
+Is there a known cause or fix, other than limiting the folder size?
+
+Thank you! :-)</description>
+      <content:encoded><![CDATA[<p>I would appreciate your thoughts!</p>
+<p>I have two accounts on a G Suite legacy free edition domain. Apple Mail (latest MacOS) is often stalling while syncing both, and after sleeping older mail (often 2-4 years worth of mail) temporarily disappear from Apple Mail altogether. Only restarting Apple Mail makes them appear again. A support ticket with Apple has been open for 6 months now, but no progress so far. Issue happens on two GSuite accounts on two different Macs. No user profile settings have been imported on either Mac.</p>
+<p>Personal gmail.com accounts work fine on both Macs. Also interesting: the two GSuite accounts work fine on iPhones.</p>
+<p>I took the mail client out of the picture and tested imap.gmail.com directly with curl and OAuth, using the newest 4,000 messages in the inbox:</p>
+<p>FETCH (FLAGS UID)</p>
+<p>- All three accounts: 0 to 3 seconds</p>
+<p>FETCH (FLAGS UID MODSEQ)</p>
+<p>- Workspace account 1: 18 to 42 seconds (6 runs)</p>
+<p>- Workspace account 2: 39 to 42 seconds (3 runs)</p>
+<p>- gmail.com account: 2 seconds in 8 of 9 runs, 6 seconds once</p>
+<p>Already checked: few labels, no IMAP folder size limit, no warnings in the Admin console, and the gmail.com inbox is about as large (13,000 messages). The legacy edition has no Google support.</p>
+<p>Does anyone else see this on a Workspace or legacy account?</p>
+<p>Does anyone else see this on a Workspace or legacy account?</p>
+<p>Is there a known cause or fix, other than limiting the folder size?</p>
+<p>Is there a known cause or fix, other than limiting the folder size?</p>
+<p>Thank you! :-)</p>
+<p><a href="https://www.reddit.com/r/gsuite/comments/1yun39t/imap_with_modseq_is_1020x_slower_on_my_legacy_g/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I accidentally bought a google domain while doing the workspace certification</title>
+      <link>https://www.reddit.com/r/gsuite/comments/1yuowrd/i_accidentally_bought_a_google_domain_while_doing/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gsuite/comments/1yuowrd/i_accidentally_bought_a_google_domain_while_doing/</guid>
+      <comments>https://www.reddit.com/r/gsuite/comments/1yuowrd/i_accidentally_bought_a_google_domain_while_doing/</comments>
+      <pubDate>Sun, 27 Dec 2026 10:00:24 +0000</pubDate>
+      <dc:creator>u/Beririyl</dc:creator>
+      <description>Good evening,
+
+I was doing the google workspace certification and i thought they temporarily charged me 12 dollars for it not knowing that it was for the domain.
+
+Can I still refund it? I already cancelled my subscription and the domain. :((
+
+SOLVED: I messaged them thru X and will receive a refund</description>
+      <content:encoded><![CDATA[<p>Good evening,</p>
+<p>I was doing the google workspace certification and i thought they temporarily charged me 12 dollars for it not knowing that it was for the domain.</p>
+<p>Can I still refund it? I already cancelled my subscription and the domain. :((</p>
+<p>SOLVED: I messaged them thru X and will receive a refund</p>
+<p><a href="https://www.reddit.com/r/gsuite/comments/1yuowrd/i_accidentally_bought_a_google_domain_while_doing/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Anyone else logging employee attendance straight to Google Sheets?</title>
+      <link>https://www.reddit.com/r/gsuite/comments/1yympan/anyone_else_logging_employee_attendance_straight/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gsuite/comments/1yympan/anyone_else_logging_employee_attendance_straight/</guid>
+      <comments>https://www.reddit.com/r/gsuite/comments/1yympan/anyone_else_logging_employee_attendance_straight/</comments>
+      <pubDate>Fri, 01 Jan 2027 05:13:54 +0000</pubDate>
+      <dc:creator>u/Jr-founder</dc:creator>
+      <description>For admins managing smaller teams on Workspace, how do you usually feel about tools that write attendance, shifts, and leave logs straight into a Google Sheet inside your own Drive instead of storing data on a third-party server?
+
+Does keeping everything inside your own Drive make a setup easier to approve, or do you mostly care about minimal OAuth scopes and being able to push things out through the Admin Console?</description>
+      <content:encoded><![CDATA[<p>For admins managing smaller teams on Workspace, how do you usually feel about tools that write attendance, shifts, and leave logs straight into a Google Sheet inside your own Drive instead of storing data on a third-party server?</p>
+<p>Does keeping everything inside your own Drive make a setup easier to approve, or do you mostly care about minimal OAuth scopes and being able to push things out through the Admin Console?</p>
+<p><a href="https://www.reddit.com/r/gsuite/comments/1yympan/anyone_else_logging_employee_attendance_straight/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>how can google workspace email signature management standardize licensing and brand compliance?</title>
+      <link>https://www.reddit.com/r/gsuite/comments/1yy49i4/how_can_google_workspace_email_signature/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gsuite/comments/1yy49i4/how_can_google_workspace_email_signature/</guid>
+      <comments>https://www.reddit.com/r/gsuite/comments/1yy49i4/how_can_google_workspace_email_signature/</comments>
+      <pubDate>Thu, 31 Dec 2026 13:39:29 +0000</pubDate>
+      <dc:creator>u/Connorbradley_444</dc:creator>
+      <description>I'm in IT at a national commercial security provider with 600+ staff on Google Workspace. some regional managers include SIA licensing details in their signatures while most don't, and none of the templates match corporate guidelines. we need Google Workspace email signature management that pulls user attributes automatically and locks down formatting. wise stamp came up in our search does it integrate cleanly with Google Workspace directories for large teams?</description>
+      <content:encoded><![CDATA[<p>I&#x27;m in IT at a national commercial security provider with 600+ staff on Google Workspace. some regional managers include SIA licensing details in their signatures while most don&#x27;t, and none of the templates match corporate guidelines. we need Google Workspace email signature management that pulls user attributes automatically and locks down formatting. wise stamp came up in our search does it integrate cleanly with Google Workspace directories for large teams?</p>
+<p><a href="https://www.reddit.com/r/gsuite/comments/1yy49i4/how_can_google_workspace_email_signature/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Installed MDM but unable to see any files while uploading. What to do?</title>
+      <link>https://www.reddit.com/r/gsuite/comments/1yy30hx/installed_mdm_but_unable_to_see_any_files_while/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gsuite/comments/1yy30hx/installed_mdm_but_unable_to_see_any_files_while/</guid>
+      <comments>https://www.reddit.com/r/gsuite/comments/1yy30hx/installed_mdm_but_unable_to_see_any_files_while/</comments>
+      <pubDate>Thu, 31 Dec 2026 12:32:58 +0000</pubDate>
+      <dc:creator>u/notSoIntelligent04</dc:creator>
+      <description>Please help!</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/installed-mdm-but-unable-to-see-any-files-while-uploading-v0-srpy2lgz2wai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=586345f3d42113bc7ffa555fc8fbc519bed4a6f6" alt="Installed MDM but unable to see any files while uploading. What to do?"></p>
+<p>Please help!</p>
+<p><a href="https://www.reddit.com/r/gsuite/comments/1yy30hx/installed_mdm_but_unable_to_see_any_files_while/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/installed-mdm-but-unable-to-see-any-files-while-uploading-v0-srpy2lgz2wai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=586345f3d42113bc7ffa555fc8fbc519bed4a6f6" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/installed-mdm-but-unable-to-see-any-files-while-uploading-v0-srpy2lgz2wai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=586345f3d42113bc7ffa555fc8fbc519bed4a6f6" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/installed-mdm-but-unable-to-see-any-files-while-uploading-v0-srpy2lgz2wai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=586345f3d42113bc7ffa555fc8fbc519bed4a6f6"/>
+    </item>
+    <item>
+      <title>How to I get invoices sent automatically each month?</title>
+      <link>https://www.reddit.com/r/gsuite/comments/1yy11o3/how_to_i_get_invoices_sent_automatically_each/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gsuite/comments/1yy11o3/how_to_i_get_invoices_sent_automatically_each/</guid>
+      <comments>https://www.reddit.com/r/gsuite/comments/1yy11o3/how_to_i_get_invoices_sent_automatically_each/</comments>
+      <pubDate>Thu, 31 Dec 2026 10:34:11 +0000</pubDate>
+      <dc:creator>u/Cookie-Cakes243</dc:creator>
+      <description>Please someone tell me before I switch off of Google accounts completely…. Very annoying tactics</description>
+      <content:encoded><![CDATA[<p>Please someone tell me before I switch off of Google accounts completely…. Very annoying tactics</p>
+<p><a href="https://www.reddit.com/r/gsuite/comments/1yy11o3/how_to_i_get_invoices_sent_automatically_each/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How did you get existing users off your 2fa exception list??</title>
+      <link>https://www.reddit.com/r/gsuite/comments/1yx4nwe/how_did_you_get_existing_users_off_your_2fa/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gsuite/comments/1yx4nwe/how_did_you_get_existing_users_off_your_2fa/</guid>
+      <comments>https://www.reddit.com/r/gsuite/comments/1yx4nwe/how_did_you_get_existing_users_off_your_2fa/</comments>
+      <pubDate>Wed, 30 Dec 2026 08:02:06 +0000</pubDate>
+      <dc:creator>u/Lauren_Osborne7</dc:creator>
+      <category>Admin Console &gt; User management</category>
+      <description>We already require 2fa in workspace, but a few people got exceptions over the years and still have not set it up. The enrollment period I see in admin is for new users. Some of these people have been here for years.
+
+If one of those users gets flagged for a suspicious login in tines or mate, I want to be able to tell the analyst why they’re still exempt. What I’m stuck on is whether Workspace can prompt ''just those users'' to enroll ahead of a deadline. I do not want them finding out the exception is gone when they try to open gmail.
+
+did anyone find a setting for this, or did you end up checking who’d enrolled and taking them off the list one by one?</description>
+      <content:encoded><![CDATA[<p>We already require 2fa in workspace, but a few people got exceptions over the years and still have not set it up. The enrollment period I see in admin is for new users. Some of these people have been here for years.</p>
+<p>If one of those users gets flagged for a suspicious login in tines or mate, I want to be able to tell the analyst why they’re still exempt. What I’m stuck on is whether Workspace can prompt &#x27;&#x27;just those users&#x27;&#x27; to enroll ahead of a deadline. I do not want them finding out the exception is gone when they try to open gmail.</p>
+<p>did anyone find a setting for this, or did you end up checking who’d enrolled and taking them off the list one by one?</p>
+<p><a href="https://www.reddit.com/r/gsuite/comments/1yx4nwe/how_did_you_get_existing_users_off_your_2fa/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What's the cause of this?</title>
+      <link>https://www.reddit.com/r/gsuite/comments/1ywg8kn/whats_the_cause_of_this/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gsuite/comments/1ywg8kn/whats_the_cause_of_this/</guid>
+      <comments>https://www.reddit.com/r/gsuite/comments/1ywg8kn/whats_the_cause_of_this/</comments>
+      <pubDate>Tue, 29 Dec 2026 13:38:19 +0000</pubDate>
+      <dc:creator>u/Small_Ingenuity_8680</dc:creator>
+      <description>What's the cause of this?</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/whats-the-cause-of-this-v0-yuvaj4vkjhai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=901438314a77202e1895211236d7dbf778dd9a71" alt="What&#x27;s the cause of this?"></p>
+<p><a href="https://www.reddit.com/r/gsuite/comments/1ywg8kn/whats_the_cause_of_this/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/whats-the-cause-of-this-v0-yuvaj4vkjhai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=901438314a77202e1895211236d7dbf778dd9a71" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/whats-the-cause-of-this-v0-yuvaj4vkjhai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=901438314a77202e1895211236d7dbf778dd9a71" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/whats-the-cause-of-this-v0-yuvaj4vkjhai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=901438314a77202e1895211236d7dbf778dd9a71"/>
+    </item>
+    <item>
+      <title>Help me get into my google account.</title>
+      <link>https://www.reddit.com/r/gsuite/comments/1yxro3w/help_me_get_into_my_google_account/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gsuite/comments/1yxro3w/help_me_get_into_my_google_account/</guid>
+      <comments>https://www.reddit.com/r/gsuite/comments/1yxro3w/help_me_get_into_my_google_account/</comments>
+      <pubDate>Thu, 31 Dec 2026 01:45:25 +0000</pubDate>
+      <dc:creator>u/Angelinasjoy18</dc:creator>
+      <description>Help me get into my google account.</description>
+      <content:encoded><![CDATA[<p><a href="https://www.reddit.com/r/gsuite/comments/1yxro3w/help_me_get_into_my_google_account/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Problem logging into my Google account</title>
+      <link>https://www.reddit.com/r/gsuite/comments/1yvlmwx/problem_logging_into_my_google_account/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gsuite/comments/1yvlmwx/problem_logging_into_my_google_account/</guid>
+      <comments>https://www.reddit.com/r/gsuite/comments/1yvlmwx/problem_logging_into_my_google_account/</comments>
+      <pubDate>Mon, 28 Dec 2026 13:27:05 +0000</pubDate>
+      <dc:creator>u/luvashow</dc:creator>
+      <description>Problem logging into my Google account</description>
+      <content:encoded><![CDATA[<p><a href="https://www.reddit.com/r/gsuite/comments/1yvlmwx/problem_logging_into_my_google_account/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

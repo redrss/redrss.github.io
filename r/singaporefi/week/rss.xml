@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/singaporefi: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/singaporefi/top/?t=week</link>
+    <description>The highest-scoring posts on r/singaporefi over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/singaporefi</category>
+    <lastBuildDate>Sat, 02 Jan 2027 18:39:07 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/singaporefi/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Some IBKR Account Security Things that you can consider.</title>
+      <link>https://www.reddit.com/r/singaporefi/comments/1yylwb4/some_ibkr_account_security_things_that_you_can/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/singaporefi/comments/1yylwb4/some_ibkr_account_security_things_that_you_can/</guid>
+      <comments>https://www.reddit.com/r/singaporefi/comments/1yylwb4/some_ibkr_account_security_things_that_you_can/</comments>
+      <pubDate>Fri, 01 Jan 2027 04:24:08 +0000</pubDate>
+      <dc:creator>u/kyith</dc:creator>
+      <category>Other</category>
+      <description>I think we've been getting a fair number of questions about Interactive Brokers security, mainly because there seem to be more security breaches on these accounts lately. Whether it's an Interactive Brokers account or any other account, people are concerned and trying to be more vigilant. So I thought we could put together a list of things for folks with Interactive Brokers accounts to consider.
+
+The goal is to stay vigilant and be as secure as you reasonably can. Security these days is about multiple layers. Everyone would love a single push-button setting that makes the platform as secure as possible so they can stop thinking about it, but that's very hard to find in this day and age. The most secure platform often isn't the most seamless or friendly one. It's the same with safety in general.
+
+So for each item, let's try to understand where it sits and why we set it up. Usage patterns differ, though.
+
+A lot of these settings are built more for people who invest in exchange-traded funds (ETF), the buy-and-hold crowd who don't trade much. If your usage is different, you can see which items apply to you and which ones are pretty much non-negotiable. Once you know that, understand where the risk is and stay a bit more vigilant.
+
+1. Have a more dedicated device for your financial needs (if money is important to you)
+
+Even if you use long passwords and set up passkeys, it might not be enough. If the device you're using has malware, attackers can steal your sessions and change a lot of settings right away. You'd still have a problem on your hands.
+
+Part of the strategy is to shrink the surface area that could be compromised. One way to do that is to use a dedicated computer or phone just for your financial stuff, and not use it for anything else. The fewer things that device does, the fewer ways there are in.
+
+Some people will find this a bit inconvenient. At the end of the day, we have to ask ourselves which matters more to us, the convenience or the security.
+
+A dedicated phone or computer that only does certain things works best if you're making buy and hold, long-term transactions. You don't do those very often, so keeping a separate device is much more manageable.
+
+Areas to be more thoughtful about:
+
+Control your WIFI, NFC, Bluetooth communications. You might want to turn them all on only when you need to use a banking app. Some people say to use a cable connection, and I try to use something like that, but I think it’s really more about being careful. If you can, don’t leave them on all the time. When you switch them off, you cut down on the leakage that can happen when you’re least aware of it.
+
+Control your WIFI, NFC, Bluetooth communications. You might want to turn them all on only when you need to use a banking app. Some people say to use a cable connection, and I try to use something like that, but I think it’s really more about being careful. If you can, don’t leave them on all the time. When you switch them off, you cut down on the leakage that can happen when you’re least aware of it.
+
+Keep messaging apps to a minimum. Every message is a chance for someone to send you a bad link. The other reason is that if your device gets hacked, the programs might go into all of your messengers and reach out to your friends. They could get your friends to pretend to be you and ask some of your other friends for help. They could also make a copy of your contact list.
+
+Keep messaging apps to a minimum. Every message is a chance for someone to send you a bad link. The other reason is that if your device gets hacked, the programs might go into all of your messengers and reach out to your friends. They could get your friends to pretend to be you and ask some of your other friends for help. They could also make a copy of your contact list.
+
+Not download weird stuff like images, videos and PDFs from anywhere. You never know whether they’ll come with some kind of program built in that will eventually run on your computer on its own.
+
+Not download weird stuff like images, videos and PDFs from anywhere. You never know whether they’ll come with some kind of program built in that will eventually run on your computer on its own.
+
+2. Setup Passkeys
+
+A passkey will not work on a fake IBKR website, even if you fall for it. You can keep one in Apple Passwords, Google Password Manager, a password manager such as 1Password, NordPass, KeePassXC or Bitwarden, or a physical YubiKey.
+
+I think you can actually watch a YouTube video about how passkeys work. They use the private key and public key idea, which has been around for a long time. It's a pretty well thought out approach, so the video should help it make sense.
+
+I think passkeys are the key to actually preventing phishing. SMS codes and even app-based two-factor authentication, like your IB Key, can be fooled. A rogue server can send you a message that looks real, and you might end up using your biometrics or Face ID to approve it in the app, even though the request didn't come from the real site.
+
+Passkeys close that gap. Your password manager or hardware key, like a YubiKey, only responds to a request if it comes from a legitimate domain. In this case, that would be the Interactive Brokers domain. If the request comes from anywhere else, it just ignores it.
+
+IBKR lets you add up to three under Settings &gt; Security &gt; Secure Login System in Client Portal. Add at least two, so that losing one doesn’t lock you out.
+
+Three small things to go with it:
+
+Get off SMS codes. IBKR removes SMS for you after you activate a stronger device. If you still get codes by SMS, this job is not done.
+
+Get off SMS codes. IBKR removes SMS for you after you activate a stronger device. If you still get codes by SMS, this job is not done.
+
+Only approve a login that you started yourself. The approval in the IBKR app does not know if you typed your password into a fake page.
+
+Only approve a login that you started yourself. The approval in the IBKR app does not know if you typed your password into a fake page.
+
+Don’t search for “IBKR login” on Google. Fake sites can appear there. Use the app or a bookmark.
+
+Don’t search for “IBKR login” on Google. Fake sites can appear there. Use the app or a bookmark.
+
+2a. Those with at least US$1 Million in Investable assets can apply for a Digital Security Card+ (DSC+).
+
+A DSC is a small physical card with its own PIN that creates login codes, so you don't need your phone for that step.
+
+How it works: you enter your username and password, Interactive Brokers gives you a challenge code, and the card turns it into the code you log in with.
+
+A hacker with only your password can't get in, as they'd also need the card and PIN.
+
+A hacker with only your password can't get in, as they'd also need the card and PIN.
+
+It has no daily withdrawal limit, while IB Key stops at US$1 million.
+
+It has no daily withdrawal limit, while IB Key stops at US$1 million.
+
+There's no fee to use it, though a lost or damaged card may cost you a replacement fee.
+
+There's no fee to use it, though a lost or damaged card may cost you a replacement fee.
+
+To request one: go to User &gt; Settings &gt; Secure Login System &gt; Request Physical Device. You need IB Key or an authenticator app set up first, and delivery can take a few days to several weeks.
+
+DSC has its pros and cons and not always better than pass keys in all aspects. You still type in a code, so a fake website could trick you into giving it away. A passkey only works on the real site.
+
+The DSC card may be a backup for when your phone is lost.
+
+3. Use a strong password.
+
+IBKR still asks for your password. Use a passphrase, which is a few words strung together.
+
+Make it long and weird. Pick words that don’t normally belong together.
+
+Make it long and weird. Pick words that don’t normally belong together.
+
+Don’t make it about you. No family names, birthdays or pets.
+
+Don’t make it about you. No family names, birthdays or pets.
+
+Don’t use it anywhere else.
+
+Don’t use it anywhere else.
+
+4. Check Connected Applications
+
+Keep your sessions short. Under the User menu, set Log Out After Inactivity to the shortest time you can live with. Click Log out when you are done.
+
+Remove old connected apps.
+
+AI assistants are under Settings &gt; Manage Third-Party Consents.
+
+Portfolio trackers are under Performance &amp; Reports &gt; Flex Queries &gt; Third-Party Services.
+
+5. Limit what your account can trade (Because A Hacker Can Take Your Money With 0 Withdrawals)
+
+Say a hacker gets into your account. They cannot easily withdraw your money to themselves, so they trade with you instead.
+
+They pick something thinly traded, which means hardly anyone buys or sells it. They buy it cheaply in their own account. Then they use your account to buy it from them at a high price. They can keep doing this until your money becomes theirs.
+
+In December 2025, a retiree in Hong Kong took a five-hour flight with no internet. About US$1.1 million in her brokerage account went into options that were about to expire (Sing Tao). The broker said the trades were made with the correct username and password, so they were her responsibility.
+
+So go to Settings &gt; Trading &gt; Trading Permissions and remove what you don’t trade:
+
+Penny stocks. IBKR has a separate permission for many tiny US stocks that trade away from the main exchanges.
+
+Penny stocks. IBKR has a separate permission for many tiny US stocks that trade away from the main exchanges.
+
+Options and futures. Many of us ticked these because we thought we might try them one day.
+
+Options and futures. Many of us ticked these because we thought we might try them one day.
+
+Warrants. Hong Kong warrants come together with Hong Kong stocks, so you have to remove both.
+
+Warrants. Hong Kong warrants come together with Hong Kong stocks, so you have to remove both.
+
+Markets you don’t invest in. If you only buy index ETFs in London, you may only need stocks in the United Kingdom.
+
+Markets you don’t invest in. If you only buy index ETFs in London, you may only need stocks in the United Kingdom.
+
+This is not foolproof. Some thinly traded shares are listed on the main exchanges, and IBKR treats them as normal stocks. But I think it is good practice to limit the danger.
+
+If you want to trade a new market one day, you can request it again. IBKR says to allow 24 to 48 hours.
+
+6. Consider a Cash Account instead of a Margin Account
+
+A margin account lets you borrow. But many of us like it for another reason. You can use the money from a sale before it settles, which means before it really arrives. London-listed ETFs currently take two business days.
+
+Now imagine that you have $1 million in London ETFs and a hacker gets in.
+
+With a margin account, they can sell everything and use the money immediately to buy junk from themselves.
+
+With a margin account, they can sell everything and use the money immediately to buy junk from themselves.
+
+With a cash account, they can still sell everything. But IBKR only lets a cash account buy with settled cash, so they are stuck for two business days.
+
+With a cash account, they can still sell everything. But IBKR only lets a cash account buy with settled cash, so they are stuck for two business days.
+
+That gives you time to see the alerts, or a statement showing that everything has been sold, and call IBKR.
+
+It only buys you time. Settled cash that is already in the account is still exposed. And the window will shrink when London moves to one day on 11 October 2027.
+
+If I want to sell one of my security in my portfolio, and move into another fund, I cannot do it on the same day. I will be out of the market for about two trading days. I might lose some returns, or I might gain some.
+
+If you tell someone that you chose this on purpose, they may ask why. But you are accepting a small inconvenience to avoid a very big loss.
+
+You can change it under Settings &gt; Account Settings &gt; Account Configuration &gt; Account Type. Think carefully first, because you have to wait 30 days before you can ask for margin again.
+
+7. Turn on Transfer Lock
+
+In the US, an old system called ACATS lets you move shares from one broker to another. The request starts at the new broker. So if someone steals enough of your details to open an account in your name elsewhere, they can ask that broker to pull your shares over.
+
+The frightening part is that the old broker does not have to tell you first.
+
+IBKR lets you block this under Settings &gt; Security &gt; Transfer Lock. You can still withdraw money to your own bank account as usual. If you want to move brokers one day, turning it off can take up to 24 hours.
+
+8. Turn on transaction notifications
+
+In the IBKR website, click the bell at the top right, then Notifications Settings, then switch on Account Activity. IBKR lists this as how to manage trade notifications, but doesn’t say whether they come by email, push or only on the website.
+
+In the IBKR Mobile app, go to Menu &gt; Settings &gt; Notifications and turn on Trade Push Notifications. If you buy an ETF once a month, your phone should buzz once a month. Any other buzz deserves your attention.
+
+Check that IBKR has your current mobile number and email. And protect that email account well. If someone controls it, they can delete the warnings before you see them.
+
+You may also see IP restrictions, which only allow trading from one internet address. Most of us should skip this. Our addresses change, and you can be locked out for about a day.
+
+8. Where is your money, really? Understand the Custodian Structure if you are mainly a ETF/Unit Trust Investor
+
+It's easy to jump straight to the question of whether you'll lose your money or not. But I think it helps to first understand how this works when you invest in exchange traded funds (ETFs).
+
+What your broker holds for you is really a ledger. It's a record of which securities you own and where they're held. The money itself isn't sitting with your broker. It's inside the ETF.
+
+Once you see that, I think it's easier to get worried or anxious for the right reasons, instead of reacting to things that don't actually put your money at risk.
+
+Many people have one big fear. If someone hacks into IBKR, is all my money gone?
+
+Let me use someone who owns UCITS ETFs listed in London as an example. UCITS is the European rulebook that many of these funds follow.
+
+IBKR holds your ETF units for you, directly or through other custodians. Think of it as keeping the ledger of how many units you own. It keeps clients’ assets separate from its own.
+
+IBKR holds your ETF units for you, directly or through other custodians. Think of it as keeping the ledger of how many units you own. It keeps clients’ assets separate from its own.
+
+The ETF is a fund with its own legal structure, such as a company or a trust. Your money went in there and became shares of hundreds of companies.
+
+The ETF is a fund with its own legal structure, such as a company or a trust. Your money went in there and became shares of hundreds of companies.
+
+The depositary is a separate institution that the ETF appoints to hold those shares that the ETF owns. Under the UCITS rules, they must be kept in separate accounts, so that they stay the fund’s property even if the depositary fails.
+
+The depositary is a separate institution that the ETF appoints to hold those shares that the ETF owns. Under the UCITS rules, they must be kept in separate accounts, so that they stay the fund’s property even if the depositary fails.
+
+So your money is not sitting in a pile inside IBKR. A hacker with your login cannot reach into the ETF and take the shares out.
+
+What they can do is act on your units. As long as nobody sells or moves your units, you still own them.
+
+That is why all these layers add up:
+
+They sell and withdraw the cash. This is hard, because IBKR Singapore doesn’t support withdrawals to other people. The money goes to an account in your own name.
+
+They sell and withdraw the cash. This is hard, because IBKR Singapore doesn’t support withdrawals to other people. The money goes to an account in your own name.
+
+They move your holdings to another broker. The Transfer Lock is there for this.
+
+They move your holdings to another broker. The Transfer Lock is there for this.
+
+They sell, then buy junk from themselves. This is the one to worry about, because your money is gone without a single withdrawal. Fewer permissions, a cash account and trade alerts all help here.
+
+They sell, then buy junk from themselves. This is the one to worry about, because your money is gone without a single withdrawal. Fewer permissions, a cash account and trade alerts all help here.</description>
+      <content:encoded><![CDATA[<p>I think we&#x27;ve been getting a fair number of questions about Interactive Brokers security, mainly because there seem to be more security breaches on these accounts lately. Whether it&#x27;s an Interactive Brokers account or any other account, people are concerned and trying to be more vigilant. So I thought we could put together a list of things for folks with Interactive Brokers accounts to consider.</p>
+<p>The goal is to stay vigilant and be as secure as you reasonably can. Security these days is about multiple layers. Everyone would love a single push-button setting that makes the platform as secure as possible so they can stop thinking about it, but that&#x27;s very hard to find in this day and age. The most secure platform often isn&#x27;t the most seamless or friendly one. It&#x27;s the same with safety in general.</p>
+<p>So for each item, let&#x27;s try to understand where it sits and why we set it up. Usage patterns differ, though.</p>
+<p>A lot of these settings are built more for people who invest in exchange-traded funds (ETF), the buy-and-hold crowd who don&#x27;t trade much. If your usage is different, you can see which items apply to you and which ones are pretty much non-negotiable. Once you know that, understand where the risk is and stay a bit more vigilant.</p>
+<p>1. Have a more dedicated device for your financial needs (if money is important to you)</p>
+<p>Even if you use long passwords and set up passkeys, it might not be enough. If the device you&#x27;re using has malware, attackers can steal your sessions and change a lot of settings right away. You&#x27;d still have a problem on your hands.</p>
+<p>Part of the strategy is to shrink the surface area that could be compromised. One way to do that is to use a dedicated computer or phone just for your financial stuff, and not use it for anything else. The fewer things that device does, the fewer ways there are in.</p>
+<p>Some people will find this a bit inconvenient. At the end of the day, we have to ask ourselves which matters more to us, the convenience or the security.</p>
+<p>A dedicated phone or computer that only does certain things works best if you&#x27;re making buy and hold, long-term transactions. You don&#x27;t do those very often, so keeping a separate device is much more manageable.</p>
+<p>Areas to be more thoughtful about:</p>
+<p>Control your WIFI, NFC, Bluetooth communications. You might want to turn them all on only when you need to use a banking app. Some people say to use a cable connection, and I try to use something like that, but I think it’s really more about being careful. If you can, don’t leave them on all the time. When you switch them off, you cut down on the leakage that can happen when you’re least aware of it.</p>
+<p>Control your WIFI, NFC, Bluetooth communications. You might want to turn them all on only when you need to use a banking app. Some people say to use a cable connection, and I try to use something like that, but I think it’s really more about being careful. If you can, don’t leave them on all the time. When you switch them off, you cut down on the leakage that can happen when you’re least aware of it.</p>
+<p>Keep messaging apps to a minimum. Every message is a chance for someone to send you a bad link. The other reason is that if your device gets hacked, the programs might go into all of your messengers and reach out to your friends. They could get your friends to pretend to be you and ask some of your other friends for help. They could also make a copy of your contact list.</p>
+<p>Keep messaging apps to a minimum. Every message is a chance for someone to send you a bad link. The other reason is that if your device gets hacked, the programs might go into all of your messengers and reach out to your friends. They could get your friends to pretend to be you and ask some of your other friends for help. They could also make a copy of your contact list.</p>
+<p>Not download weird stuff like images, videos and PDFs from anywhere. You never know whether they’ll come with some kind of program built in that will eventually run on your computer on its own.</p>
+<p>Not download weird stuff like images, videos and PDFs from anywhere. You never know whether they’ll come with some kind of program built in that will eventually run on your computer on its own.</p>
+<p>2. Setup Passkeys</p>
+<p>A passkey will not work on a fake IBKR website, even if you fall for it. You can keep one in Apple Passwords, Google Password Manager, a password manager such as 1Password, NordPass, KeePassXC or Bitwarden, or a physical YubiKey.</p>
+<p>I think you can actually watch a YouTube video about how passkeys work. They use the private key and public key idea, which has been around for a long time. It&#x27;s a pretty well thought out approach, so the video should help it make sense.</p>
+<p>I think passkeys are the key to actually preventing phishing. SMS codes and even app-based two-factor authentication, like your IB Key, can be fooled. A rogue server can send you a message that looks real, and you might end up using your biometrics or Face ID to approve it in the app, even though the request didn&#x27;t come from the real site.</p>
+<p>Passkeys close that gap. Your password manager or hardware key, like a YubiKey, only responds to a request if it comes from a legitimate domain. In this case, that would be the Interactive Brokers domain. If the request comes from anywhere else, it just ignores it.</p>
+<p>IBKR lets you add up to three under Settings &gt; Security &gt; Secure Login System in Client Portal. Add at least two, so that losing one doesn’t lock you out.</p>
+<p>Three small things to go with it:</p>
+<p>Get off SMS codes. IBKR removes SMS for you after you activate a stronger device. If you still get codes by SMS, this job is not done.</p>
+<p>Get off SMS codes. IBKR removes SMS for you after you activate a stronger device. If you still get codes by SMS, this job is not done.</p>
+<p>Only approve a login that you started yourself. The approval in the IBKR app does not know if you typed your password into a fake page.</p>
+<p>Only approve a login that you started yourself. The approval in the IBKR app does not know if you typed your password into a fake page.</p>
+<p>Don’t search for “IBKR login” on Google. Fake sites can appear there. Use the app or a bookmark.</p>
+<p>Don’t search for “IBKR login” on Google. Fake sites can appear there. Use the app or a bookmark.</p>
+<p>2a. Those with at least US$1 Million in Investable assets can apply for a Digital Security Card+ (DSC+).</p>
+<p>A DSC is a small physical card with its own PIN that creates login codes, so you don&#x27;t need your phone for that step.</p>
+<p>How it works: you enter your username and password, Interactive Brokers gives you a challenge code, and the card turns it into the code you log in with.</p>
+<p>A hacker with only your password can&#x27;t get in, as they&#x27;d also need the card and PIN.</p>
+<p>A hacker with only your password can&#x27;t get in, as they&#x27;d also need the card and PIN.</p>
+<p>It has no daily withdrawal limit, while IB Key stops at US$1 million.</p>
+<p>It has no daily withdrawal limit, while IB Key stops at US$1 million.</p>
+<p>There&#x27;s no fee to use it, though a lost or damaged card may cost you a replacement fee.</p>
+<p>There&#x27;s no fee to use it, though a lost or damaged card may cost you a replacement fee.</p>
+<p>To request one: go to User &gt; Settings &gt; Secure Login System &gt; Request Physical Device. You need IB Key or an authenticator app set up first, and delivery can take a few days to several weeks.</p>
+<p>DSC has its pros and cons and not always better than pass keys in all aspects. You still type in a code, so a fake website could trick you into giving it away. A passkey only works on the real site.</p>
+<p>The DSC card may be a backup for when your phone is lost.</p>
+<p>3. Use a strong password.</p>
+<p>IBKR still asks for your password. Use a passphrase, which is a few words strung together.</p>
+<p>Make it long and weird. Pick words that don’t normally belong together.</p>
+<p>Make it long and weird. Pick words that don’t normally belong together.</p>
+<p>Don’t make it about you. No family names, birthdays or pets.</p>
+<p>Don’t make it about you. No family names, birthdays or pets.</p>
+<p>Don’t use it anywhere else.</p>
+<p>Don’t use it anywhere else.</p>
+<p>4. Check Connected Applications</p>
+<p>Keep your sessions short. Under the User menu, set Log Out After Inactivity to the shortest time you can live with. Click Log out when you are done.</p>
+<p>Remove old connected apps.</p>
+<p>AI assistants are under Settings &gt; Manage Third-Party Consents.</p>
+<p>Portfolio trackers are under Performance &amp; Reports &gt; Flex Queries &gt; Third-Party Services.</p>
+<p>5. Limit what your account can trade (Because A Hacker Can Take Your Money With 0 Withdrawals)</p>
+<p>Say a hacker gets into your account. They cannot easily withdraw your money to themselves, so they trade with you instead.</p>
+<p>They pick something thinly traded, which means hardly anyone buys or sells it. They buy it cheaply in their own account. Then they use your account to buy it from them at a high price. They can keep doing this until your money becomes theirs.</p>
+<p>In December 2025, a retiree in Hong Kong took a five-hour flight with no internet. About US$1.1 million in her brokerage account went into options that were about to expire (Sing Tao). The broker said the trades were made with the correct username and password, so they were her responsibility.</p>
+<p>So go to Settings &gt; Trading &gt; Trading Permissions and remove what you don’t trade:</p>
+<p>Penny stocks. IBKR has a separate permission for many tiny US stocks that trade away from the main exchanges.</p>
+<p>Penny stocks. IBKR has a separate permission for many tiny US stocks that trade away from the main exchanges.</p>
+<p>Options and futures. Many of us ticked these because we thought we might try them one day.</p>
+<p>Options and futures. Many of us ticked these because we thought we might try them one day.</p>
+<p>Warrants. Hong Kong warrants come together with Hong Kong stocks, so you have to remove both.</p>
+<p>Warrants. Hong Kong warrants come together with Hong Kong stocks, so you have to remove both.</p>
+<p>Markets you don’t invest in. If you only buy index ETFs in London, you may only need stocks in the United Kingdom.</p>
+<p>Markets you don’t invest in. If you only buy index ETFs in London, you may only need stocks in the United Kingdom.</p>
+<p>This is not foolproof. Some thinly traded shares are listed on the main exchanges, and IBKR treats them as normal stocks. But I think it is good practice to limit the danger.</p>
+<p>If you want to trade a new market one day, you can request it again. IBKR says to allow 24 to 48 hours.</p>
+<p>6. Consider a Cash Account instead of a Margin Account</p>
+<p>A margin account lets you borrow. But many of us like it for another reason. You can use the money from a sale before it settles, which means before it really arrives. London-listed ETFs currently take two business days.</p>
+<p>Now imagine that you have $1 million in London ETFs and a hacker gets in.</p>
+<p>With a margin account, they can sell everything and use the money immediately to buy junk from themselves.</p>
+<p>With a margin account, they can sell everything and use the money immediately to buy junk from themselves.</p>
+<p>With a cash account, they can still sell everything. But IBKR only lets a cash account buy with settled cash, so they are stuck for two business days.</p>
+<p>With a cash account, they can still sell everything. But IBKR only lets a cash account buy with settled cash, so they are stuck for two business days.</p>
+<p>That gives you time to see the alerts, or a statement showing that everything has been sold, and call IBKR.</p>
+<p>It only buys you time. Settled cash that is already in the account is still exposed. And the window will shrink when London moves to one day on 11 October 2027.</p>
+<p>If I want to sell one of my security in my portfolio, and move into another fund, I cannot do it on the same day. I will be out of the market for about two trading days. I might lose some returns, or I might gain some.</p>
+<p>If you tell someone that you chose this on purpose, they may ask why. But you are accepting a small inconvenience to avoid a very big loss.</p>
+<p>You can change it under Settings &gt; Account Settings &gt; Account Configuration &gt; Account Type. Think carefully first, because you have to wait 30 days before you can ask for margin again.</p>
+<p>7. Turn on Transfer Lock</p>
+<p>In the US, an old system called ACATS lets you move shares from one broker to another. The request starts at the new broker. So if someone steals enough of your details to open an account in your name elsewhere, they can ask that broker to pull your shares over.</p>
+<p>The frightening part is that the old broker does not have to tell you first.</p>
+<p>IBKR lets you block this under Settings &gt; Security &gt; Transfer Lock. You can still withdraw money to your own bank account as usual. If you want to move brokers one day, turning it off can take up to 24 hours.</p>
+<p>8. Turn on transaction notifications</p>
+<p>In the IBKR website, click the bell at the top right, then Notifications Settings, then switch on Account Activity. IBKR lists this as how to manage trade notifications, but doesn’t say whether they come by email, push or only on the website.</p>
+<p>In the IBKR Mobile app, go to Menu &gt; Settings &gt; Notifications and turn on Trade Push Notifications. If you buy an ETF once a month, your phone should buzz once a month. Any other buzz deserves your attention.</p>
+<p>Check that IBKR has your current mobile number and email. And protect that email account well. If someone controls it, they can delete the warnings before you see them.</p>
+<p>You may also see IP restrictions, which only allow trading from one internet address. Most of us should skip this. Our addresses change, and you can be locked out for about a day.</p>
+<p>8. Where is your money, really? Understand the Custodian Structure if you are mainly a ETF/Unit Trust Investor</p>
+<p>It&#x27;s easy to jump straight to the question of whether you&#x27;ll lose your money or not. But I think it helps to first understand how this works when you invest in exchange traded funds (ETFs).</p>
+<p>What your broker holds for you is really a ledger. It&#x27;s a record of which securities you own and where they&#x27;re held. The money itself isn&#x27;t sitting with your broker. It&#x27;s inside the ETF.</p>
+<p>Once you see that, I think it&#x27;s easier to get worried or anxious for the right reasons, instead of reacting to things that don&#x27;t actually put your money at risk.</p>
+<p>Many people have one big fear. If someone hacks into IBKR, is all my money gone?</p>
+<p>Let me use someone who owns UCITS ETFs listed in London as an example. UCITS is the European rulebook that many of these funds follow.</p>
+<p>IBKR holds your ETF units for you, directly or through other custodians. Think of it as keeping the ledger of how many units you own. It keeps clients’ assets separate from its own.</p>
+<p>IBKR holds your ETF units for you, directly or through other custodians. Think of it as keeping the ledger of how many units you own. It keeps clients’ assets separate from its own.</p>
+<p>The ETF is a fund with its own legal structure, such as a company or a trust. Your money went in there and became shares of hundreds of companies.</p>
+<p>The ETF is a fund with its own legal structure, such as a company or a trust. Your money went in there and became shares of hundreds of companies.</p>
+<p>The depositary is a separate institution that the ETF appoints to hold those shares that the ETF owns. Under the UCITS rules, they must be kept in separate accounts, so that they stay the fund’s property even if the depositary fails.</p>
+<p>The depositary is a separate institution that the ETF appoints to hold those shares that the ETF owns. Under the UCITS rules, they must be kept in separate accounts, so that they stay the fund’s property even if the depositary fails.</p>
+<p>So your money is not sitting in a pile inside IBKR. A hacker with your login cannot reach into the ETF and take the shares out.</p>
+<p>What they can do is act on your units. As long as nobody sells or moves your units, you still own them.</p>
+<p>That is why all these layers add up:</p>
+<p>They sell and withdraw the cash. This is hard, because IBKR Singapore doesn’t support withdrawals to other people. The money goes to an account in your own name.</p>
+<p>They sell and withdraw the cash. This is hard, because IBKR Singapore doesn’t support withdrawals to other people. The money goes to an account in your own name.</p>
+<p>They move your holdings to another broker. The Transfer Lock is there for this.</p>
+<p>They move your holdings to another broker. The Transfer Lock is there for this.</p>
+<p>They sell, then buy junk from themselves. This is the one to worry about, because your money is gone without a single withdrawal. Fewer permissions, a cash account and trade alerts all help here.</p>
+<p>They sell, then buy junk from themselves. This is the one to worry about, because your money is gone without a single withdrawal. Fewer permissions, a cash account and trade alerts all help here.</p>
+<p><a href="https://www.reddit.com/r/singaporefi/comments/1yylwb4/some_ibkr_account_security_things_that_you_can/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What we can do to avoid $ loss from ibkr being hacked</title>
+      <link>https://www.reddit.com/r/singaporefi/comments/1yxz8qd/what_we_can_do_to_avoid_loss_from_ibkr_being/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/singaporefi/comments/1yxz8qd/what_we_can_do_to_avoid_loss_from_ibkr_being/</guid>
+      <comments>https://www.reddit.com/r/singaporefi/comments/1yxz8qd/what_we_can_do_to_avoid_loss_from_ibkr_being/</comments>
+      <pubDate>Thu, 31 Dec 2026 08:36:42 +0000</pubDate>
+      <dc:creator>u/funkycucumber</dc:creator>
+      <category>Investing</category>
+      <description>What we can do to avoid $ loss from ibkr being hacked</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/hvol1rq0xuai1.jpeg" alt="What we can do to avoid $ loss from ibkr being hacked"></p>
+<p><a href="https://www.reddit.com/r/singaporefi/comments/1yxz8qd/what_we_can_do_to_avoid_loss_from_ibkr_being/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/hvol1rq0xuai1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/hvol1rq0xuai1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/hvol1rq0xuai1.jpeg"/>
+    </item>
+    <item>
+      <title>Singapore Is Getting Beyond Survival</title>
+      <link>https://www.reddit.com/r/singaporefi/comments/1yuqvws/singapore_is_getting_beyond_survival/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/singaporefi/comments/1yuqvws/singapore_is_getting_beyond_survival/</guid>
+      <comments>https://www.reddit.com/r/singaporefi/comments/1yuqvws/singapore_is_getting_beyond_survival/</comments>
+      <pubDate>Sun, 27 Dec 2026 12:02:19 +0000</pubDate>
+      <dc:creator>u/Desperate-Cancel-147</dc:creator>
+      <category>Budgeting</category>
+      <description>Singapore is starting to feel like it’s moving beyond being expensive and into something else.
+
+The cost of living seems to go up every single year. It’s not just housing anymore. Groceries, eating out, transport, entertainment and almost everything else have become noticeably more expensive.
+
+You hear about long-established businesses shutting down or moving parts of their operations to Malaysia because costs are becoming too difficult to justify. That says something.
+
+What really made me think about this was today. My kids wanted to see the Christmas lights on Orchard Road and insisted on going to the Christmas carnival.
+
+Most of the attractions were very simple temporary rides. A small train, a couple of spinning rides, a duck game, pinball and a few carnival stalls. Within about five minutes, I had spent almost $50.
+
+One ride was around $10, and some of them didn’t even last a minute.
+
+I’m not saying everything should be cheap, and I understand businesses have to cover costs. But it genuinely made me stop and think. How are average families supposed to enjoy simple outings without constantly worrying about the bill?
+
+It feels like more and more things in Singapore are becoming luxuries rather than everyday experiences. A family outing that used to be something spontaneous now needs to be budgeted in advance.</description>
+      <content:encoded><![CDATA[<p>Singapore is starting to feel like it’s moving beyond being expensive and into something else.</p>
+<p>The cost of living seems to go up every single year. It’s not just housing anymore. Groceries, eating out, transport, entertainment and almost everything else have become noticeably more expensive.</p>
+<p>You hear about long-established businesses shutting down or moving parts of their operations to Malaysia because costs are becoming too difficult to justify. That says something.</p>
+<p>What really made me think about this was today. My kids wanted to see the Christmas lights on Orchard Road and insisted on going to the Christmas carnival.</p>
+<p>Most of the attractions were very simple temporary rides. A small train, a couple of spinning rides, a duck game, pinball and a few carnival stalls. Within about five minutes, I had spent almost $50.</p>
+<p>One ride was around $10, and some of them didn’t even last a minute.</p>
+<p>I’m not saying everything should be cheap, and I understand businesses have to cover costs. But it genuinely made me stop and think. How are average families supposed to enjoy simple outings without constantly worrying about the bill?</p>
+<p>It feels like more and more things in Singapore are becoming luxuries rather than everyday experiences. A family outing that used to be something spontaneous now needs to be budgeted in advance.</p>
+<p><a href="https://www.reddit.com/r/singaporefi/comments/1yuqvws/singapore_is_getting_beyond_survival/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Another one bites the dust</title>
+      <link>https://www.reddit.com/r/singaporefi/comments/1yw3krj/another_one_bites_the_dust/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/singaporefi/comments/1yw3krj/another_one_bites_the_dust/</guid>
+      <comments>https://www.reddit.com/r/singaporefi/comments/1yw3krj/another_one_bites_the_dust/</comments>
+      <pubDate>Tue, 29 Dec 2026 02:00:12 +0000</pubDate>
+      <dc:creator>u/Special_Stuff8349</dc:creator>
+      <category>Other</category>
+      <description>Another one bites the dust</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/luykl9bdoeai1.png" alt="Another one bites the dust"></p>
+<p><a href="https://www.reddit.com/r/singaporefi/comments/1yw3krj/another_one_bites_the_dust/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/luykl9bdoeai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/luykl9bdoeai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/luykl9bdoeai1.png"/>
+    </item>
+    <item>
+      <title>Singapore's resignation rate has reached an all-time low in Q3'26</title>
+      <link>https://www.reddit.com/r/singaporefi/comments/1yx56p8/singapores_resignation_rate_has_reached_an/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/singaporefi/comments/1yx56p8/singapores_resignation_rate_has_reached_an/</guid>
+      <comments>https://www.reddit.com/r/singaporefi/comments/1yx56p8/singapores_resignation_rate_has_reached_an/</comments>
+      <pubDate>Wed, 30 Dec 2026 08:35:21 +0000</pubDate>
+      <dc:creator>u/broskiunited</dc:creator>
+      <category>Employment</category>
+      <description>Singapore's resignation rate has reached an all-time low in Q3'26</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/krk0htxtnnai1.png" alt="Singapore&#x27;s resignation rate has reached an all-time low in Q3&#x27;26"></p>
+<p><a href="https://www.reddit.com/r/singaporefi/comments/1yx56p8/singapores_resignation_rate_has_reached_an/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/krk0htxtnnai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/krk0htxtnnai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/krk0htxtnnai1.png"/>
+    </item>
+    <item>
+      <title>Maybank Singapore hit by cyber breach; S$227,000 in unauthorised fund transfers detected</title>
+      <link>https://www.reddit.com/r/singaporefi/comments/1yuuujo/maybank_singapore_hit_by_cyber_breach_s227000_in/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/singaporefi/comments/1yuuujo/maybank_singapore_hit_by_cyber_breach_s227000_in/</guid>
+      <comments>https://www.reddit.com/r/singaporefi/comments/1yuuujo/maybank_singapore_hit_by_cyber_breach_s227000_in/</comments>
+      <pubDate>Sun, 27 Dec 2026 15:21:28 +0000</pubDate>
+      <dc:creator>u/miskin5</dc:creator>
+      <category>Other</category>
+      <description>Maybank Singapore hit by cyber breach; S$227,000 in unauthorised fund transfers detected</description>
+      <content:encoded><![CDATA[<p><a href="https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401?cid=internal_sharetool_iphone_27122026_cna">channelnewsasia.com</a></p>
+<p><a href="https://www.reddit.com/r/singaporefi/comments/1yuuujo/maybank_singapore_hit_by_cyber_breach_s227000_in/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Does not working actually make your lifestyle cheaper without compromising quality of life?</title>
+      <link>https://www.reddit.com/r/singaporefi/comments/1yvjd99/does_not_working_actually_make_your_lifestyle/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/singaporefi/comments/1yvjd99/does_not_working_actually_make_your_lifestyle/</guid>
+      <comments>https://www.reddit.com/r/singaporefi/comments/1yvjd99/does_not_working_actually_make_your_lifestyle/</comments>
+      <pubDate>Mon, 28 Dec 2026 11:26:08 +0000</pubDate>
+      <dc:creator>u/Beginning_Most3720</dc:creator>
+      <category>FI Lifestyle &amp; Spending Planning</category>
+      <description>I recently came across a post discussing how working could cost someone $1,000 a month. It got me thinking about my own experience since I stopped working.Beyond the obvious savings on transportation, work attire and eating out, I’ve noticed that having more time has fundamentally changed how I spend.Some examples:Travelling during off-peak periods and staying at quality hotels at lower prices.Preparing more nutritious meals at home.Comparing prices across countries and sourcing identical products overseas.Exploring alternative service providers without compromising quality.Being less reliant on convenience purchases.When I was working, I often paid a premium because time was scarce. Today, I actually enjoy researching and comparing prices.Interestingly, I haven’t deliberately downgraded my lifestyle. In some respects, my quality of life has improved.This makes me wonder whether projecting our retirement expenditure based on our spending habits during our working years could sometimes overstate our actual retirement needs.For those who have achieved FIRE, retired early or taken an extended career break, have you experienced something similar?Has having more time allowed you to maintain or even improve your quality of life while spending less? Or have you found yourself spending more because you have more free time?I’m curious about the financial value of no longer being time-poor, beyond the direct savings from not having to work.</description>
+      <content:encoded><![CDATA[<p>I recently came across a post discussing how working could cost someone $1,000 a month. It got me thinking about my own experience since I stopped working.Beyond the obvious savings on transportation, work attire and eating out, I’ve noticed that having more time has fundamentally changed how I spend.Some examples:Travelling during off-peak periods and staying at quality hotels at lower prices.Preparing more nutritious meals at home.Comparing prices across countries and sourcing identical products overseas.Exploring alternative service providers without compromising quality.Being less reliant on convenience purchases.When I was working, I often paid a premium because time was scarce. Today, I actually enjoy researching and comparing prices.Interestingly, I haven’t deliberately downgraded my lifestyle. In some respects, my quality of life has improved.This makes me wonder whether projecting our retirement expenditure based on our spending habits during our working years could sometimes overstate our actual retirement needs.For those who have achieved FIRE, retired early or taken an extended career break, have you experienced something similar?Has having more time allowed you to maintain or even improve your quality of life while spending less? Or have you found yourself spending more because you have more free time?I’m curious about the financial value of no longer being time-poor, beyond the direct savings from not having to work.</p>
+<p><a href="https://www.reddit.com/r/singaporefi/comments/1yvjd99/does_not_working_actually_make_your_lifestyle/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Did Moomoo share our contact details with Quadrant Capital so they could reach out to us?</title>
+      <link>https://www.reddit.com/r/singaporefi/comments/1yva3dc/did_moomoo_share_our_contact_details_with/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/singaporefi/comments/1yva3dc/did_moomoo_share_our_contact_details_with/</guid>
+      <comments>https://www.reddit.com/r/singaporefi/comments/1yva3dc/did_moomoo_share_our_contact_details_with/</comments>
+      <pubDate>Mon, 28 Dec 2026 02:36:31 +0000</pubDate>
+      <dc:creator>u/Swee_chai_Butterfly</dc:creator>
+      <category>Investing</category>
+      <description>Did Moomoo share our contact details with Quadrant Capital so they could reach out to us?</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/did-moomoo-share-our-contact-details-with-quadrant-capital-v0-0ykgwrgzp7ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=e77135c32eaac561bfec65dbb979da62ba4463dc" alt="Did Moomoo share our contact details with Quadrant Capital so they could reach out to us?"></p>
+<p><a href="https://www.reddit.com/r/singaporefi/comments/1yva3dc/did_moomoo_share_our_contact_details_with/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/did-moomoo-share-our-contact-details-with-quadrant-capital-v0-0ykgwrgzp7ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=e77135c32eaac561bfec65dbb979da62ba4463dc" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/did-moomoo-share-our-contact-details-with-quadrant-capital-v0-0ykgwrgzp7ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=e77135c32eaac561bfec65dbb979da62ba4463dc" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/did-moomoo-share-our-contact-details-with-quadrant-capital-v0-0ykgwrgzp7ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=e77135c32eaac561bfec65dbb979da62ba4463dc"/>
+    </item>
+    <item>
+      <title>What more can we do to protect our financial accounts from cyberattacks/hacks (brokerage, bank accts etc)</title>
+      <link>https://www.reddit.com/r/singaporefi/comments/1yvf9wd/what_more_can_we_do_to_protect_our_financial/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/singaporefi/comments/1yvf9wd/what_more_can_we_do_to_protect_our_financial/</guid>
+      <comments>https://www.reddit.com/r/singaporefi/comments/1yvf9wd/what_more_can_we_do_to_protect_our_financial/</comments>
+      <pubDate>Mon, 28 Dec 2026 07:16:07 +0000</pubDate>
+      <dc:creator>u/r3tidd3r</dc:creator>
+      <category>Other</category>
+      <description>Do we just sit back and assume the companies running these systems will beef up their own internal safeguards?
+
+Right now for my main bank acct, I've locked up about 95% of the cash avail which requires a 12hr wait period and singpass verification to unlock.
+
+Brokerage account mine already requires 2FA approval on registered device to login, and requires mandatory SMS verification to place trades/withdrawal etc per login.
+
+Idk how much worse the situation can get and not trying to be a doomer but are there any more things we could be doing on our end to prevent facing an unfortunate event?</description>
+      <content:encoded><![CDATA[<p>Do we just sit back and assume the companies running these systems will beef up their own internal safeguards?</p>
+<p>Right now for my main bank acct, I&#x27;ve locked up about 95% of the cash avail which requires a 12hr wait period and singpass verification to unlock.</p>
+<p>Brokerage account mine already requires 2FA approval on registered device to login, and requires mandatory SMS verification to place trades/withdrawal etc per login.</p>
+<p>Idk how much worse the situation can get and not trying to be a doomer but are there any more things we could be doing on our end to prevent facing an unfortunate event?</p>
+<p><a href="https://www.reddit.com/r/singaporefi/comments/1yvf9wd/what_more_can_we_do_to_protect_our_financial/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Some Endowus customers wary of scams, rethink investments after data breach</title>
+      <link>https://www.reddit.com/r/singaporefi/comments/1yxpzdq/some_endowus_customers_wary_of_scams_rethink/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/singaporefi/comments/1yxpzdq/some_endowus_customers_wary_of_scams_rethink/</guid>
+      <comments>https://www.reddit.com/r/singaporefi/comments/1yxpzdq/some_endowus_customers_wary_of_scams_rethink/</comments>
+      <pubDate>Thu, 31 Dec 2026 00:24:19 +0000</pubDate>
+      <dc:creator>u/Litaiy</dc:creator>
+      <category>Investing</category>
+      <description>Some Endowus customers wary of scams, rethink investments after data breach</description>
+      <content:encoded><![CDATA[<p><a href="https://www.channelnewsasia.com/singapore/endowus-data-breach-customers-third-party-vendors-6742566">channelnewsasia.com</a></p>
+<p><a href="https://www.reddit.com/r/singaporefi/comments/1yxpzdq/some_endowus_customers_wary_of_scams_rethink/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/HealthyFood: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/HealthyFood/top/?t=week</link>
+    <description>The highest-scoring posts on r/HealthyFood over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/HealthyFood</category>
+    <lastBuildDate>Fri, 01 Jan 2027 22:11:24 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/healthyfood/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Yogurt with Mixed berries and grains</title>
+      <link>https://www.reddit.com/r/HealthyFood/comments/1ywba3y/yogurt_with_mixed_berries_and_grains/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/HealthyFood/comments/1ywba3y/yogurt_with_mixed_berries_and_grains/</guid>
+      <comments>https://www.reddit.com/r/HealthyFood/comments/1ywba3y/yogurt_with_mixed_berries_and_grains/</comments>
+      <pubDate>Tue, 29 Dec 2026 08:55:51 +0000</pubDate>
+      <dc:creator>u/box777555</dc:creator>
+      <description>Yogurt with Mixed berries and grains</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/9o58kc0fqgai1.jpeg" alt="Yogurt with Mixed berries and grains"></p>
+<p><a href="https://www.reddit.com/r/HealthyFood/comments/1ywba3y/yogurt_with_mixed_berries_and_grains/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/9o58kc0fqgai1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/9o58kc0fqgai1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/9o58kc0fqgai1.jpeg"/>
+    </item>
+  </channel>
+</rss>

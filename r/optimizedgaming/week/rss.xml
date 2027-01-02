@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/OptimizedGaming: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/OptimizedGaming/top/?t=week</link>
+    <description>The highest-scoring posts on r/OptimizedGaming over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/OptimizedGaming</category>
+    <lastBuildDate>Sat, 02 Jan 2027 13:08:49 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/optimizedgaming/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Stop wasting FPS on graphics settings that aren't worth it - SaveMyFrames 1.0 is here!</title>
+      <link>https://www.reddit.com/r/OptimizedGaming/comments/1ywiucs/stop_wasting_fps_on_graphics_settings_that_arent/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/OptimizedGaming/comments/1ywiucs/stop_wasting_fps_on_graphics_settings_that_arent/</guid>
+      <comments>https://www.reddit.com/r/OptimizedGaming/comments/1ywiucs/stop_wasting_fps_on_graphics_settings_that_arent/</comments>
+      <pubDate>Tue, 29 Dec 2026 15:30:20 +0000</pubDate>
+      <dc:creator>u/Weblizard_dev</dc:creator>
+      <category>Vibecoded Tools &amp; Mods | Optimization Guide</category>
+      <description>Stop wasting FPS on graphics settings that aren't worth it - SaveMyFrames 1.0 is here!</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/stop-wasting-fps-on-graphics-settings-that-arent-worth-it-v0-ra504tg7oiai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=cf56de7d01ec1969e68234bf8cdaa7d0bd7b9a5d" alt="Stop wasting FPS on graphics settings that aren&#x27;t worth it - SaveMyFrames 1.0 is here!"></p>
+<p><a href="https://www.reddit.com/r/OptimizedGaming/comments/1ywiucs/stop_wasting_fps_on_graphics_settings_that_arent/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/stop-wasting-fps-on-graphics-settings-that-arent-worth-it-v0-ra504tg7oiai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=cf56de7d01ec1969e68234bf8cdaa7d0bd7b9a5d" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/stop-wasting-fps-on-graphics-settings-that-arent-worth-it-v0-ra504tg7oiai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=cf56de7d01ec1969e68234bf8cdaa7d0bd7b9a5d" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/stop-wasting-fps-on-graphics-settings-that-arent-worth-it-v0-ra504tg7oiai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=cf56de7d01ec1969e68234bf8cdaa7d0bd7b9a5d"/>
+    </item>
+    <item>
+      <title>You asked to see the source code, so I made it public. NEXUS 0.60.0 is here!</title>
+      <link>https://www.reddit.com/r/OptimizedGaming/comments/1yy3rjn/you_asked_to_see_the_source_code_so_i_made_it/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/OptimizedGaming/comments/1yy3rjn/you_asked_to_see_the_source_code_so_i_made_it/</guid>
+      <comments>https://www.reddit.com/r/OptimizedGaming/comments/1yy3rjn/you_asked_to_see_the_source_code_so_i_made_it/</comments>
+      <pubDate>Thu, 31 Dec 2026 13:14:00 +0000</pubDate>
+      <dc:creator>u/Most_Source1085</dc:creator>
+      <category>Vibecoded Tools &amp; Mods | Optimization Guide</category>
+      <description>Hey everyone!
+
+After reading the feedback on my last post, I completely understood why some of you were hesitant to install a closed-source optimization tool on your PC.
+
+So I decided to make the source code publicly available for inspection. You can now see exactly how NEXUS works, what it changes and what information it sends.
+
+What's new in 0.60.0:
+
+Publicly available source code for review.
+
+Publicly available source code for review.
+
+185 game profiles with estimated performance costs and visual impact.
+
+185 game profiles with estimated performance costs and visual impact.
+
+A built-in community chat where you can share settings and experiences.
+
+A built-in community chat where you can share settings and experiences.
+
+A transparency center explaining permissions and data collection.
+
+A transparency center explaining permissions and data collection.
+
+An improved update experience.
+
+An improved update experience.
+
+NEXUS is still in beta, and there's plenty of room for improvement. I'm working on making it smarter about which graphics settings to adjust based on your hardware, FPS and stuttering.
+
+I'm not promising magical FPS increases. I want to build something genuinely useful for PC gamers, and your feedback helps me do that.
+
+Download: https://github.com/Haitianleo/nexus-beta/releases/tag/v0.60.0-beta
+
+Source code: https://github.com/Haitianleo/nexus-beta/tree/v0.60.0-beta/source/0.60.0
+
+The source is available under an inspection-only license. The installer is still unsigned.
+
+Thanks to everyone who shared feedback on my previous post, even the harsh ones. I appreciate it!</description>
+      <content:encoded><![CDATA[<p>Hey everyone!</p>
+<p>After reading the feedback on my last post, I completely understood why some of you were hesitant to install a closed-source optimization tool on your PC.</p>
+<p>So I decided to make the source code publicly available for inspection. You can now see exactly how NEXUS works, what it changes and what information it sends.</p>
+<p>What&#x27;s new in 0.60.0:</p>
+<p>Publicly available source code for review.</p>
+<p>Publicly available source code for review.</p>
+<p>185 game profiles with estimated performance costs and visual impact.</p>
+<p>185 game profiles with estimated performance costs and visual impact.</p>
+<p>A built-in community chat where you can share settings and experiences.</p>
+<p>A built-in community chat where you can share settings and experiences.</p>
+<p>A transparency center explaining permissions and data collection.</p>
+<p>A transparency center explaining permissions and data collection.</p>
+<p>An improved update experience.</p>
+<p>An improved update experience.</p>
+<p>NEXUS is still in beta, and there&#x27;s plenty of room for improvement. I&#x27;m working on making it smarter about which graphics settings to adjust based on your hardware, FPS and stuttering.</p>
+<p>I&#x27;m not promising magical FPS increases. I want to build something genuinely useful for PC gamers, and your feedback helps me do that.</p>
+<p>Download: https://github.com/Haitianleo/nexus-beta/releases/tag/v0.60.0-beta</p>
+<p>Source code: https://github.com/Haitianleo/nexus-beta/tree/v0.60.0-beta/source/0.60.0</p>
+<p>The source is available under an inspection-only license. The installer is still unsigned.</p>
+<p>Thanks to everyone who shared feedback on my previous post, even the harsh ones. I appreciate it!</p>
+<p><a href="https://www.reddit.com/r/OptimizedGaming/comments/1yy3rjn/you_asked_to_see_the_source_code_so_i_made_it/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>built a free PC game optimizer that learns from your actual gameplay, detects bottlenecks and automatically adjusts graphics settings — NEXUS 0.59.0</title>
+      <link>https://www.reddit.com/r/OptimizedGaming/comments/1yxuq77/built_a_free_pc_game_optimizer_that_learns_from/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/OptimizedGaming/comments/1yxuq77/built_a_free_pc_game_optimizer_that_learns_from/</guid>
+      <comments>https://www.reddit.com/r/OptimizedGaming/comments/1yxuq77/built_a_free_pc_game_optimizer_that_learns_from/</comments>
+      <pubDate>Thu, 31 Dec 2026 04:18:42 +0000</pubDate>
+      <dc:creator>u/Most_Source1085</dc:creator>
+      <category>Vibecoded Tools &amp; Mods | Optimization Guide</category>
+      <description>built a free PC game optimizer that learns from your actual gameplay, detects bottlenecks and automatically adjusts graphics settings — NEXUS 0.59.0</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/Haitianleo/nexus-beta">github.com</a></p>
+<p><a href="https://www.reddit.com/r/OptimizedGaming/comments/1yxuq77/built_a_free_pc_game_optimizer_that_learns_from/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I released v5.0 of CRCGI, my free Radiance Cascade global illumination shader for ReShade (~5ms @ 1440p on 3060 Ti, Path-Traced calibrated, works across games out of the box. feedback &amp; Steam Deck testers welcome)</title>
+      <link>https://www.reddit.com/r/OptimizedGaming/comments/1yz1f5m/i_released_v50_of_crcgi_my_free_radiance_cascade/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/OptimizedGaming/comments/1yz1f5m/i_released_v50_of_crcgi_my_free_radiance_cascade/</guid>
+      <comments>https://www.reddit.com/r/OptimizedGaming/comments/1yz1f5m/i_released_v50_of_crcgi_my_free_radiance_cascade/</comments>
+      <pubDate>Fri, 01 Jan 2027 18:41:41 +0000</pubDate>
+      <dc:creator>u/FuckMicahBellBro</dc:creator>
+      <category>Tools &amp; Mods | Optimization Guide</category>
+      <description>I released v5.0 of CRCGI, my free Radiance Cascade global illumination shader for ReShade (~5ms @ 1440p on 3060 Ti, Path-Traced calibrated, works across games out of the box. feedback &amp; Steam Deck testers welcome)</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/i-released-v5-0-of-crcgi-my-free-radiance-cascade-global-v0-1i7j6tvs15bi1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=bae69c5f995136998d56355974d3ff3d38f160a0" alt="I released v5.0 of CRCGI, my free Radiance Cascade global illumination shader for ReShade (~5ms @ 1440p on 3060 Ti, Path-Traced calibrated, works across games out of the box. feedback &amp; Steam Deck testers welcome)"></p>
+<p><a href="https://www.reddit.com/r/OptimizedGaming/comments/1yz1f5m/i_released_v50_of_crcgi_my_free_radiance_cascade/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/i-released-v5-0-of-crcgi-my-free-radiance-cascade-global-v0-1i7j6tvs15bi1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=bae69c5f995136998d56355974d3ff3d38f160a0" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/i-released-v5-0-of-crcgi-my-free-radiance-cascade-global-v0-1i7j6tvs15bi1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=bae69c5f995136998d56355974d3ff3d38f160a0" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/i-released-v5-0-of-crcgi-my-free-radiance-cascade-global-v0-1i7j6tvs15bi1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=bae69c5f995136998d56355974d3ff3d38f160a0"/>
+    </item>
+    <item>
+      <title>Is there a tier list of Frame Gen unlock mods for 30 Series</title>
+      <link>https://www.reddit.com/r/OptimizedGaming/comments/1yu48is/is_there_a_tier_list_of_frame_gen_unlock_mods_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/OptimizedGaming/comments/1yu48is/is_there_a_tier_list_of_frame_gen_unlock_mods_for/</guid>
+      <comments>https://www.reddit.com/r/OptimizedGaming/comments/1yu48is/is_there_a_tier_list_of_frame_gen_unlock_mods_for/</comments>
+      <pubDate>Sat, 26 Dec 2026 16:29:03 +0000</pubDate>
+      <dc:creator>u/Big_Bruhmoment</dc:creator>
+      <category>Topic / Question | Discussion</category>
+      <description>EDIT: Inspired by this, I ran a few of these through Cyberpunk's built-in benchmark: DLSSG for SM86, MFG Unlocker and HelixSR. I also tried DLSS to XeFG, but it crashed no matter what I did.
+
+Results are above. Clear winner here is HelixSR, which edges ahead at 2x and storms away at 3x.
+
+Worth knowing:
+
+Every mod took a big hit to real FPS as soon as frame gen was on. With HelixSR, my 128 base dropped to about 90 at 2x and 82 at 3x.
+
+Every mod took a big hit to real FPS as soon as frame gen was on. With HelixSR, my 128 base dropped to about 90 at 2x and 82 at 3x.
+
+All of them were visually impaired at 4x. HelixSR at 3x looks like the sweet spot, if you think that trade-off is worth it.
+
+All of them were visually impaired at 4x. HelixSR at 3x looks like the sweet spot, if you think that trade-off is worth it.
+
+SM86 had the least ghosting, subjectively. Input lag was playable on all of them.
+
+SM86 had the least ghosting, subjectively. Input lag was playable on all of them.
+
+Why SM86 is NA at 2x: this looks like my mistake. The config has a MaxGeneratedFrames setting, which I changed from 3 to 2 thinking that meant 2x. It only counts the generated frames, not the real one, so 2 is actually 3x and I should have set it to 1. That would explain why I got 213 FPS both times. I didn't bother retesting because HelixSR had already won so clearly.
+
+I'd love someone to explain how HelixSR pulls so far ahead, because as I understand it all three are built on DLSSG.
+
+I've also been using HelixSR in 007 First Light, where it's been the smoothest of the lot, even from a much lower base FPS. I'd love to see how your results compare.
+
+EDIT 2
+
+Having now played for a while i will say HelixSR clearly cut some corners in the name of performance and I've noticed more ghosting/shimmering than with MFG unlocker (my main before). I'd reserve HelixSR for poor performing games (where your only hovering 60 baseline) and in a case where you have fps to spare, maybe opt for one of the more accurate models.</description>
+      <content:encoded><![CDATA[<p>EDIT: Inspired by this, I ran a few of these through Cyberpunk&#x27;s built-in benchmark: DLSSG for SM86, MFG Unlocker and HelixSR. I also tried DLSS to XeFG, but it crashed no matter what I did.</p>
+<p>Results are above. Clear winner here is HelixSR, which edges ahead at 2x and storms away at 3x.</p>
+<p>Worth knowing:</p>
+<p>Every mod took a big hit to real FPS as soon as frame gen was on. With HelixSR, my 128 base dropped to about 90 at 2x and 82 at 3x.</p>
+<p>Every mod took a big hit to real FPS as soon as frame gen was on. With HelixSR, my 128 base dropped to about 90 at 2x and 82 at 3x.</p>
+<p>All of them were visually impaired at 4x. HelixSR at 3x looks like the sweet spot, if you think that trade-off is worth it.</p>
+<p>All of them were visually impaired at 4x. HelixSR at 3x looks like the sweet spot, if you think that trade-off is worth it.</p>
+<p>SM86 had the least ghosting, subjectively. Input lag was playable on all of them.</p>
+<p>SM86 had the least ghosting, subjectively. Input lag was playable on all of them.</p>
+<p>Why SM86 is NA at 2x: this looks like my mistake. The config has a MaxGeneratedFrames setting, which I changed from 3 to 2 thinking that meant 2x. It only counts the generated frames, not the real one, so 2 is actually 3x and I should have set it to 1. That would explain why I got 213 FPS both times. I didn&#x27;t bother retesting because HelixSR had already won so clearly.</p>
+<p>I&#x27;d love someone to explain how HelixSR pulls so far ahead, because as I understand it all three are built on DLSSG.</p>
+<p>I&#x27;ve also been using HelixSR in 007 First Light, where it&#x27;s been the smoothest of the lot, even from a much lower base FPS. I&#x27;d love to see how your results compare.</p>
+<p>EDIT 2</p>
+<p>Having now played for a while i will say HelixSR clearly cut some corners in the name of performance and I&#x27;ve noticed more ghosting/shimmering than with MFG unlocker (my main before). I&#x27;d reserve HelixSR for poor performing games (where your only hovering 60 baseline) and in a case where you have fps to spare, maybe opt for one of the more accurate models.</p>
+<p><a href="https://www.reddit.com/r/OptimizedGaming/comments/1yu48is/is_there_a_tier_list_of_frame_gen_unlock_mods_for/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Apex SR vs DLSS 4.5 Preset L in Cronos: The New Dawn</title>
+      <link>https://www.reddit.com/r/OptimizedGaming/comments/1yz76ed/apex_sr_vs_dlss_45_preset_l_in_cronos_the_new_dawn/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/OptimizedGaming/comments/1yz76ed/apex_sr_vs_dlss_45_preset_l_in_cronos_the_new_dawn/</guid>
+      <comments>https://www.reddit.com/r/OptimizedGaming/comments/1yz76ed/apex_sr_vs_dlss_45_preset_l_in_cronos_the_new_dawn/</comments>
+      <pubDate>Fri, 01 Jan 2027 22:50:30 +0000</pubDate>
+      <dc:creator>u/CharalamposYT</dc:creator>
+      <category>Comparison / Benchmark | Info</category>
+      <description>Apex SR vs DLSS 4.5 Preset L in Cronos: The New Dawn</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/apex-sr-vs-dlss-4-5-preset-l-in-cronos-the-new-dawn-v0-YWF0bWtnMDdhNmJpMcL-snD1Xhqx8GoesObi_yrQZ8ftUon2dSINkxQu7J_B.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=ea7fe90a96307a17cac241bfd58b999ddba83493" alt="Apex SR vs DLSS 4.5 Preset L in Cronos: The New Dawn"></p>
+<p><a href="https://www.reddit.com/r/OptimizedGaming/comments/1yz76ed/apex_sr_vs_dlss_45_preset_l_in_cronos_the_new_dawn/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/apex-sr-vs-dlss-4-5-preset-l-in-cronos-the-new-dawn-v0-YWF0bWtnMDdhNmJpMcL-snD1Xhqx8GoesObi_yrQZ8ftUon2dSINkxQu7J_B.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=ea7fe90a96307a17cac241bfd58b999ddba83493" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/apex-sr-vs-dlss-4-5-preset-l-in-cronos-the-new-dawn-v0-YWF0bWtnMDdhNmJpMcL-snD1Xhqx8GoesObi_yrQZ8ftUon2dSINkxQu7J_B.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=ea7fe90a96307a17cac241bfd58b999ddba83493" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/apex-sr-vs-dlss-4-5-preset-l-in-cronos-the-new-dawn-v0-YWF0bWtnMDdhNmJpMcL-snD1Xhqx8GoesObi_yrQZ8ftUon2dSINkxQu7J_B.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=ea7fe90a96307a17cac241bfd58b999ddba83493"/>
+    </item>
+    <item>
+      <title>Can Apex SR Compete with DLSS 4.5? | 5 Games Tested | Performance &amp; Quality Comparison</title>
+      <link>https://www.reddit.com/r/OptimizedGaming/comments/1yyepq6/can_apex_sr_compete_with_dlss_45_5_games_tested/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/OptimizedGaming/comments/1yyepq6/can_apex_sr_compete_with_dlss_45_5_games_tested/</guid>
+      <comments>https://www.reddit.com/r/OptimizedGaming/comments/1yyepq6/can_apex_sr_compete_with_dlss_45_5_games_tested/</comments>
+      <pubDate>Thu, 31 Dec 2026 21:35:13 +0000</pubDate>
+      <dc:creator>u/CharalamposYT</dc:creator>
+      <category>Comparison / Benchmark | Info</category>
+      <description>Can Apex SR Compete with DLSS 4.5? | 5 Games Tested | Performance &amp; Quality Comparison</description>
+      <content:encoded><![CDATA[<p><a href="https://youtu.be/QVgfCA1RXFo">youtu.be</a></p>
+<p><a href="https://www.reddit.com/r/OptimizedGaming/comments/1yyepq6/can_apex_sr_compete_with_dlss_45_5_games_tested/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Killzone 3 PC Port running on an RTX 4060 at 4K with 100+ FPS!</title>
+      <link>https://www.reddit.com/r/OptimizedGaming/comments/1yy3rb0/killzone_3_pc_port_running_on_an_rtx_4060_at_4k/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/OptimizedGaming/comments/1yy3rb0/killzone_3_pc_port_running_on_an_rtx_4060_at_4k/</guid>
+      <comments>https://www.reddit.com/r/OptimizedGaming/comments/1yy3rb0/killzone_3_pc_port_running_on_an_rtx_4060_at_4k/</comments>
+      <pubDate>Thu, 31 Dec 2026 13:13:39 +0000</pubDate>
+      <dc:creator>u/CharalamposYT</dc:creator>
+      <category>Comparison / Benchmark | Info</category>
+      <description>Killzone 3 PC Port running on an RTX 4060 at 4K with 100+ FPS!</description>
+      <content:encoded><![CDATA[<p><a href="https://youtu.be/xEMf6Phog9A">youtu.be</a></p>
+<p><a href="https://www.reddit.com/r/OptimizedGaming/comments/1yy3rb0/killzone_3_pc_port_running_on_an_rtx_4060_at_4k/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Wreckfest 2 Optimized Settings for 8GB GPUs | RTX 4060 Test using DLSS 4.5 at 1440p</title>
+      <link>https://www.reddit.com/r/OptimizedGaming/comments/1yv0ocu/wreckfest_2_optimized_settings_for_8gb_gpus_rtx/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/OptimizedGaming/comments/1yv0ocu/wreckfest_2_optimized_settings_for_8gb_gpus_rtx/</guid>
+      <comments>https://www.reddit.com/r/OptimizedGaming/comments/1yv0ocu/wreckfest_2_optimized_settings_for_8gb_gpus_rtx/</comments>
+      <pubDate>Sun, 27 Dec 2026 19:27:22 +0000</pubDate>
+      <dc:creator>u/CharalamposYT</dc:creator>
+      <category>Comparison / Benchmark | Info</category>
+      <description>Wreckfest 2 Optimized Settings for 8GB GPUs | RTX 4060 Test using DLSS 4.5 at 1440p</description>
+      <content:encoded><![CDATA[<p><a href="https://youtu.be/7Vc1FBM3Bzg">youtu.be</a></p>
+<p><a href="https://www.reddit.com/r/OptimizedGaming/comments/1yv0ocu/wreckfest_2_optimized_settings_for_8gb_gpus_rtx/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Can Frame Generation itself introduce stuttering, and is higher native FPS always better for frame pacing?</title>
+      <link>https://www.reddit.com/r/OptimizedGaming/comments/1ywpqhx/can_frame_generation_itself_introduce_stuttering/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/OptimizedGaming/comments/1ywpqhx/can_frame_generation_itself_introduce_stuttering/</guid>
+      <comments>https://www.reddit.com/r/OptimizedGaming/comments/1ywpqhx/can_frame_generation_itself_introduce_stuttering/</comments>
+      <pubDate>Tue, 29 Dec 2026 20:02:43 +0000</pubDate>
+      <dc:creator>u/Rude_Hearing_9622</dc:creator>
+      <category>Topic / Question | Discussion</category>
+      <description>My absolute priority when gaming is achieving the most consistent experience possible, with as few stutters and microstutters as possible. Input latency and maximum FPS are not my main concerns.
+
+I'm trying to understand whether Frame Generation can actually work against this goal.
+
+For example, consider these scenarios:
+
+40 native FPS with DLAA.
+
+40 native FPS with DLAA.
+
+60 native FPS with DLSS Quality, without FG.
+
+60 native FPS with DLSS Quality, without FG.
+
+30 native FPS with DLAA + 2x FG, resulting in 60 displayed FPS.
+
+30 native FPS with DLAA + 2x FG, resulting in 60 displayed FPS.
+
+40 native FPS with DLAA + 2x FG, resulting in 80 displayed FPS.
+
+40 native FPS with DLAA + 2x FG, resulting in 80 displayed FPS.
+
+My questions:
+
+Can Frame Generation itself introduce additional stuttering or inconsistent frame pacing, even when native FPS is relatively stable?
+
+Can Frame Generation itself introduce additional stuttering or inconsistent frame pacing, even when native FPS is relatively stable?
+
+Does FG amplify existing stutters caused by fluctuations in native frame times?
+
+Does FG amplify existing stutters caused by fluctuations in native frame times?
+
+Is it generally better to prioritize higher native FPS over generated FPS if my main goal is eliminating stutters?
+
+Is it generally better to prioritize higher native FPS over generated FPS if my main goal is eliminating stutters?
+
+If I have 40 stable native FPS, would targeting 80 displayed FPS with 2x FG be better than limiting the output to 60 FPS?
+
+If I have 40 stable native FPS, would targeting 80 displayed FPS with 2x FG be better than limiting the output to 60 FPS?
+
+Would lowering graphics settings or switching from DLAA to DLSS Quality to achieve higher native FPS generally provide a more consistent experience than using FG?
+
+Would lowering graphics settings or switching from DLAA to DLSS Quality to achieve higher native FPS generally provide a more consistent experience than using FG?
+
+Can a lower native FPS with perfectly consistent frame times actually produce fewer noticeable stutters than a higher but less consistent native FPS when FG is enabled?
+
+Can a lower native FPS with perfectly consistent frame times actually produce fewer noticeable stutters than a higher but less consistent native FPS when FG is enabled?
+
+I'm not chasing high FPS numbers or low input latency. I want the most stable and consistent frame delivery possible.
+
+I'd rather play at a lower FPS with virtually no stutters than at a higher FPS with occasional microstutters.
+
+I'd appreciate technical explanations, especially regarding native frame pacing versus generated frame pacing.</description>
+      <content:encoded><![CDATA[<p>My absolute priority when gaming is achieving the most consistent experience possible, with as few stutters and microstutters as possible. Input latency and maximum FPS are not my main concerns.</p>
+<p>I&#x27;m trying to understand whether Frame Generation can actually work against this goal.</p>
+<p>For example, consider these scenarios:</p>
+<p>40 native FPS with DLAA.</p>
+<p>40 native FPS with DLAA.</p>
+<p>60 native FPS with DLSS Quality, without FG.</p>
+<p>60 native FPS with DLSS Quality, without FG.</p>
+<p>30 native FPS with DLAA + 2x FG, resulting in 60 displayed FPS.</p>
+<p>30 native FPS with DLAA + 2x FG, resulting in 60 displayed FPS.</p>
+<p>40 native FPS with DLAA + 2x FG, resulting in 80 displayed FPS.</p>
+<p>40 native FPS with DLAA + 2x FG, resulting in 80 displayed FPS.</p>
+<p>My questions:</p>
+<p>Can Frame Generation itself introduce additional stuttering or inconsistent frame pacing, even when native FPS is relatively stable?</p>
+<p>Can Frame Generation itself introduce additional stuttering or inconsistent frame pacing, even when native FPS is relatively stable?</p>
+<p>Does FG amplify existing stutters caused by fluctuations in native frame times?</p>
+<p>Does FG amplify existing stutters caused by fluctuations in native frame times?</p>
+<p>Is it generally better to prioritize higher native FPS over generated FPS if my main goal is eliminating stutters?</p>
+<p>Is it generally better to prioritize higher native FPS over generated FPS if my main goal is eliminating stutters?</p>
+<p>If I have 40 stable native FPS, would targeting 80 displayed FPS with 2x FG be better than limiting the output to 60 FPS?</p>
+<p>If I have 40 stable native FPS, would targeting 80 displayed FPS with 2x FG be better than limiting the output to 60 FPS?</p>
+<p>Would lowering graphics settings or switching from DLAA to DLSS Quality to achieve higher native FPS generally provide a more consistent experience than using FG?</p>
+<p>Would lowering graphics settings or switching from DLAA to DLSS Quality to achieve higher native FPS generally provide a more consistent experience than using FG?</p>
+<p>Can a lower native FPS with perfectly consistent frame times actually produce fewer noticeable stutters than a higher but less consistent native FPS when FG is enabled?</p>
+<p>Can a lower native FPS with perfectly consistent frame times actually produce fewer noticeable stutters than a higher but less consistent native FPS when FG is enabled?</p>
+<p>I&#x27;m not chasing high FPS numbers or low input latency. I want the most stable and consistent frame delivery possible.</p>
+<p>I&#x27;d rather play at a lower FPS with virtually no stutters than at a higher FPS with occasional microstutters.</p>
+<p>I&#x27;d appreciate technical explanations, especially regarding native frame pacing versus generated frame pacing.</p>
+<p><a href="https://www.reddit.com/r/OptimizedGaming/comments/1ywpqhx/can_frame_generation_itself_introduce_stuttering/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

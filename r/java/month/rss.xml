@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/java: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/java/top/?t=month</link>
+    <description>The highest-scoring posts on r/java over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/java</category>
+    <lastBuildDate>Fri, 01 Jan 2027 17:10:35 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/java/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Amazon reportedly planning to rewrite most of its java software to rust to save on CPU/RAM</title>
+      <link>https://www.reddit.com/r/java/comments/1yrepol/amazon_reportedly_planning_to_rewrite_most_of_its/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/java/comments/1yrepol/amazon_reportedly_planning_to_rewrite_most_of_its/</guid>
+      <comments>https://www.reddit.com/r/java/comments/1yrepol/amazon_reportedly_planning_to_rewrite_most_of_its/</comments>
+      <pubDate>Tue, 22 Dec 2026 23:40:58 +0000</pubDate>
+      <dc:creator>u/jonenst</dc:creator>
+      <description>Amazon reportedly planning to rewrite most of its java software to rust to save on CPU/RAM</description>
+      <content:encoded><![CDATA[<p><a href="https://x.com/theinformation/status/2130686434847707610">x.com</a></p>
+<p><a href="https://www.reddit.com/r/java/comments/1yrepol/amazon_reportedly_planning_to_rewrite_most_of_its/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Running Java bytecode in hardware, like it's 1999</title>
+      <link>https://www.reddit.com/r/java/comments/1yuv98t/running_java_bytecode_in_hardware_like_its_1999/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/java/comments/1yuv98t/running_java_bytecode_in_hardware_like_its_1999/</guid>
+      <comments>https://www.reddit.com/r/java/comments/1yuv98t/running_java_bytecode_in_hardware_like_its_1999/</comments>
+      <pubDate>Sun, 27 Dec 2026 15:39:39 +0000</pubDate>
+      <dc:creator>u/FractalFir</dc:creator>
+      <description>Running Java bytecode in hardware, like it's 1999</description>
+      <content:encoded><![CDATA[<p><a href="https://fractalfir.github.io/generated_html/jazelle.html">fractalfir.github.io</a></p>
+<p><a href="https://www.reddit.com/r/java/comments/1yuv98t/running_java_bytecode_in_hardware_like_its_1999/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>JDK 28 Rampdown Begins! Features frozen!</title>
+      <link>https://www.reddit.com/r/java/comments/1yc3mjb/jdk_28_rampdown_begins_features_frozen/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/java/comments/1yc3mjb/jdk_28_rampdown_begins_features_frozen/</guid>
+      <comments>https://www.reddit.com/r/java/comments/1yc3mjb/jdk_28_rampdown_begins_features_frozen/</comments>
+      <pubDate>Thu, 03 Dec 2026 19:52:48 +0000</pubDate>
+      <dc:creator>u/Joram2</dc:creator>
+      <description>JDK 28 Rampdown Begins! Features frozen!</description>
+      <content:encoded><![CDATA[<p><a href="https://openjdk.org/projects/jdk/28/">openjdk.org</a></p>
+<p><a href="https://www.reddit.com/r/java/comments/1yc3mjb/jdk_28_rampdown_begins_features_frozen/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bazel rustification goals achieved with pure Java, no rewrite needed</title>
+      <link>https://www.reddit.com/r/java/comments/1yy7x0h/bazel_rustification_goals_achieved_with_pure_java/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/java/comments/1yy7x0h/bazel_rustification_goals_achieved_with_pure_java/</guid>
+      <comments>https://www.reddit.com/r/java/comments/1yy7x0h/bazel_rustification_goals_achieved_with_pure_java/</comments>
+      <pubDate>Thu, 31 Dec 2026 16:24:43 +0000</pubDate>
+      <dc:creator>u/mukel90</dc:creator>
+      <description>Bazel rustification goals achieved with pure Java, no rewrite needed</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/elide-dev/banda">github.com</a></p>
+<p><a href="https://www.reddit.com/r/java/comments/1yy7x0h/bazel_rustification_goals_achieved_with_pure_java/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>JVM Internals Every Senior Java Developer Should Understand</title>
+      <link>https://www.reddit.com/r/java/comments/1yn2wag/jvm_internals_every_senior_java_developer_should/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/java/comments/1yn2wag/jvm_internals_every_senior_java_developer_should/</guid>
+      <comments>https://www.reddit.com/r/java/comments/1yn2wag/jvm_internals_every_senior_java_developer_should/</comments>
+      <pubDate>Thu, 17 Dec 2026 13:39:18 +0000</pubDate>
+      <dc:creator>u/javinpaul</dc:creator>
+      <description>JVM Internals Every Senior Java Developer Should Understand</description>
+      <content:encoded><![CDATA[<p><a href="https://javarevisited.substack.com/p/jvm-internals-every-senior-java-developer">javarevisited.substack.com</a></p>
+<p><a href="https://www.reddit.com/r/java/comments/1yn2wag/jvm_internals_every_senior_java_developer_should/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>New Eclipse 2026-12 is out</title>
+      <link>https://www.reddit.com/r/java/comments/1yhtl9m/new_eclipse_202612_is_out/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/java/comments/1yhtl9m/new_eclipse_202612_is_out/</guid>
+      <comments>https://www.reddit.com/r/java/comments/1yhtl9m/new_eclipse_202612_is_out/</comments>
+      <pubDate>Thu, 10 Dec 2026 21:05:47 +0000</pubDate>
+      <dc:creator>u/Least-Ad5986</dc:creator>
+      <description>New Eclipse 2026-12 is out</description>
+      <content:encoded><![CDATA[<p><a href="https://www.youtube.com/watch?v=duCfqX-_3K0">youtube.com</a></p>
+<p><a href="https://www.reddit.com/r/java/comments/1yhtl9m/new_eclipse_202612_is_out/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Compact object headers in Java 27</title>
+      <link>https://www.reddit.com/r/java/comments/1yhm0pg/compact_object_headers_in_java_27/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/java/comments/1yhm0pg/compact_object_headers_in_java_27/</guid>
+      <comments>https://www.reddit.com/r/java/comments/1yhm0pg/compact_object_headers_in_java_27/</comments>
+      <pubDate>Thu, 10 Dec 2026 15:54:12 +0000</pubDate>
+      <dc:creator>u/pradeepngupta</dc:creator>
+      <description>Compact object headers in Java 27</description>
+      <content:encoded><![CDATA[<p><a href="https://beyondthestacknow.substack.com/p/the-40-gb-lie-in-your-java-27-upgrade">beyondthestacknow.substack.com</a></p>
+<p><a href="https://www.reddit.com/r/java/comments/1yhm0pg/compact_object_headers_in_java_27/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Big Runtimes Make Efficient Programs</title>
+      <link>https://www.reddit.com/r/java/comments/1ygqsps/big_runtimes_make_efficient_programs/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/java/comments/1ygqsps/big_runtimes_make_efficient_programs/</guid>
+      <comments>https://www.reddit.com/r/java/comments/1ygqsps/big_runtimes_make_efficient_programs/</comments>
+      <pubDate>Wed, 09 Dec 2026 14:04:51 +0000</pubDate>
+      <dc:creator>u/daviddel</dc:creator>
+      <description>Big Runtimes Make Efficient Programs</description>
+      <content:encoded><![CDATA[<p><a href="https://youtu.be/jLdIHM_EVx4">youtu.be</a></p>
+<p><a href="https://www.reddit.com/r/java/comments/1ygqsps/big_runtimes_make_efficient_programs/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>JDK 28: value objects land as a preview, plus 11 other JEPs</title>
+      <link>https://www.reddit.com/r/java/comments/1yrreij/jdk_28_value_objects_land_as_a_preview_plus_11/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/java/comments/1yrreij/jdk_28_value_objects_land_as_a_preview_plus_11/</guid>
+      <comments>https://www.reddit.com/r/java/comments/1yrreij/jdk_28_value_objects_land_as_a_preview_plus_11/</comments>
+      <pubDate>Wed, 23 Dec 2026 11:43:30 +0000</pubDate>
+      <dc:creator>u/Maria_3464</dc:creator>
+      <description>JDK 28: value objects land as a preview, plus 11 other JEPs</description>
+      <content:encoded><![CDATA[<p><a href="https://youtu.be/GN0itr3aIbk">youtu.be</a></p>
+<p><a href="https://www.reddit.com/r/java/comments/1yrreij/jdk_28_value_objects_land_as_a_preview_plus_11/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Jakarta EE 11 no longer has an umbrella JAR :)</title>
+      <link>https://www.reddit.com/r/java/comments/1yfw1oa/jakarta_ee_11_no_longer_has_an_umbrella_jar/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/java/comments/1yfw1oa/jakarta_ee_11_no_longer_has_an_umbrella_jar/</guid>
+      <comments>https://www.reddit.com/r/java/comments/1yfw1oa/jakarta_ee_11_no_longer_has_an_umbrella_jar/</comments>
+      <pubDate>Tue, 08 Dec 2026 12:21:44 +0000</pubDate>
+      <dc:creator>u/henk53</dc:creator>
+      <description>Jakarta EE 11 no longer has an umbrella JAR :)</description>
+      <content:encoded><![CDATA[<p><a href="https://foojay.io/today/jakarta-ee-11-umbrella-jar">foojay.io</a></p>
+<p><a href="https://www.reddit.com/r/java/comments/1yfw1oa/jakarta_ee_11_no_longer_has_an_umbrella_jar/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

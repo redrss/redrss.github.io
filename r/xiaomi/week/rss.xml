@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/Xiaomi: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/Xiaomi/top/?t=week</link>
+    <description>The highest-scoring posts on r/Xiaomi over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/Xiaomi</category>
+    <lastBuildDate>Sat, 02 Jan 2027 07:40:02 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/xiaomi/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Considering a Xiaomi, what can I expect in terms of good and bad?</title>
+      <link>https://www.reddit.com/r/Xiaomi/comments/1ywly0r/considering_a_xiaomi_what_can_i_expect_in_terms/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Xiaomi/comments/1ywly0r/considering_a_xiaomi_what_can_i_expect_in_terms/</guid>
+      <comments>https://www.reddit.com/r/Xiaomi/comments/1ywly0r/considering_a_xiaomi_what_can_i_expect_in_terms/</comments>
+      <pubDate>Tue, 29 Dec 2026 17:34:21 +0000</pubDate>
+      <dc:creator>u/Mistaken_Ox22</dc:creator>
+      <description>So I am thinking of making a switch to Xiaomi from Samsung. I am interested in the Xiaomi 18 Pro or Xiaomi 17 Ultra, though as far as I have seen, the differences are not that much and they are roughly equally priced.
+
+What can I expect of Xiaomi Phones in terms of good and bad, how is the switch from Samsung to Xiaomi and what are some annoying Xiaomi thinks that I would have to get used to?
+
+Also a little side question, Is the Xiaomi 17T Pro better compared to these 2 in the means of value for money and smooth future use?
+
+Thank You in Advance for your Comments!</description>
+      <content:encoded><![CDATA[<p>So I am thinking of making a switch to Xiaomi from Samsung. I am interested in the Xiaomi 18 Pro or Xiaomi 17 Ultra, though as far as I have seen, the differences are not that much and they are roughly equally priced.</p>
+<p>What can I expect of Xiaomi Phones in terms of good and bad, how is the switch from Samsung to Xiaomi and what are some annoying Xiaomi thinks that I would have to get used to?</p>
+<p>Also a little side question, Is the Xiaomi 17T Pro better compared to these 2 in the means of value for money and smooth future use?</p>
+<p>Thank You in Advance for your Comments!</p>
+<p><a href="https://www.reddit.com/r/Xiaomi/comments/1ywly0r/considering_a_xiaomi_what_can_i_expect_in_terms/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Finally got seamless edge gestures with third-party launchers on HyperOS — open source, no root (HyperGesture)</title>
+      <link>https://www.reddit.com/r/Xiaomi/comments/1yx75fy/finally_got_seamless_edge_gestures_with/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Xiaomi/comments/1yx75fy/finally_got_seamless_edge_gestures_with/</guid>
+      <comments>https://www.reddit.com/r/Xiaomi/comments/1yx75fy/finally_got_seamless_edge_gestures_with/</comments>
+      <pubDate>Wed, 30 Dec 2026 10:39:45 +0000</pubDate>
+      <dc:creator>u/Ok_Guard_495</dc:creator>
+      <category>Discussion</category>
+      <description>Like most people using a third-party launcher on HyperOS, I got tired of being forced back to the 3-button navigation bar every time I switched to Niagara (and having HyperOS reset gesture mode after reboots).
+
+So I've been working on HyperGesture (a fork of @h3nc4's open-source project) and it's finally at a point where I daily-drive it on my phone running HyperOS 3 / Android 16 with Niagara Launcher.
+
+Works with any launcher (Niagara, Nova, Lawnchair, etc.) on Android 11+, no root needed
+
+Works with any launcher (Niagara, Nova, Lawnchair, etc.) on Android 11+, no root needed
+
+All the core gestures: side swipe Back, swipe up Home, swipe up and hold for Recents, bottom-edge swipe to switch between recent apps, and long-press center bottom for Circle to Search
+
+All the core gestures: side swipe Back, swipe up Home, swipe up and hold for Recents, bottom-edge swipe to switch between recent apps, and long-press center bottom for Circle to Search
+
+Hides the 3-button bar (HyperOS + Shizuku): hides the navigation bar directly and re-applies it automatically after reboots or launcher changes
+
+Hides the 3-button bar (HyperOS + Shizuku): hides the navigation bar directly and re-applies it automatically after reboots or launcher changes
+
+Banking-app friendly: comes with a Control Center quick tile to pause gestures in one tap and bring back the navigation buttons (with Shizuku, it also turns off the accessibility service until your next tap)
+
+Banking-app friendly: comes with a Control Center quick tile to pause gestures in one tap and bring back the navigation buttons (with Shizuku, it also turns off the accessibility service until your next tap)
+
+Live edge preview &amp; customization: independent left/right edge widths, bottom edge height, swipe distances, hold delays, and landscape double-swipe protection so you don't accidentally exit games or videos
+
+Live edge preview &amp; customization: independent left/right edge widths, bottom edge height, swipe distances, hold delays, and landscape double-swipe protection so you don't accidentally exit games or videos
+
+You can set it up without Shizuku via normal Accessibility settings, but Shizuku is strongly recommended (Wireless Debugging works right on the phone, no PC needed). Without Shizuku, app switching won't work properly, and hiding/recovering the 3-button bar, one-tap permission setup, and the 1-tap accessibility pause for banking apps won't be available.
+
+https://github.com/Rohith-E-S/HyperGesture
+
+If you try it on your device, let me know your phone model and HyperOS version—happy to fix quirks on other devices.</description>
+      <content:encoded><![CDATA[<p>Like most people using a third-party launcher on HyperOS, I got tired of being forced back to the 3-button navigation bar every time I switched to Niagara (and having HyperOS reset gesture mode after reboots).</p>
+<p>So I&#x27;ve been working on HyperGesture (a fork of @h3nc4&#x27;s open-source project) and it&#x27;s finally at a point where I daily-drive it on my phone running HyperOS 3 / Android 16 with Niagara Launcher.</p>
+<p>Works with any launcher (Niagara, Nova, Lawnchair, etc.) on Android 11+, no root needed</p>
+<p>Works with any launcher (Niagara, Nova, Lawnchair, etc.) on Android 11+, no root needed</p>
+<p>All the core gestures: side swipe Back, swipe up Home, swipe up and hold for Recents, bottom-edge swipe to switch between recent apps, and long-press center bottom for Circle to Search</p>
+<p>All the core gestures: side swipe Back, swipe up Home, swipe up and hold for Recents, bottom-edge swipe to switch between recent apps, and long-press center bottom for Circle to Search</p>
+<p>Hides the 3-button bar (HyperOS + Shizuku): hides the navigation bar directly and re-applies it automatically after reboots or launcher changes</p>
+<p>Hides the 3-button bar (HyperOS + Shizuku): hides the navigation bar directly and re-applies it automatically after reboots or launcher changes</p>
+<p>Banking-app friendly: comes with a Control Center quick tile to pause gestures in one tap and bring back the navigation buttons (with Shizuku, it also turns off the accessibility service until your next tap)</p>
+<p>Banking-app friendly: comes with a Control Center quick tile to pause gestures in one tap and bring back the navigation buttons (with Shizuku, it also turns off the accessibility service until your next tap)</p>
+<p>Live edge preview &amp; customization: independent left/right edge widths, bottom edge height, swipe distances, hold delays, and landscape double-swipe protection so you don&#x27;t accidentally exit games or videos</p>
+<p>Live edge preview &amp; customization: independent left/right edge widths, bottom edge height, swipe distances, hold delays, and landscape double-swipe protection so you don&#x27;t accidentally exit games or videos</p>
+<p>You can set it up without Shizuku via normal Accessibility settings, but Shizuku is strongly recommended (Wireless Debugging works right on the phone, no PC needed). Without Shizuku, app switching won&#x27;t work properly, and hiding/recovering the 3-button bar, one-tap permission setup, and the 1-tap accessibility pause for banking apps won&#x27;t be available.</p>
+<p>https://github.com/Rohith-E-S/HyperGesture</p>
+<p>If you try it on your device, let me know your phone model and HyperOS version—happy to fix quirks on other devices.</p>
+<p><a href="https://www.reddit.com/r/Xiaomi/comments/1yx75fy/finally_got_seamless_edge_gestures_with/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I made an app that enable Circle to Search on Xiaomi devices with Chinese ROMS</title>
+      <link>https://www.reddit.com/r/Xiaomi/comments/1yvpevs/i_made_an_app_that_enable_circle_to_search_on/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Xiaomi/comments/1yvpevs/i_made_an_app_that_enable_circle_to_search_on/</guid>
+      <comments>https://www.reddit.com/r/Xiaomi/comments/1yvpevs/i_made_an_app_that_enable_circle_to_search_on/</comments>
+      <pubDate>Mon, 28 Dec 2026 16:08:31 +0000</pubDate>
+      <dc:creator>u/Saraa2103</dc:creator>
+      <description>I spent my last few days trying to figure out how to get Circle to Search without having to install 3rd party gesture.
+
+This is fully open-source, still need some testers though.
+
+Android 17 with HyperOS 4 is required.
+
+Link: https://github.com/Saraaa2103/Circle-Hold
+
+Follow the instruction included and let me know if there's any errors!!!</description>
+      <content:encoded><![CDATA[<p>I spent my last few days trying to figure out how to get Circle to Search without having to install 3rd party gesture.</p>
+<p>This is fully open-source, still need some testers though.</p>
+<p>Android 17 with HyperOS 4 is required.</p>
+<p>Link: https://github.com/Saraaa2103/Circle-Hold</p>
+<p>Follow the instruction included and let me know if there&#x27;s any errors!!!</p>
+<p><a href="https://www.reddit.com/r/Xiaomi/comments/1yvpevs/i_made_an_app_that_enable_circle_to_search_on/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>should I buy Redmi note 17 pro max at 315€?</title>
+      <link>https://www.reddit.com/r/Xiaomi/comments/1yvp4b3/should_i_buy_redmi_note_17_pro_max_at_315/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Xiaomi/comments/1yvp4b3/should_i_buy_redmi_note_17_pro_max_at_315/</guid>
+      <comments>https://www.reddit.com/r/Xiaomi/comments/1yvp4b3/should_i_buy_redmi_note_17_pro_max_at_315/</comments>
+      <pubDate>Mon, 28 Dec 2026 15:57:22 +0000</pubDate>
+      <dc:creator>u/Previous_Ad462</dc:creator>
+      <description>Is it worth it to buy at 315€ (I've found an huge offer for it)? I have a redmi note 9s which was amazing in the 1st 4 years and decent until now. It is broken and I need a new smartphone.
+
+I saw several people saying it's a downgrade compared with the 15 series, but I can't find with a good price, my budget is 350€ which is low for today's economy, or is there other better smartphone in this price range? Thank you</description>
+      <content:encoded><![CDATA[<p>Is it worth it to buy at 315€ (I&#x27;ve found an huge offer for it)? I have a redmi note 9s which was amazing in the 1st 4 years and decent until now. It is broken and I need a new smartphone.</p>
+<p>I saw several people saying it&#x27;s a downgrade compared with the 15 series, but I can&#x27;t find with a good price, my budget is 350€ which is low for today&#x27;s economy, or is there other better smartphone in this price range? Thank you</p>
+<p><a href="https://www.reddit.com/r/Xiaomi/comments/1yvp4b3/should_i_buy_redmi_note_17_pro_max_at_315/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hyper OS set up</title>
+      <link>https://www.reddit.com/r/Xiaomi/comments/1yx0iks/hyper_os_set_up/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Xiaomi/comments/1yx0iks/hyper_os_set_up/</guid>
+      <comments>https://www.reddit.com/r/Xiaomi/comments/1yx0iks/hyper_os_set_up/</comments>
+      <pubDate>Wed, 30 Dec 2026 04:09:23 +0000</pubDate>
+      <dc:creator>u/Tall-Heron6447</dc:creator>
+      <category>Discussion</category>
+      <description>Hey guys I am going to buy a Redmi turbo 5. I know Hyper OS 4 is rolling out, since this is a new phone I would like to set it up carefully so that I can avoid unnecessary software/features.
+
+If anyone knows how to set up redmi phones please help me to set it up and customise according to my needs.</description>
+      <content:encoded><![CDATA[<p>Hey guys I am going to buy a Redmi turbo 5. I know Hyper OS 4 is rolling out, since this is a new phone I would like to set it up carefully so that I can avoid unnecessary software/features.</p>
+<p>If anyone knows how to set up redmi phones please help me to set it up and customise according to my needs.</p>
+<p><a href="https://www.reddit.com/r/Xiaomi/comments/1yx0iks/hyper_os_set_up/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I made an app for Xiaomi rear display, native app drawer, and full notification list</title>
+      <link>https://www.reddit.com/r/Xiaomi/comments/1yuvt89/i_made_an_app_for_xiaomi_rear_display_native_app/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Xiaomi/comments/1yuvt89/i_made_an_app_for_xiaomi_rear_display_native_app/</guid>
+      <comments>https://www.reddit.com/r/Xiaomi/comments/1yuvt89/i_made_an_app_for_xiaomi_rear_display_native_app/</comments>
+      <pubDate>Sun, 27 Dec 2026 16:03:42 +0000</pubDate>
+      <dc:creator>u/Worth_Teacher9145</dc:creator>
+      <category>Media</category>
+      <description>Fully open source, and the ability to make custom apps easily with optimised displays for the rear.Fully tested on Xiaomi 17 Pro Max China ROM.https://github.com/tnewman-afk/rear-deck
+
+Needs tested on 18.(Shizuku needed)
+
+The difference between this and other projects: Others use a full custom display to get an app drawer, this still uses Xiaomi's native display, and adds gestures to open the app drawer, and notifications.Swipe up from bottom = App DrawerSwipe left from the far right = Notifications</description>
+      <content:encoded><![CDATA[<p>Fully open source, and the ability to make custom apps easily with optimised displays for the rear.Fully tested on Xiaomi 17 Pro Max China ROM.https://github.com/tnewman-afk/rear-deck</p>
+<p>Needs tested on 18.(Shizuku needed)</p>
+<p>The difference between this and other projects: Others use a full custom display to get an app drawer, this still uses Xiaomi&#x27;s native display, and adds gestures to open the app drawer, and notifications.Swipe up from bottom = App DrawerSwipe left from the far right = Notifications</p>
+<p><a href="https://www.reddit.com/r/Xiaomi/comments/1yuvt89/i_made_an_app_for_xiaomi_rear_display_native_app/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Best xiaomi to purchase under 25k 30k INR</title>
+      <link>https://www.reddit.com/r/Xiaomi/comments/1yyocor/best_xiaomi_to_purchase_under_25k_30k_inr/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Xiaomi/comments/1yyocor/best_xiaomi_to_purchase_under_25k_30k_inr/</guid>
+      <comments>https://www.reddit.com/r/Xiaomi/comments/1yyocor/best_xiaomi_to_purchase_under_25k_30k_inr/</comments>
+      <pubDate>Fri, 01 Jan 2027 07:00:04 +0000</pubDate>
+      <dc:creator>u/Awkward_Storage_2893</dc:creator>
+      <category>Discussion</category>
+      <description>Hey everyone i use Samsung a54 5g for normal usage not much gaming and planning to switch to a performance phone (will plan for gaming as well)
+
+Need reviews on poco x7 pro 5g for longer term</description>
+      <content:encoded><![CDATA[<p>Hey everyone i use Samsung a54 5g for normal usage not much gaming and planning to switch to a performance phone (will plan for gaming as well)</p>
+<p>Need reviews on poco x7 pro 5g for longer term</p>
+<p><a href="https://www.reddit.com/r/Xiaomi/comments/1yyocor/best_xiaomi_to_purchase_under_25k_30k_inr/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Xiaomi Watch S5 Ceramic + iPhone 18 Pro</title>
+      <link>https://www.reddit.com/r/Xiaomi/comments/1yv51t2/xiaomi_watch_s5_ceramic_iphone_18_pro/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Xiaomi/comments/1yv51t2/xiaomi_watch_s5_ceramic_iphone_18_pro/</guid>
+      <comments>https://www.reddit.com/r/Xiaomi/comments/1yv51t2/xiaomi_watch_s5_ceramic_iphone_18_pro/</comments>
+      <pubDate>Sun, 27 Dec 2026 22:39:39 +0000</pubDate>
+      <dc:creator>u/Friendly-Radish9174</dc:creator>
+      <description>Hi!
+
+Does anyone use the setup from the title?I have just ordered the watch, hopefully it will work nicely with my phone even though some functions will be limited.My main thing is the watch to be constantly connected to the phone without losing connection.</description>
+      <content:encoded><![CDATA[<p>Hi!</p>
+<p>Does anyone use the setup from the title?I have just ordered the watch, hopefully it will work nicely with my phone even though some functions will be limited.My main thing is the watch to be constantly connected to the phone without losing connection.</p>
+<p><a href="https://www.reddit.com/r/Xiaomi/comments/1yv51t2/xiaomi_watch_s5_ceramic_iphone_18_pro/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>My SD card randomly died and I lost 900+ songs, here's the entire story step by step:</title>
+      <link>https://www.reddit.com/r/Xiaomi/comments/1yuk3ej/my_sd_card_randomly_died_and_i_lost_900_songs/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Xiaomi/comments/1yuk3ej/my_sd_card_randomly_died_and_i_lost_900_songs/</guid>
+      <comments>https://www.reddit.com/r/Xiaomi/comments/1yuk3ej/my_sd_card_randomly_died_and_i_lost_900_songs/</comments>
+      <pubDate>Sun, 27 Dec 2026 05:08:24 +0000</pubDate>
+      <dc:creator>u/Peasant_--</dc:creator>
+      <description>I was gonna download a reel from a "copy URL and download" website(trusted, I used it many times before), it couldn't download so I went to delete pictures, the pictures I put in trash did not delete the button didn't do anything at all, it could restore not delete (this happened before today, weeks ago but I didn't think anything of it). I then deleted the updates on gallery (phone gallery) and it couldn't open, it said the app isn't downloaded. I downloaded google gallery, deleted 750+ pictures then I went to poweramp and saw I had only 150 songs, I imported my backup from August then realized it was wrong so I imported my backup from December 19th and it didn't work, my music had no sound, skipped, I thought it was a simple glitch at first, then I went to check my storage and my phone crashed, it rebooted and my SD card said it didn't recognize so I rebooted again thinking it's fix itself like it did months ago, it reboots and it still can't recognize it, I could buy an adapter but I'd rather not unless absolutely necessary. Am I out of luck? No more SD card? I have to download all songs ever made again? What caused this, it was PICTURES NOT MP3 what happened</description>
+      <content:encoded><![CDATA[<p>I was gonna download a reel from a &quot;copy URL and download&quot; website(trusted, I used it many times before), it couldn&#x27;t download so I went to delete pictures, the pictures I put in trash did not delete the button didn&#x27;t do anything at all, it could restore not delete (this happened before today, weeks ago but I didn&#x27;t think anything of it). I then deleted the updates on gallery (phone gallery) and it couldn&#x27;t open, it said the app isn&#x27;t downloaded. I downloaded google gallery, deleted 750+ pictures then I went to poweramp and saw I had only 150 songs, I imported my backup from August then realized it was wrong so I imported my backup from December 19th and it didn&#x27;t work, my music had no sound, skipped, I thought it was a simple glitch at first, then I went to check my storage and my phone crashed, it rebooted and my SD card said it didn&#x27;t recognize so I rebooted again thinking it&#x27;s fix itself like it did months ago, it reboots and it still can&#x27;t recognize it, I could buy an adapter but I&#x27;d rather not unless absolutely necessary. Am I out of luck? No more SD card? I have to download all songs ever made again? What caused this, it was PICTURES NOT MP3 what happened</p>
+<p><a href="https://www.reddit.com/r/Xiaomi/comments/1yuk3ej/my_sd_card_randomly_died_and_i_lost_900_songs/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Update: MiBand Pulse (free companion app for Xiaomi Band) is now on the App Store &amp; Google Play</title>
+      <link>https://www.reddit.com/r/Xiaomi/comments/1yze0zq/update_miband_pulse_free_companion_app_for_xiaomi/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Xiaomi/comments/1yze0zq/update_miband_pulse_free_companion_app_for_xiaomi/</guid>
+      <comments>https://www.reddit.com/r/Xiaomi/comments/1yze0zq/update_miband_pulse_free_companion_app_for_xiaomi/</comments>
+      <pubDate>Sat, 02 Jan 2027 04:29:54 +0000</pubDate>
+      <dc:creator>u/FatMinMin</dc:creator>
+      <category>Discussion</category>
+      <description>Quick follow-up to the MiBand Pulse project I shared here last month. Several people asked for an easier way to try it without running a server or doing manual setup, so I finally got it published on both the App Store and Google Play.
+
+It is a free, open-source companion for newer Xiaomi Smart Bands and watches (via Mi Fitness) that turns your overnight HRV, resting HR, sleep, and workouts into daily Recovery, Strain, and trend views, with all data stored locally on your phone. There is also a Try Sample Data option if you just want to look around before signing in.
+
+Both store links and a web demo are on the project page: https://cmwang.dev/miband-pulse/
+
+Let me know how it works on your Xiaomi band or watch, especially whether overnight HRV shows up properly on your model.</description>
+      <content:encoded><![CDATA[<p>Quick follow-up to the MiBand Pulse project I shared here last month. Several people asked for an easier way to try it without running a server or doing manual setup, so I finally got it published on both the App Store and Google Play.</p>
+<p>It is a free, open-source companion for newer Xiaomi Smart Bands and watches (via Mi Fitness) that turns your overnight HRV, resting HR, sleep, and workouts into daily Recovery, Strain, and trend views, with all data stored locally on your phone. There is also a Try Sample Data option if you just want to look around before signing in.</p>
+<p>Both store links and a web demo are on the project page: https://cmwang.dev/miband-pulse/</p>
+<p>Let me know how it works on your Xiaomi band or watch, especially whether overnight HRV shows up properly on your model.</p>
+<p><a href="https://www.reddit.com/r/Xiaomi/comments/1yze0zq/update_miband_pulse_free_companion_app_for_xiaomi/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

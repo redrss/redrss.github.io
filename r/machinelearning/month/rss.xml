@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/MachineLearning: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/MachineLearning/top/?t=month</link>
+    <description>The highest-scoring posts on r/MachineLearning over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/MachineLearning</category>
+    <lastBuildDate>Fri, 01 Jan 2027 20:03:32 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/machinelearning/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>End of an era [N]</title>
+      <link>https://www.reddit.com/r/MachineLearning/comments/1yj9jnm/end_of_an_era_n/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/MachineLearning/comments/1yj9jnm/end_of_an_era_n/</guid>
+      <comments>https://www.reddit.com/r/MachineLearning/comments/1yj9jnm/end_of_an_era_n/</comments>
+      <pubDate>Sat, 12 Dec 2026 17:52:54 +0000</pubDate>
+      <dc:creator>u/takuonline</dc:creator>
+      <category>News</category>
+      <description>End of an era [N]</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/70v0g4mx267i1.jpeg" alt="End of an era [N]"></p>
+<p><a href="https://www.reddit.com/r/MachineLearning/comments/1yj9jnm/end_of_an_era_n/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/70v0g4mx267i1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/70v0g4mx267i1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/70v0g4mx267i1.jpeg"/>
+    </item>
+    <item>
+      <title>Hundreds of machine learning papers caught using MATLAB, R or Python's Randn() function to generate experimental data. "Training loss curve was a print out of pseudo-random values" "Entire 'industrial dataset' of randomly generated value" [D]</title>
+      <link>https://www.reddit.com/r/MachineLearning/comments/1yjh08x/hundreds_of_machine_learning_papers_caught_using/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/MachineLearning/comments/1yjh08x/hundreds_of_machine_learning_papers_caught_using/</guid>
+      <comments>https://www.reddit.com/r/MachineLearning/comments/1yjh08x/hundreds_of_machine_learning_papers_caught_using/</comments>
+      <pubDate>Sat, 12 Dec 2026 23:44:28 +0000</pubDate>
+      <dc:creator>u/Strong_Boy_757</dc:creator>
+      <category>Research</category>
+      <description>Part of the larger research audit by Blacklight. All the papers are currently from top journals of Nature. The following papers are cited 50 - 300 times.
+
+Advanced hybrid LSTM-transformer architecture for real-time multi-task prediction in engineering system by Kangjie Cao, Ting Zhang, Jueqiao Huang (Tsinghua)
+
+Table 4 reports the prediction error (RMSE) of the proposed hybrid model and of comparison models. The supplementary files give 1,000 per-run values behind each table cell.
+
+Table 4 reports the prediction error (RMSE) of the proposed hybrid model and of comparison models. The supplementary files give 1,000 per-run values behind each table cell.
+
+NumPy's np.random.normal() reproduces all of these per-run values: each is the printed table value plus small random noise, so the per-run values average to the numbers in Table 4.
+
+NumPy's np.random.normal() reproduces all of these per-run values: each is the printed table value plus small random noise, so the per-run values average to the numbers in Table 4.
+
+Neuro-inspired optical sensor array for high-accuracy static image recognition and dynamic trace extraction by Pei-Yu Huang, Bi-Yi Jiang, Hong-Ji Chen, Jia-Yi Xu, Kang Wang, Cheng-Yi Zhu, Xin-Yan Hu, Dong Li, Liang Zhen, Fei-Chi Zhou, Jing-Kai Qin &amp; Cheng-Yan Xu (Harbin and SUSTech)
+
+Supplementary Figure 8a and 8c show the measured noise spectra of two light sensors (NbS2/MoS2 and MoS2 phototransistors) from 1 Hz to 100 kHz.
+
+Supplementary Figure 8a and 8c show the measured noise spectra of two light sensors (NbS2/MoS2 and MoS2 phototransistors) from 1 Hz to 100 kHz.
+
+In both spectra (1,508 values each), the point-to-point fluctuations around a smooth curve that falls with frequency follow MATLAB's randn; the figure shows these curves.
+
+In both spectra (1,508 values each), the point-to-point fluctuations around a smooth curve that falls with frequency follow MATLAB's randn; the figure shows these curves.
+
+Deep learning-based image enhancement in optical coherence tomography by exploiting interference fringe by Woojin Lee, Hyeong Soo Nam, Jae Yeon Seok, Wang-Yuhl Oh, Jin Won Kim &amp; Hongki Yoo (KAIST)
+
+Figure 5c compares the image quality (peak signal-to-noise ratio) of nine image-enhancement methods, including the authors' own, over 200 test images. MATLAB's randn reproduces the 200 values of the K-SVD comparison method, and the plotted mean and spread for that method match them.
+
+Figure 5c compares the image quality (peak signal-to-noise ratio) of nine image-enhancement methods, including the authors' own, over 200 test images. MATLAB's randn reproduces the 200 values of the K-SVD comparison method, and the plotted mean and spread for that method match them.
+
+In the same source data file, MATLAB's randn also reproduces almost every value of the other eight methods in Figure 5c, including the authors' own method, and of the panels behind Figures 5d (beta parameter), 5e (edge preservation factor) and 5f (axial and lateral resolution): 21,237 of the file's 21,400 numbers in all.
+
+In the same source data file, MATLAB's randn also reproduces almost every value of the other eight methods in Figure 5c, including the authors' own method, and of the panels behind Figures 5d (beta parameter), 5e (edge preservation factor) and 5f (axial and lateral resolution): 21,237 of the file's 21,400 numbers in all.
+
+Deep learning for enhanced risk management: a novel approach to analyzing financial reports by Xiangting Shi, Yakang Zhang, Manning Yu, Lihao Zhang​ (Columbia University)
+
+The supplementary data file is the study's whole dataset of 100 company financial reports. All 700 numerical values (revenue, net income, earnings per share, total assets, total liabilities, operating income and operating cash flow, 100 each) are reproduced by NumPy's np.random.uniform(), seven consecutive calls of 100 values; the report dates are 100 evenly spaced dates between 2020 and 2023.
+
+The supplementary data file is the study's whole dataset of 100 company financial reports. All 700 numerical values (revenue, net income, earnings per share, total assets, total liabilities, operating income and operating cash flow, 100 each) are reproduced by NumPy's np.random.uniform(), seven consecutive calls of 100 values; the report dates are 100 evenly spaced dates between 2020 and 2023.
+
+Figure 2 shows histograms of revenue, net income and earnings per share and a scatter plot of total assets against total liabilities; the histogram bar heights are exactly those of the generated values. Figure 3 shows the distributions of operating income, operating cash flow, total assets and total liabilities, all generated columns.
+
+Figure 2 shows histograms of revenue, net income and earnings per share and a scatter plot of total assets against total liabilities; the histogram bar heights are exactly those of the generated values. Figure 3 shows the distributions of operating income, operating cash flow, total assets and total liabilities, all generated columns.
+
+(The first author seems to work in the area of fraud detection: https://www.nature.com/articles/s41598-026-55224-2)
+
+Deep transfer learning of cancer drug responses by integrating bulk and single-cell RNA-seq data by Junyi Chen, Xiaoying Wang, Anjun Ma, Qi-En Wang, Bingqiang Liu, Lang Li, Dong Xu &amp; Qin Ma (Ohio State University and Shandong)
+
+Figure 2b compares the prediction performance of models with and without transfer learning on six datasets, from 50 replicate scores per model.
+
+Figure 2b compares the prediction performance of models with and without transfer learning on six datasets, from 50 replicate scores per model.
+
+In Source Data 2, all 600 replicate scores (50 per model in 12 columns) are consecutive R rnorm() values around round means (for example 0.770 and 0.920), reproduced to the last digit.
+
+In Source Data 2, all 600 replicate scores (50 per model in 12 columns) are consecutive R rnorm() values around round means (for example 0.770 and 0.920), reproduced to the last digit.
+
+For more, see: https://blacklight.science/posts/papers-report-rng-data/
+
+Note they have not started auditing AAAI, Neurips or other ML journals/conferences. Most of these are from Nature.</description>
+      <content:encoded><![CDATA[<p>Part of the larger research audit by Blacklight. All the papers are currently from top journals of Nature. The following papers are cited 50 - 300 times.</p>
+<p>Advanced hybrid LSTM-transformer architecture for real-time multi-task prediction in engineering system by Kangjie Cao, Ting Zhang, Jueqiao Huang (Tsinghua)</p>
+<p>Table 4 reports the prediction error (RMSE) of the proposed hybrid model and of comparison models. The supplementary files give 1,000 per-run values behind each table cell.</p>
+<p>Table 4 reports the prediction error (RMSE) of the proposed hybrid model and of comparison models. The supplementary files give 1,000 per-run values behind each table cell.</p>
+<p>NumPy&#x27;s np.random.normal() reproduces all of these per-run values: each is the printed table value plus small random noise, so the per-run values average to the numbers in Table 4.</p>
+<p>NumPy&#x27;s np.random.normal() reproduces all of these per-run values: each is the printed table value plus small random noise, so the per-run values average to the numbers in Table 4.</p>
+<p>Neuro-inspired optical sensor array for high-accuracy static image recognition and dynamic trace extraction by Pei-Yu Huang, Bi-Yi Jiang, Hong-Ji Chen, Jia-Yi Xu, Kang Wang, Cheng-Yi Zhu, Xin-Yan Hu, Dong Li, Liang Zhen, Fei-Chi Zhou, Jing-Kai Qin &amp; Cheng-Yan Xu (Harbin and SUSTech)</p>
+<p>Supplementary Figure 8a and 8c show the measured noise spectra of two light sensors (NbS2/MoS2 and MoS2 phototransistors) from 1 Hz to 100 kHz.</p>
+<p>Supplementary Figure 8a and 8c show the measured noise spectra of two light sensors (NbS2/MoS2 and MoS2 phototransistors) from 1 Hz to 100 kHz.</p>
+<p>In both spectra (1,508 values each), the point-to-point fluctuations around a smooth curve that falls with frequency follow MATLAB&#x27;s randn; the figure shows these curves.</p>
+<p>In both spectra (1,508 values each), the point-to-point fluctuations around a smooth curve that falls with frequency follow MATLAB&#x27;s randn; the figure shows these curves.</p>
+<p>Deep learning-based image enhancement in optical coherence tomography by exploiting interference fringe by Woojin Lee, Hyeong Soo Nam, Jae Yeon Seok, Wang-Yuhl Oh, Jin Won Kim &amp; Hongki Yoo (KAIST)</p>
+<p>Figure 5c compares the image quality (peak signal-to-noise ratio) of nine image-enhancement methods, including the authors&#x27; own, over 200 test images. MATLAB&#x27;s randn reproduces the 200 values of the K-SVD comparison method, and the plotted mean and spread for that method match them.</p>
+<p>Figure 5c compares the image quality (peak signal-to-noise ratio) of nine image-enhancement methods, including the authors&#x27; own, over 200 test images. MATLAB&#x27;s randn reproduces the 200 values of the K-SVD comparison method, and the plotted mean and spread for that method match them.</p>
+<p>In the same source data file, MATLAB&#x27;s randn also reproduces almost every value of the other eight methods in Figure 5c, including the authors&#x27; own method, and of the panels behind Figures 5d (beta parameter), 5e (edge preservation factor) and 5f (axial and lateral resolution): 21,237 of the file&#x27;s 21,400 numbers in all.</p>
+<p>In the same source data file, MATLAB&#x27;s randn also reproduces almost every value of the other eight methods in Figure 5c, including the authors&#x27; own method, and of the panels behind Figures 5d (beta parameter), 5e (edge preservation factor) and 5f (axial and lateral resolution): 21,237 of the file&#x27;s 21,400 numbers in all.</p>
+<p>Deep learning for enhanced risk management: a novel approach to analyzing financial reports by Xiangting Shi, Yakang Zhang, Manning Yu, Lihao Zhang​ (Columbia University)</p>
+<p>The supplementary data file is the study&#x27;s whole dataset of 100 company financial reports. All 700 numerical values (revenue, net income, earnings per share, total assets, total liabilities, operating income and operating cash flow, 100 each) are reproduced by NumPy&#x27;s np.random.uniform(), seven consecutive calls of 100 values; the report dates are 100 evenly spaced dates between 2020 and 2023.</p>
+<p>The supplementary data file is the study&#x27;s whole dataset of 100 company financial reports. All 700 numerical values (revenue, net income, earnings per share, total assets, total liabilities, operating income and operating cash flow, 100 each) are reproduced by NumPy&#x27;s np.random.uniform(), seven consecutive calls of 100 values; the report dates are 100 evenly spaced dates between 2020 and 2023.</p>
+<p>Figure 2 shows histograms of revenue, net income and earnings per share and a scatter plot of total assets against total liabilities; the histogram bar heights are exactly those of the generated values. Figure 3 shows the distributions of operating income, operating cash flow, total assets and total liabilities, all generated columns.</p>
+<p>Figure 2 shows histograms of revenue, net income and earnings per share and a scatter plot of total assets against total liabilities; the histogram bar heights are exactly those of the generated values. Figure 3 shows the distributions of operating income, operating cash flow, total assets and total liabilities, all generated columns.</p>
+<p>(The first author seems to work in the area of fraud detection: https://www.nature.com/articles/s41598-026-55224-2)</p>
+<p>Deep transfer learning of cancer drug responses by integrating bulk and single-cell RNA-seq data by Junyi Chen, Xiaoying Wang, Anjun Ma, Qi-En Wang, Bingqiang Liu, Lang Li, Dong Xu &amp; Qin Ma (Ohio State University and Shandong)</p>
+<p>Figure 2b compares the prediction performance of models with and without transfer learning on six datasets, from 50 replicate scores per model.</p>
+<p>Figure 2b compares the prediction performance of models with and without transfer learning on six datasets, from 50 replicate scores per model.</p>
+<p>In Source Data 2, all 600 replicate scores (50 per model in 12 columns) are consecutive R rnorm() values around round means (for example 0.770 and 0.920), reproduced to the last digit.</p>
+<p>In Source Data 2, all 600 replicate scores (50 per model in 12 columns) are consecutive R rnorm() values around round means (for example 0.770 and 0.920), reproduced to the last digit.</p>
+<p>For more, see: https://blacklight.science/posts/papers-report-rng-data/</p>
+<p>Note they have not started auditing AAAI, Neurips or other ML journals/conferences. Most of these are from Nature.</p>
+<p><a href="https://www.reddit.com/r/MachineLearning/comments/1yjh08x/hundreds_of_machine_learning_papers_caught_using/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>ETH Zurich found irregularity in 60+ submission to ICLR 2027, including 12 accepted papers. Randomly generated numbers passed off as results. [D]</title>
+      <link>https://www.reddit.com/r/MachineLearning/comments/1yt99vr/eth_zurich_found_irregularity_in_60_submission_to/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/MachineLearning/comments/1yt99vr/eth_zurich_found_irregularity_in_60_submission_to/</guid>
+      <comments>https://www.reddit.com/r/MachineLearning/comments/1yt99vr/eth_zurich_found_irregularity_in_60_submission_to/</comments>
+      <pubDate>Fri, 25 Dec 2026 11:50:15 +0000</pubDate>
+      <dc:creator>u/Strong_Boy_757</dc:creator>
+      <category>Research</category>
+      <description>ETH Zurich found irregularity in 60+ submission to ICLR 2027, including 12 accepted papers. Randomly generated numbers passed off as results. [D]</description>
+      <content:encoded><![CDATA[<p><a href="https://www.sri.inf.ethz.ch/blog/iclr2027-irregularities">sri.inf.ethz.ch</a></p>
+<p><a href="https://www.reddit.com/r/MachineLearning/comments/1yt99vr/eth_zurich_found_irregularity_in_60_submission_to/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Brain fog in the era of LLMs? [D]</title>
+      <link>https://www.reddit.com/r/MachineLearning/comments/1yvozeo/brain_fog_in_the_era_of_llms_d/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/MachineLearning/comments/1yvozeo/brain_fog_in_the_era_of_llms_d/</guid>
+      <comments>https://www.reddit.com/r/MachineLearning/comments/1yvozeo/brain_fog_in_the_era_of_llms_d/</comments>
+      <pubDate>Mon, 28 Dec 2026 15:51:37 +0000</pubDate>
+      <dc:creator>u/Gravitist</dc:creator>
+      <category>Discussion</category>
+      <description>I'm a third-year CS PhD student at a top 25 university in the US. I have three ICLR/ICML/NeurIPS single first-author papers. I've been a successful student throughout my studies and before, and it seems I'll finish my PhD early and be able to start as a scientist at FAANG soon. On paper, everything looks great. However, lately, I don't feel as capable as I did in undergraduate studies; I feel like my brain is atrophying, and I think the reason is AI. I'm very worried about the future and I don't know if I'll be able to secure my life or if I'll find a job if I ever lay off. I'm mostly upset that I'm not enjoying my work enough and that my brain isn't working as well as it used to. I'm very good at using AI models, and I'm sure I can do or learn all the technical work, but the fact that I'm using my brain so little is bothering me, and I'm only 25 years old. I feel like if I ever need to conduct interviews in the future again, I won't be able to solve even simple technical problems on my own, because I might become overly dependent. Most of the time I'm just validating the work the AI ​​does, I'm not doing proofs like I used to, I'm not thinking mathematically, and I'm very worried about losing that edge. I still come up with most ideas but I am not doing anything technical after that and I am just like a manager of my own work. Has anyone else experienced this brain fog, and what's the way to prevent it? I could certainly reduce my use of AI models, but then I'd be too slow in this environment. I'm curious to hear thoughts both from early and senior researchers.</description>
+      <content:encoded><![CDATA[<p>I&#x27;m a third-year CS PhD student at a top 25 university in the US. I have three ICLR/ICML/NeurIPS single first-author papers. I&#x27;ve been a successful student throughout my studies and before, and it seems I&#x27;ll finish my PhD early and be able to start as a scientist at FAANG soon. On paper, everything looks great. However, lately, I don&#x27;t feel as capable as I did in undergraduate studies; I feel like my brain is atrophying, and I think the reason is AI. I&#x27;m very worried about the future and I don&#x27;t know if I&#x27;ll be able to secure my life or if I&#x27;ll find a job if I ever lay off. I&#x27;m mostly upset that I&#x27;m not enjoying my work enough and that my brain isn&#x27;t working as well as it used to. I&#x27;m very good at using AI models, and I&#x27;m sure I can do or learn all the technical work, but the fact that I&#x27;m using my brain so little is bothering me, and I&#x27;m only 25 years old. I feel like if I ever need to conduct interviews in the future again, I won&#x27;t be able to solve even simple technical problems on my own, because I might become overly dependent. Most of the time I&#x27;m just validating the work the AI ​​does, I&#x27;m not doing proofs like I used to, I&#x27;m not thinking mathematically, and I&#x27;m very worried about losing that edge. I still come up with most ideas but I am not doing anything technical after that and I am just like a manager of my own work. Has anyone else experienced this brain fog, and what&#x27;s the way to prevent it? I could certainly reduce my use of AI models, but then I&#x27;d be too slow in this environment. I&#x27;m curious to hear thoughts both from early and senior researchers.</p>
+<p><a href="https://www.reddit.com/r/MachineLearning/comments/1yvozeo/brain_fog_in_the_era_of_llms_d/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>"Dynamics-informed machine learning" : how did this get accepted in Nature Communications?? An EEG benchmark that is 50 Hz power line noise... [D]</title>
+      <link>https://www.reddit.com/r/MachineLearning/comments/1ywj4dh/dynamicsinformed_machine_learning_how_did_this/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/MachineLearning/comments/1ywj4dh/dynamicsinformed_machine_learning_how_did_this/</guid>
+      <comments>https://www.reddit.com/r/MachineLearning/comments/1ywj4dh/dynamicsinformed_machine_learning_how_did_this/</comments>
+      <pubDate>Tue, 29 Dec 2026 15:41:58 +0000</pubDate>
+      <dc:creator>u/Ok-Material7111</dc:creator>
+      <category>Research</category>
+      <description>"Dynamics-informed machine learning" : how did this get accepted in Nature Communications?? An EEG benchmark that is 50 Hz power line noise... [D]</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/dynamics-informed-machine-learning-how-did-this-get-v0-h5jlhb8rqiai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=27154283c24cbe20a9ff7fda6760c654b98e6db4" alt="&quot;Dynamics-informed machine learning&quot; : how did this get accepted in Nature Communications?? An EEG benchmark that is 50 Hz power line noise... [D]"></p>
+<p><a href="https://www.reddit.com/r/MachineLearning/comments/1ywj4dh/dynamicsinformed_machine_learning_how_did_this/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/dynamics-informed-machine-learning-how-did-this-get-v0-h5jlhb8rqiai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=27154283c24cbe20a9ff7fda6760c654b98e6db4" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/dynamics-informed-machine-learning-how-did-this-get-v0-h5jlhb8rqiai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=27154283c24cbe20a9ff7fda6760c654b98e6db4" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/dynamics-informed-machine-learning-how-did-this-get-v0-h5jlhb8rqiai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=27154283c24cbe20a9ff7fda6760c654b98e6db4"/>
+    </item>
+    <item>
+      <title>[R] Gradient-Free Sampling from Generative Models via Stochastic Bounded Extremum Seeking (ICLR 2027) [R]</title>
+      <link>https://www.reddit.com/r/MachineLearning/comments/1yxic4w/r_gradientfree_sampling_from_generative_models/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/MachineLearning/comments/1yxic4w/r_gradientfree_sampling_from_generative_models/</guid>
+      <comments>https://www.reddit.com/r/MachineLearning/comments/1yxic4w/r_gradientfree_sampling_from_generative_models/</comments>
+      <pubDate>Wed, 30 Dec 2026 19:00:37 +0000</pubDate>
+      <dc:creator>u/Clean-Hovercraft5825</dc:creator>
+      <category>Research</category>
+      <description>[R] Gradient-Free Sampling from Generative Models via Stochastic Bounded Extremum Seeking (ICLR 2027) [R]</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/bpwenab1vqai1.gif" alt="[R] Gradient-Free Sampling from Generative Models via Stochastic Bounded Extremum Seeking (ICLR 2027) [R]"></p>
+<p><a href="https://www.reddit.com/r/MachineLearning/comments/1yxic4w/r_gradientfree_sampling_from_generative_models/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/bpwenab1vqai1.gif" length="0" type="image/gif"/>
+      <media:content url="https://i.redd.it/bpwenab1vqai1.gif" medium="image" type="image/gif"/>
+      <media:thumbnail url="https://i.redd.it/bpwenab1vqai1.gif"/>
+    </item>
+    <item>
+      <title>A warning to ML researchers considering applying to Ataraxis AI [D]</title>
+      <link>https://www.reddit.com/r/MachineLearning/comments/1yhc56h/a_warning_to_ml_researchers_considering_applying/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/MachineLearning/comments/1yhc56h/a_warning_to_ml_researchers_considering_applying/</guid>
+      <comments>https://www.reddit.com/r/MachineLearning/comments/1yhc56h/a_warning_to_ml_researchers_considering_applying/</comments>
+      <pubDate>Thu, 10 Dec 2026 06:37:32 +0000</pubDate>
+      <dc:creator>u/Educational_Weird318</dc:creator>
+      <category>Discussion</category>
+      <description>tl;dr Ataraxis AI expects applicants to work unpaid on bespoke research solutions for its ML system, while providing no constructive feedback.
+
+I am a researcher with a PhD in machine learning and some postdoctoral experience. I recently completed a technical recruitment process with Ataraxis AI that I consider sufficiently egregious (there is also no info online regarding its hiring practices) to warrant sharing.
+
+The process involved:• An initial HR interview in early September.• A 150-minute coding assessment.• A short technical screening interview in early October.• Preparing a 5-page original research proposal, which I submitted in mid-October.• One more interview diving into my CV and report shortly afterwards.
+
+After completing these steps, I was left waiting for a decision, with an initially promised deadline of the end of October repeatedly missed. I was told in November that they hadn't interviewed enough candidates to form an opinion (juxtaposing rather curiously with the fact that I had been told, unprompted, that I was apparently one of "hundreds of applicants" in an "extremely competitive" field). My subsequent weekly requests for updates went entirely unanswered until I received a generic rejection, more than three months after the process started.
+
+The research proposal and subsequent interview struck me as particularly unprofessional. I was given a bespoke open-ended question about improving the training of their ML system, and I submitted a 5-page proposal addressing it. This was not a mere take-home assignment testing ML fundamentals, so I expected the interviewer to come prepared with substantive questions. Yet he admitted that he had not read the report at all, and proceeded to skim through it on the fly. Unsurprisingly, his questions were almost entirely without substance ("what is type-II maximum likelihood? wHy iS iT cAlLeD type-II?").
+
+The assignment required substantial original work from me, so, perhaps naively, I was expecting some degree of reciprocity in terms of due diligence, transparency and respect for my time. Given the generic boilerplate of my rejection, I doubt my proposal has even been read since the initial evaluation.
+
+My objection to the hiring process is not the rejection itself, but the impressive display of unprofessionalism from a company that demands so much time, energy and patience from candidates.
+
+Based on this experience, I would strongly advise other ML researchers against applying to Ataraxis AI.</description>
+      <content:encoded><![CDATA[<p>tl;dr Ataraxis AI expects applicants to work unpaid on bespoke research solutions for its ML system, while providing no constructive feedback.</p>
+<p>I am a researcher with a PhD in machine learning and some postdoctoral experience. I recently completed a technical recruitment process with Ataraxis AI that I consider sufficiently egregious (there is also no info online regarding its hiring practices) to warrant sharing.</p>
+<p>The process involved:• An initial HR interview in early September.• A 150-minute coding assessment.• A short technical screening interview in early October.• Preparing a 5-page original research proposal, which I submitted in mid-October.• One more interview diving into my CV and report shortly afterwards.</p>
+<p>After completing these steps, I was left waiting for a decision, with an initially promised deadline of the end of October repeatedly missed. I was told in November that they hadn&#x27;t interviewed enough candidates to form an opinion (juxtaposing rather curiously with the fact that I had been told, unprompted, that I was apparently one of &quot;hundreds of applicants&quot; in an &quot;extremely competitive&quot; field). My subsequent weekly requests for updates went entirely unanswered until I received a generic rejection, more than three months after the process started.</p>
+<p>The research proposal and subsequent interview struck me as particularly unprofessional. I was given a bespoke open-ended question about improving the training of their ML system, and I submitted a 5-page proposal addressing it. This was not a mere take-home assignment testing ML fundamentals, so I expected the interviewer to come prepared with substantive questions. Yet he admitted that he had not read the report at all, and proceeded to skim through it on the fly. Unsurprisingly, his questions were almost entirely without substance (&quot;what is type-II maximum likelihood? wHy iS iT cAlLeD type-II?&quot;).</p>
+<p>The assignment required substantial original work from me, so, perhaps naively, I was expecting some degree of reciprocity in terms of due diligence, transparency and respect for my time. Given the generic boilerplate of my rejection, I doubt my proposal has even been read since the initial evaluation.</p>
+<p>My objection to the hiring process is not the rejection itself, but the impressive display of unprofessionalism from a company that demands so much time, energy and patience from candidates.</p>
+<p>Based on this experience, I would strongly advise other ML researchers against applying to Ataraxis AI.</p>
+<p><a href="https://www.reddit.com/r/MachineLearning/comments/1yhc56h/a_warning_to_ml_researchers_considering_applying/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Switching from Anthropic models to other labs, your thoughts? [D]</title>
+      <link>https://www.reddit.com/r/MachineLearning/comments/1ypcj10/switching_from_anthropic_models_to_other_labs/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/MachineLearning/comments/1ypcj10/switching_from_anthropic_models_to_other_labs/</guid>
+      <comments>https://www.reddit.com/r/MachineLearning/comments/1ypcj10/switching_from_anthropic_models_to_other_labs/</comments>
+      <pubDate>Sun, 20 Dec 2026 11:16:02 +0000</pubDate>
+      <dc:creator>u/ComprehensiveTop3297</dc:creator>
+      <category>Discussion</category>
+      <description>Hey All,
+
+I am currently using Anthropic models for research purposes, and I have a Claude Max subscription (the 100-euro one). I regularly use Claude Code to reproduce papers and aid me with my own research design as well as review my own papers to give me further improvements I may have missed (and to simulate the current peer-review process).
+
+After the announcement that Anthropic will not further the capabilities of its models on AI/ML workflows, I am switching my workflow to other labs. Which model should I consider switching to? Any opinions on this? I personally do not want to support a lab that collects more data to better their internal tooling while providing me no updates. Additionally, I do not own compute so I am unable to switch to open-source models.
+
+Thanks,</description>
+      <content:encoded><![CDATA[<p>Hey All,</p>
+<p>I am currently using Anthropic models for research purposes, and I have a Claude Max subscription (the 100-euro one). I regularly use Claude Code to reproduce papers and aid me with my own research design as well as review my own papers to give me further improvements I may have missed (and to simulate the current peer-review process).</p>
+<p>After the announcement that Anthropic will not further the capabilities of its models on AI/ML workflows, I am switching my workflow to other labs. Which model should I consider switching to? Any opinions on this? I personally do not want to support a lab that collects more data to better their internal tooling while providing me no updates. Additionally, I do not own compute so I am unable to switch to open-source models.</p>
+<p>Thanks,</p>
+<p><a href="https://www.reddit.com/r/MachineLearning/comments/1ypcj10/switching_from_anthropic_models_to_other_labs/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I taught 188,000 blobs to see in the dark: unsupervised low-light 3D Gaussian Splatting in PyTorch [R]</title>
+      <link>https://www.reddit.com/r/MachineLearning/comments/1yugibs/i_taught_188000_blobs_to_see_in_the_dark/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/MachineLearning/comments/1yugibs/i_taught_188000_blobs_to_see_in_the_dark/</guid>
+      <comments>https://www.reddit.com/r/MachineLearning/comments/1yugibs/i_taught_188000_blobs_to_see_in_the_dark/</comments>
+      <pubDate>Sun, 27 Dec 2026 01:55:37 +0000</pubDate>
+      <dc:creator>u/Bart0wnz</dc:creator>
+      <category>Research</category>
+      <description>I taught 188,000 blobs to see in the dark: unsupervised low-light 3D Gaussian Splatting in PyTorch [R]</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/i-taught-188-000-blobs-to-see-in-the-dark-unsupervised-low-v0-4kh6lmiyb0ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=1f0cdce47af92080ae397f295200f96740fd4075" alt="I taught 188,000 blobs to see in the dark: unsupervised low-light 3D Gaussian Splatting in PyTorch [R]"></p>
+<p><a href="https://www.reddit.com/r/MachineLearning/comments/1yugibs/i_taught_188000_blobs_to_see_in_the_dark/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/i-taught-188-000-blobs-to-see-in-the-dark-unsupervised-low-v0-4kh6lmiyb0ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=1f0cdce47af92080ae397f295200f96740fd4075" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/i-taught-188-000-blobs-to-see-in-the-dark-unsupervised-low-v0-4kh6lmiyb0ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=1f0cdce47af92080ae397f295200f96740fd4075" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/i-taught-188-000-blobs-to-see-in-the-dark-unsupervised-low-v0-4kh6lmiyb0ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=1f0cdce47af92080ae397f295200f96740fd4075"/>
+    </item>
+    <item>
+      <title>Let every Transformer layer reach states at all depths (WhiteMatter) [R]</title>
+      <link>https://www.reddit.com/r/MachineLearning/comments/1ydvs8k/let_every_transformer_layer_reach_states_at_all/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/MachineLearning/comments/1ydvs8k/let_every_transformer_layer_reach_states_at_all/</guid>
+      <comments>https://www.reddit.com/r/MachineLearning/comments/1ydvs8k/let_every_transformer_layer_reach_states_at_all/</comments>
+      <pubDate>Sat, 05 Dec 2026 23:55:20 +0000</pubDate>
+      <dc:creator>u/Cy74</dc:creator>
+      <category>Research</category>
+      <description>Let every Transformer layer reach states at all depths (WhiteMatter) [R]</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/jawj6fcpwt5i1.png" alt="Let every Transformer layer reach states at all depths (WhiteMatter) [R]"></p>
+<p><a href="https://www.reddit.com/r/MachineLearning/comments/1ydvs8k/let_every_transformer_layer_reach_states_at_all/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/jawj6fcpwt5i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/jawj6fcpwt5i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/jawj6fcpwt5i1.png"/>
+    </item>
+  </channel>
+</rss>

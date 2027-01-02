@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/onguardforthee: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/onguardforthee/top/?t=month</link>
+    <description>The highest-scoring posts on r/onguardforthee over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/onguardforthee</category>
+    <lastBuildDate>Fri, 01 Jan 2027 18:12:05 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/onguardforthee/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>I pulled the data on why Canadian Reddit feeds are flooded with anti-Indian posts right now</title>
+      <link>https://www.reddit.com/r/onguardforthee/comments/1yn344g/i_pulled_the_data_on_why_canadian_reddit_feeds/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/onguardforthee/comments/1yn344g/i_pulled_the_data_on_why_canadian_reddit_feeds/</guid>
+      <comments>https://www.reddit.com/r/onguardforthee/comments/1yn344g/i_pulled_the_data_on_why_canadian_reddit_feeds/</comments>
+      <pubDate>Thu, 17 Dec 2026 13:50:13 +0000</pubDate>
+      <dc:creator>u/Zenictetus</dc:creator>
+      <category>Meta</category>
+      <description>My Reddit home feed has been nonstop anti-Indian and anti-immigration posts all week, almost all of them from Canadian subreddits I have never subscribed to. Instead of guessing whether it was bots or organic anger, I pulled 47 posts from my own Home feed, roughly 5,900 recent posts across 29 Canadian subreddits, four years of historical checkpoints (2022 to 2026) from Arctic Shift, and full histories for 62 accounts (including 8 ordinary Canadian accounts as a control group).
+
+Usernames are left out so this doesn't trip witch-hunting rules, but every sub name, date, and number comes straight from the raw logs. Disclosure on tooling: I used Python scripts and Gemini to parse the Arctic Shift dumps, cross-match accounts, and calculate posting cadences; every number below comes from those raw exports.
+
+Out of the 47 posts on my Home feed, 15 (32%) were Canada or India related and 8 (17%) were directly about Indian immigration, served from r/⁠CanadaRoom, r/⁠canadia, r/⁠CanadianVisaReform, and r/⁠canadamemes. I wasn't joined to a single one of them.
+
+Removal rates explain almost the entire split between clean subs and flooded ones. r/⁠canada removes 42.5% of submissions (37% by human mods). Even South Asian-majority city subs stay quiet because Crowd Control and AutoMod filter out more than half the queue: r/⁠Brampton removes 52% (leaving 2.5% India-topic) and r/⁠SurreyBC removes 60% (0.5% India-topic).
+
+Meanwhile, the first wave of anti-immigration subs got banned, locked, or throttled: r/⁠CanadaMassImmigration was banned in May 2024, r/⁠CanadaHousing2 was throttled after July 2024 (78% removed now), r/⁠Canada_sub went private after August 2025, r/⁠JobWatchCanada was banned in November 2025, and r/⁠LMIASCAMS was banned on March 20, 2026. r/⁠CanadianVisaReform was created on March 20, 2026 (the exact day r/⁠LMIASCAMS died), and 18% of its active submitters migrated straight over from those banned or throttled subs.
+
+The Moderation Vacuum on Canadian Reddit
+
+^(N = 200 recent posts per sub via Arctic Shift, Dec 17, 2026. City names stripped from India counts so local r⁠/⁠Brampton and r⁠/⁠SurreyBC posts aren't inflated.)
+
+Four-year checkpoints caught the same handful of cross-posters colonizing dormant, unmoderated legacy subs twice.
+
+r⁠/⁠canadian (created in 2008) averaged 1.5 posts a day in late 2023. Right after r⁠/⁠CanadaMassImmigration got banned and r⁠/⁠CanadaHousing2 got throttled in mid-2024, volume jumped to 14.4 posts a day, with one BC account dropping 30 of 100 posts. By mid-2025 two power-posters made up almost half the sub, and today it sits at 41.7 posts a day.
+
+r⁠/⁠canadia (created in 2009, 0% human mod removals) sat practically dead at 0.08 to 0.15 posts a day for four years and was still only 0.8 posts a day in July 2026. In late October 2026, a single fast-posting account dumped 82 of 100 posts over ten days, waking up Reddit's recommender on a 17-year-old unmoderated domain. In November the same cross-posting crew moved in (one user posted 44% of the sub), and by December it hit 41.7 posts a day and started landing on unsubscribed Home feeds multiple times per scroll.
+
+Same Takeover Playbook Twice
+
+textr/canadia daily post volume (2021-2026)
+2021-25 | .                     0.1/d
+Jul '26 | ▏                     0.8/d
+Aug '26 | ▍                     1.3/d
+Sep '26 | ██▌                   5.8/d
+Oct '26 | ████▌                10.4/d (1 user = 82%)
+Nov '26 | ███████              16.2/d (same crew joins)
+Dec '26 | ██████████████████   41.7/d (500x jump)
+
+r/​CanadaRoom looks like a generic new Canadian sub whose pinned welcome post only has 9 upvotes, yet its India threads pull 600 to 800 comments and Reddit pushes it as a #1 Suggested Community.
+
+All three of its mods have auto-generated handles and hidden post histories. Pulling their histories linked r/​CanadaRoom to four sibling subs minted in 2026:
+
+Both Jan 2 founding mods post almost exclusively during daytime hours (0/200 and 1/100 recent events between 5 PM and 11 PM EST) and farm karma with generic one-liners in r/​AskReddit and photo subs. Inside r/​CanadaRoom, r/​InsideToronto, and r/​predictionsandbetting, two seed accounts directly replied to each other 63 separate times across 70 shared threads, always 33 to 75 minutes apart, trading short CBC article summaries back and forth to fake active discussion.
+
+That operation looks commercial rather than ideological, since the sockpuppets mostly comment on mundane CBC stories and betting markets. The catch is that r/​FinancialChat runs strict AutoMod (64% removed), whereas r/​CanadaRoom runs none (0.5% mod removals). Once the fake back-and-forth got r/​CanadaRoom into Reddit's recommended slots, partisan cross-posters and angry commenters flooded into it.
+
+Checking an 8-person control group of ordinary Canadian users kept me from calling everything a bot. Half of ordinary Canadian accounts (4 of 8) also hide their post history now (compared to ~69% in the splinter subs), and one progressive power-poster in the control group also fires posts under 60 seconds apart (52/99). Almost all the big anti-immigration cross-posters run on North American sleep schedules too.
+
+What stands out is concentration and targeting. One 5-year account fires 77 of 99 consecutive posts under 60 seconds apart (median 14 seconds) in a fixed 4-sub morning rotation between 8 and 11 AM EST, staging links in r/​CanadaCultureClub (which only has 5 unique authors across 200 posts).
+
+Another 3-month-old account (100-day streak, 185K karma, EST hours) posted to 43 different Canadian subreddits in its last 100 posts. On Dec 14, it took a single post by a normal r/​UCalgary CS student about the Canada-India CEPA deal opening 111 service sectors and reposted it across 8 Canadian university subreddits in 7 minutes 13 seconds (r/​uwaterloo, r/​uAlberta, r/​simonfraser, r/​CarletonU, r/​geegees, r/​McMaster, r/​uwo, r/​queensuniversity). Two days earlier it hit 5 Canadian healthcare subs in 3 minutes 14 seconds (r/​nursingjobs, r/​CanadianDentists, r/​CanadianNurse, r/​PharmacyCanada, r/​socialworkcanada), and it constantly drops localized LMIA employer callouts into 21 city subreddits, including French posts in r/​Gatineau.
+
+Twenty minutes after that university blitz, a 1-month-old Ontario account blasted a CEPA thread across 6 subs in 84 seconds and directly linked the white-nationalist Dominion Society of Canada's "No More Indian Immigration" petition on r/​canadian.
+
+Two Inauthentic Patterns Found in the Logs
+
+Across the 13 active splinter subs, 47% of posts are native screenshots, videos, or text rants (vs. 22% on r/⁠canada), alongside junonews.com, westernstandard.news, Postmedia, jobwatchcanada.com, and re-uploaded 6ixBuzz/Instagram clips filling the gap left by Meta's Bill C-18 news ban.
+
+Unmasking the hidden accounts behind the biggest r/⁠CanadaRoom and r/⁠canadia threads showed that most of the actual OPs and hostile commenters are real people:
+
+An Edmonton local posted the 795-comment CEPA thread; McGill, Waterloo, and Calgary locals filled the comment sections; and one r/⁠canadia Great Replacement poster has a 2.5-year history going straight from ordinary r/⁠PersonalFinanceCanada and r/⁠canadahousing posts in 2024 to explicit demographic-replacement posts this month. Housing costs, 13.4% youth unemployment, diploma-mill and LMIA abuse, and Modi's Dec 11-12 visit plus CEPA give a real policy hook that gets pushed into blanket hostility.
+
+An Edmonton local posted the 795-comment CEPA thread; McGill, Waterloo, and Calgary locals filled the comment sections; and one r/⁠canadia Great Replacement poster has a 2.5-year history going straight from ordinary r/⁠PersonalFinanceCanada and r/⁠canadahousing posts in 2024 to explicit demographic-replacement posts this month. Housing costs, 13.4% youth unemployment, diploma-mill and LMIA abuse, and Modi's Dec 11-12 visit plus CEPA give a real policy hook that gets pushed into blanket hostility.
+
+One high-volume hidden account cross-posting "51st state / founding stock Anglo Canadians" across r/⁠CanadaRoom and r/⁠canadia turned out to live in Boston/Massachusetts (r/⁠billsimmons, r/⁠bostonDating, r/⁠massachusetts). That lines up with ISD's report finding 23% of Canadian-context anti-South Asian slurs on X come from the US (matching Canada's 23%) and CSOH's 2025/2026 reports showing the US drives most of the 240% surge in anti-South Asian hate on X.
+
+One high-volume hidden account cross-posting "51st state / founding stock Anglo Canadians" across r/⁠CanadaRoom and r/⁠canadia turned out to live in Boston/Massachusetts (r/⁠billsimmons, r/⁠bostonDating, r/⁠massachusetts). That lines up with ISD's report finding 23% of Canadian-context anti-South Asian slurs on X come from the US (matching Canada's 23%) and CSOH's 2025/2026 reports showing the US drives most of the 240% surge in anti-South Asian hate on X.
+
+Several viral chart-makers and commenters turned out to be international students or immigrants from other communities competing for the same visas and jobs, plus subcontinental diaspora fights spilling over.
+
+Several viral chart-makers and commenters turned out to be international students or immigrants from other communities competing for the same visas and jobs, plus subcontinental diaspora fights spilling over.
+
+One 2-day-old account was caught spamming scatological slurs in r/⁠ipl (Indian cricket) one night and putting on a polite "Canada built a high-trust society" act in r/⁠CanadaRoom 24 hours later.
+
+One 2-day-old account was caught spamming scatological slurs in r/⁠ipl (Indian cricket) one night and putting on a polite "Canada built a high-trust society" act in r/⁠CanadaRoom 24 hours later.
+
+Off Reddit, Canadian white-nationalist groups (Diagolon, the Dominion Society of Canada, and Second Sons, tracked by ISD and CAHN) drive street protests and "remigration" slogans, while overseas payout-driven rage accounts on X (reported by CBC) and Indian nationalist YouTube channels (tracked by the Samara Centre) churn out clips and screenshots that loop right back here.
+
+Reddit's recommender closes the loop by clustering Canadian location subs and South Asian diaspora subs together, serving the same bait threads to angry Canadians and to Desi or anti-racist Canadians who click in to push back. Every argument pushes threads to 600 to 800 comments, telling the algorithm to push them to even more feeds.
+
+Public data obviously has limits: I can't see IPs, private Discord or Telegram servers, who funds the r/⁠CanadaRoom/r/FinancialChat incubation network, or whether the 43-sub university/city account is a paid operative or one very obsessive person.
+
+Edit / feed fix: Reddit removed the old Settings -&gt; Preferences recommendations toggle. Right now the cleanest fix is switching your Home feed tab from For You to Following (only shows joined subs), or muting r/⁠CanadaRoom, r/⁠canadia, r/⁠CanadianVisaReform, r/⁠canadian, r/⁠canadamemes, and r/⁠CanadaCultureClub under Account Settings -&gt; Manage muted communities, and skipping replies inside ragebait threads.</description>
+      <content:encoded><![CDATA[<p>My Reddit home feed has been nonstop anti-Indian and anti-immigration posts all week, almost all of them from Canadian subreddits I have never subscribed to. Instead of guessing whether it was bots or organic anger, I pulled 47 posts from my own Home feed, roughly 5,900 recent posts across 29 Canadian subreddits, four years of historical checkpoints (2022 to 2026) from Arctic Shift, and full histories for 62 accounts (including 8 ordinary Canadian accounts as a control group).</p>
+<p>Usernames are left out so this doesn&#x27;t trip witch-hunting rules, but every sub name, date, and number comes straight from the raw logs. Disclosure on tooling: I used Python scripts and Gemini to parse the Arctic Shift dumps, cross-match accounts, and calculate posting cadences; every number below comes from those raw exports.</p>
+<p>Out of the 47 posts on my Home feed, 15 (32%) were Canada or India related and 8 (17%) were directly about Indian immigration, served from r/⁠CanadaRoom, r/⁠canadia, r/⁠CanadianVisaReform, and r/⁠canadamemes. I wasn&#x27;t joined to a single one of them.</p>
+<p>Removal rates explain almost the entire split between clean subs and flooded ones. r/⁠canada removes 42.5% of submissions (37% by human mods). Even South Asian-majority city subs stay quiet because Crowd Control and AutoMod filter out more than half the queue: r/⁠Brampton removes 52% (leaving 2.5% India-topic) and r/⁠SurreyBC removes 60% (0.5% India-topic).</p>
+<p>Meanwhile, the first wave of anti-immigration subs got banned, locked, or throttled: r/⁠CanadaMassImmigration was banned in May 2024, r/⁠CanadaHousing2 was throttled after July 2024 (78% removed now), r/⁠Canada_sub went private after August 2025, r/⁠JobWatchCanada was banned in November 2025, and r/⁠LMIASCAMS was banned on March 20, 2026. r/⁠CanadianVisaReform was created on March 20, 2026 (the exact day r/⁠LMIASCAMS died), and 18% of its active submitters migrated straight over from those banned or throttled subs.</p>
+<p>The Moderation Vacuum on Canadian Reddit</p>
+<p>^(N = 200 recent posts per sub via Arctic Shift, Dec 17, 2026. City names stripped from India counts so local r⁠/⁠Brampton and r⁠/⁠SurreyBC posts aren&#x27;t inflated.)</p>
+<p>Four-year checkpoints caught the same handful of cross-posters colonizing dormant, unmoderated legacy subs twice.</p>
+<p>r⁠/⁠canadian (created in 2008) averaged 1.5 posts a day in late 2023. Right after r⁠/⁠CanadaMassImmigration got banned and r⁠/⁠CanadaHousing2 got throttled in mid-2024, volume jumped to 14.4 posts a day, with one BC account dropping 30 of 100 posts. By mid-2025 two power-posters made up almost half the sub, and today it sits at 41.7 posts a day.</p>
+<p>r⁠/⁠canadia (created in 2009, 0% human mod removals) sat practically dead at 0.08 to 0.15 posts a day for four years and was still only 0.8 posts a day in July 2026. In late October 2026, a single fast-posting account dumped 82 of 100 posts over ten days, waking up Reddit&#x27;s recommender on a 17-year-old unmoderated domain. In November the same cross-posting crew moved in (one user posted 44% of the sub), and by December it hit 41.7 posts a day and started landing on unsubscribed Home feeds multiple times per scroll.</p>
+<p>Same Takeover Playbook Twice</p>
+<p>textr/canadia daily post volume (2021-2026)
+2021-25 | .                     0.1/d
+Jul &#x27;26 | ▏                     0.8/d
+Aug &#x27;26 | ▍                     1.3/d
+Sep &#x27;26 | ██▌                   5.8/d
+Oct &#x27;26 | ████▌                10.4/d (1 user = 82%)
+Nov &#x27;26 | ███████              16.2/d (same crew joins)
+Dec &#x27;26 | ██████████████████   41.7/d (500x jump)</p>
+<p>r/​CanadaRoom looks like a generic new Canadian sub whose pinned welcome post only has 9 upvotes, yet its India threads pull 600 to 800 comments and Reddit pushes it as a #1 Suggested Community.</p>
+<p>All three of its mods have auto-generated handles and hidden post histories. Pulling their histories linked r/​CanadaRoom to four sibling subs minted in 2026:</p>
+<p>Both Jan 2 founding mods post almost exclusively during daytime hours (0/200 and 1/100 recent events between 5 PM and 11 PM EST) and farm karma with generic one-liners in r/​AskReddit and photo subs. Inside r/​CanadaRoom, r/​InsideToronto, and r/​predictionsandbetting, two seed accounts directly replied to each other 63 separate times across 70 shared threads, always 33 to 75 minutes apart, trading short CBC article summaries back and forth to fake active discussion.</p>
+<p>That operation looks commercial rather than ideological, since the sockpuppets mostly comment on mundane CBC stories and betting markets. The catch is that r/​FinancialChat runs strict AutoMod (64% removed), whereas r/​CanadaRoom runs none (0.5% mod removals). Once the fake back-and-forth got r/​CanadaRoom into Reddit&#x27;s recommended slots, partisan cross-posters and angry commenters flooded into it.</p>
+<p>Checking an 8-person control group of ordinary Canadian users kept me from calling everything a bot. Half of ordinary Canadian accounts (4 of 8) also hide their post history now (compared to ~69% in the splinter subs), and one progressive power-poster in the control group also fires posts under 60 seconds apart (52/99). Almost all the big anti-immigration cross-posters run on North American sleep schedules too.</p>
+<p>What stands out is concentration and targeting. One 5-year account fires 77 of 99 consecutive posts under 60 seconds apart (median 14 seconds) in a fixed 4-sub morning rotation between 8 and 11 AM EST, staging links in r/​CanadaCultureClub (which only has 5 unique authors across 200 posts).</p>
+<p>Another 3-month-old account (100-day streak, 185K karma, EST hours) posted to 43 different Canadian subreddits in its last 100 posts. On Dec 14, it took a single post by a normal r/​UCalgary CS student about the Canada-India CEPA deal opening 111 service sectors and reposted it across 8 Canadian university subreddits in 7 minutes 13 seconds (r/​uwaterloo, r/​uAlberta, r/​simonfraser, r/​CarletonU, r/​geegees, r/​McMaster, r/​uwo, r/​queensuniversity). Two days earlier it hit 5 Canadian healthcare subs in 3 minutes 14 seconds (r/​nursingjobs, r/​CanadianDentists, r/​CanadianNurse, r/​PharmacyCanada, r/​socialworkcanada), and it constantly drops localized LMIA employer callouts into 21 city subreddits, including French posts in r/​Gatineau.</p>
+<p>Twenty minutes after that university blitz, a 1-month-old Ontario account blasted a CEPA thread across 6 subs in 84 seconds and directly linked the white-nationalist Dominion Society of Canada&#x27;s &quot;No More Indian Immigration&quot; petition on r/​canadian.</p>
+<p>Two Inauthentic Patterns Found in the Logs</p>
+<p>Across the 13 active splinter subs, 47% of posts are native screenshots, videos, or text rants (vs. 22% on r/⁠canada), alongside junonews.com, westernstandard.news, Postmedia, jobwatchcanada.com, and re-uploaded 6ixBuzz/Instagram clips filling the gap left by Meta&#x27;s Bill C-18 news ban.</p>
+<p>Unmasking the hidden accounts behind the biggest r/⁠CanadaRoom and r/⁠canadia threads showed that most of the actual OPs and hostile commenters are real people:</p>
+<p>An Edmonton local posted the 795-comment CEPA thread; McGill, Waterloo, and Calgary locals filled the comment sections; and one r/⁠canadia Great Replacement poster has a 2.5-year history going straight from ordinary r/⁠PersonalFinanceCanada and r/⁠canadahousing posts in 2024 to explicit demographic-replacement posts this month. Housing costs, 13.4% youth unemployment, diploma-mill and LMIA abuse, and Modi&#x27;s Dec 11-12 visit plus CEPA give a real policy hook that gets pushed into blanket hostility.</p>
+<p>An Edmonton local posted the 795-comment CEPA thread; McGill, Waterloo, and Calgary locals filled the comment sections; and one r/⁠canadia Great Replacement poster has a 2.5-year history going straight from ordinary r/⁠PersonalFinanceCanada and r/⁠canadahousing posts in 2024 to explicit demographic-replacement posts this month. Housing costs, 13.4% youth unemployment, diploma-mill and LMIA abuse, and Modi&#x27;s Dec 11-12 visit plus CEPA give a real policy hook that gets pushed into blanket hostility.</p>
+<p>One high-volume hidden account cross-posting &quot;51st state / founding stock Anglo Canadians&quot; across r/⁠CanadaRoom and r/⁠canadia turned out to live in Boston/Massachusetts (r/⁠billsimmons, r/⁠bostonDating, r/⁠massachusetts). That lines up with ISD&#x27;s report finding 23% of Canadian-context anti-South Asian slurs on X come from the US (matching Canada&#x27;s 23%) and CSOH&#x27;s 2025/2026 reports showing the US drives most of the 240% surge in anti-South Asian hate on X.</p>
+<p>One high-volume hidden account cross-posting &quot;51st state / founding stock Anglo Canadians&quot; across r/⁠CanadaRoom and r/⁠canadia turned out to live in Boston/Massachusetts (r/⁠billsimmons, r/⁠bostonDating, r/⁠massachusetts). That lines up with ISD&#x27;s report finding 23% of Canadian-context anti-South Asian slurs on X come from the US (matching Canada&#x27;s 23%) and CSOH&#x27;s 2025/2026 reports showing the US drives most of the 240% surge in anti-South Asian hate on X.</p>
+<p>Several viral chart-makers and commenters turned out to be international students or immigrants from other communities competing for the same visas and jobs, plus subcontinental diaspora fights spilling over.</p>
+<p>Several viral chart-makers and commenters turned out to be international students or immigrants from other communities competing for the same visas and jobs, plus subcontinental diaspora fights spilling over.</p>
+<p>One 2-day-old account was caught spamming scatological slurs in r/⁠ipl (Indian cricket) one night and putting on a polite &quot;Canada built a high-trust society&quot; act in r/⁠CanadaRoom 24 hours later.</p>
+<p>One 2-day-old account was caught spamming scatological slurs in r/⁠ipl (Indian cricket) one night and putting on a polite &quot;Canada built a high-trust society&quot; act in r/⁠CanadaRoom 24 hours later.</p>
+<p>Off Reddit, Canadian white-nationalist groups (Diagolon, the Dominion Society of Canada, and Second Sons, tracked by ISD and CAHN) drive street protests and &quot;remigration&quot; slogans, while overseas payout-driven rage accounts on X (reported by CBC) and Indian nationalist YouTube channels (tracked by the Samara Centre) churn out clips and screenshots that loop right back here.</p>
+<p>Reddit&#x27;s recommender closes the loop by clustering Canadian location subs and South Asian diaspora subs together, serving the same bait threads to angry Canadians and to Desi or anti-racist Canadians who click in to push back. Every argument pushes threads to 600 to 800 comments, telling the algorithm to push them to even more feeds.</p>
+<p>Public data obviously has limits: I can&#x27;t see IPs, private Discord or Telegram servers, who funds the r/⁠CanadaRoom/r/FinancialChat incubation network, or whether the 43-sub university/city account is a paid operative or one very obsessive person.</p>
+<p>Edit / feed fix: Reddit removed the old Settings -&gt; Preferences recommendations toggle. Right now the cleanest fix is switching your Home feed tab from For You to Following (only shows joined subs), or muting r/⁠CanadaRoom, r/⁠canadia, r/⁠CanadianVisaReform, r/⁠canadian, r/⁠canadamemes, and r/⁠CanadaCultureClub under Account Settings -&gt; Manage muted communities, and skipping replies inside ragebait threads.</p>
+<p><a href="https://www.reddit.com/r/onguardforthee/comments/1yn344g/i_pulled_the_data_on_why_canadian_reddit_feeds/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>77% of Canadians support a wealth tax</title>
+      <link>https://www.reddit.com/r/onguardforthee/comments/1yhifqz/77_of_canadians_support_a_wealth_tax/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/onguardforthee/comments/1yhifqz/77_of_canadians_support_a_wealth_tax/</guid>
+      <comments>https://www.reddit.com/r/onguardforthee/comments/1yhifqz/77_of_canadians_support_a_wealth_tax/</comments>
+      <pubDate>Thu, 10 Dec 2026 13:14:18 +0000</pubDate>
+      <dc:creator>u/BloodJunkie</dc:creator>
+      <description>77% of Canadians support a wealth tax</description>
+      <content:encoded><![CDATA[<p><a href="https://cultmtl.com/2026/12/canadians-support-a-wealth-tax-canada/">cultmtl.com</a></p>
+<p><a href="https://www.reddit.com/r/onguardforthee/comments/1yhifqz/77_of_canadians_support_a_wealth_tax/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I think it's time for Canadians to take U.S threats to Canada more seriously.</title>
+      <link>https://www.reddit.com/r/onguardforthee/comments/1yvqzsg/i_think_its_time_for_canadians_to_take_us_threats/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/onguardforthee/comments/1yvqzsg/i_think_its_time_for_canadians_to_take_us_threats/</guid>
+      <comments>https://www.reddit.com/r/onguardforthee/comments/1yvqzsg/i_think_its_time_for_canadians_to_take_us_threats/</comments>
+      <pubDate>Mon, 28 Dec 2026 17:10:22 +0000</pubDate>
+      <dc:creator>u/OptimisticByDefault</dc:creator>
+      <category>Opinion</category>
+      <description>The U.S has set a new precedent with Cuba that all that is required to invade a nation is for that nation to be considered a threat to the U.S as defined by that nation's ability to have a somewhat capable military. I don't think we can continue pretending we are not on the list when our leaders have warned us:
+
+Trudeau, February 2025 on explicit annexation language from the sitting president:
+
+Mr Trump has it in mind that the easiest way to do it is absorbing our country and it is a real thing
+
+Mr Trump has it in mind that the easiest way to do it is absorbing our country and it is a real thing
+
+https://www.bbc.com/news/articles/czx82j5wd8vo
+
+Carney, April 2025, Federal Election victory speech
+
+As I’ve been warning for months, America wants our land, our resources, our water, our country
+
+As I’ve been warning for months, America wants our land, our resources, our water, our country
+
+https://nationalpost.com/news/canadian-politics/mark-carneys-federal-election-full-speech/
+
+Canada is not safe. If Cuba goes down and Greenland goes down (likely the next target) we are effectively surrounded.  They're watching to see where Europe and Canada stand after what they just did. If they smell fear they assume weakness. Bullies go after the weak. We can't leave our hopes on the hands of Americans voting for the correct leaders when their current sitting leaders behave like treaties, international law, their domestic laws and their own constitution are adorable pieces of paper with optional pieces of advice.
+
+We must boycott in every possible way we can. No U.S travel, no purchasing of American goods when an alternative is possible. We are not Cuba, we have a lot of power and we can cause a lot of economic damage and pain which will create enough chaos domestically for this admin to NOT be successful in their facist aims. We already see the results of that and it has been working. Do not back down. For as long as we're united in this, we can help put an end to it. Don't let their propaganda turn us against each other. It's not about immigrants and it's not about trans people. Fascism is on the rise in the world's largest superpower, and they will do anything they can to distract us from what actually matters,: our democracy, our freedom. Elbows up was never joke.</description>
+      <content:encoded><![CDATA[<p>The U.S has set a new precedent with Cuba that all that is required to invade a nation is for that nation to be considered a threat to the U.S as defined by that nation&#x27;s ability to have a somewhat capable military. I don&#x27;t think we can continue pretending we are not on the list when our leaders have warned us:</p>
+<p>Trudeau, February 2025 on explicit annexation language from the sitting president:</p>
+<p>Mr Trump has it in mind that the easiest way to do it is absorbing our country and it is a real thing</p>
+<p>Mr Trump has it in mind that the easiest way to do it is absorbing our country and it is a real thing</p>
+<p>https://www.bbc.com/news/articles/czx82j5wd8vo</p>
+<p>Carney, April 2025, Federal Election victory speech</p>
+<p>As I’ve been warning for months, America wants our land, our resources, our water, our country</p>
+<p>As I’ve been warning for months, America wants our land, our resources, our water, our country</p>
+<p>https://nationalpost.com/news/canadian-politics/mark-carneys-federal-election-full-speech/</p>
+<p>Canada is not safe. If Cuba goes down and Greenland goes down (likely the next target) we are effectively surrounded.  They&#x27;re watching to see where Europe and Canada stand after what they just did. If they smell fear they assume weakness. Bullies go after the weak. We can&#x27;t leave our hopes on the hands of Americans voting for the correct leaders when their current sitting leaders behave like treaties, international law, their domestic laws and their own constitution are adorable pieces of paper with optional pieces of advice.</p>
+<p>We must boycott in every possible way we can. No U.S travel, no purchasing of American goods when an alternative is possible. We are not Cuba, we have a lot of power and we can cause a lot of economic damage and pain which will create enough chaos domestically for this admin to NOT be successful in their facist aims. We already see the results of that and it has been working. Do not back down. For as long as we&#x27;re united in this, we can help put an end to it. Don&#x27;t let their propaganda turn us against each other. It&#x27;s not about immigrants and it&#x27;s not about trans people. Fascism is on the rise in the world&#x27;s largest superpower, and they will do anything they can to distract us from what actually matters,: our democracy, our freedom. Elbows up was never joke.</p>
+<p><a href="https://www.reddit.com/r/onguardforthee/comments/1yvqzsg/i_think_its_time_for_canadians_to_take_us_threats/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Study finds that 77% of Canadians with the strongest belief in disinformation vote Conservative</title>
+      <link>https://www.reddit.com/r/onguardforthee/comments/1yte8sv/study_finds_that_77_of_canadians_with_the/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/onguardforthee/comments/1yte8sv/study_finds_that_77_of_canadians_with_the/</guid>
+      <comments>https://www.reddit.com/r/onguardforthee/comments/1yte8sv/study_finds_that_77_of_canadians_with_the/</comments>
+      <pubDate>Fri, 25 Dec 2026 16:30:38 +0000</pubDate>
+      <dc:creator>u/BloodJunkie</dc:creator>
+      <description>Study finds that 77% of Canadians with the strongest belief in disinformation vote Conservative</description>
+      <content:encoded><![CDATA[<p><a href="https://cultmtl.com/2026/12/study-finds-that-80-of-canadians-with-strongest-belief-in-disinformation-vote-conservative/">cultmtl.com</a></p>
+<p><a href="https://www.reddit.com/r/onguardforthee/comments/1yte8sv/study_finds_that_77_of_canadians_with_the/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>OPINION: Canada should treat online gambling ads like cigarette ads</title>
+      <link>https://www.reddit.com/r/onguardforthee/comments/1ytupac/opinion_canada_should_treat_online_gambling_ads/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/onguardforthee/comments/1ytupac/opinion_canada_should_treat_online_gambling_ads/</guid>
+      <comments>https://www.reddit.com/r/onguardforthee/comments/1ytupac/opinion_canada_should_treat_online_gambling_ads/</comments>
+      <pubDate>Sat, 26 Dec 2026 07:18:07 +0000</pubDate>
+      <dc:creator>u/CaptainKoreana</dc:creator>
+      <category>Opinion</category>
+      <description>OPINION: Canada should treat online gambling ads like cigarette ads</description>
+      <content:encoded><![CDATA[<p><a href="https://www.theglobeandmail.com/opinion/article-canada-should-treat-online-gambling-ads-like-cigarette-ads/">theglobeandmail.com</a></p>
+<p><a href="https://www.reddit.com/r/onguardforthee/comments/1ytupac/opinion_canada_should_treat_online_gambling_ads/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>CBC/Radio-Canada to drop online gambling ads, citing 'public trust'</title>
+      <link>https://www.reddit.com/r/onguardforthee/comments/1yo3chs/cbcradiocanada_to_drop_online_gambling_ads_citing/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/onguardforthee/comments/1yo3chs/cbcradiocanada_to_drop_online_gambling_ads_citing/</guid>
+      <comments>https://www.reddit.com/r/onguardforthee/comments/1yo3chs/cbcradiocanada_to_drop_online_gambling_ads_citing/</comments>
+      <pubDate>Fri, 18 Dec 2026 18:57:49 +0000</pubDate>
+      <dc:creator>u/Thick_Caterpillar379</dc:creator>
+      <description>CBC/Radio-Canada to drop online gambling ads, citing 'public trust'</description>
+      <content:encoded><![CDATA[<p><a href="https://www.cbc.ca/news/investigates/networks-sports-leagues-cbc-gambling-ad-ban-9.7467473">cbc.ca</a></p>
+<p><a href="https://www.reddit.com/r/onguardforthee/comments/1yo3chs/cbcradiocanada_to_drop_online_gambling_ads_citing/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Canada’s Governor General calls for investigation into war crimes and genocide in Gaza</title>
+      <link>https://www.reddit.com/r/onguardforthee/comments/1ygta21/canadas_governor_general_calls_for_investigation/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/onguardforthee/comments/1ygta21/canadas_governor_general_calls_for_investigation/</guid>
+      <comments>https://www.reddit.com/r/onguardforthee/comments/1ygta21/canadas_governor_general_calls_for_investigation/</comments>
+      <pubDate>Wed, 09 Dec 2026 15:52:57 +0000</pubDate>
+      <dc:creator>u/BloodJunkie</dc:creator>
+      <description>Canada’s Governor General calls for investigation into war crimes and genocide in Gaza</description>
+      <content:encoded><![CDATA[<p><a href="https://cultmtl.com/2026/12/canada-governor-general-calls-for-investigation-into-war-crimes-and-genocide-in-gaza/">cultmtl.com</a></p>
+<p><a href="https://www.reddit.com/r/onguardforthee/comments/1ygta21/canadas_governor_general_calls_for_investigation/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>B.C. Conservatives’ plan to bring public servants back to the office will cost taxpayers $80 million, in rent alone, over four years</title>
+      <link>https://www.reddit.com/r/onguardforthee/comments/1yfpopc/bc_conservatives_plan_to_bring_public_servants/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/onguardforthee/comments/1yfpopc/bc_conservatives_plan_to_bring_public_servants/</guid>
+      <comments>https://www.reddit.com/r/onguardforthee/comments/1yfpopc/bc_conservatives_plan_to_bring_public_servants/</comments>
+      <pubDate>Tue, 08 Dec 2026 05:52:45 +0000</pubDate>
+      <dc:creator>u/Prestigious_Net_8356</dc:creator>
+      <description>B.C. Conservatives’ plan to bring public servants back to the office will cost taxpayers $80 million, in rent alone, over four years</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/nha2nu2ry96i1.jpeg" alt="B.C. Conservatives’ plan to bring public servants back to the office will cost taxpayers $80 million, in rent alone, over four years"></p>
+<p><a href="https://www.reddit.com/r/onguardforthee/comments/1yfpopc/bc_conservatives_plan_to_bring_public_servants/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/nha2nu2ry96i1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/nha2nu2ry96i1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/nha2nu2ry96i1.jpeg"/>
+    </item>
+    <item>
+      <title>The US has attacked Cuba</title>
+      <link>https://www.reddit.com/r/onguardforthee/comments/1yvftaz/the_us_has_attacked_cuba/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/onguardforthee/comments/1yvftaz/the_us_has_attacked_cuba/</guid>
+      <comments>https://www.reddit.com/r/onguardforthee/comments/1yvftaz/the_us_has_attacked_cuba/</comments>
+      <pubDate>Mon, 28 Dec 2026 07:48:37 +0000</pubDate>
+      <dc:creator>u/ParagonRenegade</dc:creator>
+      <description>The US has attacked Cuba</description>
+      <content:encoded><![CDATA[<p><a href="https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk">cnn.com</a></p>
+<p><a href="https://www.reddit.com/r/onguardforthee/comments/1yvftaz/the_us_has_attacked_cuba/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Anti-indian protest held at city hall</title>
+      <link>https://www.reddit.com/r/onguardforthee/comments/1yk10qa/antiindian_protest_held_at_city_hall/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/onguardforthee/comments/1yk10qa/antiindian_protest_held_at_city_hall/</guid>
+      <comments>https://www.reddit.com/r/onguardforthee/comments/1yk10qa/antiindian_protest_held_at_city_hall/</comments>
+      <pubDate>Sun, 13 Dec 2026 18:00:44 +0000</pubDate>
+      <dc:creator>u/ClothesSpecialist402</dc:creator>
+      <description>Anti-indian protest held at city hall</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/0efjop0a7d7i1.png" alt="Anti-indian protest held at city hall"></p>
+<p><a href="https://www.reddit.com/r/onguardforthee/comments/1yk10qa/antiindian_protest_held_at_city_hall/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/0efjop0a7d7i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/0efjop0a7d7i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/0efjop0a7d7i1.png"/>
+    </item>
+  </channel>
+</rss>

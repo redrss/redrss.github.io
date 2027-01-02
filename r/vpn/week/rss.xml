@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/VPN: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/VPN/top/?t=week</link>
+    <description>The highest-scoring posts on r/VPN over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/VPN</category>
+    <lastBuildDate>Fri, 01 Jan 2027 18:35:39 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/vpn/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>What can VPN companies really know if you buy a subscription with a credit card?</title>
+      <link>https://www.reddit.com/r/VPN/comments/1yvso1u/what_can_vpn_companies_really_know_if_you_buy_a/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/VPN/comments/1yvso1u/what_can_vpn_companies_really_know_if_you_buy_a/</guid>
+      <comments>https://www.reddit.com/r/VPN/comments/1yvso1u/what_can_vpn_companies_really_know_if_you_buy_a/</comments>
+      <pubDate>Mon, 28 Dec 2026 18:16:06 +0000</pubDate>
+      <dc:creator>u/CatStarfish</dc:creator>
+      <category>Question</category>
+      <description>I've been trying to learn more about how VPNs work, and it feels difficult finding straightforward information on the internet because so much of it feels like marketing. So this is what I've pieced together so far based on perusing various subreddits and finding generous commenters who took the time to explain various aspects of VPNs. Please correct or make additions if my understanding is wrong or incomplete:
+
+If someone buys a VPN subscription with a bank/credit card, the VPN company can potentially link your name and banking information to what websites you visit and when. So, for example, the VPN company can see that you exchanged data packets with Youtube on a certain day and at a certain time, ie. you visited the Youtube website last night. But they won't know the username and password you entered on Youtube or what videos you watched because that is encrypted information passed between you and Youtube. Is this right?</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve been trying to learn more about how VPNs work, and it feels difficult finding straightforward information on the internet because so much of it feels like marketing. So this is what I&#x27;ve pieced together so far based on perusing various subreddits and finding generous commenters who took the time to explain various aspects of VPNs. Please correct or make additions if my understanding is wrong or incomplete:</p>
+<p>If someone buys a VPN subscription with a bank/credit card, the VPN company can potentially link your name and banking information to what websites you visit and when. So, for example, the VPN company can see that you exchanged data packets with Youtube on a certain day and at a certain time, ie. you visited the Youtube website last night. But they won&#x27;t know the username and password you entered on Youtube or what videos you watched because that is encrypted information passed between you and Youtube. Is this right?</p>
+<p><a href="https://www.reddit.com/r/VPN/comments/1yvso1u/what_can_vpn_companies_really_know_if_you_buy_a/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How did you guys get into VPNs? I went from paying $6/mo to falling down a $3/moVPS rabbit hole</title>
+      <link>https://www.reddit.com/r/VPN/comments/1yw7ao4/how_did_you_guys_get_into_vpns_i_went_from_paying/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/VPN/comments/1yw7ao4/how_did_you_guys_get_into_vpns_i_went_from_paying/</guid>
+      <comments>https://www.reddit.com/r/VPN/comments/1yw7ao4/how_did_you_guys_get_into_vpns_i_went_from_paying/</comments>
+      <pubDate>Tue, 29 Dec 2026 05:06:06 +0000</pubDate>
+      <dc:creator>u/yxeg2580</dc:creator>
+      <category>Discussion</category>
+      <description>Just curious what got everyone here started with VPNs.
+
+For me, it started as a necessity—I need one to bypass the firewall in China. At this point I literally can't live without it, since Reddit, YouTube, and AI tools all require one for me.
+
+What I didn't expect is how it turned into a whole hobby. I used to pay around $6/month for a simple one-click VPN, and it only came with a 50GB data cap. Then I found a cheap US VPS for just $3/month with unlimited bandwidth—plus I can even split the cost with friends. That's when the rabbit hole began.
+
+I started learning how to set up Xray on Linux, and even configured Cloudflare WARP because Google blocked my VPS. Funny enough, I later realized it was only the IPv6 address that got flagged—IPv4 was totally fine, so simply disabling IPv6 fixed the whole issue.
+
+At first I routed my traffic through a CDN (local -&gt; Cloudflare -&gt; my VPS -&gt; target site), which worked well for a few months until it slowed down. That pushed me to experiment with VLESS and Hysteria. Now I just connect directly from my machine to the VPS, and everything runs smoothly.
+
+Never thought I'd end up learning this much Linux and networking just to watch YouTube. What's your story?</description>
+      <content:encoded><![CDATA[<p>Just curious what got everyone here started with VPNs.</p>
+<p>For me, it started as a necessity—I need one to bypass the firewall in China. At this point I literally can&#x27;t live without it, since Reddit, YouTube, and AI tools all require one for me.</p>
+<p>What I didn&#x27;t expect is how it turned into a whole hobby. I used to pay around $6/month for a simple one-click VPN, and it only came with a 50GB data cap. Then I found a cheap US VPS for just $3/month with unlimited bandwidth—plus I can even split the cost with friends. That&#x27;s when the rabbit hole began.</p>
+<p>I started learning how to set up Xray on Linux, and even configured Cloudflare WARP because Google blocked my VPS. Funny enough, I later realized it was only the IPv6 address that got flagged—IPv4 was totally fine, so simply disabling IPv6 fixed the whole issue.</p>
+<p>At first I routed my traffic through a CDN (local -&gt; Cloudflare -&gt; my VPS -&gt; target site), which worked well for a few months until it slowed down. That pushed me to experiment with VLESS and Hysteria. Now I just connect directly from my machine to the VPS, and everything runs smoothly.</p>
+<p>Never thought I&#x27;d end up learning this much Linux and networking just to watch YouTube. What&#x27;s your story?</p>
+<p><a href="https://www.reddit.com/r/VPN/comments/1yw7ao4/how_did_you_guys_get_into_vpns_i_went_from_paying/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>All of a sudden, nothing is loading with my VPN. Why?</title>
+      <link>https://www.reddit.com/r/VPN/comments/1ywoz5l/all_of_a_sudden_nothing_is_loading_with_my_vpn_why/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/VPN/comments/1ywoz5l/all_of_a_sudden_nothing_is_loading_with_my_vpn_why/</guid>
+      <comments>https://www.reddit.com/r/VPN/comments/1ywoz5l/all_of_a_sudden_nothing_is_loading_with_my_vpn_why/</comments>
+      <pubDate>Tue, 29 Dec 2026 19:33:04 +0000</pubDate>
+      <dc:creator>u/Un-Mistakable</dc:creator>
+      <category>Help</category>
+      <description>Hello! I’ve been using a vpn for months now and it’s within the last few days that many websites and apps I try to use (and have been using with no issue before) simply don’t load. The biggest offender is Amazon. I know this is to be somewhat expected, it’s just weird to me that it’s only now that I’m having an issue with websites I’ve been frequenting since I got the vpn. Does anyone know how to troubleshoot this or have any insight into why this is? Like I said, Amazon is the biggest offender right now and I’ve used it a lot since getting a vpn, so it’s not making sense to me.</description>
+      <content:encoded><![CDATA[<p>Hello! I’ve been using a vpn for months now and it’s within the last few days that many websites and apps I try to use (and have been using with no issue before) simply don’t load. The biggest offender is Amazon. I know this is to be somewhat expected, it’s just weird to me that it’s only now that I’m having an issue with websites I’ve been frequenting since I got the vpn. Does anyone know how to troubleshoot this or have any insight into why this is? Like I said, Amazon is the biggest offender right now and I’ve used it a lot since getting a vpn, so it’s not making sense to me.</p>
+<p><a href="https://www.reddit.com/r/VPN/comments/1ywoz5l/all_of_a_sudden_nothing_is_loading_with_my_vpn_why/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Anyone on here know how to use VPN to limit Qustodio?</title>
+      <link>https://www.reddit.com/r/VPN/comments/1yxuy1t/anyone_on_here_know_how_to_use_vpn_to_limit/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/VPN/comments/1yxuy1t/anyone_on_here_know_how_to_use_vpn_to_limit/</guid>
+      <comments>https://www.reddit.com/r/VPN/comments/1yxuy1t/anyone_on_here_know_how_to_use_vpn_to_limit/</comments>
+      <pubDate>Thu, 31 Dec 2026 04:30:11 +0000</pubDate>
+      <dc:creator>u/AfraidPackage3237</dc:creator>
+      <category>Help</category>
+      <description>Hey yall help is needed. I have some work arounds and stuff but my main issue is that whatever i type ends up on a "Searched Websites" on my mother's email and she checks it everytime. I saw a post or something tht was pretty vague about enabling a certain VPN that you can ask it to block Qustodio for some time before turning it back on. I've never put one on myself and am unsure how to. If anyone has suggestions or any other workaround that would be great. I have an iphone btw and all help is appreciated. Thanks.</description>
+      <content:encoded><![CDATA[<p>Hey yall help is needed. I have some work arounds and stuff but my main issue is that whatever i type ends up on a &quot;Searched Websites&quot; on my mother&#x27;s email and she checks it everytime. I saw a post or something tht was pretty vague about enabling a certain VPN that you can ask it to block Qustodio for some time before turning it back on. I&#x27;ve never put one on myself and am unsure how to. If anyone has suggestions or any other workaround that would be great. I have an iphone btw and all help is appreciated. Thanks.</p>
+<p><a href="https://www.reddit.com/r/VPN/comments/1yxuy1t/anyone_on_here_know_how_to_use_vpn_to_limit/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Certain VPN company Deleted my post</title>
+      <link>https://www.reddit.com/r/VPN/comments/1yuci2d/certain_vpn_company_deleted_my_post/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/VPN/comments/1yuci2d/certain_vpn_company_deleted_my_post/</guid>
+      <comments>https://www.reddit.com/r/VPN/comments/1yuci2d/certain_vpn_company_deleted_my_post/</comments>
+      <pubDate>Sat, 26 Dec 2026 22:38:38 +0000</pubDate>
+      <dc:creator>u/The_Unorthofox</dc:creator>
+      <category>Discussion</category>
+      <description>Hi All,
+
+Just wanting to share a story that I had today with a particular company. I haven't used the product for just under a year, I got a good deal on a year at the time, and was using it with a friend from overseas.
+
+I thought I had cancelled at the time, and in the past year have had some pretty traumatic life events happen, a lot of depression and financial hardship. Fast forward to today and I was charged $130 to an expired, cancelled credit card.
+
+I contacted support and pleaded my case, and gently asked for the possibility of a refund. I understand it is my fault for not realising I hadn't cancelled, and the responsibility in the end is entirely mine, but honestly the year I have been through; it was the last thing on my mind.
+
+They just said due to TOS they can't, but they can offer me 2 more years instead. They didn't want to hear any financial hardship woes, or come to a compromise. My bank was even more lenient and understanding than they were (wild).
+
+Just felt a little cold and lacking any kind of humanity. Essentially got $250 total out of me (which I know is nothing to most), which I have basically utilised none of. Hit me pretty hard during this period especially.
+
+I deleted my account and decided not to use them again. Regardless of the issue being on me, it still felt a bit awful when you are at the bottom.</description>
+      <content:encoded><![CDATA[<p>Hi All,</p>
+<p>Just wanting to share a story that I had today with a particular company. I haven&#x27;t used the product for just under a year, I got a good deal on a year at the time, and was using it with a friend from overseas.</p>
+<p>I thought I had cancelled at the time, and in the past year have had some pretty traumatic life events happen, a lot of depression and financial hardship. Fast forward to today and I was charged $130 to an expired, cancelled credit card.</p>
+<p>I contacted support and pleaded my case, and gently asked for the possibility of a refund. I understand it is my fault for not realising I hadn&#x27;t cancelled, and the responsibility in the end is entirely mine, but honestly the year I have been through; it was the last thing on my mind.</p>
+<p>They just said due to TOS they can&#x27;t, but they can offer me 2 more years instead. They didn&#x27;t want to hear any financial hardship woes, or come to a compromise. My bank was even more lenient and understanding than they were (wild).</p>
+<p>Just felt a little cold and lacking any kind of humanity. Essentially got $250 total out of me (which I know is nothing to most), which I have basically utilised none of. Hit me pretty hard during this period especially.</p>
+<p>I deleted my account and decided not to use them again. Regardless of the issue being on me, it still felt a bit awful when you are at the bottom.</p>
+<p><a href="https://www.reddit.com/r/VPN/comments/1yuci2d/certain_vpn_company_deleted_my_post/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Germany and VPN</title>
+      <link>https://www.reddit.com/r/VPN/comments/1ywbz2d/germany_and_vpn/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/VPN/comments/1ywbz2d/germany_and_vpn/</guid>
+      <comments>https://www.reddit.com/r/VPN/comments/1ywbz2d/germany_and_vpn/</comments>
+      <pubDate>Tue, 29 Dec 2026 09:38:55 +0000</pubDate>
+      <dc:creator>u/Specialist-Reason-62</dc:creator>
+      <category>Question</category>
+      <description>Hi everyone, i came to the Germany  for Christmas, but when i tried to get to some websites for work they don't work, can i use the VPN inside my Opera GX, to get to this websites or i will get fine (i at my brothers place so i don't want to give him a trouble)</description>
+      <content:encoded><![CDATA[<p>Hi everyone, i came to the Germany  for Christmas, but when i tried to get to some websites for work they don&#x27;t work, can i use the VPN inside my Opera GX, to get to this websites or i will get fine (i at my brothers place so i don&#x27;t want to give him a trouble)</p>
+<p><a href="https://www.reddit.com/r/VPN/comments/1ywbz2d/germany_and_vpn/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Work VPN set up</title>
+      <link>https://www.reddit.com/r/VPN/comments/1yvudw4/work_vpn_set_up/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/VPN/comments/1yvudw4/work_vpn_set_up/</guid>
+      <comments>https://www.reddit.com/r/VPN/comments/1yvudw4/work_vpn_set_up/</comments>
+      <pubDate>Mon, 28 Dec 2026 19:23:59 +0000</pubDate>
+      <dc:creator>u/ilovemets24</dc:creator>
+      <category>Question</category>
+      <description>Is there a way to set up my work VPN to my iPhone?</description>
+      <content:encoded><![CDATA[<p>Is there a way to set up my work VPN to my iPhone?</p>
+<p><a href="https://www.reddit.com/r/VPN/comments/1yvudw4/work_vpn_set_up/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>VPN connection issues</title>
+      <link>https://www.reddit.com/r/VPN/comments/1yu5o0q/vpn_connection_issues/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/VPN/comments/1yu5o0q/vpn_connection_issues/</guid>
+      <comments>https://www.reddit.com/r/VPN/comments/1yu5o0q/vpn_connection_issues/</comments>
+      <pubDate>Sat, 26 Dec 2026 17:31:13 +0000</pubDate>
+      <dc:creator>u/Inside-Log3332</dc:creator>
+      <category>Help</category>
+      <description>when i use any vpn, i always run into the same problem with the same protocols: IKEv2, Wireguard and UPD. When i connect to any of them they tell me to switch to another protocol or they dont connect at all and i want any of those 3 to work cuz they are the fastest please help. I can also show screenshots of the errors it gives me</description>
+      <content:encoded><![CDATA[<p>when i use any vpn, i always run into the same problem with the same protocols: IKEv2, Wireguard and UPD. When i connect to any of them they tell me to switch to another protocol or they dont connect at all and i want any of those 3 to work cuz they are the fastest please help. I can also show screenshots of the errors it gives me</p>
+<p><a href="https://www.reddit.com/r/VPN/comments/1yu5o0q/vpn_connection_issues/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Protocol connection issues</title>
+      <link>https://www.reddit.com/r/VPN/comments/1yuu402/protocol_connection_issues/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/VPN/comments/1yuu402/protocol_connection_issues/</guid>
+      <comments>https://www.reddit.com/r/VPN/comments/1yuu402/protocol_connection_issues/</comments>
+      <pubDate>Sun, 27 Dec 2026 14:48:50 +0000</pubDate>
+      <dc:creator>u/Inside-Log3332</dc:creator>
+      <category>Help</category>
+      <description>when i try to connect to UDP, IKEv2 or WireGuard they don’t connect on my router idk why can someone help with this?</description>
+      <content:encoded><![CDATA[<p>when i try to connect to UDP, IKEv2 or WireGuard they don’t connect on my router idk why can someone help with this?</p>
+<p><a href="https://www.reddit.com/r/VPN/comments/1yuu402/protocol_connection_issues/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Are free VPN apps like VPN Super Unlimited Proxy and Turbo safe to use on a new iPad?</title>
+      <link>https://www.reddit.com/r/VPN/comments/1yxdmus/are_free_vpn_apps_like_vpn_super_unlimited_proxy/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/VPN/comments/1yxdmus/are_free_vpn_apps_like_vpn_super_unlimited_proxy/</guid>
+      <comments>https://www.reddit.com/r/VPN/comments/1yxdmus/are_free_vpn_apps_like_vpn_super_unlimited_proxy/</comments>
+      <pubDate>Wed, 30 Dec 2026 15:55:19 +0000</pubDate>
+      <dc:creator>u/Ambitious_onee</dc:creator>
+      <category>Question</category>
+      <description>I want to binge-watch Netflix using a VPN, and I’ve come across free apps like VPN Super Unlimited Proxy, Turbo VPN, etc. They’re free to use with ads, although they do have certain conditions and permissions.I used to use these apps on my older iPad, but since I’ve got a new iPad now, I’m a little hesitant to install them again.Are these VPN apps actually safe? Can they compromise my privacy, collect personal data, or pose any security risks to my iPad?Would you recommend using them, or is it better to avoid free VPNs altogether? I’d appreciate hearing about your experiences and suggestions!</description>
+      <content:encoded><![CDATA[<p>I want to binge-watch Netflix using a VPN, and I’ve come across free apps like VPN Super Unlimited Proxy, Turbo VPN, etc. They’re free to use with ads, although they do have certain conditions and permissions.I used to use these apps on my older iPad, but since I’ve got a new iPad now, I’m a little hesitant to install them again.Are these VPN apps actually safe? Can they compromise my privacy, collect personal data, or pose any security risks to my iPad?Would you recommend using them, or is it better to avoid free VPNs altogether? I’d appreciate hearing about your experiences and suggestions!</p>
+<p><a href="https://www.reddit.com/r/VPN/comments/1yxdmus/are_free_vpn_apps_like_vpn_super_unlimited_proxy/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

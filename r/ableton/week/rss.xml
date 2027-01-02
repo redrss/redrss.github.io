@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/ableton: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/ableton/top/?t=week</link>
+    <description>The highest-scoring posts on r/ableton over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/ableton</category>
+    <lastBuildDate>Fri, 01 Jan 2027 22:24:55 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/ableton/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Goodbye 2026! 3 Free Max for Live Devices</title>
+      <link>https://www.reddit.com/r/ableton/comments/1ywidy8/goodbye_2026_3_free_max_for_live_devices/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ableton/comments/1ywidy8/goodbye_2026_3_free_max_for_live_devices/</guid>
+      <comments>https://www.reddit.com/r/ableton/comments/1ywidy8/goodbye_2026_3_free_max_for_live_devices/</comments>
+      <pubDate>Tue, 29 Dec 2026 15:11:39 +0000</pubDate>
+      <dc:creator>u/remo_devico</dc:creator>
+      <category>[Max for Live]</category>
+      <description>Another year of strange sounds is coming to an end.
+
+Thank you for downloading, playing and maybe even mistreating my instruments. To say goodbye to 2026,
+
+here are 3 free Max for Live devices for you.
+
+If you missed one, now is a good time.
+
+BOCODER (the newest)
+
+BOCODER (the newest)
+
+A vocoder turned inside out: your voice doesn't just speak through the synth, it plays it.
+
+Try this: hum one long note with CHORD on, then press FREEZE.
+
+→ https://www.remodevicocomposer.eu/maxforlive/bocoder/
+
+2. SPARTITO
+
+Sheet music inside Ableton Live. See your MIDI clip on a staff, write on it, and the clip changes with you.
+
+Try this: open one of your old clips and see what it looks like as a score.
+
+→ https://www.remodevicocomposer.eu/maxforlive/spartito/
+
+3. FRANKENSTEIN
+
+Load up to 30 samples and it stitches their fragments into one new sound that never existed before.
+
+Try this: mix voices, drums and field recordings, then switch from Monster to Grid.
+
+→ https://www.remodevicocomposer.eu/maxforlive/frankenstein/</description>
+      <content:encoded><![CDATA[<p>Another year of strange sounds is coming to an end.</p>
+<p>Thank you for downloading, playing and maybe even mistreating my instruments. To say goodbye to 2026,</p>
+<p>here are 3 free Max for Live devices for you.</p>
+<p>If you missed one, now is a good time.</p>
+<p>BOCODER (the newest)</p>
+<p>BOCODER (the newest)</p>
+<p>A vocoder turned inside out: your voice doesn&#x27;t just speak through the synth, it plays it.</p>
+<p>Try this: hum one long note with CHORD on, then press FREEZE.</p>
+<p>→ https://www.remodevicocomposer.eu/maxforlive/bocoder/</p>
+<p>2. SPARTITO</p>
+<p>Sheet music inside Ableton Live. See your MIDI clip on a staff, write on it, and the clip changes with you.</p>
+<p>Try this: open one of your old clips and see what it looks like as a score.</p>
+<p>→ https://www.remodevicocomposer.eu/maxforlive/spartito/</p>
+<p>3. FRANKENSTEIN</p>
+<p>Load up to 30 samples and it stitches their fragments into one new sound that never existed before.</p>
+<p>Try this: mix voices, drums and field recordings, then switch from Monster to Grid.</p>
+<p>→ https://www.remodevicocomposer.eu/maxforlive/frankenstein/</p>
+<p><a href="https://www.reddit.com/r/ableton/comments/1ywidy8/goodbye_2026_3_free_max_for_live_devices/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>(Mac Only) Made a virtually zero latency app to produce on Airpods, any interest ?</title>
+      <link>https://www.reddit.com/r/ableton/comments/1yv44vs/mac_only_made_a_virtually_zero_latency_app_to/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ableton/comments/1yv44vs/mac_only_made_a_virtually_zero_latency_app_to/</guid>
+      <comments>https://www.reddit.com/r/ableton/comments/1yv44vs/mac_only_made_a_virtually_zero_latency_app_to/</comments>
+      <pubDate>Sun, 27 Dec 2026 21:58:18 +0000</pubDate>
+      <dc:creator>u/TonightPhysical7754</dc:creator>
+      <category>[Tutorial]</category>
+      <description>Hi everyone,
+
+So i recently had to give back my studio headphones to my friend that lent them to me for the past 4 years (lol bless his soul) and long story short i embarked on a journey to try and vibe code my way into a zero latency way to produce on my Airpods Pro 2.
+
+As most of you might know the standard way of listening introduces about 150ms of latency or so which makes it impossible to produce decently with, and triggering midi in real-time is a big no no. I've then discovered that in Game Mode (Apple silicon only), there's a way for said latency to theoretically be brought down to much less than that. Currently it sits at around 30ms which is at the very very edge of the limit the human ear can start to notice delayed audio.
+
+Anyways i wasn't sure if anyone even wants to use their airpods to produce but i can see a gigantic benefit when On-The-Go, so  i'll leave the link for the Github in case someone wants to test or even audit this, but for me so far it's been wonderful.
+
+Let me know if you have feedback also or find any bugs that need fixing. Check the Readme for a better understanding of what's been coded into it.
+
+Cheers
+
+GitHub Repo
+
+EDIT 30/12: Added reference mode to get the audio from the AirPods closer to a reference audio through inline latency-free EQing based on 11 independent Airpod Pro 2 spectrogram studies found online.</description>
+      <content:encoded><![CDATA[<p>Hi everyone,</p>
+<p>So i recently had to give back my studio headphones to my friend that lent them to me for the past 4 years (lol bless his soul) and long story short i embarked on a journey to try and vibe code my way into a zero latency way to produce on my Airpods Pro 2.</p>
+<p>As most of you might know the standard way of listening introduces about 150ms of latency or so which makes it impossible to produce decently with, and triggering midi in real-time is a big no no. I&#x27;ve then discovered that in Game Mode (Apple silicon only), there&#x27;s a way for said latency to theoretically be brought down to much less than that. Currently it sits at around 30ms which is at the very very edge of the limit the human ear can start to notice delayed audio.</p>
+<p>Anyways i wasn&#x27;t sure if anyone even wants to use their airpods to produce but i can see a gigantic benefit when On-The-Go, so  i&#x27;ll leave the link for the Github in case someone wants to test or even audit this, but for me so far it&#x27;s been wonderful.</p>
+<p>Let me know if you have feedback also or find any bugs that need fixing. Check the Readme for a better understanding of what&#x27;s been coded into it.</p>
+<p>Cheers</p>
+<p>GitHub Repo</p>
+<p>EDIT 30/12: Added reference mode to get the audio from the AirPods closer to a reference audio through inline latency-free EQing based on 11 independent Airpod Pro 2 spectrogram studies found online.</p>
+<p><a href="https://www.reddit.com/r/ableton/comments/1yv44vs/mac_only_made_a_virtually_zero_latency_app_to/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Apparently somebody cracked the Ableton binary and fixed the PDC issue: and it was pretty easy 😬</title>
+      <link>https://www.reddit.com/r/ableton/comments/1yxgx1j/apparently_somebody_cracked_the_ableton_binary/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ableton/comments/1yxgx1j/apparently_somebody_cracked_the_ableton_binary/</guid>
+      <comments>https://www.reddit.com/r/ableton/comments/1yxgx1j/apparently_somebody_cracked_the_ableton_binary/</comments>
+      <pubDate>Wed, 30 Dec 2026 18:05:08 +0000</pubDate>
+      <dc:creator>u/Thick-Scene5700</dc:creator>
+      <category>[News]</category>
+      <description>https://youtu.be/EpTVd8PO3m4?is=hzwE1RkKdU6wIglY
+
+Interested in y’all’s thoughts on this. If it the issue was as simple as BATS says, that’s pretty embarrassing, and puts all the “it’s made for live performance; it’s really difficult; they would do it if they could” arguments to rest once and for all.
+
+This is beyond my coding knowledge so curious what people think.</description>
+      <content:encoded><![CDATA[<p>https://youtu.be/EpTVd8PO3m4?is=hzwE1RkKdU6wIglY</p>
+<p>Interested in y’all’s thoughts on this. If it the issue was as simple as BATS says, that’s pretty embarrassing, and puts all the “it’s made for live performance; it’s really difficult; they would do it if they could” arguments to rest once and for all.</p>
+<p>This is beyond my coding knowledge so curious what people think.</p>
+<p><a href="https://www.reddit.com/r/ableton/comments/1yxgx1j/apparently_somebody_cracked_the_ableton_binary/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Thanks for a great year, r/ableton ... 80 updates for Knobbler this year and going strong. Baby is gettin' all growed up!</title>
+      <link>https://www.reddit.com/r/ableton/comments/1ywnlao/thanks_for_a_great_year_rableton_80_updates_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ableton/comments/1ywnlao/thanks_for_a_great_year_rableton_80_updates_for/</guid>
+      <comments>https://www.reddit.com/r/ableton/comments/1ywnlao/thanks_for_a_great_year_rableton_80_updates_for/</comments>
+      <pubDate>Tue, 29 Dec 2026 18:38:51 +0000</pubDate>
+      <dc:creator>u/artsciencenature</dc:creator>
+      <category>[Max for Live]</category>
+      <description>ICYMI Knobbler is a free tablet / phone app + M4L device that gives you an efficient touch control surface for Ableton Live and/or Push 3 Standalone. I built it for myself starting 5 years ago because I love automation and was frustrated with not being able to switch projects easily and recall what knob on my BCR-2000 did, and didn't want to constrain myself with fixed assignments.
+
+The app and device talk over wired or wireless connections and no other software is required. Setup is a breeze - Just add the M4L device to your Live Set, open the app, tap the connection and go.
+
+FIRST, thanks to all my friends here in the r/ableton and r/knobbler communities, anyone who has reached out with excitement, frustration, or questions, and folks in the Ableton and Max Discords. I've really enjoyed this year, learned a ton, and met a lot of really cool people (that means you). 🫶🫶🫶
+
+Ok quick app rundown if you don't know yet...
+
+Knobbler - assignable faders, X-Ys, and buttons
+
+Knobbler - assignable faders, X-Ys, and buttons
+
+Bluhand - all params in current device, variations, chain mixer
+
+Bluhand - all params in current device, variations, chain mixer
+
+Clips - launch, record, rename, delete, etc
+
+Clips - launch, record, rename, delete, etc
+
+Mixer - swipable, automatable, crossfader-able
+
+Mixer - swipable, automatable, crossfader-able
+
+Split - two views of your choice
+
+Split - two views of your choice
+
+Also has group / track / device / chain navigation on the left (supports drag and drop reordering) and mixer strip on the right.
+
+I've updated Knobbler more than 80 times this year. Check it out: https://plugins.steinkamp.us/m4l-Knobbler4/timeline
+
+Get up and running literally in seconds. Mac / Windows / Push 3 Standalone, Live 12 / 13, tablets / phones, wired / wireless, Android / iOS / iPadOS. plugins.steinkamp.us for more infos. There's also 20+ cool free high quality open source M4L instruments, effects, utilities, modulators, sequencers there to 1-click download and check out.
+
+Knobbler is free to download and fully functional for 30 days. After that point, the Knobbler and Bluhand pages will continue to work, but the others require a one-time purchase (currently on sale thru Dec 31 for $13 USD) or subscription ($1/mo or $10/yr).
+
+I made Knobbler to keep me more in the flow when making music, and I'm so honored to be able to bring that feeling of connection to you and your music.
+
+Ok thanks again and peace out Abletonia!</description>
+      <content:encoded><![CDATA[<p>ICYMI Knobbler is a free tablet / phone app + M4L device that gives you an efficient touch control surface for Ableton Live and/or Push 3 Standalone. I built it for myself starting 5 years ago because I love automation and was frustrated with not being able to switch projects easily and recall what knob on my BCR-2000 did, and didn&#x27;t want to constrain myself with fixed assignments.</p>
+<p>The app and device talk over wired or wireless connections and no other software is required. Setup is a breeze - Just add the M4L device to your Live Set, open the app, tap the connection and go.</p>
+<p>FIRST, thanks to all my friends here in the r/ableton and r/knobbler communities, anyone who has reached out with excitement, frustration, or questions, and folks in the Ableton and Max Discords. I&#x27;ve really enjoyed this year, learned a ton, and met a lot of really cool people (that means you). 🫶🫶🫶</p>
+<p>Ok quick app rundown if you don&#x27;t know yet...</p>
+<p>Knobbler - assignable faders, X-Ys, and buttons</p>
+<p>Knobbler - assignable faders, X-Ys, and buttons</p>
+<p>Bluhand - all params in current device, variations, chain mixer</p>
+<p>Bluhand - all params in current device, variations, chain mixer</p>
+<p>Clips - launch, record, rename, delete, etc</p>
+<p>Clips - launch, record, rename, delete, etc</p>
+<p>Mixer - swipable, automatable, crossfader-able</p>
+<p>Mixer - swipable, automatable, crossfader-able</p>
+<p>Split - two views of your choice</p>
+<p>Split - two views of your choice</p>
+<p>Also has group / track / device / chain navigation on the left (supports drag and drop reordering) and mixer strip on the right.</p>
+<p>I&#x27;ve updated Knobbler more than 80 times this year. Check it out: https://plugins.steinkamp.us/m4l-Knobbler4/timeline</p>
+<p>Get up and running literally in seconds. Mac / Windows / Push 3 Standalone, Live 12 / 13, tablets / phones, wired / wireless, Android / iOS / iPadOS. plugins.steinkamp.us for more infos. There&#x27;s also 20+ cool free high quality open source M4L instruments, effects, utilities, modulators, sequencers there to 1-click download and check out.</p>
+<p>Knobbler is free to download and fully functional for 30 days. After that point, the Knobbler and Bluhand pages will continue to work, but the others require a one-time purchase (currently on sale thru Dec 31 for $13 USD) or subscription ($1/mo or $10/yr).</p>
+<p>I made Knobbler to keep me more in the flow when making music, and I&#x27;m so honored to be able to bring that feeling of connection to you and your music.</p>
+<p>Ok thanks again and peace out Abletonia!</p>
+<p><a href="https://www.reddit.com/r/ableton/comments/1ywnlao/thanks_for_a_great_year_rableton_80_updates_for/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I made a free, open source script that puts your Live set in any web browser (phone, tablet, computer)</title>
+      <link>https://www.reddit.com/r/ableton/comments/1yusg20/i_made_a_free_open_source_script_that_puts_your/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ableton/comments/1yusg20/i_made_a_free_open_source_script_that_puts_your/</guid>
+      <comments>https://www.reddit.com/r/ableton/comments/1yusg20/i_made_a_free_open_source_script_that_puts_your/</comments>
+      <pubDate>Sun, 27 Dec 2026 13:28:51 +0000</pubDate>
+      <dc:creator>u/DarkPapaX</dc:creator>
+      <category>[News]</category>
+      <description>I am the author, so this is my own project. It is free, MIT, no account, nothing to buy.
+
+It is a Remote Script: you copy one folder, choose it as a Control Surface, and scan a QR code. You get clips and scenes, a step grid that writes into the open MIDI clip, the mixer, the device you select in Live, and pages you build yourself by clicking parameters in Live.
+
+What I wanted: leave the laptop on stage, walk into the room, and mix from where people hear it.
+
+Film, 1 min 49: https://youtu.be/0WvMTiwXfIM
+
+The web page is only one use. The script gives every track, clip, device and parameter an address over OSC, so Max, Python or any OSCQuery software can read, write and follow the set. No Max for Live needed.
+
+Good to know:
+
+- Live 12.1 or later, macOS and Windows
+
+- the web page has only been tried on macOS so far, with an iPhone and an Android phone
+
+- anyone on your network who has the address can control the set, so use your own Wi-Fi on stage
+
+Code: https://github.com/gluon/LiveOSCQuery
+
+I would like to know how it behaves on your setup, above all on Windows, and how the faders feel over your Wi-Fi.</description>
+      <content:encoded><![CDATA[<p>I am the author, so this is my own project. It is free, MIT, no account, nothing to buy.</p>
+<p>It is a Remote Script: you copy one folder, choose it as a Control Surface, and scan a QR code. You get clips and scenes, a step grid that writes into the open MIDI clip, the mixer, the device you select in Live, and pages you build yourself by clicking parameters in Live.</p>
+<p>What I wanted: leave the laptop on stage, walk into the room, and mix from where people hear it.</p>
+<p>Film, 1 min 49: https://youtu.be/0WvMTiwXfIM</p>
+<p>The web page is only one use. The script gives every track, clip, device and parameter an address over OSC, so Max, Python or any OSCQuery software can read, write and follow the set. No Max for Live needed.</p>
+<p>Good to know:</p>
+<p>- Live 12.1 or later, macOS and Windows</p>
+<p>- the web page has only been tried on macOS so far, with an iPhone and an Android phone</p>
+<p>- anyone on your network who has the address can control the set, so use your own Wi-Fi on stage</p>
+<p>Code: https://github.com/gluon/LiveOSCQuery</p>
+<p>I would like to know how it behaves on your setup, above all on Windows, and how the faders feel over your Wi-Fi.</p>
+<p><a href="https://www.reddit.com/r/ableton/comments/1yusg20/i_made_a_free_open_source_script_that_puts_your/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What built-in features/shortcuts do you wish you knew about in Ableton when you were starting?</title>
+      <link>https://www.reddit.com/r/ableton/comments/1yv0cwt/what_builtin_featuresshortcuts_do_you_wish_you/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ableton/comments/1yv0cwt/what_builtin_featuresshortcuts_do_you_wish_you/</guid>
+      <comments>https://www.reddit.com/r/ableton/comments/1yv0cwt/what_builtin_featuresshortcuts_do_you_wish_you/</comments>
+      <pubDate>Sun, 27 Dec 2026 19:13:48 +0000</pubDate>
+      <dc:creator>u/QuickNature</dc:creator>
+      <category>[Question]</category>
+      <description>Could be as simple as uncommon-ish keyboard shortcuts, or clicking patterns that could be useful. Could be specific to synthesisizers, or some built-in feature for drums. I am interested in convenience features as much as cool little nuggets of knowledge as well.
+
+Thank you in advance for any information or insight you provide!</description>
+      <content:encoded><![CDATA[<p>Could be as simple as uncommon-ish keyboard shortcuts, or clicking patterns that could be useful. Could be specific to synthesisizers, or some built-in feature for drums. I am interested in convenience features as much as cool little nuggets of knowledge as well.</p>
+<p>Thank you in advance for any information or insight you provide!</p>
+<p><a href="https://www.reddit.com/r/ableton/comments/1yv0cwt/what_builtin_featuresshortcuts_do_you_wish_you/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What are your go to plugins?</title>
+      <link>https://www.reddit.com/r/ableton/comments/1yuge5v/what_are_your_go_to_plugins/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ableton/comments/1yuge5v/what_are_your_go_to_plugins/</guid>
+      <comments>https://www.reddit.com/r/ableton/comments/1yuge5v/what_are_your_go_to_plugins/</comments>
+      <pubDate>Sun, 27 Dec 2026 01:49:32 +0000</pubDate>
+      <dc:creator>u/bleu__1</dc:creator>
+      <category>[Question]</category>
+      <description>Looking to make my music sound better.
+
+Edit: I enjoy the stock plugins on ableton.</description>
+      <content:encoded><![CDATA[<p>Looking to make my music sound better.</p>
+<p>Edit: I enjoy the stock plugins on ableton.</p>
+<p><a href="https://www.reddit.com/r/ableton/comments/1yuge5v/what_are_your_go_to_plugins/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How long did it take you to grasp the basics?</title>
+      <link>https://www.reddit.com/r/ableton/comments/1yw5k4o/how_long_did_it_take_you_to_grasp_the_basics/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ableton/comments/1yw5k4o/how_long_did_it_take_you_to_grasp_the_basics/</guid>
+      <comments>https://www.reddit.com/r/ableton/comments/1yw5k4o/how_long_did_it_take_you_to_grasp_the_basics/</comments>
+      <pubDate>Tue, 29 Dec 2026 03:37:20 +0000</pubDate>
+      <dc:creator>u/pesver27</dc:creator>
+      <category>[Question]</category>
+      <description>TLDR: I have no experience in electronic music production. How long does it take to learn the basics? Defined as e.g. creating a simple song with a few tracks and a few basic sound edits?
+
+The details…
+
+So I’ve been a drummer for a long time. I hit things and then they make noises…
+
+Recently I’ve been wanting to have a go at making simple songs. Mostly so I can add my drums on my ekit with. Jam along. Maybe record it all together if it sounds good. Like pretty simple synth based songs for example.
+
+I was considering a Groovebox kind of device and have been in a rabbit hole with that. Yamaha Seqtrak, Orchid (love the look of this thing, but the price…), HiChord, Roland J6, etc. Something to get a melody down and start creating. However, I think ultimately I’m going to hit a brick wall with it at some point as composing a ‘song’ with multiple elements get fiddly.
+
+Which leads me back to a DAW. Admittedly wanted to avoid this originally (mostly because of screen time all day at work, so wanted something more tactile and pick up and play, and of course I’m a drummer so I’m used to a more tactile experience with music). However, I think I’ve come to the conclusion that it’s a trade off I’m willing to make, so I can actually create what I want to create. Again, looking at tutorials with seqtrak, it is possible, but just doesn’t seem intuitive and feel like it would frustrate me.
+
+I also know I can add things like the Orchid VST later on for much cheaper than the actual device. I also know that I can add midi devices to make it more of a tactile experience once I’ve learned the basics.
+
+So my question to you: if I want to kind of replicate the simplicity of a Groovebox like the seqtrak, but have the bonus of it being easier to make a song, how long do you think it will take me to get to that point? I did see Ableton Live 13 will have a step sequencer, which looks similar to building in a groovebox which should help also.</description>
+      <content:encoded><![CDATA[<p>TLDR: I have no experience in electronic music production. How long does it take to learn the basics? Defined as e.g. creating a simple song with a few tracks and a few basic sound edits?</p>
+<p>The details…</p>
+<p>So I’ve been a drummer for a long time. I hit things and then they make noises…</p>
+<p>Recently I’ve been wanting to have a go at making simple songs. Mostly so I can add my drums on my ekit with. Jam along. Maybe record it all together if it sounds good. Like pretty simple synth based songs for example.</p>
+<p>I was considering a Groovebox kind of device and have been in a rabbit hole with that. Yamaha Seqtrak, Orchid (love the look of this thing, but the price…), HiChord, Roland J6, etc. Something to get a melody down and start creating. However, I think ultimately I’m going to hit a brick wall with it at some point as composing a ‘song’ with multiple elements get fiddly.</p>
+<p>Which leads me back to a DAW. Admittedly wanted to avoid this originally (mostly because of screen time all day at work, so wanted something more tactile and pick up and play, and of course I’m a drummer so I’m used to a more tactile experience with music). However, I think I’ve come to the conclusion that it’s a trade off I’m willing to make, so I can actually create what I want to create. Again, looking at tutorials with seqtrak, it is possible, but just doesn’t seem intuitive and feel like it would frustrate me.</p>
+<p>I also know I can add things like the Orchid VST later on for much cheaper than the actual device. I also know that I can add midi devices to make it more of a tactile experience once I’ve learned the basics.</p>
+<p>So my question to you: if I want to kind of replicate the simplicity of a Groovebox like the seqtrak, but have the bonus of it being easier to make a song, how long do you think it will take me to get to that point? I did see Ableton Live 13 will have a step sequencer, which looks similar to building in a groovebox which should help also.</p>
+<p><a href="https://www.reddit.com/r/ableton/comments/1yw5k4o/how_long_did_it_take_you_to_grasp_the_basics/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Free M4L Device: Entrain V1.1 - A polyphonic binaural synthesizer</title>
+      <link>https://www.reddit.com/r/ableton/comments/1yuf7tx/free_m4l_device_entrain_v11_a_polyphonic_binaural/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ableton/comments/1yuf7tx/free_m4l_device_entrain_v11_a_polyphonic_binaural/</guid>
+      <comments>https://www.reddit.com/r/ableton/comments/1yuf7tx/free_m4l_device_entrain_v11_a_polyphonic_binaural/</comments>
+      <pubDate>Sun, 27 Dec 2026 00:49:18 +0000</pubDate>
+      <dc:creator>u/supertramp162</dc:creator>
+      <category>[Max for Live]</category>
+      <description>I’ve just finished an update to Entrain if anyone wants to try it out. Built around principles of auditory entrainment, Entrain generates subtle frequency and phase interactions between the left and right channels, creating binaural beats perceived within the listener's head. Rather than relying on conventional modulation sources, its evolving spatial behaviour emerges from the interaction of pitch, filtering and phase relationships.
+
+Featuring Binaural, Monaural and Isochronic functions inside polyphony. The device is completely free if anyone wants to try it and I'm always open to suggestions for future updates.
+
+Download link: https://maxforlive.com/library/device/18236/entrain</description>
+      <content:encoded><![CDATA[<p>I’ve just finished an update to Entrain if anyone wants to try it out. Built around principles of auditory entrainment, Entrain generates subtle frequency and phase interactions between the left and right channels, creating binaural beats perceived within the listener&#x27;s head. Rather than relying on conventional modulation sources, its evolving spatial behaviour emerges from the interaction of pitch, filtering and phase relationships.</p>
+<p>Featuring Binaural, Monaural and Isochronic functions inside polyphony. The device is completely free if anyone wants to try it and I&#x27;m always open to suggestions for future updates.</p>
+<p>Download link: https://maxforlive.com/library/device/18236/entrain</p>
+<p><a href="https://www.reddit.com/r/ableton/comments/1yuf7tx/free_m4l_device_entrain_v11_a_polyphonic_binaural/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I made an unofficial Mac tool that fixes the PDC issue in Live 12 (open source, looking for testers)</title>
+      <link>https://www.reddit.com/r/ableton/comments/1yxu5bu/i_made_an_unofficial_mac_tool_that_fixes_the_pdc/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ableton/comments/1yxu5bu/i_made_an_unofficial_mac_tool_that_fixes_the_pdc/</guid>
+      <comments>https://www.reddit.com/r/ableton/comments/1yxu5bu/i_made_an_unofficial_mac_tool_that_fixes_the_pdc/</comments>
+      <pubDate>Thu, 31 Dec 2026 03:48:29 +0000</pubDate>
+      <dc:creator>u/Traditional_Dog9212</dc:creator>
+      <category>[Tech Help MacOS]</category>
+      <description>The idea and the original Windows mod are by BATs; all credit to them. I just got it working on Mac.
+
+Live 12.4.15, Apple Silicon only. You open Live through a small app; nothing in your Live install gets changed.
+
+VST3 works here. VST2 and some stock devices (Echo, Delay, Auto Filter...) are in but barely tested, and on some installs macOS might block it. It's unofficial and experimental, so save your set first. I used AI for a good part of the code; the source is all there:
+
+https://github.com/anonymabletonlover-a11y/pdc-align-mac
+
+I did a null test on my setup, and it came out fine. If you try it with other plugins, post what you get, good or bad.
+
+UPD
+
+I've made an update that isn't tied to a specific version of Ableton 12, and I've fixed a few other things: there's an option that lets you load audio tracks into a project faster, and it also opens projects faster when there are a lot of audio tracks. This will be useful for anyone who mixes in Ableton. I’ll be uploading the update to GitHub soon.
+
+UPD 2. Patch updated. Happy New Year, everyone</description>
+      <content:encoded><![CDATA[<p>The idea and the original Windows mod are by BATs; all credit to them. I just got it working on Mac.</p>
+<p>Live 12.4.15, Apple Silicon only. You open Live through a small app; nothing in your Live install gets changed.</p>
+<p>VST3 works here. VST2 and some stock devices (Echo, Delay, Auto Filter...) are in but barely tested, and on some installs macOS might block it. It&#x27;s unofficial and experimental, so save your set first. I used AI for a good part of the code; the source is all there:</p>
+<p>https://github.com/anonymabletonlover-a11y/pdc-align-mac</p>
+<p>I did a null test on my setup, and it came out fine. If you try it with other plugins, post what you get, good or bad.</p>
+<p>UPD</p>
+<p>I&#x27;ve made an update that isn&#x27;t tied to a specific version of Ableton 12, and I&#x27;ve fixed a few other things: there&#x27;s an option that lets you load audio tracks into a project faster, and it also opens projects faster when there are a lot of audio tracks. This will be useful for anyone who mixes in Ableton. I’ll be uploading the update to GitHub soon.</p>
+<p>UPD 2. Patch updated. Happy New Year, everyone</p>
+<p><a href="https://www.reddit.com/r/ableton/comments/1yxu5bu/i_made_an_unofficial_mac_tool_that_fixes_the_pdc/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

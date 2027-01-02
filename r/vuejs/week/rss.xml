@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/vuejs: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/vuejs/top/?t=week</link>
+    <description>The highest-scoring posts on r/vuejs over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/vuejs</category>
+    <lastBuildDate>Sat, 02 Jan 2027 13:27:56 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/vuejs/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenVue 2.0 RC is out: the PrimeVue fork now runs on the Composition API</title>
+      <link>https://www.reddit.com/r/vuejs/comments/1yvsr8r/openvue_20_rc_is_out_the_primevue_fork_now_runs/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vuejs/comments/1yvsr8r/openvue_20_rc_is_out_the_primevue_fork_now_runs/</guid>
+      <comments>https://www.reddit.com/r/vuejs/comments/1yvsr8r/openvue_20_rc_is_out_the_primevue_fork_now_runs/</comments>
+      <pubDate>Mon, 28 Dec 2026 18:19:33 +0000</pubDate>
+      <dc:creator>u/sane6120</dc:creator>
+      <description>It's been a quiet three months from us here, but not in the repo. Five releases later, 2.0 is close. For context if you missed the previous threads: OpenVue is an MIT licensed fork of PrimeVue 4.5.5, with 80+ components for Vue 3 and Nuxt. The first 2.0 release candidate is now on npm, with about 160 component files rewritten in the Composition API. If you only use them in templates, very little should change, and your own code can stay on the Options API.
+
+What we promised in the 1.0 post, and where it is now
+
+Volt. Back as OpenVolt.
+
+Volt. Back as OpenVolt.
+
+A new theme (Nide).
+
+A new theme (Nide).
+
+Composition API. Done, and in the RC.
+
+Composition API. Done, and in the RC.
+
+TypeScript source and Vapor. Not there yet. The rewrite had to come first.
+
+TypeScript source and Vapor. Not there yet. The rewrite had to come first.
+
+Performance This was our other big focus, and it's already in stable 1.3:
+
+Selecting all of 100,000 options in MultiSelect no longer freezes the page.
+
+Selecting all of 100,000 options in MultiSelect no longer freezes the page.
+
+DataTable, PickList and OrderList stay fast with many selected rows.
+
+DataTable, PickList and OrderList stay fast with many selected rows.
+
+MultiSelect, TreeSelect and Tree open faster with large lists.
+
+MultiSelect, TreeSelect and Tree open faster with large lists.
+
+We also fixed a lot of bugs.
+
+The project keeps growing
+
+Help us test the RC
+
+Before 2.0 becomes latest, we want it tested in as many real projects as possible. If you have one, try it on a branch:
+
+npm install vue@^3.5 openvue@rc u/openvue/themes@rc
+
+Tell us what broke, or that nothing did. Both help. For production, stay on 1.3.
+
+Thank you
+
+A huge thank you to everyone who has sent a PR, reported a bug, tested an early build or shared an idea, and to everyone who trusted OpenVue enough to use it in their own project. More than 20 people have contributed so far, and many of the fixes in these releases came from you.
+
+We're not stopping at 2.0. A lot of what we've shipped started as somebody's issue or comment, so tell us what you'd like to see next.
+
+Docs: https://openvue.dev
+
+Docs: https://openvue.dev
+
+Release notes (2.0 RC): https://github.com/openvi-foundation/openvue/releases/tag/2.0.0-rc.0
+
+Release notes (2.0 RC): https://github.com/openvi-foundation/openvue/releases/tag/2.0.0-rc.0
+
+Release notes (1.3): https://github.com/openvi-foundation/openvue/releases/tag/1.3.0
+
+Release notes (1.3): https://github.com/openvi-foundation/openvue/releases/tag/1.3.0
+
+Discussion: https://github.com/orgs/openvi-foundation/discussions/778
+
+Discussion: https://github.com/orgs/openvi-foundation/discussions/778
+
+Article about the 2.0 RC: https://openvi.dev/articles/openvue-2-0-0-rc-composition-api
+
+Article about the 2.0 RC: https://openvi.dev/articles/openvue-2-0-0-rc-composition-api</description>
+      <content:encoded><![CDATA[<p>It&#x27;s been a quiet three months from us here, but not in the repo. Five releases later, 2.0 is close. For context if you missed the previous threads: OpenVue is an MIT licensed fork of PrimeVue 4.5.5, with 80+ components for Vue 3 and Nuxt. The first 2.0 release candidate is now on npm, with about 160 component files rewritten in the Composition API. If you only use them in templates, very little should change, and your own code can stay on the Options API.</p>
+<p>What we promised in the 1.0 post, and where it is now</p>
+<p>Volt. Back as OpenVolt.</p>
+<p>Volt. Back as OpenVolt.</p>
+<p>A new theme (Nide).</p>
+<p>A new theme (Nide).</p>
+<p>Composition API. Done, and in the RC.</p>
+<p>Composition API. Done, and in the RC.</p>
+<p>TypeScript source and Vapor. Not there yet. The rewrite had to come first.</p>
+<p>TypeScript source and Vapor. Not there yet. The rewrite had to come first.</p>
+<p>Performance This was our other big focus, and it&#x27;s already in stable 1.3:</p>
+<p>Selecting all of 100,000 options in MultiSelect no longer freezes the page.</p>
+<p>Selecting all of 100,000 options in MultiSelect no longer freezes the page.</p>
+<p>DataTable, PickList and OrderList stay fast with many selected rows.</p>
+<p>DataTable, PickList and OrderList stay fast with many selected rows.</p>
+<p>MultiSelect, TreeSelect and Tree open faster with large lists.</p>
+<p>MultiSelect, TreeSelect and Tree open faster with large lists.</p>
+<p>We also fixed a lot of bugs.</p>
+<p>The project keeps growing</p>
+<p>Help us test the RC</p>
+<p>Before 2.0 becomes latest, we want it tested in as many real projects as possible. If you have one, try it on a branch:</p>
+<p>npm install vue@^3.5 openvue@rc u/openvue/themes@rc</p>
+<p>Tell us what broke, or that nothing did. Both help. For production, stay on 1.3.</p>
+<p>Thank you</p>
+<p>A huge thank you to everyone who has sent a PR, reported a bug, tested an early build or shared an idea, and to everyone who trusted OpenVue enough to use it in their own project. More than 20 people have contributed so far, and many of the fixes in these releases came from you.</p>
+<p>We&#x27;re not stopping at 2.0. A lot of what we&#x27;ve shipped started as somebody&#x27;s issue or comment, so tell us what you&#x27;d like to see next.</p>
+<p>Docs: https://openvue.dev</p>
+<p>Docs: https://openvue.dev</p>
+<p>Release notes (2.0 RC): https://github.com/openvi-foundation/openvue/releases/tag/2.0.0-rc.0</p>
+<p>Release notes (2.0 RC): https://github.com/openvi-foundation/openvue/releases/tag/2.0.0-rc.0</p>
+<p>Release notes (1.3): https://github.com/openvi-foundation/openvue/releases/tag/1.3.0</p>
+<p>Release notes (1.3): https://github.com/openvi-foundation/openvue/releases/tag/1.3.0</p>
+<p>Discussion: https://github.com/orgs/openvi-foundation/discussions/778</p>
+<p>Discussion: https://github.com/orgs/openvi-foundation/discussions/778</p>
+<p>Article about the 2.0 RC: https://openvi.dev/articles/openvue-2-0-0-rc-composition-api</p>
+<p>Article about the 2.0 RC: https://openvi.dev/articles/openvue-2-0-0-rc-composition-api</p>
+<p><a href="https://www.reddit.com/r/vuejs/comments/1yvsr8r/openvue_20_rc_is_out_the_primevue_fork_now_runs/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>dark mode version of the ripple effect i made for my icon library</title>
+      <link>https://www.reddit.com/r/vuejs/comments/1yyd1yi/dark_mode_version_of_the_ripple_effect_i_made_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vuejs/comments/1yyd1yi/dark_mode_version_of_the_ripple_effect_i_made_for/</guid>
+      <comments>https://www.reddit.com/r/vuejs/comments/1yyd1yi/dark_mode_version_of_the_ripple_effect_i_made_for/</comments>
+      <pubDate>Thu, 31 Dec 2026 20:13:56 +0000</pubDate>
+      <dc:creator>u/Low_Cable2610</dc:creator>
+      <description>dark mode version of the ripple effect i made for my icon library</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/dark-mode-version-of-the-ripple-effect-i-made-for-my-icon-v0-Y3liaDZpam1jeWFpMXrdwSKJxEpEwQzDXi2AyK1OMm1ZtB7EpwCVaJyYFOQe.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=cc22ec6136f3279e156db3b0df87d6d03ec6bd4f" alt="dark mode version of the ripple effect i made for my icon library"></p>
+<p><a href="https://www.reddit.com/r/vuejs/comments/1yyd1yi/dark_mode_version_of_the_ripple_effect_i_made_for/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/dark-mode-version-of-the-ripple-effect-i-made-for-my-icon-v0-Y3liaDZpam1jeWFpMXrdwSKJxEpEwQzDXi2AyK1OMm1ZtB7EpwCVaJyYFOQe.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=cc22ec6136f3279e156db3b0df87d6d03ec6bd4f" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/dark-mode-version-of-the-ripple-effect-i-made-for-my-icon-v0-Y3liaDZpam1jeWFpMXrdwSKJxEpEwQzDXi2AyK1OMm1ZtB7EpwCVaJyYFOQe.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=cc22ec6136f3279e156db3b0df87d6d03ec6bd4f" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/dark-mode-version-of-the-ripple-effect-i-made-for-my-icon-v0-Y3liaDZpam1jeWFpMXrdwSKJxEpEwQzDXi2AyK1OMm1ZtB7EpwCVaJyYFOQe.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=cc22ec6136f3279e156db3b0df87d6d03ec6bd4f"/>
+    </item>
+    <item>
+      <title>ShadTable now supports Vuejs, and I'd love your feedback</title>
+      <link>https://www.reddit.com/r/vuejs/comments/1ywpslg/shadtable_now_supports_vuejs_and_id_love_your/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vuejs/comments/1ywpslg/shadtable_now_supports_vuejs_and_id_love_your/</guid>
+      <comments>https://www.reddit.com/r/vuejs/comments/1ywpslg/shadtable_now_supports_vuejs_and_id_love_your/</comments>
+      <pubDate>Tue, 29 Dec 2026 20:05:01 +0000</pubDate>
+      <dc:creator>u/Asta-2777</dc:creator>
+      <description>Hey everyone, ShadTable author here !
+
+I recently shared the Vuejs version of ShadTable, a free, open-source collection of table examples.
+
+It's been a pleasure contributing to the Vue community, and I'd love to hear some honest feedback from you all.
+
+What are the library's weak points ?
+
+What are the library's weak points ?
+
+Are there any features or table examples you'd like to see?
+
+Are there any features or table examples you'd like to see?
+
+What could make the developer experience better?
+
+What could make the developer experience better?
+
+Any feedback, positive or negative, is welcome. It'll help me decide what to prioritize next.
+
+Thanks!</description>
+      <content:encoded><![CDATA[<p>Hey everyone, ShadTable author here !</p>
+<p>I recently shared the Vuejs version of ShadTable, a free, open-source collection of table examples.</p>
+<p>It&#x27;s been a pleasure contributing to the Vue community, and I&#x27;d love to hear some honest feedback from you all.</p>
+<p>What are the library&#x27;s weak points ?</p>
+<p>What are the library&#x27;s weak points ?</p>
+<p>Are there any features or table examples you&#x27;d like to see?</p>
+<p>Are there any features or table examples you&#x27;d like to see?</p>
+<p>What could make the developer experience better?</p>
+<p>What could make the developer experience better?</p>
+<p>Any feedback, positive or negative, is welcome. It&#x27;ll help me decide what to prioritize next.</p>
+<p>Thanks!</p>
+<p><a href="https://www.reddit.com/r/vuejs/comments/1ywpslg/shadtable_now_supports_vuejs_and_id_love_your/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>my first github issue was a request for vue support</title>
+      <link>https://www.reddit.com/r/vuejs/comments/1yy9wss/my_first_github_issue_was_a_request_for_vue/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vuejs/comments/1yy9wss/my_first_github_issue_was_a_request_for_vue/</guid>
+      <comments>https://www.reddit.com/r/vuejs/comments/1yy9wss/my_first_github_issue_was_a_request_for_vue/</comments>
+      <pubDate>Thu, 31 Dec 2026 17:51:56 +0000</pubDate>
+      <dc:creator>u/hmmyeyen</dc:creator>
+      <description>my first github issue was a request for vue support</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/my-first-github-issue-was-a-request-for-vue-support-v0-MHNvMjN0dHBueGFpMesb13RC79TaXSgMc3z6csdD-ELCZb3515TSzyvgZyIA.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=5fab854749cf4e182344a3e031776dff75080754" alt="my first github issue was a request for vue support"></p>
+<p><a href="https://www.reddit.com/r/vuejs/comments/1yy9wss/my_first_github_issue_was_a_request_for_vue/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/my-first-github-issue-was-a-request-for-vue-support-v0-MHNvMjN0dHBueGFpMesb13RC79TaXSgMc3z6csdD-ELCZb3515TSzyvgZyIA.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=5fab854749cf4e182344a3e031776dff75080754" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/my-first-github-issue-was-a-request-for-vue-support-v0-MHNvMjN0dHBueGFpMesb13RC79TaXSgMc3z6csdD-ELCZb3515TSzyvgZyIA.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=5fab854749cf4e182344a3e031776dff75080754" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/my-first-github-issue-was-a-request-for-vue-support-v0-MHNvMjN0dHBueGFpMesb13RC79TaXSgMc3z6csdD-ELCZb3515TSzyvgZyIA.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=5fab854749cf4e182344a3e031776dff75080754"/>
+    </item>
+    <item>
+      <title>I built a TradingView-compatible charting app with Vue 3, including a Pine Script engine that runs in the browser</title>
+      <link>https://www.reddit.com/r/vuejs/comments/1yxkody/i_built_a_tradingviewcompatible_charting_app_with/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vuejs/comments/1yxkody/i_built_a_tradingviewcompatible_charting_app_with/</guid>
+      <comments>https://www.reddit.com/r/vuejs/comments/1yxkody/i_built_a_tradingviewcompatible_charting_app_with/</comments>
+      <pubDate>Wed, 30 Dec 2026 20:34:41 +0000</pubDate>
+      <dc:creator>u/simwai</dc:creator>
+      <description>TradingView's free tier caps how many indicators a chart can show, and my strategy research kept hitting that cap. So I built the charting app myself. It is called DaChart, it is live at https://dachart.investomatico.com/app/ and the free tier stays free. Guest mode works without an account, so you can open it and put a script on a chart straight away.
+
+The front end is Vue 3 with Pinia. A small Hono service covers the parts that have to run while nobody has a tab open. The chart widget is Lightweight Charts. Three problems took most of December:
+
+Pine Script in the browser. DaChart runs Pine scripts client-side, which meant writing an interpreter that behaves the way TradingView's does in the places traders notice. The rule that caused the most work: scripts only ever see closed candles. A signal from bar t can act at the open of bar t+1 at the earliest, and higher-timeframe data only enters through completed candles. Getting request.security to respect that across timeframes was the fiddliest part of the whole build.
+
+History depth. A backtest over the visible window is worthless, so charts backfill 20,000 bars per request through CCXT exchange APIs. The strategy tester then runs over the full range, with real funding rates in the cost model. Funding left at zero flatters every long strategy, and I wanted the number I see to be the number I would have gotten.
+
+Alerts that survive a closed laptop. Price and script alerts run on the server, evaluated on closed bars. For now they deliver inside the app only. Webhooks and Telegram are not built yet, and I would rather say that here than let someone find out at 3 a.m.
+
+What is missing, stated plainly: there is no live order execution, and paper trading exists only on the staging build. The code is open source under AGPL-3.0, and the repo is public: https://github.com/simwai/dachart. December's last job was splitting the web god-files into stores and composables, so the repo shows the codebase after that pass. I built the app with Muse as my coding assistant, so a good part of the codebase is AI-written, and in places you can tell.
+
+Two questions for this sub. If you have shipped an interpreter or a canvas-heavy app in Vue, where did reactivity stop paying for itself and you dropped to plain objects? I hit that wall in the script engine and am curious how others draw the line. And if you try DaChart, tell me which of your Pine scripts breaks first. That list is effectively my roadmap.</description>
+      <content:encoded><![CDATA[<p>TradingView&#x27;s free tier caps how many indicators a chart can show, and my strategy research kept hitting that cap. So I built the charting app myself. It is called DaChart, it is live at https://dachart.investomatico.com/app/ and the free tier stays free. Guest mode works without an account, so you can open it and put a script on a chart straight away.</p>
+<p>The front end is Vue 3 with Pinia. A small Hono service covers the parts that have to run while nobody has a tab open. The chart widget is Lightweight Charts. Three problems took most of December:</p>
+<p>Pine Script in the browser. DaChart runs Pine scripts client-side, which meant writing an interpreter that behaves the way TradingView&#x27;s does in the places traders notice. The rule that caused the most work: scripts only ever see closed candles. A signal from bar t can act at the open of bar t+1 at the earliest, and higher-timeframe data only enters through completed candles. Getting request.security to respect that across timeframes was the fiddliest part of the whole build.</p>
+<p>History depth. A backtest over the visible window is worthless, so charts backfill 20,000 bars per request through CCXT exchange APIs. The strategy tester then runs over the full range, with real funding rates in the cost model. Funding left at zero flatters every long strategy, and I wanted the number I see to be the number I would have gotten.</p>
+<p>Alerts that survive a closed laptop. Price and script alerts run on the server, evaluated on closed bars. For now they deliver inside the app only. Webhooks and Telegram are not built yet, and I would rather say that here than let someone find out at 3 a.m.</p>
+<p>What is missing, stated plainly: there is no live order execution, and paper trading exists only on the staging build. The code is open source under AGPL-3.0, and the repo is public: https://github.com/simwai/dachart. December&#x27;s last job was splitting the web god-files into stores and composables, so the repo shows the codebase after that pass. I built the app with Muse as my coding assistant, so a good part of the codebase is AI-written, and in places you can tell.</p>
+<p>Two questions for this sub. If you have shipped an interpreter or a canvas-heavy app in Vue, where did reactivity stop paying for itself and you dropped to plain objects? I hit that wall in the script engine and am curious how others draw the line. And if you try DaChart, tell me which of your Pine scripts breaks first. That list is effectively my roadmap.</p>
+<p><a href="https://www.reddit.com/r/vuejs/comments/1yxkody/i_built_a_tradingviewcompatible_charting_app_with/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Vue.js devtools is rated about 2 stars on Chrome</title>
+      <link>https://www.reddit.com/r/vuejs/comments/1ywtjys/vuejs_devtools_is_rated_about_2_stars_on_chrome/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vuejs/comments/1ywtjys/vuejs_devtools_is_rated_about_2_stars_on_chrome/</guid>
+      <comments>https://www.reddit.com/r/vuejs/comments/1ywtjys/vuejs_devtools_is_rated_about_2_stars_on_chrome/</comments>
+      <pubDate>Tue, 29 Dec 2026 22:42:35 +0000</pubDate>
+      <dc:creator>u/gith630</dc:creator>
+      <description>the main vue.js devtools listing on chrome is rated about 2 stars, with 1M users. thats really low for something that big.
+
+is it the switch to v7 that dragged it down, or does it still break for people? which version are you actually running?
+
+(numbers from storetally.com, my site: https://storetally.com/chrome/nhdogjmejiglipccpnnnanhbledajbpd/vuejs-devtools)</description>
+      <content:encoded><![CDATA[<p>the main vue.js devtools listing on chrome is rated about 2 stars, with 1M users. thats really low for something that big.</p>
+<p>is it the switch to v7 that dragged it down, or does it still break for people? which version are you actually running?</p>
+<p>(numbers from storetally.com, my site: https://storetally.com/chrome/nhdogjmejiglipccpnnnanhbledajbpd/vuejs-devtools)</p>
+<p><a href="https://www.reddit.com/r/vuejs/comments/1ywtjys/vuejs_devtools_is_rated_about_2_stars_on_chrome/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Vitron 3.0 is out: build Electron desktop apps with Vue, now on Vite 8</title>
+      <link>https://www.reddit.com/r/vuejs/comments/1ywar34/vitron_30_is_out_build_electron_desktop_apps_with/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vuejs/comments/1ywar34/vitron_30_is_out_build_electron_desktop_apps_with/</guid>
+      <comments>https://www.reddit.com/r/vuejs/comments/1ywar34/vitron_30_is_out_build_electron_desktop_apps_with/</comments>
+      <pubDate>Tue, 29 Dec 2026 08:22:29 +0000</pubDate>
+      <dc:creator>u/Pakashi-kun</dc:creator>
+      <description>Vitron 3.0 is out: build Electron desktop apps with Vue, now on Vite 8</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/vxm4tfomkgai1.gif" alt="Vitron 3.0 is out: build Electron desktop apps with Vue, now on Vite 8"></p>
+<p><a href="https://www.reddit.com/r/vuejs/comments/1ywar34/vitron_30_is_out_build_electron_desktop_apps_with/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/vxm4tfomkgai1.gif" length="0" type="image/gif"/>
+      <media:content url="https://i.redd.it/vxm4tfomkgai1.gif" medium="image" type="image/gif"/>
+      <media:thumbnail url="https://i.redd.it/vxm4tfomkgai1.gif"/>
+    </item>
+    <item>
+      <title>I built a local app where AI agents prepare business tasks, and nothing goes out until you approve it</title>
+      <link>https://www.reddit.com/r/vuejs/comments/1yz1bfc/i_built_a_local_app_where_ai_agents_prepare/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vuejs/comments/1yz1bfc/i_built_a_local_app_where_ai_agents_prepare/</guid>
+      <comments>https://www.reddit.com/r/vuejs/comments/1yz1bfc/i_built_a_local_app_where_ai_agents_prepare/</comments>
+      <pubDate>Fri, 01 Jan 2027 18:37:24 +0000</pubDate>
+      <dc:creator>u/mahmu_tech</dc:creator>
+      <description>I built a local app where AI agents prepare business tasks, and nothing goes out until you approve it</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/i-built-a-local-app-where-ai-agents-prepare-business-tasks-v0-j3hoqgos94bi1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=41ca400073a39592122666f76da7e00d7c1cc2aa" alt="I built a local app where AI agents prepare business tasks, and nothing goes out until you approve it"></p>
+<p><a href="https://www.reddit.com/r/vuejs/comments/1yz1bfc/i_built_a_local_app_where_ai_agents_prepare/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/i-built-a-local-app-where-ai-agents-prepare-business-tasks-v0-j3hoqgos94bi1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=41ca400073a39592122666f76da7e00d7c1cc2aa" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/i-built-a-local-app-where-ai-agents-prepare-business-tasks-v0-j3hoqgos94bi1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=41ca400073a39592122666f76da7e00d7c1cc2aa" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/i-built-a-local-app-where-ai-agents-prepare-business-tasks-v0-j3hoqgos94bi1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=41ca400073a39592122666f76da7e00d7c1cc2aa"/>
+    </item>
+  </channel>
+</rss>

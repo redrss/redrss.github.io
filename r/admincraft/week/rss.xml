@@ -1,0 +1,359 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/admincraft: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/admincraft/top/?t=week</link>
+    <description>The highest-scoring posts on r/admincraft over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/admincraft</category>
+    <lastBuildDate>Sat, 02 Jan 2027 10:48:44 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/admincraft/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>i want a mini pc/server to host a modded minecraft server for my friends, any suggestions?</title>
+      <link>https://www.reddit.com/r/admincraft/comments/1yv8xm4/i_want_a_mini_pcserver_to_host_a_modded_minecraft/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/admincraft/comments/1yv8xm4/i_want_a_mini_pcserver_to_host_a_modded_minecraft/</guid>
+      <comments>https://www.reddit.com/r/admincraft/comments/1yv8xm4/i_want_a_mini_pcserver_to_host_a_modded_minecraft/</comments>
+      <pubDate>Mon, 28 Dec 2026 01:38:14 +0000</pubDate>
+      <dc:creator>u/ManonGaming</dc:creator>
+      <category>Help/Question</category>
+      <description>Hi! I need help. i know barely anything about IT, im more of a programmer and hardware is completely black magic to me. i was thinking about getting some kind of mini pc/server/insert some other technical term for a thingamajig that i can host a minecraft server on that could reliably hold up a pretty solid server.
+
+im not making the next hypixel but im not making an aternos server eithermy idea was to get a bunch of mods that would make minecraft feel new and fun and i would get preferably as many friends of mine as possible and we could just play together, maybe make groups and do some kind of roleplay even? i have no super specific expectations. (maybe something like a more closed, smaller and private QSMP?)my budget would be preferably up to ~150 usd, hopefully thats possible.
+
+also id appreciate if you managed to answer with something i could ctrl c ctrl v into a tech store search bar rather than "oh you want a single double X core RAM WAM ABC LGBT 682858rpm" where it makes sense to someone who knows what theyre doing but would lead your grandma to a stroke if she tried to analyze the words that you just said haha
+
+thanks in advance!! &lt;3</description>
+      <content:encoded><![CDATA[<p>Hi! I need help. i know barely anything about IT, im more of a programmer and hardware is completely black magic to me. i was thinking about getting some kind of mini pc/server/insert some other technical term for a thingamajig that i can host a minecraft server on that could reliably hold up a pretty solid server.</p>
+<p>im not making the next hypixel but im not making an aternos server eithermy idea was to get a bunch of mods that would make minecraft feel new and fun and i would get preferably as many friends of mine as possible and we could just play together, maybe make groups and do some kind of roleplay even? i have no super specific expectations. (maybe something like a more closed, smaller and private QSMP?)my budget would be preferably up to ~150 usd, hopefully thats possible.</p>
+<p>also id appreciate if you managed to answer with something i could ctrl c ctrl v into a tech store search bar rather than &quot;oh you want a single double X core RAM WAM ABC LGBT 682858rpm&quot; where it makes sense to someone who knows what theyre doing but would lead your grandma to a stroke if she tried to analyze the words that you just said haha</p>
+<p>thanks in advance!! &lt;3</p>
+<p><a href="https://www.reddit.com/r/admincraft/comments/1yv8xm4/i_want_a_mini_pcserver_to_host_a_modded_minecraft/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What can I do to keep death a punishment when enabeling keep_inventory?</title>
+      <link>https://www.reddit.com/r/admincraft/comments/1yz3hr2/what_can_i_do_to_keep_death_a_punishment_when/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/admincraft/comments/1yz3hr2/what_can_i_do_to_keep_death_a_punishment_when/</guid>
+      <comments>https://www.reddit.com/r/admincraft/comments/1yz3hr2/what_can_i_do_to_keep_death_a_punishment_when/</comments>
+      <pubDate>Fri, 01 Jan 2027 20:08:07 +0000</pubDate>
+      <dc:creator>u/1_hele_euro</dc:creator>
+      <category>Help/Question</category>
+      <description>I run a small server for my friends, where we decided to enable keep_inventory as we didn't want to lose our items in the lava anymore. But because of that, some players have started using it as fast traveling, which I'm not too fond off.
+
+I did have it announced as a "rule", but realistically, no one is getting punished by me for breaking the "don't use death to fast travel" rule because 1: How do I determine what is and isn't an accidental death and 2: I'm not gonna ban my friends from my server.
+
+So, I need something to keep it interesting. Using datapacks, I did create a semi-interesting dynamic health system, where players lose a heart permanently when they die, and can re-obtain said heart by crafting a Diamond Heart item to restore lost hearts. If they're already at 10 hearts, they can consume an additional 10 diamond hearts to gain double the base health.
+
+This was received very positively, but it's not quite what I am looking for. Players still sometimes jump in the lava to fast travel back to base, because the recipe is too cheap. I did try making it more expensive, but then the players who were not as skilled eventually ran out of Diamond Hearts to consume, causing a chain reaction of death and continuously loosing more hearts.
+
+What else can I do to either incentivize players to stop using death as fast travel, or create an alternative punishment for death?</description>
+      <content:encoded><![CDATA[<p>I run a small server for my friends, where we decided to enable keep_inventory as we didn&#x27;t want to lose our items in the lava anymore. But because of that, some players have started using it as fast traveling, which I&#x27;m not too fond off.</p>
+<p>I did have it announced as a &quot;rule&quot;, but realistically, no one is getting punished by me for breaking the &quot;don&#x27;t use death to fast travel&quot; rule because 1: How do I determine what is and isn&#x27;t an accidental death and 2: I&#x27;m not gonna ban my friends from my server.</p>
+<p>So, I need something to keep it interesting. Using datapacks, I did create a semi-interesting dynamic health system, where players lose a heart permanently when they die, and can re-obtain said heart by crafting a Diamond Heart item to restore lost hearts. If they&#x27;re already at 10 hearts, they can consume an additional 10 diamond hearts to gain double the base health.</p>
+<p>This was received very positively, but it&#x27;s not quite what I am looking for. Players still sometimes jump in the lava to fast travel back to base, because the recipe is too cheap. I did try making it more expensive, but then the players who were not as skilled eventually ran out of Diamond Hearts to consume, causing a chain reaction of death and continuously loosing more hearts.</p>
+<p>What else can I do to either incentivize players to stop using death as fast travel, or create an alternative punishment for death?</p>
+<p><a href="https://www.reddit.com/r/admincraft/comments/1yz3hr2/what_can_i_do_to_keep_death_a_punishment_when/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Your preferred land claiming plugin is..?</title>
+      <link>https://www.reddit.com/r/admincraft/comments/1yxv5oc/your_preferred_land_claiming_plugin_is/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/admincraft/comments/1yxv5oc/your_preferred_land_claiming_plugin_is/</guid>
+      <comments>https://www.reddit.com/r/admincraft/comments/1yxv5oc/your_preferred_land_claiming_plugin_is/</comments>
+      <pubDate>Thu, 31 Dec 2026 04:41:37 +0000</pubDate>
+      <dc:creator>u/elispython</dc:creator>
+      <category>Discussion</category>
+      <description>I'm in group discussion and feel the need for some experienced Minecrafters to give their two cents..
+
+When joining a server to play survival, which landn claiming plugin do you hope for and prefer? My personal favorite is Lands, i know lots of people like the golden shovel system (Grief Prevention).
+
+Please let me know 💞💞</description>
+      <content:encoded><![CDATA[<p>I&#x27;m in group discussion and feel the need for some experienced Minecrafters to give their two cents..</p>
+<p>When joining a server to play survival, which landn claiming plugin do you hope for and prefer? My personal favorite is Lands, i know lots of people like the golden shovel system (Grief Prevention).</p>
+<p>Please let me know 💞💞</p>
+<p><a href="https://www.reddit.com/r/admincraft/comments/1yxv5oc/your_preferred_land_claiming_plugin_is/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How Do You Manage Development and Staff for a Small Vanilla+ SMP?</title>
+      <link>https://www.reddit.com/r/admincraft/comments/1yws8e4/how_do_you_manage_development_and_staff_for_a/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/admincraft/comments/1yws8e4/how_do_you_manage_development_and_staff_for_a/</guid>
+      <comments>https://www.reddit.com/r/admincraft/comments/1yws8e4/how_do_you_manage_development_and_staff_for_a/</comments>
+      <pubDate>Tue, 29 Dec 2026 21:44:53 +0000</pubDate>
+      <dc:creator>u/Pretend-Most1647</dc:creator>
+      <category>Help/Question</category>
+      <description>Hey everyone! I've been running a small Vanilla+ survival server and have been working on expanding both the gameplay experience and the team behind it.
+
+I'm currently using Purpur, custom Java plugins, GitHub-based development, automated testing, scheduled updates, and backup safeguards.
+
+I'm curious how other small server owners handle things like:
+
+Organizing staff responsibilities.
+
+Organizing staff responsibilities.
+
+Testing custom features before deployment.
+
+Testing custom features before deployment.
+
+Balancing custom gameplay with vanilla survival.
+
+Balancing custom gameplay with vanilla survival.
+
+Improving player retention.
+
+Improving player retention.
+
+Finding reliable volunteers without overstaffing.
+
+Finding reliable volunteers without overstaffing.
+
+My goal is to maintain a friendly, close-knit community rather than build a large commercial server.
+
+I'd love to hear what's worked for other server owners, what mistakes you've made, and what you'd recommend avoiding.</description>
+      <content:encoded><![CDATA[<p>Hey everyone! I&#x27;ve been running a small Vanilla+ survival server and have been working on expanding both the gameplay experience and the team behind it.</p>
+<p>I&#x27;m currently using Purpur, custom Java plugins, GitHub-based development, automated testing, scheduled updates, and backup safeguards.</p>
+<p>I&#x27;m curious how other small server owners handle things like:</p>
+<p>Organizing staff responsibilities.</p>
+<p>Organizing staff responsibilities.</p>
+<p>Testing custom features before deployment.</p>
+<p>Testing custom features before deployment.</p>
+<p>Balancing custom gameplay with vanilla survival.</p>
+<p>Balancing custom gameplay with vanilla survival.</p>
+<p>Improving player retention.</p>
+<p>Improving player retention.</p>
+<p>Finding reliable volunteers without overstaffing.</p>
+<p>Finding reliable volunteers without overstaffing.</p>
+<p>My goal is to maintain a friendly, close-knit community rather than build a large commercial server.</p>
+<p>I&#x27;d love to hear what&#x27;s worked for other server owners, what mistakes you&#x27;ve made, and what you&#x27;d recommend avoiding.</p>
+<p><a href="https://www.reddit.com/r/admincraft/comments/1yws8e4/how_do_you_manage_development_and_staff_for_a/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Reasons to not add land claim plugin on Vanilla/Vanilla+ Server?</title>
+      <link>https://www.reddit.com/r/admincraft/comments/1yy56oi/reasons_to_not_add_land_claim_plugin_on/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/admincraft/comments/1yy56oi/reasons_to_not_add_land_claim_plugin_on/</guid>
+      <comments>https://www.reddit.com/r/admincraft/comments/1yy56oi/reasons_to_not_add_land_claim_plugin_on/</comments>
+      <pubDate>Thu, 31 Dec 2026 14:23:28 +0000</pubDate>
+      <dc:creator>u/Timely_Ad6310</dc:creator>
+      <category>Discussion</category>
+      <description>I'm creating my own vanilla/vanilla+ with griefing not being allowed, and some of my friends are saying that adding land claim plugin will make it non-vanilla.In my country there is a huge trend of vanilla+, non-whitelisted servers with griefing forbidden and without the land claim plugin, but most of them, i checked have a plugin that allows them to see who broke/griefed the blocks and plugin that allows them to restore those builds and items.
+
+And i'm curious, why not deal with griefing problem in it's root, by just adding land claim plugin?
+
+I've even interviewed one of such server admins and he told me:It will destroy the vanilla feel of the server, it's bad for performance (but plugin that logs every block is not?), and finally after i provided more arguments, he just told me that players won't know how to use it. It's not 2015-2016 and there tons of new easy-to-use land claim plugins anyways..
+
+I checked that server again after 2 months and the admin actually added worldguard, because he was a single moderator there and couldn't handle all the requests.So i'm curious what's your opinion on this? There so many servers that forbid griefing but do not have a claim system and i just don't get it, why add so much additional work for yourself by manually restoring people items instead of preventing griefing from happening in the first place?</description>
+      <content:encoded><![CDATA[<p>I&#x27;m creating my own vanilla/vanilla+ with griefing not being allowed, and some of my friends are saying that adding land claim plugin will make it non-vanilla.In my country there is a huge trend of vanilla+, non-whitelisted servers with griefing forbidden and without the land claim plugin, but most of them, i checked have a plugin that allows them to see who broke/griefed the blocks and plugin that allows them to restore those builds and items.</p>
+<p>And i&#x27;m curious, why not deal with griefing problem in it&#x27;s root, by just adding land claim plugin?</p>
+<p>I&#x27;ve even interviewed one of such server admins and he told me:It will destroy the vanilla feel of the server, it&#x27;s bad for performance (but plugin that logs every block is not?), and finally after i provided more arguments, he just told me that players won&#x27;t know how to use it. It&#x27;s not 2015-2016 and there tons of new easy-to-use land claim plugins anyways..</p>
+<p>I checked that server again after 2 months and the admin actually added worldguard, because he was a single moderator there and couldn&#x27;t handle all the requests.So i&#x27;m curious what&#x27;s your opinion on this? There so many servers that forbid griefing but do not have a claim system and i just don&#x27;t get it, why add so much additional work for yourself by manually restoring people items instead of preventing griefing from happening in the first place?</p>
+<p><a href="https://www.reddit.com/r/admincraft/comments/1yy56oi/reasons_to_not_add_land_claim_plugin_on/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How can make my local Minecraft server public for free?</title>
+      <link>https://www.reddit.com/r/admincraft/comments/1yxpmag/how_can_make_my_local_minecraft_server_public_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/admincraft/comments/1yxpmag/how_can_make_my_local_minecraft_server_public_for/</guid>
+      <comments>https://www.reddit.com/r/admincraft/comments/1yxpmag/how_can_make_my_local_minecraft_server_public_for/</comments>
+      <pubDate>Thu, 31 Dec 2026 00:07:55 +0000</pubDate>
+      <dc:creator>u/Seti7381</dc:creator>
+      <category>Help/Question</category>
+      <description>So I have a Minecraft server on Server Ubuntu, and I want to play with my classmates. When I tried to make it with PlayIt, ping was around 500ms and more (even 2500ms one time). My dad said that I should do it with cloudflared, but I don't know how to get server ip from there (Or I can't make a Minecraft server with a free plan of cloudflared?). I know I can use port tunneling (maybe, I don't know if my router supports it), but my day said that I shouldn't use port forwarding on my router. (I have a 1.21.11 Paper server)</description>
+      <content:encoded><![CDATA[<p>So I have a Minecraft server on Server Ubuntu, and I want to play with my classmates. When I tried to make it with PlayIt, ping was around 500ms and more (even 2500ms one time). My dad said that I should do it with cloudflared, but I don&#x27;t know how to get server ip from there (Or I can&#x27;t make a Minecraft server with a free plan of cloudflared?). I know I can use port tunneling (maybe, I don&#x27;t know if my router supports it), but my day said that I shouldn&#x27;t use port forwarding on my router. (I have a 1.21.11 Paper server)</p>
+<p><a href="https://www.reddit.com/r/admincraft/comments/1yxpmag/how_can_make_my_local_minecraft_server_public_for/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I run a 20–50 player server and am outgrowing shared hosting. What's next?</title>
+      <link>https://www.reddit.com/r/admincraft/comments/1yziux9/i_run_a_2050_player_server_and_am_outgrowing/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/admincraft/comments/1yziux9/i_run_a_2050_player_server_and_am_outgrowing/</guid>
+      <comments>https://www.reddit.com/r/admincraft/comments/1yziux9/i_run_a_2050_player_server_and_am_outgrowing/</comments>
+      <pubDate>Sat, 02 Jan 2027 09:13:30 +0000</pubDate>
+      <dc:creator>u/Cryptic_MC</dc:creator>
+      <category>Help/Question</category>
+      <description>I run a semi-anarchy, semi-vanilla Minecraft server averaging 20–30 players, with peaks around 50. It's a long-term, never-reset server that I started over a year ago.
+
+I've already had to trim uninhabited chunks once, reducing the world from 450GB to 100GB. It's now around 200GB, and exploration generates another 3–6GB per day. With a 200k world border, I'll likely need to keep trimming chunk trails periodically.
+
+I'm currently on PebbleHost Premium:
+
+8GB Paper server
+
+8GB Paper server
+
+2GB Velocity proxy
+
+2GB Velocity proxy
+
+1GB Limbo
+
+1GB Limbo
+
+28 plugins
+
+28 plugins
+
+EPYC 4465P node
+
+EPYC 4465P node
+
+I run 10 render distance and 8 simulation distance, along with ClearLag and other optimizations. Despite this, TPS sometimes drops to 10–16 with 20+ players.
+
+Storage is another issue. I have to request an unmetered storage whitelist every ~50GB, and twice a month my server gets randomly shut down because it needs to be whitelisted again.
+
+I don't think shared hosting is going to cut it much longer. I'm considering:
+
+OVH Kimsufi dedicated: Ryzen 5 5600X, 512GB NVMe, $72/month. Is this CPU sufficient?
+
+OVH Kimsufi dedicated: Ryzen 5 5600X, 512GB NVMe, $72/month. Is this CPU sufficient?
+
+Dedicated-resource VPS: Ideally Ryzen or comparable EPYC, but finding one with enough storage is difficult.
+
+Dedicated-resource VPS: Ideally Ryzen or comparable EPYC, but finding one with enough storage is difficult.
+
+Building a mini PC and colocating it: Would this make financial or performance sense?
+
+Building a mini PC and colocating it: Would this make financial or performance sense?
+
+My main priorities are single-core performance, dedicated CPU resources, and enough storage for continued world growth.
+
+What would you recommend?</description>
+      <content:encoded><![CDATA[<p>I run a semi-anarchy, semi-vanilla Minecraft server averaging 20–30 players, with peaks around 50. It&#x27;s a long-term, never-reset server that I started over a year ago.</p>
+<p>I&#x27;ve already had to trim uninhabited chunks once, reducing the world from 450GB to 100GB. It&#x27;s now around 200GB, and exploration generates another 3–6GB per day. With a 200k world border, I&#x27;ll likely need to keep trimming chunk trails periodically.</p>
+<p>I&#x27;m currently on PebbleHost Premium:</p>
+<p>8GB Paper server</p>
+<p>8GB Paper server</p>
+<p>2GB Velocity proxy</p>
+<p>2GB Velocity proxy</p>
+<p>1GB Limbo</p>
+<p>1GB Limbo</p>
+<p>28 plugins</p>
+<p>28 plugins</p>
+<p>EPYC 4465P node</p>
+<p>EPYC 4465P node</p>
+<p>I run 10 render distance and 8 simulation distance, along with ClearLag and other optimizations. Despite this, TPS sometimes drops to 10–16 with 20+ players.</p>
+<p>Storage is another issue. I have to request an unmetered storage whitelist every ~50GB, and twice a month my server gets randomly shut down because it needs to be whitelisted again.</p>
+<p>I don&#x27;t think shared hosting is going to cut it much longer. I&#x27;m considering:</p>
+<p>OVH Kimsufi dedicated: Ryzen 5 5600X, 512GB NVMe, $72/month. Is this CPU sufficient?</p>
+<p>OVH Kimsufi dedicated: Ryzen 5 5600X, 512GB NVMe, $72/month. Is this CPU sufficient?</p>
+<p>Dedicated-resource VPS: Ideally Ryzen or comparable EPYC, but finding one with enough storage is difficult.</p>
+<p>Dedicated-resource VPS: Ideally Ryzen or comparable EPYC, but finding one with enough storage is difficult.</p>
+<p>Building a mini PC and colocating it: Would this make financial or performance sense?</p>
+<p>Building a mini PC and colocating it: Would this make financial or performance sense?</p>
+<p>My main priorities are single-core performance, dedicated CPU resources, and enough storage for continued world growth.</p>
+<p>What would you recommend?</p>
+<p><a href="https://www.reddit.com/r/admincraft/comments/1yziux9/i_run_a_2050_player_server_and_am_outgrowing/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>New Project Megathread</title>
+      <link>https://www.reddit.com/r/admincraft/comments/1yytyl5/new_project_megathread/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/admincraft/comments/1yytyl5/new_project_megathread/</guid>
+      <comments>https://www.reddit.com/r/admincraft/comments/1yytyl5/new_project_megathread/</comments>
+      <pubDate>Fri, 01 Jan 2027 13:03:17 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <category>New Project Megathread</category>
+      <description>Welcome to r/Admincraft’s New Project Megathread!
+
+To prevent the massive number of new projects from overwhelming the subreddit, all new projects (younger than 3 months old) may only be posted here.
+
+A new megathread just like this one will be posted automatically every Friday.
+
+A new megathread just like this one will be posted automatically every Friday.
+
+New comments/posts can be made within this thread on ANY day of the week. You do not have to wait until Friday to share your new project in the megathread.
+
+New comments/posts can be made within this thread on ANY day of the week. You do not have to wait until Friday to share your new project in the megathread.
+
+Standalone new project posts will be removed and the author will be redirected to post in the megathread of the week.
+
+Standalone new project posts will be removed and the author will be redirected to post in the megathread of the week.
+
+To find past New Project Megathreads, just use this search.
+
+Please keep all our other rules in mind as well, including all terms of Rule 8:
+
+The project is completely free to use with no restrictions, and has no monetization, including monetization that requires the user to pay money for full or superior functionality or access. Patreon is fine as long as it is entirely optional. Ads are also fine.
+
+The project is completely free to use with no restrictions, and has no monetization, including monetization that requires the user to pay money for full or superior functionality or access. Patreon is fine as long as it is entirely optional. Ads are also fine.
+
+The project does not link to a different monetized project.
+
+The project does not link to a different monetized project.
+
+The project is source-available. An open-source license is appreciated but not required.
+
+The project is source-available. An open-source license is appreciated but not required.
+
+The project is older than 3 months old, high-quality and created with care.
+
+The project is older than 3 months old, high-quality and created with care.
+
+We recommend using the following template (or including this information) in your top-level comment:
+
+* **Repo Link:** (GitHub, GitLab, Codeberg, etc.)
+
+* **Description:** (What does it do? What problem does it solve? What features are included? How is it beneficial for users who may try it?)
+
+* **LLM Disclosure:** This disclosure must include the LLM used, the way it was used, and how much it was used (e.g. vibe coding versus prompt engineering). Please be transparent. If no LLMs were used, please state that.```
+
+Thank you!</description>
+      <content:encoded><![CDATA[<p>Welcome to r/Admincraft’s New Project Megathread!</p>
+<p>To prevent the massive number of new projects from overwhelming the subreddit, all new projects (younger than 3 months old) may only be posted here.</p>
+<p>A new megathread just like this one will be posted automatically every Friday.</p>
+<p>A new megathread just like this one will be posted automatically every Friday.</p>
+<p>New comments/posts can be made within this thread on ANY day of the week. You do not have to wait until Friday to share your new project in the megathread.</p>
+<p>New comments/posts can be made within this thread on ANY day of the week. You do not have to wait until Friday to share your new project in the megathread.</p>
+<p>Standalone new project posts will be removed and the author will be redirected to post in the megathread of the week.</p>
+<p>Standalone new project posts will be removed and the author will be redirected to post in the megathread of the week.</p>
+<p>To find past New Project Megathreads, just use this search.</p>
+<p>Please keep all our other rules in mind as well, including all terms of Rule 8:</p>
+<p>The project is completely free to use with no restrictions, and has no monetization, including monetization that requires the user to pay money for full or superior functionality or access. Patreon is fine as long as it is entirely optional. Ads are also fine.</p>
+<p>The project is completely free to use with no restrictions, and has no monetization, including monetization that requires the user to pay money for full or superior functionality or access. Patreon is fine as long as it is entirely optional. Ads are also fine.</p>
+<p>The project does not link to a different monetized project.</p>
+<p>The project does not link to a different monetized project.</p>
+<p>The project is source-available. An open-source license is appreciated but not required.</p>
+<p>The project is source-available. An open-source license is appreciated but not required.</p>
+<p>The project is older than 3 months old, high-quality and created with care.</p>
+<p>The project is older than 3 months old, high-quality and created with care.</p>
+<p>We recommend using the following template (or including this information) in your top-level comment:</p>
+<p>* **Repo Link:** (GitHub, GitLab, Codeberg, etc.)</p>
+<p>* **Description:** (What does it do? What problem does it solve? What features are included? How is it beneficial for users who may try it?)</p>
+<p>* **LLM Disclosure:** This disclosure must include the LLM used, the way it was used, and how much it was used (e.g. vibe coding versus prompt engineering). Please be transparent. If no LLMs were used, please state that.```</p>
+<p>Thank you!</p>
+<p><a href="https://www.reddit.com/r/admincraft/comments/1yytyl5/new_project_megathread/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Curious Question for server owners about finding staff members</title>
+      <link>https://www.reddit.com/r/admincraft/comments/1yy1os0/curious_question_for_server_owners_about_finding/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/admincraft/comments/1yy1os0/curious_question_for_server_owners_about_finding/</guid>
+      <comments>https://www.reddit.com/r/admincraft/comments/1yy1os0/curious_question_for_server_owners_about_finding/</comments>
+      <pubDate>Thu, 31 Dec 2026 11:14:02 +0000</pubDate>
+      <dc:creator>u/LaBueno</dc:creator>
+      <category>Help/Question</category>
+      <description>I had friends helping out but not as dedicated or plays mc anymore, which is understandable, but I need to expand my reach for help. When posting on forums, little to nobody responds. When someone does, they just advertise their service to their discord. Making you create a ticket. On a separate situation, I even hired a builder, but after giving specific key designs, they completely scrapped the project and just made the project from scratch not following the guidelines, which I had to bite the bullet on that one(also yes, I asked if they can start where I left off building before hiring and they said yes). Long story short, I haven't had the best luck on finding help with my server. So finally:
+
+Out of curiosity(since I couldn't crack it),how are you able to find anybody trustworthy people into your staff team? Regardless if paid or volunteered. Willing to be part of the community you build.
+
+What advise can you give for maintaining an active staff team?
+
+"short" backstory: I've been running a server for 7 years. Tho not as fully committed as one should for actively getting a player base. For the first 5 years, the server has been mainly for recording video content for my personal channel but I've been very slowly working making it polished for public multiplayer. The server was originally owned by a previous old mc youtuber but long been shutdown before I gained ownership(couldn't gather enough of the original community). Now the server still serves as a playground for recording/streaming for me and my friends. While also being a place/community paying tribute to what the server was and its original owners.</description>
+      <content:encoded><![CDATA[<p>I had friends helping out but not as dedicated or plays mc anymore, which is understandable, but I need to expand my reach for help. When posting on forums, little to nobody responds. When someone does, they just advertise their service to their discord. Making you create a ticket. On a separate situation, I even hired a builder, but after giving specific key designs, they completely scrapped the project and just made the project from scratch not following the guidelines, which I had to bite the bullet on that one(also yes, I asked if they can start where I left off building before hiring and they said yes). Long story short, I haven&#x27;t had the best luck on finding help with my server. So finally:</p>
+<p>Out of curiosity(since I couldn&#x27;t crack it),how are you able to find anybody trustworthy people into your staff team? Regardless if paid or volunteered. Willing to be part of the community you build.</p>
+<p>What advise can you give for maintaining an active staff team?</p>
+<p>&quot;short&quot; backstory: I&#x27;ve been running a server for 7 years. Tho not as fully committed as one should for actively getting a player base. For the first 5 years, the server has been mainly for recording video content for my personal channel but I&#x27;ve been very slowly working making it polished for public multiplayer. The server was originally owned by a previous old mc youtuber but long been shutdown before I gained ownership(couldn&#x27;t gather enough of the original community). Now the server still serves as a playground for recording/streaming for me and my friends. While also being a place/community paying tribute to what the server was and its original owners.</p>
+<p><a href="https://www.reddit.com/r/admincraft/comments/1yy1os0/curious_question_for_server_owners_about_finding/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Which paid plugin was a complete game changer for you?</title>
+      <link>https://www.reddit.com/r/admincraft/comments/1yxxq4q/which_paid_plugin_was_a_complete_game_changer_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/admincraft/comments/1yxxq4q/which_paid_plugin_was_a_complete_game_changer_for/</guid>
+      <comments>https://www.reddit.com/r/admincraft/comments/1yxxq4q/which_paid_plugin_was_a_complete_game_changer_for/</comments>
+      <pubDate>Thu, 31 Dec 2026 07:02:55 +0000</pubDate>
+      <dc:creator>u/elispython</dc:creator>
+      <category>Discussion</category>
+      <description>CMI has to be my favorite plugin ever, very intimidating at first but once you get used to it there's no better value for money in my opinion</description>
+      <content:encoded><![CDATA[<p>CMI has to be my favorite plugin ever, very intimidating at first but once you get used to it there&#x27;s no better value for money in my opinion</p>
+<p><a href="https://www.reddit.com/r/admincraft/comments/1yxxq4q/which_paid_plugin_was_a_complete_game_changer_for/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

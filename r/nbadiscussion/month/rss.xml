@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/nbadiscussion: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/nbadiscussion/top/?t=month</link>
+    <description>The highest-scoring posts on r/nbadiscussion over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/nbadiscussion</category>
+    <lastBuildDate>Fri, 01 Jan 2027 22:12:58 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/nbadiscussion/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>This is not your typical Celtics defense</title>
+      <link>https://www.reddit.com/r/nbadiscussion/comments/1ygrkc8/this_is_not_your_typical_celtics_defense/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nbadiscussion/comments/1ygrkc8/this_is_not_your_typical_celtics_defense/</guid>
+      <comments>https://www.reddit.com/r/nbadiscussion/comments/1ygrkc8/this_is_not_your_typical_celtics_defense/</comments>
+      <pubDate>Wed, 09 Dec 2026 14:39:06 +0000</pubDate>
+      <dc:creator>u/millxing</dc:creator>
+      <category>Statistical Analysis</category>
+      <description>In the Tatum era, the Celtics have consistently been one of the best defenses in the league. With the exception of Brad Stevens’ last season, the Celtics have been in the top 6 every year in Defensive Rating (points allowed per 100 possessions). In the 2026-27 season they are currently 2nd in defense, but this year they are doing it a little differently (with the caveat that we’re only 30% through the season).
+
+Three years ago, I posted on this forum about how the Celtics, while an elite defensive team, were not effective at producing turnovers and that this was an under-appreciated weakness in their overall performance. I noted that before the 2023-24 season, Mazzulla had made this a point of emphasis. The Athletic wrote: "From the start of training camp, the coach has done more to stress the importance of offensive rebounds and forced turnovers. Boston tried some full-court pressure and half-court traps throughout the preseason while looking to be more active on the ball."
+
+Despite this point of emphasis, there was no improvement in generating turnovers. The Celtics finished 24th or worse in each of the next three seasons. This season has been different.
+
+After 24 games, the Celtics are 5th in Defensive Turnover rate, getting 16.9 opponent turnovers per 100 possessions (15.2 league average). This is the highest rank they’ve had in the Tatum era. Their shooting defense is still doing most of the lifting, ranking 3rd in defensive effective FG%. But I estimate, using a factor model, that opponent ball-handling (100 - turnover rate) is the second largest contributor to the Celtics' Net Rating this season.
+
+I think one of the more interesting things about this is how they are getting the turnovers. They are getting an unusual (for the Celtics) number of steals, ranking 8th in the league. But they are 2nd in getting non-steal turnovers (offensive fouls, passes thrown out of bounds, shot clock violations, etc.). This tracked for me, as I’ve noticed that they seem to draw a lot of offensive fouls. Boston does lead the league in offensive fouls drawn (3.0 per 100 possessions vs. league average of 2.0). I wouldn’t be surprised if Baylor Scheierman leads the league in drawing offensive fouls on moving screens! One important point is that non-steal turnovers aren’t as valuable as steals because they tend to be dead-ball possessions and offensive ratings are much higher after live-ball turnovers (Celtics have a 124.8 Offensive Rating after steals and 115.5 after non-steals).
+
+I’m curious if others have thoughts on why the Celtics are getting more turnovers this season. Is it related to the Paul George / Jaylen Brown trade? Has Mazzulla been on the record that this is a renewed point of emphasis? I think it’s probably attributable to the way they’ve been rotating and trapping this year, which is a more risky defensive scheme, but hasn’t seemed to negatively impact their shooting defense.
+
+Sources: NBA API game logs, advanced box scores, and play-by-play data (through Dec. 8, 2026).</description>
+      <content:encoded><![CDATA[<p>In the Tatum era, the Celtics have consistently been one of the best defenses in the league. With the exception of Brad Stevens’ last season, the Celtics have been in the top 6 every year in Defensive Rating (points allowed per 100 possessions). In the 2026-27 season they are currently 2nd in defense, but this year they are doing it a little differently (with the caveat that we’re only 30% through the season).</p>
+<p>Three years ago, I posted on this forum about how the Celtics, while an elite defensive team, were not effective at producing turnovers and that this was an under-appreciated weakness in their overall performance. I noted that before the 2023-24 season, Mazzulla had made this a point of emphasis. The Athletic wrote: &quot;From the start of training camp, the coach has done more to stress the importance of offensive rebounds and forced turnovers. Boston tried some full-court pressure and half-court traps throughout the preseason while looking to be more active on the ball.&quot;</p>
+<p>Despite this point of emphasis, there was no improvement in generating turnovers. The Celtics finished 24th or worse in each of the next three seasons. This season has been different.</p>
+<p>After 24 games, the Celtics are 5th in Defensive Turnover rate, getting 16.9 opponent turnovers per 100 possessions (15.2 league average). This is the highest rank they’ve had in the Tatum era. Their shooting defense is still doing most of the lifting, ranking 3rd in defensive effective FG%. But I estimate, using a factor model, that opponent ball-handling (100 - turnover rate) is the second largest contributor to the Celtics&#x27; Net Rating this season.</p>
+<p>I think one of the more interesting things about this is how they are getting the turnovers. They are getting an unusual (for the Celtics) number of steals, ranking 8th in the league. But they are 2nd in getting non-steal turnovers (offensive fouls, passes thrown out of bounds, shot clock violations, etc.). This tracked for me, as I’ve noticed that they seem to draw a lot of offensive fouls. Boston does lead the league in offensive fouls drawn (3.0 per 100 possessions vs. league average of 2.0). I wouldn’t be surprised if Baylor Scheierman leads the league in drawing offensive fouls on moving screens! One important point is that non-steal turnovers aren’t as valuable as steals because they tend to be dead-ball possessions and offensive ratings are much higher after live-ball turnovers (Celtics have a 124.8 Offensive Rating after steals and 115.5 after non-steals).</p>
+<p>I’m curious if others have thoughts on why the Celtics are getting more turnovers this season. Is it related to the Paul George / Jaylen Brown trade? Has Mazzulla been on the record that this is a renewed point of emphasis? I think it’s probably attributable to the way they’ve been rotating and trapping this year, which is a more risky defensive scheme, but hasn’t seemed to negatively impact their shooting defense.</p>
+<p>Sources: NBA API game logs, advanced box scores, and play-by-play data (through Dec. 8, 2026).</p>
+<p><a href="https://www.reddit.com/r/nbadiscussion/comments/1ygrkc8/this_is_not_your_typical_celtics_defense/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How relevant is a coaching asssitnt?</title>
+      <link>https://www.reddit.com/r/nbadiscussion/comments/1yufyyn/how_relevant_is_a_coaching_asssitnt/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nbadiscussion/comments/1yufyyn/how_relevant_is_a_coaching_asssitnt/</guid>
+      <comments>https://www.reddit.com/r/nbadiscussion/comments/1yufyyn/how_relevant_is_a_coaching_asssitnt/</comments>
+      <pubDate>Sun, 27 Dec 2026 01:27:23 +0000</pubDate>
+      <dc:creator>u/Mental_Rest4199</dc:creator>
+      <description>What does an NBA coaching associate  do, how important is the role and what would you estimate someone in that position earns with the Boston Celtics?
+
+For context, I'm considering dating someone in this position. It was cute at first, but he brings it up constantly. im not even kidding. He mentioned it at least 15 times at dinner today (yes, I counted), and it's starting to get annoying. I come form money as he often jokes on how i make more than him but then will immidiately flaunt how much money he makes on his salary.  I just want to understand what his job actually involves beyond the basic Google descriptions so I can give him a hint that I know more than he thinks.</description>
+      <content:encoded><![CDATA[<p>What does an NBA coaching associate  do, how important is the role and what would you estimate someone in that position earns with the Boston Celtics?</p>
+<p>For context, I&#x27;m considering dating someone in this position. It was cute at first, but he brings it up constantly. im not even kidding. He mentioned it at least 15 times at dinner today (yes, I counted), and it&#x27;s starting to get annoying. I come form money as he often jokes on how i make more than him but then will immidiately flaunt how much money he makes on his salary.  I just want to understand what his job actually involves beyond the basic Google descriptions so I can give him a hint that I know more than he thinks.</p>
+<p><a href="https://www.reddit.com/r/nbadiscussion/comments/1yufyyn/how_relevant_is_a_coaching_asssitnt/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>There were only 41 prep to pros in NBA history.  5 are Hall of Famers.  LeBron will be the sixth.</title>
+      <link>https://www.reddit.com/r/nbadiscussion/comments/1yscmm8/there_were_only_41_prep_to_pros_in_nba_history_5/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nbadiscussion/comments/1yscmm8/there_were_only_41_prep_to_pros_in_nba_history_5/</guid>
+      <comments>https://www.reddit.com/r/nbadiscussion/comments/1yscmm8/there_were_only_41_prep_to_pros_in_nba_history_5/</comments>
+      <pubDate>Thu, 24 Dec 2026 04:15:41 +0000</pubDate>
+      <dc:creator>u/JadisDidNothingRight</dc:creator>
+      <category>Player Discussion</category>
+      <description>Another 4 were All-Stars, 10 were serviceable veterans.
+
+In total 16 out of 41 were serviceable NBA players at a minimum.
+
+How does this compare to regular draftees?
+
+I think the ruling against prep to pro players was more of a reflection of teams drafting excessive numbers of high schoolers that didn't pan out in the last few years of it being legal.</description>
+      <content:encoded><![CDATA[<p>Another 4 were All-Stars, 10 were serviceable veterans.</p>
+<p>In total 16 out of 41 were serviceable NBA players at a minimum.</p>
+<p>How does this compare to regular draftees?</p>
+<p>I think the ruling against prep to pro players was more of a reflection of teams drafting excessive numbers of high schoolers that didn&#x27;t pan out in the last few years of it being legal.</p>
+<p><a href="https://www.reddit.com/r/nbadiscussion/comments/1yscmm8/there_were_only_41_prep_to_pros_in_nba_history_5/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What are some coaching decisions that were frowned upon at first but later praised?</title>
+      <link>https://www.reddit.com/r/nbadiscussion/comments/1ywt3ed/what_are_some_coaching_decisions_that_were/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nbadiscussion/comments/1ywt3ed/what_are_some_coaching_decisions_that_were/</guid>
+      <comments>https://www.reddit.com/r/nbadiscussion/comments/1ywt3ed/what_are_some_coaching_decisions_that_were/</comments>
+      <pubDate>Tue, 29 Dec 2026 22:22:08 +0000</pubDate>
+      <dc:creator>u/xxStayFly81xx</dc:creator>
+      <category>Player Discussion</category>
+      <description>Whether it be later that season or later in their careers, what are some potential coaching moves that helped empower a player but were seen as very controversial at the time? Just to throw an example out:
+
+Cooper Flagg playing PG under Jason Kidd. I saw this one scrutinized a lot because of how much Flagg struggled at first with this. People criticized Kidd for playing Flagg "out of his natural position" and that he wasn't a true point guard. Some of his biggest predraft struggles were handles and shot selection so putting a slashing forward in charge of running the offense was definitely a choice. The offense looked bad with him, he looked uncomfortable and critics were saying they were wasting away his talent and abilities that he is good at.
+
+Flash forward to this year, Cooper Flagg is averaging 8.2 assists per game (5th overall) on the 6th best offense in the NBA and it looks like Kidd's work actually paid off (similarly to Giannis.)
+
+What are some other NBA examples you can think of where a coach did something that either received a lot of backlash or was scrutinized but ended up being being successful?</description>
+      <content:encoded><![CDATA[<p>Whether it be later that season or later in their careers, what are some potential coaching moves that helped empower a player but were seen as very controversial at the time? Just to throw an example out:</p>
+<p>Cooper Flagg playing PG under Jason Kidd. I saw this one scrutinized a lot because of how much Flagg struggled at first with this. People criticized Kidd for playing Flagg &quot;out of his natural position&quot; and that he wasn&#x27;t a true point guard. Some of his biggest predraft struggles were handles and shot selection so putting a slashing forward in charge of running the offense was definitely a choice. The offense looked bad with him, he looked uncomfortable and critics were saying they were wasting away his talent and abilities that he is good at.</p>
+<p>Flash forward to this year, Cooper Flagg is averaging 8.2 assists per game (5th overall) on the 6th best offense in the NBA and it looks like Kidd&#x27;s work actually paid off (similarly to Giannis.)</p>
+<p>What are some other NBA examples you can think of where a coach did something that either received a lot of backlash or was scrutinized but ended up being being successful?</p>
+<p><a href="https://www.reddit.com/r/nbadiscussion/comments/1ywt3ed/what_are_some_coaching_decisions_that_were/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>1/3 into the season, Lamelo's averaging 18/6/4 on 41/36/80... but with improved defense</title>
+      <link>https://www.reddit.com/r/nbadiscussion/comments/1yp7ouq/13_into_the_season_lamelos_averaging_1864_on/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nbadiscussion/comments/1yp7ouq/13_into_the_season_lamelos_averaging_1864_on/</guid>
+      <comments>https://www.reddit.com/r/nbadiscussion/comments/1yp7ouq/13_into_the_season_lamelos_averaging_1864_on/</comments>
+      <pubDate>Sun, 20 Dec 2026 05:59:39 +0000</pubDate>
+      <dc:creator>u/TallnFrosty</dc:creator>
+      <category>Player Discussion</category>
+      <description>One of the big questions of the Lamelo trade was whether he could be a winning player. With Ant getting hurt early, Lamelo has been thrust into the spotlight on a Wolves team that lost some its key 'culture' guys from its WCF runs, giving NBA fans &amp; nerds alike a chance to see what Lamelo could do on a team with real ambition to secure a top seed.
+
+The 18/6 stat-line is underwhelming on first glance, but overall, Lamelo has proved the doubters wrong. The Wolves have a top 5 record in the NBA despite not having Ant for all but 4 games, and Gobert getting headlines for bouts of shyness when it comes to even looking at the rim.
+
+Advanced on/off defensive stats like EPM, RAPM, Darko all seem to think Lamelo is playing better on that side of the ball this year. Interestingly he's defending fewer shots at the rim than previous years which suggests Minnesota's scheme &amp; the Stifle Tower might be doing their job to help him be more playable on that end.
+
+I haven't watched the Wolves much this year, so i'm curious to hear if any of this is backed up by the eye test. Is Lamelo just doing a good job of being an initiator for a still pretty talented roster? Are the stats hiding / underrating anything?</description>
+      <content:encoded><![CDATA[<p>One of the big questions of the Lamelo trade was whether he could be a winning player. With Ant getting hurt early, Lamelo has been thrust into the spotlight on a Wolves team that lost some its key &#x27;culture&#x27; guys from its WCF runs, giving NBA fans &amp; nerds alike a chance to see what Lamelo could do on a team with real ambition to secure a top seed.</p>
+<p>The 18/6 stat-line is underwhelming on first glance, but overall, Lamelo has proved the doubters wrong. The Wolves have a top 5 record in the NBA despite not having Ant for all but 4 games, and Gobert getting headlines for bouts of shyness when it comes to even looking at the rim.</p>
+<p>Advanced on/off defensive stats like EPM, RAPM, Darko all seem to think Lamelo is playing better on that side of the ball this year. Interestingly he&#x27;s defending fewer shots at the rim than previous years which suggests Minnesota&#x27;s scheme &amp; the Stifle Tower might be doing their job to help him be more playable on that end.</p>
+<p>I haven&#x27;t watched the Wolves much this year, so i&#x27;m curious to hear if any of this is backed up by the eye test. Is Lamelo just doing a good job of being an initiator for a still pretty talented roster? Are the stats hiding / underrating anything?</p>
+<p><a href="https://www.reddit.com/r/nbadiscussion/comments/1yp7ouq/13_into_the_season_lamelos_averaging_1864_on/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Why Luka’s offensive impact doesn’t match other ATG offensive engines</title>
+      <link>https://www.reddit.com/r/nbadiscussion/comments/1yjacq0/why_lukas_offensive_impact_doesnt_match_other_atg/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nbadiscussion/comments/1yjacq0/why_lukas_offensive_impact_doesnt_match_other_atg/</guid>
+      <comments>https://www.reddit.com/r/nbadiscussion/comments/1yjacq0/why_lukas_offensive_impact_doesnt_match_other_atg/</comments>
+      <pubDate>Sat, 12 Dec 2026 18:28:28 +0000</pubDate>
+      <dc:creator>u/thendnchieftain</dc:creator>
+      <description>If you’re into advanced stats like me, you probably wondered why (and how) Luka grades out so pedestrianly relative to other offensive legends. I mean, he’s averaging 33 and 9 the last half decade so why wouldn’t his offensive impact be shattering records/leaderboards, right?
+
+Well, there’s more than meet the eye there. We gotta look at his on/offs to get a better idea.
+
+For Luka’s career, his teams have only gotten ~6 points better per 100 offensively w him on the floor—other offensive engines like LeBron, Curry, &amp; Jokic have much more insane on/off swings.
+
+His on/off swing is much more comparable to KD and Harden than it is to those 3 tbh. It’s why he‘s outside the T5 in 5Y O-RAPM and doesn’t have a single season in the T20 all time for O-RAPM.
+
+He has negative influence @ the rim: he doesn’t move the needle for his teams’ rim assist rates (+0.2 swing) and their rim frequencies actually go down w him on the floor (-1.3% swing).
+
+For reference: guys like Jokic, Curry, LeBron, and even Harden and KD have overwhelmingly positive swings in those areas.
+
+Being super impactful around the basket is more conducive to sustained, replicable, high level offense as opposed to relying almost solely on shooting volume + shotmaking—since 2024, 70% of Luka’s FGA have come from &gt;10ft.
+
+Also: his teams‘ AST% also drop by 4% w him out there—that‘s on par with Anthony Edwards, an infamously bad/unwilling passer. So despite the assist numbers, his teams move the ball less.
+
+Just as a disclaimer: on/offs in small sample sizes are extremely noisy. They need several seasons to truly stabilize, hence, why nbarapm.com calls 5Y RAPM “the gold standard”—Luka’s sample size is 500+ games, 20K minutes, and 50K+ possessions. There is minimal noise here, if any.</description>
+      <content:encoded><![CDATA[<p>If you’re into advanced stats like me, you probably wondered why (and how) Luka grades out so pedestrianly relative to other offensive legends. I mean, he’s averaging 33 and 9 the last half decade so why wouldn’t his offensive impact be shattering records/leaderboards, right?</p>
+<p>Well, there’s more than meet the eye there. We gotta look at his on/offs to get a better idea.</p>
+<p>For Luka’s career, his teams have only gotten ~6 points better per 100 offensively w him on the floor—other offensive engines like LeBron, Curry, &amp; Jokic have much more insane on/off swings.</p>
+<p>His on/off swing is much more comparable to KD and Harden than it is to those 3 tbh. It’s why he‘s outside the T5 in 5Y O-RAPM and doesn’t have a single season in the T20 all time for O-RAPM.</p>
+<p>He has negative influence @ the rim: he doesn’t move the needle for his teams’ rim assist rates (+0.2 swing) and their rim frequencies actually go down w him on the floor (-1.3% swing).</p>
+<p>For reference: guys like Jokic, Curry, LeBron, and even Harden and KD have overwhelmingly positive swings in those areas.</p>
+<p>Being super impactful around the basket is more conducive to sustained, replicable, high level offense as opposed to relying almost solely on shooting volume + shotmaking—since 2024, 70% of Luka’s FGA have come from &gt;10ft.</p>
+<p>Also: his teams‘ AST% also drop by 4% w him out there—that‘s on par with Anthony Edwards, an infamously bad/unwilling passer. So despite the assist numbers, his teams move the ball less.</p>
+<p>Just as a disclaimer: on/offs in small sample sizes are extremely noisy. They need several seasons to truly stabilize, hence, why nbarapm.com calls 5Y RAPM “the gold standard”—Luka’s sample size is 500+ games, 20K minutes, and 50K+ possessions. There is minimal noise here, if any.</p>
+<p><a href="https://www.reddit.com/r/nbadiscussion/comments/1yjacq0/why_lukas_offensive_impact_doesnt_match_other_atg/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Offensive Rebounding Way Up!</title>
+      <link>https://www.reddit.com/r/nbadiscussion/comments/1ykh7xh/offensive_rebounding_way_up/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nbadiscussion/comments/1ykh7xh/offensive_rebounding_way_up/</guid>
+      <comments>https://www.reddit.com/r/nbadiscussion/comments/1ykh7xh/offensive_rebounding_way_up/</comments>
+      <pubDate>Mon, 14 Dec 2026 07:39:18 +0000</pubDate>
+      <dc:creator>u/Glokk39Spaz</dc:creator>
+      <description>Teams are grabbing 27.3% of their own misses this season, the highest rate since 2004-05. Five years ago it was 22.2%, an all-time low, and it has gone up every year since. I went through every missed shot since 2017-18 to figure out why.
+
+I used play-by-play for every missed field goal from 2017-18 to this season (about 1 million misses). Each miss is matched to the rebound that followed and split by where the shot came from: at the rim, short two, long two, or three. Team rebounds are left out, the same as in the box score. League rates by season come from team box scores back to 2000-01. This season's numbers are compared with the same point (first 24 games) in earlier seasons.
+
+Alright so pretty much teams realized the fast break isn't that dangerous as compared to missing out on offenisve rebounding. The obvious theory that more three pointers = more rebounds isn't exactly true here.
+
+So all types of shots are being rebounded more. More interestingly, its mostly guards that are getting more rebounds. Guards' share of offensive rebounds went from 23% to 31%. Centres' share fell from 35% to 26%. Missed threes bounce long, and teams now send guards and wings after them.
+
+Why
+
+So some of the math behind this, if you fail to get a rebound this is what it costs you.
+
+An average possession off an offensive rebound gives you 1.28 points though. Crashing only loses if every extra offensive rebound gives up about four extra fast breaks. This is all theoretical though, what is actually happening:
+
+So the amount of crashing doesn't leave you that exposed. Most defensive rebounds aren't fast breaks since teams opt to hold the ball and secure it to set up plays aswell.
+
+Per 100 missed shots, the crashing teams:
+
+gain: 6.3 extra offensive rebounds × 1.28 ≈ +8 points
+
+gain: 6.3 extra offensive rebounds × 1.28 ≈ +8 points
+
+give up: about 0.7 extra fast breaks × 0.32 ≈ 0.2 points
+
+give up: about 0.7 extra fast breaks × 0.32 ≈ 0.2 points
+
+That's about one extra fast break for every nine extra boards, against the four it would take to break even. Opponents score no more after the crashing teams' misses (1.16 vs 1.16).
+
+CAVEATS:
+
+- OK so the difference in rebounding between the top 5 and bottom 5 teams could be like attributed to talent. Maybe they aren't crashing more but just have better players. However overall the logic still stands, rebounding isn't being done more by centers but by guards, and the overall 5 point jump can't be from one sudden talent boost in the league.
+
+What do you guys think about this shift &amp; what team started it.</description>
+      <content:encoded><![CDATA[<p>Teams are grabbing 27.3% of their own misses this season, the highest rate since 2004-05. Five years ago it was 22.2%, an all-time low, and it has gone up every year since. I went through every missed shot since 2017-18 to figure out why.</p>
+<p>I used play-by-play for every missed field goal from 2017-18 to this season (about 1 million misses). Each miss is matched to the rebound that followed and split by where the shot came from: at the rim, short two, long two, or three. Team rebounds are left out, the same as in the box score. League rates by season come from team box scores back to 2000-01. This season&#x27;s numbers are compared with the same point (first 24 games) in earlier seasons.</p>
+<p>Alright so pretty much teams realized the fast break isn&#x27;t that dangerous as compared to missing out on offenisve rebounding. The obvious theory that more three pointers = more rebounds isn&#x27;t exactly true here.</p>
+<p>So all types of shots are being rebounded more. More interestingly, its mostly guards that are getting more rebounds. Guards&#x27; share of offensive rebounds went from 23% to 31%. Centres&#x27; share fell from 35% to 26%. Missed threes bounce long, and teams now send guards and wings after them.</p>
+<p>Why</p>
+<p>So some of the math behind this, if you fail to get a rebound this is what it costs you.</p>
+<p>An average possession off an offensive rebound gives you 1.28 points though. Crashing only loses if every extra offensive rebound gives up about four extra fast breaks. This is all theoretical though, what is actually happening:</p>
+<p>So the amount of crashing doesn&#x27;t leave you that exposed. Most defensive rebounds aren&#x27;t fast breaks since teams opt to hold the ball and secure it to set up plays aswell.</p>
+<p>Per 100 missed shots, the crashing teams:</p>
+<p>gain: 6.3 extra offensive rebounds × 1.28 ≈ +8 points</p>
+<p>gain: 6.3 extra offensive rebounds × 1.28 ≈ +8 points</p>
+<p>give up: about 0.7 extra fast breaks × 0.32 ≈ 0.2 points</p>
+<p>give up: about 0.7 extra fast breaks × 0.32 ≈ 0.2 points</p>
+<p>That&#x27;s about one extra fast break for every nine extra boards, against the four it would take to break even. Opponents score no more after the crashing teams&#x27; misses (1.16 vs 1.16).</p>
+<p>CAVEATS:</p>
+<p>- OK so the difference in rebounding between the top 5 and bottom 5 teams could be like attributed to talent. Maybe they aren&#x27;t crashing more but just have better players. However overall the logic still stands, rebounding isn&#x27;t being done more by centers but by guards, and the overall 5 point jump can&#x27;t be from one sudden talent boost in the league.</p>
+<p>What do you guys think about this shift &amp; what team started it.</p>
+<p><a href="https://www.reddit.com/r/nbadiscussion/comments/1ykh7xh/offensive_rebounding_way_up/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>You can change or make ONE NBA rule for Christmas — What is it and why?</title>
+      <link>https://www.reddit.com/r/nbadiscussion/comments/1ysgkm5/you_can_change_or_make_one_nba_rule_for_christmas/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nbadiscussion/comments/1ysgkm5/you_can_change_or_make_one_nba_rule_for_christmas/</guid>
+      <comments>https://www.reddit.com/r/nbadiscussion/comments/1ysgkm5/you_can_change_or_make_one_nba_rule_for_christmas/</comments>
+      <pubDate>Thu, 24 Dec 2026 08:08:27 +0000</pubDate>
+      <dc:creator>u/Larry_l3ird</dc:creator>
+      <description>I would move the 3pt line out to 30 feet with no corner 3—the three point line just cuts off where 30 feet from the rim meets the sideline. This incentivizes a return to midrange basketball and draws the power forward back to the post game more.
+
+It still makes the 3pt shot available to the great shooters in the league as a viable weapon, but it wouldn’t be a focal point of team offenses or the biggest weapon in hardly any players arsenal anymore. I think this would be a good thing for basketball. I know people will have some criticisms and think it would spell doom for modern basketball offense and geometry.
+
+But that’s what I would change. What would you change about the NBA and why?</description>
+      <content:encoded><![CDATA[<p>I would move the 3pt line out to 30 feet with no corner 3—the three point line just cuts off where 30 feet from the rim meets the sideline. This incentivizes a return to midrange basketball and draws the power forward back to the post game more.</p>
+<p>It still makes the 3pt shot available to the great shooters in the league as a viable weapon, but it wouldn’t be a focal point of team offenses or the biggest weapon in hardly any players arsenal anymore. I think this would be a good thing for basketball. I know people will have some criticisms and think it would spell doom for modern basketball offense and geometry.</p>
+<p>But that’s what I would change. What would you change about the NBA and why?</p>
+<p><a href="https://www.reddit.com/r/nbadiscussion/comments/1ysgkm5/you_can_change_or_make_one_nba_rule_for_christmas/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Random take: The East-West imbalance of the 2000s and 2010s had a dramatic impact on accolades, and ultimately how we perceive HOF candidacy at the fringes. E.g. if Utah were in the East and Atlanta in the West, almost nobody would see Joe Johnson as a better HOF candidate than Deron Williams</title>
+      <link>https://www.reddit.com/r/nbadiscussion/comments/1yrxq0p/random_take_the_eastwest_imbalance_of_the_2000s/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nbadiscussion/comments/1yrxq0p/random_take_the_eastwest_imbalance_of_the_2000s/</guid>
+      <comments>https://www.reddit.com/r/nbadiscussion/comments/1yrxq0p/random_take_the_eastwest_imbalance_of_the_2000s/</comments>
+      <pubDate>Wed, 23 Dec 2026 16:37:25 +0000</pubDate>
+      <dc:creator>u/Pickleskennedy1</dc:creator>
+      <description>Currently, Joe Johnson has seven all-star appearances, while Deron Williams had three. If their best years had come in opposite conferences, I think that dynamic would be flipped.
+
+In 2007, as a second-year player, Williams was arguably the best player on a conference finals team (in the stronger conference), but the West was stacked. He was 23rd in All-NBA voting, no all-star.
+
+The next year he was 9th, same deal. The next year he was 15th, again, same deal.
+
+Johnson made seven all-star appearances, and he landed in the top 24 in All-NBA voting twice.
+
+His appearances are widely representative of one or two All-NBA caliber seasons, and then him being a consistent top 30-35 player for a long period of time and playing in the weaker conference. And then his last appearance was one he probably just didn’t deserve.
+
+Now, Williams had a short peak, Johnson had a longer career, even if it wasn’t all at top level. That’s at least a factor in his favor, even if not nearly as heavily considered for basketball as a sport like baseball, which loves its counting stats.
+
+But I stand firm in saying that if they switched conferences during that time, Williams would likely have twice as many all-star appearances as Johnson, if not more.
+
+Given the discrepancy of talent between conferences, it also would have impacted team success as well.
+
+There are a lot of examples like this, and a lot of these fringe Hall of Famers, or even players considered below that standard that would have completely different resumes in the other conference.
+
+Some more examples:
+
+LaMarcus Aldridge and Blake Griffin are already considered likely Hall of Famers playing most of their best years in the West, but if their teams had switched conferences they’d likely be shoe-ins
+
+Despite the rings, Chris Bosh might have a much less clear candidacy than he currently does with Toronto and Miami in the West. 11x all-star, one time All-NBA.
+
+I’m not sure if people would see Al Horford’s all-around HOF candidacy the same way if he had fewer than five All-Star appearances and played in the West.
+
+On nobody’s radar currently, Paul Millsap played four years in the East, and those four years were his exact years of being an All-Star. In the mid 2010s, he was good enough to be the best player on the second best team in the East for a year. If Utah were in the East, if he had stayed another year in the East instead of going to Denver, we might be having Millsap HOF discussions. Al Jefferson is another guy, zero time all-star, who legitimately might have racked up a decent number of appearances in the East had he spent more of his best years there.
+
+Anyways, I don’t think anyone really talks about it,  but the existing conference imbalance has a huge effect on how people view these players, and it has a high chance of impacting which players actually get into the Hall at the fringes.</description>
+      <content:encoded><![CDATA[<p>Currently, Joe Johnson has seven all-star appearances, while Deron Williams had three. If their best years had come in opposite conferences, I think that dynamic would be flipped.</p>
+<p>In 2007, as a second-year player, Williams was arguably the best player on a conference finals team (in the stronger conference), but the West was stacked. He was 23rd in All-NBA voting, no all-star.</p>
+<p>The next year he was 9th, same deal. The next year he was 15th, again, same deal.</p>
+<p>Johnson made seven all-star appearances, and he landed in the top 24 in All-NBA voting twice.</p>
+<p>His appearances are widely representative of one or two All-NBA caliber seasons, and then him being a consistent top 30-35 player for a long period of time and playing in the weaker conference. And then his last appearance was one he probably just didn’t deserve.</p>
+<p>Now, Williams had a short peak, Johnson had a longer career, even if it wasn’t all at top level. That’s at least a factor in his favor, even if not nearly as heavily considered for basketball as a sport like baseball, which loves its counting stats.</p>
+<p>But I stand firm in saying that if they switched conferences during that time, Williams would likely have twice as many all-star appearances as Johnson, if not more.</p>
+<p>Given the discrepancy of talent between conferences, it also would have impacted team success as well.</p>
+<p>There are a lot of examples like this, and a lot of these fringe Hall of Famers, or even players considered below that standard that would have completely different resumes in the other conference.</p>
+<p>Some more examples:</p>
+<p>LaMarcus Aldridge and Blake Griffin are already considered likely Hall of Famers playing most of their best years in the West, but if their teams had switched conferences they’d likely be shoe-ins</p>
+<p>Despite the rings, Chris Bosh might have a much less clear candidacy than he currently does with Toronto and Miami in the West. 11x all-star, one time All-NBA.</p>
+<p>I’m not sure if people would see Al Horford’s all-around HOF candidacy the same way if he had fewer than five All-Star appearances and played in the West.</p>
+<p>On nobody’s radar currently, Paul Millsap played four years in the East, and those four years were his exact years of being an All-Star. In the mid 2010s, he was good enough to be the best player on the second best team in the East for a year. If Utah were in the East, if he had stayed another year in the East instead of going to Denver, we might be having Millsap HOF discussions. Al Jefferson is another guy, zero time all-star, who legitimately might have racked up a decent number of appearances in the East had he spent more of his best years there.</p>
+<p>Anyways, I don’t think anyone really talks about it,  but the existing conference imbalance has a huge effect on how people view these players, and it has a high chance of impacting which players actually get into the Hall at the fringes.</p>
+<p><a href="https://www.reddit.com/r/nbadiscussion/comments/1yrxq0p/random_take_the_eastwest_imbalance_of_the_2000s/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>The Jazz who are getting healthier and healthier have won four of their last five and are figuring things out.</title>
+      <link>https://www.reddit.com/r/nbadiscussion/comments/1yi6md9/the_jazz_who_are_getting_healthier_and_healthier/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nbadiscussion/comments/1yi6md9/the_jazz_who_are_getting_healthier_and_healthier/</guid>
+      <comments>https://www.reddit.com/r/nbadiscussion/comments/1yi6md9/the_jazz_who_are_getting_healthier_and_healthier/</comments>
+      <pubDate>Fri, 11 Dec 2026 08:31:52 +0000</pubDate>
+      <dc:creator>u/mrcolty5</dc:creator>
+      <category>Team Discussion</category>
+      <description>For all the talk about how their team doesn't work out structurally or the criticisms of individual players, people forgot just how injured this team has been, having Lauri and JJJ out since game 4 of the year with contact injuries, and just barely getting Nurkic back who's an offensive hub for them. They stayed super competitive against good teams despite the injuries but started 1-13 and couldn't close games for the life of them. Now they're 7-18 and still awaiting a JJJ return.
+
+If you had this team being much better than their record is before the season, I don't blame you at all. They make some incredible mistakes and have had their bad moments, but fully healthy I have a hard time not seeing this team make some sort of run towards the play-in. Could be completely wrong, but they're finally climbing the mountain a bit and once fully healthy, and with some potential trades, could completely turn this thing around despite everyone writing them off.</description>
+      <content:encoded><![CDATA[<p>For all the talk about how their team doesn&#x27;t work out structurally or the criticisms of individual players, people forgot just how injured this team has been, having Lauri and JJJ out since game 4 of the year with contact injuries, and just barely getting Nurkic back who&#x27;s an offensive hub for them. They stayed super competitive against good teams despite the injuries but started 1-13 and couldn&#x27;t close games for the life of them. Now they&#x27;re 7-18 and still awaiting a JJJ return.</p>
+<p>If you had this team being much better than their record is before the season, I don&#x27;t blame you at all. They make some incredible mistakes and have had their bad moments, but fully healthy I have a hard time not seeing this team make some sort of run towards the play-in. Could be completely wrong, but they&#x27;re finally climbing the mountain a bit and once fully healthy, and with some potential trades, could completely turn this thing around despite everyone writing them off.</p>
+<p><a href="https://www.reddit.com/r/nbadiscussion/comments/1yi6md9/the_jazz_who_are_getting_healthier_and_healthier/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

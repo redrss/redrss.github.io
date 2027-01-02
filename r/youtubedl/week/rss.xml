@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/youtubedl: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/youtubedl/top/?t=week</link>
+    <description>The highest-scoring posts on r/youtubedl over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/youtubedl</category>
+    <lastBuildDate>Sat, 02 Jan 2027 17:33:40 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/youtubedl/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Did anyone get in trouble with Google when using cookies to download from YT?</title>
+      <link>https://www.reddit.com/r/youtubedl/comments/1yusua2/did_anyone_get_in_trouble_with_google_when_using/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/youtubedl/comments/1yusua2/did_anyone_get_in_trouble_with_google_when_using/</guid>
+      <comments>https://www.reddit.com/r/youtubedl/comments/1yusua2/did_anyone_get_in_trouble_with_google_when_using/</comments>
+      <pubDate>Sun, 27 Dec 2026 13:49:09 +0000</pubDate>
+      <dc:creator>u/pe3141592k</dc:creator>
+      <description>If so, what exactly happened? Did your yt-dlp stop working with them, or did your whole Google Account get nuked?</description>
+      <content:encoded><![CDATA[<p>If so, what exactly happened? Did your yt-dlp stop working with them, or did your whole Google Account get nuked?</p>
+<p><a href="https://www.reddit.com/r/youtubedl/comments/1yusua2/did_anyone_get_in_trouble_with_google_when_using/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Sometimes it works, sometimes it doesn't</title>
+      <link>https://www.reddit.com/r/youtubedl/comments/1yynnvi/sometimes_it_works_sometimes_it_doesnt/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/youtubedl/comments/1yynnvi/sometimes_it_works_sometimes_it_doesnt/</guid>
+      <comments>https://www.reddit.com/r/youtubedl/comments/1yynnvi/sometimes_it_works_sometimes_it_doesnt/</comments>
+      <pubDate>Fri, 01 Jan 2027 06:15:24 +0000</pubDate>
+      <dc:creator>u/Robanix</dc:creator>
+      <description>I'm trying to download videos and sometimes it works sometimes it doesn't. I always check for new versions of yt-dlp and update immediately. I don't download from a VPN or datacenter IP or anything like that. I don't download non stop. Even still, sometimes it works for me and sometimes it doesn't.
+
+I noticed that when it works, deno gets invoked and when it doesn't, deno doesn't get invoked and I get that "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication." How do I get deno to invoke every time? From what I've read, it gets invoked automatically, but something is preventing it from working on some days and I can't figure out what that factor is.</description>
+      <content:encoded><![CDATA[<p>I&#x27;m trying to download videos and sometimes it works sometimes it doesn&#x27;t. I always check for new versions of yt-dlp and update immediately. I don&#x27;t download from a VPN or datacenter IP or anything like that. I don&#x27;t download non stop. Even still, sometimes it works for me and sometimes it doesn&#x27;t.</p>
+<p>I noticed that when it works, deno gets invoked and when it doesn&#x27;t, deno doesn&#x27;t get invoked and I get that &quot;Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication.&quot; How do I get deno to invoke every time? From what I&#x27;ve read, it gets invoked automatically, but something is preventing it from working on some days and I can&#x27;t figure out what that factor is.</p>
+<p><a href="https://www.reddit.com/r/youtubedl/comments/1yynnvi/sometimes_it_works_sometimes_it_doesnt/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How to download Google Drive View-Only videos when no direct video or audio URL is visible?</title>
+      <link>https://www.reddit.com/r/youtubedl/comments/1yy80lq/how_to_download_google_drive_viewonly_videos_when/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/youtubedl/comments/1yy80lq/how_to_download_google_drive_viewonly_videos_when/</guid>
+      <comments>https://www.reddit.com/r/youtubedl/comments/1yy80lq/how_to_download_google_drive_viewonly_videos_when/</comments>
+      <pubDate>Thu, 31 Dec 2026 16:29:04 +0000</pubDate>
+      <dc:creator>u/hemanthbraj</dc:creator>
+      <description>I have a Google Drive shared video with view-only access and downloading disabled.
+
+In Chrome Inspect, the video URL contains `sabr=1`, but I cannot find `mime=video`, `mime=audio`, `&amp;range=`, or `ump`.
+
+What does `sabr=1` mean?  and is there a way to download the video without the owner's permission?</description>
+      <content:encoded><![CDATA[<p>I have a Google Drive shared video with view-only access and downloading disabled.</p>
+<p>In Chrome Inspect, the video URL contains `sabr=1`, but I cannot find `mime=video`, `mime=audio`, `&amp;range=`, or `ump`.</p>
+<p>What does `sabr=1` mean?  and is there a way to download the video without the owner&#x27;s permission?</p>
+<p><a href="https://www.reddit.com/r/youtubedl/comments/1yy80lq/how_to_download_google_drive_viewonly_videos_when/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How to download drive access videos of SABR format</title>
+      <link>https://www.reddit.com/r/youtubedl/comments/1ywn06c/how_to_download_drive_access_videos_of_sabr_format/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/youtubedl/comments/1ywn06c/how_to_download_drive_access_videos_of_sabr_format/</guid>
+      <comments>https://www.reddit.com/r/youtubedl/comments/1ywn06c/how_to_download_drive_access_videos_of_sabr_format/</comments>
+      <pubDate>Tue, 29 Dec 2026 18:15:35 +0000</pubDate>
+      <dc:creator>u/hemanthbraj</dc:creator>
+      <description>Streaming protocol - UMP
+
+Streaming mode - SABR
+
+Response MIME type - application/vnd.yt-ump
+
+Original video codec - Not yet identified
+
+Original file extension - Not yet identified
+
+I'm not able to see audio or video link in Inspect---&gt; Network
+
+I'm not able to download it using ffmpeg or Yt-dlp
+
+Is there any other way I can download this?</description>
+      <content:encoded><![CDATA[<p>Streaming protocol - UMP</p>
+<p>Streaming mode - SABR</p>
+<p>Response MIME type - application/vnd.yt-ump</p>
+<p>Original video codec - Not yet identified</p>
+<p>Original file extension - Not yet identified</p>
+<p>I&#x27;m not able to see audio or video link in Inspect---&gt; Network</p>
+<p>I&#x27;m not able to download it using ffmpeg or Yt-dlp</p>
+<p>Is there any other way I can download this?</p>
+<p><a href="https://www.reddit.com/r/youtubedl/comments/1ywn06c/how_to_download_drive_access_videos_of_sabr_format/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cookies not working in ytdlnis (android).</title>
+      <link>https://www.reddit.com/r/youtubedl/comments/1yzh5u5/cookies_not_working_in_ytdlnis_android/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/youtubedl/comments/1yzh5u5/cookies_not_working_in_ytdlnis_android/</guid>
+      <comments>https://www.reddit.com/r/youtubedl/comments/1yzh5u5/cookies_not_working_in_ytdlnis_android/</comments>
+      <pubDate>Sat, 02 Jan 2027 07:27:11 +0000</pubDate>
+      <dc:creator>u/chickenlatte45</dc:creator>
+      <description>I have tried everything, including updated versions of stable, nightly, and master. I have enabled User-agent, cookies, deleted old cookies and added new ones, logged into my google account through the inbuilt browser of ytdlnis, yet it doesn't pass cookies. Nothing works. Oddly enough yesterday out of the blue the downloads started working again. I did nothing except just retrying to download videos and it worked.
+
+I am so tired with this, and I don't know how to fix it. Any help would be lovely.
+
+Downloading:
+
+Title:
+
+URL: https://youtu.be/Z0Y-B0kxs0M
+
+Type: video
+
+Command:
+
+--no-clean-info-json --cache-dir "/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/ytdlnis_cache/yt-dlp" --print-to-file "video:%()j" "/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/ytdlnis_cache/infojsons/33fc46db1798874545166video.info.json" --newline --plugin-dirs "/data/user/0/com.deniscerri.ytdl/files/yt_dlp_plugins" -N "3" --cookies "/data/user/0/com.deniscerri.ytdl/cache/cookies.txt" --trim-filenames "176" --no-mtime --sponsorblock-mark "all" --embed-chapters --embed-subs --sub-langs ".*-orig" -S "acodec:opus,aext:opus" -f "bv+ba/b" -P "/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/ytdlnis_cache/dl/84" -o "%(uploader).30B - %(title).170B.%(ext)s" --parse-metadata "%(artists,artist,creators,uploader,channel,creator|)l:^(?P&lt;uploader&gt;.*?)(?:(?= - Topic)|$)" --embed-metadata "https://youtu.be/Z0Y-B0kxs0M"
+
+[youtube] Extracting URL: https://youtu.be/Z0Y-B0kxs0M
+
+[youtube] Z0Y-B0kxs0M: Downloading webpage
+
+[youtube] Z0Y-B0kxs0M: Downloading tv samsung client config
+
+[youtube] Z0Y-B0kxs0M: Downloading player e03ac44d-tcl
+
+[youtube] Z0Y-B0kxs0M: Downloading tv samsung player API JSON
+
+[youtube] Z0Y-B0kxs0M: Downloading visionos player API JSON
+
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+
+ERROR: [youtube] Z0Y-B0kxs0M: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies</description>
+      <content:encoded><![CDATA[<p>I have tried everything, including updated versions of stable, nightly, and master. I have enabled User-agent, cookies, deleted old cookies and added new ones, logged into my google account through the inbuilt browser of ytdlnis, yet it doesn&#x27;t pass cookies. Nothing works. Oddly enough yesterday out of the blue the downloads started working again. I did nothing except just retrying to download videos and it worked.</p>
+<p>I am so tired with this, and I don&#x27;t know how to fix it. Any help would be lovely.</p>
+<p>Downloading:</p>
+<p>Title:</p>
+<p>URL: https://youtu.be/Z0Y-B0kxs0M</p>
+<p>Type: video</p>
+<p>Command:</p>
+<p>--no-clean-info-json --cache-dir &quot;/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/ytdlnis_cache/yt-dlp&quot; --print-to-file &quot;video:%()j&quot; &quot;/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/ytdlnis_cache/infojsons/33fc46db1798874545166video.info.json&quot; --newline --plugin-dirs &quot;/data/user/0/com.deniscerri.ytdl/files/yt_dlp_plugins&quot; -N &quot;3&quot; --cookies &quot;/data/user/0/com.deniscerri.ytdl/cache/cookies.txt&quot; --trim-filenames &quot;176&quot; --no-mtime --sponsorblock-mark &quot;all&quot; --embed-chapters --embed-subs --sub-langs &quot;.*-orig&quot; -S &quot;acodec:opus,aext:opus&quot; -f &quot;bv+ba/b&quot; -P &quot;/storage/emulated/0/Android/data/com.deniscerri.ytdl/files/ytdlnis_cache/dl/84&quot; -o &quot;%(uploader).30B - %(title).170B.%(ext)s&quot; --parse-metadata &quot;%(artists,artist,creators,uploader,channel,creator|)l:^(?P&lt;uploader&gt;.*?)(?:(?= - Topic)|$)&quot; --embed-metadata &quot;https://youtu.be/Z0Y-B0kxs0M&quot;</p>
+<p>[youtube] Extracting URL: https://youtu.be/Z0Y-B0kxs0M</p>
+<p>[youtube] Z0Y-B0kxs0M: Downloading webpage</p>
+<p>[youtube] Z0Y-B0kxs0M: Downloading tv samsung client config</p>
+<p>[youtube] Z0Y-B0kxs0M: Downloading player e03ac44d-tcl</p>
+<p>[youtube] Z0Y-B0kxs0M: Downloading tv samsung player API JSON</p>
+<p>[youtube] Z0Y-B0kxs0M: Downloading visionos player API JSON</p>
+<p>WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing</p>
+<p>ERROR: [youtube] Z0Y-B0kxs0M: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies</p>
+<p><a href="https://www.reddit.com/r/youtubedl/comments/1yzh5u5/cookies_not_working_in_ytdlnis_android/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Is there a way how to get it download  YouTube videos from web archive org using YT-DLP?</title>
+      <link>https://www.reddit.com/r/youtubedl/comments/1yy18hc/is_there_a_way_how_to_get_it_download_youtube/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/youtubedl/comments/1yy18hc/is_there_a_way_how_to_get_it_download_youtube/</guid>
+      <comments>https://www.reddit.com/r/youtubedl/comments/1yy18hc/is_there_a_way_how_to_get_it_download_youtube/</comments>
+      <pubDate>Thu, 31 Dec 2026 10:46:22 +0000</pubDate>
+      <dc:creator>u/AntiGrieferGames</dc:creator>
+      <description>I use this method, which USED to be working with, but now it keep throwing "HTTP Error 429: Too Many Requests" when trying to download a video there. Does not matter which video. Archived or not, it keeps throwing this error!
+
+Is there a other method to get downloaded or not? Because im pretty surely not the only one with this issue.</description>
+      <content:encoded><![CDATA[<p>I use this method, which USED to be working with, but now it keep throwing &quot;HTTP Error 429: Too Many Requests&quot; when trying to download a video there. Does not matter which video. Archived or not, it keeps throwing this error!</p>
+<p>Is there a other method to get downloaded or not? Because im pretty surely not the only one with this issue.</p>
+<p><a href="https://www.reddit.com/r/youtubedl/comments/1yy18hc/is_there_a_way_how_to_get_it_download_youtube/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How to download a video from Youtube on my laptop?</title>
+      <link>https://www.reddit.com/r/youtubedl/comments/1yv3o5u/how_to_download_a_video_from_youtube_on_my_laptop/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/youtubedl/comments/1yv3o5u/how_to_download_a_video_from_youtube_on_my_laptop/</guid>
+      <comments>https://www.reddit.com/r/youtubedl/comments/1yv3o5u/how_to_download_a_video_from_youtube_on_my_laptop/</comments>
+      <pubDate>Sun, 27 Dec 2026 21:37:21 +0000</pubDate>
+      <dc:creator>u/unknownshadowy</dc:creator>
+      <description>I'm planning to use frames from a video on YouTube to use as a background and wish to know on how to download the video from YouTube. I have never downloaded a YouTube video before and want to get the info from a person who has. As long its okay for me to download the video from my laptop, which I will clarify I'm making the background on my laptop.</description>
+      <content:encoded><![CDATA[<p>I&#x27;m planning to use frames from a video on YouTube to use as a background and wish to know on how to download the video from YouTube. I have never downloaded a YouTube video before and want to get the info from a person who has. As long its okay for me to download the video from my laptop, which I will clarify I&#x27;m making the background on my laptop.</p>
+<p><a href="https://www.reddit.com/r/youtubedl/comments/1yv3o5u/how_to_download_a_video_from_youtube_on_my_laptop/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I am thinking of switching to this after some problems with jd2 and I want to know an important thing: if the wifi was disconnected mid download for any reason and worked again later, does the download get cancelled and restart all over again, or does it continue where it left off?</title>
+      <link>https://www.reddit.com/r/youtubedl/comments/1yui3ao/i_am_thinking_of_switching_to_this_after_some/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/youtubedl/comments/1yui3ao/i_am_thinking_of_switching_to_this_after_some/</guid>
+      <comments>https://www.reddit.com/r/youtubedl/comments/1yui3ao/i_am_thinking_of_switching_to_this_after_some/</comments>
+      <pubDate>Sun, 27 Dec 2026 03:18:56 +0000</pubDate>
+      <dc:creator>u/AURA--MONSTER</dc:creator>
+      <category>Answered</category>
+      <description>Because my wifi is already slow and disconnect a lot, so if the download does restart when I am downloading a huge file, this is gonna be rough for me, so please answer in a simple way I can understand</description>
+      <content:encoded><![CDATA[<p>Because my wifi is already slow and disconnect a lot, so if the download does restart when I am downloading a huge file, this is gonna be rough for me, so please answer in a simple way I can understand</p>
+<p><a href="https://www.reddit.com/r/youtubedl/comments/1yui3ao/i_am_thinking_of_switching_to_this_after_some/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>YTDLnis crashes upon typing in settings search bar</title>
+      <link>https://www.reddit.com/r/youtubedl/comments/1yx9cer/ytdlnis_crashes_upon_typing_in_settings_search_bar/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/youtubedl/comments/1yx9cer/ytdlnis_crashes_upon_typing_in_settings_search_bar/</guid>
+      <comments>https://www.reddit.com/r/youtubedl/comments/1yx9cer/ytdlnis_crashes_upon_typing_in_settings_search_bar/</comments>
+      <pubDate>Wed, 30 Dec 2026 12:45:35 +0000</pubDate>
+      <dc:creator>u/Beginning-Bother-309</dc:creator>
+      <description>title, really. attached is the log:
+
+length=8; index=-1
+
+com.deniscerri.ytdl.ui.more.settings.general.GeneralSettingsModule.bindLogic(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:232)
+
+com.deniscerri.ytdl.ui.more.settings.SettingsActivity$onCreate$5$1$1.invokeSuspend(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:157)
+
+com.deniscerri.ytdl.ui.more.settings.SettingsActivity$onCreate$5$1$1.invoke(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:2)
+
+com.deniscerri.ytdl.ui.more.settings.SettingsActivity$onCreate$5$1$1.invoke(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:1)
+
+androidx.paging.PageFetcher$flow$1$2.invokeSuspend(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:312)
+
+androidx.paging.PageFetcher$flow$1$2.invoke(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:105)
+
+kotlinx.coroutines.flow.internal.ChannelFlowTransformLatest$flowCollect$3.invokeSuspend(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:40)
+
+kotlinx.coroutines.flow.internal.ChannelFlowTransformLatest$flowCollect$3.invoke(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:18)
+
+kotlinx.coroutines.CoroutineStart.invoke(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:58)
+
+kotlinx.coroutines.JobKt.launch(dex-id-745090e2ffd03a6a939912d28cbdf9dbddba22ce-51068:23)
+
+kotlinx.coroutines.JobKt.launch$default(dex-id-745090e2ffd03a6a939912d28cbdf9dbddba22ce-51069:13)
+
+kotlinx.coroutines.flow.internal.ChannelFlowTransformLatest$flowCollect$3$1.emit(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:103)
+
+kotlinx.coroutines.flow.StateFlowImpl.collect(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:198)
+
+kotlinx.coroutines.flow.StateFlowImpl$collect$1.invokeSuspend(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:13)
+
+kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:9)
+
+kotlinx.coroutines.DispatchedTask.run(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:115)
+
+kotlinx.coroutines.EventLoopImplPlatform.processUnconfinedEvent(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:24)
+
+kotlinx.coroutines.CancellableContinuationImpl.dispatchResume(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:93)
+
+kotlinx.coroutines.CancellableContinuationImpl.resumeImpl$kotlinx_coroutines_core(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:33)
+
+kotlinx.coroutines.CancellableContinuationImpl.resumeWith(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:17)
+
+kotlinx.coroutines.flow.StateFlowImpl.updateState(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:100)
+
+com.deniscerri.ytdl.database.viewmodel.SettingsViewModel.setSearchQuery(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:15)
+
+com.deniscerri.ytdl.ui.more.settings.SettingsActivity$onCreate$$inlined$addTextChangedListener$default$1.afterTextChanged(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:13)
+
+android.widget.TextView.sendAfterTextChanged(TextView.java:12891)
+
+android.widget.TextView$ChangeWatcher.afterTextChanged(TextView.java:16605)
+
+android.text.SpannableStringBuilder.sendAfterTextChanged(SpannableStringBuilder.java:1279)
+
+android.text.SpannableStringBuilder.replace(SpannableStringBuilder.java:579)
+
+androidx.emoji2.text.SpannableBuilder.replace(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:7)
+
+android.text.SpannableStringBuilder.replace(SpannableStringBuilder.java:509)
+
+androidx.emoji2.text.SpannableBuilder.replace(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:4)
+
+androidx.emoji2.text.SpannableBuilder.replace(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:1)
+
+android.view.inputmethod.BaseInputConnection.replaceTextInternal(BaseInputConnection.java:1043)
+
+android.view.inputmethod.BaseInputConnection.replaceText(BaseInputConnection.java:979)
+
+android.view.inputmethod.BaseInputConnection.commitText(BaseInputConnection.java:258)
+
+com.android.internal.inputmethod.EditableInputConnection.commitText(EditableInputConnection.java:220)
+
+android.view.inputmethod.InputConnectionWrapper.commitText(InputConnectionWrapper.java:207)
+
+android.view.inputmethod.RemoteInputConnectionImpl.lambda$commitText$17(RemoteInputConnectionImpl.java:654)
+
+android.view.inputmethod.RemoteInputConnectionImpl.$r8$lambda$jNtA8MXobPnaECkNr8D9WTYrxk0(RemoteInputConnectionImpl.java:0)
+
+android.view.inputmethod.RemoteInputConnectionImpl$$ExternalSyntheticLambda46.run(D8$$SyntheticClass:0)
+
+android.os.Handler.handleCallback(Handler.java:995)
+
+android.os.Handler.dispatchMessage(Handler.java:103)
+
+android.os.Looper.loopOnce(Looper.java:283)
+
+android.os.Looper.loop(Looper.java:392)
+
+android.app.ActivityThread.main(ActivityThread.java:9231)
+
+java.lang.reflect.Method.invoke(Native Method)
+
+com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:633)
+
+com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1026)</description>
+      <content:encoded><![CDATA[<p>title, really. attached is the log:</p>
+<p>length=8; index=-1</p>
+<p>com.deniscerri.ytdl.ui.more.settings.general.GeneralSettingsModule.bindLogic(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:232)</p>
+<p>com.deniscerri.ytdl.ui.more.settings.SettingsActivity$onCreate$5$1$1.invokeSuspend(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:157)</p>
+<p>com.deniscerri.ytdl.ui.more.settings.SettingsActivity$onCreate$5$1$1.invoke(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:2)</p>
+<p>com.deniscerri.ytdl.ui.more.settings.SettingsActivity$onCreate$5$1$1.invoke(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:1)</p>
+<p>androidx.paging.PageFetcher$flow$1$2.invokeSuspend(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:312)</p>
+<p>androidx.paging.PageFetcher$flow$1$2.invoke(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:105)</p>
+<p>kotlinx.coroutines.flow.internal.ChannelFlowTransformLatest$flowCollect$3.invokeSuspend(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:40)</p>
+<p>kotlinx.coroutines.flow.internal.ChannelFlowTransformLatest$flowCollect$3.invoke(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:18)</p>
+<p>kotlinx.coroutines.CoroutineStart.invoke(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:58)</p>
+<p>kotlinx.coroutines.JobKt.launch(dex-id-745090e2ffd03a6a939912d28cbdf9dbddba22ce-51068:23)</p>
+<p>kotlinx.coroutines.JobKt.launch$default(dex-id-745090e2ffd03a6a939912d28cbdf9dbddba22ce-51069:13)</p>
+<p>kotlinx.coroutines.flow.internal.ChannelFlowTransformLatest$flowCollect$3$1.emit(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:103)</p>
+<p>kotlinx.coroutines.flow.StateFlowImpl.collect(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:198)</p>
+<p>kotlinx.coroutines.flow.StateFlowImpl$collect$1.invokeSuspend(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:13)</p>
+<p>kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:9)</p>
+<p>kotlinx.coroutines.DispatchedTask.run(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:115)</p>
+<p>kotlinx.coroutines.EventLoopImplPlatform.processUnconfinedEvent(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:24)</p>
+<p>kotlinx.coroutines.CancellableContinuationImpl.dispatchResume(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:93)</p>
+<p>kotlinx.coroutines.CancellableContinuationImpl.resumeImpl$kotlinx_coroutines_core(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:33)</p>
+<p>kotlinx.coroutines.CancellableContinuationImpl.resumeWith(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:17)</p>
+<p>kotlinx.coroutines.flow.StateFlowImpl.updateState(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:100)</p>
+<p>com.deniscerri.ytdl.database.viewmodel.SettingsViewModel.setSearchQuery(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:15)</p>
+<p>com.deniscerri.ytdl.ui.more.settings.SettingsActivity$onCreate$$inlined$addTextChangedListener$default$1.afterTextChanged(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:13)</p>
+<p>android.widget.TextView.sendAfterTextChanged(TextView.java:12891)</p>
+<p>android.widget.TextView$ChangeWatcher.afterTextChanged(TextView.java:16605)</p>
+<p>android.text.SpannableStringBuilder.sendAfterTextChanged(SpannableStringBuilder.java:1279)</p>
+<p>android.text.SpannableStringBuilder.replace(SpannableStringBuilder.java:579)</p>
+<p>androidx.emoji2.text.SpannableBuilder.replace(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:7)</p>
+<p>android.text.SpannableStringBuilder.replace(SpannableStringBuilder.java:509)</p>
+<p>androidx.emoji2.text.SpannableBuilder.replace(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:4)</p>
+<p>androidx.emoji2.text.SpannableBuilder.replace(r8-map-id-d4b579c0e945b91dfd99bc1f194b027c8f7010e967b8e7df3e59cce7f67b2231:1)</p>
+<p>android.view.inputmethod.BaseInputConnection.replaceTextInternal(BaseInputConnection.java:1043)</p>
+<p>android.view.inputmethod.BaseInputConnection.replaceText(BaseInputConnection.java:979)</p>
+<p>android.view.inputmethod.BaseInputConnection.commitText(BaseInputConnection.java:258)</p>
+<p>com.android.internal.inputmethod.EditableInputConnection.commitText(EditableInputConnection.java:220)</p>
+<p>android.view.inputmethod.InputConnectionWrapper.commitText(InputConnectionWrapper.java:207)</p>
+<p>android.view.inputmethod.RemoteInputConnectionImpl.lambda$commitText$17(RemoteInputConnectionImpl.java:654)</p>
+<p>android.view.inputmethod.RemoteInputConnectionImpl.$r8$lambda$jNtA8MXobPnaECkNr8D9WTYrxk0(RemoteInputConnectionImpl.java:0)</p>
+<p>android.view.inputmethod.RemoteInputConnectionImpl$$ExternalSyntheticLambda46.run(D8$$SyntheticClass:0)</p>
+<p>android.os.Handler.handleCallback(Handler.java:995)</p>
+<p>android.os.Handler.dispatchMessage(Handler.java:103)</p>
+<p>android.os.Looper.loopOnce(Looper.java:283)</p>
+<p>android.os.Looper.loop(Looper.java:392)</p>
+<p>android.app.ActivityThread.main(ActivityThread.java:9231)</p>
+<p>java.lang.reflect.Method.invoke(Native Method)</p>
+<p>com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:633)</p>
+<p>com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1026)</p>
+<p><a href="https://www.reddit.com/r/youtubedl/comments/1yx9cer/ytdlnis_crashes_upon_typing_in_settings_search_bar/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How to use yt-dlp to get all the frames of a Youtube video, I'm planning to use these frames as a background for an image I'm creating?</title>
+      <link>https://www.reddit.com/r/youtubedl/comments/1ywp4pz/how_to_use_ytdlp_to_get_all_the_frames_of_a/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/youtubedl/comments/1ywp4pz/how_to_use_ytdlp_to_get_all_the_frames_of_a/</guid>
+      <comments>https://www.reddit.com/r/youtubedl/comments/1ywp4pz/how_to_use_ytdlp_to_get_all_the_frames_of_a/</comments>
+      <pubDate>Tue, 29 Dec 2026 19:39:22 +0000</pubDate>
+      <dc:creator>u/unknownshadowy</dc:creator>
+      <description>I have downloaded yt-dlp, but now I need guidance for using it to get all the frames from specific YouTube videos I plan on using for making a background for an image I'm creating.</description>
+      <content:encoded><![CDATA[<p>I have downloaded yt-dlp, but now I need guidance for using it to get all the frames from specific YouTube videos I plan on using for making a background for an image I&#x27;m creating.</p>
+<p><a href="https://www.reddit.com/r/youtubedl/comments/1ywp4pz/how_to_use_ytdlp_to_get_all_the_frames_of_a/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

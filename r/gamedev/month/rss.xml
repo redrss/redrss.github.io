@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/gamedev: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/gamedev/top/?t=month</link>
+    <description>The highest-scoring posts on r/gamedev over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/gamedev</category>
+    <lastBuildDate>Sat, 02 Jan 2027 16:48:20 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/gamedev/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>I lived in Japan for 20 years and looked at dozens of Western indie Steam pages. Please stop calling your "New Game" button "新しいゲーム" (a survival guide for Japanese Steam)</title>
+      <link>https://www.reddit.com/r/gamedev/comments/1yd7wrt/i_lived_in_japan_for_20_years_and_looked_at/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gamedev/comments/1yd7wrt/i_lived_in_japan_for_20_years_and_looked_at/</guid>
+      <comments>https://www.reddit.com/r/gamedev/comments/1yd7wrt/i_lived_in_japan_for_20_years_and_looked_at/</comments>
+      <pubDate>Sat, 05 Dec 2026 03:49:00 +0000</pubDate>
+      <dc:creator>u/JPWishlist</dc:creator>
+      <category>Marketing</category>
+      <description>Look, I get it. You're a solo dev or a tiny team, you're already juggling netcode, pixel art, and Steamworks forms at 2am, and then someone tells you "hey, Japan is a huge Steam market!" So you dump your Steam page into DeepL or ChatGPT, hit publish, and call it a day.
+
+I lived in Japan for 20 years (and I'm a Godot solo dev myself), and I've been browsing a lot of Western indie Steam pages lately. The heartbreaking part is seeing genuinely awesome games lose Japanese wishlists in literally two seconds because the Japanese store page accidentally reads like a haunted tax form.
+
+Here are the 4 things that actually matter if you want Japanese players (and VTubers) to take your Steam page seriously:
+
+1. Your UI and store copy are giving off "bank brochure" energy
+
+In English, "New Game" is two normal words. In DeepL, it often comes out as 新しいゲーム ("a brand-new game [product]"). Nobody in Japan has ever seen a game title screen say that — every Japanese gamer grew up pressing はじめから ("From the beginning") and つづきから ("Continue").
+
+Same thing with the word "you". English Steam pages use "you" constantly ("You can explore an immersive dungeon!"). If you translate that literally into あなた (anata) + 没入型 + 探索できます, it sounds like a polite real-estate agent showing you a condo.
+
+Compare these two descriptions for the exact same roguelike:
+
+Raw MTL: 「あなたは没入型のダンジョンを探索し、敵を破壊することができます。」 (Reads like: "You are permitted to inspect an immersive dungeon and demolish adversaries.")
+
+Raw MTL: 「あなたは没入型のダンジョンを探索し、敵を破壊することができます。」 (Reads like: "You are permitted to inspect an immersive dungeon and demolish adversaries.")
+
+Native Steam JP: 「死んで、戻って、また潜る。迷宮はまだ空腹だ。」 ("Die, come back, dive again. The labyrinth is still hungry.")
+
+Native Steam JP: 「死んで、戻って、また潜る。迷宮はまだ空腹だ。」 ("Die, come back, dive again. The labyrinth is still hungry.")
+
+Japanese Steam copy is way punchier, drops the subject ("you") completely, and changes tone sharply by genre. Horror uses cold, quiet plain form with zero exclamation marks. Cozy sims use soft, warm phrasing. Roguelikes use snappy action verbs.
+
+2. The invisible yen walls (¥1,000 / ¥1,500 / ¥2,000)
+
+Japanese Steam shoppers are weirdly sensitive to round yen thresholds. A $19.99 game defaults to around ¥2,300 on Steam — which sits above the ¥2,000 mental wall. If you price at ¥2,200 and run a -15% launch discount, your launch-week price lands at ¥1,870 (under ¥2,000). Same trick with $9.99: ¥1,100 with a -15% launch discount drops to ¥935, slipping right under ¥1,000. That single digit change makes a noticeable difference for impulse buys.
+
+3. The 3 lines that decide whether Japanese VTubers touch your game
+
+In Japan, indie games don't blow up from ads — they blow up because a mid-sized VTuber or YouTube streamer played them on a Friday night.
+
+Here's the catch: Japanese copyright culture is super strict. Agency VTubers (and even cautious indie streamers) will literally skip a hilarious, streamable game if they can't find explicit written permission on the Steam page.
+
+Adding a tiny 3-line Japanese Streaming Guideline (配信ガイドライン) at the bottom of your About section saying "Personal &amp; corporate streaming OK, monetization &amp; clipping OK, please include the Steam link" costs $0 and removes the single biggest friction point for JP creators.
+
+4. "Wait, do I have to translate the in-game text too?"
+
+Short answer: don't burn yourself out doing everything at once.
+
+Wishlist phase: Translating just the Steam store page first is totally fine to test Japanese interest — just add a clear note at the top like 「※現在日本語は未対応ですが、対応予定です」 ("Japanese not yet supported, planned") so nobody feels tricked.
+
+Wishlist phase: Translating just the Steam store page first is totally fine to test Japanese interest — just add a clear note at the top like 「※現在日本語は未対応ですが、対応予定です」 ("Japanese not yet supported, planned") so nobody feels tricked.
+
+Demo / Launch phase: Yes, if your game is a roguelike, puzzle, horror, or action game (menus, upgrades, short tooltips — not a 100k-word visual novel), translating the UI is massive ROI. A huge chunk of Japanese Steam users literally browse with the "Japanese Supported" filter permanently ticked on, and they can be pretty ruthless in reviews if a Japanese store page launches with English-only menus.
+
+Demo / Launch phase: Yes, if your game is a roguelike, puzzle, horror, or action game (menus, upgrades, short tooltips — not a 100k-word visual novel), translating the UI is massive ROI. A huge chunk of Japanese Steam users literally browse with the "Japanese Supported" filter permanently ticked on, and they can be pretty ruthless in reviews if a Japanese store page launches with English-only menus.
+
+Anyway, hope this saves a few devs from the dreaded 「新しいゲーム」 curse. If you're working on a Steam page and want a quick sanity check, drop your English short description in the comments and I'll happily rewrite a native Japanese version for you when I have a minute!</description>
+      <content:encoded><![CDATA[<p>Look, I get it. You&#x27;re a solo dev or a tiny team, you&#x27;re already juggling netcode, pixel art, and Steamworks forms at 2am, and then someone tells you &quot;hey, Japan is a huge Steam market!&quot; So you dump your Steam page into DeepL or ChatGPT, hit publish, and call it a day.</p>
+<p>I lived in Japan for 20 years (and I&#x27;m a Godot solo dev myself), and I&#x27;ve been browsing a lot of Western indie Steam pages lately. The heartbreaking part is seeing genuinely awesome games lose Japanese wishlists in literally two seconds because the Japanese store page accidentally reads like a haunted tax form.</p>
+<p>Here are the 4 things that actually matter if you want Japanese players (and VTubers) to take your Steam page seriously:</p>
+<p>1. Your UI and store copy are giving off &quot;bank brochure&quot; energy</p>
+<p>In English, &quot;New Game&quot; is two normal words. In DeepL, it often comes out as 新しいゲーム (&quot;a brand-new game [product]&quot;). Nobody in Japan has ever seen a game title screen say that — every Japanese gamer grew up pressing はじめから (&quot;From the beginning&quot;) and つづきから (&quot;Continue&quot;).</p>
+<p>Same thing with the word &quot;you&quot;. English Steam pages use &quot;you&quot; constantly (&quot;You can explore an immersive dungeon!&quot;). If you translate that literally into あなた (anata) + 没入型 + 探索できます, it sounds like a polite real-estate agent showing you a condo.</p>
+<p>Compare these two descriptions for the exact same roguelike:</p>
+<p>Raw MTL: 「あなたは没入型のダンジョンを探索し、敵を破壊することができます。」 (Reads like: &quot;You are permitted to inspect an immersive dungeon and demolish adversaries.&quot;)</p>
+<p>Raw MTL: 「あなたは没入型のダンジョンを探索し、敵を破壊することができます。」 (Reads like: &quot;You are permitted to inspect an immersive dungeon and demolish adversaries.&quot;)</p>
+<p>Native Steam JP: 「死んで、戻って、また潜る。迷宮はまだ空腹だ。」 (&quot;Die, come back, dive again. The labyrinth is still hungry.&quot;)</p>
+<p>Native Steam JP: 「死んで、戻って、また潜る。迷宮はまだ空腹だ。」 (&quot;Die, come back, dive again. The labyrinth is still hungry.&quot;)</p>
+<p>Japanese Steam copy is way punchier, drops the subject (&quot;you&quot;) completely, and changes tone sharply by genre. Horror uses cold, quiet plain form with zero exclamation marks. Cozy sims use soft, warm phrasing. Roguelikes use snappy action verbs.</p>
+<p>2. The invisible yen walls (¥1,000 / ¥1,500 / ¥2,000)</p>
+<p>Japanese Steam shoppers are weirdly sensitive to round yen thresholds. A $19.99 game defaults to around ¥2,300 on Steam — which sits above the ¥2,000 mental wall. If you price at ¥2,200 and run a -15% launch discount, your launch-week price lands at ¥1,870 (under ¥2,000). Same trick with $9.99: ¥1,100 with a -15% launch discount drops to ¥935, slipping right under ¥1,000. That single digit change makes a noticeable difference for impulse buys.</p>
+<p>3. The 3 lines that decide whether Japanese VTubers touch your game</p>
+<p>In Japan, indie games don&#x27;t blow up from ads — they blow up because a mid-sized VTuber or YouTube streamer played them on a Friday night.</p>
+<p>Here&#x27;s the catch: Japanese copyright culture is super strict. Agency VTubers (and even cautious indie streamers) will literally skip a hilarious, streamable game if they can&#x27;t find explicit written permission on the Steam page.</p>
+<p>Adding a tiny 3-line Japanese Streaming Guideline (配信ガイドライン) at the bottom of your About section saying &quot;Personal &amp; corporate streaming OK, monetization &amp; clipping OK, please include the Steam link&quot; costs $0 and removes the single biggest friction point for JP creators.</p>
+<p>4. &quot;Wait, do I have to translate the in-game text too?&quot;</p>
+<p>Short answer: don&#x27;t burn yourself out doing everything at once.</p>
+<p>Wishlist phase: Translating just the Steam store page first is totally fine to test Japanese interest — just add a clear note at the top like 「※現在日本語は未対応ですが、対応予定です」 (&quot;Japanese not yet supported, planned&quot;) so nobody feels tricked.</p>
+<p>Wishlist phase: Translating just the Steam store page first is totally fine to test Japanese interest — just add a clear note at the top like 「※現在日本語は未対応ですが、対応予定です」 (&quot;Japanese not yet supported, planned&quot;) so nobody feels tricked.</p>
+<p>Demo / Launch phase: Yes, if your game is a roguelike, puzzle, horror, or action game (menus, upgrades, short tooltips — not a 100k-word visual novel), translating the UI is massive ROI. A huge chunk of Japanese Steam users literally browse with the &quot;Japanese Supported&quot; filter permanently ticked on, and they can be pretty ruthless in reviews if a Japanese store page launches with English-only menus.</p>
+<p>Demo / Launch phase: Yes, if your game is a roguelike, puzzle, horror, or action game (menus, upgrades, short tooltips — not a 100k-word visual novel), translating the UI is massive ROI. A huge chunk of Japanese Steam users literally browse with the &quot;Japanese Supported&quot; filter permanently ticked on, and they can be pretty ruthless in reviews if a Japanese store page launches with English-only menus.</p>
+<p>Anyway, hope this saves a few devs from the dreaded 「新しいゲーム」 curse. If you&#x27;re working on a Steam page and want a quick sanity check, drop your English short description in the comments and I&#x27;ll happily rewrite a native Japanese version for you when I have a minute!</p>
+<p><a href="https://www.reddit.com/r/gamedev/comments/1yd7wrt/i_lived_in_japan_for_20_years_and_looked_at/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Steam players are rejecting “lazy” and “soulless” generative AI games, study finds</title>
+      <link>https://www.reddit.com/r/gamedev/comments/1ysuura/steam_players_are_rejecting_lazy_and_soulless/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gamedev/comments/1ysuura/steam_players_are_rejecting_lazy_and_soulless/</guid>
+      <comments>https://www.reddit.com/r/gamedev/comments/1ysuura/steam_players_are_rejecting_lazy_and_soulless/</comments>
+      <pubDate>Thu, 24 Dec 2026 20:38:04 +0000</pubDate>
+      <dc:creator>u/Xvalt01</dc:creator>
+      <category>Industry News</category>
+      <description>Steam players are rejecting “lazy” and “soulless” generative AI games, study finds</description>
+      <content:encoded><![CDATA[<p><a href="https://www.dexerto.com/gaming/steam-players-are-rejecting-lazy-and-soulless-generative-ai-games-study-finds-3439196/">dexerto.com</a></p>
+<p><a href="https://www.reddit.com/r/gamedev/comments/1ysuura/steam_players_are_rejecting_lazy_and_soulless/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>The dev community is basically dead</title>
+      <link>https://www.reddit.com/r/gamedev/comments/1yhqm7g/the_dev_community_is_basically_dead/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gamedev/comments/1yhqm7g/the_dev_community_is_basically_dead/</guid>
+      <comments>https://www.reddit.com/r/gamedev/comments/1yhqm7g/the_dev_community_is_basically_dead/</comments>
+      <pubDate>Thu, 10 Dec 2026 19:00:39 +0000</pubDate>
+      <dc:creator>u/GroZZleR</dc:creator>
+      <category>Discussion</category>
+      <description>I used to start every morning helping other devs of all skill levels by answering questions or debugging code snippets across the various engine and language subs... but there's no one asking questions anymore.
+
+Every other sub is "I made this in a year". It's always exactly one single year. Then you see the fucking // or | in the UI and roll your eyes. And then again in the next post. And again.
+
+The writing was on the wall with Stack Overflow, but lately it feels like the intrinsic fellowship of game developers is on the verge of ending entirely.
+
+We're losing something special that other developers in other industries never really had.
+
+I'm crestfallen.</description>
+      <content:encoded><![CDATA[<p>I used to start every morning helping other devs of all skill levels by answering questions or debugging code snippets across the various engine and language subs... but there&#x27;s no one asking questions anymore.</p>
+<p>Every other sub is &quot;I made this in a year&quot;. It&#x27;s always exactly one single year. Then you see the fucking // or | in the UI and roll your eyes. And then again in the next post. And again.</p>
+<p>The writing was on the wall with Stack Overflow, but lately it feels like the intrinsic fellowship of game developers is on the verge of ending entirely.</p>
+<p>We&#x27;re losing something special that other developers in other industries never really had.</p>
+<p>I&#x27;m crestfallen.</p>
+<p><a href="https://www.reddit.com/r/gamedev/comments/1yhqm7g/the_dev_community_is_basically_dead/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Epic Games Set to Ban AI Training on Its Products in Ironic Twist</title>
+      <link>https://www.reddit.com/r/gamedev/comments/1yprvcz/epic_games_set_to_ban_ai_training_on_its_products/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gamedev/comments/1yprvcz/epic_games_set_to_ban_ai_training_on_its_products/</guid>
+      <comments>https://www.reddit.com/r/gamedev/comments/1yprvcz/epic_games_set_to_ban_ai_training_on_its_products/</comments>
+      <pubDate>Sun, 20 Dec 2026 23:19:09 +0000</pubDate>
+      <dc:creator>u/davenirline</dc:creator>
+      <category>Industry News</category>
+      <description>Epic Games Set to Ban AI Training on Its Products in Ironic Twist</description>
+      <content:encoded><![CDATA[<p><a href="https://www.polygon.com/epic-games-terms-of-service-update-ai-training/">polygon.com</a></p>
+<p><a href="https://www.reddit.com/r/gamedev/comments/1yprvcz/epic_games_set_to_ban_ai_training_on_its_products/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What I sent to my capsule artists vs what they sent back</title>
+      <link>https://www.reddit.com/r/gamedev/comments/1yfjgr6/what_i_sent_to_my_capsule_artists_vs_what_they/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gamedev/comments/1yfjgr6/what_i_sent_to_my_capsule_artists_vs_what_they/</guid>
+      <comments>https://www.reddit.com/r/gamedev/comments/1yfjgr6/what_i_sent_to_my_capsule_artists_vs_what_they/</comments>
+      <pubDate>Tue, 08 Dec 2026 00:37:35 +0000</pubDate>
+      <dc:creator>u/Iron5nake</dc:creator>
+      <category>Discussion</category>
+      <description>What I sent to my capsule artists vs what they sent back</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/what-i-sent-to-my-capsule-artists-vs-what-they-sent-back-v0-sGrtqGQ8nJ0b9HeOB2inQ1xqxF7BKH1P3lZWUGHiyzY.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=b9f8e29b2b33358687560aaec85b31eb6a7b4f17" alt="What I sent to my capsule artists vs what they sent back"></p>
+<p><a href="https://www.reddit.com/r/gamedev/comments/1yfjgr6/what_i_sent_to_my_capsule_artists_vs_what_they/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/what-i-sent-to-my-capsule-artists-vs-what-they-sent-back-v0-sGrtqGQ8nJ0b9HeOB2inQ1xqxF7BKH1P3lZWUGHiyzY.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=b9f8e29b2b33358687560aaec85b31eb6a7b4f17" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/what-i-sent-to-my-capsule-artists-vs-what-they-sent-back-v0-sGrtqGQ8nJ0b9HeOB2inQ1xqxF7BKH1P3lZWUGHiyzY.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=b9f8e29b2b33358687560aaec85b31eb6a7b4f17" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/what-i-sent-to-my-capsule-artists-vs-what-they-sent-back-v0-sGrtqGQ8nJ0b9HeOB2inQ1xqxF7BKH1P3lZWUGHiyzY.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=b9f8e29b2b33358687560aaec85b31eb6a7b4f17"/>
+    </item>
+    <item>
+      <title>I’m not worried about AI in game dev anymore.</title>
+      <link>https://www.reddit.com/r/gamedev/comments/1yz4nt0/im_not_worried_about_ai_in_game_dev_anymore/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gamedev/comments/1yz4nt0/im_not_worried_about_ai_in_game_dev_anymore/</guid>
+      <comments>https://www.reddit.com/r/gamedev/comments/1yz4nt0/im_not_worried_about_ai_in_game_dev_anymore/</comments>
+      <pubDate>Fri, 01 Jan 2027 20:58:41 +0000</pubDate>
+      <dc:creator>u/cosy-macabre</dc:creator>
+      <category>Discussion</category>
+      <description>There seems to be this feeling of unrest amongst people, as though AI is going to replace developers and creatives altogether. But now that we’ve had a fair amount of time with the technology, it’s becoming increasingly clear that you cannot use AI to make a great game if you yourself lack creativity.
+
+Creative people will use AI to do their tedious tasks, and tedious people will use AI to do their creative tasks, and it absolutely shows.
+
+AI is here, and it’s going to be used whether you like it or not, but it’s becoming abundantly clear that it isn’t the ‘press this button to make an excellent game’ solution that some people feared and others hoped it would be.
+
+If anything, I think AI is only going to highlight the importance of genuine creativity, artistic vision and actually understanding what makes a great game in the first place.
+
+Edit: Aiming this towards the ‘But soon’ crowd.
+
+Human creativity has no ceiling, whereas the training and capabilities of AI models absolutely do, and I’d argue we’re already approaching a point of diminishing returns. Eventually, an equilibrium will be reached, and creativity will remain the determining factor in whether or not a game is any good.
+
+My point is that you could give people with no vision nor ambition access to the most sophisticated AI models in the world, and they’d still fail to produce anything remarkable, because technological capability is no substitute for genuine creativity.</description>
+      <content:encoded><![CDATA[<p>There seems to be this feeling of unrest amongst people, as though AI is going to replace developers and creatives altogether. But now that we’ve had a fair amount of time with the technology, it’s becoming increasingly clear that you cannot use AI to make a great game if you yourself lack creativity.</p>
+<p>Creative people will use AI to do their tedious tasks, and tedious people will use AI to do their creative tasks, and it absolutely shows.</p>
+<p>AI is here, and it’s going to be used whether you like it or not, but it’s becoming abundantly clear that it isn’t the ‘press this button to make an excellent game’ solution that some people feared and others hoped it would be.</p>
+<p>If anything, I think AI is only going to highlight the importance of genuine creativity, artistic vision and actually understanding what makes a great game in the first place.</p>
+<p>Edit: Aiming this towards the ‘But soon’ crowd.</p>
+<p>Human creativity has no ceiling, whereas the training and capabilities of AI models absolutely do, and I’d argue we’re already approaching a point of diminishing returns. Eventually, an equilibrium will be reached, and creativity will remain the determining factor in whether or not a game is any good.</p>
+<p>My point is that you could give people with no vision nor ambition access to the most sophisticated AI models in the world, and they’d still fail to produce anything remarkable, because technological capability is no substitute for genuine creativity.</p>
+<p><a href="https://www.reddit.com/r/gamedev/comments/1yz4nt0/im_not_worried_about_ai_in_game_dev_anymore/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I knew my game would get pirated, which is why I made pirating it part of the game</title>
+      <link>https://www.reddit.com/r/gamedev/comments/1ydrtvd/i_knew_my_game_would_get_pirated_which_is_why_i/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gamedev/comments/1ydrtvd/i_knew_my_game_would_get_pirated_which_is_why_i/</guid>
+      <comments>https://www.reddit.com/r/gamedev/comments/1ydrtvd/i_knew_my_game_would_get_pirated_which_is_why_i/</comments>
+      <pubDate>Sat, 05 Dec 2026 20:47:47 +0000</pubDate>
+      <dc:creator>u/SnooSquirrels9389</dc:creator>
+      <category>Discussion</category>
+      <description>I'm a solo dev and my first game, "The Fight for Beardlandia", went into Early Access today. It's $10, and I know it'll be on piracy sites within a day or two. I didn't want DRM that annoys people who paid, and I'm not going to beat crackers anyway. So I tried something else.
+
+If the game thinks it's a pirated copy, it turns on Pirate Mode:
+
+- All enemies become pirates
+
+- Pirates drop no gold when they die
+
+- Every hit from a pirate steals 1% of your gold (it's a wave based game, so early game theres like 4 people you fight against, but late game there can be 100+ enemies)
+
+- Win the fight and you get the stolen gold back. Lose and it's gone
+
+- The UI and all enemies become pirate themed
+
+Before the run starts, a popup tells you what happened. It says I'm a solo dev, this is my first game, and if you end up liking it, please think about buying it. If you can't, joining the Discord or telling a friend helps too. Then there's a "Launch anyway" button.
+
+Stuff I had to think about:
+
+- False positives are the real risk. A buyer getting punished is way worse than a pirate playing for free. The check only flags on strong signs, and anything unclear counts as owned. The popup also tells buyers how to fix it, and to send me their log on Discord if it keeps happening.
+
+- Crackers can strip it out. That's fine. The goal isn't to stop piracy, it's to make the free version harder and funnier, and to talk to the person playing it like a person.
+
+- I wanted paying players to get to try it too, so after you win your first run, Pirate Mode shows up in Settings as an opt-in hard mode.
+
+- Launching the real Steam version gives you an achievement called "Legally Acquired".
+
+Has anyone here tried something like this? I'm curious if it changed anything for you or if pirates just laughed at it.</description>
+      <content:encoded><![CDATA[<p>I&#x27;m a solo dev and my first game, &quot;The Fight for Beardlandia&quot;, went into Early Access today. It&#x27;s $10, and I know it&#x27;ll be on piracy sites within a day or two. I didn&#x27;t want DRM that annoys people who paid, and I&#x27;m not going to beat crackers anyway. So I tried something else.</p>
+<p>If the game thinks it&#x27;s a pirated copy, it turns on Pirate Mode:</p>
+<p>- All enemies become pirates</p>
+<p>- Pirates drop no gold when they die</p>
+<p>- Every hit from a pirate steals 1% of your gold (it&#x27;s a wave based game, so early game theres like 4 people you fight against, but late game there can be 100+ enemies)</p>
+<p>- Win the fight and you get the stolen gold back. Lose and it&#x27;s gone</p>
+<p>- The UI and all enemies become pirate themed</p>
+<p>Before the run starts, a popup tells you what happened. It says I&#x27;m a solo dev, this is my first game, and if you end up liking it, please think about buying it. If you can&#x27;t, joining the Discord or telling a friend helps too. Then there&#x27;s a &quot;Launch anyway&quot; button.</p>
+<p>Stuff I had to think about:</p>
+<p>- False positives are the real risk. A buyer getting punished is way worse than a pirate playing for free. The check only flags on strong signs, and anything unclear counts as owned. The popup also tells buyers how to fix it, and to send me their log on Discord if it keeps happening.</p>
+<p>- Crackers can strip it out. That&#x27;s fine. The goal isn&#x27;t to stop piracy, it&#x27;s to make the free version harder and funnier, and to talk to the person playing it like a person.</p>
+<p>- I wanted paying players to get to try it too, so after you win your first run, Pirate Mode shows up in Settings as an opt-in hard mode.</p>
+<p>- Launching the real Steam version gives you an achievement called &quot;Legally Acquired&quot;.</p>
+<p>Has anyone here tried something like this? I&#x27;m curious if it changed anything for you or if pirates just laughed at it.</p>
+<p><a href="https://www.reddit.com/r/gamedev/comments/1ydrtvd/i_knew_my_game_would_get_pirated_which_is_why_i/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>The Man Who Made PUBG Tried to Build a Planet. His Studio Just Went Bankrupt.</title>
+      <link>https://www.reddit.com/r/gamedev/comments/1yg6apm/the_man_who_made_pubg_tried_to_build_a_planet_his/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gamedev/comments/1yg6apm/the_man_who_made_pubg_tried_to_build_a_planet_his/</guid>
+      <comments>https://www.reddit.com/r/gamedev/comments/1yg6apm/the_man_who_made_pubg_tried_to_build_a_planet_his/</comments>
+      <pubDate>Tue, 08 Dec 2026 19:39:46 +0000</pubDate>
+      <dc:creator>u/realnarrativenews</dc:creator>
+      <category>Industry News</category>
+      <description>The Man Who Made PUBG Tried to Build a Planet. His Studio Just Went Bankrupt.</description>
+      <content:encoded><![CDATA[<p><a href="https://realnarrativenews.com/editorial/playerunknown-productions-brendan-greene-pubg-bankruptcy/">realnarrativenews.com</a></p>
+<p><a href="https://www.reddit.com/r/gamedev/comments/1yg6apm/the_man_who_made_pubg_tried_to_build_a_planet_his/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>‘Big Walk’ Dev Mentions Palestine And Boycott Xbox During Game Awards Win</title>
+      <link>https://www.reddit.com/r/gamedev/comments/1yi8oeg/big_walk_dev_mentions_palestine_and_boycott_xbox/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gamedev/comments/1yi8oeg/big_walk_dev_mentions_palestine_and_boycott_xbox/</guid>
+      <comments>https://www.reddit.com/r/gamedev/comments/1yi8oeg/big_walk_dev_mentions_palestine_and_boycott_xbox/</comments>
+      <pubDate>Fri, 11 Dec 2026 10:51:01 +0000</pubDate>
+      <dc:creator>u/Rude-Molasses4390</dc:creator>
+      <category>Discussion</category>
+      <description>‘Big Walk’ Dev Mentions Palestine And Boycott Xbox During Game Awards Win</description>
+      <content:encoded><![CDATA[<p><a href="https://www.forbes.com/sites/laurasirikul/2026/12/11/big-walk-dev-mentions-palestine-and-boycott-xbox-during-game-awards-win/">forbes.com</a></p>
+<p><a href="https://www.reddit.com/r/gamedev/comments/1yi8oeg/big_walk_dev_mentions_palestine_and_boycott_xbox/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>GTA VI PC port efforts are hitting a wall, One dev drained his employer's Cłaude allowance, and another is reportedly in custody over a $600,000 exploit claim</title>
+      <link>https://www.reddit.com/r/gamedev/comments/1yccdlv/gta_vi_pc_port_efforts_are_hitting_a_wall_one_dev/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gamedev/comments/1yccdlv/gta_vi_pc_port_efforts_are_hitting_a_wall_one_dev/</guid>
+      <comments>https://www.reddit.com/r/gamedev/comments/1yccdlv/gta_vi_pc_port_efforts_are_hitting_a_wall_one_dev/</comments>
+      <pubDate>Fri, 04 Dec 2026 02:16:44 +0000</pubDate>
+      <dc:creator>u/CyberBerserk</dc:creator>
+      <category>Industry News</category>
+      <description>GTA VI PC port efforts are hitting a wall, One dev drained his employer's Cłaude allowance, and another is reportedly in custody over a $600,000 exploit claim</description>
+      <content:encoded><![CDATA[<p><a href="https://www.techspot.com/news/114815-gta-vi-pc-port-efforts-hitting-wall-claude.html#google_vignette">techspot.com</a></p>
+<p><a href="https://www.reddit.com/r/gamedev/comments/1yccdlv/gta_vi_pc_port_efforts_are_hitting_a_wall_one_dev/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

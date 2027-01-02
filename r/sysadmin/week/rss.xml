@@ -1,0 +1,660 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/sysadmin: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/sysadmin/top/?t=week</link>
+    <description>The highest-scoring posts on r/sysadmin over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/sysadmin</category>
+    <lastBuildDate>Sat, 02 Jan 2027 14:47:34 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/sysadmin/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Going offline after 31 years</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1yxaqhs/going_offline_after_31_years/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/sysadmin/comments/1yxaqhs/going_offline_after_31_years/</guid>
+      <comments>https://www.reddit.com/r/sysadmin/comments/1yxaqhs/going_offline_after_31_years/</comments>
+      <pubDate>Wed, 30 Dec 2026 13:52:58 +0000</pubDate>
+      <dc:creator>u/heybob</dc:creator>
+      <category>Career / Job Related</category>
+      <description>I just turned off the last server in the rack in a datacentrer I lease space in until Dec 31st, 2026. It will be the first time since July 1995 that I won't be hosting some little corner of the internet (I have a /24 class C block).
+
+I started back then with a Windows NT box hosting websites with O'Reilly's webserver software on a dedicated 28k dialup line and ended with a rack of Windows and Linux servers hosting websites, email, backups and custom code for local clients. I built and maintained my own servers (all Asus units) took care the Windows boxes and had a college buddy take care of the LAMP ones.
+
+The decision to close up shop was based on a few things:
+
+I was nearing a hardware refresh for the servers, and that was going to be too expensive and would only make sense if I was to continue for another 5-7 years.
+
+I am getting too old for this sh*t! Enough with the constant worry for mundane things like a hardware failure, but more the AI and state actor attacks and patching cycle.
+
+Most clients are moving to the cloud and don't care where their data is and that there is no one to call when there is a problem. I was 24-hr support for them (although rarely needed).
+
+It's been a blast being part of the golden days of the internet but I don't have the interest in the future of it and I'm ready to hang out on a beach and not have to worry if I have a WiFi signal all the time.
+
+EDIT: Wow! Thx for the kind messages! I'm off to get the servers out of the rack now, so will be busy until after lunch when I can better reply back (Think of the scene from 2001 when Dave is turning off HAL!!)
+
+EDIT#2: Panic inducing moment! I felt a bit of anxiety at this moment: Unplugging the last of the servers. I've spent the last 3 months moving clients to other companies, but worried that I missed some legacy stuff. No calls yet! It's a bittersweet time. All that work over the years come to an end, and no one relying on me for support (other than a few clients I'll keep on for their IT needs). I'm sure in the coming months I'll feel more at ease.
+
+EDIT #3: I'm really blown away by the outpouring of positive comments and well wishes. I think I'm more of a proxy for all the unsung heroes who have been in this game for a long time and who help keep the modern world running. I actually started my computing experience in 1977 with a Commodore Pet (4k of memory and a cassette tape for storing/retrieving programs) in Grade 10, and then creating and teaching computer classes at college night school and a private high school throughout the 80's and 90's. I started building pc's with the first IBM PC clones (I once paid $2000 for 8 1MB sticks of ram so I could run CorelDraw) and remember the glory days of ComDEX (seeing the first showing of Java and VisualBasic). Getting the latest issue of BYTE magazine (and later, BoardWatch) was always a thrill, enjoying the ads as much as the content. I ran a BBS before starting the company officially in 1995 and got my first clients on the internet, switching them to Windows 3.11 and Ethernet (off of Novell and token ring networks and DOS systems). If I was younger, I'd be all over playing with LLM (I don't see them as Artificially Intelligent), but worry about control of our world by a few weird men. I'll never be really out of the game, being mainly self-taught, I'll keep learning, but the stress of it will be gone and the next generation will hopefully help keeps things on track. Cheers!! (I'll spend the next few days answering questions and comments)</description>
+      <content:encoded><![CDATA[<p>I just turned off the last server in the rack in a datacentrer I lease space in until Dec 31st, 2026. It will be the first time since July 1995 that I won&#x27;t be hosting some little corner of the internet (I have a /24 class C block).</p>
+<p>I started back then with a Windows NT box hosting websites with O&#x27;Reilly&#x27;s webserver software on a dedicated 28k dialup line and ended with a rack of Windows and Linux servers hosting websites, email, backups and custom code for local clients. I built and maintained my own servers (all Asus units) took care the Windows boxes and had a college buddy take care of the LAMP ones.</p>
+<p>The decision to close up shop was based on a few things:</p>
+<p>I was nearing a hardware refresh for the servers, and that was going to be too expensive and would only make sense if I was to continue for another 5-7 years.</p>
+<p>I am getting too old for this sh*t! Enough with the constant worry for mundane things like a hardware failure, but more the AI and state actor attacks and patching cycle.</p>
+<p>Most clients are moving to the cloud and don&#x27;t care where their data is and that there is no one to call when there is a problem. I was 24-hr support for them (although rarely needed).</p>
+<p>It&#x27;s been a blast being part of the golden days of the internet but I don&#x27;t have the interest in the future of it and I&#x27;m ready to hang out on a beach and not have to worry if I have a WiFi signal all the time.</p>
+<p>EDIT: Wow! Thx for the kind messages! I&#x27;m off to get the servers out of the rack now, so will be busy until after lunch when I can better reply back (Think of the scene from 2001 when Dave is turning off HAL!!)</p>
+<p>EDIT#2: Panic inducing moment! I felt a bit of anxiety at this moment: Unplugging the last of the servers. I&#x27;ve spent the last 3 months moving clients to other companies, but worried that I missed some legacy stuff. No calls yet! It&#x27;s a bittersweet time. All that work over the years come to an end, and no one relying on me for support (other than a few clients I&#x27;ll keep on for their IT needs). I&#x27;m sure in the coming months I&#x27;ll feel more at ease.</p>
+<p>EDIT #3: I&#x27;m really blown away by the outpouring of positive comments and well wishes. I think I&#x27;m more of a proxy for all the unsung heroes who have been in this game for a long time and who help keep the modern world running. I actually started my computing experience in 1977 with a Commodore Pet (4k of memory and a cassette tape for storing/retrieving programs) in Grade 10, and then creating and teaching computer classes at college night school and a private high school throughout the 80&#x27;s and 90&#x27;s. I started building pc&#x27;s with the first IBM PC clones (I once paid $2000 for 8 1MB sticks of ram so I could run CorelDraw) and remember the glory days of ComDEX (seeing the first showing of Java and VisualBasic). Getting the latest issue of BYTE magazine (and later, BoardWatch) was always a thrill, enjoying the ads as much as the content. I ran a BBS before starting the company officially in 1995 and got my first clients on the internet, switching them to Windows 3.11 and Ethernet (off of Novell and token ring networks and DOS systems). If I was younger, I&#x27;d be all over playing with LLM (I don&#x27;t see them as Artificially Intelligent), but worry about control of our world by a few weird men. I&#x27;ll never be really out of the game, being mainly self-taught, I&#x27;ll keep learning, but the stress of it will be gone and the next generation will hopefully help keeps things on track. Cheers!! (I&#x27;ll spend the next few days answering questions and comments)</p>
+<p><a href="https://www.reddit.com/r/sysadmin/comments/1yxaqhs/going_offline_after_31_years/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Happy "I got a new phone" MFA re-enrollment week!</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1yvggsn/happy_i_got_a_new_phone_mfa_reenrollment_week/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/sysadmin/comments/1yvggsn/happy_i_got_a_new_phone_mfa_reenrollment_week/</guid>
+      <comments>https://www.reddit.com/r/sysadmin/comments/1yvggsn/happy_i_got_a_new_phone_mfa_reenrollment_week/</comments>
+      <pubDate>Mon, 28 Dec 2026 08:27:24 +0000</pubDate>
+      <dc:creator>u/Lukage</dc:creator>
+      <category>General Discussion</category>
+      <description>Every year, it starts on Christmas and continues via escalations from the on-call and into the next two work weeks -- people got a new phone but ignored migrating their old phone and their MFA and also conveniently wiped the old device.
+
+We've tried sending some reminders occasionally about replacing phones, but the time of year it is heaviest with these escalations to manually send re-enrollments is now.
+
+Have any of you had luck with any particular strategies to mitigate the number of these calls/tickets short of forcing/requiring a self-enrollment portal? In our case, management decided that is a security risk and that an attacker could find a way to enroll their own devices on top of compromising a user's account.
+
+Special shoutout to my IT colleagues who do this then need me to perform this on a dozen different platforms for all their manual TOTP QR code scans. Appreciate the extra work /s</description>
+      <content:encoded><![CDATA[<p>Every year, it starts on Christmas and continues via escalations from the on-call and into the next two work weeks -- people got a new phone but ignored migrating their old phone and their MFA and also conveniently wiped the old device.</p>
+<p>We&#x27;ve tried sending some reminders occasionally about replacing phones, but the time of year it is heaviest with these escalations to manually send re-enrollments is now.</p>
+<p>Have any of you had luck with any particular strategies to mitigate the number of these calls/tickets short of forcing/requiring a self-enrollment portal? In our case, management decided that is a security risk and that an attacker could find a way to enroll their own devices on top of compromising a user&#x27;s account.</p>
+<p>Special shoutout to my IT colleagues who do this then need me to perform this on a dozen different platforms for all their manual TOTP QR code scans. Appreciate the extra work /s</p>
+<p><a href="https://www.reddit.com/r/sysadmin/comments/1yvggsn/happy_i_got_a_new_phone_mfa_reenrollment_week/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>AI doom posting has become an obsession across multiple tech related subreddits and I’m starting to burn out.</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1yufd6s/ai_doom_posting_has_become_an_obsession_across/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/sysadmin/comments/1yufd6s/ai_doom_posting_has_become_an_obsession_across/</guid>
+      <comments>https://www.reddit.com/r/sysadmin/comments/1yufd6s/ai_doom_posting_has_become_an_obsession_across/</comments>
+      <pubDate>Sun, 27 Dec 2026 00:56:55 +0000</pubDate>
+      <dc:creator>u/BlueScreen_OfLife</dc:creator>
+      <category>General Discussion</category>
+      <description>I’ve worked in tech for a very long time, and most of that time I’ve worked in enterprise/corporate IT. In my time I’ve seen the market change many times, and it’s taught me one important thing, that I have no control over what happens in this world. And that helps me have peace in this age of AI.
+
+Now, I personally believe there’s waaayy too much doom posting these days on Reddit. I also think there are way too many major news stories regarding an AI dystopian future, and global collapse.
+
+Here’s what I wish people would grasp.
+
+Accept things as they are when you can’t control them. The Job market is rough, but you can’t obsessively worry about the future changing. If AI takes our jobs, then that will happen.
+
+Accept things as they are when you can’t control them. The Job market is rough, but you can’t obsessively worry about the future changing. If AI takes our jobs, then that will happen.
+
+stop glorifying a career in IT. It’s not your identity, and while we all enjoy the work we do, it’s ok to let go and do something else to make money.
+
+stop glorifying a career in IT. It’s not your identity, and while we all enjoy the work we do, it’s ok to let go and do something else to make money.
+
+Live life. Turn off the news, close Reddit and go outside. Enjoy a nice walk or bike ride. Get some good hobbies like playing a musical instrument, fishing or going to the gym.
+
+Live life. Turn off the news, close Reddit and go outside. Enjoy a nice walk or bike ride. Get some good hobbies like playing a musical instrument, fishing or going to the gym.
+
+Yes AI is here, but life still has to go on. You can’t let the fear of the future stop you from living.</description>
+      <content:encoded><![CDATA[<p>I’ve worked in tech for a very long time, and most of that time I’ve worked in enterprise/corporate IT. In my time I’ve seen the market change many times, and it’s taught me one important thing, that I have no control over what happens in this world. And that helps me have peace in this age of AI.</p>
+<p>Now, I personally believe there’s waaayy too much doom posting these days on Reddit. I also think there are way too many major news stories regarding an AI dystopian future, and global collapse.</p>
+<p>Here’s what I wish people would grasp.</p>
+<p>Accept things as they are when you can’t control them. The Job market is rough, but you can’t obsessively worry about the future changing. If AI takes our jobs, then that will happen.</p>
+<p>Accept things as they are when you can’t control them. The Job market is rough, but you can’t obsessively worry about the future changing. If AI takes our jobs, then that will happen.</p>
+<p>stop glorifying a career in IT. It’s not your identity, and while we all enjoy the work we do, it’s ok to let go and do something else to make money.</p>
+<p>stop glorifying a career in IT. It’s not your identity, and while we all enjoy the work we do, it’s ok to let go and do something else to make money.</p>
+<p>Live life. Turn off the news, close Reddit and go outside. Enjoy a nice walk or bike ride. Get some good hobbies like playing a musical instrument, fishing or going to the gym.</p>
+<p>Live life. Turn off the news, close Reddit and go outside. Enjoy a nice walk or bike ride. Get some good hobbies like playing a musical instrument, fishing or going to the gym.</p>
+<p>Yes AI is here, but life still has to go on. You can’t let the fear of the future stop you from living.</p>
+<p><a href="https://www.reddit.com/r/sysadmin/comments/1yufd6s/ai_doom_posting_has_become_an_obsession_across/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Heads-up for IT admins: Anthropic's Dec 29 Claude Desktop "Umber Finch" email confirms Team/Enterprise were excluded, but personal accounts on work laptops were not — plus managed fleets do not auto-update</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1yw4che/headsup_for_it_admins_anthropics_dec_29_claude/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/sysadmin/comments/1yw4che/headsup_for_it_admins_anthropics_dec_29_claude/</guid>
+      <comments>https://www.reddit.com/r/sysadmin/comments/1yw4che/headsup_for_it_admins_anthropics_dec_29_claude/</comments>
+      <pubDate>Tue, 29 Dec 2026 02:37:29 +0000</pubDate>
+      <dc:creator>u/CeFurkan</dc:creator>
+      <category>General Discussion</category>
+      <description>Anthropic emailed customers globally early on December 29, 2026 (including Team and Enterprise admins) and published a new Help Center article ("Removing a fraud prevention test from Claude") addressing the hidden Claude Desktop "Umber Finch" device-check module.
+
+Full breakdown with live captures, clean channel manifest checks, and technical comparison: https://furkangozukara.com/news/anthropic-claude-desktop-umber-finch-fraud-check-update/
+
+Personal accounts on corporate endpoints: While Anthropic confirms the test never ran on Team, Enterprise, API, Claude Code CLI, or Claude for Government accounts, the Help Center explicitly notes that if an employee signed into a personal Free, Pro, Max, or Ultra account inside Claude Desktop on a work device between Dec 15 and Dec 27, that personal session may have been included.
+
+Personal accounts on corporate endpoints: While Anthropic confirms the test never ran on Team, Enterprise, API, Claude Code CLI, or Claude for Government accounts, the Help Center explicitly notes that if an employee signed into a personal Free, Pro, Max, or Ultra account inside Claude Desktop on a work device between Dec 15 and Dec 27, that personal session may have been included.
+
+Managed deployments do not auto-update: Anthropic's notice states that Windows and macOS auto-update unless an organization manages updates (or users run Linux via apt). IT teams need to push clean builds manually:
+    
+        
+      
+      Stable: 20.3155.2 or higher (byte-verified clean on Win x64 &amp; macOS arm64 by LiteLoaderCC)
+    
+    
+      
+      Latest: 20.9373.0 or higher
+    
+    
+      
+      Staggered: 19.39161.8 or higher (confirmed live on downloads.claude.ai)
+    
+    
+      
+      Linux (apt): sudo apt update &amp;&amp; sudo apt upgrade
+
+Managed deployments do not auto-update: Anthropic's notice states that Windows and macOS auto-update unless an organization manages updates (or users run Linux via apt). IT teams need to push clean builds manually:
+
+Stable: 20.3155.2 or higher (byte-verified clean on Win x64 &amp; macOS arm64 by LiteLoaderCC)
+
+Stable: 20.3155.2 or higher (byte-verified clean on Win x64 &amp; macOS arm64 by LiteLoaderCC)
+
+Latest: 20.9373.0 or higher
+
+Latest: 20.9373.0 or higher
+
+Staggered: 19.39161.8 or higher (confirmed live on downloads.claude.ai)
+
+Staggered: 19.39161.8 or higher (confirmed live on downloads.claude.ai)
+
+Linux (apt): sudo apt update &amp;&amp; sudo apt upgrade
+
+Linux (apt): sudo apt update &amp;&amp; sudo apt upgrade
+
+What the overbroad binary could query: Anthropic admitted "this code was broader than the test required, and could have allowed for access to data that we did not collect." Disclosed categories included hashed Machine IDs/serials/TPM keys (with one app-created key hashed server-side), disk encryption/antivirus status, VPN/proxy usage, MDM/employer management status, and anti-spoofing tools. Independent offline WASM inspection by LiteLoaderCC saw 153 native queries (136 max fields) including Defender/BitLocker/Secure Boot, listening TCP ports, hosts edits, loaded DLLs, and 5-second input counts (no chats or keystrokes).
+
+What the overbroad binary could query: Anthropic admitted "this code was broader than the test required, and could have allowed for access to data that we did not collect." Disclosed categories included hashed Machine IDs/serials/TPM keys (with one app-created key hashed server-side), disk encryption/antivirus status, VPN/proxy usage, MDM/employer management status, and anti-spoofing tools. Independent offline WASM inspection by LiteLoaderCC saw 153 native queries (136 max fields) including Defender/BitLocker/Secure Boot, listening TCP ports, hosts edits, loaded DLLs, and 5-second input counts (no chats or keystrokes).
+
+Mobile fleet watch: Anthropic's FAQ also confirmed iOS and Android apps included related test code (now disabled, data deletion underway), with App Store / Google Play updates removing the code still pending.
+
+Mobile fleet watch: Anthropic's FAQ also confirmed iOS and Android apps included related test code (now disabled, data deletion underway), with App Store / Google Play updates removing the code still pending.
+
+Local forensic check: In %LOCALAPPDATA%\Claude-Data, %APPDATA%\Claude, ~/Library/Application Support/Claude, or ~/.config/Claude, umber-finch.json indicates check initiation, [umber-finch] worker forked (and macOS umber-finch-2.json) indicates key-based activation, and umber-finch-3.json indicates server report acceptance.
+
+Local forensic check: In %LOCALAPPDATA%\Claude-Data, %APPDATA%\Claude, ~/Library/Application Support/Claude, or ~/.config/Claude, umber-finch.json indicates check initiation, [umber-finch] worker forked (and macOS umber-finch-2.json) indicates key-based activation, and umber-finch-3.json indicates server report acceptance.
+
+Full technical writeup &amp; primary links: https://furkangozukara.com/news/anthropic-claude-desktop-umber-finch-fraud-check-update/</description>
+      <content:encoded><![CDATA[<p>Anthropic emailed customers globally early on December 29, 2026 (including Team and Enterprise admins) and published a new Help Center article (&quot;Removing a fraud prevention test from Claude&quot;) addressing the hidden Claude Desktop &quot;Umber Finch&quot; device-check module.</p>
+<p>Full breakdown with live captures, clean channel manifest checks, and technical comparison: https://furkangozukara.com/news/anthropic-claude-desktop-umber-finch-fraud-check-update/</p>
+<p>Personal accounts on corporate endpoints: While Anthropic confirms the test never ran on Team, Enterprise, API, Claude Code CLI, or Claude for Government accounts, the Help Center explicitly notes that if an employee signed into a personal Free, Pro, Max, or Ultra account inside Claude Desktop on a work device between Dec 15 and Dec 27, that personal session may have been included.</p>
+<p>Personal accounts on corporate endpoints: While Anthropic confirms the test never ran on Team, Enterprise, API, Claude Code CLI, or Claude for Government accounts, the Help Center explicitly notes that if an employee signed into a personal Free, Pro, Max, or Ultra account inside Claude Desktop on a work device between Dec 15 and Dec 27, that personal session may have been included.</p>
+<p>Managed deployments do not auto-update: Anthropic&#x27;s notice states that Windows and macOS auto-update unless an organization manages updates (or users run Linux via apt). IT teams need to push clean builds manually:
+    
+        
+      
+      Stable: 20.3155.2 or higher (byte-verified clean on Win x64 &amp; macOS arm64 by LiteLoaderCC)
+    
+    
+      
+      Latest: 20.9373.0 or higher
+    
+    
+      
+      Staggered: 19.39161.8 or higher (confirmed live on downloads.claude.ai)
+    
+    
+      
+      Linux (apt): sudo apt update &amp;&amp; sudo apt upgrade</p>
+<p>Managed deployments do not auto-update: Anthropic&#x27;s notice states that Windows and macOS auto-update unless an organization manages updates (or users run Linux via apt). IT teams need to push clean builds manually:</p>
+<p>Stable: 20.3155.2 or higher (byte-verified clean on Win x64 &amp; macOS arm64 by LiteLoaderCC)</p>
+<p>Stable: 20.3155.2 or higher (byte-verified clean on Win x64 &amp; macOS arm64 by LiteLoaderCC)</p>
+<p>Latest: 20.9373.0 or higher</p>
+<p>Latest: 20.9373.0 or higher</p>
+<p>Staggered: 19.39161.8 or higher (confirmed live on downloads.claude.ai)</p>
+<p>Staggered: 19.39161.8 or higher (confirmed live on downloads.claude.ai)</p>
+<p>Linux (apt): sudo apt update &amp;&amp; sudo apt upgrade</p>
+<p>Linux (apt): sudo apt update &amp;&amp; sudo apt upgrade</p>
+<p>What the overbroad binary could query: Anthropic admitted &quot;this code was broader than the test required, and could have allowed for access to data that we did not collect.&quot; Disclosed categories included hashed Machine IDs/serials/TPM keys (with one app-created key hashed server-side), disk encryption/antivirus status, VPN/proxy usage, MDM/employer management status, and anti-spoofing tools. Independent offline WASM inspection by LiteLoaderCC saw 153 native queries (136 max fields) including Defender/BitLocker/Secure Boot, listening TCP ports, hosts edits, loaded DLLs, and 5-second input counts (no chats or keystrokes).</p>
+<p>What the overbroad binary could query: Anthropic admitted &quot;this code was broader than the test required, and could have allowed for access to data that we did not collect.&quot; Disclosed categories included hashed Machine IDs/serials/TPM keys (with one app-created key hashed server-side), disk encryption/antivirus status, VPN/proxy usage, MDM/employer management status, and anti-spoofing tools. Independent offline WASM inspection by LiteLoaderCC saw 153 native queries (136 max fields) including Defender/BitLocker/Secure Boot, listening TCP ports, hosts edits, loaded DLLs, and 5-second input counts (no chats or keystrokes).</p>
+<p>Mobile fleet watch: Anthropic&#x27;s FAQ also confirmed iOS and Android apps included related test code (now disabled, data deletion underway), with App Store / Google Play updates removing the code still pending.</p>
+<p>Mobile fleet watch: Anthropic&#x27;s FAQ also confirmed iOS and Android apps included related test code (now disabled, data deletion underway), with App Store / Google Play updates removing the code still pending.</p>
+<p>Local forensic check: In %LOCALAPPDATA%\Claude-Data, %APPDATA%\Claude, ~/Library/Application Support/Claude, or ~/.config/Claude, umber-finch.json indicates check initiation, [umber-finch] worker forked (and macOS umber-finch-2.json) indicates key-based activation, and umber-finch-3.json indicates server report acceptance.</p>
+<p>Local forensic check: In %LOCALAPPDATA%\Claude-Data, %APPDATA%\Claude, ~/Library/Application Support/Claude, or ~/.config/Claude, umber-finch.json indicates check initiation, [umber-finch] worker forked (and macOS umber-finch-2.json) indicates key-based activation, and umber-finch-3.json indicates server report acceptance.</p>
+<p>Full technical writeup &amp; primary links: https://furkangozukara.com/news/anthropic-claude-desktop-umber-finch-fraud-check-update/</p>
+<p><a href="https://www.reddit.com/r/sysadmin/comments/1yw4che/headsup_for_it_admins_anthropics_dec_29_claude/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How will you get F***ed over in 2027? I'll share mine</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1yycbqw/how_will_you_get_fed_over_in_2027_ill_share_mine/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/sysadmin/comments/1yycbqw/how_will_you_get_fed_over_in_2027_ill_share_mine/</guid>
+      <comments>https://www.reddit.com/r/sysadmin/comments/1yycbqw/how_will_you_get_fed_over_in_2027_ill_share_mine/</comments>
+      <pubDate>Thu, 31 Dec 2026 19:40:45 +0000</pubDate>
+      <dc:creator>u/Amos54</dc:creator>
+      <category>Work Environment</category>
+      <description>So there's these new NIST guidelines circulating around about how existing certificates will be deprecated by about 2030 and everyone needs to switch over to the PQC algorithms.  "Ok", I think to myself.  A bit of a challenge but I feel confident I can bring our AD up to speed.  Just get domain controllers to at least server 2022, then you get TLS 1.3 support.  Any internal certs we have can just switch over to a new root structure and force a new trusted chain.....no problem.
+
+Oh wait!
+
+Then i realize practically all of our in-house applications we use for prod every day likely don't have any sort of updates addressing this at all.  We will need to inventory every single one of them, determine if they have a need for a cert of any kind, then determine if it can support tls 1.3 and/or these new pqc certs, which they most likely can't do.
+
+Has upper management investigated this at all?  Hell no
+
+What happens when it actually does get to their level because you need project management level support to get any sort of movement on it?  Oh you and your small team will now be charged with ensuring every single app we use is updated in a timely fashion.  Never even touched some po-dunk app only 2 guys ever use and of course they claim the whole company stops working if this app goes down?  They transfer ownership of it to you.
+
+What are the actual app owners and app support teams doing on all this?  Passing the buck of ownership to your small team.  Effectively your small team now supports every stupid app the company uses.  So what do app owners and support teams do then?  Not a damn thing except passing the buck to you.
+
+And oh btw a project manager will get assigned to you, more like another boss you gotta report to who will call you every single day for a status update so that they can type verbatim everything you say into their spreadsheet.  Then they are the one getting exposure at the top with the hefty raise once all of this is finished.
+
+Additionally once all of this is finished, your team starts receiving regular support tickets for every single one of these apps because app support doesn't know anything anymore about how it works and you touched it last.</description>
+      <content:encoded><![CDATA[<p>So there&#x27;s these new NIST guidelines circulating around about how existing certificates will be deprecated by about 2030 and everyone needs to switch over to the PQC algorithms.  &quot;Ok&quot;, I think to myself.  A bit of a challenge but I feel confident I can bring our AD up to speed.  Just get domain controllers to at least server 2022, then you get TLS 1.3 support.  Any internal certs we have can just switch over to a new root structure and force a new trusted chain.....no problem.</p>
+<p>Oh wait!</p>
+<p>Then i realize practically all of our in-house applications we use for prod every day likely don&#x27;t have any sort of updates addressing this at all.  We will need to inventory every single one of them, determine if they have a need for a cert of any kind, then determine if it can support tls 1.3 and/or these new pqc certs, which they most likely can&#x27;t do.</p>
+<p>Has upper management investigated this at all?  Hell no</p>
+<p>What happens when it actually does get to their level because you need project management level support to get any sort of movement on it?  Oh you and your small team will now be charged with ensuring every single app we use is updated in a timely fashion.  Never even touched some po-dunk app only 2 guys ever use and of course they claim the whole company stops working if this app goes down?  They transfer ownership of it to you.</p>
+<p>What are the actual app owners and app support teams doing on all this?  Passing the buck of ownership to your small team.  Effectively your small team now supports every stupid app the company uses.  So what do app owners and support teams do then?  Not a damn thing except passing the buck to you.</p>
+<p>And oh btw a project manager will get assigned to you, more like another boss you gotta report to who will call you every single day for a status update so that they can type verbatim everything you say into their spreadsheet.  Then they are the one getting exposure at the top with the hefty raise once all of this is finished.</p>
+<p>Additionally once all of this is finished, your team starts receiving regular support tickets for every single one of these apps because app support doesn&#x27;t know anything anymore about how it works and you touched it last.</p>
+<p><a href="https://www.reddit.com/r/sysadmin/comments/1yycbqw/how_will_you_get_fed_over_in_2027_ill_share_mine/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>My New Years present from Broadcom</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1yxfhwn/my_new_years_present_from_broadcom/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/sysadmin/comments/1yxfhwn/my_new_years_present_from_broadcom/</guid>
+      <comments>https://www.reddit.com/r/sysadmin/comments/1yxfhwn/my_new_years_present_from_broadcom/</comments>
+      <pubDate>Wed, 30 Dec 2026 17:09:05 +0000</pubDate>
+      <dc:creator>u/TahinWorks</dc:creator>
+      <description>Just wanted to share that we got our official VMWare Cease and Desist letter from Broadcom today (contract expired yesterday).
+
+I'm going to frame it in my office.
+
+It will be a great new year, indeed 🎉</description>
+      <content:encoded><![CDATA[<p>Just wanted to share that we got our official VMWare Cease and Desist letter from Broadcom today (contract expired yesterday).</p>
+<p>I&#x27;m going to frame it in my office.</p>
+<p>It will be a great new year, indeed 🎉</p>
+<p><a href="https://www.reddit.com/r/sysadmin/comments/1yxfhwn/my_new_years_present_from_broadcom/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>So you've decided to upgrade your 2016 servers last minute... a Best practice Guide</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1yvqcsm/so_youve_decided_to_upgrade_your_2016_servers/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/sysadmin/comments/1yvqcsm/so_youve_decided_to_upgrade_your_2016_servers/</guid>
+      <comments>https://www.reddit.com/r/sysadmin/comments/1yvqcsm/so_youve_decided_to_upgrade_your_2016_servers/</comments>
+      <pubDate>Mon, 28 Dec 2026 16:46:10 +0000</pubDate>
+      <dc:creator>u/DarkAlman</dc:creator>
+      <category>General Discussion</category>
+      <description>So you've waited until the last minute to upgrade your 2016 servers and now there's a panic because it's EOL at the end of January?
+
+Here's what you can do:
+
+Some of this is recycled content from a previous post on Server 2012, so I apologize if the links are bad or out of date. I'm working through them to update.
+
+Working as a consultant I've gotten a half dozen requests for help with upgrading 2016 servers this week alone.
+
+Server 2016 is going end-of-life January 12, 2027 and with all the cyber attacks lately it's that much more important to be on a supported version.
+
+I've got this process down to a science now and wanted to share my experiences. Feel free to add to the list.
+
+Don't be afraid to ask for help Upgrading this many servers in short order is the kind of thing you can get consultants in to help you with.
+
+Can I get an ESU?
+
+ESU is Extended support for 2016 and it's a good option for certain scenarios but most won't qualify.
+
+You need to have SA / EA agreement to qualify
+
+You need to have SA / EA agreement to qualify
+
+It costs as much as a Windows Server std license per year
+
+It costs as much as a Windows Server std license per year
+
+For most SMBs don't bother, just buy a license and upgrade
+
+For most SMBs don't bother, just buy a license and upgrade
+
+https://learn.microsoft.com/en-us/windows-server/get-started/extended-security-updates-windows-server-2016?tabs=azure-portal%2Conline-activation&amp;pivots=esu-azure-virtual-machines
+
+Licensing
+
+You remembered to buy CALs right?
+
+You will need adequate Windows Server licenses for all of these upgrades, so make sure you account for that.
+
+The most common mistake I see is customers forget to buy Windows Server CALs. Think of them as Active Directory licenses, you need 1 Windows Server user CAL for every user in your company. (That's not exactly how that works, but it's close enough to get the ball rolling)
+
+Server 2025 licensing guide:
+
+https://www.microsoft.com/licensing/guidance/Windows-Server-2025
+
+Option A: In-place upgrades
+
+Can I do in-place upgrades on my 2016 servers?
+
+TLDR: yes, but try to avoid it if you can
+
+The process is pretty safe these days, many of the horror stories for 2008 and 2012 upgrades no longer apply but the point stands.
+
+Best Practice has never been to upgrade Servers in-place, as the process leaves servers in a sort-of messed up state. The upgrade process has never been particularly clean, so it's preferable to do a clean install whenever possible.
+
+But we have to face reality here that upgrading in-place may be the best option for you.
+
+RUN YOUR WINDOWS UPDATES
+
+Direct upgrades will not include the latest windows update by default, so make sure you run several patch cycles after the upgrade to ensure you have the NemesIIS patches etc installed
+
+Supported direct upgrade paths
+
+https://learn.microsoft.com/en-us/windows-server/get-started/install-upgrade-migrate?tabs=media
+
+Why consider an in-place upgrade?
+
+I have too many servers to upgrade and not enough time, so in-place upgrades are a practical solution
+
+I have too many servers to upgrade and not enough time, so in-place upgrades are a practical solution
+
+We have servers with esoteric software or sensitive configs that will be very difficult or impossible to re-install on a new OS.
+
+We have servers with esoteric software or sensitive configs that will be very difficult or impossible to re-install on a new OS.
+
+What to look out for:
+
+Backup your shit, if you aren't running backup software that can do full VM or baremetal restores like Veeam don't even consider this!
+
+Backup your shit, if you aren't running backup software that can do full VM or baremetal restores like Veeam don't even consider this!
+
+My real-world Success rate for in-place upgrades is around 60%, if it fails you gotta restore from backup. It's mostly an environmental problem, techs deleting files or installing applications over the years that cause the upgrades to fail. Some customers I can upgrade nearly everything in-place, others I can't upgrade any of them.
+
+My real-world Success rate for in-place upgrades is around 60%, if it fails you gotta restore from backup. It's mostly an environmental problem, techs deleting files or installing applications over the years that cause the upgrades to fail. Some customers I can upgrade nearly everything in-place, others I can't upgrade any of them.
+
+If you've ever done a disk cleanup and deleted the WINSXS folder, you're hosed and you can't do an in-place upgrade
+
+If you've ever done a disk cleanup and deleted the WINSXS folder, you're hosed and you can't do an in-place upgrade
+
+Do not attempt an in-place upgrade on DC's, SQL Servers, Exchange, or anything else with heavy AD integrations or it will blow up in your face. Those servers have to be done fresh.
+
+Do not attempt an in-place upgrade on DC's, SQL Servers, Exchange, or anything else with heavy AD integrations or it will blow up in your face. Those servers have to be done fresh.
+
+The .net framework is the most common problem you'll run into. You upgrade the server and the interface and server manager will be all sorts of messed up. This is because the installed version of .net framework is corrupt. Uninstall the .net framework and re-install with the offline installer.
+
+The .net framework is the most common problem you'll run into. You upgrade the server and the interface and server manager will be all sorts of messed up. This is because the installed version of .net framework is corrupt. Uninstall the .net framework and re-install with the offline installer.
+
+Option B: Upgrade the head
+
+This is a practical option for Fileservers, where you only upgrade the OS and attach the existing data drives avoiding the need to migrate all of your fileshares. But this assumes that it's a virtual machine.
+
+Spin up a brand new Fileserver as only a C drive
+
+Spin up a brand new Fileserver as only a C drive
+
+detach the existing Data drives from the old fileserver and attach them to the new one using the exact same Drive letters as before.
+
+detach the existing Data drives from the old fileserver and attach them to the new one using the exact same Drive letters as before.
+
+Copy over the contents of the LANMAN registry keys to import the share configuration. So long as the drive letters are the same, all of the shares will mount. (You will need to reboot to apply the change)
+
+Copy over the contents of the LANMAN registry keys to import the share configuration. So long as the drive letters are the same, all of the shares will mount. (You will need to reboot to apply the change)
+
+https://www.tgrmn.com/web/kb/item133.htm
+
+Upgrade your GPOs and login scripts to point to the new server
+
+Upgrade your GPOs and login scripts to point to the new server
+
+Or alternately, shutdown the old server and re-name and re-ip the new one to match the old one!
+
+Or alternately, shutdown the old server and re-name and re-ip the new one to match the old one!
+
+Option C: spin up a fresh server
+
+This one is pretty self explanatory. Spin up new servers and migrate the roles.
+
+This is required for DCs, SQL, Exchange, etc
+
+(If you are still somehow running Exchange, this is a good opportunity to be rid of it entirely and switch to Office 365. Save yourself the headache)
+
+For DCs I've been using this process, it re-cycles the old DCs IP address so that you don't have to re-configure DHCP, DNS, etc on all of your servers.
+
+Spin up a new VM to be the new Domain Controller
+
+Spin up a new VM to be the new Domain Controller
+
+Join it to the Domain, name it something new (DC01 or whatever) and leave it on DHCP
+
+Join it to the Domain, name it something new (DC01 or whatever) and leave it on DHCP
+
+Promote it to a Domain Controller (it will squawk about it being on DHCP, ignore it)
+
+Promote it to a Domain Controller (it will squawk about it being on DHCP, ignore it)
+
+Change the old DC to DHCP and reboot
+
+Change the old DC to DHCP and reboot
+
+Apply the old DCs IP to the new DC and reboot
+
+Apply the old DCs IP to the new DC and reboot
+
+Migrate any additional roles on the DCs to the new one
+
+Migrate any additional roles on the DCs to the new one
+
+Decomission the old DC
+
+Decomission the old DC
+
+What to look out for
+
+2025 Domain Controller cross compatibility issues
+
+https://www.reddit.com/r/sysadmin/comments/1stxlnl/any_gotchas_introducing_a_2025_domain_controller/
+
+You tested to make sure your SYSVOL was healthy first right?
+
+Open your SYSVOL \DC1\sysvol and put a random text file in there. Make sure it replicates to the other DC before proceeding. If it doesn't, your sysvol replication is broken and you'll need to fix that first.
+
+How to do an authoritative SYSVOL restore:
+
+https://www.rebeladmin.com/2017/08/non-authoritative-authoritative-sysvol-restore-dfs-replication/
+
+You checked to see if your DCs are in DFSR mode right? (This shouldn't apply to 2016, but check anyway)
+
+If you are running older DCs there's a chance you are in the obsolete FRS mode for SYSVOL replication. Easy way to tell is if the FRS (File Replication Service) is running on the DCs.
+
+If you don't upgrade this the DC promotion on the new servers will fail with an error that you are in the old mode.
+
+How to upgrade from FRS to DFSR:
+
+https://noynim.com/blog/technical-fixes/frs-to-dfsr-sysvol-migration-step-by-step/
+
+test to make sure DFSR replication is working after using the text file trick above
+
+How to migrate common DC roles
+
+How to move FSMO roles:
+
+https://www.dtonias.com/transfer-fsmo-roles-domain-controller/
+
+How to move certificate services:
+
+https://www.petenetlive.com/KB/Article/0001473
+
+How to migrate NPS:
+
+https://learn.microsoft.com/en-us/windows-server/networking/technologies/nps/nps-manage-export
+
+How to migrate DHCP:
+
+https://community.spiceworks.com/how_to/160139-migrate-dhcp-from-windows-server-2008-to-windows-server-2019
+
+Most guides for this process don't include the -leases tag which is a big problem, the guide above does include that
+
+How to setup your PDC as NTP Time Source:
+
+https://jasoncoltrin.com/2018/08/02/how-to-set-clock-time-on-ad-domain-controller-and-sync-windows-clients/
+
+How to Migrate AAD Connect:
+
+https://blog.expta.com/2021/07/how-to-migrate-aad-connect-to-new-server.html
+
+RUN YOUR WINDOWS UPDATES AFTER AN OS UPGRADE, PATCHES DO NOT CARRY OVER, RUN IT MULTIPLE TIMES TO ENSURE YOU ARE FULLY UP TO DATE</description>
+      <content:encoded><![CDATA[<p>So you&#x27;ve waited until the last minute to upgrade your 2016 servers and now there&#x27;s a panic because it&#x27;s EOL at the end of January?</p>
+<p>Here&#x27;s what you can do:</p>
+<p>Some of this is recycled content from a previous post on Server 2012, so I apologize if the links are bad or out of date. I&#x27;m working through them to update.</p>
+<p>Working as a consultant I&#x27;ve gotten a half dozen requests for help with upgrading 2016 servers this week alone.</p>
+<p>Server 2016 is going end-of-life January 12, 2027 and with all the cyber attacks lately it&#x27;s that much more important to be on a supported version.</p>
+<p>I&#x27;ve got this process down to a science now and wanted to share my experiences. Feel free to add to the list.</p>
+<p>Don&#x27;t be afraid to ask for help Upgrading this many servers in short order is the kind of thing you can get consultants in to help you with.</p>
+<p>Can I get an ESU?</p>
+<p>ESU is Extended support for 2016 and it&#x27;s a good option for certain scenarios but most won&#x27;t qualify.</p>
+<p>You need to have SA / EA agreement to qualify</p>
+<p>You need to have SA / EA agreement to qualify</p>
+<p>It costs as much as a Windows Server std license per year</p>
+<p>It costs as much as a Windows Server std license per year</p>
+<p>For most SMBs don&#x27;t bother, just buy a license and upgrade</p>
+<p>For most SMBs don&#x27;t bother, just buy a license and upgrade</p>
+<p>https://learn.microsoft.com/en-us/windows-server/get-started/extended-security-updates-windows-server-2016?tabs=azure-portal%2Conline-activation&amp;pivots=esu-azure-virtual-machines</p>
+<p>Licensing</p>
+<p>You remembered to buy CALs right?</p>
+<p>You will need adequate Windows Server licenses for all of these upgrades, so make sure you account for that.</p>
+<p>The most common mistake I see is customers forget to buy Windows Server CALs. Think of them as Active Directory licenses, you need 1 Windows Server user CAL for every user in your company. (That&#x27;s not exactly how that works, but it&#x27;s close enough to get the ball rolling)</p>
+<p>Server 2025 licensing guide:</p>
+<p>https://www.microsoft.com/licensing/guidance/Windows-Server-2025</p>
+<p>Option A: In-place upgrades</p>
+<p>Can I do in-place upgrades on my 2016 servers?</p>
+<p>TLDR: yes, but try to avoid it if you can</p>
+<p>The process is pretty safe these days, many of the horror stories for 2008 and 2012 upgrades no longer apply but the point stands.</p>
+<p>Best Practice has never been to upgrade Servers in-place, as the process leaves servers in a sort-of messed up state. The upgrade process has never been particularly clean, so it&#x27;s preferable to do a clean install whenever possible.</p>
+<p>But we have to face reality here that upgrading in-place may be the best option for you.</p>
+<p>RUN YOUR WINDOWS UPDATES</p>
+<p>Direct upgrades will not include the latest windows update by default, so make sure you run several patch cycles after the upgrade to ensure you have the NemesIIS patches etc installed</p>
+<p>Supported direct upgrade paths</p>
+<p>https://learn.microsoft.com/en-us/windows-server/get-started/install-upgrade-migrate?tabs=media</p>
+<p>Why consider an in-place upgrade?</p>
+<p>I have too many servers to upgrade and not enough time, so in-place upgrades are a practical solution</p>
+<p>I have too many servers to upgrade and not enough time, so in-place upgrades are a practical solution</p>
+<p>We have servers with esoteric software or sensitive configs that will be very difficult or impossible to re-install on a new OS.</p>
+<p>We have servers with esoteric software or sensitive configs that will be very difficult or impossible to re-install on a new OS.</p>
+<p>What to look out for:</p>
+<p>Backup your shit, if you aren&#x27;t running backup software that can do full VM or baremetal restores like Veeam don&#x27;t even consider this!</p>
+<p>Backup your shit, if you aren&#x27;t running backup software that can do full VM or baremetal restores like Veeam don&#x27;t even consider this!</p>
+<p>My real-world Success rate for in-place upgrades is around 60%, if it fails you gotta restore from backup. It&#x27;s mostly an environmental problem, techs deleting files or installing applications over the years that cause the upgrades to fail. Some customers I can upgrade nearly everything in-place, others I can&#x27;t upgrade any of them.</p>
+<p>My real-world Success rate for in-place upgrades is around 60%, if it fails you gotta restore from backup. It&#x27;s mostly an environmental problem, techs deleting files or installing applications over the years that cause the upgrades to fail. Some customers I can upgrade nearly everything in-place, others I can&#x27;t upgrade any of them.</p>
+<p>If you&#x27;ve ever done a disk cleanup and deleted the WINSXS folder, you&#x27;re hosed and you can&#x27;t do an in-place upgrade</p>
+<p>If you&#x27;ve ever done a disk cleanup and deleted the WINSXS folder, you&#x27;re hosed and you can&#x27;t do an in-place upgrade</p>
+<p>Do not attempt an in-place upgrade on DC&#x27;s, SQL Servers, Exchange, or anything else with heavy AD integrations or it will blow up in your face. Those servers have to be done fresh.</p>
+<p>Do not attempt an in-place upgrade on DC&#x27;s, SQL Servers, Exchange, or anything else with heavy AD integrations or it will blow up in your face. Those servers have to be done fresh.</p>
+<p>The .net framework is the most common problem you&#x27;ll run into. You upgrade the server and the interface and server manager will be all sorts of messed up. This is because the installed version of .net framework is corrupt. Uninstall the .net framework and re-install with the offline installer.</p>
+<p>The .net framework is the most common problem you&#x27;ll run into. You upgrade the server and the interface and server manager will be all sorts of messed up. This is because the installed version of .net framework is corrupt. Uninstall the .net framework and re-install with the offline installer.</p>
+<p>Option B: Upgrade the head</p>
+<p>This is a practical option for Fileservers, where you only upgrade the OS and attach the existing data drives avoiding the need to migrate all of your fileshares. But this assumes that it&#x27;s a virtual machine.</p>
+<p>Spin up a brand new Fileserver as only a C drive</p>
+<p>Spin up a brand new Fileserver as only a C drive</p>
+<p>detach the existing Data drives from the old fileserver and attach them to the new one using the exact same Drive letters as before.</p>
+<p>detach the existing Data drives from the old fileserver and attach them to the new one using the exact same Drive letters as before.</p>
+<p>Copy over the contents of the LANMAN registry keys to import the share configuration. So long as the drive letters are the same, all of the shares will mount. (You will need to reboot to apply the change)</p>
+<p>Copy over the contents of the LANMAN registry keys to import the share configuration. So long as the drive letters are the same, all of the shares will mount. (You will need to reboot to apply the change)</p>
+<p>https://www.tgrmn.com/web/kb/item133.htm</p>
+<p>Upgrade your GPOs and login scripts to point to the new server</p>
+<p>Upgrade your GPOs and login scripts to point to the new server</p>
+<p>Or alternately, shutdown the old server and re-name and re-ip the new one to match the old one!</p>
+<p>Or alternately, shutdown the old server and re-name and re-ip the new one to match the old one!</p>
+<p>Option C: spin up a fresh server</p>
+<p>This one is pretty self explanatory. Spin up new servers and migrate the roles.</p>
+<p>This is required for DCs, SQL, Exchange, etc</p>
+<p>(If you are still somehow running Exchange, this is a good opportunity to be rid of it entirely and switch to Office 365. Save yourself the headache)</p>
+<p>For DCs I&#x27;ve been using this process, it re-cycles the old DCs IP address so that you don&#x27;t have to re-configure DHCP, DNS, etc on all of your servers.</p>
+<p>Spin up a new VM to be the new Domain Controller</p>
+<p>Spin up a new VM to be the new Domain Controller</p>
+<p>Join it to the Domain, name it something new (DC01 or whatever) and leave it on DHCP</p>
+<p>Join it to the Domain, name it something new (DC01 or whatever) and leave it on DHCP</p>
+<p>Promote it to a Domain Controller (it will squawk about it being on DHCP, ignore it)</p>
+<p>Promote it to a Domain Controller (it will squawk about it being on DHCP, ignore it)</p>
+<p>Change the old DC to DHCP and reboot</p>
+<p>Change the old DC to DHCP and reboot</p>
+<p>Apply the old DCs IP to the new DC and reboot</p>
+<p>Apply the old DCs IP to the new DC and reboot</p>
+<p>Migrate any additional roles on the DCs to the new one</p>
+<p>Migrate any additional roles on the DCs to the new one</p>
+<p>Decomission the old DC</p>
+<p>Decomission the old DC</p>
+<p>What to look out for</p>
+<p>2025 Domain Controller cross compatibility issues</p>
+<p>https://www.reddit.com/r/sysadmin/comments/1stxlnl/any_gotchas_introducing_a_2025_domain_controller/</p>
+<p>You tested to make sure your SYSVOL was healthy first right?</p>
+<p>Open your SYSVOL \DC1\sysvol and put a random text file in there. Make sure it replicates to the other DC before proceeding. If it doesn&#x27;t, your sysvol replication is broken and you&#x27;ll need to fix that first.</p>
+<p>How to do an authoritative SYSVOL restore:</p>
+<p>https://www.rebeladmin.com/2017/08/non-authoritative-authoritative-sysvol-restore-dfs-replication/</p>
+<p>You checked to see if your DCs are in DFSR mode right? (This shouldn&#x27;t apply to 2016, but check anyway)</p>
+<p>If you are running older DCs there&#x27;s a chance you are in the obsolete FRS mode for SYSVOL replication. Easy way to tell is if the FRS (File Replication Service) is running on the DCs.</p>
+<p>If you don&#x27;t upgrade this the DC promotion on the new servers will fail with an error that you are in the old mode.</p>
+<p>How to upgrade from FRS to DFSR:</p>
+<p>https://noynim.com/blog/technical-fixes/frs-to-dfsr-sysvol-migration-step-by-step/</p>
+<p>test to make sure DFSR replication is working after using the text file trick above</p>
+<p>How to migrate common DC roles</p>
+<p>How to move FSMO roles:</p>
+<p>https://www.dtonias.com/transfer-fsmo-roles-domain-controller/</p>
+<p>How to move certificate services:</p>
+<p>https://www.petenetlive.com/KB/Article/0001473</p>
+<p>How to migrate NPS:</p>
+<p>https://learn.microsoft.com/en-us/windows-server/networking/technologies/nps/nps-manage-export</p>
+<p>How to migrate DHCP:</p>
+<p>https://community.spiceworks.com/how_to/160139-migrate-dhcp-from-windows-server-2008-to-windows-server-2019</p>
+<p>Most guides for this process don&#x27;t include the -leases tag which is a big problem, the guide above does include that</p>
+<p>How to setup your PDC as NTP Time Source:</p>
+<p>https://jasoncoltrin.com/2018/08/02/how-to-set-clock-time-on-ad-domain-controller-and-sync-windows-clients/</p>
+<p>How to Migrate AAD Connect:</p>
+<p>https://blog.expta.com/2021/07/how-to-migrate-aad-connect-to-new-server.html</p>
+<p>RUN YOUR WINDOWS UPDATES AFTER AN OS UPGRADE, PATCHES DO NOT CARRY OVER, RUN IT MULTIPLE TIMES TO ENSURE YOU ARE FULLY UP TO DATE</p>
+<p><a href="https://www.reddit.com/r/sysadmin/comments/1yvqcsm/so_youve_decided_to_upgrade_your_2016_servers/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Veracode has been breached</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1yzc8bx/veracode_has_been_breached/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/sysadmin/comments/1yzc8bx/veracode_has_been_breached/</guid>
+      <comments>https://www.reddit.com/r/sysadmin/comments/1yzc8bx/veracode_has_been_breached/</comments>
+      <pubDate>Sat, 02 Jan 2027 02:53:13 +0000</pubDate>
+      <dc:creator>u/hackertothegate</dc:creator>
+      <description>Heads up, they're sending out communications, but are actively in a breach. Threat actor has access to full scans, audit logs from scans, credentials, and source code stored in github hooked to veracode. They noticed the breach on Dec 27th and are just now sending communication.</description>
+      <content:encoded><![CDATA[<p>Heads up, they&#x27;re sending out communications, but are actively in a breach. Threat actor has access to full scans, audit logs from scans, credentials, and source code stored in github hooked to veracode. They noticed the breach on Dec 27th and are just now sending communication.</p>
+<p><a href="https://www.reddit.com/r/sysadmin/comments/1yzc8bx/veracode_has_been_breached/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>PSA: you can autorenew your certificates with ACME even if your servers are not internet-facing</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1yysfqt/psa_you_can_autorenew_your_certificates_with_acme/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/sysadmin/comments/1yysfqt/psa_you_can_autorenew_your_certificates_with_acme/</guid>
+      <comments>https://www.reddit.com/r/sysadmin/comments/1yysfqt/psa_you_can_autorenew_your_certificates_with_acme/</comments>
+      <pubDate>Fri, 01 Jan 2027 11:31:18 +0000</pubDate>
+      <dc:creator>u/spin81</dc:creator>
+      <description>Hi, I wanted to start the new year by spreading the gospel of ACME and EAB. I see a lot of people talk about autorenewing certificates because of the shrinking lifetimes: 100 days starting mid-March, and then 47 days starting March of 2029. There's some concepts to this that it looks like many people don't know about. The first is ACME and the second is EAB which is an ACME feature.
+
+If you don't know what ACME is, you might know what Let's Encrypt is. ACME is the protocol Let's Encrypt uses under the hood to do the actual request and renewal song and dance. These days it's supported by all decent CAs, and if you're looking into automated renewal, this is the first thing to google if you've never heard of it. In fact if you never have, you might want to leave this post to one side and go do that.
+
+What many people might not yet realize is that ACME support has skyrocketed over the years, and many applications have it built in now, such as GitLab, HAProxy, pfSense, and Proxmox. I got those from just quickly Googling "ACME clients". There's also various separate clients and packages/crates/gems. For Windows, there's simple-acme and also the very nicely GUIey but nonfree-for-nonpersonal-use Certify The Web.
+
+Coming to EAB (External Account Binding) which is a feature that requires your CA to support it. ZeroSSL does, and I bet all major CAs do now - LE doesn't. EAB is, and I am slightly oversimplifying it, just ACME but using a set of username/password credentials to talk to your CA.
+
+Why is EAB so nice for us: if your CA supports prevalidating your domain somehow such as with OV, you can request a certificate only using outbound REST calls, no incoming network traffic required (well not apart from HTTPS responses obviously).
+
+At home I use ZeroSSL which requires me to validate my domain with DNS, but at work we use more corporate CAs. At work, I can prevalidate our domains once with a DNS record or an email or something, and then use EAB to provide actual public validated certificates on my endpoints that we absolutely do not want exposed directly to the internet. EAB support in clients, too, has vastly improved over the years and I know that Caddy, Certbot, k8s cert-manager, simple-acme, and Proxmox all have EAB support built in.
+
+I hope this helps someone because I feel that the utility of ACME as it's evolved, and EAB in particular, is not as well known as it ought to be, and if I've pointed one or two of you in the right direction then that's a win for me. Happy 2027 everyone!</description>
+      <content:encoded><![CDATA[<p>Hi, I wanted to start the new year by spreading the gospel of ACME and EAB. I see a lot of people talk about autorenewing certificates because of the shrinking lifetimes: 100 days starting mid-March, and then 47 days starting March of 2029. There&#x27;s some concepts to this that it looks like many people don&#x27;t know about. The first is ACME and the second is EAB which is an ACME feature.</p>
+<p>If you don&#x27;t know what ACME is, you might know what Let&#x27;s Encrypt is. ACME is the protocol Let&#x27;s Encrypt uses under the hood to do the actual request and renewal song and dance. These days it&#x27;s supported by all decent CAs, and if you&#x27;re looking into automated renewal, this is the first thing to google if you&#x27;ve never heard of it. In fact if you never have, you might want to leave this post to one side and go do that.</p>
+<p>What many people might not yet realize is that ACME support has skyrocketed over the years, and many applications have it built in now, such as GitLab, HAProxy, pfSense, and Proxmox. I got those from just quickly Googling &quot;ACME clients&quot;. There&#x27;s also various separate clients and packages/crates/gems. For Windows, there&#x27;s simple-acme and also the very nicely GUIey but nonfree-for-nonpersonal-use Certify The Web.</p>
+<p>Coming to EAB (External Account Binding) which is a feature that requires your CA to support it. ZeroSSL does, and I bet all major CAs do now - LE doesn&#x27;t. EAB is, and I am slightly oversimplifying it, just ACME but using a set of username/password credentials to talk to your CA.</p>
+<p>Why is EAB so nice for us: if your CA supports prevalidating your domain somehow such as with OV, you can request a certificate only using outbound REST calls, no incoming network traffic required (well not apart from HTTPS responses obviously).</p>
+<p>At home I use ZeroSSL which requires me to validate my domain with DNS, but at work we use more corporate CAs. At work, I can prevalidate our domains once with a DNS record or an email or something, and then use EAB to provide actual public validated certificates on my endpoints that we absolutely do not want exposed directly to the internet. EAB support in clients, too, has vastly improved over the years and I know that Caddy, Certbot, k8s cert-manager, simple-acme, and Proxmox all have EAB support built in.</p>
+<p>I hope this helps someone because I feel that the utility of ACME as it&#x27;s evolved, and EAB in particular, is not as well known as it ought to be, and if I&#x27;ve pointed one or two of you in the right direction then that&#x27;s a win for me. Happy 2027 everyone!</p>
+<p><a href="https://www.reddit.com/r/sysadmin/comments/1yysfqt/psa_you_can_autorenew_your_certificates_with_acme/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Virginia Declares Emergency Over AI Cyberattacks</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1yyzwka/virginia_declares_emergency_over_ai_cyberattacks/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/sysadmin/comments/1yyzwka/virginia_declares_emergency_over_ai_cyberattacks/</guid>
+      <comments>https://www.reddit.com/r/sysadmin/comments/1yyzwka/virginia_declares_emergency_over_ai_cyberattacks/</comments>
+      <pubDate>Fri, 01 Jan 2027 17:39:04 +0000</pubDate>
+      <dc:creator>u/QuantumQuicksilver</dc:creator>
+      <description>I've heard from a family member who knows someone that works in cybersecurity that things are getting crazy, he used to only work 30 hour weeks and now he has to do 50+ just to barley stay on top of everything happening. Now this is happening in Virginia and I have a feeling that Ai is going to be incredibly disruptive and destructive when it comes to cybersecurity this coming year and in the next 5 years....
+
+Gov. Abigail Spanberger signed Executive Order 27 after Dec. 24–25 cyberattacks hit the Virginia Department of Social Services, including the CommonHelp benefits portal, and state wildlife agencies. The order activates the National Guard and authorizes up to $12M in emergency cybersecurity funding. No attacker has been named yet, and The Hill reports similar emergency declarations in Wyoming and Kansas.
+
+Source (The Hill)Other sources (Verity)</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve heard from a family member who knows someone that works in cybersecurity that things are getting crazy, he used to only work 30 hour weeks and now he has to do 50+ just to barley stay on top of everything happening. Now this is happening in Virginia and I have a feeling that Ai is going to be incredibly disruptive and destructive when it comes to cybersecurity this coming year and in the next 5 years....</p>
+<p>Gov. Abigail Spanberger signed Executive Order 27 after Dec. 24–25 cyberattacks hit the Virginia Department of Social Services, including the CommonHelp benefits portal, and state wildlife agencies. The order activates the National Guard and authorizes up to $12M in emergency cybersecurity funding. No attacker has been named yet, and The Hill reports similar emergency declarations in Wyoming and Kansas.</p>
+<p>Source (The Hill)Other sources (Verity)</p>
+<p><a href="https://www.reddit.com/r/sysadmin/comments/1yyzwka/virginia_declares_emergency_over_ai_cyberattacks/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

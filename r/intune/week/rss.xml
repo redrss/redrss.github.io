@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/Intune: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/Intune/top/?t=week</link>
+    <description>The highest-scoring posts on r/Intune over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/Intune</category>
+    <lastBuildDate>Sat, 02 Jan 2027 12:02:58 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/intune/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Got the Microsoft MVP award, thank you r/Intune</title>
+      <link>https://www.reddit.com/r/Intune/comments/1yyjeaf/got_the_microsoft_mvp_award_thank_you_rintune/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Intune/comments/1yyjeaf/got_the_microsoft_mvp_award_thank_you_rintune/</guid>
+      <comments>https://www.reddit.com/r/Intune/comments/1yyjeaf/got_the_microsoft_mvp_award_thank_you_rintune/</comments>
+      <pubDate>Fri, 01 Jan 2027 01:51:42 +0000</pubDate>
+      <dc:creator>u/AzureBlog</dc:creator>
+      <category>General Chat</category>
+      <description>Happy new year all!
+
+Some of you will know me from posting in here way too much. Got an email at 00:01 on new years day saying I've been accepted as a Microsoft MVP (Identity &amp; Access). Still sinking in tbh, my first reaction was just "Holy!!"
+
+Honestly a lot of it is down to this sub. You lot read azureblog.co.uk, played the escape rooms, told me when stuff was broken and gave me feedback that made everything better. So thank you, really.
+
+If anyone here is thinking about going for it, please do. I only started blogging just over a year ago and I'm just a normal IT guy from London. You need an MVP or someone at Microsoft to nominate you, and for me that was someone I knew through LinkedIn. Then you fill in what you've done for the community over the last year and wait. I sent mine in late November and tried to forget about it.
+
+Its not a cert and nobody pays you, its basically for helping people. But if you're already in here answering questions you're halfway there.
+
+Only real tip I've got is write down everything you do as you go, with links and numbers.
+
+Happy to help anyone who wants to go for it, just ask below or message me.
+
+And what's annoying you most in Intune right now? Would love to pick some of the most upvoted topics to assist with!
+
+Enjoy the new year celebrations!
+
+My Microsoft MVP Profile Page</description>
+      <content:encoded><![CDATA[<p>Happy new year all!</p>
+<p>Some of you will know me from posting in here way too much. Got an email at 00:01 on new years day saying I&#x27;ve been accepted as a Microsoft MVP (Identity &amp; Access). Still sinking in tbh, my first reaction was just &quot;Holy!!&quot;</p>
+<p>Honestly a lot of it is down to this sub. You lot read azureblog.co.uk, played the escape rooms, told me when stuff was broken and gave me feedback that made everything better. So thank you, really.</p>
+<p>If anyone here is thinking about going for it, please do. I only started blogging just over a year ago and I&#x27;m just a normal IT guy from London. You need an MVP or someone at Microsoft to nominate you, and for me that was someone I knew through LinkedIn. Then you fill in what you&#x27;ve done for the community over the last year and wait. I sent mine in late November and tried to forget about it.</p>
+<p>Its not a cert and nobody pays you, its basically for helping people. But if you&#x27;re already in here answering questions you&#x27;re halfway there.</p>
+<p>Only real tip I&#x27;ve got is write down everything you do as you go, with links and numbers.</p>
+<p>Happy to help anyone who wants to go for it, just ask below or message me.</p>
+<p>And what&#x27;s annoying you most in Intune right now? Would love to pick some of the most upvoted topics to assist with!</p>
+<p>Enjoy the new year celebrations!</p>
+<p>My Microsoft MVP Profile Page</p>
+<p><a href="https://www.reddit.com/r/Intune/comments/1yyjeaf/got_the_microsoft_mvp_award_thank_you_rintune/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How do you get 95% and above compliance for Windows Updates in your organization?</title>
+      <link>https://www.reddit.com/r/Intune/comments/1yx2u4z/how_do_you_get_95_and_above_compliance_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Intune/comments/1yx2u4z/how_do_you_get_95_and_above_compliance_for/</guid>
+      <comments>https://www.reddit.com/r/Intune/comments/1yx2u4z/how_do_you_get_95_and_above_compliance_for/</comments>
+      <pubDate>Wed, 30 Dec 2026 06:12:52 +0000</pubDate>
+      <dc:creator>u/melosense</dc:creator>
+      <category>Windows Updates</category>
+      <description>Hello Intune Gods. I'm in global enterprise with tens of thousands of endpoints, still co-managed, using WUfB. With Ai driven constant zero-day vulnerability threats I can feel how Security team takes aim on our asses with increasing persistence, day by day. Well, I can't say current compliance is very bad, 90%+, but with such a large fleet and all possible device types - it becomes challenging because seems like we have many types of issues that contributes to non-compliance.
+
+Any community WU-remediation scripts you can recommend?
+
+Any kind advice or success stories would be much appreciated as well!
+
+Edit: We use Update rings with aggressive deferral. We don't use any compliance enforcement + conditional access to force users to reach IT support. Users on leave and inactive devices are excluded from the count.</description>
+      <content:encoded><![CDATA[<p>Hello Intune Gods. I&#x27;m in global enterprise with tens of thousands of endpoints, still co-managed, using WUfB. With Ai driven constant zero-day vulnerability threats I can feel how Security team takes aim on our asses with increasing persistence, day by day. Well, I can&#x27;t say current compliance is very bad, 90%+, but with such a large fleet and all possible device types - it becomes challenging because seems like we have many types of issues that contributes to non-compliance.</p>
+<p>Any community WU-remediation scripts you can recommend?</p>
+<p>Any kind advice or success stories would be much appreciated as well!</p>
+<p>Edit: We use Update rings with aggressive deferral. We don&#x27;t use any compliance enforcement + conditional access to force users to reach IT support. Users on leave and inactive devices are excluded from the count.</p>
+<p><a href="https://www.reddit.com/r/Intune/comments/1yx2u4z/how_do_you_get_95_and_above_compliance_for/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Where are the Intune Management Extension / EPM / Device Inventory release notes?</title>
+      <link>https://www.reddit.com/r/Intune/comments/1yvqy47/where_are_the_intune_management_extension_epm/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Intune/comments/1yvqy47/where_are_the_intune_management_extension_epm/</guid>
+      <comments>https://www.reddit.com/r/Intune/comments/1yvqy47/where_are_the_intune_management_extension_epm/</comments>
+      <pubDate>Mon, 28 Dec 2026 17:08:36 +0000</pubDate>
+      <dc:creator>u/Rudyooms</dc:creator>
+      <description>We have the Intune Management Extension, Endpoint Privilege Management, and the Device Inventory agent running on our devices. And let’s not forget Company Portal. How do we find out what changed or got fixed when any of them gets updated?
+
+I’ve started publishing my own release notes for all four... (more will be added)
+
+Release Notes: IME, EPM, Device Inventory, Company Portal
+
+My Github: https://github.com/call4cloud-code</description>
+      <content:encoded><![CDATA[<p>We have the Intune Management Extension, Endpoint Privilege Management, and the Device Inventory agent running on our devices. And let’s not forget Company Portal. How do we find out what changed or got fixed when any of them gets updated?</p>
+<p>I’ve started publishing my own release notes for all four... (more will be added)</p>
+<p>Release Notes: IME, EPM, Device Inventory, Company Portal</p>
+<p>My Github: https://github.com/call4cloud-code</p>
+<p><a href="https://www.reddit.com/r/Intune/comments/1yvqy47/where_are_the_intune_management_extension_epm/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Wipe vs. Autopilot Reset when reusing Windows devices for a new user</title>
+      <link>https://www.reddit.com/r/Intune/comments/1yxdb19/wipe_vs_autopilot_reset_when_reusing_windows/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Intune/comments/1yxdb19/wipe_vs_autopilot_reset_when_reusing_windows/</guid>
+      <comments>https://www.reddit.com/r/Intune/comments/1yxdb19/wipe_vs_autopilot_reset_when_reusing_windows/</comments>
+      <pubDate>Wed, 30 Dec 2026 15:42:34 +0000</pubDate>
+      <dc:creator>u/Healthy-Context9897</dc:creator>
+      <category>Blog Post</category>
+      <description>Hey folks, I have been seeing questions regarding what to actually click when a windows laptop comes back from a someone leaving the company. I have collected everything I know into this long blog post (sorry, not sorry 😂 )
+
+Graph API wipe script, WinRE check when a reset gets stuck and all the Autopilot Reset fun lessons I learned over the past years (ESP and tracking required Apps)
+
+Link: ugurkoc.de/reusing-autopilot-devices-intune</description>
+      <content:encoded><![CDATA[<p>Hey folks, I have been seeing questions regarding what to actually click when a windows laptop comes back from a someone leaving the company. I have collected everything I know into this long blog post (sorry, not sorry 😂 )</p>
+<p>Graph API wipe script, WinRE check when a reset gets stuck and all the Autopilot Reset fun lessons I learned over the past years (ESP and tracking required Apps)</p>
+<p>Link: ugurkoc.de/reusing-autopilot-devices-intune</p>
+<p><a href="https://www.reddit.com/r/Intune/comments/1yxdb19/wipe_vs_autopilot_reset_when_reusing_windows/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Packwright – A free tool I built for Intune app packaging and removal remediations</title>
+      <link>https://www.reddit.com/r/Intune/comments/1ywrrri/packwright_a_free_tool_i_built_for_intune_app/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Intune/comments/1ywrrri/packwright_a_free_tool_i_built_for_intune_app/</guid>
+      <comments>https://www.reddit.com/r/Intune/comments/1ywrrri/packwright_a_free_tool_i_built_for_intune_app/</comments>
+      <pubDate>Tue, 29 Dec 2026 21:25:07 +0000</pubDate>
+      <dc:creator>u/ModernEndpoint</dc:creator>
+      <category>App Deployment/Packaging</category>
+      <description>I built Packwright to standardise how I package apps for Intune and to make it easier to create remediations for those stubborn apps that just won’t go away.
+
+Full disclosure, it’s 100% vibe coded.
+
+It’s hardly a unique idea and there are plenty of packaging tools out there already, but it solves the specific issues I was having.
+
+Some of what it can do:
+
+Create PSAppDeployToolkit packages from MSI, EXE, MSIX and MSP installers.
+
+Create PSAppDeployToolkit packages from MSI, EXE, MSIX and MSP installers.
+
+Import existing PSADT v3 and v4 scripts.
+
+Import existing PSADT v3 and v4 scripts.
+
+Identify silent install switches and suggest detection rules.
+
+Identify silent install switches and suggest detection rules.
+
+Configure install, uninstall and repair steps through a GUI.
+
+Configure install, uninstall and repair steps through a GUI.
+
+Add registry changes, file operations and custom PowerShell.
+
+Add registry changes, file operations and custom PowerShell.
+
+Configure user prompts, deferrals and restart behaviour.
+
+Configure user prompts, deferrals and restart behaviour.
+
+Save reusable packaging templates.
+
+Save reusable packaging templates.
+
+Update existing packages with newer installers without having to start from scratch.
+
+Update existing packages with newer installers without having to start from scratch.
+
+Test installs, upgrades, detection and uninstalls in Windows Sandbox.
+
+Test installs, upgrades, detection and uninstalls in Windows Sandbox.
+
+Generate .intunewin files or publish directly to Intune.
+
+Generate .intunewin files or publish directly to Intune.
+
+Generate standalone Intune detection and remediation scripts to remove apps across multiple versions and user profiles.
+
+Generate standalone Intune detection and remediation scripts to remove apps across multiple versions and user profiles.
+
+Bulk generate removal remediations from a folder of installers.
+
+Bulk generate removal remediations from a folder of installers.
+
+I’ve also published it on the Microsoft Store so there’s a Microsoft-signed version available for anyone who’d prefer that over running an unsigned executable from GitHub.
+
+I’m not really looking for anything other than a bit of feedback so I can improve it for my own use. If someone else here gets some use out of it along the way, happy days.
+
+GitHub | Microsoft Store
+
+GitHub will generally have the latest version as the Store can be a little behind.</description>
+      <content:encoded><![CDATA[<p>I built Packwright to standardise how I package apps for Intune and to make it easier to create remediations for those stubborn apps that just won’t go away.</p>
+<p>Full disclosure, it’s 100% vibe coded.</p>
+<p>It’s hardly a unique idea and there are plenty of packaging tools out there already, but it solves the specific issues I was having.</p>
+<p>Some of what it can do:</p>
+<p>Create PSAppDeployToolkit packages from MSI, EXE, MSIX and MSP installers.</p>
+<p>Create PSAppDeployToolkit packages from MSI, EXE, MSIX and MSP installers.</p>
+<p>Import existing PSADT v3 and v4 scripts.</p>
+<p>Import existing PSADT v3 and v4 scripts.</p>
+<p>Identify silent install switches and suggest detection rules.</p>
+<p>Identify silent install switches and suggest detection rules.</p>
+<p>Configure install, uninstall and repair steps through a GUI.</p>
+<p>Configure install, uninstall and repair steps through a GUI.</p>
+<p>Add registry changes, file operations and custom PowerShell.</p>
+<p>Add registry changes, file operations and custom PowerShell.</p>
+<p>Configure user prompts, deferrals and restart behaviour.</p>
+<p>Configure user prompts, deferrals and restart behaviour.</p>
+<p>Save reusable packaging templates.</p>
+<p>Save reusable packaging templates.</p>
+<p>Update existing packages with newer installers without having to start from scratch.</p>
+<p>Update existing packages with newer installers without having to start from scratch.</p>
+<p>Test installs, upgrades, detection and uninstalls in Windows Sandbox.</p>
+<p>Test installs, upgrades, detection and uninstalls in Windows Sandbox.</p>
+<p>Generate .intunewin files or publish directly to Intune.</p>
+<p>Generate .intunewin files or publish directly to Intune.</p>
+<p>Generate standalone Intune detection and remediation scripts to remove apps across multiple versions and user profiles.</p>
+<p>Generate standalone Intune detection and remediation scripts to remove apps across multiple versions and user profiles.</p>
+<p>Bulk generate removal remediations from a folder of installers.</p>
+<p>Bulk generate removal remediations from a folder of installers.</p>
+<p>I’ve also published it on the Microsoft Store so there’s a Microsoft-signed version available for anyone who’d prefer that over running an unsigned executable from GitHub.</p>
+<p>I’m not really looking for anything other than a bit of feedback so I can improve it for my own use. If someone else here gets some use out of it along the way, happy days.</p>
+<p>GitHub | Microsoft Store</p>
+<p>GitHub will generally have the latest version as the Store can be a little behind.</p>
+<p><a href="https://www.reddit.com/r/Intune/comments/1ywrrri/packwright_a_free_tool_i_built_for_intune_app/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How aggressive are you with Windows updates in a small environment?</title>
+      <link>https://www.reddit.com/r/Intune/comments/1ywo0dv/how_aggressive_are_you_with_windows_updates_in_a/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Intune/comments/1ywo0dv/how_aggressive_are_you_with_windows_updates_in_a/</guid>
+      <comments>https://www.reddit.com/r/Intune/comments/1ywo0dv/how_aggressive_are_you_with_windows_updates_in_a/</comments>
+      <pubDate>Tue, 29 Dec 2026 18:55:22 +0000</pubDate>
+      <dc:creator>u/PatchTagMontag</dc:creator>
+      <category>Device Actions</category>
+      <description>In bigger companies there's usually a proper test group and a few update rings. In a smaller company, you often don't really have the people for a real pilot group. I keep going back and forth between rolling updates out fast for security and holding them back a bit in case something breaks. How do you have your update rings set up, and did a quick rollout ever bite you?</description>
+      <content:encoded><![CDATA[<p>In bigger companies there&#x27;s usually a proper test group and a few update rings. In a smaller company, you often don&#x27;t really have the people for a real pilot group. I keep going back and forth between rolling updates out fast for security and holding them back a bit in case something breaks. How do you have your update rings set up, and did a quick rollout ever bite you?</p>
+<p><a href="https://www.reddit.com/r/Intune/comments/1ywo0dv/how_aggressive_are_you_with_windows_updates_in_a/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Entra ID Join - Error 80180003 possible fix</title>
+      <link>https://www.reddit.com/r/Intune/comments/1yvvmy0/entra_id_join_error_80180003_possible_fix/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Intune/comments/1yvvmy0/entra_id_join_error_80180003_possible_fix/</guid>
+      <comments>https://www.reddit.com/r/Intune/comments/1yvvmy0/entra_id_join_error_80180003_possible_fix/</comments>
+      <pubDate>Mon, 28 Dec 2026 20:14:34 +0000</pubDate>
+      <dc:creator>u/loco_kh3</dc:creator>
+      <category>Windows Management</category>
+      <description>Hi there good people! 👋🙂
+
+I just finished a support call with Microsoft, and they gave me this link to change the MDM authority to "Intune MDM Authority" and this fixed my issue for error code:
+
+80180003
+
+Did not find this link anywhere else, so I wanted to share, might help some of you, give this a try if you are stuck 😅👍
+
+My MDM Authority was set to "Unknown", that might be a hint you might need this link to fix your Intune MDM 🤔
+
+Best of luck! 🙂🙏🍀
+
+Choose MDM Authority Link:
+
+https://intune.microsoft.com/#view/Microsoft_Intune_Enrollment/ChooseMDMAuthorityBlade</description>
+      <content:encoded><![CDATA[<p>Hi there good people! 👋🙂</p>
+<p>I just finished a support call with Microsoft, and they gave me this link to change the MDM authority to &quot;Intune MDM Authority&quot; and this fixed my issue for error code:</p>
+<p>80180003</p>
+<p>Did not find this link anywhere else, so I wanted to share, might help some of you, give this a try if you are stuck 😅👍</p>
+<p>My MDM Authority was set to &quot;Unknown&quot;, that might be a hint you might need this link to fix your Intune MDM 🤔</p>
+<p>Best of luck! 🙂🙏🍀</p>
+<p>Choose MDM Authority Link:</p>
+<p>https://intune.microsoft.com/#view/Microsoft_Intune_Enrollment/ChooseMDMAuthorityBlade</p>
+<p><a href="https://www.reddit.com/r/Intune/comments/1yvvmy0/entra_id_join_error_80180003_possible_fix/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Playing with the “remove Microsoft Store Apps with dynamic list” policy</title>
+      <link>https://www.reddit.com/r/Intune/comments/1yxjy8n/playing_with_the_remove_microsoft_store_apps_with/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Intune/comments/1yxjy8n/playing_with_the_remove_microsoft_store_apps_with/</guid>
+      <comments>https://www.reddit.com/r/Intune/comments/1yxjy8n/playing_with_the_remove_microsoft_store_apps_with/</comments>
+      <pubDate>Wed, 30 Dec 2026 20:04:13 +0000</pubDate>
+      <dc:creator>u/MadMacs77</dc:creator>
+      <category>Windows Management</category>
+      <description>Why is this thing still not 100%!
+
+I can remove a decent amount of apps, but in my specific situation it doesn’t dump Get Help, Game bar, or Phone Link.
+
+Guess I’m sticking to a script for now (still).</description>
+      <content:encoded><![CDATA[<p>Why is this thing still not 100%!</p>
+<p>I can remove a decent amount of apps, but in my specific situation it doesn’t dump Get Help, Game bar, or Phone Link.</p>
+<p>Guess I’m sticking to a script for now (still).</p>
+<p><a href="https://www.reddit.com/r/Intune/comments/1yxjy8n/playing_with_the_remove_microsoft_store_apps_with/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>In-person SysAdmin meetups – Phoenix, Boston, NYC, DC, Dallas &amp; Houston</title>
+      <link>https://www.reddit.com/r/Intune/comments/1yvnt0k/inperson_sysadmin_meetups_phoenix_boston_nyc_dc/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Intune/comments/1yvnt0k/inperson_sysadmin_meetups_phoenix_boston_nyc_dc/</guid>
+      <comments>https://www.reddit.com/r/Intune/comments/1yvnt0k/inperson_sysadmin_meetups_phoenix_boston_nyc_dc/</comments>
+      <pubDate>Mon, 28 Dec 2026 15:03:55 +0000</pubDate>
+      <dc:creator>u/ChelseaEugster</dc:creator>
+      <category>General Chat</category>
+      <description>The Recast team is hitting the road in early 2027 and we’d love to meet up in person. The goal is simple: connect with fellow sysadmins, talk Intune, ConfigMgr, patching and endpoint management, share experiences and learn from each other.
+
+It’s completely free, only a half day, and lunch is on Recast:
+
+Phoenix – Jan 14
+
+Phoenix – Jan 14
+
+Boston – Feb 23
+
+Boston – Feb 23
+
+NYC – Feb 24
+
+NYC – Feb 24
+
+DC/Arlington – Feb 25
+
+DC/Arlington – Feb 25
+
+Dallas – March 2
+
+Dallas – March 2
+
+Houston – March 3
+
+Houston – March 3
+
+Everyone is welcome, whether you use Recast or not.More info and registration: https://www.recastsoftware.com/resources/recast-roadshow/Hope to see some of you there.</description>
+      <content:encoded><![CDATA[<p>The Recast team is hitting the road in early 2027 and we’d love to meet up in person. The goal is simple: connect with fellow sysadmins, talk Intune, ConfigMgr, patching and endpoint management, share experiences and learn from each other.</p>
+<p>It’s completely free, only a half day, and lunch is on Recast:</p>
+<p>Phoenix – Jan 14</p>
+<p>Phoenix – Jan 14</p>
+<p>Boston – Feb 23</p>
+<p>Boston – Feb 23</p>
+<p>NYC – Feb 24</p>
+<p>NYC – Feb 24</p>
+<p>DC/Arlington – Feb 25</p>
+<p>DC/Arlington – Feb 25</p>
+<p>Dallas – March 2</p>
+<p>Dallas – March 2</p>
+<p>Houston – March 3</p>
+<p>Houston – March 3</p>
+<p>Everyone is welcome, whether you use Recast or not.More info and registration: https://www.recastsoftware.com/resources/recast-roadshow/Hope to see some of you there.</p>
+<p><a href="https://www.reddit.com/r/Intune/comments/1yvnt0k/inperson_sysadmin_meetups_phoenix_boston_nyc_dc/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>CardDAV or mailbox subfolder for GAL sync?</title>
+      <link>https://www.reddit.com/r/Intune/comments/1yu507y/carddav_or_mailbox_subfolder_for_gal_sync/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Intune/comments/1yu507y/carddav_or_mailbox_subfolder_for_gal_sync/</guid>
+      <comments>https://www.reddit.com/r/Intune/comments/1yu507y/carddav_or_mailbox_subfolder_for_gal_sync/</comments>
+      <pubDate>Sat, 26 Dec 2026 17:02:47 +0000</pubDate>
+      <dc:creator>u/Knut_derPanther</dc:creator>
+      <category>General Question</category>
+      <description>Hi all,
+
+we are trying to decide between two ways of getting the GAL onto our iPhones and would like to hear from people who use either one.
+
+Option one writes the GAL into a contacts subfolder in every mailbox, and ActiveSync or Outlook brings it to the phone. Option two pushes a CardDAV account to the phones through Intune, so the contacts never touch the mailboxes.
+
+The mailbox option feels heavy, because one change in the directory means thousands of writes. CardDAV looks cleaner, but I am not sure how it works with our Conditional Access policies.
+
+What way have you taken and and why?</description>
+      <content:encoded><![CDATA[<p>Hi all,</p>
+<p>we are trying to decide between two ways of getting the GAL onto our iPhones and would like to hear from people who use either one.</p>
+<p>Option one writes the GAL into a contacts subfolder in every mailbox, and ActiveSync or Outlook brings it to the phone. Option two pushes a CardDAV account to the phones through Intune, so the contacts never touch the mailboxes.</p>
+<p>The mailbox option feels heavy, because one change in the directory means thousands of writes. CardDAV looks cleaner, but I am not sure how it works with our Conditional Access policies.</p>
+<p>What way have you taken and and why?</p>
+<p><a href="https://www.reddit.com/r/Intune/comments/1yu507y/carddav_or_mailbox_subfolder_for_gal_sync/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

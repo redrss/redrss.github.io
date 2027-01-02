@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/SCCM: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/SCCM/top/?t=month</link>
+    <description>The highest-scoring posts on r/SCCM over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/SCCM</category>
+    <lastBuildDate>Sat, 02 Jan 2027 08:45:09 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/sccm/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Great Opportunity - Sr Level SCCM Administrator (fully remote)</title>
+      <link>https://www.reddit.com/r/SCCM/comments/1yqjwb5/great_opportunity_sr_level_sccm_administrator/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SCCM/comments/1yqjwb5/great_opportunity_sr_level_sccm_administrator/</guid>
+      <comments>https://www.reddit.com/r/SCCM/comments/1yqjwb5/great_opportunity_sr_level_sccm_administrator/</comments>
+      <pubDate>Mon, 21 Dec 2026 22:30:49 +0000</pubDate>
+      <dc:creator>u/Sweaty-Ruin2390</dc:creator>
+      <description>Great Opportunity - Sr Level SCCM Administrator (fully remote)</description>
+      <content:encoded><![CDATA[<p><a href="https://aah.wd115.myworkdayjobs.com/External/job/Remote/Systems-Engineer-Sr_R276201">aah.wd115.myworkdayjobs.com</a></p>
+<p><a href="https://www.reddit.com/r/SCCM/comments/1yqjwb5/great_opportunity_sr_level_sccm_administrator/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>IIS Out-of-Band for December 2026</title>
+      <link>https://www.reddit.com/r/SCCM/comments/1yhui91/iis_outofband_for_december_2026/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SCCM/comments/1yhui91/iis_outofband_for_december_2026/</guid>
+      <comments>https://www.reddit.com/r/SCCM/comments/1yhui91/iis_outofband_for_december_2026/</comments>
+      <pubDate>Thu, 10 Dec 2026 21:46:19 +0000</pubDate>
+      <dc:creator>u/yodaut</dc:creator>
+      <description>"Microsoft has released an out-of-band security update for Internet Information Services (IIS) on supported versions of Windows and Windows Server. Microsoft rates this vulnerability Critical, and we are aware of active exploitation. We strongly recommend that customers install the update promptly, starting with Internet-facing IIS servers and systems that host sensitive or business-critical applications."
+
+https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519
+
+Looks like this should be deployed in conjunction with the .NET Framework update released December 2026...
+
+OOB is for servers and workstations (anything that has IIS)...
+
+edit: looks like MS added these OOBs to the WSUS catalog, so at least we don't have to import them manually...
+
+fun times to close out the year...
+
+wee.
+
+edit 2: i think this is actually three vulns that the two patches address... this post sums it up: https://www.reddit.com/r/sysadmin/comments/1yhqyey/new_outofband_patch_for_iis/19txdrkuho1b9/
+
+edit 3: specific guidance for ConfigMgr site servers and CMG instances: https://learn.microsoft.com/en-us/troubleshoot/mem/configmgr/cloud-services/cve-remediation-site-systems-cmg</description>
+      <content:encoded><![CDATA[<p>&quot;Microsoft has released an out-of-band security update for Internet Information Services (IIS) on supported versions of Windows and Windows Server. Microsoft rates this vulnerability Critical, and we are aware of active exploitation. We strongly recommend that customers install the update promptly, starting with Internet-facing IIS servers and systems that host sensitive or business-critical applications.&quot;</p>
+<p>https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519</p>
+<p>Looks like this should be deployed in conjunction with the .NET Framework update released December 2026...</p>
+<p>OOB is for servers and workstations (anything that has IIS)...</p>
+<p>edit: looks like MS added these OOBs to the WSUS catalog, so at least we don&#x27;t have to import them manually...</p>
+<p>fun times to close out the year...</p>
+<p>wee.</p>
+<p>edit 2: i think this is actually three vulns that the two patches address... this post sums it up: https://www.reddit.com/r/sysadmin/comments/1yhqyey/new_outofband_patch_for_iis/19txdrkuho1b9/</p>
+<p>edit 3: specific guidance for ConfigMgr site servers and CMG instances: https://learn.microsoft.com/en-us/troubleshoot/mem/configmgr/cloud-services/cve-remediation-site-systems-cmg</p>
+<p><a href="https://www.reddit.com/r/SCCM/comments/1yhui91/iis_outofband_for_december_2026/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Built a GUI around OSDCloud to reimage the laptops we bought out at end of lease.</title>
+      <link>https://www.reddit.com/r/SCCM/comments/1ykmff9/built_a_gui_around_osdcloud_to_reimage_the/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SCCM/comments/1ykmff9/built_a_gui_around_osdcloud_to_reimage_the/</guid>
+      <comments>https://www.reddit.com/r/SCCM/comments/1ykmff9/built_a_gui_around_osdcloud_to_reimage_the/</comments>
+      <pubDate>Mon, 14 Dec 2026 13:03:33 +0000</pubDate>
+      <dc:creator>u/f1cac2Tarty</dc:creator>
+      <description>Built a GUI around OSDCloud to reimage the laptops we bought out at end of lease.</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/built-a-gui-around-osdcloud-to-reimage-the-laptops-we-v0-mfdh2gr2xi7i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=94b28917068432acb64bac4a1817277b08260ec3" alt="Built a GUI around OSDCloud to reimage the laptops we bought out at end of lease."></p>
+<p><a href="https://www.reddit.com/r/SCCM/comments/1ykmff9/built_a_gui_around_osdcloud_to_reimage_the/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/built-a-gui-around-osdcloud-to-reimage-the-laptops-we-v0-mfdh2gr2xi7i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=94b28917068432acb64bac4a1817277b08260ec3" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/built-a-gui-around-osdcloud-to-reimage-the-laptops-we-v0-mfdh2gr2xi7i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=94b28917068432acb64bac4a1817277b08260ec3" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/built-a-gui-around-osdcloud-to-reimage-the-laptops-we-v0-mfdh2gr2xi7i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=94b28917068432acb64bac4a1817277b08260ec3"/>
+    </item>
+    <item>
+      <title>CMG and NemesIIS - Steps</title>
+      <link>https://www.reddit.com/r/SCCM/comments/1yk3d6q/cmg_and_nemesiis_steps/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SCCM/comments/1yk3d6q/cmg_and_nemesiis_steps/</guid>
+      <comments>https://www.reddit.com/r/SCCM/comments/1yk3d6q/cmg_and_nemesiis_steps/</comments>
+      <pubDate>Sun, 13 Dec 2026 19:41:51 +0000</pubDate>
+      <dc:creator>u/Jordan_The_It_Guy</dc:creator>
+      <description>Looks like Microsoft released some guidance on steps to validate and trigger updates for a CMG if you have one to deal with CVE-2026-142748 and CVE-2026-105519.
+
+In case you have a CMG make sure you read the below:
+
+https://learn.microsoft.com/en-us/troubleshoot/mem/configmgr/cloud-services/cve-remediation-site-systems-cmg</description>
+      <content:encoded><![CDATA[<p>Looks like Microsoft released some guidance on steps to validate and trigger updates for a CMG if you have one to deal with CVE-2026-142748 and CVE-2026-105519.</p>
+<p>In case you have a CMG make sure you read the below:</p>
+<p>https://learn.microsoft.com/en-us/troubleshoot/mem/configmgr/cloud-services/cve-remediation-site-systems-cmg</p>
+<p><a href="https://www.reddit.com/r/SCCM/comments/1yk3d6q/cmg_and_nemesiis_steps/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Driver Automation Tool - PSGallery - I need your help</title>
+      <link>https://www.reddit.com/r/SCCM/comments/1ydec7n/driver_automation_tool_psgallery_i_need_your_help/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SCCM/comments/1ydec7n/driver_automation_tool_psgallery_i_need_your_help/</guid>
+      <comments>https://www.reddit.com/r/SCCM/comments/1ydec7n/driver_automation_tool_psgallery_i_need_your_help/</comments>
+      <pubDate>Sat, 05 Dec 2026 10:04:25 +0000</pubDate>
+      <dc:creator>u/Maurice-Daly</dc:creator>
+      <description>I’m asking for community help here.
+
+As many of you might know I’ve been pushing out versions of the Driver Automation Tool (https://www.driverautomationtool.com/) for over 10 years and I’ve been putting in a lot of effort recently to make it as smooth as a solution as possible.
+
+In the interest of ease of deployment, I’m looking to publish to the PSGallery, but back in March of this year, another user took the module name with an inspired module - https://www.powershellgallery.com/packages/DriverAutomationTool/1.5.2.
+
+Unfortunately this means I can’t publish using the tools name, and despite multiple attempts to contact the module owner, they haven’t responded.
+
+So could I ask you, if you know the person that owns the module, could you please ask them to make contact. There is also an option to report the module in the PS Gallery, but I’d prefer to see if the author would be willing to release the name.
+
+Thanks for your help!</description>
+      <content:encoded><![CDATA[<p>I’m asking for community help here.</p>
+<p>As many of you might know I’ve been pushing out versions of the Driver Automation Tool (https://www.driverautomationtool.com/) for over 10 years and I’ve been putting in a lot of effort recently to make it as smooth as a solution as possible.</p>
+<p>In the interest of ease of deployment, I’m looking to publish to the PSGallery, but back in March of this year, another user took the module name with an inspired module - https://www.powershellgallery.com/packages/DriverAutomationTool/1.5.2.</p>
+<p>Unfortunately this means I can’t publish using the tools name, and despite multiple attempts to contact the module owner, they haven’t responded.</p>
+<p>So could I ask you, if you know the person that owns the module, could you please ask them to make contact. There is also an option to report the module in the PS Gallery, but I’d prefer to see if the author would be willing to release the name.</p>
+<p>Thanks for your help!</p>
+<p><a href="https://www.reddit.com/r/SCCM/comments/1ydec7n/driver_automation_tool_psgallery_i_need_your_help/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Surviving the last few days of OOB/zero-day patching</title>
+      <link>https://www.reddit.com/r/SCCM/comments/1yjc5e3/surviving_the_last_few_days_of_oobzeroday_patching/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SCCM/comments/1yjc5e3/surviving_the_last_few_days_of_oobzeroday_patching/</guid>
+      <comments>https://www.reddit.com/r/SCCM/comments/1yjc5e3/surviving_the_last_few_days_of_oobzeroday_patching/</comments>
+      <pubDate>Sat, 12 Dec 2026 19:50:20 +0000</pubDate>
+      <dc:creator>u/EducationAlert5209</dc:creator>
+      <description>What does your end-to-end playbook look like from the moment an OOB patch drops to verified compliance across 500 VMs?
+
+Would love to hear how your teams structure your rings, ADRs, or runbooks so the next zero-day isn't a weekend-ruiner. Cheers!</description>
+      <content:encoded><![CDATA[<p>What does your end-to-end playbook look like from the moment an OOB patch drops to verified compliance across 500 VMs?</p>
+<p>Would love to hear how your teams structure your rings, ADRs, or runbooks so the next zero-day isn&#x27;t a weekend-ruiner. Cheers!</p>
+<p><a href="https://www.reddit.com/r/SCCM/comments/1yjc5e3/surviving_the_last_few_days_of_oobzeroday_patching/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>ConfigMgr 2609 Hotfix KB39838027 – Prerequisite Check Fails with Remote SQL Server</title>
+      <link>https://www.reddit.com/r/SCCM/comments/1yq5nta/configmgr_2609_hotfix_kb39838027_prerequisite/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SCCM/comments/1yq5nta/configmgr_2609_hotfix_kb39838027_prerequisite/</guid>
+      <comments>https://www.reddit.com/r/SCCM/comments/1yq5nta/configmgr_2609_hotfix_kb39838027_prerequisite/</comments>
+      <pubDate>Mon, 21 Dec 2026 12:25:51 +0000</pubDate>
+      <dc:creator>u/stcatres</dc:creator>
+      <description>ConfigMgr 2609 Hotfix KB39838027 – Prerequisite Check Fails with Remote SQL Server</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/configmgr-2609-hotfix-kb39838027-prerequisite-check-fails-v0-lcl54fpznw8i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=a84b9453edd6db84df519caa2cbc9a130e1fd162" alt="ConfigMgr 2609 Hotfix KB39838027 – Prerequisite Check Fails with Remote SQL Server"></p>
+<p><a href="https://www.reddit.com/r/SCCM/comments/1yq5nta/configmgr_2609_hotfix_kb39838027_prerequisite/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/configmgr-2609-hotfix-kb39838027-prerequisite-check-fails-v0-lcl54fpznw8i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=a84b9453edd6db84df519caa2cbc9a130e1fd162" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/configmgr-2609-hotfix-kb39838027-prerequisite-check-fails-v0-lcl54fpznw8i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=a84b9453edd6db84df519caa2cbc9a130e1fd162" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/configmgr-2609-hotfix-kb39838027-prerequisite-check-fails-v0-lcl54fpznw8i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=a84b9453edd6db84df519caa2cbc9a130e1fd162"/>
+    </item>
+    <item>
+      <title>ConfigMgr 2609 Update Re-published</title>
+      <link>https://www.reddit.com/r/SCCM/comments/1yk0dtf/configmgr_2609_update_republished/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SCCM/comments/1yk0dtf/configmgr_2609_update_republished/</guid>
+      <comments>https://www.reddit.com/r/SCCM/comments/1yk0dtf/configmgr_2609_update_republished/</comments>
+      <pubDate>Sun, 13 Dec 2026 17:33:32 +0000</pubDate>
+      <dc:creator>u/PrajwalDesai</dc:creator>
+      <description>On November 11, 2026, ConfigMgr version 2609 update with package GUID 8B9745E4-B815-49D6-8FAA-5FDC8B3DF4FC, was unpublished due to a group discovery issue that can affect collection membership.
+
+Today, I noticed the replacement version 2609 update in my console. Microsoft has updated their documentation quoting that this change had been made on December 11, 2026. The new 2609 update has the package GUID A0A1C385-0CE3-4B70-9397-D0128C5AF4DA.
+
+2609 Documentation - https://learn.microsoft.com/en-gb/intune/configmgr/hotfix/2609/2377842</description>
+      <content:encoded><![CDATA[<p>On November 11, 2026, ConfigMgr version 2609 update with package GUID 8B9745E4-B815-49D6-8FAA-5FDC8B3DF4FC, was unpublished due to a group discovery issue that can affect collection membership.</p>
+<p>Today, I noticed the replacement version 2609 update in my console. Microsoft has updated their documentation quoting that this change had been made on December 11, 2026. The new 2609 update has the package GUID A0A1C385-0CE3-4B70-9397-D0128C5AF4DA.</p>
+<p>2609 Documentation - https://learn.microsoft.com/en-gb/intune/configmgr/hotfix/2609/2377842</p>
+<p><a href="https://www.reddit.com/r/SCCM/comments/1yk0dtf/configmgr_2609_update_republished/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>OSDCloud Boot drops December 17 – live demo and first look at what’s new in OSDCloud</title>
+      <link>https://www.reddit.com/r/SCCM/comments/1yikxw5/osdcloud_boot_drops_december_17_live_demo_and/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SCCM/comments/1yikxw5/osdcloud_boot_drops_december_17_live_demo_and/</guid>
+      <comments>https://www.reddit.com/r/SCCM/comments/1yikxw5/osdcloud_boot_drops_december_17_live_demo_and/</comments>
+      <pubDate>Fri, 11 Dec 2026 20:01:55 +0000</pubDate>
+      <dc:creator>u/WearAppropriate2551</dc:creator>
+      <category>Discussion</category>
+      <description>Hey everyone! For those using OSDCloud or interested in Windows deployment, we’ve got some new stuff coming that we wanted to share with the community.
+
+On December 17, David Segura will be kicking off a monthly OSDCloud Insider series to share new features, walk through technical demos, and connect with the community.
+
+We’re also releasing OSDCloud Boot live during the session. We’ll cover:
+
+What’s new in OSDCloud, including features recently previewed at Workplace Ninjas India
+
+What’s new in OSDCloud, including features recently previewed at Workplace Ninjas India
+
+How to customize and build your own OSDCloud boot image
+
+How to customize and build your own OSDCloud boot image
+
+How to test your boot image in Hyper-V
+
+How to test your boot image in Hyper-V
+
+A first look at OSDCloud Boot in action
+
+A first look at OSDCloud Boot in action
+
+If you’re interested in joining, here’s the link:https://www.recastsoftware.com/resources/osdcloud-insider/
+
+We’d also love to hear what the community wants to see covered in future sessions. Any particular deployment scenarios, challenges, or technical deep dives you’d find useful?
+
+Full disclosure: We’re part of the Recast team, but the focus of this series is OSDCloud, technical education, and the community.</description>
+      <content:encoded><![CDATA[<p>Hey everyone! For those using OSDCloud or interested in Windows deployment, we’ve got some new stuff coming that we wanted to share with the community.</p>
+<p>On December 17, David Segura will be kicking off a monthly OSDCloud Insider series to share new features, walk through technical demos, and connect with the community.</p>
+<p>We’re also releasing OSDCloud Boot live during the session. We’ll cover:</p>
+<p>What’s new in OSDCloud, including features recently previewed at Workplace Ninjas India</p>
+<p>What’s new in OSDCloud, including features recently previewed at Workplace Ninjas India</p>
+<p>How to customize and build your own OSDCloud boot image</p>
+<p>How to customize and build your own OSDCloud boot image</p>
+<p>How to test your boot image in Hyper-V</p>
+<p>How to test your boot image in Hyper-V</p>
+<p>A first look at OSDCloud Boot in action</p>
+<p>A first look at OSDCloud Boot in action</p>
+<p>If you’re interested in joining, here’s the link:https://www.recastsoftware.com/resources/osdcloud-insider/</p>
+<p>We’d also love to hear what the community wants to see covered in future sessions. Any particular deployment scenarios, challenges, or technical deep dives you’d find useful?</p>
+<p>Full disclosure: We’re part of the Recast team, but the focus of this series is OSDCloud, technical education, and the community.</p>
+<p><a href="https://www.reddit.com/r/SCCM/comments/1yikxw5/osdcloud_boot_drops_december_17_live_demo_and/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>M365 Monthly Enterprise Channel (20625.20232) – only seeing on Extended Quality Update, showing Superseded / 0 Required?</title>
+      <link>https://www.reddit.com/r/SCCM/comments/1ymcqos/m365_monthly_enterprise_channel_2062520232_only/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SCCM/comments/1ymcqos/m365_monthly_enterprise_channel_2062520232_only/</guid>
+      <comments>https://www.reddit.com/r/SCCM/comments/1ymcqos/m365_monthly_enterprise_channel_2062520232_only/</comments>
+      <pubDate>Wed, 16 Dec 2026 15:45:51 +0000</pubDate>
+      <dc:creator>u/MelQQ</dc:creator>
+      <description>This is in regard to the Office 365 update Microsoft released yesterday to fix sign-in issues. For anyone deploying the Monthly Enterprise Channel update in SCCM: are you only seeing build 20625.20232 under Monthly Enterprise Channel Extended Quality Update and not under Monthly Enterprise Channel Feature Update?
+
+In our environment (Software Library &gt; Overview &gt; Office 365 Client Management &gt; Office 365 Updates and All Software Updates):
+
+20625.20232 only appears on the Monthly Enterprise Channel Extended Quality Update.
+
+20625.20232 only appears on the Monthly Enterprise Channel Extended Quality Update.
+
+It shows a Superseded icon in SCCM (with 2009 / 2010 builds listed as superseding it), even though standalone WSUS doesn't show it superseded and wsyncmgr.log shows a clean sync.
+
+It shows a Superseded icon in SCCM (with 2009 / 2010 builds listed as superseding it), even though standalone WSUS doesn't show it superseded and wsyncmgr.log shows a clean sync.
+
+Because our ADR excludes superseded updates, the ADR skips 20625.20232 (and pulls older items like 2610 Extended Quality instead), and manually adding 20625.20232 to a SUG still results in 0 Required / not installing via Software Updates.
+
+Because our ADR excludes superseded updates, the ADR skips 20625.20232 (and pulls older items like 2610 Extended Quality instead), and manually adding 20625.20232 to a SUG still results in 0 Required / not installing via Software Updates.
+
+Are others seeing the same catalog behavior on 20625.20232, or is it installing normally for you? We could bypass the issue deploying a package with OfficeC2RClient.exe /update user updatetoversion=16.0.20625.20232 displaylevel=false, but I'm not wanting to go around our normal update process.</description>
+      <content:encoded><![CDATA[<p>This is in regard to the Office 365 update Microsoft released yesterday to fix sign-in issues. For anyone deploying the Monthly Enterprise Channel update in SCCM: are you only seeing build 20625.20232 under Monthly Enterprise Channel Extended Quality Update and not under Monthly Enterprise Channel Feature Update?</p>
+<p>In our environment (Software Library &gt; Overview &gt; Office 365 Client Management &gt; Office 365 Updates and All Software Updates):</p>
+<p>20625.20232 only appears on the Monthly Enterprise Channel Extended Quality Update.</p>
+<p>20625.20232 only appears on the Monthly Enterprise Channel Extended Quality Update.</p>
+<p>It shows a Superseded icon in SCCM (with 2009 / 2010 builds listed as superseding it), even though standalone WSUS doesn&#x27;t show it superseded and wsyncmgr.log shows a clean sync.</p>
+<p>It shows a Superseded icon in SCCM (with 2009 / 2010 builds listed as superseding it), even though standalone WSUS doesn&#x27;t show it superseded and wsyncmgr.log shows a clean sync.</p>
+<p>Because our ADR excludes superseded updates, the ADR skips 20625.20232 (and pulls older items like 2610 Extended Quality instead), and manually adding 20625.20232 to a SUG still results in 0 Required / not installing via Software Updates.</p>
+<p>Because our ADR excludes superseded updates, the ADR skips 20625.20232 (and pulls older items like 2610 Extended Quality instead), and manually adding 20625.20232 to a SUG still results in 0 Required / not installing via Software Updates.</p>
+<p>Are others seeing the same catalog behavior on 20625.20232, or is it installing normally for you? We could bypass the issue deploying a package with OfficeC2RClient.exe /update user updatetoversion=16.0.20625.20232 displaylevel=false, but I&#x27;m not wanting to go around our normal update process.</p>
+<p><a href="https://www.reddit.com/r/SCCM/comments/1ymcqos/m365_monthly_enterprise_channel_2062520232_only/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/neovim: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/neovim/top/?t=week</link>
+    <description>The highest-scoring posts on r/neovim over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/neovim</category>
+    <lastBuildDate>Sat, 02 Jan 2027 14:22:10 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/neovim/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>I spent 11 months building a Neovim GUI in Zig. Here's what multigrid makes possible</title>
+      <link>https://www.reddit.com/r/neovim/comments/1yyzsmi/i_spent_11_months_building_a_neovim_gui_in_zig/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/neovim/comments/1yyzsmi/i_spent_11_months_building_a_neovim_gui_in_zig/</guid>
+      <comments>https://www.reddit.com/r/neovim/comments/1yyzsmi/i_spent_11_months_building_a_neovim_gui_in_zig/</comments>
+      <pubDate>Fri, 01 Jan 2027 17:34:24 +0000</pubDate>
+      <dc:creator>u/akiyosi</dc:creator>
+      <category>Plugin</category>
+      <description>I spent 11 months building a Neovim GUI in Zig. Here's what multigrid makes possible</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/i-spent-11-months-building-a-neovim-gui-in-zig-heres-what-v0-ODN2ZjE1bHNoNGJpMZclujV0yfIcFzyxJXlLMlNSCy62JrSOnlIxUxJY86Q_.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=918eaa61d89155c9a46ea8c5518281acb71519a3" alt="I spent 11 months building a Neovim GUI in Zig. Here&#x27;s what multigrid makes possible"></p>
+<p><a href="https://www.reddit.com/r/neovim/comments/1yyzsmi/i_spent_11_months_building_a_neovim_gui_in_zig/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/i-spent-11-months-building-a-neovim-gui-in-zig-heres-what-v0-ODN2ZjE1bHNoNGJpMZclujV0yfIcFzyxJXlLMlNSCy62JrSOnlIxUxJY86Q_.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=918eaa61d89155c9a46ea8c5518281acb71519a3" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/i-spent-11-months-building-a-neovim-gui-in-zig-heres-what-v0-ODN2ZjE1bHNoNGJpMZclujV0yfIcFzyxJXlLMlNSCy62JrSOnlIxUxJY86Q_.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=918eaa61d89155c9a46ea8c5518281acb71519a3" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/i-spent-11-months-building-a-neovim-gui-in-zig-heres-what-v0-ODN2ZjE1bHNoNGJpMZclujV0yfIcFzyxJXlLMlNSCy62JrSOnlIxUxJY86Q_.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=918eaa61d89155c9a46ea8c5518281acb71519a3"/>
+    </item>
+    <item>
+      <title>VimTeX v3</title>
+      <link>https://www.reddit.com/r/neovim/comments/1ywgwzo/vimtex_v3/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/neovim/comments/1ywgwzo/vimtex_v3/</guid>
+      <comments>https://www.reddit.com/r/neovim/comments/1ywgwzo/vimtex_v3/</comments>
+      <pubDate>Tue, 29 Dec 2026 14:09:07 +0000</pubDate>
+      <dc:creator>u/lervag</dc:creator>
+      <category>Plugin</category>
+      <description>I've released VimTeX v3. VimTeX is a Vim and Neovim plugin for writing LaTeX.
+
+The new release brings a lot of improvements. Better performance, bug fixes, support for the Lektra PDF viewer, and more. See release notes for more info: https://github.com/NvimTeX/vimtex/releases/tag/v3.0.
+
+A couple of important announcements:
+
+I've moved VimTeX into an organisation on GitHub. This makes it possible to invite more people to help maintain it.
+
+I've moved VimTeX into an organisation on GitHub. This makes it possible to invite more people to help maintain it.
+
+I'm going to work on building NvimTeX. It's going to be a fresh plugin, not a fork, because I will base it on tree-sitter. I'm getting help from clason for this (thanks!), and I will make an announcement when the first version is ready for users. I hope it will allow for a more modern and better experience for LaTeX users - and at least I think it will be fun building it.
+
+I'm going to work on building NvimTeX. It's going to be a fresh plugin, not a fork, because I will base it on tree-sitter. I'm getting help from clason for this (thanks!), and I will make an announcement when the first version is ready for users. I hope it will allow for a more modern and better experience for LaTeX users - and at least I think it will be fun building it.</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve released VimTeX v3. VimTeX is a Vim and Neovim plugin for writing LaTeX.</p>
+<p>The new release brings a lot of improvements. Better performance, bug fixes, support for the Lektra PDF viewer, and more. See release notes for more info: https://github.com/NvimTeX/vimtex/releases/tag/v3.0.</p>
+<p>A couple of important announcements:</p>
+<p>I&#x27;ve moved VimTeX into an organisation on GitHub. This makes it possible to invite more people to help maintain it.</p>
+<p>I&#x27;ve moved VimTeX into an organisation on GitHub. This makes it possible to invite more people to help maintain it.</p>
+<p>I&#x27;m going to work on building NvimTeX. It&#x27;s going to be a fresh plugin, not a fork, because I will base it on tree-sitter. I&#x27;m getting help from clason for this (thanks!), and I will make an announcement when the first version is ready for users. I hope it will allow for a more modern and better experience for LaTeX users - and at least I think it will be fun building it.</p>
+<p>I&#x27;m going to work on building NvimTeX. It&#x27;s going to be a fresh plugin, not a fork, because I will base it on tree-sitter. I&#x27;m getting help from clason for this (thanks!), and I will make an announcement when the first version is ready for users. I hope it will allow for a more modern and better experience for LaTeX users - and at least I think it will be fun building it.</p>
+<p><a href="https://www.reddit.com/r/neovim/comments/1ywgwzo/vimtex_v3/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Neovim development stats in 2026</title>
+      <link>https://www.reddit.com/r/neovim/comments/1yy89ef/neovim_development_stats_in_2026/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/neovim/comments/1yy89ef/neovim_development_stats_in_2026/</guid>
+      <comments>https://www.reddit.com/r/neovim/comments/1yy89ef/neovim_development_stats_in_2026/</comments>
+      <pubDate>Thu, 31 Dec 2026 16:39:40 +0000</pubDate>
+      <dc:creator>u/echasnovski</dc:creator>
+      <category>Meta</category>
+      <description>Neovim development stats in 2026</description>
+      <content:encoded><![CDATA[<p><a href="https://bsky.app/profile/neovim.io/post/3n5y4m6mdhk2p">bsky.app</a></p>
+<p><a href="https://www.reddit.com/r/neovim/comments/1yy89ef/neovim_development_stats_in_2026/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>50 years of vi</title>
+      <link>https://www.reddit.com/r/neovim/comments/1yyzfh3/50_years_of_vi/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/neovim/comments/1yyzfh3/50_years_of_vi/</guid>
+      <comments>https://www.reddit.com/r/neovim/comments/1yyzfh3/50_years_of_vi/</comments>
+      <pubDate>Fri, 01 Jan 2027 17:19:07 +0000</pubDate>
+      <dc:creator>u/hansenabram</dc:creator>
+      <category>Random</category>
+      <description>Happy New Year! This year marks an important anniversary for our community. During June through October of 1977 Bill Joy added a full-screen visual mode to the ex text editor. This visual mode took advantage of the recently introduced ADM-3A's control codes to move the cursor around on the screen. The ADM-3A also happened to have cursor-movement arrows printed on the hjkl keys. To enter visual mode a user of ex typed the 'vi' command.
+
+Thus started the history of our favorite vi based text editors. The ex manual from 1977 explains many of the operations and terms that we still use today. So happy 50th to vi and here is to 50 more.</description>
+      <content:encoded><![CDATA[<p>Happy New Year! This year marks an important anniversary for our community. During June through October of 1977 Bill Joy added a full-screen visual mode to the ex text editor. This visual mode took advantage of the recently introduced ADM-3A&#x27;s control codes to move the cursor around on the screen. The ADM-3A also happened to have cursor-movement arrows printed on the hjkl keys. To enter visual mode a user of ex typed the &#x27;vi&#x27; command.</p>
+<p>Thus started the history of our favorite vi based text editors. The ex manual from 1977 explains many of the operations and terms that we still use today. So happy 50th to vi and here is to 50 more.</p>
+<p><a href="https://www.reddit.com/r/neovim/comments/1yyzfh3/50_years_of_vi/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>midnight.nvim - a darker take on tokyo night</title>
+      <link>https://www.reddit.com/r/neovim/comments/1yvm9zu/midnightnvim_a_darker_take_on_tokyo_night/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/neovim/comments/1yvm9zu/midnightnvim_a_darker_take_on_tokyo_night/</guid>
+      <comments>https://www.reddit.com/r/neovim/comments/1yvm9zu/midnightnvim_a_darker_take_on_tokyo_night/</comments>
+      <pubDate>Mon, 28 Dec 2026 13:57:57 +0000</pubDate>
+      <dc:creator>u/ayushh_10</dc:creator>
+      <category>Color Scheme</category>
+      <description>midnight.nvim - a darker take on tokyo night</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/a-darker-take-on-tokyo-night-v0-pbp6koqg3bai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=73ebc90b1ef8ae9c677bbfad3ebd4e37741b64ac" alt="midnight.nvim - a darker take on tokyo night"></p>
+<p><a href="https://www.reddit.com/r/neovim/comments/1yvm9zu/midnightnvim_a_darker_take_on_tokyo_night/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/a-darker-take-on-tokyo-night-v0-pbp6koqg3bai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=73ebc90b1ef8ae9c677bbfad3ebd4e37741b64ac" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/a-darker-take-on-tokyo-night-v0-pbp6koqg3bai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=73ebc90b1ef8ae9c677bbfad3ebd4e37741b64ac" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/a-darker-take-on-tokyo-night-v0-pbp6koqg3bai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=73ebc90b1ef8ae9c677bbfad3ebd4e37741b64ac"/>
+    </item>
+    <item>
+      <title>I made a black and white theme for Neovim</title>
+      <link>https://www.reddit.com/r/neovim/comments/1yusyt9/i_made_a_black_and_white_theme_for_neovim/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/neovim/comments/1yusyt9/i_made_a_black_and_white_theme_for_neovim/</guid>
+      <comments>https://www.reddit.com/r/neovim/comments/1yusyt9/i_made_a_black_and_white_theme_for_neovim/</comments>
+      <pubDate>Sun, 27 Dec 2026 13:55:23 +0000</pubDate>
+      <dc:creator>u/Plastic_Ad9011</dc:creator>
+      <category>Color Scheme</category>
+      <description>I made a black and white theme for Neovim</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/i-made-a-black-and-white-theme-for-neovim-v0-49szs75kw3ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=84a1ac31164e69b61e451ffb4e53b3dd7a7a1392" alt="I made a black and white theme for Neovim"></p>
+<p><a href="https://www.reddit.com/r/neovim/comments/1yusyt9/i_made_a_black_and_white_theme_for_neovim/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/i-made-a-black-and-white-theme-for-neovim-v0-49szs75kw3ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=84a1ac31164e69b61e451ffb4e53b3dd7a7a1392" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/i-made-a-black-and-white-theme-for-neovim-v0-49szs75kw3ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=84a1ac31164e69b61e451ffb4e53b3dd7a7a1392" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/i-made-a-black-and-white-theme-for-neovim-v0-49szs75kw3ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=84a1ac31164e69b61e451ffb4e53b3dd7a7a1392"/>
+    </item>
+    <item>
+      <title>Happy new year with 7 Ghibli inspired color schemes</title>
+      <link>https://www.reddit.com/r/neovim/comments/1yycak3/happy_new_year_with_7_ghibli_inspired_color/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/neovim/comments/1yycak3/happy_new_year_with_7_ghibli_inspired_color/</guid>
+      <comments>https://www.reddit.com/r/neovim/comments/1yycak3/happy_new_year_with_7_ghibli_inspired_color/</comments>
+      <pubDate>Thu, 31 Dec 2026 19:39:11 +0000</pubDate>
+      <dc:creator>u/terryio</dc:creator>
+      <category>Color Scheme</category>
+      <description>Happy new year with 7 Ghibli inspired color schemes</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/twhdohjw5yai1.png" alt="Happy new year with 7 Ghibli inspired color schemes"></p>
+<p><a href="https://www.reddit.com/r/neovim/comments/1yycak3/happy_new_year_with_7_ghibli_inspired_color/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/twhdohjw5yai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/twhdohjw5yai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/twhdohjw5yai1.png"/>
+    </item>
+    <item>
+      <title>Neovim Folding Basics in 3 Minutes</title>
+      <link>https://www.reddit.com/r/neovim/comments/1ywj05a/neovim_folding_basics_in_3_minutes/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/neovim/comments/1ywj05a/neovim_folding_basics_in_3_minutes/</guid>
+      <comments>https://www.reddit.com/r/neovim/comments/1ywj05a/neovim_folding_basics_in_3_minutes/</comments>
+      <pubDate>Tue, 29 Dec 2026 15:37:01 +0000</pubDate>
+      <dc:creator>u/NazgulResebo</dc:creator>
+      <category>Video</category>
+      <description>Neovim Folding Basics in 3 Minutes</description>
+      <content:encoded><![CDATA[<p><a href="https://www.youtube.com/watch?v=XNwVMF5VouA">youtube.com</a></p>
+<p><a href="https://www.reddit.com/r/neovim/comments/1ywj05a/neovim_folding_basics_in_3_minutes/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[PLUGIN] atlas.nvim v0.10.0 - Gitea and Forgejo support</title>
+      <link>https://www.reddit.com/r/neovim/comments/1yy7jcp/plugin_atlasnvim_v0100_gitea_and_forgejo_support/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/neovim/comments/1yy7jcp/plugin_atlasnvim_v0100_gitea_and_forgejo_support/</guid>
+      <comments>https://www.reddit.com/r/neovim/comments/1yy7jcp/plugin_atlasnvim_v0100_gitea_and_forgejo_support/</comments>
+      <pubDate>Thu, 31 Dec 2026 16:08:22 +0000</pubDate>
+      <dc:creator>u/emrearmagan</dc:creator>
+      <category>Plugin</category>
+      <description>[PLUGIN] atlas.nvim v0.10.0 - Gitea and Forgejo support</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/plugin-v0-10-0-gitea-and-forgejo-support-v0-hl86qch9tsai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=08e9a80cf4864dc039800dfd5e07c9a7b24b4089" alt="[PLUGIN] atlas.nvim v0.10.0 - Gitea and Forgejo support"></p>
+<p><a href="https://www.reddit.com/r/neovim/comments/1yy7jcp/plugin_atlasnvim_v0100_gitea_and_forgejo_support/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/plugin-v0-10-0-gitea-and-forgejo-support-v0-hl86qch9tsai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=08e9a80cf4864dc039800dfd5e07c9a7b24b4089" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/plugin-v0-10-0-gitea-and-forgejo-support-v0-hl86qch9tsai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=08e9a80cf4864dc039800dfd5e07c9a7b24b4089" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/plugin-v0-10-0-gitea-and-forgejo-support-v0-hl86qch9tsai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=08e9a80cf4864dc039800dfd5e07c9a7b24b4089"/>
+    </item>
+    <item>
+      <title>Korean Temple: a colorscheme inspired by Korean temples (dark &amp; light)</title>
+      <link>https://www.reddit.com/r/neovim/comments/1yx38g3/korean_temple_a_colorscheme_inspired_by_korean/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/neovim/comments/1yx38g3/korean_temple_a_colorscheme_inspired_by_korean/</guid>
+      <comments>https://www.reddit.com/r/neovim/comments/1yx38g3/korean_temple_a_colorscheme_inspired_by_korean/</comments>
+      <pubDate>Wed, 30 Dec 2026 06:35:58 +0000</pubDate>
+      <dc:creator>u/overthinker1126</dc:creator>
+      <category>Color Scheme</category>
+      <description>Korean Temple: a colorscheme inspired by Korean temples (dark &amp; light)</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/korean-temple-a-colorscheme-inspired-by-korean-temples-dark-v0-o0x8lnb86nai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=ad768b95aefd8426dba6c9c925ea29295ffeee69" alt="Korean Temple: a colorscheme inspired by Korean temples (dark &amp; light)"></p>
+<p><a href="https://www.reddit.com/r/neovim/comments/1yx38g3/korean_temple_a_colorscheme_inspired_by_korean/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/korean-temple-a-colorscheme-inspired-by-korean-temples-dark-v0-o0x8lnb86nai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=ad768b95aefd8426dba6c9c925ea29295ffeee69" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/korean-temple-a-colorscheme-inspired-by-korean-temples-dark-v0-o0x8lnb86nai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=ad768b95aefd8426dba6c9c925ea29295ffeee69" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/korean-temple-a-colorscheme-inspired-by-korean-temples-dark-v0-o0x8lnb86nai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=ad768b95aefd8426dba6c9c925ea29295ffeee69"/>
+    </item>
+  </channel>
+</rss>

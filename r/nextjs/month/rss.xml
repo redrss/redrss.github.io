@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/nextjs: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/nextjs/top/?t=month</link>
+    <description>The highest-scoring posts on r/nextjs over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/nextjs</category>
+    <lastBuildDate>Sat, 02 Jan 2027 12:04:44 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/nextjs/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Vercel is costing me $23.60/month. What are the best alternatives for hosting 10–12 Next.js projects?</title>
+      <link>https://www.reddit.com/r/nextjs/comments/1yq5nps/vercel_is_costing_me_2360month_what_are_the_best/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nextjs/comments/1yq5nps/vercel_is_costing_me_2360month_what_are_the_best/</guid>
+      <comments>https://www.reddit.com/r/nextjs/comments/1yq5nps/vercel_is_costing_me_2360month_what_are_the_best/</comments>
+      <pubDate>Mon, 21 Dec 2026 12:25:42 +0000</pubDate>
+      <dc:creator>u/ravimishra_007</dc:creator>
+      <description>I am currently hosting around 10–12 Next.js projects on Vercel, and my monthly bill is approximately $23.60 USD.
+
+Most of these projects use Nextjs App Router with SSR, and the backend APIs are also part of the same Next.js applications.
+
+The yearly cost is adding up, and I am looking for a more affordable alternative without compromising performance, SEO, or reliability.
+
+My requirements:
+
+Hosting 10–12 Next.js projects.
+
+Hosting 10–12 Next.js projects.
+
+Full support for Next.js App Router and SSR.
+
+Full support for Next.js App Router and SSR.
+
+API routes and server-side rendering should work properly.
+
+API routes and server-side rendering should work properly.
+
+Custom domains and SSL.
+
+Custom domains and SSL.
+
+GitHub integration and automatic deployments.
+
+GitHub integration and automatic deployments.
+
+Good performance and SEO.
+
+Good performance and SEO.
+
+Ideally, a total hosting budget of $5–$10/month.
+
+Ideally, a total hosting budget of $5–$10/month.
+
+I have been looking into Cloudflare Workers, Hetzner VPS with Docker, and Coolify, but I am not sure which option would be the most practical.
+
+For those hosting multiple Next.js applications:
+
+What hosting provider are you currently using?
+
+What hosting provider are you currently using?
+
+Is Cloudflare Workers a reliable alternative to Vercel for production Next.js SSR applications?
+
+Is Cloudflare Workers a reliable alternative to Vercel for production Next.js SSR applications?
+
+Would a single VPS with Docker be a better option for hosting 10–12 projects?
+
+Would a single VPS with Docker be a better option for hosting 10–12 projects?
+
+What would you recommend if you wanted to keep hosting costs as low as possible?
+
+What would you recommend if you wanted to keep hosting costs as low as possible?
+
+I would appreciate recommendations based on actual production experience rather than just theoretical comparisons.</description>
+      <content:encoded><![CDATA[<p>I am currently hosting around 10–12 Next.js projects on Vercel, and my monthly bill is approximately $23.60 USD.</p>
+<p>Most of these projects use Nextjs App Router with SSR, and the backend APIs are also part of the same Next.js applications.</p>
+<p>The yearly cost is adding up, and I am looking for a more affordable alternative without compromising performance, SEO, or reliability.</p>
+<p>My requirements:</p>
+<p>Hosting 10–12 Next.js projects.</p>
+<p>Hosting 10–12 Next.js projects.</p>
+<p>Full support for Next.js App Router and SSR.</p>
+<p>Full support for Next.js App Router and SSR.</p>
+<p>API routes and server-side rendering should work properly.</p>
+<p>API routes and server-side rendering should work properly.</p>
+<p>Custom domains and SSL.</p>
+<p>Custom domains and SSL.</p>
+<p>GitHub integration and automatic deployments.</p>
+<p>GitHub integration and automatic deployments.</p>
+<p>Good performance and SEO.</p>
+<p>Good performance and SEO.</p>
+<p>Ideally, a total hosting budget of $5–$10/month.</p>
+<p>Ideally, a total hosting budget of $5–$10/month.</p>
+<p>I have been looking into Cloudflare Workers, Hetzner VPS with Docker, and Coolify, but I am not sure which option would be the most practical.</p>
+<p>For those hosting multiple Next.js applications:</p>
+<p>What hosting provider are you currently using?</p>
+<p>What hosting provider are you currently using?</p>
+<p>Is Cloudflare Workers a reliable alternative to Vercel for production Next.js SSR applications?</p>
+<p>Is Cloudflare Workers a reliable alternative to Vercel for production Next.js SSR applications?</p>
+<p>Would a single VPS with Docker be a better option for hosting 10–12 projects?</p>
+<p>Would a single VPS with Docker be a better option for hosting 10–12 projects?</p>
+<p>What would you recommend if you wanted to keep hosting costs as low as possible?</p>
+<p>What would you recommend if you wanted to keep hosting costs as low as possible?</p>
+<p>I would appreciate recommendations based on actual production experience rather than just theoretical comparisons.</p>
+<p><a href="https://www.reddit.com/r/nextjs/comments/1yq5nps/vercel_is_costing_me_2360month_what_are_the_best/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Native Languages in Next.js</title>
+      <link>https://www.reddit.com/r/nextjs/comments/1ybwlp1/native_languages_in_nextjs/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nextjs/comments/1ybwlp1/native_languages_in_nextjs/</guid>
+      <comments>https://www.reddit.com/r/nextjs/comments/1ybwlp1/native_languages_in_nextjs/</comments>
+      <pubDate>Thu, 03 Dec 2026 15:17:18 +0000</pubDate>
+      <dc:creator>u/benmic</dc:creator>
+      <description>Native Languages in Next.js</description>
+      <content:encoded><![CDATA[<p><a href="https://nextjs.org/blog/native-languages-in-nextjs">nextjs.org</a></p>
+<p><a href="https://www.reddit.com/r/nextjs/comments/1ybwlp1/native_languages_in_nextjs/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Next.js silently skips data cache for fetches over 2MB. Meta crawler turned that into a ~$1,200 bill</title>
+      <link>https://www.reddit.com/r/nextjs/comments/1yvdrwk/nextjs_silently_skips_data_cache_for_fetches_over/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nextjs/comments/1yvdrwk/nextjs_silently_skips_data_cache_for_fetches_over/</guid>
+      <comments>https://www.reddit.com/r/nextjs/comments/1yvdrwk/nextjs_silently_skips_data_cache_for_fetches_over/</comments>
+      <pubDate>Mon, 28 Dec 2026 05:50:03 +0000</pubDate>
+      <dc:creator>u/Phantai</dc:creator>
+      <description>Lesson learned the expensive way, on Next.js 14.2.
+
+My page fetched a ~3 MB JSON list from Supabase with `next: { revalidate: 60 }`. I assumed it was cached. It wasn't: the incremental cache has a 2 MB per-entry limit (measured on the serialized entry, and bodies are stored base64, so the raw limit is closer to 1.5 MB). Over the limit, production just skips caching without an error.
+
+So every page render was a fresh 3 MB database read plus egress. Normally that's fine with few users. Then Meta's AI crawler (which ignored my robots.txt; separate story) hit that one page 120 times every 5 minutes for weeks.
+
+Fix:- select only the columns the page needs (3.1 MB → 2.4 MB)- an in-process memo with a 60-second TTL in front of the query- Supabase requests for that query dropped from ~1,500 per 5 minutes to under 15; render time from 3.2 s to ~0.6 s
+
+Check yours: look for fetches with revalidate whose JSON is over ~1.5 MB. The source is in next/dist/server/lib/incremental-cache/index.js.
+
+Write-up of the crawler side:
+
+https://github.com/JimmyJimmyJimmy-svg/meta-externalagent-receipts</description>
+      <content:encoded><![CDATA[<p>Lesson learned the expensive way, on Next.js 14.2.</p>
+<p>My page fetched a ~3 MB JSON list from Supabase with `next: { revalidate: 60 }`. I assumed it was cached. It wasn&#x27;t: the incremental cache has a 2 MB per-entry limit (measured on the serialized entry, and bodies are stored base64, so the raw limit is closer to 1.5 MB). Over the limit, production just skips caching without an error.</p>
+<p>So every page render was a fresh 3 MB database read plus egress. Normally that&#x27;s fine with few users. Then Meta&#x27;s AI crawler (which ignored my robots.txt; separate story) hit that one page 120 times every 5 minutes for weeks.</p>
+<p>Fix:- select only the columns the page needs (3.1 MB → 2.4 MB)- an in-process memo with a 60-second TTL in front of the query- Supabase requests for that query dropped from ~1,500 per 5 minutes to under 15; render time from 3.2 s to ~0.6 s</p>
+<p>Check yours: look for fetches with revalidate whose JSON is over ~1.5 MB. The source is in next/dist/server/lib/incremental-cache/index.js.</p>
+<p>Write-up of the crawler side:</p>
+<p>https://github.com/JimmyJimmyJimmy-svg/meta-externalagent-receipts</p>
+<p><a href="https://www.reddit.com/r/nextjs/comments/1yvdrwk/nextjs_silently_skips_data_cache_for_fetches_over/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Vercel bill is heading to ~$180/month. Move 100% to Cloudflare, or just the static files?</title>
+      <link>https://www.reddit.com/r/nextjs/comments/1yrpeb8/vercel_bill_is_heading_to_180month_move_100_to/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nextjs/comments/1yrpeb8/vercel_bill_is_heading_to_180month_move_100_to/</guid>
+      <comments>https://www.reddit.com/r/nextjs/comments/1yrpeb8/vercel_bill_is_heading_to_180month_move_100_to/</comments>
+      <pubDate>Wed, 23 Dec 2026 09:37:19 +0000</pubDate>
+      <dc:creator>u/atulyahumea</dc:creator>
+      <description>Hey everyone, I run a free website that makes a little money from ads. Traffic has grown a lot recently, and my Vercel bill is now heading towards $180/month. The site works fine, so cost is the only problem.
+
+Current setup:
+
+- Next.js 14 (App Router) on Vercel Pro
+
+- Supabase for database and login
+
+- Around 26M requests and 1.9 TB of transfer a month (estimated)
+
+- About 65 pages and 30 API routes, with fairly light server work
+
+A lot of those requests are just JS, CSS and other static files, so I'm stuck between two options:
+
+Option 1: Split setup. Keep the pages and API on Vercel, and serve the JS/CSS from Cloudflare R2. It's less work and less risky, but I estimate I'd still pay about $60-80/month.
+
+Option 2: Move 100% to Cloudflare. Run everything on Workers with OpenNext. On paper it could be under $20/month, but I'd have to upgrade from Next 14 first and retest everything, including login and payments.
+
+For anyone who has done either of these:
+
+- What do you actually pay per month, and at what traffic?
+
+- Did anything break after moving to Cloudflare?
+
+- Is the split setup good enough, or would you go straight to 100% Cloudflare?
+
+I'm a solo dev, so I'd like something cheap that I don't have to babysit. Thanks!</description>
+      <content:encoded><![CDATA[<p>Hey everyone, I run a free website that makes a little money from ads. Traffic has grown a lot recently, and my Vercel bill is now heading towards $180/month. The site works fine, so cost is the only problem.</p>
+<p>Current setup:</p>
+<p>- Next.js 14 (App Router) on Vercel Pro</p>
+<p>- Supabase for database and login</p>
+<p>- Around 26M requests and 1.9 TB of transfer a month (estimated)</p>
+<p>- About 65 pages and 30 API routes, with fairly light server work</p>
+<p>A lot of those requests are just JS, CSS and other static files, so I&#x27;m stuck between two options:</p>
+<p>Option 1: Split setup. Keep the pages and API on Vercel, and serve the JS/CSS from Cloudflare R2. It&#x27;s less work and less risky, but I estimate I&#x27;d still pay about $60-80/month.</p>
+<p>Option 2: Move 100% to Cloudflare. Run everything on Workers with OpenNext. On paper it could be under $20/month, but I&#x27;d have to upgrade from Next 14 first and retest everything, including login and payments.</p>
+<p>For anyone who has done either of these:</p>
+<p>- What do you actually pay per month, and at what traffic?</p>
+<p>- Did anything break after moving to Cloudflare?</p>
+<p>- Is the split setup good enough, or would you go straight to 100% Cloudflare?</p>
+<p>I&#x27;m a solo dev, so I&#x27;d like something cheap that I don&#x27;t have to babysit. Thanks!</p>
+<p><a href="https://www.reddit.com/r/nextjs/comments/1yrpeb8/vercel_bill_is_heading_to_180month_move_100_to/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Why in next@16.5.1 do i have to add additional config as a non agent user?</title>
+      <link>https://www.reddit.com/r/nextjs/comments/1yqfqdj/why_in_next1651_do_i_have_to_add_additional/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nextjs/comments/1yqfqdj/why_in_next1651_do_i_have_to_add_additional/</guid>
+      <comments>https://www.reddit.com/r/nextjs/comments/1yqfqdj/why_in_next1651_do_i_have_to_add_additional/</comments>
+      <pubDate>Mon, 21 Dec 2026 19:35:05 +0000</pubDate>
+      <dc:creator>u/Domskigoms</dc:creator>
+      <description>agentRules: false,
+  experimental: {
+    agentUpgrade: false,
+  },
+
+Why do i have to add this in next so that the agents.md file isnt created? I created the project back in next 16.4.x and specifically selected no agents.md file creation during the setup questionnaire and everything was fine back then, after upgrading to 16.5.1 using the codemod, whenever i run next dev an agents.md file is being created without any configuration telling next to do that. Why arent the default for these configs `false`? This is really terrible user experience, agentic coding should be an opt-in in my opinion, not something that comes by default, because im sure there are still a majority of users like me who prefer, knowing what is being coded and isnt using agents to "vibe", "slop" or whatever the new term is for coding with ai.
+
+I would love to know from somebody in the next js team if this is the path that they chose and all future upgrades are going to force agentic coding on non agent users.</description>
+      <content:encoded><![CDATA[<p>agentRules: false,
+  experimental: {
+    agentUpgrade: false,
+  },</p>
+<p>Why do i have to add this in next so that the agents.md file isnt created? I created the project back in next 16.4.x and specifically selected no agents.md file creation during the setup questionnaire and everything was fine back then, after upgrading to 16.5.1 using the codemod, whenever i run next dev an agents.md file is being created without any configuration telling next to do that. Why arent the default for these configs `false`? This is really terrible user experience, agentic coding should be an opt-in in my opinion, not something that comes by default, because im sure there are still a majority of users like me who prefer, knowing what is being coded and isnt using agents to &quot;vibe&quot;, &quot;slop&quot; or whatever the new term is for coding with ai.</p>
+<p>I would love to know from somebody in the next js team if this is the path that they chose and all future upgrades are going to force agentic coding on non agent users.</p>
+<p><a href="https://www.reddit.com/r/nextjs/comments/1yqfqdj/why_in_next1651_do_i_have_to_add_additional/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Next.js 16.5.x vs 16.4.x performance</title>
+      <link>https://www.reddit.com/r/nextjs/comments/1yg91he/nextjs_165x_vs_164x_performance/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nextjs/comments/1yg91he/nextjs_165x_vs_164x_performance/</guid>
+      <comments>https://www.reddit.com/r/nextjs/comments/1yg91he/nextjs_165x_vs_164x_performance/</comments>
+      <pubDate>Tue, 08 Dec 2026 21:36:53 +0000</pubDate>
+      <dc:creator>u/TokenAddiction</dc:creator>
+      <description>I asked AI to performance test old version then upgrading and testing new version. Here is the result.</description>
+      <content:encoded><![CDATA[<p>I asked AI to performance test old version then upgrading and testing new version. Here is the result.</p>
+<p><a href="https://www.reddit.com/r/nextjs/comments/1yg91he/nextjs_165x_vs_164x_performance/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Do you still use API routes at all, or did server actions take over everything?</title>
+      <link>https://www.reddit.com/r/nextjs/comments/1ykavjx/do_you_still_use_api_routes_at_all_or_did_server/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nextjs/comments/1ykavjx/do_you_still_use_api_routes_at_all_or_did_server/</guid>
+      <comments>https://www.reddit.com/r/nextjs/comments/1ykavjx/do_you_still_use_api_routes_at_all_or_did_server/</comments>
+      <pubDate>Mon, 14 Dec 2026 01:37:50 +0000</pubDate>
+      <dc:creator>u/Curious_Employer5695</dc:creator>
+      <description>student project, small app, and i keep going back and forth on this.
+
+server actions feel great for form stuff inside my own pages. less boilerplate, i don't have to invent an endpoint just to update one thing. but the moment i need something a mobile client or a webhook could hit, i'm back to route handlers anyway.
+
+what i'm trying to figure out is where people actually draw the line in real projects. is it actions for mutations from your own UI and route handlers for anything external, or have some of you just dropped one of them completely? and has that bitten you later when the app grew?</description>
+      <content:encoded><![CDATA[<p>student project, small app, and i keep going back and forth on this.</p>
+<p>server actions feel great for form stuff inside my own pages. less boilerplate, i don&#x27;t have to invent an endpoint just to update one thing. but the moment i need something a mobile client or a webhook could hit, i&#x27;m back to route handlers anyway.</p>
+<p>what i&#x27;m trying to figure out is where people actually draw the line in real projects. is it actions for mutations from your own UI and route handlers for anything external, or have some of you just dropped one of them completely? and has that bitten you later when the app grew?</p>
+<p><a href="https://www.reddit.com/r/nextjs/comments/1ykavjx/do_you_still_use_api_routes_at_all_or_did_server/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Next.js 16.5 added experimental route.go files + rewriting next start in Go anyone actually planning to use this?</title>
+      <link>https://www.reddit.com/r/nextjs/comments/1yqrdom/nextjs_165_added_experimental_routego_files/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nextjs/comments/1yqrdom/nextjs_165_added_experimental_routego_files/</guid>
+      <comments>https://www.reddit.com/r/nextjs/comments/1yqrdom/nextjs_165_added_experimental_routego_files/</comments>
+      <pubDate>Tue, 22 Dec 2026 04:39:29 +0000</pubDate>
+      <dc:creator>u/anondotdev</dc:creator>
+      <description>just saw that Next.js 16.5 is adding experimental Go support for route handlers (and proxy.go) using standard net/http and r.PathValue(). it compiles into a single binary at build time so you dont even need Go installed in prod, and vercel's benchmark claimed ~81% less CPU time compared to route.ts. they're also apparently rewriting next start in Go
+
+cool on paper, especially if you already wanted Go performance for heavy API routes without spinning up a separate backend service. a few caveats right now tho: it's Turbopack-only, dynamic-only routes, and still runs inside a shared process
+
+genuinely curious what people think - would you actually mix Go route handlers into a Next.js repo, or if you need Go at that point do you just keep a separate Go API?</description>
+      <content:encoded><![CDATA[<p>just saw that Next.js 16.5 is adding experimental Go support for route handlers (and proxy.go) using standard net/http and r.PathValue(). it compiles into a single binary at build time so you dont even need Go installed in prod, and vercel&#x27;s benchmark claimed ~81% less CPU time compared to route.ts. they&#x27;re also apparently rewriting next start in Go</p>
+<p>cool on paper, especially if you already wanted Go performance for heavy API routes without spinning up a separate backend service. a few caveats right now tho: it&#x27;s Turbopack-only, dynamic-only routes, and still runs inside a shared process</p>
+<p>genuinely curious what people think - would you actually mix Go route handlers into a Next.js repo, or if you need Go at that point do you just keep a separate Go API?</p>
+<p><a href="https://www.reddit.com/r/nextjs/comments/1yqrdom/nextjs_165_added_experimental_routego_files/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How many of you use a different framework for the backend?</title>
+      <link>https://www.reddit.com/r/nextjs/comments/1ympwrb/how_many_of_you_use_a_different_framework_for_the/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nextjs/comments/1ympwrb/how_many_of_you_use_a_different_framework_for_the/</guid>
+      <comments>https://www.reddit.com/r/nextjs/comments/1ympwrb/how_many_of_you_use_a_different_framework_for_the/</comments>
+      <pubDate>Thu, 17 Dec 2026 01:04:23 +0000</pubDate>
+      <dc:creator>u/david_fire_vollie</dc:creator>
+      <description>I heard that some people don't like the lack of features of the Nextjs backend, and prefer to forward all the API calls to an ASP.NET Core backend instead.I'm just wondering how common this is?Is it more hassle than it's worth?</description>
+      <content:encoded><![CDATA[<p>I heard that some people don&#x27;t like the lack of features of the Nextjs backend, and prefer to forward all the API calls to an ASP.NET Core backend instead.I&#x27;m just wondering how common this is?Is it more hassle than it&#x27;s worth?</p>
+<p><a href="https://www.reddit.com/r/nextjs/comments/1ympwrb/how_many_of_you_use_a_different_framework_for_the/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What was the hardest part of getting Stripe subscriptions working properly in your app?</title>
+      <link>https://www.reddit.com/r/nextjs/comments/1yupmte/what_was_the_hardest_part_of_getting_stripe/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nextjs/comments/1yupmte/what_was_the_hardest_part_of_getting_stripe/</guid>
+      <comments>https://www.reddit.com/r/nextjs/comments/1yupmte/what_was_the_hardest_part_of_getting_stripe/</comments>
+      <pubDate>Sun, 27 Dec 2026 10:45:06 +0000</pubDate>
+      <dc:creator>u/FutureTonight3425</dc:creator>
+      <description>Getting a checkout page working seems fairly straightforward. I’m curious about everything that happens afterwards: keeping access in sync, handling failed payments, cancellations, duplicate webhooks, and so on.
+
+If you’ve shipped a subscription app:
+
+What part took longer than you expected?
+
+What part took longer than you expected?
+
+Did you build the billing logic yourself, use a starter kit, or use another service?
+
+Did you build the billing logic yourself, use a starter kit, or use another service?
+
+Have you had any billing bugs after launch? What happened?
+
+Have you had any billing bugs after launch? What happened?
+
+Also curious whether this became something you rarely touched again, or something you still have to maintain.
+
+Would be useful to hear your stack alongside your experience.</description>
+      <content:encoded><![CDATA[<p>Getting a checkout page working seems fairly straightforward. I’m curious about everything that happens afterwards: keeping access in sync, handling failed payments, cancellations, duplicate webhooks, and so on.</p>
+<p>If you’ve shipped a subscription app:</p>
+<p>What part took longer than you expected?</p>
+<p>What part took longer than you expected?</p>
+<p>Did you build the billing logic yourself, use a starter kit, or use another service?</p>
+<p>Did you build the billing logic yourself, use a starter kit, or use another service?</p>
+<p>Have you had any billing bugs after launch? What happened?</p>
+<p>Have you had any billing bugs after launch? What happened?</p>
+<p>Also curious whether this became something you rarely touched again, or something you still have to maintain.</p>
+<p>Would be useful to hear your stack alongside your experience.</p>
+<p><a href="https://www.reddit.com/r/nextjs/comments/1yupmte/what_was_the_hardest_part_of_getting_stripe/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

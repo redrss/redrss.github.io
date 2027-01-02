@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/pihole: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/pihole/top/?t=week</link>
+    <description>The highest-scoring posts on r/pihole over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/pihole</category>
+    <lastBuildDate>Sat, 02 Jan 2027 15:49:41 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/pihole/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>HaGeZi's DNS Blocklists just 404'd</title>
+      <link>https://www.reddit.com/r/pihole/comments/1yxw9h3/hagezis_dns_blocklists_just_404d/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/pihole/comments/1yxw9h3/hagezis_dns_blocklists_just_404d/</guid>
+      <comments>https://www.reddit.com/r/pihole/comments/1yxw9h3/hagezis_dns_blocklists_just_404d/</comments>
+      <pubDate>Thu, 31 Dec 2026 05:40:00 +0000</pubDate>
+      <dc:creator>u/FarPriority1955</dc:creator>
+      <description>Actually, his entire profile is removed.
+
+This is becoming routine nowadays</description>
+      <content:encoded><![CDATA[<p>Actually, his entire profile is removed.</p>
+<p>This is becoming routine nowadays</p>
+<p><a href="https://www.reddit.com/r/pihole/comments/1yxw9h3/hagezis_dns_blocklists_just_404d/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Calling all pioneers! Help us test Pi-hole v7.0</title>
+      <link>https://www.reddit.com/r/pihole/comments/1yz3glp/calling_all_pioneers_help_us_test_pihole_v70/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/pihole/comments/1yz3glp/calling_all_pioneers_help_us_test_pihole_v70/</guid>
+      <comments>https://www.reddit.com/r/pihole/comments/1yz3glp/calling_all_pioneers_help_us_test_pihole_v70/</comments>
+      <pubDate>Fri, 01 Jan 2027 20:06:45 +0000</pubDate>
+      <dc:creator>u/-PromoFaux-</dc:creator>
+      <description>Calling all pioneers! Help us test Pi-hole v7.0</description>
+      <content:encoded><![CDATA[<p><a href="https://pi-hole.net/blog/2027/01/01/calling-all-pioneers-help-us-test-pi-hole-v7-0/">pi-hole.net</a></p>
+<p><a href="https://www.reddit.com/r/pihole/comments/1yz3glp/calling_all_pioneers_help_us_test_pihole_v70/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Thanks to Pi-hole and List Maintainers For Making the Internet Safer</title>
+      <link>https://www.reddit.com/r/pihole/comments/1ywmk1a/thanks_to_pihole_and_list_maintainers_for_making/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/pihole/comments/1ywmk1a/thanks_to_pihole_and_list_maintainers_for_making/</guid>
+      <comments>https://www.reddit.com/r/pihole/comments/1ywmk1a/thanks_to_pihole_and_list_maintainers_for_making/</comments>
+      <pubDate>Tue, 29 Dec 2026 17:58:42 +0000</pubDate>
+      <dc:creator>u/obsidianspider</dc:creator>
+      <description>I just wanted to say a big thanks to the Pi-hole team and to all of the list maintainers that are helping make the Internet a safer place.
+
+I went to the website of a local small business today and almost immediately my browser threw an error message that some funky URL could not be loaded. I looked in my Pi-hole logs and sure enough, the website owned by the local business was redirecting to what Google called a "malvertising" domain. Thankfully that domain was on Hagezi's NRD list so it looks like nothing reached my computer, but if not for Pi-hole I could have had a pretty bad time of things. I informed the small business about it so they can see what's going on with their site, cleared my history and checked the settings in my browser and I'm 99.9% sure I'm fine.</description>
+      <content:encoded><![CDATA[<p>I just wanted to say a big thanks to the Pi-hole team and to all of the list maintainers that are helping make the Internet a safer place.</p>
+<p>I went to the website of a local small business today and almost immediately my browser threw an error message that some funky URL could not be loaded. I looked in my Pi-hole logs and sure enough, the website owned by the local business was redirecting to what Google called a &quot;malvertising&quot; domain. Thankfully that domain was on Hagezi&#x27;s NRD list so it looks like nothing reached my computer, but if not for Pi-hole I could have had a pretty bad time of things. I informed the small business about it so they can see what&#x27;s going on with their site, cleared my history and checked the settings in my browser and I&#x27;m 99.9% sure I&#x27;m fine.</p>
+<p><a href="https://www.reddit.com/r/pihole/comments/1ywmk1a/thanks_to_pihole_and_list_maintainers_for_making/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>upstream dns server for belgium after january 9th</title>
+      <link>https://www.reddit.com/r/pihole/comments/1yur863/upstream_dns_server_for_belgium_after_january_9th/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/pihole/comments/1yur863/upstream_dns_server_for_belgium_after_january_9th/</guid>
+      <comments>https://www.reddit.com/r/pihole/comments/1yur863/upstream_dns_server_for_belgium_after_january_9th/</comments>
+      <pubDate>Sun, 27 Dec 2026 12:22:32 +0000</pubDate>
+      <dc:creator>u/Many_Sea_408</dc:creator>
+      <description>As you may have heard by now, cloudflare is gonna stop answering dns requests from belgian ip addresses from january 2027.
+
+My question is if it's still possible to be using cloudflare somehow (without vpn) or what the next best dns server option is people should use?</description>
+      <content:encoded><![CDATA[<p>As you may have heard by now, cloudflare is gonna stop answering dns requests from belgian ip addresses from january 2027.</p>
+<p>My question is if it&#x27;s still possible to be using cloudflare somehow (without vpn) or what the next best dns server option is people should use?</p>
+<p><a href="https://www.reddit.com/r/pihole/comments/1yur863/upstream_dns_server_for_belgium_after_january_9th/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Update] LCARS Pi-hole 3.0 on a Pi Zero 2 W. I fixed the touchscreen by changing one bit.</title>
+      <link>https://www.reddit.com/r/pihole/comments/1yv5m18/update_lcars_pihole_30_on_a_pi_zero_2_w_i_fixed/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/pihole/comments/1yv5m18/update_lcars_pihole_30_on_a_pi_zero_2_w_i_fixed/</guid>
+      <comments>https://www.reddit.com/r/pihole/comments/1yv5m18/update_lcars_pihole_30_on_a_pi_zero_2_w_i_fixed/</comments>
+      <pubDate>Sun, 27 Dec 2026 23:05:17 +0000</pubDate>
+      <dc:creator>u/g8keeper22</dc:creator>
+      <description>[Update] LCARS Pi-hole 3.0 on a Pi Zero 2 W. I fixed the touchscreen by changing one bit.</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/update-lcars-pi-hole-3-0-on-a-pi-zero-2-w-i-fixed-the-v0-ox2y9o9nn6ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=76c48d684ceebe89cccd32e42914dacebf8efb8c" alt="[Update] LCARS Pi-hole 3.0 on a Pi Zero 2 W. I fixed the touchscreen by changing one bit."></p>
+<p><a href="https://www.reddit.com/r/pihole/comments/1yv5m18/update_lcars_pihole_30_on_a_pi_zero_2_w_i_fixed/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/update-lcars-pi-hole-3-0-on-a-pi-zero-2-w-i-fixed-the-v0-ox2y9o9nn6ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=76c48d684ceebe89cccd32e42914dacebf8efb8c" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/update-lcars-pi-hole-3-0-on-a-pi-zero-2-w-i-fixed-the-v0-ox2y9o9nn6ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=76c48d684ceebe89cccd32e42914dacebf8efb8c" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/update-lcars-pi-hole-3-0-on-a-pi-zero-2-w-i-fixed-the-v0-ox2y9o9nn6ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=76c48d684ceebe89cccd32e42914dacebf8efb8c"/>
+    </item>
+    <item>
+      <title>[Guide] Enable hidden custom DNS settings for Pi-hole on T-Mobile Speedport Plus (09022001.00.035_CZ4)</title>
+      <link>https://www.reddit.com/r/pihole/comments/1yvybpu/guide_enable_hidden_custom_dns_settings_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/pihole/comments/1yvybpu/guide_enable_hidden_custom_dns_settings_for/</guid>
+      <comments>https://www.reddit.com/r/pihole/comments/1yvybpu/guide_enable_hidden_custom_dns_settings_for/</comments>
+      <pubDate>Mon, 28 Dec 2026 22:05:17 +0000</pubDate>
+      <dc:creator>u/DarkSquall88</dc:creator>
+      <description>I recently installed Pi-hole and discovered that my ISP-provided router actually supports custom DHCP DNS servers, but the settings are hidden from the web interface.
+
+I'm sharing this because I couldn't find a solution for my specific firmware.
+
+Router details:
+
+Model: Sercomm Speedport Plus (not Plus 2)
+
+Model: Sercomm Speedport Plus (not Plus 2)
+
+ISP: T-Mobile Czech Republic
+
+ISP: T-Mobile Czech Republic
+
+Firmware: 09022001.00.035_CZ4
+
+Firmware: 09022001.00.035_CZ4
+
+Log into your router at http://192.168.1.1.
+
+Log into your router at http://192.168.1.1.
+
+Navigate to Home network → Home network (LAN) → DHCP.
+
+Navigate to Home network → Home network (LAN) → DHCP.
+
+Press F12, open the Console tab and execute:
+
+Press F12, open the Console tab and execute:
+
+​
+
+(() =&gt; {
+  let e = document.querySelector('#var_primary_dns1');
+
+  while (e &amp;&amp; getComputedStyle(e).display !== 'none') {
+    e = e.parentElement;
+  }
+
+  if (e) {
+    e.style.setProperty('display', 'block', 'important');
+  }
+})();
+
+The hidden Primary DNS Server and Secondary DNS Server fields should now appear.
+
+Enter your Pi-hole's local IP address as the primary DNS server.
+
+Enter your Pi-hole's local IP address as the primary DNS server.
+
+Optionally enter 1.1.1.1 as secondary DNS.
+
+Optionally enter 1.1.1.1 as secondary DNS.
+
+Keep DHCP enabled on the router and click Save.
+
+Keep DHCP enabled on the router and click Save.
+
+Open http://192.168.1.1/data/LAN.json while logged in and check the primary_dns and secondary_dns fields.
+
+Renew your device's DHCP lease and confirm that it receives the configured DNS addresses.
+
+This worked on my router, and Pi-hole is now receiving queries from multiple devices automatically.
+
+Back up your router settings before making changes.
+
+Back up your router settings before making changes.
+
+A public secondary DNS can bypass Pi-hole filtering, but I intentionally chose this compromise for household internet availability.
+
+A public secondary DNS can bypass Pi-hole filtering, but I intentionally chose this compromise for household internet availability.
+
+*EDIT Persistence after a router reboot has not yet been tested. (It worked)
+
+No firmware modification, additional hardware or router replacement required.
+
+No firmware modification, additional hardware or router replacement required.
+
+I used ChatGPT to help investigate the router interface and personally verified the configuration on my hardware.
+
+Hopefully this saves someone else a few hours of troubleshooting!
+
+Happy self-hosting!</description>
+      <content:encoded><![CDATA[<p>I recently installed Pi-hole and discovered that my ISP-provided router actually supports custom DHCP DNS servers, but the settings are hidden from the web interface.</p>
+<p>I&#x27;m sharing this because I couldn&#x27;t find a solution for my specific firmware.</p>
+<p>Router details:</p>
+<p>Model: Sercomm Speedport Plus (not Plus 2)</p>
+<p>Model: Sercomm Speedport Plus (not Plus 2)</p>
+<p>ISP: T-Mobile Czech Republic</p>
+<p>ISP: T-Mobile Czech Republic</p>
+<p>Firmware: 09022001.00.035_CZ4</p>
+<p>Firmware: 09022001.00.035_CZ4</p>
+<p>Log into your router at http://192.168.1.1.</p>
+<p>Log into your router at http://192.168.1.1.</p>
+<p>Navigate to Home network → Home network (LAN) → DHCP.</p>
+<p>Navigate to Home network → Home network (LAN) → DHCP.</p>
+<p>Press F12, open the Console tab and execute:</p>
+<p>Press F12, open the Console tab and execute:</p>
+<p>​</p>
+<p>(() =&gt; {
+  let e = document.querySelector(&#x27;#var_primary_dns1&#x27;);</p>
+<p>while (e &amp;&amp; getComputedStyle(e).display !== &#x27;none&#x27;) {
+    e = e.parentElement;
+  }</p>
+<p>if (e) {
+    e.style.setProperty(&#x27;display&#x27;, &#x27;block&#x27;, &#x27;important&#x27;);
+  }
+})();</p>
+<p>The hidden Primary DNS Server and Secondary DNS Server fields should now appear.</p>
+<p>Enter your Pi-hole&#x27;s local IP address as the primary DNS server.</p>
+<p>Enter your Pi-hole&#x27;s local IP address as the primary DNS server.</p>
+<p>Optionally enter 1.1.1.1 as secondary DNS.</p>
+<p>Optionally enter 1.1.1.1 as secondary DNS.</p>
+<p>Keep DHCP enabled on the router and click Save.</p>
+<p>Keep DHCP enabled on the router and click Save.</p>
+<p>Open http://192.168.1.1/data/LAN.json while logged in and check the primary_dns and secondary_dns fields.</p>
+<p>Renew your device&#x27;s DHCP lease and confirm that it receives the configured DNS addresses.</p>
+<p>This worked on my router, and Pi-hole is now receiving queries from multiple devices automatically.</p>
+<p>Back up your router settings before making changes.</p>
+<p>Back up your router settings before making changes.</p>
+<p>A public secondary DNS can bypass Pi-hole filtering, but I intentionally chose this compromise for household internet availability.</p>
+<p>A public secondary DNS can bypass Pi-hole filtering, but I intentionally chose this compromise for household internet availability.</p>
+<p>*EDIT Persistence after a router reboot has not yet been tested. (It worked)</p>
+<p>No firmware modification, additional hardware or router replacement required.</p>
+<p>No firmware modification, additional hardware or router replacement required.</p>
+<p>I used ChatGPT to help investigate the router interface and personally verified the configuration on my hardware.</p>
+<p>Hopefully this saves someone else a few hours of troubleshooting!</p>
+<p>Happy self-hosting!</p>
+<p><a href="https://www.reddit.com/r/pihole/comments/1yvybpu/guide_enable_hidden_custom_dns_settings_for/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Channel 5 UK Blocklist</title>
+      <link>https://www.reddit.com/r/pihole/comments/1yy3i76/channel_5_uk_blocklist/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/pihole/comments/1yy3i76/channel_5_uk_blocklist/</guid>
+      <comments>https://www.reddit.com/r/pihole/comments/1yy3i76/channel_5_uk_blocklist/</comments>
+      <pubDate>Thu, 31 Dec 2026 13:00:42 +0000</pubDate>
+      <dc:creator>u/BiffJeppard</dc:creator>
+      <description>Hi all, it’s been a while since this has been discussed.
+
+Does anyone have a working Channel 5 UK advert blocklist?
+
+Thank you!</description>
+      <content:encoded><![CDATA[<p>Hi all, it’s been a while since this has been discussed.</p>
+<p>Does anyone have a working Channel 5 UK advert blocklist?</p>
+<p>Thank you!</p>
+<p><a href="https://www.reddit.com/r/pihole/comments/1yy3i76/channel_5_uk_blocklist/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ad test not blocking ads</title>
+      <link>https://www.reddit.com/r/pihole/comments/1yw7mj9/ad_test_not_blocking_ads/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/pihole/comments/1yw7mj9/ad_test_not_blocking_ads/</guid>
+      <comments>https://www.reddit.com/r/pihole/comments/1yw7mj9/ad_test_not_blocking_ads/</comments>
+      <pubDate>Tue, 29 Dec 2026 05:23:18 +0000</pubDate>
+      <dc:creator>u/kirbycooo</dc:creator>
+      <category>Solved!</category>
+      <description>Ad test not blocking ads</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/ad-test-not-blocking-ads-v0-z41cr0oeofai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=c174bc86c6dbc2abfa8d3a27f0a3f44ae7b4a518" alt="Ad test not blocking ads"></p>
+<p><a href="https://www.reddit.com/r/pihole/comments/1yw7mj9/ad_test_not_blocking_ads/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/ad-test-not-blocking-ads-v0-z41cr0oeofai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=c174bc86c6dbc2abfa8d3a27f0a3f44ae7b4a518" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/ad-test-not-blocking-ads-v0-z41cr0oeofai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=c174bc86c6dbc2abfa8d3a27f0a3f44ae7b4a518" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/ad-test-not-blocking-ads-v0-z41cr0oeofai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=c174bc86c6dbc2abfa8d3a27f0a3f44ae7b4a518"/>
+    </item>
+    <item>
+      <title>Experiment in blocking ads served by Adshield</title>
+      <link>https://www.reddit.com/r/pihole/comments/1yv54pk/experiment_in_blocking_ads_served_by_adshield/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/pihole/comments/1yv54pk/experiment_in_blocking_ads_served_by_adshield/</guid>
+      <comments>https://www.reddit.com/r/pihole/comments/1yv54pk/experiment_in_blocking_ads_served_by_adshield/</comments>
+      <pubDate>Sun, 27 Dec 2026 22:43:21 +0000</pubDate>
+      <dc:creator>u/_Bluestar_Bus_Soton_</dc:creator>
+      <description>For quite some time now, many websites use a company called Adshield which claims it self as a "Dark traffic ad recovery tool" where it uses it's own domains to return certain ads (such as through Google ads).
+
+They say over 11k websites use their services which includes nearly all UK local news sites and various other blog/news pages used globally and this number only seems to be rising.
+
+They've designed this in a way where trying to block ads is becoming (or is) a giant game of whack-a-mole.
+
+As we all know before you would simply add lists to Pi-Hole containing popular ad domains and tracking mechanisms to block and 9/10 times websites wouldn't complain or at the least give you the option to disable your adblocker or continuing without supporting them.
+
+Adshield however have designed their ad-block detection in a way where it will bypass existing DNS/Pi-Hole filters to allow at least some ads anyway, which are:
+
+html-load.com
+stg.html-load.com
+0.stg.html-load.com
+1.stg.html-load.com
+2.stg.html-load.com
+3.stg.html-load.com
+4.stg.html-load.com
+5.stg.html-load.com
+6.stg.html-load.com
+7.stg.html-load.com
+8.stg.html-load.com
+9.stg.html-load.com
+2.v.stg.html-load.com
+5.v.stg.html-load.com
+8.v.stg.html-load.com
+9.v.stg.html-load.com
+content-loader.com
+css-load.com
+img-load.com
+js-loader.com
+error-report.com
+report.error-report.com
+html-load.cc
+video-loads.com
+adshield-fallback-dev-wskxz.b-cdn.net
+adshield-fallback-staging-yp6cs.b-cdn.net
+
+The trouble is that whenever you would add these lists to a conventional DNS blocker, the javascript on the website will detect that ads haven't loaded at all (because these domains are unable to be resolved) and throw up pop-ups asking to disable ad blocker, with no way to dismiss it or continue browsing the site you are on. Granted UBlock can defeat the Javascript blind-folded but from what I have researched and tried my self, I have found no reliable way to fool the Java just by using Pi-Hole alone.
+
+I tried using a IGNIX DNS sinkhole but the java appears to be smart enough to detect this also and deny using the relevant website; however if someone is able to block these popups served via Adshield through an internal sinkhole then please comment how
+
+In a further attempt, I created an Aliases in Opnsense and added the above domains and subsequently created a firewall rule to block traffic exiting. The issue with this is that the IP addresses associated with these domains are from Cloudflare and can interfere with some websites either resulting in them being broken or not loading at all. Example is that Urban Dictionary shares the same IP as the domains, so I added UD to my existing Albania VPN rule and set the rule above the blocks for the Adshield Domains. UD then resumed working with either no or reduced ad pop ups. To also add I whitelisted all the Adshield domains on Pi-Hole or otherwise you would risk constant popups.
+
+Now this workaround isn't perfect, and popups still appear albeit no where near as frequent or intrusive. On my Xbox web browser, the ad pop ups still display but at a reduced frequency but enough to potentially make the site unusable. On my phone you can often go minutes of uninterrupted browsing before a popup appears, and same applies for my laptop using MS Edge guest mode (but may periodically refresh the web page before eventually redirecting to "error-report.error.com" which is blocked on firewall).
+
+I am no wizard but my guess is that the java is primarily designed to detect DNS blocking and throws an error as soon as a request is blocked, but potentially re-attempts multiple requests to it's domain if it's blocked in a conventional router firewall as firewall-based ad blocking is uncommon
+
+Again this setup is nowhere near perfect and can break websites if they share the same IP as the domains above. Perhaps someone would be able to reverse-engineer the java to implement a working DNS sinkhole which doesn't require a CA installed manually on individual devices
+
+Also to add I did try filtering the domains in Zenarmor but this had no effect for me</description>
+      <content:encoded><![CDATA[<p>For quite some time now, many websites use a company called Adshield which claims it self as a &quot;Dark traffic ad recovery tool&quot; where it uses it&#x27;s own domains to return certain ads (such as through Google ads).</p>
+<p>They say over 11k websites use their services which includes nearly all UK local news sites and various other blog/news pages used globally and this number only seems to be rising.</p>
+<p>They&#x27;ve designed this in a way where trying to block ads is becoming (or is) a giant game of whack-a-mole.</p>
+<p>As we all know before you would simply add lists to Pi-Hole containing popular ad domains and tracking mechanisms to block and 9/10 times websites wouldn&#x27;t complain or at the least give you the option to disable your adblocker or continuing without supporting them.</p>
+<p>Adshield however have designed their ad-block detection in a way where it will bypass existing DNS/Pi-Hole filters to allow at least some ads anyway, which are:</p>
+<p>html-load.com
+stg.html-load.com
+0.stg.html-load.com
+1.stg.html-load.com
+2.stg.html-load.com
+3.stg.html-load.com
+4.stg.html-load.com
+5.stg.html-load.com
+6.stg.html-load.com
+7.stg.html-load.com
+8.stg.html-load.com
+9.stg.html-load.com
+2.v.stg.html-load.com
+5.v.stg.html-load.com
+8.v.stg.html-load.com
+9.v.stg.html-load.com
+content-loader.com
+css-load.com
+img-load.com
+js-loader.com
+error-report.com
+report.error-report.com
+html-load.cc
+video-loads.com
+adshield-fallback-dev-wskxz.b-cdn.net
+adshield-fallback-staging-yp6cs.b-cdn.net</p>
+<p>The trouble is that whenever you would add these lists to a conventional DNS blocker, the javascript on the website will detect that ads haven&#x27;t loaded at all (because these domains are unable to be resolved) and throw up pop-ups asking to disable ad blocker, with no way to dismiss it or continue browsing the site you are on. Granted UBlock can defeat the Javascript blind-folded but from what I have researched and tried my self, I have found no reliable way to fool the Java just by using Pi-Hole alone.</p>
+<p>I tried using a IGNIX DNS sinkhole but the java appears to be smart enough to detect this also and deny using the relevant website; however if someone is able to block these popups served via Adshield through an internal sinkhole then please comment how</p>
+<p>In a further attempt, I created an Aliases in Opnsense and added the above domains and subsequently created a firewall rule to block traffic exiting. The issue with this is that the IP addresses associated with these domains are from Cloudflare and can interfere with some websites either resulting in them being broken or not loading at all. Example is that Urban Dictionary shares the same IP as the domains, so I added UD to my existing Albania VPN rule and set the rule above the blocks for the Adshield Domains. UD then resumed working with either no or reduced ad pop ups. To also add I whitelisted all the Adshield domains on Pi-Hole or otherwise you would risk constant popups.</p>
+<p>Now this workaround isn&#x27;t perfect, and popups still appear albeit no where near as frequent or intrusive. On my Xbox web browser, the ad pop ups still display but at a reduced frequency but enough to potentially make the site unusable. On my phone you can often go minutes of uninterrupted browsing before a popup appears, and same applies for my laptop using MS Edge guest mode (but may periodically refresh the web page before eventually redirecting to &quot;error-report.error.com&quot; which is blocked on firewall).</p>
+<p>I am no wizard but my guess is that the java is primarily designed to detect DNS blocking and throws an error as soon as a request is blocked, but potentially re-attempts multiple requests to it&#x27;s domain if it&#x27;s blocked in a conventional router firewall as firewall-based ad blocking is uncommon</p>
+<p>Again this setup is nowhere near perfect and can break websites if they share the same IP as the domains above. Perhaps someone would be able to reverse-engineer the java to implement a working DNS sinkhole which doesn&#x27;t require a CA installed manually on individual devices</p>
+<p>Also to add I did try filtering the domains in Zenarmor but this had no effect for me</p>
+<p><a href="https://www.reddit.com/r/pihole/comments/1yv54pk/experiment_in_blocking_ads_served_by_adshield/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Constant queries to four nonexistent (?) domains</title>
+      <link>https://www.reddit.com/r/pihole/comments/1yzl8p0/constant_queries_to_four_nonexistent_domains/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/pihole/comments/1yzl8p0/constant_queries_to_four_nonexistent_domains/</guid>
+      <comments>https://www.reddit.com/r/pihole/comments/1yzl8p0/constant_queries_to_four_nonexistent_domains/</comments>
+      <pubDate>Sat, 02 Jan 2027 11:43:35 +0000</pubDate>
+      <dc:creator>u/Rotor_Tip_Speed</dc:creator>
+      <description>I have recently set up a pi-hole on our home LAN and have been impressed by the results.
+
+While analyzing the results, I was surprised to see that in the course of 24 hours each day, about 18,000 queries are sent to four apparently non-existent domains:
+
+"randomchoice.org", "holodisks.com", "mlnba.fun", and "setrol.com"
+
+Each day the queries start about 18:00 local and continue through the night, then end at about 10:00 local.
+
+I've blocked them all but am curious as to what their origin might be.
+
+My router handles DHCP so I can't tell what device on the LAN is sending the queries.</description>
+      <content:encoded><![CDATA[<p>I have recently set up a pi-hole on our home LAN and have been impressed by the results.</p>
+<p>While analyzing the results, I was surprised to see that in the course of 24 hours each day, about 18,000 queries are sent to four apparently non-existent domains:</p>
+<p>&quot;randomchoice.org&quot;, &quot;holodisks.com&quot;, &quot;mlnba.fun&quot;, and &quot;setrol.com&quot;</p>
+<p>Each day the queries start about 18:00 local and continue through the night, then end at about 10:00 local.</p>
+<p>I&#x27;ve blocked them all but am curious as to what their origin might be.</p>
+<p>My router handles DHCP so I can&#x27;t tell what device on the LAN is sending the queries.</p>
+<p><a href="https://www.reddit.com/r/pihole/comments/1yzl8p0/constant_queries_to_four_nonexistent_domains/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

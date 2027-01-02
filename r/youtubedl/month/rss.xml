@@ -1,0 +1,1209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/youtubedl: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/youtubedl/top/?t=month</link>
+    <description>The highest-scoring posts on r/youtubedl over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/youtubedl</category>
+    <lastBuildDate>Sat, 02 Jan 2027 12:56:08 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/youtubedl/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>yt-dlp release 2026.12.12</title>
+      <link>https://www.reddit.com/r/youtubedl/comments/1yjhqfh/ytdlp_release_20261212/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/youtubedl/comments/1yjhqfh/ytdlp_release_20261212/</guid>
+      <comments>https://www.reddit.com/r/youtubedl/comments/1yjhqfh/ytdlp_release_20261212/</comments>
+      <pubDate>Sun, 13 Dec 2026 00:17:43 +0000</pubDate>
+      <dc:creator>u/bashonly</dc:creator>
+      <category>Release Info</category>
+      <description>Release: https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.12 https://github.com/yt-dlp/yt-dlp#release-files
+
+Release: https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.12 https://github.com/yt-dlp/yt-dlp#release-files
+
+Github/Documentation: https://github.com/yt-dlp/yt-dlp#readme
+
+Github/Documentation: https://github.com/yt-dlp/yt-dlp#readme
+
+PyPI: https://pypi.org/project/yt-dlp
+
+PyPI: https://pypi.org/project/yt-dlp
+
+Donate: Maintainers.md
+
+Donate: Maintainers.md
+
+Fix format filtering of numeric string values (#18210) by bashonly (With fixes in 65bef5d)
+
+Fix format filtering of numeric string values (#18210) by bashonly (With fixes in 65bef5d)
+
+update: Use YTDLP_UPDATER_TOKEN env var for GitHub auth (#18217) by bashonly, Shchvova
+
+update: Use YTDLP_UPDATER_TOKEN env var for GitHub auth (#18217) by bashonly, Shchvova
+
+utils
+    
+        
+      
+      Fix limit_length (#18248) by bashonly (With fixes in 232f3b1 by doe1080)
+    
+    
+      
+      random_user_agent: Bump version range 152-158 =&gt; 153-159 (#18242) by dlp-bot
+    
+    
+      
+      update_url_query: Add safe parameter (#13362) by doe1080
+
+utils
+
+Fix limit_length (#18248) by bashonly (With fixes in 232f3b1 by doe1080)
+
+Fix limit_length (#18248) by bashonly (With fixes in 232f3b1 by doe1080)
+
+random_user_agent: Bump version range 152-158 =&gt; 153-159 (#18242) by dlp-bot
+
+random_user_agent: Bump version range 152-158 =&gt; 153-159 (#18242) by dlp-bot
+
+update_url_query: Add safe parameter (#13362) by doe1080
+
+update_url_query: Add safe parameter (#13362) by doe1080
+
+bilibili: Fix download errors (#18203) by lonble
+
+bilibili: Fix download errors (#18203) by lonble
+
+canalalpha: Fix extractor (#17578) by InvalidUsernameException
+
+canalalpha: Fix extractor (#17578) by InvalidUsernameException
+
+nrl: Fix extractor (#15869) by InvalidUsernameException
+
+nrl: Fix extractor (#15869) by InvalidUsernameException
+
+patreon: Extract duration for more videos (#18201) by InvalidUsernameException
+
+patreon: Extract duration for more videos (#18201) by InvalidUsernameException
+
+spwn: Add extractor (#13536) by doe1080
+
+spwn: Add extractor (#13536) by doe1080
+
+tv4: Support new URL format (#18254) by dirkf, dobbelina
+
+tv4: Support new URL format (#18254) by dirkf, dobbelina
+
+urplay: Fix extractor (#18245) by LillieH1000
+
+urplay: Fix extractor (#18245) by LillieH1000
+
+xhamster: Fix extractor (#18213) by 0xvd
+
+xhamster: Fix extractor (#18213) by 0xvd
+
+youtube
+    
+        
+      
+      Fix player_js_variant extractor-arg (#18247) by bashonly
+    
+    
+      
+      Fix tv_simply client extraction (#18199) by bashonly
+    
+    
+      
+      Fix webpage client extraction (#18196) by bashonly
+    
+    
+      
+      Give clear warnings for gated videos (#18202) by bashonly
+    
+    
+      
+      Improve player JS debug output (#18223) by bashonly
+    
+    
+      
+      Try to get muxed m3u8 formats for livestreams (#18251) by bashonly
+
+youtube
+
+Fix player_js_variant extractor-arg (#18247) by bashonly
+
+Fix player_js_variant extractor-arg (#18247) by bashonly
+
+Fix tv_simply client extraction (#18199) by bashonly
+
+Fix tv_simply client extraction (#18199) by bashonly
+
+Fix webpage client extraction (#18196) by bashonly
+
+Fix webpage client extraction (#18196) by bashonly
+
+Give clear warnings for gated videos (#18202) by bashonly
+
+Give clear warnings for gated videos (#18202) by bashonly
+
+Improve player JS debug output (#18223) by bashonly
+
+Improve player JS debug output (#18223) by bashonly
+
+Try to get muxed m3u8 formats for livestreams (#18251) by bashonly
+
+Try to get muxed m3u8 formats for livestreams (#18251) by bashonly
+
+fragment: Apply downloader options to fragments (#18249) by lonble
+
+fragment: Apply downloader options to fragments (#18249) by lonble
+
+build
+    
+        
+      
+      Fix macOS build job (#18243) by bashonly
+    
+    
+      
+      Mount build volume as read-only in verify step (#18238) by bashonly
+    
+    
+      
+      Update 7 dependencies (#18240) by dlp-bot
+
+build
+
+Fix macOS build job (#18243) by bashonly
+
+Fix macOS build job (#18243) by bashonly
+
+Mount build volume as read-only in verify step (#18238) by bashonly
+
+Mount build volume as read-only in verify step (#18238) by bashonly
+
+Update 7 dependencies (#18240) by dlp-bot
+
+Update 7 dependencies (#18240) by dlp-bot
+
+ci: Use tar in Windows challenge tests (#18239) by bashonly
+
+ci: Use tar in Windows challenge tests (#18239) by bashonly
+
+cleanup: Miscellaneous: 9aefef9 by bashonly
+
+cleanup: Miscellaneous: 9aefef9 by bashonly
+
+NOTE: The nightly release channel is strongly recommended for most users, as it gets all important fixes sooner.
+
+# To update to nightly from the executable/binary:
+yt-dlp --update-to nightly
+
+# To install/upgrade to nightly with pip:
+python3 -m pip install -U --pre "yt-dlp[pin,pin-curl-cffi]"
+
+# To install/update to nightly with pipx:
+pipx uninstall yt-dlp
+pipx install --pip-args=--pre "yt-dlp[pin,pin-curl-cffi]"
+
+# To install from master with homebrew:
+brew uninstall yt-dlp
+brew update &amp;&amp; brew install --HEAD yt-dlp
+
+# To upgrade to latest master with homebrew if you've already installed with --HEAD:
+brew upgrade --fetch-HEAD yt-dlp</description>
+      <content:encoded><![CDATA[<p>Release: https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.12 https://github.com/yt-dlp/yt-dlp#release-files</p>
+<p>Release: https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.12 https://github.com/yt-dlp/yt-dlp#release-files</p>
+<p>Github/Documentation: https://github.com/yt-dlp/yt-dlp#readme</p>
+<p>Github/Documentation: https://github.com/yt-dlp/yt-dlp#readme</p>
+<p>PyPI: https://pypi.org/project/yt-dlp</p>
+<p>PyPI: https://pypi.org/project/yt-dlp</p>
+<p>Donate: Maintainers.md</p>
+<p>Donate: Maintainers.md</p>
+<p>Fix format filtering of numeric string values (#18210) by bashonly (With fixes in 65bef5d)</p>
+<p>Fix format filtering of numeric string values (#18210) by bashonly (With fixes in 65bef5d)</p>
+<p>update: Use YTDLP_UPDATER_TOKEN env var for GitHub auth (#18217) by bashonly, Shchvova</p>
+<p>update: Use YTDLP_UPDATER_TOKEN env var for GitHub auth (#18217) by bashonly, Shchvova</p>
+<p>utils
+    
+        
+      
+      Fix limit_length (#18248) by bashonly (With fixes in 232f3b1 by doe1080)
+    
+    
+      
+      random_user_agent: Bump version range 152-158 =&gt; 153-159 (#18242) by dlp-bot
+    
+    
+      
+      update_url_query: Add safe parameter (#13362) by doe1080</p>
+<p>utils</p>
+<p>Fix limit_length (#18248) by bashonly (With fixes in 232f3b1 by doe1080)</p>
+<p>Fix limit_length (#18248) by bashonly (With fixes in 232f3b1 by doe1080)</p>
+<p>random_user_agent: Bump version range 152-158 =&gt; 153-159 (#18242) by dlp-bot</p>
+<p>random_user_agent: Bump version range 152-158 =&gt; 153-159 (#18242) by dlp-bot</p>
+<p>update_url_query: Add safe parameter (#13362) by doe1080</p>
+<p>update_url_query: Add safe parameter (#13362) by doe1080</p>
+<p>bilibili: Fix download errors (#18203) by lonble</p>
+<p>bilibili: Fix download errors (#18203) by lonble</p>
+<p>canalalpha: Fix extractor (#17578) by InvalidUsernameException</p>
+<p>canalalpha: Fix extractor (#17578) by InvalidUsernameException</p>
+<p>nrl: Fix extractor (#15869) by InvalidUsernameException</p>
+<p>nrl: Fix extractor (#15869) by InvalidUsernameException</p>
+<p>patreon: Extract duration for more videos (#18201) by InvalidUsernameException</p>
+<p>patreon: Extract duration for more videos (#18201) by InvalidUsernameException</p>
+<p>spwn: Add extractor (#13536) by doe1080</p>
+<p>spwn: Add extractor (#13536) by doe1080</p>
+<p>tv4: Support new URL format (#18254) by dirkf, dobbelina</p>
+<p>tv4: Support new URL format (#18254) by dirkf, dobbelina</p>
+<p>urplay: Fix extractor (#18245) by LillieH1000</p>
+<p>urplay: Fix extractor (#18245) by LillieH1000</p>
+<p>xhamster: Fix extractor (#18213) by 0xvd</p>
+<p>xhamster: Fix extractor (#18213) by 0xvd</p>
+<p>youtube
+    
+        
+      
+      Fix player_js_variant extractor-arg (#18247) by bashonly
+    
+    
+      
+      Fix tv_simply client extraction (#18199) by bashonly
+    
+    
+      
+      Fix webpage client extraction (#18196) by bashonly
+    
+    
+      
+      Give clear warnings for gated videos (#18202) by bashonly
+    
+    
+      
+      Improve player JS debug output (#18223) by bashonly
+    
+    
+      
+      Try to get muxed m3u8 formats for livestreams (#18251) by bashonly</p>
+<p>youtube</p>
+<p>Fix player_js_variant extractor-arg (#18247) by bashonly</p>
+<p>Fix player_js_variant extractor-arg (#18247) by bashonly</p>
+<p>Fix tv_simply client extraction (#18199) by bashonly</p>
+<p>Fix tv_simply client extraction (#18199) by bashonly</p>
+<p>Fix webpage client extraction (#18196) by bashonly</p>
+<p>Fix webpage client extraction (#18196) by bashonly</p>
+<p>Give clear warnings for gated videos (#18202) by bashonly</p>
+<p>Give clear warnings for gated videos (#18202) by bashonly</p>
+<p>Improve player JS debug output (#18223) by bashonly</p>
+<p>Improve player JS debug output (#18223) by bashonly</p>
+<p>Try to get muxed m3u8 formats for livestreams (#18251) by bashonly</p>
+<p>Try to get muxed m3u8 formats for livestreams (#18251) by bashonly</p>
+<p>fragment: Apply downloader options to fragments (#18249) by lonble</p>
+<p>fragment: Apply downloader options to fragments (#18249) by lonble</p>
+<p>build
+    
+        
+      
+      Fix macOS build job (#18243) by bashonly
+    
+    
+      
+      Mount build volume as read-only in verify step (#18238) by bashonly
+    
+    
+      
+      Update 7 dependencies (#18240) by dlp-bot</p>
+<p>build</p>
+<p>Fix macOS build job (#18243) by bashonly</p>
+<p>Fix macOS build job (#18243) by bashonly</p>
+<p>Mount build volume as read-only in verify step (#18238) by bashonly</p>
+<p>Mount build volume as read-only in verify step (#18238) by bashonly</p>
+<p>Update 7 dependencies (#18240) by dlp-bot</p>
+<p>Update 7 dependencies (#18240) by dlp-bot</p>
+<p>ci: Use tar in Windows challenge tests (#18239) by bashonly</p>
+<p>ci: Use tar in Windows challenge tests (#18239) by bashonly</p>
+<p>cleanup: Miscellaneous: 9aefef9 by bashonly</p>
+<p>cleanup: Miscellaneous: 9aefef9 by bashonly</p>
+<p>NOTE: The nightly release channel is strongly recommended for most users, as it gets all important fixes sooner.</p>
+<p># To update to nightly from the executable/binary:
+yt-dlp --update-to nightly</p>
+<p># To install/upgrade to nightly with pip:
+python3 -m pip install -U --pre &quot;yt-dlp[pin,pin-curl-cffi]&quot;</p>
+<p># To install/update to nightly with pipx:
+pipx uninstall yt-dlp
+pipx install --pip-args=--pre &quot;yt-dlp[pin,pin-curl-cffi]&quot;</p>
+<p># To install from master with homebrew:
+brew uninstall yt-dlp
+brew update &amp;&amp; brew install --HEAD yt-dlp</p>
+<p># To upgrade to latest master with homebrew if you&#x27;ve already installed with --HEAD:
+brew upgrade --fetch-HEAD yt-dlp</p>
+<p><a href="https://www.reddit.com/r/youtubedl/comments/1yjhqfh/ytdlp_release_20261212/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>yt-dlp release 2026.12.06</title>
+      <link>https://www.reddit.com/r/youtubedl/comments/1ydy18j/ytdlp_release_20261206/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/youtubedl/comments/1ydy18j/ytdlp_release_20261206/</guid>
+      <comments>https://www.reddit.com/r/youtubedl/comments/1ydy18j/ytdlp_release_20261206/</comments>
+      <pubDate>Sun, 06 Dec 2026 01:46:12 +0000</pubDate>
+      <dc:creator>u/bashonly</dc:creator>
+      <category>Release Info</category>
+      <description>Release: https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.06 https://github.com/yt-dlp/yt-dlp#release-files
+
+Release: https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.06 https://github.com/yt-dlp/yt-dlp#release-files
+
+Github/Documentation: https://github.com/yt-dlp/yt-dlp#readme
+
+Github/Documentation: https://github.com/yt-dlp/yt-dlp#readme
+
+PyPI: https://pypi.org/project/yt-dlp
+
+PyPI: https://pypi.org/project/yt-dlp
+
+Donate: Maintainers.md
+
+Donate: Maintainers.md
+
+utils
+    
+        
+      
+      Deprecate encodeArgument (#17621) by doe1080
+    
+    
+      
+      Deprecate long_to_bytes and bytes_to_long (#17630) by doe1080
+    
+    
+      
+      LenientJSONDecoder: Fix error reporting (#17840) by doe1080
+    
+    
+      
+      PagedList: Fix empty slices (#17843) by doe1080
+    
+    
+      
+      fix_xml_ampersands: Fix numeric character references (#17842) by doe1080
+    
+    
+      
+      js_to_json: Fix line comment removal (#17845) by doe1080
+    
+    
+      
+      random_user_agent: Bump version range 151-157 =&gt; 152-158 (#18100) by dlp-bot
+    
+    
+      
+      remove_dot_segments: Fix missing leading slashes (#17937) by doe1080
+    
+    
+      
+      smuggle_url: Prevent input data mutation (#17851) by doe1080
+    
+    
+      
+      unified_timestamp: Fix AM/PM and timezone parsing (#17854) by doe1080
+    
+    
+      
+      xpath_element: Fix empty XPath list errors (#17841) by doe1080
+
+utils
+
+Deprecate encodeArgument (#17621) by doe1080
+
+Deprecate encodeArgument (#17621) by doe1080
+
+Deprecate long_to_bytes and bytes_to_long (#17630) by doe1080
+
+Deprecate long_to_bytes and bytes_to_long (#17630) by doe1080
+
+LenientJSONDecoder: Fix error reporting (#17840) by doe1080
+
+LenientJSONDecoder: Fix error reporting (#17840) by doe1080
+
+PagedList: Fix empty slices (#17843) by doe1080
+
+PagedList: Fix empty slices (#17843) by doe1080
+
+fix_xml_ampersands: Fix numeric character references (#17842) by doe1080
+
+fix_xml_ampersands: Fix numeric character references (#17842) by doe1080
+
+js_to_json: Fix line comment removal (#17845) by doe1080
+
+js_to_json: Fix line comment removal (#17845) by doe1080
+
+random_user_agent: Bump version range 151-157 =&gt; 152-158 (#18100) by dlp-bot
+
+random_user_agent: Bump version range 151-157 =&gt; 152-158 (#18100) by dlp-bot
+
+remove_dot_segments: Fix missing leading slashes (#17937) by doe1080
+
+remove_dot_segments: Fix missing leading slashes (#17937) by doe1080
+
+smuggle_url: Prevent input data mutation (#17851) by doe1080
+
+smuggle_url: Prevent input data mutation (#17851) by doe1080
+
+unified_timestamp: Fix AM/PM and timezone parsing (#17854) by doe1080
+
+unified_timestamp: Fix AM/PM and timezone parsing (#17854) by doe1080
+
+xpath_element: Fix empty XPath list errors (#17841) by doe1080
+
+xpath_element: Fix empty XPath list errors (#17841) by doe1080
+
+Calculate aspect ratio for DASH formats using SAR (#17868) by doe1080
+
+Calculate aspect ratio for DASH formats using SAR (#17868) by doe1080
+
+Consider byte ranges when deduplicating formats (#17923) by doe1080
+
+Consider byte ranges when deduplicating formats (#17923) by doe1080
+
+Fix parsing of ISM timestamp and duration (#17862) by doe1080
+
+Fix parsing of ISM timestamp and duration (#17862) by doe1080
+
+Pass HTTP headers when checking formats (#17858) by doe1080
+
+Pass HTTP headers when checking formats (#17858) by doe1080
+
+ebay: live: Add extractor (#15932) by doe1080
+
+ebay: live: Add extractor (#15932) by doe1080
+
+facebook
+    
+        
+      
+      Fix description extraction when logged-in (#18130) by benitko
+    
+    
+      
+      Support browser impersonation (#18170) by bashonly
+
+facebook
+
+Fix description extraction when logged-in (#18130) by benitko
+
+Fix description extraction when logged-in (#18130) by benitko
+
+Support browser impersonation (#18170) by bashonly
+
+Support browser impersonation (#18170) by bashonly
+
+mgtv: Support share URLs (#17224) by InvalidUsernameException
+
+mgtv: Support share URLs (#17224) by InvalidUsernameException
+
+niconico: Extract heatmap (#17512) by doe1080
+
+niconico: Extract heatmap (#17512) by doe1080
+
+rutube: Surface error messages given by the site (#17579) by InvalidUsernameException
+
+rutube: Surface error messages given by the site (#17579) by InvalidUsernameException
+
+screenrec: Fix m3u8 formats extraction (#18132) by LillieH1000
+
+screenrec: Fix m3u8 formats extraction (#18132) by LillieH1000
+
+servus: Fix DASH formats extraction (#18190) by bashonly
+
+servus: Fix DASH formats extraction (#18190) by bashonly
+
+studyflix: Add extractor (#17867) by LillieH1000
+
+studyflix: Add extractor (#17867) by LillieH1000
+
+whowatch: Rework extractor (#17217) by doe1080
+
+whowatch: Rework extractor (#17217) by doe1080
+
+youtube
+    
+        
+      
+      Add another web_embedded fallback (#18188) by bashonly
+    
+    
+      
+      Adjust default player clients (#18187) by bashonly
+    
+    
+      
+      Rework player JS handling (#18135) by bashonly
+    
+    
+      
+      Update ejs to 0.9.0 (#18193) by ashton045, bashonly, dlp-bot, Grub4K
+    
+    
+      
+      tab: Support show and course lockups (#18192) by awss1i
+
+youtube
+
+Add another web_embedded fallback (#18188) by bashonly
+
+Add another web_embedded fallback (#18188) by bashonly
+
+Adjust default player clients (#18187) by bashonly
+
+Adjust default player clients (#18187) by bashonly
+
+Rework player JS handling (#18135) by bashonly
+
+Rework player JS handling (#18135) by bashonly
+
+Update ejs to 0.9.0 (#18193) by ashton045, bashonly, dlp-bot, Grub4K
+
+Update ejs to 0.9.0 (#18193) by ashton045, bashonly, dlp-bot, Grub4K
+
+tab: Support show and course lockups (#18192) by awss1i
+
+tab: Support show and course lockups (#18192) by awss1i
+
+zdf: channel: Fix extraction for certain shows (#17963) by InvalidUsernameException
+
+zdf: channel: Fix extraction for certain shows (#17963) by InvalidUsernameException
+
+ffmpeg: Fix ffprobe debug label (#17783) by doe1080 (With fixes in f1e037e by bashonly)
+
+ffmpeg: Fix ffprobe debug label (#17783) by doe1080 (With fixes in f1e037e by bashonly)
+
+Request Handler
+    
+        
+      
+      urllib
+    
+        
+      
+      Avoid buffer copies when checking EOF (#17824) by doe1080
+    
+    
+      
+      Close file responses after read(-1) (#17827) by doe1080
+    
+    
+      
+      Preserve reasons in compressed responses (#17828) by doe1080
+    
+    
+      
+      Remove Authorization header on HTTP redirect (#18175) by bashonly (With fixes in 6ec0efa)
+    
+    
+      
+      Remove Proxy-Authorization header on HTTP redirect (#18179) by bashonly
+    
+    
+      
+      Simplify connection setup (#17816) by doe1080
+    
+    
+      
+    
+      
+      websockets: Fix connection context handling (#17793) by doe1080
+
+Request Handler
+
+urllib
+    
+        
+      
+      Avoid buffer copies when checking EOF (#17824) by doe1080
+    
+    
+      
+      Close file responses after read(-1) (#17827) by doe1080
+    
+    
+      
+      Preserve reasons in compressed responses (#17828) by doe1080
+    
+    
+      
+      Remove Authorization header on HTTP redirect (#18175) by bashonly (With fixes in 6ec0efa)
+    
+    
+      
+      Remove Proxy-Authorization header on HTTP redirect (#18179) by bashonly
+    
+    
+      
+      Simplify connection setup (#17816) by doe1080
+
+urllib
+
+Avoid buffer copies when checking EOF (#17824) by doe1080
+
+Avoid buffer copies when checking EOF (#17824) by doe1080
+
+Close file responses after read(-1) (#17827) by doe1080
+
+Close file responses after read(-1) (#17827) by doe1080
+
+Preserve reasons in compressed responses (#17828) by doe1080
+
+Preserve reasons in compressed responses (#17828) by doe1080
+
+Remove Authorization header on HTTP redirect (#18175) by bashonly (With fixes in 6ec0efa)
+
+Remove Authorization header on HTTP redirect (#18175) by bashonly (With fixes in 6ec0efa)
+
+Remove Proxy-Authorization header on HTTP redirect (#18179) by bashonly
+
+Remove Proxy-Authorization header on HTTP redirect (#18179) by bashonly
+
+Simplify connection setup (#17816) by doe1080
+
+Simplify connection setup (#17816) by doe1080
+
+websockets: Fix connection context handling (#17793) by doe1080
+
+websockets: Fix connection context handling (#17793) by doe1080
+
+build
+    
+        
+      
+      Downgrade PyInstaller to 6.22.0 for win32 (#18158) by bashonly
+    
+    
+      
+      Update 12 dependencies (#18099) by dlp-bot
+
+build
+
+Downgrade PyInstaller to 6.22.0 for win32 (#18158) by bashonly
+
+Downgrade PyInstaller to 6.22.0 for win32 (#18158) by bashonly
+
+Update 12 dependencies (#18099) by dlp-bot
+
+Update 12 dependencies (#18099) by dlp-bot
+
+ci
+    
+        
+      
+      Bump zizmorcore/zizmor-action v0.8.1 =&gt; v0.9.2 (#18098) by dlp-bot
+    
+    
+      
+      Cleanup (#18155) by bashonly
+    
+    
+      
+      Remove CodeQL (#18105) by bashonly
+
+ci
+
+Bump zizmorcore/zizmor-action v0.8.1 =&gt; v0.9.2 (#18098) by dlp-bot
+
+Bump zizmorcore/zizmor-action v0.8.1 =&gt; v0.9.2 (#18098) by dlp-bot
+
+Cleanup (#18155) by bashonly
+
+Cleanup (#18155) by bashonly
+
+Remove CodeQL (#18105) by bashonly
+
+Remove CodeQL (#18105) by bashonly
+
+cleanup
+    
+        
+      
+      Deprecate compat_etree_fromstring (#17625) by doe1080
+    
+    
+      
+      Simplify exception reraising (#17810) by doe1080
+
+cleanup
+
+Deprecate compat_etree_fromstring (#17625) by doe1080
+
+Deprecate compat_etree_fromstring (#17625) by doe1080
+
+Simplify exception reraising (#17810) by doe1080
+
+Simplify exception reraising (#17810) by doe1080
+
+docs: Add a security policy (#18145) by bashonly
+
+docs: Add a security policy (#18145) by bashonly
+
+NOTE: The nightly release channel is strongly recommended for most users, as it gets all important fixes sooner.
+
+# To update to nightly from the executable/binary:
+yt-dlp --update-to nightly
+
+# To install/upgrade to nightly with pip:
+python3 -m pip install -U --pre "yt-dlp[pin,pin-curl-cffi]"
+
+# To install/update to nightly with pipx:
+pipx uninstall yt-dlp
+pipx install --pip-args=--pre "yt-dlp[pin,pin-curl-cffi]"
+
+# To install from master with homebrew:
+brew uninstall yt-dlp
+brew update &amp;&amp; brew install --HEAD yt-dlp
+
+# To upgrade to latest master with homebrew if you've already installed with --HEAD:
+brew upgrade --fetch-HEAD yt-dlp</description>
+      <content:encoded><![CDATA[<p>Release: https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.06 https://github.com/yt-dlp/yt-dlp#release-files</p>
+<p>Release: https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.06 https://github.com/yt-dlp/yt-dlp#release-files</p>
+<p>Github/Documentation: https://github.com/yt-dlp/yt-dlp#readme</p>
+<p>Github/Documentation: https://github.com/yt-dlp/yt-dlp#readme</p>
+<p>PyPI: https://pypi.org/project/yt-dlp</p>
+<p>PyPI: https://pypi.org/project/yt-dlp</p>
+<p>Donate: Maintainers.md</p>
+<p>Donate: Maintainers.md</p>
+<p>utils
+    
+        
+      
+      Deprecate encodeArgument (#17621) by doe1080
+    
+    
+      
+      Deprecate long_to_bytes and bytes_to_long (#17630) by doe1080
+    
+    
+      
+      LenientJSONDecoder: Fix error reporting (#17840) by doe1080
+    
+    
+      
+      PagedList: Fix empty slices (#17843) by doe1080
+    
+    
+      
+      fix_xml_ampersands: Fix numeric character references (#17842) by doe1080
+    
+    
+      
+      js_to_json: Fix line comment removal (#17845) by doe1080
+    
+    
+      
+      random_user_agent: Bump version range 151-157 =&gt; 152-158 (#18100) by dlp-bot
+    
+    
+      
+      remove_dot_segments: Fix missing leading slashes (#17937) by doe1080
+    
+    
+      
+      smuggle_url: Prevent input data mutation (#17851) by doe1080
+    
+    
+      
+      unified_timestamp: Fix AM/PM and timezone parsing (#17854) by doe1080
+    
+    
+      
+      xpath_element: Fix empty XPath list errors (#17841) by doe1080</p>
+<p>utils</p>
+<p>Deprecate encodeArgument (#17621) by doe1080</p>
+<p>Deprecate encodeArgument (#17621) by doe1080</p>
+<p>Deprecate long_to_bytes and bytes_to_long (#17630) by doe1080</p>
+<p>Deprecate long_to_bytes and bytes_to_long (#17630) by doe1080</p>
+<p>LenientJSONDecoder: Fix error reporting (#17840) by doe1080</p>
+<p>LenientJSONDecoder: Fix error reporting (#17840) by doe1080</p>
+<p>PagedList: Fix empty slices (#17843) by doe1080</p>
+<p>PagedList: Fix empty slices (#17843) by doe1080</p>
+<p>fix_xml_ampersands: Fix numeric character references (#17842) by doe1080</p>
+<p>fix_xml_ampersands: Fix numeric character references (#17842) by doe1080</p>
+<p>js_to_json: Fix line comment removal (#17845) by doe1080</p>
+<p>js_to_json: Fix line comment removal (#17845) by doe1080</p>
+<p>random_user_agent: Bump version range 151-157 =&gt; 152-158 (#18100) by dlp-bot</p>
+<p>random_user_agent: Bump version range 151-157 =&gt; 152-158 (#18100) by dlp-bot</p>
+<p>remove_dot_segments: Fix missing leading slashes (#17937) by doe1080</p>
+<p>remove_dot_segments: Fix missing leading slashes (#17937) by doe1080</p>
+<p>smuggle_url: Prevent input data mutation (#17851) by doe1080</p>
+<p>smuggle_url: Prevent input data mutation (#17851) by doe1080</p>
+<p>unified_timestamp: Fix AM/PM and timezone parsing (#17854) by doe1080</p>
+<p>unified_timestamp: Fix AM/PM and timezone parsing (#17854) by doe1080</p>
+<p>xpath_element: Fix empty XPath list errors (#17841) by doe1080</p>
+<p>xpath_element: Fix empty XPath list errors (#17841) by doe1080</p>
+<p>Calculate aspect ratio for DASH formats using SAR (#17868) by doe1080</p>
+<p>Calculate aspect ratio for DASH formats using SAR (#17868) by doe1080</p>
+<p>Consider byte ranges when deduplicating formats (#17923) by doe1080</p>
+<p>Consider byte ranges when deduplicating formats (#17923) by doe1080</p>
+<p>Fix parsing of ISM timestamp and duration (#17862) by doe1080</p>
+<p>Fix parsing of ISM timestamp and duration (#17862) by doe1080</p>
+<p>Pass HTTP headers when checking formats (#17858) by doe1080</p>
+<p>Pass HTTP headers when checking formats (#17858) by doe1080</p>
+<p>ebay: live: Add extractor (#15932) by doe1080</p>
+<p>ebay: live: Add extractor (#15932) by doe1080</p>
+<p>facebook
+    
+        
+      
+      Fix description extraction when logged-in (#18130) by benitko
+    
+    
+      
+      Support browser impersonation (#18170) by bashonly</p>
+<p>facebook</p>
+<p>Fix description extraction when logged-in (#18130) by benitko</p>
+<p>Fix description extraction when logged-in (#18130) by benitko</p>
+<p>Support browser impersonation (#18170) by bashonly</p>
+<p>Support browser impersonation (#18170) by bashonly</p>
+<p>mgtv: Support share URLs (#17224) by InvalidUsernameException</p>
+<p>mgtv: Support share URLs (#17224) by InvalidUsernameException</p>
+<p>niconico: Extract heatmap (#17512) by doe1080</p>
+<p>niconico: Extract heatmap (#17512) by doe1080</p>
+<p>rutube: Surface error messages given by the site (#17579) by InvalidUsernameException</p>
+<p>rutube: Surface error messages given by the site (#17579) by InvalidUsernameException</p>
+<p>screenrec: Fix m3u8 formats extraction (#18132) by LillieH1000</p>
+<p>screenrec: Fix m3u8 formats extraction (#18132) by LillieH1000</p>
+<p>servus: Fix DASH formats extraction (#18190) by bashonly</p>
+<p>servus: Fix DASH formats extraction (#18190) by bashonly</p>
+<p>studyflix: Add extractor (#17867) by LillieH1000</p>
+<p>studyflix: Add extractor (#17867) by LillieH1000</p>
+<p>whowatch: Rework extractor (#17217) by doe1080</p>
+<p>whowatch: Rework extractor (#17217) by doe1080</p>
+<p>youtube
+    
+        
+      
+      Add another web_embedded fallback (#18188) by bashonly
+    
+    
+      
+      Adjust default player clients (#18187) by bashonly
+    
+    
+      
+      Rework player JS handling (#18135) by bashonly
+    
+    
+      
+      Update ejs to 0.9.0 (#18193) by ashton045, bashonly, dlp-bot, Grub4K
+    
+    
+      
+      tab: Support show and course lockups (#18192) by awss1i</p>
+<p>youtube</p>
+<p>Add another web_embedded fallback (#18188) by bashonly</p>
+<p>Add another web_embedded fallback (#18188) by bashonly</p>
+<p>Adjust default player clients (#18187) by bashonly</p>
+<p>Adjust default player clients (#18187) by bashonly</p>
+<p>Rework player JS handling (#18135) by bashonly</p>
+<p>Rework player JS handling (#18135) by bashonly</p>
+<p>Update ejs to 0.9.0 (#18193) by ashton045, bashonly, dlp-bot, Grub4K</p>
+<p>Update ejs to 0.9.0 (#18193) by ashton045, bashonly, dlp-bot, Grub4K</p>
+<p>tab: Support show and course lockups (#18192) by awss1i</p>
+<p>tab: Support show and course lockups (#18192) by awss1i</p>
+<p>zdf: channel: Fix extraction for certain shows (#17963) by InvalidUsernameException</p>
+<p>zdf: channel: Fix extraction for certain shows (#17963) by InvalidUsernameException</p>
+<p>ffmpeg: Fix ffprobe debug label (#17783) by doe1080 (With fixes in f1e037e by bashonly)</p>
+<p>ffmpeg: Fix ffprobe debug label (#17783) by doe1080 (With fixes in f1e037e by bashonly)</p>
+<p>Request Handler
+    
+        
+      
+      urllib
+    
+        
+      
+      Avoid buffer copies when checking EOF (#17824) by doe1080
+    
+    
+      
+      Close file responses after read(-1) (#17827) by doe1080
+    
+    
+      
+      Preserve reasons in compressed responses (#17828) by doe1080
+    
+    
+      
+      Remove Authorization header on HTTP redirect (#18175) by bashonly (With fixes in 6ec0efa)
+    
+    
+      
+      Remove Proxy-Authorization header on HTTP redirect (#18179) by bashonly
+    
+    
+      
+      Simplify connection setup (#17816) by doe1080
+    
+    
+      
+    
+      
+      websockets: Fix connection context handling (#17793) by doe1080</p>
+<p>Request Handler</p>
+<p>urllib
+    
+        
+      
+      Avoid buffer copies when checking EOF (#17824) by doe1080
+    
+    
+      
+      Close file responses after read(-1) (#17827) by doe1080
+    
+    
+      
+      Preserve reasons in compressed responses (#17828) by doe1080
+    
+    
+      
+      Remove Authorization header on HTTP redirect (#18175) by bashonly (With fixes in 6ec0efa)
+    
+    
+      
+      Remove Proxy-Authorization header on HTTP redirect (#18179) by bashonly
+    
+    
+      
+      Simplify connection setup (#17816) by doe1080</p>
+<p>urllib</p>
+<p>Avoid buffer copies when checking EOF (#17824) by doe1080</p>
+<p>Avoid buffer copies when checking EOF (#17824) by doe1080</p>
+<p>Close file responses after read(-1) (#17827) by doe1080</p>
+<p>Close file responses after read(-1) (#17827) by doe1080</p>
+<p>Preserve reasons in compressed responses (#17828) by doe1080</p>
+<p>Preserve reasons in compressed responses (#17828) by doe1080</p>
+<p>Remove Authorization header on HTTP redirect (#18175) by bashonly (With fixes in 6ec0efa)</p>
+<p>Remove Authorization header on HTTP redirect (#18175) by bashonly (With fixes in 6ec0efa)</p>
+<p>Remove Proxy-Authorization header on HTTP redirect (#18179) by bashonly</p>
+<p>Remove Proxy-Authorization header on HTTP redirect (#18179) by bashonly</p>
+<p>Simplify connection setup (#17816) by doe1080</p>
+<p>Simplify connection setup (#17816) by doe1080</p>
+<p>websockets: Fix connection context handling (#17793) by doe1080</p>
+<p>websockets: Fix connection context handling (#17793) by doe1080</p>
+<p>build
+    
+        
+      
+      Downgrade PyInstaller to 6.22.0 for win32 (#18158) by bashonly
+    
+    
+      
+      Update 12 dependencies (#18099) by dlp-bot</p>
+<p>build</p>
+<p>Downgrade PyInstaller to 6.22.0 for win32 (#18158) by bashonly</p>
+<p>Downgrade PyInstaller to 6.22.0 for win32 (#18158) by bashonly</p>
+<p>Update 12 dependencies (#18099) by dlp-bot</p>
+<p>Update 12 dependencies (#18099) by dlp-bot</p>
+<p>ci
+    
+        
+      
+      Bump zizmorcore/zizmor-action v0.8.1 =&gt; v0.9.2 (#18098) by dlp-bot
+    
+    
+      
+      Cleanup (#18155) by bashonly
+    
+    
+      
+      Remove CodeQL (#18105) by bashonly</p>
+<p>ci</p>
+<p>Bump zizmorcore/zizmor-action v0.8.1 =&gt; v0.9.2 (#18098) by dlp-bot</p>
+<p>Bump zizmorcore/zizmor-action v0.8.1 =&gt; v0.9.2 (#18098) by dlp-bot</p>
+<p>Cleanup (#18155) by bashonly</p>
+<p>Cleanup (#18155) by bashonly</p>
+<p>Remove CodeQL (#18105) by bashonly</p>
+<p>Remove CodeQL (#18105) by bashonly</p>
+<p>cleanup
+    
+        
+      
+      Deprecate compat_etree_fromstring (#17625) by doe1080
+    
+    
+      
+      Simplify exception reraising (#17810) by doe1080</p>
+<p>cleanup</p>
+<p>Deprecate compat_etree_fromstring (#17625) by doe1080</p>
+<p>Deprecate compat_etree_fromstring (#17625) by doe1080</p>
+<p>Simplify exception reraising (#17810) by doe1080</p>
+<p>Simplify exception reraising (#17810) by doe1080</p>
+<p>docs: Add a security policy (#18145) by bashonly</p>
+<p>docs: Add a security policy (#18145) by bashonly</p>
+<p>NOTE: The nightly release channel is strongly recommended for most users, as it gets all important fixes sooner.</p>
+<p># To update to nightly from the executable/binary:
+yt-dlp --update-to nightly</p>
+<p># To install/upgrade to nightly with pip:
+python3 -m pip install -U --pre &quot;yt-dlp[pin,pin-curl-cffi]&quot;</p>
+<p># To install/update to nightly with pipx:
+pipx uninstall yt-dlp
+pipx install --pip-args=--pre &quot;yt-dlp[pin,pin-curl-cffi]&quot;</p>
+<p># To install from master with homebrew:
+brew uninstall yt-dlp
+brew update &amp;&amp; brew install --HEAD yt-dlp</p>
+<p># To upgrade to latest master with homebrew if you&#x27;ve already installed with --HEAD:
+brew upgrade --fetch-HEAD yt-dlp</p>
+<p><a href="https://www.reddit.com/r/youtubedl/comments/1ydy18j/ytdlp_release_20261206/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>When did Vimeo.com make yt-dlp require logins?</title>
+      <link>https://www.reddit.com/r/youtubedl/comments/1yffkk4/when_did_vimeocom_make_ytdlp_require_logins/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/youtubedl/comments/1yffkk4/when_did_vimeocom_make_ytdlp_require_logins/</guid>
+      <comments>https://www.reddit.com/r/youtubedl/comments/1yffkk4/when_did_vimeocom_make_ytdlp_require_logins/</comments>
+      <pubDate>Mon, 07 Dec 2026 21:45:22 +0000</pubDate>
+      <dc:creator>u/antdude</dc:creator>
+      <description>$ ~/bin/yt-dlp/yt-dlpStable -U --embed-subs --sub-langs en https://vimeo.com/1253400309
+
+Latest version: stable@2026.12.06 from yt-dlp/yt-dlp
+
+yt-dlp is up to date (stable@2026.12.06 from yt-dlp/yt-dlp)
+
+[vimeo] Extracting URL: https://vimeo.com/1253400309
+
+[vimeo] 1253400309: Downloading webpage
+
+WARNING: [vimeo] The extractor is attempting impersonation, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+
+ERROR: [vimeo] 1253400309: The web client only works when logged-in. Use --cookies, --cookies-from-browser, --username and --password, --netrc-cmd, or --netrc (vimeo) to provide account credentials. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies
+
+Lame. :( I hope  youtube.com and others don't do that too for those who do not log in.</description>
+      <content:encoded><![CDATA[<p>$ ~/bin/yt-dlp/yt-dlpStable -U --embed-subs --sub-langs en https://vimeo.com/1253400309</p>
+<p>Latest version: stable@2026.12.06 from yt-dlp/yt-dlp</p>
+<p>yt-dlp is up to date (stable@2026.12.06 from yt-dlp/yt-dlp)</p>
+<p>[vimeo] Extracting URL: https://vimeo.com/1253400309</p>
+<p>[vimeo] 1253400309: Downloading webpage</p>
+<p>WARNING: [vimeo] The extractor is attempting impersonation, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies</p>
+<p>ERROR: [vimeo] 1253400309: The web client only works when logged-in. Use --cookies, --cookies-from-browser, --username and --password, --netrc-cmd, or --netrc (vimeo) to provide account credentials. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies</p>
+<p>Lame. :( I hope  youtube.com and others don&#x27;t do that too for those who do not log in.</p>
+<p><a href="https://www.reddit.com/r/youtubedl/comments/1yffkk4/when_did_vimeocom_make_ytdlp_require_logins/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I want to download a YouTube video in 4k but I keep getting “YouTube may have enabled the SABR-only streaming experiment for the current session” issue</title>
+      <link>https://www.reddit.com/r/youtubedl/comments/1yk3inx/i_want_to_download_a_youtube_video_in_4k_but_i/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/youtubedl/comments/1yk3inx/i_want_to_download_a_youtube_video_in_4k_but_i/</guid>
+      <comments>https://www.reddit.com/r/youtubedl/comments/1yk3inx/i_want_to_download_a_youtube_video_in_4k_but_i/</comments>
+      <pubDate>Sun, 13 Dec 2026 19:48:28 +0000</pubDate>
+      <dc:creator>u/Apexlegacy285</dc:creator>
+      <description>The YouTube video I want to download is in 4k however when I check the available formats it only goes up to 1080p in my CMD.
+
+The full warning was:
+
+“Some web_embedded client https formats have been skipped as they are missing a URL. YouTube may have enabled the SABR-only streaming experiment for the current session”
+
+I don’t know if this also matters but it did give me a message saying
+
+“This video is age-restricted , some formats may be missing without authentication” since it’s a R rated video game video
+
+I was able to actually download the video in 1080p, but I don’t know if this might also be what’s blocking 4k downloads. I also updated the downloader but the issue is still the same</description>
+      <content:encoded><![CDATA[<p>The YouTube video I want to download is in 4k however when I check the available formats it only goes up to 1080p in my CMD.</p>
+<p>The full warning was:</p>
+<p>“Some web_embedded client https formats have been skipped as they are missing a URL. YouTube may have enabled the SABR-only streaming experiment for the current session”</p>
+<p>I don’t know if this also matters but it did give me a message saying</p>
+<p>“This video is age-restricted , some formats may be missing without authentication” since it’s a R rated video game video</p>
+<p>I was able to actually download the video in 1080p, but I don’t know if this might also be what’s blocking 4k downloads. I also updated the downloader but the issue is still the same</p>
+<p><a href="https://www.reddit.com/r/youtubedl/comments/1yk3inx/i_want_to_download_a_youtube_video_in_4k_but_i/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Did anyone get in trouble with Google when using cookies to download from YT?</title>
+      <link>https://www.reddit.com/r/youtubedl/comments/1yusua2/did_anyone_get_in_trouble_with_google_when_using/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/youtubedl/comments/1yusua2/did_anyone_get_in_trouble_with_google_when_using/</guid>
+      <comments>https://www.reddit.com/r/youtubedl/comments/1yusua2/did_anyone_get_in_trouble_with_google_when_using/</comments>
+      <pubDate>Sun, 27 Dec 2026 13:49:09 +0000</pubDate>
+      <dc:creator>u/pe3141592k</dc:creator>
+      <description>If so, what exactly happened? Did your yt-dlp stop working with them, or did your whole Google Account get nuked?</description>
+      <content:encoded><![CDATA[<p>If so, what exactly happened? Did your yt-dlp stop working with them, or did your whole Google Account get nuked?</p>
+<p><a href="https://www.reddit.com/r/youtubedl/comments/1yusua2/did_anyone_get_in_trouble_with_google_when_using/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Show titles/URLs of failing downloads only?</title>
+      <link>https://www.reddit.com/r/youtubedl/comments/1yszmf4/show_titlesurls_of_failing_downloads_only/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/youtubedl/comments/1yszmf4/show_titlesurls_of_failing_downloads_only/</guid>
+      <comments>https://www.reddit.com/r/youtubedl/comments/1yszmf4/show_titlesurls_of_failing_downloads_only/</comments>
+      <pubDate>Fri, 25 Dec 2026 00:58:48 +0000</pubDate>
+      <dc:creator>u/scfw0x0f</dc:creator>
+      <description>I'm trying to download a long list of videos. A few of them are failing, but it's a *huge* list (thousands of videos). I'm using "--download-archive" and "--quiet --progress" flags already.
+
+Is there a way to show the titles or URLs only of the downloads that fail?</description>
+      <content:encoded><![CDATA[<p>I&#x27;m trying to download a long list of videos. A few of them are failing, but it&#x27;s a *huge* list (thousands of videos). I&#x27;m using &quot;--download-archive&quot; and &quot;--quiet --progress&quot; flags already.</p>
+<p>Is there a way to show the titles or URLs only of the downloads that fail?</p>
+<p><a href="https://www.reddit.com/r/youtubedl/comments/1yszmf4/show_titlesurls_of_failing_downloads_only/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How do I remove descriptions from audio?</title>
+      <link>https://www.reddit.com/r/youtubedl/comments/1ygb822/how_do_i_remove_descriptions_from_audio/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/youtubedl/comments/1ygb822/how_do_i_remove_descriptions_from_audio/</guid>
+      <comments>https://www.reddit.com/r/youtubedl/comments/1ygb822/how_do_i_remove_descriptions_from_audio/</comments>
+      <pubDate>Tue, 08 Dec 2026 23:15:07 +0000</pubDate>
+      <dc:creator>u/Luna_sNightmares</dc:creator>
+      <category>Answered</category>
+      <description>Laugh or not, but I just found out that my downloaded music from YT also have whole video descriptions and synopsis (no idea what it is honestly but it looks like copied and pasted video description). I'd like to keep the rest of the metadata like title, artist, album etc., just remove those descriptions and synopsis. They're just long and useless for me. How do I do that with my next downloads? Can I remove them from already downloaded files?</description>
+      <content:encoded><![CDATA[<p>Laugh or not, but I just found out that my downloaded music from YT also have whole video descriptions and synopsis (no idea what it is honestly but it looks like copied and pasted video description). I&#x27;d like to keep the rest of the metadata like title, artist, album etc., just remove those descriptions and synopsis. They&#x27;re just long and useless for me. How do I do that with my next downloads? Can I remove them from already downloaded files?</p>
+<p><a href="https://www.reddit.com/r/youtubedl/comments/1ygb822/how_do_i_remove_descriptions_from_audio/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Sometimes it works, sometimes it doesn't</title>
+      <link>https://www.reddit.com/r/youtubedl/comments/1yynnvi/sometimes_it_works_sometimes_it_doesnt/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/youtubedl/comments/1yynnvi/sometimes_it_works_sometimes_it_doesnt/</guid>
+      <comments>https://www.reddit.com/r/youtubedl/comments/1yynnvi/sometimes_it_works_sometimes_it_doesnt/</comments>
+      <pubDate>Fri, 01 Jan 2027 06:15:24 +0000</pubDate>
+      <dc:creator>u/Robanix</dc:creator>
+      <description>I'm trying to download videos and sometimes it works sometimes it doesn't. I always check for new versions of yt-dlp and update immediately. I don't download from a VPN or datacenter IP or anything like that. I don't download non stop. Even still, sometimes it works for me and sometimes it doesn't.
+
+I noticed that when it works, deno gets invoked and when it doesn't, deno doesn't get invoked and I get that "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication." How do I get deno to invoke every time? From what I've read, it gets invoked automatically, but something is preventing it from working on some days and I can't figure out what that factor is.</description>
+      <content:encoded><![CDATA[<p>I&#x27;m trying to download videos and sometimes it works sometimes it doesn&#x27;t. I always check for new versions of yt-dlp and update immediately. I don&#x27;t download from a VPN or datacenter IP or anything like that. I don&#x27;t download non stop. Even still, sometimes it works for me and sometimes it doesn&#x27;t.</p>
+<p>I noticed that when it works, deno gets invoked and when it doesn&#x27;t, deno doesn&#x27;t get invoked and I get that &quot;Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication.&quot; How do I get deno to invoke every time? From what I&#x27;ve read, it gets invoked automatically, but something is preventing it from working on some days and I can&#x27;t figure out what that factor is.</p>
+<p><a href="https://www.reddit.com/r/youtubedl/comments/1yynnvi/sometimes_it_works_sometimes_it_doesnt/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Downloaded audio has gaps in it</title>
+      <link>https://www.reddit.com/r/youtubedl/comments/1yn1csv/downloaded_audio_has_gaps_in_it/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/youtubedl/comments/1yn1csv/downloaded_audio_has_gaps_in_it/</guid>
+      <comments>https://www.reddit.com/r/youtubedl/comments/1yn1csv/downloaded_audio_has_gaps_in_it/</comments>
+      <pubDate>Thu, 17 Dec 2026 12:19:43 +0000</pubDate>
+      <dc:creator>u/11sono11</dc:creator>
+      <description>I want to download a streaming audio by yt-dlp. An M3U8 playlist file is available, so the segments being sent to the browser can be connected, but the output has short gaps at the segment borders. I tried with YT-DLP and FFMPEG, none joins them without the gaps. Why does it happen?
+
+I get errors like this during the grabbing:
+
+"[https @ 0067f880] No trailing CRLF found in HTTP header. Adding it."
+
+"[mp3 @ 0790c8c0] invalid concatenated file detected - using bitrate for duration"
+
+"[mp3float @ 0814e200] Header missing
+
+Error while decoding stream #0:0: Invalid data found when processing input"</description>
+      <content:encoded><![CDATA[<p>I want to download a streaming audio by yt-dlp. An M3U8 playlist file is available, so the segments being sent to the browser can be connected, but the output has short gaps at the segment borders. I tried with YT-DLP and FFMPEG, none joins them without the gaps. Why does it happen?</p>
+<p>I get errors like this during the grabbing:</p>
+<p>&quot;[https @ 0067f880] No trailing CRLF found in HTTP header. Adding it.&quot;</p>
+<p>&quot;[mp3 @ 0790c8c0] invalid concatenated file detected - using bitrate for duration&quot;</p>
+<p>&quot;[mp3float @ 0814e200] Header missing</p>
+<p>Error while decoding stream #0:0: Invalid data found when processing input&quot;</p>
+<p><a href="https://www.reddit.com/r/youtubedl/comments/1yn1csv/downloaded_audio_has_gaps_in_it/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Can someone give me a cheat sheet on downloading from other sites?</title>
+      <link>https://www.reddit.com/r/youtubedl/comments/1yldo68/can_someone_give_me_a_cheat_sheet_on_downloading/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/youtubedl/comments/1yldo68/can_someone_give_me_a_cheat_sheet_on_downloading/</guid>
+      <comments>https://www.reddit.com/r/youtubedl/comments/1yldo68/can_someone_give_me_a_cheat_sheet_on_downloading/</comments>
+      <pubDate>Tue, 15 Dec 2026 11:02:04 +0000</pubDate>
+      <dc:creator>u/jnpg</dc:creator>
+      <description>I got the thing downloaded
+
+I have downloaded Youtube mp3's and mp4's
+
+Their is a list of sites that I supposably can also download from, but I can't figure out how to do that. The main one i'm trying to figure out is downloading a show from PlayerFM</description>
+      <content:encoded><![CDATA[<p>I got the thing downloaded</p>
+<p>I have downloaded Youtube mp3&#x27;s and mp4&#x27;s</p>
+<p>Their is a list of sites that I supposably can also download from, but I can&#x27;t figure out how to do that. The main one i&#x27;m trying to figure out is downloading a show from PlayerFM</p>
+<p><a href="https://www.reddit.com/r/youtubedl/comments/1yldo68/can_someone_give_me_a_cheat_sheet_on_downloading/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

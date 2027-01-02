@@ -1,0 +1,623 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/leetcode: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/leetcode/top/?t=month</link>
+    <description>The highest-scoring posts on r/leetcode over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/leetcode</category>
+    <lastBuildDate>Sat, 02 Jan 2027 02:55:16 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/leetcode/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How to prep leetcode in 2026 (using AI)</title>
+      <link>https://www.reddit.com/r/leetcode/comments/1yc2h3q/how_to_prep_leetcode_in_2026_using_ai/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/leetcode/comments/1yc2h3q/how_to_prep_leetcode_in_2026_using_ai/</guid>
+      <comments>https://www.reddit.com/r/leetcode/comments/1yc2h3q/how_to_prep_leetcode_in_2026_using_ai/</comments>
+      <pubDate>Thu, 03 Dec 2026 19:07:08 +0000</pubDate>
+      <dc:creator>u/Spare-Stay-5684</dc:creator>
+      <category>Intervew Prep</category>
+      <description>A frequently asked question in this sub is how to prepare leetcode. Before AI, a common recommended strategy was to do this:
+
+Follow a roadmap like Neetcode 250
+
+Follow a roadmap like Neetcode 250
+
+Try each problem for 30-45 minutes
+
+Try each problem for 30-45 minutes
+
+Look at the solution if you can’t get it and study it
+
+Look at the solution if you can’t get it and study it
+
+This is basically what I did in college except I did more problems (around 600). Although I got good enough to get a big tech offer, I still felt very flaky on solving leetcode problems, and felt like it mostly just hinged on seeing an isomorphism of the problem before. I didn’t really have a solid intuition of the different patterns.
+
+I would know how to solve problems good enough for interviews but honestly how I wrote the code for the algos wasn’t optimal for absolutely crush the interview.
+
+About 6 months ago I was around 8 months out of college and hadn’t done lc since I graduated. This time I used an AI assisted strategy.
+
+I used AI to create a general curriculum to cover all lc concepts I needed an interview, and asked it to give me problems in each bucket.
+
+I used AI to create a general curriculum to cover all lc concepts I needed an interview, and asked it to give me problems in each bucket.
+
+For each concept/pattern, I asked AI to start me off with level 0 problems and work me up to the hardest problems.
+
+For each concept/pattern, I asked AI to start me off with level 0 problems and work me up to the hardest problems.
+
+I used to wait 30 minutes to 45 to solve a problem but honestly for these types of problems, if you have no clue how to solve it in 5 minutes you aren’t solving it in 30.
+
+I used to wait 30 minutes to 45 to solve a problem but honestly for these types of problems, if you have no clue how to solve it in 5 minutes you aren’t solving it in 30.
+
+Now, if I don’t know how to solve a problem, instead of looking up the solution, I ask AI to give me smaller/easier exercises that help me derive the answer on my own.
+
+With AI, I developed the cleanest way to code a problem in an interview.
+
+For example, with sliding window problems, in college I would always kind of re-derive the code on the spot and solutions were kind of wonky even if they worked (like I had to fiddle around with while loops and pointers). This time I internalized a simple coding template (really just invoking a for loop with updating a left pointer that I could easily apply with muscle memory).
+
+The result: interviews felt much easier this time and I went on streaks where I’d pass like 10-15 tech interviews in a row.
+
+I also applied this method to other interview formats like systems design.
+
+This strategy was for general prep, but when I interviewed at a specific company, I’d try to gather as much context on what that interview might specifically look like and used AI to generate a problem set to do in days leading up to that interview.
+
+I kind of compare this learning approach to things like training for a sport, or general human skills like learning to drive.
+
+It’s like practicing shooting a basketball. If your jumper is broke, you don’t fix it by just shooting a bunch of threes. You do form shots around the basket to develop form and touch, and then gradually move back to free throws etc. When learning to drive, they start you with basic exercises and you gradually increase the complexity.
+
+AI allowed me to more easily apply the same approach to leetcode.
+
+Disclaimer: not saying this strategy works for everyone, but just sharing an approach that helped me learn leetcode faster</description>
+      <content:encoded><![CDATA[<p>A frequently asked question in this sub is how to prepare leetcode. Before AI, a common recommended strategy was to do this:</p>
+<p>Follow a roadmap like Neetcode 250</p>
+<p>Follow a roadmap like Neetcode 250</p>
+<p>Try each problem for 30-45 minutes</p>
+<p>Try each problem for 30-45 minutes</p>
+<p>Look at the solution if you can’t get it and study it</p>
+<p>Look at the solution if you can’t get it and study it</p>
+<p>This is basically what I did in college except I did more problems (around 600). Although I got good enough to get a big tech offer, I still felt very flaky on solving leetcode problems, and felt like it mostly just hinged on seeing an isomorphism of the problem before. I didn’t really have a solid intuition of the different patterns.</p>
+<p>I would know how to solve problems good enough for interviews but honestly how I wrote the code for the algos wasn’t optimal for absolutely crush the interview.</p>
+<p>About 6 months ago I was around 8 months out of college and hadn’t done lc since I graduated. This time I used an AI assisted strategy.</p>
+<p>I used AI to create a general curriculum to cover all lc concepts I needed an interview, and asked it to give me problems in each bucket.</p>
+<p>I used AI to create a general curriculum to cover all lc concepts I needed an interview, and asked it to give me problems in each bucket.</p>
+<p>For each concept/pattern, I asked AI to start me off with level 0 problems and work me up to the hardest problems.</p>
+<p>For each concept/pattern, I asked AI to start me off with level 0 problems and work me up to the hardest problems.</p>
+<p>I used to wait 30 minutes to 45 to solve a problem but honestly for these types of problems, if you have no clue how to solve it in 5 minutes you aren’t solving it in 30.</p>
+<p>I used to wait 30 minutes to 45 to solve a problem but honestly for these types of problems, if you have no clue how to solve it in 5 minutes you aren’t solving it in 30.</p>
+<p>Now, if I don’t know how to solve a problem, instead of looking up the solution, I ask AI to give me smaller/easier exercises that help me derive the answer on my own.</p>
+<p>With AI, I developed the cleanest way to code a problem in an interview.</p>
+<p>For example, with sliding window problems, in college I would always kind of re-derive the code on the spot and solutions were kind of wonky even if they worked (like I had to fiddle around with while loops and pointers). This time I internalized a simple coding template (really just invoking a for loop with updating a left pointer that I could easily apply with muscle memory).</p>
+<p>The result: interviews felt much easier this time and I went on streaks where I’d pass like 10-15 tech interviews in a row.</p>
+<p>I also applied this method to other interview formats like systems design.</p>
+<p>This strategy was for general prep, but when I interviewed at a specific company, I’d try to gather as much context on what that interview might specifically look like and used AI to generate a problem set to do in days leading up to that interview.</p>
+<p>I kind of compare this learning approach to things like training for a sport, or general human skills like learning to drive.</p>
+<p>It’s like practicing shooting a basketball. If your jumper is broke, you don’t fix it by just shooting a bunch of threes. You do form shots around the basket to develop form and touch, and then gradually move back to free throws etc. When learning to drive, they start you with basic exercises and you gradually increase the complexity.</p>
+<p>AI allowed me to more easily apply the same approach to leetcode.</p>
+<p>Disclaimer: not saying this strategy works for everyone, but just sharing an approach that helped me learn leetcode faster</p>
+<p><a href="https://www.reddit.com/r/leetcode/comments/1yc2h3q/how_to_prep_leetcode_in_2026_using_ai/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>You still need to do leetcode if you want to be a software engineer….</title>
+      <link>https://www.reddit.com/r/leetcode/comments/1yxgjr8/you_still_need_to_do_leetcode_if_you_want_to_be_a/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/leetcode/comments/1yxgjr8/you_still_need_to_do_leetcode_if_you_want_to_be_a/</guid>
+      <comments>https://www.reddit.com/r/leetcode/comments/1yxgjr8/you_still_need_to_do_leetcode_if_you_want_to_be_a/</comments>
+      <pubDate>Wed, 30 Dec 2026 17:50:55 +0000</pubDate>
+      <dc:creator>u/EthicsAreOptional</dc:creator>
+      <category>Discussion</category>
+      <description>Forget about whether the engineers at the place you want to work are using AI all the time. There’s thousands of applicants applying to the same job as you. The most effective way of cutting down applicants is multiple rounds of leetcode. That’s all leetcode is, it’s not a measure of your intelligence, just a way to cut down the applicant pool.</description>
+      <content:encoded><![CDATA[<p>Forget about whether the engineers at the place you want to work are using AI all the time. There’s thousands of applicants applying to the same job as you. The most effective way of cutting down applicants is multiple rounds of leetcode. That’s all leetcode is, it’s not a measure of your intelligence, just a way to cut down the applicant pool.</p>
+<p><a href="https://www.reddit.com/r/leetcode/comments/1yxgjr8/you_still_need_to_do_leetcode_if_you_want_to_be_a/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>You can't solve a question from a pattern you've never seen.</title>
+      <link>https://www.reddit.com/r/leetcode/comments/1yppwuv/you_cant_solve_a_question_from_a_pattern_youve/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/leetcode/comments/1yppwuv/you_cant_solve_a_question_from_a_pattern_youve/</guid>
+      <comments>https://www.reddit.com/r/leetcode/comments/1yppwuv/you_cant_solve_a_question_from_a_pattern_youve/</comments>
+      <pubDate>Sun, 20 Dec 2026 21:45:07 +0000</pubDate>
+      <dc:creator>u/No_Locksmith4570</dc:creator>
+      <category>Discussion</category>
+      <description>And there are so many of them</description>
+      <content:encoded><![CDATA[<p>And there are so many of them</p>
+<p><a href="https://www.reddit.com/r/leetcode/comments/1yppwuv/you_cant_solve_a_question_from_a_pattern_youve/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Google team match sad truth</title>
+      <link>https://www.reddit.com/r/leetcode/comments/1yuzlyy/google_team_match_sad_truth/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/leetcode/comments/1yuzlyy/google_team_match_sad_truth/</guid>
+      <comments>https://www.reddit.com/r/leetcode/comments/1yuzlyy/google_team_match_sad_truth/</comments>
+      <pubDate>Sun, 27 Dec 2026 18:42:31 +0000</pubDate>
+      <dc:creator>u/IntelligentAd6805</dc:creator>
+      <category>Discussion</category>
+      <description>Google’s team matching is brutal, HOWEVER, if u aren’t getting a lot of team match calls. it’s prolly cuz u got a mediocre application
+
+Your interviews do matter a bit, but if ur resume is really good, your recruiter can easily use connections and put you into team match interviews</description>
+      <content:encoded><![CDATA[<p>Google’s team matching is brutal, HOWEVER, if u aren’t getting a lot of team match calls. it’s prolly cuz u got a mediocre application</p>
+<p>Your interviews do matter a bit, but if ur resume is really good, your recruiter can easily use connections and put you into team match interviews</p>
+<p><a href="https://www.reddit.com/r/leetcode/comments/1yuzlyy/google_team_match_sad_truth/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I (claude tbh) built a free interactive visualizer for all 75 LeetCode 75 problems (open source)</title>
+      <link>https://www.reddit.com/r/leetcode/comments/1yrscdr/i_claude_tbh_built_a_free_interactive_visualizer/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/leetcode/comments/1yrscdr/i_claude_tbh_built_a_free_interactive_visualizer/</guid>
+      <comments>https://www.reddit.com/r/leetcode/comments/1yrscdr/i_claude_tbh_built_a_free_interactive_visualizer/</comments>
+      <pubDate>Wed, 23 Dec 2026 12:35:54 +0000</pubDate>
+      <dc:creator>u/Economy_Comfort_6537</dc:creator>
+      <category>Intervew Prep</category>
+      <description>I've always felt that one of the hardest parts of learning DSA isn't understanding the code syntax. It's understanding what's actually happening inside an algorithm.
+
+You can read a solution, memorize the steps, and still struggle to visualize why it works.
+
+So I and claude built Leet Visual.
+
+https://www.leet-visual.app/
+
+It currently covers all 75 LeetCode 75 problems across 18 categories.
+
+What it includes:
+
+- Step-by-step algorithm animations.
+
+- Code highlighting synchronized with the visualization.
+
+- Java and Python implementations.
+
+- Play, pause, replay and speed controls.
+
+- No registration or subscription.
+
+- Open-source codebase.
+
+GitHub: https://github.com/pptyasar/leet-visual
+
+I'm building this as a free resource for people learning DSA.
+
+I'd particularly appreciate feedback on:
+
+Which algorithm is hardest for you to understand visually?
+
+Which algorithm is hardest for you to understand visually?
+
+What would make this more useful during interview preparation?
+
+What would make this more useful during interview preparation?
+
+Would you find custom code visualization useful?
+
+Would you find custom code visualization useful?
+
+This is an independent project, and I'm open to contributions and suggestions.</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve always felt that one of the hardest parts of learning DSA isn&#x27;t understanding the code syntax. It&#x27;s understanding what&#x27;s actually happening inside an algorithm.</p>
+<p>You can read a solution, memorize the steps, and still struggle to visualize why it works.</p>
+<p>So I and claude built Leet Visual.</p>
+<p>https://www.leet-visual.app/</p>
+<p>It currently covers all 75 LeetCode 75 problems across 18 categories.</p>
+<p>What it includes:</p>
+<p>- Step-by-step algorithm animations.</p>
+<p>- Code highlighting synchronized with the visualization.</p>
+<p>- Java and Python implementations.</p>
+<p>- Play, pause, replay and speed controls.</p>
+<p>- No registration or subscription.</p>
+<p>- Open-source codebase.</p>
+<p>GitHub: https://github.com/pptyasar/leet-visual</p>
+<p>I&#x27;m building this as a free resource for people learning DSA.</p>
+<p>I&#x27;d particularly appreciate feedback on:</p>
+<p>Which algorithm is hardest for you to understand visually?</p>
+<p>Which algorithm is hardest for you to understand visually?</p>
+<p>What would make this more useful during interview preparation?</p>
+<p>What would make this more useful during interview preparation?</p>
+<p>Would you find custom code visualization useful?</p>
+<p>Would you find custom code visualization useful?</p>
+<p>This is an independent project, and I&#x27;m open to contributions and suggestions.</p>
+<p><a href="https://www.reddit.com/r/leetcode/comments/1yrscdr/i_claude_tbh_built_a_free_interactive_visualizer/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Made it to Google L3 team matching after starting with little DSA background (London, cold apply)</title>
+      <link>https://www.reddit.com/r/leetcode/comments/1yuw67g/made_it_to_google_l3_team_matching_after_starting/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/leetcode/comments/1yuw67g/made_it_to_google_l3_team_matching_after_starting/</guid>
+      <comments>https://www.reddit.com/r/leetcode/comments/1yuw67g/made_it_to_google_l3_team_matching_after_starting/</comments>
+      <pubDate>Sun, 27 Dec 2026 16:18:58 +0000</pubDate>
+      <dc:creator>u/AdmirableRabbit6723</dc:creator>
+      <category>Intervew Prep</category>
+      <description>I just moved to team matching for an L3 SWE role at Google London. There's no offer yet so I'm not getting ahead of myself, though my recruiter said the interview feedback was very positive and expects matching to go well.
+
+Quick context: CS grad, 2 YOE, based in London, no visa sponsorship needed. I cold applied through the careers site.. My degree didn't have a DSA module, so I'd never actually sat down and studied it properly. Everything I knew I picked up on the job, and before starting my prep for this, I'd only done a few weeks of LeetCode on and off.
+
+TL;DR (if you only care about the prep)
+
+My prep would have been a lot shorter if I'd just done this from the start. I used LLMs to research what Google asks and put together a bank of questions and follow-ups, then loaded all of that into a Claude Project (ChatGPT works too now, I think they have feature parity). From there I'd start either a learning session or a mock interview, which ran a Google-style DSA round with follow-ups that kept getting harder until I got stuck. More details and the setup are in this Google doc: https://docs.google.com/document/d/e/2PACX-1vS--Y90b0qklDx-n47i9lQ02S91aTBj38aMmx03axLL8PkCX2d-oqK0DdeJG-em-aCtfgYk61QfotDN/pub
+
+What worked
+
+Learning the material first, then using AI for spotting gaps and final polish rather than trying to learn topics from scratch with it.
+
+Learning the material first, then using AI for spotting gaps and final polish rather than trying to learn topics from scratch with it.
+
+Practising in a Claude Project instead of the LeetCode editor. I'd let it pick from the bank (or paste a problem number), talk through it out loud, trace examples by hand, and write the code in a blank doc.
+
+Practising in a Claude Project instead of the LeetCode editor. I'd let it pick from the bank (or paste a problem number), talk through it out loud, trace examples by hand, and write the code in a blank doc.
+
+Using a follow-up bank with escalating difficulty so every problem went past "Accepted" until I hit my limit.
+
+Using a follow-up bank with escalating difficulty so every problem went past "Accepted" until I hit my limit.
+
+Exporting my LeetCode history and having AI audit where I actually kept failing.
+
+Exporting my LeetCode history and having AI audit where I actually kept failing.
+
+Saying out loud what changed from the base problem and what that breaks before coding a variant.
+
+Saying out loud what changed from the base problem and what that breaks before coding a variant.
+
+Having AI quiz me on theory, like why an algorithm works and when it breaks.
+
+Having AI quiz me on theory, like why an algorithm works and when it breaks.
+
+Reading written explanations instead of watching videos.
+
+Reading written explanations instead of watching videos.
+
+Mistakes I made
+
+Chasing problem count. Count doesn't mean anything if you can't solve a fresh question.
+
+Chasing problem count. Count doesn't mean anything if you can't solve a fresh question.
+
+Solving from muscle memory. A lot of my "solved" problems were just ones I'd seen before, so some topics only looked strong because I'd already ground through them.
+
+Solving from muscle memory. A lot of my "solved" problems were just ones I'd seen before, so some topics only looked strong because I'd already ground through them.
+
+Skipping brute force instead of building up from it.
+
+Skipping brute force instead of building up from it.
+
+Over-engineering my prep. I built trackers and recall schedules I barely touched, and kept rewriting my plan instead of just practising.
+
+Over-engineering my prep. I built trackers and recall schedules I barely touched, and kept rewriting my plan instead of just practising.
+
+The interviews
+
+Four assessed interviews in total: three technical and one Googleyness.
+
+Googleyness: Most guides just tell you to prep STAR stories, and you should definitely have 8 to 10 adaptable ones ready, but I only got one traditional "tell me about a time when..." question. Most of mine were hypotheticals and wildcard scenarios, so spend time practising how to think through unfamiliar situations out loud.
+
+Technicals: I won't share the exact questions, but they were typical LeetCode mediums phrased like a story. There's a specific format you're expected to follow (it's built into the mock prompt in the doc) and it's been covered everywhere online, so I won't go into it here.
+
+Actual advice
+
+1. Start earlyStart much earlier than you think you need to. Most of my stress came from trying to cram theory, coding, and mocks into a few weeks. What you should do depends on where you're starting:
+
+If you're new to DSA, go through a proper course that covers all the material and do something like the LeetCode 150 to build a submission history. Don't use AI to learn a topic for the first time. You can use any problem list, though doing it on LeetCode is handy because there's a CLI for exporting your submission history later. That gives the LLM a proper way to see which patterns you keep messing up, where you have very little practice (especially where that overlaps with likely questions), and where your gaps are.
+
+If you're new to DSA, go through a proper course that covers all the material and do something like the LeetCode 150 to build a submission history. Don't use AI to learn a topic for the first time. You can use any problem list, though doing it on LeetCode is handy because there's a CLI for exporting your submission history later. That gives the LLM a proper way to see which patterns you keep messing up, where you have very little practice (especially where that overlaps with likely questions), and where your gaps are.
+
+If you're brushing up, do a quick pass over every topic, export your LeetCode history, and feed it into Claude using the instructions in the doc to find your weak spots.
+
+If you're brushing up, do a quick pass over every topic, export your LeetCode history, and feed it into Claude using the instructions in the doc to find your weak spots.
+
+Either way, bring in the Claude Project after you've learnt the material.
+
+2. Research what the company asksBefore building anything, I looked into Google's topic mix. Graphs and trees come up about a third of the time, arrays and strings even more, and Google also really likes binary search on the answer.
+
+3. The Claude Project (the main thing)I started with a custom ChatGPT prompt and moved everything into a Claude Project. Solving silently in LeetCode trains the wrong habits because the topic tag gives away the pattern and the Submit button catches your bugs, neither of which you get in the interview.
+
+Default AI behaviour is pretty bad for mocks because it keeps spoiling the answer. A few rules made it actually useful:
+
+I have to lead. It gives me the problem with no unprompted hints, constraints, or edge cases. If I forget a clarifying question, I just miss it.
+
+I have to lead. It gives me the problem with no unprompted hints, constraints, or edge cases. If I forget a clarifying question, I just miss it.
+
+It goes one stage at a time (clarify, brute force, optimise, code, dry run, complexity, trade-offs, follow-ups) and gives feedback after each stage without leaking the next one.
+
+It goes one stage at a time (clarify, brute force, optimise, code, dry run, complexity, trade-offs, follow-ups) and gives feedback after each stage without leaking the next one.
+
+It stays hands-off while I code. It lets me finish talking, doesn't state complexities for me, and doesn't interrupt for small bugs so I have to catch them myself in the dry run.
+
+It stays hands-off while I code. It lets me finish talking, doesn't state complexities for me, and doesn't interrupt for small bugs so I have to catch them myself in the dry run.
+
+It has a learning mode for when I'm still building understanding, and a mock mode that runs like a real 45-minute interview with neutral time checks, all feedback held until the end, a code quality grade, and a hire rating from Strong No Hire to Strong Hire.
+
+It has a learning mode for when I'm still building understanding, and a mock mode that runs like a real 45-minute interview with neutral time checks, all feedback held until the end, a code quality grade, and a hire rating from Strong No Hire to Strong Hire.
+
+It tracks hints. Solving something alone and solving it after a heavy nudge are completely different, so the end-of-round feedback calls out which one happened.
+
+It tracks hints. Solving something alone and solving it after a heavy nudge are completely different, so the end-of-round feedback calls out which one happened.
+
+Every problem pulls from a follow-up bank (tighter space, streaming input, constraints removed, returning all answers instead of one) and keeps escalating through difficulty tiers until I hit my limit.
+
+Every problem pulls from a follow-up bank (tighter space, streaming input, constraints removed, returning all answers instead of one) and keeps escalating through difficulty tiers until I hit my limit.
+
+I did a lot of this by voice using audio transcription so I could think out loud and work on communication and abstraction without having to type everything out.
+
+4. Understand, don't memoriseIf you can only solve problems you've seen before, you're just memorising solutions. You need to know the theory well enough to reason through something you've never seen. I think of it like walking down a road in thick fog where you can't see your hand in front of you, just finding the way step by step.
+
+What helped was having one clear mental picture per topic. Backtracking only clicked for me when I saw each recursive call as a node in a decision tree, with its for loop as that node's branches. When I caught myself solving from muscle memory, I switched to unseen problems and forced myself to start with brute force before optimising so I wasn't just guessing. After each topic, I'd also have AI grill me on why an algorithm works and what breaks it (for sliding window, what happens with negative numbers or if the subarray isn't contiguous; for Dijkstra, why the greedy choice holds and why negative edges break it).
+
+5. Written explanations over videosVideos give you the feeling that you understand because someone walks you smoothly from A to B, and then a week later you open a fresh problem and draw a blank. Written explanations, even just the LeetCode editorials, make you trace the logic yourself. If you get stuck, take a small hint and retry before reading the full solution, and only open a video if the text genuinely isn't clicking.
+
+6. Audit your LeetCode historyI exported my full submission history with a CLI tool and gave it to Claude. It picked up things I hadn't noticed, like problems I'd done several times and literally got wrong in the exact same way every time because of old bad habits, plus plenty of "solved" problems where I'd submitted AI-fixed code and never actually understood it. Fixing the handful of mistakes you keep repeating is worth a lot more than grinding random new mediums.
+
+If you're planning to prep, start now, learn the material properly before testing yourself, and judge yourself by whether you can handle an unseen problem rather than your problem count.
+
+Happy to answer questions in the comments. Prompt and setup:  https://docs.google.com/document/d/e/2PACX-1vS--Y90b0qklDx-n47i9lQ02S91aTBj38aMmx03axLL8PkCX2d-oqK0DdeJG-em-aCtfgYk61QfotDN/pub</description>
+      <content:encoded><![CDATA[<p>I just moved to team matching for an L3 SWE role at Google London. There&#x27;s no offer yet so I&#x27;m not getting ahead of myself, though my recruiter said the interview feedback was very positive and expects matching to go well.</p>
+<p>Quick context: CS grad, 2 YOE, based in London, no visa sponsorship needed. I cold applied through the careers site.. My degree didn&#x27;t have a DSA module, so I&#x27;d never actually sat down and studied it properly. Everything I knew I picked up on the job, and before starting my prep for this, I&#x27;d only done a few weeks of LeetCode on and off.</p>
+<p>TL;DR (if you only care about the prep)</p>
+<p>My prep would have been a lot shorter if I&#x27;d just done this from the start. I used LLMs to research what Google asks and put together a bank of questions and follow-ups, then loaded all of that into a Claude Project (ChatGPT works too now, I think they have feature parity). From there I&#x27;d start either a learning session or a mock interview, which ran a Google-style DSA round with follow-ups that kept getting harder until I got stuck. More details and the setup are in this Google doc: https://docs.google.com/document/d/e/2PACX-1vS--Y90b0qklDx-n47i9lQ02S91aTBj38aMmx03axLL8PkCX2d-oqK0DdeJG-em-aCtfgYk61QfotDN/pub</p>
+<p>What worked</p>
+<p>Learning the material first, then using AI for spotting gaps and final polish rather than trying to learn topics from scratch with it.</p>
+<p>Learning the material first, then using AI for spotting gaps and final polish rather than trying to learn topics from scratch with it.</p>
+<p>Practising in a Claude Project instead of the LeetCode editor. I&#x27;d let it pick from the bank (or paste a problem number), talk through it out loud, trace examples by hand, and write the code in a blank doc.</p>
+<p>Practising in a Claude Project instead of the LeetCode editor. I&#x27;d let it pick from the bank (or paste a problem number), talk through it out loud, trace examples by hand, and write the code in a blank doc.</p>
+<p>Using a follow-up bank with escalating difficulty so every problem went past &quot;Accepted&quot; until I hit my limit.</p>
+<p>Using a follow-up bank with escalating difficulty so every problem went past &quot;Accepted&quot; until I hit my limit.</p>
+<p>Exporting my LeetCode history and having AI audit where I actually kept failing.</p>
+<p>Exporting my LeetCode history and having AI audit where I actually kept failing.</p>
+<p>Saying out loud what changed from the base problem and what that breaks before coding a variant.</p>
+<p>Saying out loud what changed from the base problem and what that breaks before coding a variant.</p>
+<p>Having AI quiz me on theory, like why an algorithm works and when it breaks.</p>
+<p>Having AI quiz me on theory, like why an algorithm works and when it breaks.</p>
+<p>Reading written explanations instead of watching videos.</p>
+<p>Reading written explanations instead of watching videos.</p>
+<p>Mistakes I made</p>
+<p>Chasing problem count. Count doesn&#x27;t mean anything if you can&#x27;t solve a fresh question.</p>
+<p>Chasing problem count. Count doesn&#x27;t mean anything if you can&#x27;t solve a fresh question.</p>
+<p>Solving from muscle memory. A lot of my &quot;solved&quot; problems were just ones I&#x27;d seen before, so some topics only looked strong because I&#x27;d already ground through them.</p>
+<p>Solving from muscle memory. A lot of my &quot;solved&quot; problems were just ones I&#x27;d seen before, so some topics only looked strong because I&#x27;d already ground through them.</p>
+<p>Skipping brute force instead of building up from it.</p>
+<p>Skipping brute force instead of building up from it.</p>
+<p>Over-engineering my prep. I built trackers and recall schedules I barely touched, and kept rewriting my plan instead of just practising.</p>
+<p>Over-engineering my prep. I built trackers and recall schedules I barely touched, and kept rewriting my plan instead of just practising.</p>
+<p>The interviews</p>
+<p>Four assessed interviews in total: three technical and one Googleyness.</p>
+<p>Googleyness: Most guides just tell you to prep STAR stories, and you should definitely have 8 to 10 adaptable ones ready, but I only got one traditional &quot;tell me about a time when...&quot; question. Most of mine were hypotheticals and wildcard scenarios, so spend time practising how to think through unfamiliar situations out loud.</p>
+<p>Technicals: I won&#x27;t share the exact questions, but they were typical LeetCode mediums phrased like a story. There&#x27;s a specific format you&#x27;re expected to follow (it&#x27;s built into the mock prompt in the doc) and it&#x27;s been covered everywhere online, so I won&#x27;t go into it here.</p>
+<p>Actual advice</p>
+<p>1. Start earlyStart much earlier than you think you need to. Most of my stress came from trying to cram theory, coding, and mocks into a few weeks. What you should do depends on where you&#x27;re starting:</p>
+<p>If you&#x27;re new to DSA, go through a proper course that covers all the material and do something like the LeetCode 150 to build a submission history. Don&#x27;t use AI to learn a topic for the first time. You can use any problem list, though doing it on LeetCode is handy because there&#x27;s a CLI for exporting your submission history later. That gives the LLM a proper way to see which patterns you keep messing up, where you have very little practice (especially where that overlaps with likely questions), and where your gaps are.</p>
+<p>If you&#x27;re new to DSA, go through a proper course that covers all the material and do something like the LeetCode 150 to build a submission history. Don&#x27;t use AI to learn a topic for the first time. You can use any problem list, though doing it on LeetCode is handy because there&#x27;s a CLI for exporting your submission history later. That gives the LLM a proper way to see which patterns you keep messing up, where you have very little practice (especially where that overlaps with likely questions), and where your gaps are.</p>
+<p>If you&#x27;re brushing up, do a quick pass over every topic, export your LeetCode history, and feed it into Claude using the instructions in the doc to find your weak spots.</p>
+<p>If you&#x27;re brushing up, do a quick pass over every topic, export your LeetCode history, and feed it into Claude using the instructions in the doc to find your weak spots.</p>
+<p>Either way, bring in the Claude Project after you&#x27;ve learnt the material.</p>
+<p>2. Research what the company asksBefore building anything, I looked into Google&#x27;s topic mix. Graphs and trees come up about a third of the time, arrays and strings even more, and Google also really likes binary search on the answer.</p>
+<p>3. The Claude Project (the main thing)I started with a custom ChatGPT prompt and moved everything into a Claude Project. Solving silently in LeetCode trains the wrong habits because the topic tag gives away the pattern and the Submit button catches your bugs, neither of which you get in the interview.</p>
+<p>Default AI behaviour is pretty bad for mocks because it keeps spoiling the answer. A few rules made it actually useful:</p>
+<p>I have to lead. It gives me the problem with no unprompted hints, constraints, or edge cases. If I forget a clarifying question, I just miss it.</p>
+<p>I have to lead. It gives me the problem with no unprompted hints, constraints, or edge cases. If I forget a clarifying question, I just miss it.</p>
+<p>It goes one stage at a time (clarify, brute force, optimise, code, dry run, complexity, trade-offs, follow-ups) and gives feedback after each stage without leaking the next one.</p>
+<p>It goes one stage at a time (clarify, brute force, optimise, code, dry run, complexity, trade-offs, follow-ups) and gives feedback after each stage without leaking the next one.</p>
+<p>It stays hands-off while I code. It lets me finish talking, doesn&#x27;t state complexities for me, and doesn&#x27;t interrupt for small bugs so I have to catch them myself in the dry run.</p>
+<p>It stays hands-off while I code. It lets me finish talking, doesn&#x27;t state complexities for me, and doesn&#x27;t interrupt for small bugs so I have to catch them myself in the dry run.</p>
+<p>It has a learning mode for when I&#x27;m still building understanding, and a mock mode that runs like a real 45-minute interview with neutral time checks, all feedback held until the end, a code quality grade, and a hire rating from Strong No Hire to Strong Hire.</p>
+<p>It has a learning mode for when I&#x27;m still building understanding, and a mock mode that runs like a real 45-minute interview with neutral time checks, all feedback held until the end, a code quality grade, and a hire rating from Strong No Hire to Strong Hire.</p>
+<p>It tracks hints. Solving something alone and solving it after a heavy nudge are completely different, so the end-of-round feedback calls out which one happened.</p>
+<p>It tracks hints. Solving something alone and solving it after a heavy nudge are completely different, so the end-of-round feedback calls out which one happened.</p>
+<p>Every problem pulls from a follow-up bank (tighter space, streaming input, constraints removed, returning all answers instead of one) and keeps escalating through difficulty tiers until I hit my limit.</p>
+<p>Every problem pulls from a follow-up bank (tighter space, streaming input, constraints removed, returning all answers instead of one) and keeps escalating through difficulty tiers until I hit my limit.</p>
+<p>I did a lot of this by voice using audio transcription so I could think out loud and work on communication and abstraction without having to type everything out.</p>
+<p>4. Understand, don&#x27;t memoriseIf you can only solve problems you&#x27;ve seen before, you&#x27;re just memorising solutions. You need to know the theory well enough to reason through something you&#x27;ve never seen. I think of it like walking down a road in thick fog where you can&#x27;t see your hand in front of you, just finding the way step by step.</p>
+<p>What helped was having one clear mental picture per topic. Backtracking only clicked for me when I saw each recursive call as a node in a decision tree, with its for loop as that node&#x27;s branches. When I caught myself solving from muscle memory, I switched to unseen problems and forced myself to start with brute force before optimising so I wasn&#x27;t just guessing. After each topic, I&#x27;d also have AI grill me on why an algorithm works and what breaks it (for sliding window, what happens with negative numbers or if the subarray isn&#x27;t contiguous; for Dijkstra, why the greedy choice holds and why negative edges break it).</p>
+<p>5. Written explanations over videosVideos give you the feeling that you understand because someone walks you smoothly from A to B, and then a week later you open a fresh problem and draw a blank. Written explanations, even just the LeetCode editorials, make you trace the logic yourself. If you get stuck, take a small hint and retry before reading the full solution, and only open a video if the text genuinely isn&#x27;t clicking.</p>
+<p>6. Audit your LeetCode historyI exported my full submission history with a CLI tool and gave it to Claude. It picked up things I hadn&#x27;t noticed, like problems I&#x27;d done several times and literally got wrong in the exact same way every time because of old bad habits, plus plenty of &quot;solved&quot; problems where I&#x27;d submitted AI-fixed code and never actually understood it. Fixing the handful of mistakes you keep repeating is worth a lot more than grinding random new mediums.</p>
+<p>If you&#x27;re planning to prep, start now, learn the material properly before testing yourself, and judge yourself by whether you can handle an unseen problem rather than your problem count.</p>
+<p>Happy to answer questions in the comments. Prompt and setup:  https://docs.google.com/document/d/e/2PACX-1vS--Y90b0qklDx-n47i9lQ02S91aTBj38aMmx03axLL8PkCX2d-oqK0DdeJG-em-aCtfgYk61QfotDN/pub</p>
+<p><a href="https://www.reddit.com/r/leetcode/comments/1yuw67g/made_it_to_google_l3_team_matching_after_starting/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Preparing for Google L5 in 3 Months – Looking for Advice</title>
+      <link>https://www.reddit.com/r/leetcode/comments/1yk3zne/preparing_for_google_l5_in_3_months_looking_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/leetcode/comments/1yk3zne/preparing_for_google_l5_in_3_months_looking_for/</guid>
+      <comments>https://www.reddit.com/r/leetcode/comments/1yk3zne/preparing_for_google_l5_in_3_months_looking_for/</comments>
+      <pubDate>Sun, 13 Dec 2026 20:08:32 +0000</pubDate>
+      <dc:creator>u/No_Indication9883</dc:creator>
+      <category>Question</category>
+      <description>I'm planning to target an L5 Software Engineer role at Google, US and have around 3 months to prepare.
+
+With so many resources available, I'm trying to focus on a few quality resources rather than jumping between too many.
+
+My current preparation plan:
+
+DSA: LeetCode
+
+DSA: LeetCode
+
+System Design: Hello Interview
+
+System Design: Hello Interview
+
+Googleyness/Behavioral: Haven't finalized resources yet.
+
+Googleyness/Behavioral: Haven't finalized resources yet.
+
+A few questions:
+
+Is Hello Interview sufficient for Google's L5 system design interviews, or would you recommend other resources?
+
+Is Hello Interview sufficient for Google's L5 system design interviews, or would you recommend other resources?
+
+Would practicing Google-tagged LeetCode questions from the last 3–6 months be enough, or should I follow a different strategy?
+
+Would practicing Google-tagged LeetCode questions from the last 3–6 months be enough, or should I follow a different strategy?
+
+What are some good resources for preparing for Googleyness and behavioral interviews?
+
+What are some good resources for preparing for Googleyness and behavioral interviews?
+
+Apart from DSA, System Design, and Googleyness, are there any other rounds I should prepare for?
+
+Apart from DSA, System Design, and Googleyness, are there any other rounds I should prepare for?
+
+For anyone who recently interviewed at Google doe SWE, what would you recommend focusing on during these 3 months?
+
+For anyone who recently interviewed at Google doe SWE, what would you recommend focusing on during these 3 months?
+
+I haven't interviewed in quite a while, so I'm also trying to get back into interview mode..
+
+Thanks in advance!</description>
+      <content:encoded><![CDATA[<p>I&#x27;m planning to target an L5 Software Engineer role at Google, US and have around 3 months to prepare.</p>
+<p>With so many resources available, I&#x27;m trying to focus on a few quality resources rather than jumping between too many.</p>
+<p>My current preparation plan:</p>
+<p>DSA: LeetCode</p>
+<p>DSA: LeetCode</p>
+<p>System Design: Hello Interview</p>
+<p>System Design: Hello Interview</p>
+<p>Googleyness/Behavioral: Haven&#x27;t finalized resources yet.</p>
+<p>Googleyness/Behavioral: Haven&#x27;t finalized resources yet.</p>
+<p>A few questions:</p>
+<p>Is Hello Interview sufficient for Google&#x27;s L5 system design interviews, or would you recommend other resources?</p>
+<p>Is Hello Interview sufficient for Google&#x27;s L5 system design interviews, or would you recommend other resources?</p>
+<p>Would practicing Google-tagged LeetCode questions from the last 3–6 months be enough, or should I follow a different strategy?</p>
+<p>Would practicing Google-tagged LeetCode questions from the last 3–6 months be enough, or should I follow a different strategy?</p>
+<p>What are some good resources for preparing for Googleyness and behavioral interviews?</p>
+<p>What are some good resources for preparing for Googleyness and behavioral interviews?</p>
+<p>Apart from DSA, System Design, and Googleyness, are there any other rounds I should prepare for?</p>
+<p>Apart from DSA, System Design, and Googleyness, are there any other rounds I should prepare for?</p>
+<p>For anyone who recently interviewed at Google doe SWE, what would you recommend focusing on during these 3 months?</p>
+<p>For anyone who recently interviewed at Google doe SWE, what would you recommend focusing on during these 3 months?</p>
+<p>I haven&#x27;t interviewed in quite a while, so I&#x27;m also trying to get back into interview mode..</p>
+<p>Thanks in advance!</p>
+<p><a href="https://www.reddit.com/r/leetcode/comments/1yk3zne/preparing_for_google_l5_in_3_months_looking_for/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Solved 400+ LeetCode problems but still can't solve unfamiliar problems independently. How do you develop problem-solving intuition?</title>
+      <link>https://www.reddit.com/r/leetcode/comments/1ymdhpn/solved_400_leetcode_problems_but_still_cant_solve/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/leetcode/comments/1ymdhpn/solved_400_leetcode_problems_but_still_cant_solve/</guid>
+      <comments>https://www.reddit.com/r/leetcode/comments/1ymdhpn/solved_400_leetcode_problems_but_still_cant_solve/</comments>
+      <pubDate>Wed, 16 Dec 2026 16:16:27 +0000</pubDate>
+      <dc:creator>u/HotScheme1754</dc:creator>
+      <category>Discussion</category>
+      <description>I'm a software engineer with around 3.5 years of experience, currently preparing for DSA interviews at top product-based companies.
+
+I've solved around 400 LeetCode problems, but I still struggle to solve unfamiliar problems independently. When I encounter a new problem, I often go completely blank and struggle to identify which approach or algorithm to use.
+
+Once I look at the solution, I can usually understand the logic, implement it myself, and explain the time and space complexity. However, when I encounter a slightly different problem, I struggle again.
+
+It feels like I'm memorizing solutions rather than actually developing problem-solving skills.
+
+I don't want to become a competitive programmer. My primary goal is to become good enough at problem-solving to crack technical interviews at companies like Google and Meta.
+
+For those who have genuinely become good at DSA:
+
+How did you develop problem-solving intuition?
+
+How did you develop problem-solving intuition?
+
+Was there a point when things suddenly started clicking for you?
+
+Was there a point when things suddenly started clicking for you?
+
+How long do you spend on a problem before looking at hints or solutions?
+
+How long do you spend on a problem before looking at hints or solutions?
+
+How do you study an algorithm so that you can apply it to unfamiliar problems?
+
+How do you study an algorithm so that you can apply it to unfamiliar problems?
+
+Are there any books, courses, or resources that significantly changed the way you approach problems?
+
+Are there any books, courses, or resources that significantly changed the way you approach problems?
+
+If you had to start your DSA preparation from scratch, what would you do differently?
+
+If you had to start your DSA preparation from scratch, what would you do differently?
+
+I'm willing to put in the time and effort, but I want to make sure I'm practising correctly rather than just increasing my LeetCode problem count.
+
+I'd really appreciate hearing about your personal experiences and what actually worked for you.
+
+Thanks in advance!</description>
+      <content:encoded><![CDATA[<p>I&#x27;m a software engineer with around 3.5 years of experience, currently preparing for DSA interviews at top product-based companies.</p>
+<p>I&#x27;ve solved around 400 LeetCode problems, but I still struggle to solve unfamiliar problems independently. When I encounter a new problem, I often go completely blank and struggle to identify which approach or algorithm to use.</p>
+<p>Once I look at the solution, I can usually understand the logic, implement it myself, and explain the time and space complexity. However, when I encounter a slightly different problem, I struggle again.</p>
+<p>It feels like I&#x27;m memorizing solutions rather than actually developing problem-solving skills.</p>
+<p>I don&#x27;t want to become a competitive programmer. My primary goal is to become good enough at problem-solving to crack technical interviews at companies like Google and Meta.</p>
+<p>For those who have genuinely become good at DSA:</p>
+<p>How did you develop problem-solving intuition?</p>
+<p>How did you develop problem-solving intuition?</p>
+<p>Was there a point when things suddenly started clicking for you?</p>
+<p>Was there a point when things suddenly started clicking for you?</p>
+<p>How long do you spend on a problem before looking at hints or solutions?</p>
+<p>How long do you spend on a problem before looking at hints or solutions?</p>
+<p>How do you study an algorithm so that you can apply it to unfamiliar problems?</p>
+<p>How do you study an algorithm so that you can apply it to unfamiliar problems?</p>
+<p>Are there any books, courses, or resources that significantly changed the way you approach problems?</p>
+<p>Are there any books, courses, or resources that significantly changed the way you approach problems?</p>
+<p>If you had to start your DSA preparation from scratch, what would you do differently?</p>
+<p>If you had to start your DSA preparation from scratch, what would you do differently?</p>
+<p>I&#x27;m willing to put in the time and effort, but I want to make sure I&#x27;m practising correctly rather than just increasing my LeetCode problem count.</p>
+<p>I&#x27;d really appreciate hearing about your personal experiences and what actually worked for you.</p>
+<p>Thanks in advance!</p>
+<p><a href="https://www.reddit.com/r/leetcode/comments/1ymdhpn/solved_400_leetcode_problems_but_still_cant_solve/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Is the leetcode difficulty in the US still medium/medium hard?</title>
+      <link>https://www.reddit.com/r/leetcode/comments/1ychcvq/is_the_leetcode_difficulty_in_the_us_still/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/leetcode/comments/1ychcvq/is_the_leetcode_difficulty_in_the_us_still/</guid>
+      <comments>https://www.reddit.com/r/leetcode/comments/1ychcvq/is_the_leetcode_difficulty_in_the_us_still/</comments>
+      <pubDate>Fri, 04 Dec 2026 06:39:40 +0000</pubDate>
+      <dc:creator>u/Fit_Succotash_6735</dc:creator>
+      <category>Discussion</category>
+      <description>Title basically. Is it still medium/medium hard or have we reached the asian level of craziness of consistent hards?</description>
+      <content:encoded><![CDATA[<p>Title basically. Is it still medium/medium hard or have we reached the asian level of craziness of consistent hards?</p>
+<p><a href="https://www.reddit.com/r/leetcode/comments/1ychcvq/is_the_leetcode_difficulty_in_the_us_still/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bombed my Google interview 2 years ago. Now interviewing again for L4. Any advice? (USA) 3YOE</title>
+      <link>https://www.reddit.com/r/leetcode/comments/1yliens/bombed_my_google_interview_2_years_ago_now/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/leetcode/comments/1yliens/bombed_my_google_interview_2_years_ago_now/</guid>
+      <comments>https://www.reddit.com/r/leetcode/comments/1yliens/bombed_my_google_interview_2_years_ago_now/</comments>
+      <pubDate>Tue, 15 Dec 2026 15:03:06 +0000</pubDate>
+      <dc:creator>u/Office_Mysterious</dc:creator>
+      <category>Discussion</category>
+      <description>I bombed my first Google interview two years ago, and since then I've put quite a bit of sweat into this Leetcode thing.
+
+I'm sharing my stats to give you guys an idea of how much effort I've put in since then.
+
+1122 problems solved (390 easy, 585 medium, 147 hard)
+
+1122 problems solved (390 easy, 585 medium, 147 hard)
+
+1888 submissions in 2025 with 287 active days
+
+1888 submissions in 2025 with 287 active days
+
+903 submissions in 2026 with 170 active days
+
+903 submissions in 2026 with 170 active days
+
+One thing I really like about Leetcode is that it naturally opens your brain and makes you explore other areas of computer science that you probably wouldn't have bothered learning otherwise. I've genuinely learned a lot.
+
+Fast forward to today, I have another Google interview coming up in January, this time for SWE III (L4). First round is Googliness + DSA.
+
+What's weird is that I feel way more prepared than I was two years ago, but I'm also way more terrified. Maybe it's because I now have a better understanding of what I don't know, and I'm expecting these interviews to be even harder.
+
+I am proud of how far I have come, and part of me is scared that I'll get a problem I can't solve despite all this preparation lol.
+
+For those who've recently interviewed at Google for L4, what would you focus on with about 3 weeks left? How was your experience with the coding and Googliness rounds?
+
+Honestly don't really know how to feel right now. Any advice would be appreciated.
+
+Thanks!</description>
+      <content:encoded><![CDATA[<p>I bombed my first Google interview two years ago, and since then I&#x27;ve put quite a bit of sweat into this Leetcode thing.</p>
+<p>I&#x27;m sharing my stats to give you guys an idea of how much effort I&#x27;ve put in since then.</p>
+<p>1122 problems solved (390 easy, 585 medium, 147 hard)</p>
+<p>1122 problems solved (390 easy, 585 medium, 147 hard)</p>
+<p>1888 submissions in 2025 with 287 active days</p>
+<p>1888 submissions in 2025 with 287 active days</p>
+<p>903 submissions in 2026 with 170 active days</p>
+<p>903 submissions in 2026 with 170 active days</p>
+<p>One thing I really like about Leetcode is that it naturally opens your brain and makes you explore other areas of computer science that you probably wouldn&#x27;t have bothered learning otherwise. I&#x27;ve genuinely learned a lot.</p>
+<p>Fast forward to today, I have another Google interview coming up in January, this time for SWE III (L4). First round is Googliness + DSA.</p>
+<p>What&#x27;s weird is that I feel way more prepared than I was two years ago, but I&#x27;m also way more terrified. Maybe it&#x27;s because I now have a better understanding of what I don&#x27;t know, and I&#x27;m expecting these interviews to be even harder.</p>
+<p>I am proud of how far I have come, and part of me is scared that I&#x27;ll get a problem I can&#x27;t solve despite all this preparation lol.</p>
+<p>For those who&#x27;ve recently interviewed at Google for L4, what would you focus on with about 3 weeks left? How was your experience with the coding and Googliness rounds?</p>
+<p>Honestly don&#x27;t really know how to feel right now. Any advice would be appreciated.</p>
+<p>Thanks!</p>
+<p><a href="https://www.reddit.com/r/leetcode/comments/1yliens/bombed_my_google_interview_2_years_ago_now/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

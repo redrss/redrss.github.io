@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/C_Programming: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/C_Programming/top/?t=week</link>
+    <description>The highest-scoring posts on r/C_Programming over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/C_Programming</category>
+    <lastBuildDate>Sat, 02 Jan 2027 19:07:03 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/c_programming/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>CHESS GAME FROM SCRATCH IN C (WITHOUT USING AI, NO AI SLOP)</title>
+      <link>https://www.reddit.com/r/C_Programming/comments/1yvujbf/chess_game_from_scratch_in_c_without_using_ai_no/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/C_Programming/comments/1yvujbf/chess_game_from_scratch_in_c_without_using_ai_no/</guid>
+      <comments>https://www.reddit.com/r/C_Programming/comments/1yvujbf/chess_game_from_scratch_in_c_without_using_ai_no/</comments>
+      <pubDate>Mon, 28 Dec 2026 19:30:15 +0000</pubDate>
+      <dc:creator>u/Sea-Assistant331</dc:creator>
+      <description>I’m aware that some parts of the code could have been implemented in a better or more optimal way. Even the way the chess pieces are represented is not necessarily the best approach. However, these were my own choices and attempts to make things work. I wanted to figure things out myself, experiment, make mistakes, and learn along the way, without using AI. It may not be the most efficient implementation, but it is my work and my attempt.
+
+GITHUB REPOSITORY: [HERE]
+
+THE MAIN FILE IS : C.c
+
+U CAN FIND MORE SHOWCASES INSIDE THE REPO.</description>
+      <content:encoded><![CDATA[<p>I’m aware that some parts of the code could have been implemented in a better or more optimal way. Even the way the chess pieces are represented is not necessarily the best approach. However, these were my own choices and attempts to make things work. I wanted to figure things out myself, experiment, make mistakes, and learn along the way, without using AI. It may not be the most efficient implementation, but it is my work and my attempt.</p>
+<p>GITHUB REPOSITORY: [HERE]</p>
+<p>THE MAIN FILE IS : C.c</p>
+<p>U CAN FIND MORE SHOWCASES INSIDE THE REPO.</p>
+<p><a href="https://www.reddit.com/r/C_Programming/comments/1yvujbf/chess_game_from_scratch_in_c_without_using_ai_no/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>C Indefensibles</title>
+      <link>https://www.reddit.com/r/C_Programming/comments/1ywe7jv/c_indefensibles/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/C_Programming/comments/1ywe7jv/c_indefensibles/</guid>
+      <comments>https://www.reddit.com/r/C_Programming/comments/1ywe7jv/c_indefensibles/</comments>
+      <pubDate>Tue, 29 Dec 2026 11:53:29 +0000</pubDate>
+      <dc:creator>u/willenberg42</dc:creator>
+      <description>[I'm sure this has been litigated and relitigated here, on Usenet and on Stack Overflow before, but I need to get this off my chest ONCE]
+
+I've been teaching introductory C programming to first-semester ECE students for years and I do it with gusto - explaining why it works the way it does, with a peek at computer and memory models and assembly, and exploring it's strengths and limitations, with a mention of how other languages build on it or deliberately do things differently.
+
+However, there's just a few small design choices in Standard C that I cannot in good conscience defend, where I am basically saying "Sorry, this is dumb and I'm not going to defend it, but you've got to know and remember it anyway to have the complete picture". I am not talking about other paradigms, why C++ or Java or Python or Haskell are better because of entirely different approaches.
+
+These are the ones that I can remember off the top of my head:
+
+No binary literals and format specifiers:For a close-to-the-metal language with plenty of embedded usage that offers hex and octal literals, not being able to use 0b1011, or %b in stdio functions, is bonkers.
+
+No binary literals and format specifiers:For a close-to-the-metal language with plenty of embedded usage that offers hex and octal literals, not being able to use 0b1011, or %b in stdio functions, is bonkers.
+
+1b) Also, 0 as an octal prefix instead of 0o like 0x?? What a dumb choice, ignoring mathematical consensus that prefixing zeroes to numbers does not change their value. Here, it just traps beginners into writing octals instead of decimals, something no one born after 1975 would want to.
+
+2) switch..case syntax:Give C kudos for actually implenting fairly structured programming, whatever Niklaus Wirth might have said (may he rest in peace - I've learned and used Pascal and Delphi for a long time, maybe that's part of my problem).switch..case is where I get that its syntax is a cheap adaption from common assembly patterns, and that it allows some cheap "all of the above" hacks.But for consistency with all other C control structures, it should ditch (quasi-)mandatory breaks for single-statement or {}-Block syntax behind every case/default.
+
+3) * belonging to the name, not the type, in pointer declaration.Just to be able to declare both regular variables and pointers in the same line, the definitionint *A, B;declares an int pointer A and an int B. It's not about the spaces, of course, I could write itint* A, B;and it would just be a bit extra confusing. I still do that in function arguments to make my point.That second line (and, obviously, the first, too) SHOULD declare two int pointers A and B in a sane world.3b) It does not get less confusing when we declare constant pointers vs. pointers to constants - many examples even useint *const awith the space on the left for the former to spite the rest of us.
+
+4) Lastly, inconsistentvoid* malloc(size_t bytes);   vs.void* calloc(size_t elements, size_t size);prototypes (see what I did there with the * ?). Some will defend this as a half-hearted attempted at weak-tea typing, but really, it does not afford calloc() any useful extra information, just some extra multiplying to do. On the other hand, it creates massive inconsistency with malloc() and realloc().
+
+Well, these are the ones I can remember for my bored post-holiday rant.a) What Standard C feature is indefensible to you?b) Care to educate the 99th moron (me) while feature X makes total sense and we just don't get it?</description>
+      <content:encoded><![CDATA[<p>[I&#x27;m sure this has been litigated and relitigated here, on Usenet and on Stack Overflow before, but I need to get this off my chest ONCE]</p>
+<p>I&#x27;ve been teaching introductory C programming to first-semester ECE students for years and I do it with gusto - explaining why it works the way it does, with a peek at computer and memory models and assembly, and exploring it&#x27;s strengths and limitations, with a mention of how other languages build on it or deliberately do things differently.</p>
+<p>However, there&#x27;s just a few small design choices in Standard C that I cannot in good conscience defend, where I am basically saying &quot;Sorry, this is dumb and I&#x27;m not going to defend it, but you&#x27;ve got to know and remember it anyway to have the complete picture&quot;. I am not talking about other paradigms, why C++ or Java or Python or Haskell are better because of entirely different approaches.</p>
+<p>These are the ones that I can remember off the top of my head:</p>
+<p>No binary literals and format specifiers:For a close-to-the-metal language with plenty of embedded usage that offers hex and octal literals, not being able to use 0b1011, or %b in stdio functions, is bonkers.</p>
+<p>No binary literals and format specifiers:For a close-to-the-metal language with plenty of embedded usage that offers hex and octal literals, not being able to use 0b1011, or %b in stdio functions, is bonkers.</p>
+<p>1b) Also, 0 as an octal prefix instead of 0o like 0x?? What a dumb choice, ignoring mathematical consensus that prefixing zeroes to numbers does not change their value. Here, it just traps beginners into writing octals instead of decimals, something no one born after 1975 would want to.</p>
+<p>2) switch..case syntax:Give C kudos for actually implenting fairly structured programming, whatever Niklaus Wirth might have said (may he rest in peace - I&#x27;ve learned and used Pascal and Delphi for a long time, maybe that&#x27;s part of my problem).switch..case is where I get that its syntax is a cheap adaption from common assembly patterns, and that it allows some cheap &quot;all of the above&quot; hacks.But for consistency with all other C control structures, it should ditch (quasi-)mandatory breaks for single-statement or {}-Block syntax behind every case/default.</p>
+<p>3) * belonging to the name, not the type, in pointer declaration.Just to be able to declare both regular variables and pointers in the same line, the definitionint *A, B;declares an int pointer A and an int B. It&#x27;s not about the spaces, of course, I could write itint* A, B;and it would just be a bit extra confusing. I still do that in function arguments to make my point.That second line (and, obviously, the first, too) SHOULD declare two int pointers A and B in a sane world.3b) It does not get less confusing when we declare constant pointers vs. pointers to constants - many examples even useint *const awith the space on the left for the former to spite the rest of us.</p>
+<p>4) Lastly, inconsistentvoid* malloc(size_t bytes);   vs.void* calloc(size_t elements, size_t size);prototypes (see what I did there with the * ?). Some will defend this as a half-hearted attempted at weak-tea typing, but really, it does not afford calloc() any useful extra information, just some extra multiplying to do. On the other hand, it creates massive inconsistency with malloc() and realloc().</p>
+<p>Well, these are the ones I can remember for my bored post-holiday rant.a) What Standard C feature is indefensible to you?b) Care to educate the 99th moron (me) while feature X makes total sense and we just don&#x27;t get it?</p>
+<p><a href="https://www.reddit.com/r/C_Programming/comments/1ywe7jv/c_indefensibles/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Writing a compiler out of spite so I can write games for my own CPU in C99</title>
+      <link>https://www.reddit.com/r/C_Programming/comments/1yy6p8f/writing_a_compiler_out_of_spite_so_i_can_write/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/C_Programming/comments/1yy6p8f/writing_a_compiler_out_of_spite_so_i_can_write/</guid>
+      <comments>https://www.reddit.com/r/C_Programming/comments/1yy6p8f/writing_a_compiler_out_of_spite_so_i_can_write/</comments>
+      <pubDate>Thu, 31 Dec 2026 15:32:20 +0000</pubDate>
+      <dc:creator>u/AnnoyingMemer</dc:creator>
+      <category>Project</category>
+      <description>Writing a compiler out of spite so I can write games for my own CPU in C99</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/ChristosMaragkos/fancc">github.com</a></p>
+<p><a href="https://www.reddit.com/r/C_Programming/comments/1yy6p8f/writing_a_compiler_out_of_spite_so_i_can_write/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Where do arena allocators actually fall short in real-world C code?</title>
+      <link>https://www.reddit.com/r/C_Programming/comments/1yuus00/where_do_arena_allocators_actually_fall_short_in/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/C_Programming/comments/1yuus00/where_do_arena_allocators_actually_fall_short_in/</guid>
+      <comments>https://www.reddit.com/r/C_Programming/comments/1yuus00/where_do_arena_allocators_actually_fall_short_in/</comments>
+      <pubDate>Sun, 27 Dec 2026 15:18:23 +0000</pubDate>
+      <dc:creator>u/rusty_rattle_snake</dc:creator>
+      <category>Discussion</category>
+      <description>Arenas get a lot of praise for simplifying lifetimes and cutting down free() bookkeeping, especially for per-request or per-frame work.
+
+For those using them in larger or long-running C codebases, where have they actually caused friction? Curious about real cases (mixed lifetimes, growing containers, memory bloat, third-party libraries, debugging, etc.) where you had to work around them or fall back to malloc or pools.</description>
+      <content:encoded><![CDATA[<p>Arenas get a lot of praise for simplifying lifetimes and cutting down free() bookkeeping, especially for per-request or per-frame work.</p>
+<p>For those using them in larger or long-running C codebases, where have they actually caused friction? Curious about real cases (mixed lifetimes, growing containers, memory bloat, third-party libraries, debugging, etc.) where you had to work around them or fall back to malloc or pools.</p>
+<p><a href="https://www.reddit.com/r/C_Programming/comments/1yuus00/where_do_arena_allocators_actually_fall_short_in/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>A 17 year old macOS bug</title>
+      <link>https://www.reddit.com/r/C_Programming/comments/1yvhr18/a_17_year_old_macos_bug/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/C_Programming/comments/1yvhr18/a_17_year_old_macos_bug/</guid>
+      <comments>https://www.reddit.com/r/C_Programming/comments/1yvhr18/a_17_year_old_macos_bug/</comments>
+      <pubDate>Mon, 28 Dec 2026 09:48:46 +0000</pubDate>
+      <dc:creator>u/Xadartt</dc:creator>
+      <description>A 17 year old macOS bug</description>
+      <content:encoded><![CDATA[<p><a href="https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug">blog.yossarian.net</a></p>
+<p><a href="https://www.reddit.com/r/C_Programming/comments/1yvhr18/a_17_year_old_macos_bug/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Context switching between two/multiple programs</title>
+      <link>https://www.reddit.com/r/C_Programming/comments/1yva0un/context_switching_between_twomultiple_programs/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/C_Programming/comments/1yva0un/context_switching_between_twomultiple_programs/</guid>
+      <comments>https://www.reddit.com/r/C_Programming/comments/1yva0un/context_switching_between_twomultiple_programs/</comments>
+      <pubDate>Mon, 28 Dec 2026 02:32:54 +0000</pubDate>
+      <dc:creator>u/Impressive_Gur_471</dc:creator>
+      <description>[Not necessarily a C question, but indirectly related as it is an OS question.]
+
+Suppose there are two programs, A and B, running "simultaneously". Both have reached a point in their running where they are calling a function for which an argument is passed via, say, edi register.
+
+(1) What in the OS ensures that the edi contents of one program is not confused with edi register of the another program?
+
+(2) Suppose the OS takes the contents of all registers arising from Program A and stores it in "some place" (assuming the CPU does time sharing) and loads the contents of Program B (from "some place" to the registers), what exactly is this "some place" ? Is this the RAM or is it something else in the CPU?
+
+(3) How is it guaranteed that Step (2) [context switching] is atomic in the sense that there is no garbage value that can ever creep in?</description>
+      <content:encoded><![CDATA[<p>[Not necessarily a C question, but indirectly related as it is an OS question.]</p>
+<p>Suppose there are two programs, A and B, running &quot;simultaneously&quot;. Both have reached a point in their running where they are calling a function for which an argument is passed via, say, edi register.</p>
+<p>(1) What in the OS ensures that the edi contents of one program is not confused with edi register of the another program?</p>
+<p>(2) Suppose the OS takes the contents of all registers arising from Program A and stores it in &quot;some place&quot; (assuming the CPU does time sharing) and loads the contents of Program B (from &quot;some place&quot; to the registers), what exactly is this &quot;some place&quot; ? Is this the RAM or is it something else in the CPU?</p>
+<p>(3) How is it guaranteed that Step (2) [context switching] is atomic in the sense that there is no garbage value that can ever creep in?</p>
+<p><a href="https://www.reddit.com/r/C_Programming/comments/1yva0un/context_switching_between_twomultiple_programs/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Other books recommendations to further hone my C knowledge (beginner)</title>
+      <link>https://www.reddit.com/r/C_Programming/comments/1yxit2g/other_books_recommendations_to_further_hone_my_c/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/C_Programming/comments/1yxit2g/other_books_recommendations_to_further_hone_my_c/</guid>
+      <comments>https://www.reddit.com/r/C_Programming/comments/1yxit2g/other_books_recommendations_to_further_hone_my_c/</comments>
+      <pubDate>Wed, 30 Dec 2026 19:18:54 +0000</pubDate>
+      <dc:creator>u/Hhfwwwc</dc:creator>
+      <category>Question</category>
+      <description>Hello everyone,
+
+I recently finished reading C Programming: A Modern Approach (2nd Edition) by K. N. King, and I'm looking for recommendations on what to read next.
+
+Are there any books you'd recommend that build on the concepts covered in this book and help deepen my understanding of C, particularly in areas like advanced programming techniques, memory management, and writing efficient, well-structured code?
+
+Thanks.</description>
+      <content:encoded><![CDATA[<p>Hello everyone,</p>
+<p>I recently finished reading C Programming: A Modern Approach (2nd Edition) by K. N. King, and I&#x27;m looking for recommendations on what to read next.</p>
+<p>Are there any books you&#x27;d recommend that build on the concepts covered in this book and help deepen my understanding of C, particularly in areas like advanced programming techniques, memory management, and writing efficient, well-structured code?</p>
+<p>Thanks.</p>
+<p><a href="https://www.reddit.com/r/C_Programming/comments/1yxit2g/other_books_recommendations_to_further_hone_my_c/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Question on lock free programming example</title>
+      <link>https://www.reddit.com/r/C_Programming/comments/1yx1sb7/question_on_lock_free_programming_example/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/C_Programming/comments/1yx1sb7/question_on_lock_free_programming_example/</guid>
+      <comments>https://www.reddit.com/r/C_Programming/comments/1yx1sb7/question_on_lock_free_programming_example/</comments>
+      <pubDate>Wed, 30 Dec 2026 05:15:13 +0000</pubDate>
+      <dc:creator>u/Impressive_Gur_471</dc:creator>
+      <description>I am going through the following: https://xorvoid.com/lockfree_programming_a_mental_model.html
+
+There, the author gives the following code:
+
+int *ptr_to_shared_1;  // init: *ptr_to_shared_1 == 0
+int *ptr_to_shared_2;  // init: *ptr_to_shared_2 == 0
+
+void thread_1()
+{
+  *ptr_to shared_1 = 1;
+  printf("value_2: %d\n", *ptr_to_shared_2);
+}
+
+void thread_2()
+{
+  *ptr_to shared_2 = 1;
+  printf("value_1: %d\n", *ptr_to_shared_1);
+}
+
+and states the following can likely be the output
+
+value_1: 0
+value_2: 0
+
+I am having a difficult time wrapping my head around this. In my understanding, the threads can be in the following states simultaneously (there could be other states as well):
+
+T1: printf done (so store done), T2: store not yet started -- output will be value_2: 0 value_1: 1
+
+T1: printf done (so store done), T2: store done -- output will be value_2:1 value_1: 1
+
+T1: store not yet started, T2: printf done (so store done) -- output will be value_2: 1 value_1: 0
+
+T1: store done, T2: printf done (so store done) -- output will be value_2: 1 value_1: 1
+
+In neither of these cases am I able to reach the conclusion which the author does that 0 0 will be most likely obtained. If printf is done in a thread, does it not automatically mean that the previous statement, which is the store, is complete?
+
+Any help in trying to understand the argument is appreciated.</description>
+      <content:encoded><![CDATA[<p>I am going through the following: https://xorvoid.com/lockfree_programming_a_mental_model.html</p>
+<p>There, the author gives the following code:</p>
+<p>int *ptr_to_shared_1;  // init: *ptr_to_shared_1 == 0
+int *ptr_to_shared_2;  // init: *ptr_to_shared_2 == 0</p>
+<p>void thread_1()
+{
+  *ptr_to shared_1 = 1;
+  printf(&quot;value_2: %d\n&quot;, *ptr_to_shared_2);
+}</p>
+<p>void thread_2()
+{
+  *ptr_to shared_2 = 1;
+  printf(&quot;value_1: %d\n&quot;, *ptr_to_shared_1);
+}</p>
+<p>and states the following can likely be the output</p>
+<p>value_1: 0
+value_2: 0</p>
+<p>I am having a difficult time wrapping my head around this. In my understanding, the threads can be in the following states simultaneously (there could be other states as well):</p>
+<p>T1: printf done (so store done), T2: store not yet started -- output will be value_2: 0 value_1: 1</p>
+<p>T1: printf done (so store done), T2: store done -- output will be value_2:1 value_1: 1</p>
+<p>T1: store not yet started, T2: printf done (so store done) -- output will be value_2: 1 value_1: 0</p>
+<p>T1: store done, T2: printf done (so store done) -- output will be value_2: 1 value_1: 1</p>
+<p>In neither of these cases am I able to reach the conclusion which the author does that 0 0 will be most likely obtained. If printf is done in a thread, does it not automatically mean that the previous statement, which is the store, is complete?</p>
+<p>Any help in trying to understand the argument is appreciated.</p>
+<p><a href="https://www.reddit.com/r/C_Programming/comments/1yx1sb7/question_on_lock_free_programming_example/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>A dual-header plotting library in C99 with an stb backend</title>
+      <link>https://www.reddit.com/r/C_Programming/comments/1yzm3uf/a_dualheader_plotting_library_in_c99_with_an_stb/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/C_Programming/comments/1yzm3uf/a_dualheader_plotting_library_in_c99_with_an_stb/</guid>
+      <comments>https://www.reddit.com/r/C_Programming/comments/1yzm3uf/a_dualheader_plotting_library_in_c99_with_an_stb/</comments>
+      <pubDate>Sat, 02 Jan 2027 12:34:28 +0000</pubDate>
+      <dc:creator>u/orthogonal-proj</dc:creator>
+      <description>I've been working on a simple plotting library in C99. I wrote all about it on my blog. The code is here.
+
+Hope you find it interesting/useful. I'm always open to feedback and ideas.
+
+AI disclaimer: I don't use any AI for either code or prose.</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve been working on a simple plotting library in C99. I wrote all about it on my blog. The code is here.</p>
+<p>Hope you find it interesting/useful. I&#x27;m always open to feedback and ideas.</p>
+<p>AI disclaimer: I don&#x27;t use any AI for either code or prose.</p>
+<p><a href="https://www.reddit.com/r/C_Programming/comments/1yzm3uf/a_dualheader_plotting_library_in_c99_with_an_stb/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Wrote a CHIP-8 emulator that runs entirely on the terminal</title>
+      <link>https://www.reddit.com/r/C_Programming/comments/1yxg9de/wrote_a_chip8_emulator_that_runs_entirely_on_the/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/C_Programming/comments/1yxg9de/wrote_a_chip8_emulator_that_runs_entirely_on_the/</guid>
+      <comments>https://www.reddit.com/r/C_Programming/comments/1yxg9de/wrote_a_chip8_emulator_that_runs_entirely_on_the/</comments>
+      <pubDate>Wed, 30 Dec 2026 17:39:25 +0000</pubDate>
+      <dc:creator>u/MinecraftEngineer098</dc:creator>
+      <category>Project</category>
+      <description>Wrote a CHIP-8 emulator that runs entirely on the terminal</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/2sid-code/chip-8-emu/releases">github.com</a></p>
+<p><a href="https://www.reddit.com/r/C_Programming/comments/1yxg9de/wrote_a_chip8_emulator_that_runs_entirely_on_the/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

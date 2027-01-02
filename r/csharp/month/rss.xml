@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/csharp: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/csharp/top/?t=month</link>
+    <description>The highest-scoring posts on r/csharp over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/csharp</category>
+    <lastBuildDate>Sat, 02 Jan 2027 08:44:49 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/csharp/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>That’s quite a nutshell</title>
+      <link>https://www.reddit.com/r/csharp/comments/1ygnrr5/thats_quite_a_nutshell/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/csharp/comments/1ygnrr5/thats_quite_a_nutshell/</guid>
+      <comments>https://www.reddit.com/r/csharp/comments/1ygnrr5/thats_quite_a_nutshell/</comments>
+      <pubDate>Wed, 09 Dec 2026 11:22:36 +0000</pubDate>
+      <dc:creator>u/OrcCyborg</dc:creator>
+      <category>Fun</category>
+      <description>That’s quite a nutshell</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/4hncz17kqi6i1.jpeg" alt="That’s quite a nutshell"></p>
+<p><a href="https://www.reddit.com/r/csharp/comments/1ygnrr5/thats_quite_a_nutshell/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/4hncz17kqi6i1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/4hncz17kqi6i1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/4hncz17kqi6i1.jpeg"/>
+    </item>
+    <item>
+      <title>Unpopular opinion: single implementation interfaces are a ceremony, not architecture</title>
+      <link>https://www.reddit.com/r/csharp/comments/1ymhn3a/unpopular_opinion_single_implementation/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/csharp/comments/1ymhn3a/unpopular_opinion_single_implementation/</guid>
+      <comments>https://www.reddit.com/r/csharp/comments/1ymhn3a/unpopular_opinion_single_implementation/</comments>
+      <pubDate>Wed, 16 Dec 2026 19:02:10 +0000</pubDate>
+      <dc:creator>u/ButtonHorror5181</dc:creator>
+      <category>Discussion</category>
+      <description>Every project I've worked on has IUserService + UserService, IOrderService + OrderService, IInvoiceService + InvoiceService… and NOT ONE of them has a second implementation, ever!"But testability!" Moq can mock virtual methods. NSubstitute too."But DI!" The container resolves concrete classes just fine."But what if we need to swap it later?" You won't. And if you do, extracting an interface is literally one click in Rider/VS.Meanwhile every F12 sends me to an interface instead of the actual code, and every new feature means editing two files.I'm convinced 80% of these interfaces exist because some tutorial in 2014 did it and nobody questioned it since. It's cargo cult with extra steps.Rant over, change my mind.</description>
+      <content:encoded><![CDATA[<p>Every project I&#x27;ve worked on has IUserService + UserService, IOrderService + OrderService, IInvoiceService + InvoiceService… and NOT ONE of them has a second implementation, ever!&quot;But testability!&quot; Moq can mock virtual methods. NSubstitute too.&quot;But DI!&quot; The container resolves concrete classes just fine.&quot;But what if we need to swap it later?&quot; You won&#x27;t. And if you do, extracting an interface is literally one click in Rider/VS.Meanwhile every F12 sends me to an interface instead of the actual code, and every new feature means editing two files.I&#x27;m convinced 80% of these interfaces exist because some tutorial in 2014 did it and nobody questioned it since. It&#x27;s cargo cult with extra steps.Rant over, change my mind.</p>
+<p><a href="https://www.reddit.com/r/csharp/comments/1ymhn3a/unpopular_opinion_single_implementation/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>David Fowler is leaving Microsoft after 18 years. I made a thank-you card the .NET community can sign</title>
+      <link>https://www.reddit.com/r/csharp/comments/1ykkp6f/david_fowler_is_leaving_microsoft_after_18_years/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/csharp/comments/1ykkp6f/david_fowler_is_leaving_microsoft_after_18_years/</guid>
+      <comments>https://www.reddit.com/r/csharp/comments/1ykkp6f/david_fowler_is_leaving_microsoft_after_18_years/</comments>
+      <pubDate>Mon, 14 Dec 2026 11:26:40 +0000</pubDate>
+      <dc:creator>u/peedanoo</dc:creator>
+      <category>News</category>
+      <description>David Fowler, co-creator of NuGet, SignalR, ASP.NET Core and Aspire, has announced he's leaving Microsoft after 18 years (his post on X). I made a free group card so we can all leave him a thank-you before he goes. There's no sign-up, just add your name and a message: https://www.teamgreet.com/sign/david-farewell-dec-26
+
+Signing closes on 31 Dec. Thanks for all the packages, David.</description>
+      <content:encoded><![CDATA[<p>David Fowler, co-creator of NuGet, SignalR, ASP.NET Core and Aspire, has announced he&#x27;s leaving Microsoft after 18 years (his post on X). I made a free group card so we can all leave him a thank-you before he goes. There&#x27;s no sign-up, just add your name and a message: https://www.teamgreet.com/sign/david-farewell-dec-26</p>
+<p>Signing closes on 31 Dec. Thanks for all the packages, David.</p>
+<p><a href="https://www.reddit.com/r/csharp/comments/1ykkp6f/david_fowler_is_leaving_microsoft_after_18_years/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>C# file-based apps are a breath of fresh air</title>
+      <link>https://www.reddit.com/r/csharp/comments/1yd01lf/c_filebased_apps_are_a_breath_of_fresh_air/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/csharp/comments/1yd01lf/c_filebased_apps_are_a_breath_of_fresh_air/</guid>
+      <comments>https://www.reddit.com/r/csharp/comments/1yd01lf/c_filebased_apps_are_a_breath_of_fresh_air/</comments>
+      <pubDate>Fri, 04 Dec 2026 21:32:40 +0000</pubDate>
+      <dc:creator>u/Interesting_Paint_82</dc:creator>
+      <description>Back when .NET 10 came out I didn't pay much attention to the file-based apps. Now that .NET 11 came out i stumbled upon this video and became more interested:
+
+https://www.youtube.com/watch?v=Yvn7liNioto
+
+Turns out file-based apps are pretty cool after all. The minimalistic developer experience of having only your text editor, your .cs file(s) and the dotnet cli feels fresh after working so long with solution files, project files and all that jazz.
+
+To get a feel of the DX and where the capabilities of file-based apps are at the moment I created this tongue-in-cheek todo web app, with the frontend and backend in a single C# file. File-based apps and minimal APIs are like meant for each other.
+
+https://github.com/TDMR87/single-file-todo-app
+
+I do hope file-based apps become more common and the dotnet team would lean more on this kind of experience. Together with AOT compiling native executables this could make C# more popular and invite people over to the ecosystem. How do people here feel about these file-based apps? Do they have a future?
+
+https://learn.microsoft.com/en-us/dotnet/core/sdk/file-based-apps</description>
+      <content:encoded><![CDATA[<p>Back when .NET 10 came out I didn&#x27;t pay much attention to the file-based apps. Now that .NET 11 came out i stumbled upon this video and became more interested:</p>
+<p>https://www.youtube.com/watch?v=Yvn7liNioto</p>
+<p>Turns out file-based apps are pretty cool after all. The minimalistic developer experience of having only your text editor, your .cs file(s) and the dotnet cli feels fresh after working so long with solution files, project files and all that jazz.</p>
+<p>To get a feel of the DX and where the capabilities of file-based apps are at the moment I created this tongue-in-cheek todo web app, with the frontend and backend in a single C# file. File-based apps and minimal APIs are like meant for each other.</p>
+<p>https://github.com/TDMR87/single-file-todo-app</p>
+<p>I do hope file-based apps become more common and the dotnet team would lean more on this kind of experience. Together with AOT compiling native executables this could make C# more popular and invite people over to the ecosystem. How do people here feel about these file-based apps? Do they have a future?</p>
+<p>https://learn.microsoft.com/en-us/dotnet/core/sdk/file-based-apps</p>
+<p><a href="https://www.reddit.com/r/csharp/comments/1yd01lf/c_filebased_apps_are_a_breath_of_fresh_air/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I'm kinda new and i've been messing with c# trying to make Fibonacci sequence. It's working but only when repeated once, more than once won't display anything. Any ideas why?</title>
+      <link>https://www.reddit.com/r/csharp/comments/1yo7asu/im_kinda_new_and_ive_been_messing_with_c_trying/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/csharp/comments/1yo7asu/im_kinda_new_and_ive_been_messing_with_c_trying/</guid>
+      <comments>https://www.reddit.com/r/csharp/comments/1yo7asu/im_kinda_new_and_ive_been_messing_with_c_trying/</comments>
+      <pubDate>Fri, 18 Dec 2026 21:51:28 +0000</pubDate>
+      <dc:creator>u/Sebek_Peanuts</dc:creator>
+      <category>Help</category>
+      <description>I'm kinda new and i've been messing with c# trying to make Fibonacci sequence. It's working but only when repeated once, more than once won't display anything. Any ideas why?</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/tq3dnqaq2e8i1.png" alt="I&#x27;m kinda new and i&#x27;ve been messing with c# trying to make Fibonacci sequence. It&#x27;s working but only when repeated once, more than once won&#x27;t display anything. Any ideas why?"></p>
+<p><a href="https://www.reddit.com/r/csharp/comments/1yo7asu/im_kinda_new_and_ive_been_messing_with_c_trying/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/tq3dnqaq2e8i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/tq3dnqaq2e8i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/tq3dnqaq2e8i1.png"/>
+    </item>
+    <item>
+      <title>OnlySpans: The advanced C# I used to make TinyFFR fast</title>
+      <link>https://www.reddit.com/r/csharp/comments/1yl5t8t/onlyspans_the_advanced_c_i_used_to_make_tinyffr/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/csharp/comments/1yl5t8t/onlyspans_the_advanced_c_i_used_to_make_tinyffr/</guid>
+      <comments>https://www.reddit.com/r/csharp/comments/1yl5t8t/onlyspans_the_advanced_c_i_used_to_make_tinyffr/</comments>
+      <pubDate>Tue, 15 Dec 2026 03:00:13 +0000</pubDate>
+      <dc:creator>u/Xenoprimate2</dc:creator>
+      <category>Blog</category>
+      <description>OnlySpans: The advanced C# I used to make TinyFFR fast</description>
+      <content:encoded><![CDATA[<p><a href="https://benbowen.blog/post/advanced-csharp-used-to-make-tinyffr">benbowen.blog</a></p>
+<p><a href="https://www.reddit.com/r/csharp/comments/1yl5t8t/onlyspans_the_advanced_c_i_used_to_make_tinyffr/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>C# just beat SolidJS and Vue 3.6 Vapor in WebUI!</title>
+      <link>https://www.reddit.com/r/csharp/comments/1ydayrm/c_just_beat_solidjs_and_vue_36_vapor_in_webui/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/csharp/comments/1ydayrm/c_just_beat_solidjs_and_vue_36_vapor_in_webui/</guid>
+      <comments>https://www.reddit.com/r/csharp/comments/1ydayrm/c_just_beat_solidjs_and_vue_36_vapor_in_webui/</comments>
+      <pubDate>Sat, 05 Dec 2026 06:36:06 +0000</pubDate>
+      <dc:creator>u/zachs78</dc:creator>
+      <category>News</category>
+      <description>I was checking the official JS Framework Benchmark keyed table today and had to do a double take.
+
+For years, C# in the browser meant Blazor sitting near the very bottom of the leaderboard. Today, NetWasm.UI (netwasm-ui-v0.16.0), a garbage-collected C# framework, is sitting to the left of Vue 3.6 Vapor, SolidJS, Leptos, Dioxus, and Sycamore.
+
+Every rule we were told about WebAssembly being too slow for the DOM, or needing Rust to avoid GC overhead just got broken in one shot.
+
+Huge congrats to Mat Engo and the NetWasm team on an insane piece of engineering.
+
+Live Benchmark: https://krausest.github.io/js-framework-benchmark/current.html
+
+Live Benchmark: https://krausest.github.io/js-framework-benchmark/current.html
+
+NetWasm.UI Repo: https://github.com/matengo/NetWasm.UI
+
+NetWasm.UI Repo: https://github.com/matengo/NetWasm.UI</description>
+      <content:encoded><![CDATA[<p>I was checking the official JS Framework Benchmark keyed table today and had to do a double take.</p>
+<p>For years, C# in the browser meant Blazor sitting near the very bottom of the leaderboard. Today, NetWasm.UI (netwasm-ui-v0.16.0), a garbage-collected C# framework, is sitting to the left of Vue 3.6 Vapor, SolidJS, Leptos, Dioxus, and Sycamore.</p>
+<p>Every rule we were told about WebAssembly being too slow for the DOM, or needing Rust to avoid GC overhead just got broken in one shot.</p>
+<p>Huge congrats to Mat Engo and the NetWasm team on an insane piece of engineering.</p>
+<p>Live Benchmark: https://krausest.github.io/js-framework-benchmark/current.html</p>
+<p>Live Benchmark: https://krausest.github.io/js-framework-benchmark/current.html</p>
+<p>NetWasm.UI Repo: https://github.com/matengo/NetWasm.UI</p>
+<p>NetWasm.UI Repo: https://github.com/matengo/NetWasm.UI</p>
+<p><a href="https://www.reddit.com/r/csharp/comments/1ydayrm/c_just_beat_solidjs_and_vue_36_vapor_in_webui/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I built a reactive notebook for C#, and it now runs inside VS Code</title>
+      <link>https://www.reddit.com/r/csharp/comments/1ydg948/i_built_a_reactive_notebook_for_c_and_it_now_runs/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/csharp/comments/1ydg948/i_built_a_reactive_notebook_for_c_and_it_now_runs/</guid>
+      <comments>https://www.reddit.com/r/csharp/comments/1ydg948/i_built_a_reactive_notebook_for_c_and_it_now_runs/</comments>
+      <pubDate>Sat, 05 Dec 2026 12:04:09 +0000</pubDate>
+      <dc:creator>u/rust-cohle_</dc:creator>
+      <category>Tool</category>
+      <description>I built a reactive notebook for C#, and it now runs inside VS Code</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/olsn9f4aeq5i1.gif" alt="I built a reactive notebook for C#, and it now runs inside VS Code"></p>
+<p><a href="https://www.reddit.com/r/csharp/comments/1ydg948/i_built_a_reactive_notebook_for_c_and_it_now_runs/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/olsn9f4aeq5i1.gif" length="0" type="image/gif"/>
+      <media:content url="https://i.redd.it/olsn9f4aeq5i1.gif" medium="image" type="image/gif"/>
+      <media:thumbnail url="https://i.redd.it/olsn9f4aeq5i1.gif"/>
+    </item>
+    <item>
+      <title>C# Benchmarking foreach vs for loop vs LINQ</title>
+      <link>https://www.reddit.com/r/csharp/comments/1yg6ljz/c_benchmarking_foreach_vs_for_loop_vs_linq/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/csharp/comments/1yg6ljz/c_benchmarking_foreach_vs_for_loop_vs_linq/</guid>
+      <comments>https://www.reddit.com/r/csharp/comments/1yg6ljz/c_benchmarking_foreach_vs_for_loop_vs_linq/</comments>
+      <pubDate>Tue, 08 Dec 2026 19:52:35 +0000</pubDate>
+      <dc:creator>u/Agile_Author_7458</dc:creator>
+      <description>C# Benchmarking foreach vs for loop vs LINQ</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/9x638ncs1e6i1.png" alt="C# Benchmarking foreach vs for loop vs LINQ"></p>
+<p><a href="https://www.reddit.com/r/csharp/comments/1yg6ljz/c_benchmarking_foreach_vs_for_loop_vs_linq/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/9x638ncs1e6i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/9x638ncs1e6i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/9x638ncs1e6i1.png"/>
+    </item>
+    <item>
+      <title>Late to the party discovering C# scripting</title>
+      <link>https://www.reddit.com/r/csharp/comments/1ys99gg/late_to_the_party_discovering_c_scripting/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/csharp/comments/1ys99gg/late_to_the_party_discovering_c_scripting/</guid>
+      <comments>https://www.reddit.com/r/csharp/comments/1ys99gg/late_to_the_party_discovering_c_scripting/</comments>
+      <pubDate>Thu, 24 Dec 2026 01:11:16 +0000</pubDate>
+      <dc:creator>u/Artichoke808</dc:creator>
+      <category>Fun</category>
+      <description>..and it's a pleasure to use. Honestly for me Powershell and Python can do one going forward. If you haven't tried it, well worth a look and it's really nice being able to focus my skill development on a consistent stack.
+
+Anyways since it's Christmas and all I thought it would be appropriate to preach to the choir and perhaps gain some internet approval points! 😆
+
+Wishing everyone a good Christmas. 🎄
+
+P.S. If there are any Linux users in the house, experience is equally as good there.</description>
+      <content:encoded><![CDATA[<p>..and it&#x27;s a pleasure to use. Honestly for me Powershell and Python can do one going forward. If you haven&#x27;t tried it, well worth a look and it&#x27;s really nice being able to focus my skill development on a consistent stack.</p>
+<p>Anyways since it&#x27;s Christmas and all I thought it would be appropriate to preach to the choir and perhaps gain some internet approval points! 😆</p>
+<p>Wishing everyone a good Christmas. 🎄</p>
+<p>P.S. If there are any Linux users in the house, experience is equally as good there.</p>
+<p><a href="https://www.reddit.com/r/csharp/comments/1ys99gg/late_to_the_party_discovering_c_scripting/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

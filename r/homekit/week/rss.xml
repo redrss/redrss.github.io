@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/HomeKit: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/HomeKit/top/?t=week</link>
+    <description>The highest-scoring posts on r/HomeKit over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/HomeKit</category>
+    <lastBuildDate>Fri, 01 Jan 2027 14:29:30 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/homekit/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>My Review: The Apple HomeView is single-handedly the most disappointing Apple product I've owned.</title>
+      <link>https://www.reddit.com/r/HomeKit/comments/1yvjp0b/my_review_the_apple_homeview_is_singlehandedly/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/HomeKit/comments/1yvjp0b/my_review_the_apple_homeview_is_singlehandedly/</guid>
+      <comments>https://www.reddit.com/r/HomeKit/comments/1yvjp0b/my_review_the_apple_homeview_is_singlehandedly/</comments>
+      <pubDate>Mon, 28 Dec 2026 11:45:33 +0000</pubDate>
+      <dc:creator>u/Scyth3DEM</dc:creator>
+      <category>Review</category>
+      <description>My Honest Review:
+
+(For reference, I'm absolutely neck deep into the Apple Home ecosystem via native HomeKit devices, the HomeView in the review is paired to an iPhone 17 Pro Max)
+
+Since the launch of the HomeView, it honestly was my personally most hyped device.
+
+I am extremely deep into HomeKit Secure Video via both Scrypted plugins and native cameras. My interest of this device was peaked after seeing the 'Clock face' which displayed all cameras. (Silly reason for some to get a $450AUD product, but made sense for me to replace my legacy house alarm panel (and at the time, have multiple mounted across the house for continuity) and I did think it was a great solution as a 'clock' and type of media hub for me).
+
+As everyone knows, It's been purely out of stock everywhere and my original plan was to buy a wall mounted version but due to the POE mount not being available, I held off and was going to wait.On the 15th of December, a stand version was available at my Apple Store, I instantly click and collected the device and set it up that day.
+
+First impressions: Amazing hardware (As Apple does) and honestly the speakers were quite nice as-well (Personally, I think they sound better than my first generation HomePod)
+
+I did immediately update the device to get access to the LLM application suite (Claude &amp; Gemini) as I much prefer these to Siri.
+
+Immediately I was having issues, my applications on my Phone (Such as YouTube Music, Gemini etc) would maybe show on my HomeView for a couple hours and then just disappear. Not because my phone had left the WiFi or proximity or that the HomeView didn't recognise my face. They'd just disappear, although, they would come back.
+
+Whatever, don't really care, main use case was the HKSV cameras and using them as a speaker for my Apple TV.
+
+Fast forward the week of the 21/12, it all went absolutely down hill.
+
+After having my apps not show at all (Even after a reset, the only app that would show was ChatGPT and even then, going into the application, nothing would happen, would just stay on a white screen 50% of the time), using the HomeView as an AirPlay speaker would be the most delayed, most drop out experience I've had with a Apple audio product.
+
+Now, from hearing this you'd think it would be a network issue?
+
+a) How did my HomePod mini in the exact same location never (NOT ONCE) drop out or have any AirPlay issuesb) I quite literally forced the HomeView onto a different AP in my house, walked around with a signal analyser and checked for interference (None)c) After a reset (and paired to a different person's iPhone) AND fully up to date software have the exact same issues
+
+Furthermore as of the 26th, Siri AI has completely lost functionality. I believe that it was using my phone for the Apple Intelligence hub (Correct me if I'm wrong?) and that did not have issues even which the AirPlay dropouts and has only recently started. FaceTime cannot connect and says my iPhone is not nearby.
+
+To give apple credit, my HomeKit experience has been flawless (So far) but I cannot exactly bank on that being reliable considering my current track record.
+
+Has anybody had these same issues? On current software, this product is the most overpromised, undelivered and (for me) an absolute paperweight for 90% of what I use it for).</description>
+      <content:encoded><![CDATA[<p>My Honest Review:</p>
+<p>(For reference, I&#x27;m absolutely neck deep into the Apple Home ecosystem via native HomeKit devices, the HomeView in the review is paired to an iPhone 17 Pro Max)</p>
+<p>Since the launch of the HomeView, it honestly was my personally most hyped device.</p>
+<p>I am extremely deep into HomeKit Secure Video via both Scrypted plugins and native cameras. My interest of this device was peaked after seeing the &#x27;Clock face&#x27; which displayed all cameras. (Silly reason for some to get a $450AUD product, but made sense for me to replace my legacy house alarm panel (and at the time, have multiple mounted across the house for continuity) and I did think it was a great solution as a &#x27;clock&#x27; and type of media hub for me).</p>
+<p>As everyone knows, It&#x27;s been purely out of stock everywhere and my original plan was to buy a wall mounted version but due to the POE mount not being available, I held off and was going to wait.On the 15th of December, a stand version was available at my Apple Store, I instantly click and collected the device and set it up that day.</p>
+<p>First impressions: Amazing hardware (As Apple does) and honestly the speakers were quite nice as-well (Personally, I think they sound better than my first generation HomePod)</p>
+<p>I did immediately update the device to get access to the LLM application suite (Claude &amp; Gemini) as I much prefer these to Siri.</p>
+<p>Immediately I was having issues, my applications on my Phone (Such as YouTube Music, Gemini etc) would maybe show on my HomeView for a couple hours and then just disappear. Not because my phone had left the WiFi or proximity or that the HomeView didn&#x27;t recognise my face. They&#x27;d just disappear, although, they would come back.</p>
+<p>Whatever, don&#x27;t really care, main use case was the HKSV cameras and using them as a speaker for my Apple TV.</p>
+<p>Fast forward the week of the 21/12, it all went absolutely down hill.</p>
+<p>After having my apps not show at all (Even after a reset, the only app that would show was ChatGPT and even then, going into the application, nothing would happen, would just stay on a white screen 50% of the time), using the HomeView as an AirPlay speaker would be the most delayed, most drop out experience I&#x27;ve had with a Apple audio product.</p>
+<p>Now, from hearing this you&#x27;d think it would be a network issue?</p>
+<p>a) How did my HomePod mini in the exact same location never (NOT ONCE) drop out or have any AirPlay issuesb) I quite literally forced the HomeView onto a different AP in my house, walked around with a signal analyser and checked for interference (None)c) After a reset (and paired to a different person&#x27;s iPhone) AND fully up to date software have the exact same issues</p>
+<p>Furthermore as of the 26th, Siri AI has completely lost functionality. I believe that it was using my phone for the Apple Intelligence hub (Correct me if I&#x27;m wrong?) and that did not have issues even which the AirPlay dropouts and has only recently started. FaceTime cannot connect and says my iPhone is not nearby.</p>
+<p>To give apple credit, my HomeKit experience has been flawless (So far) but I cannot exactly bank on that being reliable considering my current track record.</p>
+<p>Has anybody had these same issues? On current software, this product is the most overpromised, undelivered and (for me) an absolute paperweight for 90% of what I use it for).</p>
+<p><a href="https://www.reddit.com/r/HomeKit/comments/1yvjp0b/my_review_the_apple_homeview_is_singlehandedly/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>meet SwiftNVR - the Apple Silicon-native NVR (with HomeKit HKSV of course!)</title>
+      <link>https://www.reddit.com/r/HomeKit/comments/1yvrad8/meet_swiftnvr_the_apple_siliconnative_nvr_with/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/HomeKit/comments/1yvrad8/meet_swiftnvr_the_apple_siliconnative_nvr_with/</guid>
+      <comments>https://www.reddit.com/r/HomeKit/comments/1yvrad8/meet_swiftnvr_the_apple_siliconnative_nvr_with/</comments>
+      <pubDate>Mon, 28 Dec 2026 17:21:59 +0000</pubDate>
+      <dc:creator>u/jtannous</dc:creator>
+      <category>Beta</category>
+      <description>Background, feel free to skipUp until now I used Frigate as my local NVR for my (10+) Reolink cameras. It was running on my M1 Mac mini, with the Apple Silicon detector installed. To be honest, it did what it was supposed to do, but my M1 Mac mini was struggling, struggling pretty hard, especially since it runs also a Linux VM to host many docker containers for my smart home.
+
+I saw the Scrypted NVR looked pretty good, but it's idle resource usage was a little high, and since I have 10+ cameras it means that I need to pay the yearly per camera subscription, which was out of the question.
+
+That's why I decided to use my 15 years of experience as a senior software dev + the amazing AI tools that exist today, to build a native Apple Silicon NVR written completely in Swift, designed to keep overhead as low as possible.
+
+Very high level feature set- Apple Silicon native - built only on Apple frameworks and hardware acceleration- On-device detection with Apple Vision (people, animals, vehicles, text, motion, more coming soon...)- Ability to turn on continuous recording per camera- Low resource usage by design- HomeKit HKSV built in- Everything is done via GUI, no config files- Local only, 100% free, and open source- Requires macOS 27
+
+Where it stands right nowCurrently I'm iterating on version 1.0.0 — the first 1.0 release — so feel free to reach out, ask questions, suggest ideas. I'm open to anything.
+
+How to get it?You can download the latest release from https://github.com/Aetherix-code/SwiftNVR/releases/latest
+
+Keep in mind, the release isn't signed yet (I'm working on it), so your Mac will block it on first launch. Go to System Settings → Privacy &amp; Security, scroll to Security, click Open Anyway next to SwiftNVR, then confirm. After that it opens normally.
+
+If you still don't trust it (I won't blame you), feel free to download the source code and build it from scratch.
+
+And you've gotta check out the little showcase site I threw together:https://swiftnvr.com</description>
+      <content:encoded><![CDATA[<p>Background, feel free to skipUp until now I used Frigate as my local NVR for my (10+) Reolink cameras. It was running on my M1 Mac mini, with the Apple Silicon detector installed. To be honest, it did what it was supposed to do, but my M1 Mac mini was struggling, struggling pretty hard, especially since it runs also a Linux VM to host many docker containers for my smart home.</p>
+<p>I saw the Scrypted NVR looked pretty good, but it&#x27;s idle resource usage was a little high, and since I have 10+ cameras it means that I need to pay the yearly per camera subscription, which was out of the question.</p>
+<p>That&#x27;s why I decided to use my 15 years of experience as a senior software dev + the amazing AI tools that exist today, to build a native Apple Silicon NVR written completely in Swift, designed to keep overhead as low as possible.</p>
+<p>Very high level feature set- Apple Silicon native - built only on Apple frameworks and hardware acceleration- On-device detection with Apple Vision (people, animals, vehicles, text, motion, more coming soon...)- Ability to turn on continuous recording per camera- Low resource usage by design- HomeKit HKSV built in- Everything is done via GUI, no config files- Local only, 100% free, and open source- Requires macOS 27</p>
+<p>Where it stands right nowCurrently I&#x27;m iterating on version 1.0.0 — the first 1.0 release — so feel free to reach out, ask questions, suggest ideas. I&#x27;m open to anything.</p>
+<p>How to get it?You can download the latest release from https://github.com/Aetherix-code/SwiftNVR/releases/latest</p>
+<p>Keep in mind, the release isn&#x27;t signed yet (I&#x27;m working on it), so your Mac will block it on first launch. Go to System Settings → Privacy &amp; Security, scroll to Security, click Open Anyway next to SwiftNVR, then confirm. After that it opens normally.</p>
+<p>If you still don&#x27;t trust it (I won&#x27;t blame you), feel free to download the source code and build it from scratch.</p>
+<p>And you&#x27;ve gotta check out the little showcase site I threw together:https://swiftnvr.com</p>
+<p><a href="https://www.reddit.com/r/HomeKit/comments/1yvrad8/meet_swiftnvr_the_apple_siliconnative_nvr_with/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>LG Doorbell - UK Install Guide</title>
+      <link>https://www.reddit.com/r/HomeKit/comments/1yy0y52/lg_doorbell_uk_install_guide/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/HomeKit/comments/1yy0y52/lg_doorbell_uk_install_guide/</guid>
+      <comments>https://www.reddit.com/r/HomeKit/comments/1yy0y52/lg_doorbell_uk_install_guide/</comments>
+      <pubDate>Thu, 31 Dec 2026 10:27:49 +0000</pubDate>
+      <dc:creator>u/AdamFootDev</dc:creator>
+      <category>How-to</category>
+      <description>LG Doorbell - UK Install Guide</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/2ap57vbugvai1.jpeg" alt="LG Doorbell - UK Install Guide"></p>
+<p><a href="https://www.reddit.com/r/HomeKit/comments/1yy0y52/lg_doorbell_uk_install_guide/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/2ap57vbugvai1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/2ap57vbugvai1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/2ap57vbugvai1.jpeg"/>
+    </item>
+    <item>
+      <title>LG HomeKit Indoor Camera - Hands On Reflections</title>
+      <link>https://www.reddit.com/r/HomeKit/comments/1ywnyoi/lg_homekit_indoor_camera_hands_on_reflections/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/HomeKit/comments/1ywnyoi/lg_homekit_indoor_camera_hands_on_reflections/</guid>
+      <comments>https://www.reddit.com/r/HomeKit/comments/1ywnyoi/lg_homekit_indoor_camera_hands_on_reflections/</comments>
+      <pubDate>Tue, 29 Dec 2026 18:53:33 +0000</pubDate>
+      <dc:creator>u/Left-Associate3911</dc:creator>
+      <category>Review</category>
+      <description>LG HomeKit Indoor Camera - Hands On Reflections</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/lg-homekit-indoor-camera-hands-on-reflections-v0-w5it9oz8pjai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=c1c735bfbdcd0b798b34f4938ae6a24d4ebfe3a8" alt="LG HomeKit Indoor Camera - Hands On Reflections"></p>
+<p><a href="https://www.reddit.com/r/HomeKit/comments/1ywnyoi/lg_homekit_indoor_camera_hands_on_reflections/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/lg-homekit-indoor-camera-hands-on-reflections-v0-w5it9oz8pjai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=c1c735bfbdcd0b798b34f4938ae6a24d4ebfe3a8" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/lg-homekit-indoor-camera-hands-on-reflections-v0-w5it9oz8pjai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=c1c735bfbdcd0b798b34f4938ae6a24d4ebfe3a8" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/lg-homekit-indoor-camera-hands-on-reflections-v0-w5it9oz8pjai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=c1c735bfbdcd0b798b34f4938ae6a24d4ebfe3a8"/>
+    </item>
+    <item>
+      <title>Homeview. A regression in “convenience”</title>
+      <link>https://www.reddit.com/r/HomeKit/comments/1yv225u/homeview_a_regression_in_convenience/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/HomeKit/comments/1yv225u/homeview_a_regression_in_convenience/</guid>
+      <comments>https://www.reddit.com/r/HomeKit/comments/1yv225u/homeview_a_regression_in_convenience/</comments>
+      <pubDate>Sun, 27 Dec 2026 20:26:11 +0000</pubDate>
+      <dc:creator>u/Good-Objective2769</dc:creator>
+      <category>Discussion</category>
+      <description>I ask Siri to add something to my shopping list from across the other side of the room.
+
+Any other HomePod knows who I am and adds it
+
+But not homeview..
+
+“PLEASE STAND IN FRONT OF THE CAMERA SO I KNOW WHO IS SPEAKING”
+
+are you kidding me??? I may as well just write out a shopping list by hand. I think in tech terms regression in technology is called enshitification and homeview is exactly that.</description>
+      <content:encoded><![CDATA[<p>I ask Siri to add something to my shopping list from across the other side of the room.</p>
+<p>Any other HomePod knows who I am and adds it</p>
+<p>But not homeview..</p>
+<p>“PLEASE STAND IN FRONT OF THE CAMERA SO I KNOW WHO IS SPEAKING”</p>
+<p>are you kidding me??? I may as well just write out a shopping list by hand. I think in tech terms regression in technology is called enshitification and homeview is exactly that.</p>
+<p><a href="https://www.reddit.com/r/HomeKit/comments/1yv225u/homeview_a_regression_in_convenience/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>HomeView app 3.5</title>
+      <link>https://www.reddit.com/r/HomeKit/comments/1yup12b/homeview_app_35/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/HomeKit/comments/1yup12b/homeview_app_35/</guid>
+      <comments>https://www.reddit.com/r/HomeKit/comments/1yup12b/homeview_app_35/</comments>
+      <pubDate>Sun, 27 Dec 2026 10:07:16 +0000</pubDate>
+      <dc:creator>u/remcoudb</dc:creator>
+      <category>News</category>
+      <description>HomeView app 3.5</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/homeview-app-3-5-v0-1ozrsr2jt2ai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=41f704a959fbac26201bb382b1add5c159e028be" alt="HomeView app 3.5"></p>
+<p><a href="https://www.reddit.com/r/HomeKit/comments/1yup12b/homeview_app_35/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/homeview-app-3-5-v0-1ozrsr2jt2ai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=41f704a959fbac26201bb382b1add5c159e028be" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/homeview-app-3-5-v0-1ozrsr2jt2ai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=41f704a959fbac26201bb382b1add5c159e028be" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/homeview-app-3-5-v0-1ozrsr2jt2ai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=41f704a959fbac26201bb382b1add5c159e028be"/>
+    </item>
+    <item>
+      <title>Light switch recommendations</title>
+      <link>https://www.reddit.com/r/HomeKit/comments/1yxgm3j/light_switch_recommendations/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/HomeKit/comments/1yxgm3j/light_switch_recommendations/</guid>
+      <comments>https://www.reddit.com/r/HomeKit/comments/1yxgm3j/light_switch_recommendations/</comments>
+      <pubDate>Wed, 30 Dec 2026 17:53:31 +0000</pubDate>
+      <dc:creator>u/No_Hat_00</dc:creator>
+      <category>Question/Help</category>
+      <description>Light switch recommendations</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/q99t42agjqai1.jpeg" alt="Light switch recommendations"></p>
+<p><a href="https://www.reddit.com/r/HomeKit/comments/1yxgm3j/light_switch_recommendations/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/q99t42agjqai1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/q99t42agjqai1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/q99t42agjqai1.jpeg"/>
+    </item>
+    <item>
+      <title>Ecobee to LG Thermostat</title>
+      <link>https://www.reddit.com/r/HomeKit/comments/1yw45cq/ecobee_to_lg_thermostat/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/HomeKit/comments/1yw45cq/ecobee_to_lg_thermostat/</guid>
+      <comments>https://www.reddit.com/r/HomeKit/comments/1yw45cq/ecobee_to_lg_thermostat/</comments>
+      <pubDate>Tue, 29 Dec 2026 02:27:37 +0000</pubDate>
+      <dc:creator>u/GrassyN0LE</dc:creator>
+      <category>Discussion</category>
+      <description>Has anyone went from Ecobee to the LG?  Need to grab new thermostats for my house and torn between the Ecobee or the LG</description>
+      <content:encoded><![CDATA[<p>Has anyone went from Ecobee to the LG?  Need to grab new thermostats for my house and torn between the Ecobee or the LG</p>
+<p><a href="https://www.reddit.com/r/HomeKit/comments/1yw45cq/ecobee_to_lg_thermostat/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Switched from 1st-gen Google Nest doorbell to LG Home Collection. So far, so disappointed</title>
+      <link>https://www.reddit.com/r/HomeKit/comments/1yw2b1p/switched_from_1stgen_google_nest_doorbell_to_lg/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/HomeKit/comments/1yw2b1p/switched_from_1stgen_google_nest_doorbell_to_lg/</guid>
+      <comments>https://www.reddit.com/r/HomeKit/comments/1yw2b1p/switched_from_1stgen_google_nest_doorbell_to_lg/</comments>
+      <pubDate>Tue, 29 Dec 2026 00:58:21 +0000</pubDate>
+      <dc:creator>u/NickCarrawayRVA</dc:creator>
+      <category>Review</category>
+      <description>I got a google nest doorbell when it came out (8 years ago or so?) and it worked really well. It would let me know when people came to the door, when a package was delivered, etc.
+
+When the new Home Collection came out I got excited that I could have a new doorbell better integrated in my Apple ecosystem.
+
+Unfortunately, it has not been great. I get multiple notifications every day that a package has been delivered. I have even created an extremely limited zone that excludes the street.
+
+The UI for creating the zone was really lackluster compared to Google's.
+
+Now, one of the best features of a smart doorbell, telling me when a package has been delivered, seems completely useless because Apple has such terrible AI that can't even compete with what google had ... 8 years ago.</description>
+      <content:encoded><![CDATA[<p>I got a google nest doorbell when it came out (8 years ago or so?) and it worked really well. It would let me know when people came to the door, when a package was delivered, etc.</p>
+<p>When the new Home Collection came out I got excited that I could have a new doorbell better integrated in my Apple ecosystem.</p>
+<p>Unfortunately, it has not been great. I get multiple notifications every day that a package has been delivered. I have even created an extremely limited zone that excludes the street.</p>
+<p>The UI for creating the zone was really lackluster compared to Google&#x27;s.</p>
+<p>Now, one of the best features of a smart doorbell, telling me when a package has been delivered, seems completely useless because Apple has such terrible AI that can&#x27;t even compete with what google had ... 8 years ago.</p>
+<p><a href="https://www.reddit.com/r/HomeKit/comments/1yw2b1p/switched_from_1stgen_google_nest_doorbell_to_lg/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Rejoice - Siri AI can tell the battery percentage of HomeKit devices</title>
+      <link>https://www.reddit.com/r/HomeKit/comments/1yxcouo/rejoice_siri_ai_can_tell_the_battery_percentage/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/HomeKit/comments/1yxcouo/rejoice_siri_ai_can_tell_the_battery_percentage/</guid>
+      <comments>https://www.reddit.com/r/HomeKit/comments/1yxcouo/rejoice_siri_ai_can_tell_the_battery_percentage/</comments>
+      <pubDate>Wed, 30 Dec 2026 15:17:22 +0000</pubDate>
+      <dc:creator>u/ss_174</dc:creator>
+      <category>News</category>
+      <description>Not sure when this was enabled, but I asked Siri on iOS27.3, about the battery percentage of my HomeKit battery-powered devices and it responded with the exact battery percentage of each device.
+
+No Siri Shortcuts action still to achieve this but now at least I don’t have to individually check the battery percentage of each accessory in the Home app.</description>
+      <content:encoded><![CDATA[<p>Not sure when this was enabled, but I asked Siri on iOS27.3, about the battery percentage of my HomeKit battery-powered devices and it responded with the exact battery percentage of each device.</p>
+<p>No Siri Shortcuts action still to achieve this but now at least I don’t have to individually check the battery percentage of each accessory in the Home app.</p>
+<p><a href="https://www.reddit.com/r/HomeKit/comments/1yxcouo/rejoice_siri_ai_can_tell_the_battery_percentage/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

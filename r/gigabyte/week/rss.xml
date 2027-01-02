@@ -1,0 +1,716 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/gigabyte: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/gigabyte/top/?t=week</link>
+    <description>The highest-scoring posts on r/gigabyte over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/gigabyte</category>
+    <lastBuildDate>Sat, 02 Jan 2027 16:09:07 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/gigabyte/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Gigabyte Control Center leaves kernel drivers running after you uninstall it. How to check and remove them</title>
+      <link>https://www.reddit.com/r/gigabyte/comments/1yuqqfh/gigabyte_control_center_leaves_kernel_drivers/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gigabyte/comments/1yuqqfh/gigabyte_control_center_leaves_kernel_drivers/</guid>
+      <comments>https://www.reddit.com/r/gigabyte/comments/1yuqqfh/gigabyte_control_center_leaves_kernel_drivers/</comments>
+      <pubDate>Sun, 27 Dec 2026 11:54:00 +0000</pubDate>
+      <dc:creator>u/supergeometry</dc:creator>
+      <description>Short version:  After weeks of random BSOD's, I uninstalled Gigabyte Control Center (GCC), but three low-level drivers, seven hidden RGB components and an update service were still on my PC, and most of them still ran at every start. I removed them and loaded the BIOS defaults (EXPO off). My PC went from three blue screens in 13 minutes to none.
+
+Gigabyte X870 AORUS ELITE WIFI7, BIOS F12
+
+Gigabyte X870 AORUS ELITE WIFI7, BIOS F12
+
+Ryzen 9 9950X3D, RTX 5070 Ti
+
+Ryzen 9 9950X3D, RTX 5070 Ti
+
+2x32 GB DDR5-6000, EXPO profile 1
+
+2x32 GB DDR5-6000, EXPO profile 1
+
+Windows 10
+
+Windows 10
+
+13 blue screens in 8 days: SYSTEM_SERVICE_EXCEPTION (0x3B), SYSTEM_THREAD_EXCEPTION_NOT_HANDLED (0x7E), KMODE_EXCEPTION_NOT_HANDLED (0x1E), all with 0xC0000005
+
+13 blue screens in 8 days: SYSTEM_SERVICE_EXCEPTION (0x3B), SYSTEM_THREAD_EXCEPTION_NOT_HANDLED (0x7E), KMODE_EXCEPTION_NOT_HANDLED (0x1E), all with 0xC0000005
+
+Always at the same instruction. WinDbg showed nt!HalpPCIConfig+0x124
+
+Always at the same instruction. WinDbg showed nt!HalpPCIConfig+0x124
+
+Mostly within minutes under CPU load. A clean NVIDIA driver install did not help
+
+Mostly within minutes under CPU load. A clean NVIDIA driver install did not help
+
+Drivers: gdrv3 (Gigabyte), MSIO (MsIo64.sys), CTIIO (CtiIo64.sys)
+
+Drivers: gdrv3 (Gigabyte), MSIO (MsIo64.sys), CTIIO (CtiIo64.sys)
+
+Service: GigabyteUpdateService
+
+Service: GigabyteUpdateService
+
+RGB components that are hidden in Settings &gt; Apps: ENE_DRAM_RGB_AIO, ENE_EHD_M2_HAL, ENE_AIC_Marvell_HAL, ENE_External_Device_HAL, ENE_MousePad_HAL, ENE_X_AIC_HAL, Patriot Viper M2 SSD RGB
+
+RGB components that are hidden in Settings &gt; Apps: ENE_DRAM_RGB_AIO, ENE_EHD_M2_HAL, ENE_AIC_Marvell_HAL, ENE_External_Device_HAL, ENE_MousePad_HAL, ENE_X_AIC_HAL, Patriot Viper M2 SSD RGB
+
+SIV (System Information Viewer), which is visible in the list
+
+SIV (System Information Viewer), which is visible in the list
+
+Run in PowerShell:
+
+Get-CimInstance Win32_SystemDriver | Where-Object { $_.Name -match '^(gdrv|MSIO|CTIIO)' } | Format-Table Name, State, StartMode, PathName -AutoSize
+Get-CimInstance Win32_Service | Where-Object { $_.PathName -match 'gigabyte' } | Format-Table Name, State, StartMode -AutoSize
+Get-ItemProperty 'HKLM:\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\*' | Where-Object { $_.DisplayName -match '^ENE_|^Patriot Viper M2|^SIV' } | Format-Table DisplayName, DisplayVersion -AutoSize
+
+Settings &gt; Apps: uninstall Gigabyte Control Center and SIV, if they are there.
+
+This starts their own uninstallers one by one. Windows asks for permission each time. Skip this step if another RGB program you use needs them.
+
+foreach ($p in (Get-ItemProperty 'HKLM:\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\*' | Where-Object { $_.DisplayName -match '^ENE_|^Patriot Viper M2' -and $_.QuietUninstallString })) { $p.DisplayName; Start-Process -FilePath ($p.QuietUninstallString -split '"')[1] -ArgumentList '/uninstall','/quiet','/norestart' -Wait }
+
+Run PowerShell as administrator. This deletes nothing. If it says a service does not exist, it is already gone.
+
+foreach ($s in 'gdrv3','MSIO','CTIIO','GigabyteUpdateService') { $s; sc.exe config $s start= disabled }
+
+To undo it:
+
+sc.exe config gdrv3 start= demand
+sc.exe config MSIO start= system
+sc.exe config CTIIO start= system
+sc.exe config GigabyteUpdateService start= auto
+
+Take photos of your settings, then choose Load Optimized Defaults. This turns EXPO off.
+
+Take photos of your settings, then choose Load Optimized Defaults. This turns EXPO off.
+
+Turn off "Gigabyte Utilities Downloader", or Windows may offer to install the software again. Loading the defaults can switch it back on.
+
+Turn off "Gigabyte Utilities Downloader", or Windows may offer to install the software again. Loading the defaults can switch it back on.
+
+Save and restart.
+
+Save and restart.
+
+Run step 1 again. The drivers should be gone, or show Stopped and Disabled.
+
+Once the PC has been stable for a day or two, turn EXPO back on and change nothing else. If it crashes again, it is EXPO or the memory. If it stays stable, the leftovers are the likely cause.
+
+Has anyone else had crashes at HalpPCIConfig with these drivers loaded?</description>
+      <content:encoded><![CDATA[<p>Short version:  After weeks of random BSOD&#x27;s, I uninstalled Gigabyte Control Center (GCC), but three low-level drivers, seven hidden RGB components and an update service were still on my PC, and most of them still ran at every start. I removed them and loaded the BIOS defaults (EXPO off). My PC went from three blue screens in 13 minutes to none.</p>
+<p>Gigabyte X870 AORUS ELITE WIFI7, BIOS F12</p>
+<p>Gigabyte X870 AORUS ELITE WIFI7, BIOS F12</p>
+<p>Ryzen 9 9950X3D, RTX 5070 Ti</p>
+<p>Ryzen 9 9950X3D, RTX 5070 Ti</p>
+<p>2x32 GB DDR5-6000, EXPO profile 1</p>
+<p>2x32 GB DDR5-6000, EXPO profile 1</p>
+<p>Windows 10</p>
+<p>Windows 10</p>
+<p>13 blue screens in 8 days: SYSTEM_SERVICE_EXCEPTION (0x3B), SYSTEM_THREAD_EXCEPTION_NOT_HANDLED (0x7E), KMODE_EXCEPTION_NOT_HANDLED (0x1E), all with 0xC0000005</p>
+<p>13 blue screens in 8 days: SYSTEM_SERVICE_EXCEPTION (0x3B), SYSTEM_THREAD_EXCEPTION_NOT_HANDLED (0x7E), KMODE_EXCEPTION_NOT_HANDLED (0x1E), all with 0xC0000005</p>
+<p>Always at the same instruction. WinDbg showed nt!HalpPCIConfig+0x124</p>
+<p>Always at the same instruction. WinDbg showed nt!HalpPCIConfig+0x124</p>
+<p>Mostly within minutes under CPU load. A clean NVIDIA driver install did not help</p>
+<p>Mostly within minutes under CPU load. A clean NVIDIA driver install did not help</p>
+<p>Drivers: gdrv3 (Gigabyte), MSIO (MsIo64.sys), CTIIO (CtiIo64.sys)</p>
+<p>Drivers: gdrv3 (Gigabyte), MSIO (MsIo64.sys), CTIIO (CtiIo64.sys)</p>
+<p>Service: GigabyteUpdateService</p>
+<p>Service: GigabyteUpdateService</p>
+<p>RGB components that are hidden in Settings &gt; Apps: ENE_DRAM_RGB_AIO, ENE_EHD_M2_HAL, ENE_AIC_Marvell_HAL, ENE_External_Device_HAL, ENE_MousePad_HAL, ENE_X_AIC_HAL, Patriot Viper M2 SSD RGB</p>
+<p>RGB components that are hidden in Settings &gt; Apps: ENE_DRAM_RGB_AIO, ENE_EHD_M2_HAL, ENE_AIC_Marvell_HAL, ENE_External_Device_HAL, ENE_MousePad_HAL, ENE_X_AIC_HAL, Patriot Viper M2 SSD RGB</p>
+<p>SIV (System Information Viewer), which is visible in the list</p>
+<p>SIV (System Information Viewer), which is visible in the list</p>
+<p>Run in PowerShell:</p>
+<p>Get-CimInstance Win32_SystemDriver | Where-Object { $_.Name -match &#x27;^(gdrv|MSIO|CTIIO)&#x27; } | Format-Table Name, State, StartMode, PathName -AutoSize
+Get-CimInstance Win32_Service | Where-Object { $_.PathName -match &#x27;gigabyte&#x27; } | Format-Table Name, State, StartMode -AutoSize
+Get-ItemProperty &#x27;HKLM:\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\*&#x27; | Where-Object { $_.DisplayName -match &#x27;^ENE_|^Patriot Viper M2|^SIV&#x27; } | Format-Table DisplayName, DisplayVersion -AutoSize</p>
+<p>Settings &gt; Apps: uninstall Gigabyte Control Center and SIV, if they are there.</p>
+<p>This starts their own uninstallers one by one. Windows asks for permission each time. Skip this step if another RGB program you use needs them.</p>
+<p>foreach ($p in (Get-ItemProperty &#x27;HKLM:\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\*&#x27; | Where-Object { $_.DisplayName -match &#x27;^ENE_|^Patriot Viper M2&#x27; -and $_.QuietUninstallString })) { $p.DisplayName; Start-Process -FilePath ($p.QuietUninstallString -split &#x27;&quot;&#x27;)[1] -ArgumentList &#x27;/uninstall&#x27;,&#x27;/quiet&#x27;,&#x27;/norestart&#x27; -Wait }</p>
+<p>Run PowerShell as administrator. This deletes nothing. If it says a service does not exist, it is already gone.</p>
+<p>foreach ($s in &#x27;gdrv3&#x27;,&#x27;MSIO&#x27;,&#x27;CTIIO&#x27;,&#x27;GigabyteUpdateService&#x27;) { $s; sc.exe config $s start= disabled }</p>
+<p>To undo it:</p>
+<p>sc.exe config gdrv3 start= demand
+sc.exe config MSIO start= system
+sc.exe config CTIIO start= system
+sc.exe config GigabyteUpdateService start= auto</p>
+<p>Take photos of your settings, then choose Load Optimized Defaults. This turns EXPO off.</p>
+<p>Take photos of your settings, then choose Load Optimized Defaults. This turns EXPO off.</p>
+<p>Turn off &quot;Gigabyte Utilities Downloader&quot;, or Windows may offer to install the software again. Loading the defaults can switch it back on.</p>
+<p>Turn off &quot;Gigabyte Utilities Downloader&quot;, or Windows may offer to install the software again. Loading the defaults can switch it back on.</p>
+<p>Save and restart.</p>
+<p>Save and restart.</p>
+<p>Run step 1 again. The drivers should be gone, or show Stopped and Disabled.</p>
+<p>Once the PC has been stable for a day or two, turn EXPO back on and change nothing else. If it crashes again, it is EXPO or the memory. If it stays stable, the leftovers are the likely cause.</p>
+<p>Has anyone else had crashes at HalpPCIConfig with these drivers loaded?</p>
+<p><a href="https://www.reddit.com/r/gigabyte/comments/1yuqqfh/gigabyte_control_center_leaves_kernel_drivers/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Is RMAing a 5090 right now too risky?</title>
+      <link>https://www.reddit.com/r/gigabyte/comments/1ywfmld/is_rmaing_a_5090_right_now_too_risky/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gigabyte/comments/1ywfmld/is_rmaing_a_5090_right_now_too_risky/</guid>
+      <comments>https://www.reddit.com/r/gigabyte/comments/1ywfmld/is_rmaing_a_5090_right_now_too_risky/</comments>
+      <pubDate>Tue, 29 Dec 2026 13:08:14 +0000</pubDate>
+      <dc:creator>u/Nicolas277</dc:creator>
+      <category>Support 📥</category>
+      <description>I have a 5090 Aorus Master that has started black screening recently, and when I checked temps I noticed that at high gpu usage my hotspot was frequently reaching 110c, while core was reading 70c. This is especially odd because I checked it a few months ago and had around a 15c delta between core and hotspot.
+
+I don't feel confident in re-pasting a $7000 graphics card myself, and I can't find any shops offering a gpu repaste service nearby.
+
+I still am within warranty window and would RMA, but I have heard absolute horror stories lately of people RMA'ing their 5090s and receiving nothing other than a refund for the original purchase price, which would not even buy me half of a 5090 now.
+
+Not sure what to do, I could try to limp by with an undervolt + PL for now.</description>
+      <content:encoded><![CDATA[<p>I have a 5090 Aorus Master that has started black screening recently, and when I checked temps I noticed that at high gpu usage my hotspot was frequently reaching 110c, while core was reading 70c. This is especially odd because I checked it a few months ago and had around a 15c delta between core and hotspot.</p>
+<p>I don&#x27;t feel confident in re-pasting a $7000 graphics card myself, and I can&#x27;t find any shops offering a gpu repaste service nearby.</p>
+<p>I still am within warranty window and would RMA, but I have heard absolute horror stories lately of people RMA&#x27;ing their 5090s and receiving nothing other than a refund for the original purchase price, which would not even buy me half of a 5090 now.</p>
+<p>Not sure what to do, I could try to limp by with an undervolt + PL for now.</p>
+<p><a href="https://www.reddit.com/r/gigabyte/comments/1ywfmld/is_rmaing_a_5090_right_now_too_risky/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>ARGB fans not working and CPU debug led always on FIX!</title>
+      <link>https://www.reddit.com/r/gigabyte/comments/1yy8cur/argb_fans_not_working_and_cpu_debug_led_always_on/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gigabyte/comments/1yy8cur/argb_fans_not_working_and_cpu_debug_led_always_on/</guid>
+      <comments>https://www.reddit.com/r/gigabyte/comments/1yy8cur/argb_fans_not_working_and_cpu_debug_led_always_on/</comments>
+      <pubDate>Thu, 31 Dec 2026 16:43:59 +0000</pubDate>
+      <dc:creator>u/Nimphameth</dc:creator>
+      <category>Support 📥</category>
+      <description>ARGB fans not working and CPU debug led always on FIX!</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/argb-fans-not-working-and-cpu-debug-led-always-on-fix-v0-3ghj3y0ybxai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=2a646952c4675e7c14a5bb614f0537284e9e8c62" alt="ARGB fans not working and CPU debug led always on FIX!"></p>
+<p><a href="https://www.reddit.com/r/gigabyte/comments/1yy8cur/argb_fans_not_working_and_cpu_debug_led_always_on/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/argb-fans-not-working-and-cpu-debug-led-always-on-fix-v0-3ghj3y0ybxai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=2a646952c4675e7c14a5bb614f0537284e9e8c62" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/argb-fans-not-working-and-cpu-debug-led-always-on-fix-v0-3ghj3y0ybxai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=2a646952c4675e7c14a5bb614f0537284e9e8c62" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/argb-fans-not-working-and-cpu-debug-led-always-on-fix-v0-3ghj3y0ybxai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=2a646952c4675e7c14a5bb614f0537284e9e8c62"/>
+    </item>
+    <item>
+      <title>Nvidia Geforce drivers?</title>
+      <link>https://www.reddit.com/r/gigabyte/comments/1yzlnk5/nvidia_geforce_drivers/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gigabyte/comments/1yzlnk5/nvidia_geforce_drivers/</guid>
+      <comments>https://www.reddit.com/r/gigabyte/comments/1yzlnk5/nvidia_geforce_drivers/</comments>
+      <pubDate>Sat, 02 Jan 2027 12:07:52 +0000</pubDate>
+      <dc:creator>u/rip-rock-1949</dc:creator>
+      <description>Nvidia Geforce drivers?</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/4ei2t47i8abi1.png" alt="Nvidia Geforce drivers?"></p>
+<p><a href="https://www.reddit.com/r/gigabyte/comments/1yzlnk5/nvidia_geforce_drivers/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/4ei2t47i8abi1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/4ei2t47i8abi1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/4ei2t47i8abi1.png"/>
+    </item>
+    <item>
+      <title>Gigabyte Gaming A16 laptops cut the CPU to 25 W while gaming. Gigabyte says it is a 100 W design limit, but I measured the cut at only 75 W total. A16 owners, please check yours</title>
+      <link>https://www.reddit.com/r/gigabyte/comments/1yyh1l2/gigabyte_gaming_a16_laptops_cut_the_cpu_to_25_w/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gigabyte/comments/1yyh1l2/gigabyte_gaming_a16_laptops_cut_the_cpu_to_25_w/</guid>
+      <comments>https://www.reddit.com/r/gigabyte/comments/1yyh1l2/gigabyte_gaming_a16_laptops_cut_the_cpu_to_25_w/</comments>
+      <pubDate>Thu, 31 Dec 2026 23:39:44 +0000</pubDate>
+      <dc:creator>u/Important_Town2987</dc:creator>
+      <category>Support 📥</category>
+      <description>TL;DR: On my Gigabyte Gaming A16 the CPU gets cut to about 25 W and 2.2 GHz when the GPU is busy. Gigabyte told me this is normal because the laptop has a "total power budget of 100W". My measurements don't fit that: the CPU is held at 25 W even when CPU + GPU together use only 75 W. The laptop ships with a 150 W adapter, and the spec page doesn't mention a 100 W limit. If you own an A16, please check yours and open a ticket. One ticket is easy to ignore, many are not.
+
+My laptop: GIGABYTE GAMING A16 CVH (GA6H), i7-13620H, RTX 5060, 32 GB, BIOS FB06, Windows 11, plugged in.
+
+Start a game that uses the CPU and the GPU together. After a few seconds up to a couple of minutes the CPU drops to around 25 W and 2.2 GHz. It is not overheating when this happens. In CPU-heavy games like Fortnite or CS2 this can cost FPS and cause stutter.
+
+Setting PL1/PL2 in ThrottleStop doesn't fix it, because the last limit is not in the normal CPU power registers.
+
+CPU and GPU both under load, Control Center closed, Dynamic Boost off, CPU PL1/PL2 set to 60 W:
+
+The CPU was at 81-89 °C just before these cuts. Its limit is 100 °C.
+
+Yes, the total was slightly above 100 W just before the cut. But a real 100 W budget would then lower the CPU to about 50 W next to a 50 W GPU. Instead it falls to the same 25 W every time, whether the GPU uses 50, 55 or 70 W. That looks like a fixed clamp, not like sharing a budget.
+
+From what I found, there are three layers:
+
+Gigabyte Control Center writes a 25 W CPU limit when the GPU starts working.
+
+Gigabyte Control Center writes a 25 W CPU limit when the GPU starts working.
+
+NVIDIA Dynamic Boost moves power from the CPU to the GPU.
+
+NVIDIA Dynamic Boost moves power from the CPU to the GPU.
+
+Even with both of those off, something else still cuts the CPU to 25 W. The visible power limits don't change, so it is most likely the embedded controller (EC). Only Gigabyte can fix that one.
+
+Even with both of those off, something else still cuts the CPU to 25 W. The visible power limits don't change, so it is most likely the embedded controller (EC). Only Gigabyte can fix that one.
+
+I sent them the details and asked for a fix or an option to turn it off. Their answer:
+
+This model is designed with a total power budget of 100W. When both the GPU and CPU are under load, the system will reduce the CPU's power consumption to accommodate the GPU.
+
+This model is designed with a total power budget of 100W. When both the GPU and CPU are under load, the system will reduce the CPU's power consumption to accommodate the GPU.
+
+Why I don't accept that:
+
+The numbers don't match. 75 W is not 100 W.
+
+The numbers don't match. 75 W is not 100 W.
+
+25 W is far below the 45 W base power Intel lists for this CPU.
+
+25 W is far below the 45 W base power Intel lists for this CPU.
+
+The laptop comes with a 150 W adapter. 120 W for CPU + GPU would still leave 30 W for everything else.
+
+The laptop comes with a 150 W adapter. 120 W for CPU + GPU would still leave 30 W for everything else.
+
+The spec page lists the 150 W adapter and "up to 4.9 GHz", but no 100 W limit. I only found out by asking support.
+
+The spec page lists the 150 W adapter and "up to 4.9 GHz", but no 100 W limit. I only found out by asking support.
+
+They give different numbers to different people. The owner of an RTX 4050 A16 posted the reply they got: 30 W for the CPU and 60 W for the GPU in Performance Mode, and no BIOS update to change it.
+
+They give different numbers to different people. The owner of an RTX 4050 A16 posted the reply they got: 30 W for the CPU and 60 W for the GPU in Performance Mode, and no BIOS update to change it.
+
+I replied with all of this and asked them to send it to the BIOS/EC team. I'm waiting for the answer and will update this post.
+
+WinRaid: TDP drop on the same model (CVH), still there on BIOS FB05
+
+WinRaid: TDP drop on the same model (CVH), still there on BIOS FB05
+
+CachyOS forum: A16 stuck at 25 W while gaming, and that is on Linux, so it's not a Windows problem
+
+CachyOS forum: A16 stuck at 25 W while gaming, and that is on Linux, so it's not a Windows problem
+
+Linus Tech Tips: A16 power limits
+
+Linus Tech Tips: A16 power limits
+
+TechPowerUp: EDP and power limit throttling
+
+TechPowerUp: EDP and power limit throttling
+
+Before I contacted Gigabyte I spent a lot of time on this and wrote a small free, open source tool: A16 Control on GitHub. It handles layers 1 and 2, runs the fans at 100% and holds the GPU back when needed so the EC clamp is less likely to trigger. In a synthetic Fortnite-like test with the current version (light GPU load, about 2 minutes) my CPU stayed at 49-68 W instead of 25 W. I'm still testing it in real games.
+
+It is a workaround, not a fix. It can't remove the EC clamp, and with CPU and GPU both at full load the cut can still come back. It is unofficial and tested only on my CVH, so read the README first. I'm not selling anything. I would be happy if Gigabyte made this tool pointless.
+
+Remove the fixed 25 W clamp. Don't push the CPU below its 45 W base power unless it is really too hot.
+
+Remove the fixed 25 W clamp. Don't push the CPU below its 45 W base power unless it is really too hot.
+
+Allow at least 120 W for CPU + GPU with the 150 W adapter.
+
+Allow at least 120 W for CPU + GPU with the 150 W adapter.
+
+Let us set CPU and GPU power limits in the BIOS or Control Center, and make the EC respect them.
+
+Let us set CPU and GPU power limits in the BIOS or Control Center, and make the EC respect them.
+
+Add a CPU priority mode for CPU-heavy games.
+
+Add a CPU priority mode for CPU-heavy games.
+
+Put the real power limits on the spec page.
+
+Put the real power limits on the spec page.
+
+1. Check your laptop. Plug it in, open HWiNFO64 (sensors only), play for 5 minutes and look at "CPU Package Power" and "GPU Power".
+
+2. Comment here, even if yours is fine. Copy this:
+
+Model (CVH / CTH / CMH / CWH / other):
+CPU and GPU:
+BIOS version:
+Game:
+CPU watts and GHz while gaming:
+GPU watts while gaming:
+Control Center running (yes / no):
+
+3. Open a ticket at esupport.gigabyte.com with your own numbers. You can mention my ticket 2106279. For example:
+
+My GIGABYTE GAMING A16 [model] drops the CPU to [..] W while gaming, with the GPU at [..] W
+and the 150 W adapter connected. Please forward this to your BIOS/EC team. I am asking for an
+update that removes the fixed 25 W CPU limit and lets users set the CPU and GPU power limits.
+
+Please keep it polite. The support people didn't design this, but they are the ones who can pass it on.
+
+If you have another Gigabyte or AORUS laptop that does the same, post your numbers too. And if you think I measured something wrong, tell me. I'll post the raw logs if anyone wants them.</description>
+      <content:encoded><![CDATA[<p>TL;DR: On my Gigabyte Gaming A16 the CPU gets cut to about 25 W and 2.2 GHz when the GPU is busy. Gigabyte told me this is normal because the laptop has a &quot;total power budget of 100W&quot;. My measurements don&#x27;t fit that: the CPU is held at 25 W even when CPU + GPU together use only 75 W. The laptop ships with a 150 W adapter, and the spec page doesn&#x27;t mention a 100 W limit. If you own an A16, please check yours and open a ticket. One ticket is easy to ignore, many are not.</p>
+<p>My laptop: GIGABYTE GAMING A16 CVH (GA6H), i7-13620H, RTX 5060, 32 GB, BIOS FB06, Windows 11, plugged in.</p>
+<p>Start a game that uses the CPU and the GPU together. After a few seconds up to a couple of minutes the CPU drops to around 25 W and 2.2 GHz. It is not overheating when this happens. In CPU-heavy games like Fortnite or CS2 this can cost FPS and cause stutter.</p>
+<p>Setting PL1/PL2 in ThrottleStop doesn&#x27;t fix it, because the last limit is not in the normal CPU power registers.</p>
+<p>CPU and GPU both under load, Control Center closed, Dynamic Boost off, CPU PL1/PL2 set to 60 W:</p>
+<p>The CPU was at 81-89 °C just before these cuts. Its limit is 100 °C.</p>
+<p>Yes, the total was slightly above 100 W just before the cut. But a real 100 W budget would then lower the CPU to about 50 W next to a 50 W GPU. Instead it falls to the same 25 W every time, whether the GPU uses 50, 55 or 70 W. That looks like a fixed clamp, not like sharing a budget.</p>
+<p>From what I found, there are three layers:</p>
+<p>Gigabyte Control Center writes a 25 W CPU limit when the GPU starts working.</p>
+<p>Gigabyte Control Center writes a 25 W CPU limit when the GPU starts working.</p>
+<p>NVIDIA Dynamic Boost moves power from the CPU to the GPU.</p>
+<p>NVIDIA Dynamic Boost moves power from the CPU to the GPU.</p>
+<p>Even with both of those off, something else still cuts the CPU to 25 W. The visible power limits don&#x27;t change, so it is most likely the embedded controller (EC). Only Gigabyte can fix that one.</p>
+<p>Even with both of those off, something else still cuts the CPU to 25 W. The visible power limits don&#x27;t change, so it is most likely the embedded controller (EC). Only Gigabyte can fix that one.</p>
+<p>I sent them the details and asked for a fix or an option to turn it off. Their answer:</p>
+<p>This model is designed with a total power budget of 100W. When both the GPU and CPU are under load, the system will reduce the CPU&#x27;s power consumption to accommodate the GPU.</p>
+<p>This model is designed with a total power budget of 100W. When both the GPU and CPU are under load, the system will reduce the CPU&#x27;s power consumption to accommodate the GPU.</p>
+<p>Why I don&#x27;t accept that:</p>
+<p>The numbers don&#x27;t match. 75 W is not 100 W.</p>
+<p>The numbers don&#x27;t match. 75 W is not 100 W.</p>
+<p>25 W is far below the 45 W base power Intel lists for this CPU.</p>
+<p>25 W is far below the 45 W base power Intel lists for this CPU.</p>
+<p>The laptop comes with a 150 W adapter. 120 W for CPU + GPU would still leave 30 W for everything else.</p>
+<p>The laptop comes with a 150 W adapter. 120 W for CPU + GPU would still leave 30 W for everything else.</p>
+<p>The spec page lists the 150 W adapter and &quot;up to 4.9 GHz&quot;, but no 100 W limit. I only found out by asking support.</p>
+<p>The spec page lists the 150 W adapter and &quot;up to 4.9 GHz&quot;, but no 100 W limit. I only found out by asking support.</p>
+<p>They give different numbers to different people. The owner of an RTX 4050 A16 posted the reply they got: 30 W for the CPU and 60 W for the GPU in Performance Mode, and no BIOS update to change it.</p>
+<p>They give different numbers to different people. The owner of an RTX 4050 A16 posted the reply they got: 30 W for the CPU and 60 W for the GPU in Performance Mode, and no BIOS update to change it.</p>
+<p>I replied with all of this and asked them to send it to the BIOS/EC team. I&#x27;m waiting for the answer and will update this post.</p>
+<p>WinRaid: TDP drop on the same model (CVH), still there on BIOS FB05</p>
+<p>WinRaid: TDP drop on the same model (CVH), still there on BIOS FB05</p>
+<p>CachyOS forum: A16 stuck at 25 W while gaming, and that is on Linux, so it&#x27;s not a Windows problem</p>
+<p>CachyOS forum: A16 stuck at 25 W while gaming, and that is on Linux, so it&#x27;s not a Windows problem</p>
+<p>Linus Tech Tips: A16 power limits</p>
+<p>Linus Tech Tips: A16 power limits</p>
+<p>TechPowerUp: EDP and power limit throttling</p>
+<p>TechPowerUp: EDP and power limit throttling</p>
+<p>Before I contacted Gigabyte I spent a lot of time on this and wrote a small free, open source tool: A16 Control on GitHub. It handles layers 1 and 2, runs the fans at 100% and holds the GPU back when needed so the EC clamp is less likely to trigger. In a synthetic Fortnite-like test with the current version (light GPU load, about 2 minutes) my CPU stayed at 49-68 W instead of 25 W. I&#x27;m still testing it in real games.</p>
+<p>It is a workaround, not a fix. It can&#x27;t remove the EC clamp, and with CPU and GPU both at full load the cut can still come back. It is unofficial and tested only on my CVH, so read the README first. I&#x27;m not selling anything. I would be happy if Gigabyte made this tool pointless.</p>
+<p>Remove the fixed 25 W clamp. Don&#x27;t push the CPU below its 45 W base power unless it is really too hot.</p>
+<p>Remove the fixed 25 W clamp. Don&#x27;t push the CPU below its 45 W base power unless it is really too hot.</p>
+<p>Allow at least 120 W for CPU + GPU with the 150 W adapter.</p>
+<p>Allow at least 120 W for CPU + GPU with the 150 W adapter.</p>
+<p>Let us set CPU and GPU power limits in the BIOS or Control Center, and make the EC respect them.</p>
+<p>Let us set CPU and GPU power limits in the BIOS or Control Center, and make the EC respect them.</p>
+<p>Add a CPU priority mode for CPU-heavy games.</p>
+<p>Add a CPU priority mode for CPU-heavy games.</p>
+<p>Put the real power limits on the spec page.</p>
+<p>Put the real power limits on the spec page.</p>
+<p>1. Check your laptop. Plug it in, open HWiNFO64 (sensors only), play for 5 minutes and look at &quot;CPU Package Power&quot; and &quot;GPU Power&quot;.</p>
+<p>2. Comment here, even if yours is fine. Copy this:</p>
+<p>Model (CVH / CTH / CMH / CWH / other):
+CPU and GPU:
+BIOS version:
+Game:
+CPU watts and GHz while gaming:
+GPU watts while gaming:
+Control Center running (yes / no):</p>
+<p>3. Open a ticket at esupport.gigabyte.com with your own numbers. You can mention my ticket 2106279. For example:</p>
+<p>My GIGABYTE GAMING A16 [model] drops the CPU to [..] W while gaming, with the GPU at [..] W
+and the 150 W adapter connected. Please forward this to your BIOS/EC team. I am asking for an
+update that removes the fixed 25 W CPU limit and lets users set the CPU and GPU power limits.</p>
+<p>Please keep it polite. The support people didn&#x27;t design this, but they are the ones who can pass it on.</p>
+<p>If you have another Gigabyte or AORUS laptop that does the same, post your numbers too. And if you think I measured something wrong, tell me. I&#x27;ll post the raw logs if anyone wants them.</p>
+<p><a href="https://www.reddit.com/r/gigabyte/comments/1yyh1l2/gigabyte_gaming_a16_laptops_cut_the_cpu_to_25_w/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>After 72c rtx 5090 spins fans at 100%</title>
+      <link>https://www.reddit.com/r/gigabyte/comments/1yuav3c/after_72c_rtx_5090_spins_fans_at_100/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gigabyte/comments/1yuav3c/after_72c_rtx_5090_spins_fans_at_100/</guid>
+      <comments>https://www.reddit.com/r/gigabyte/comments/1yuav3c/after_72c_rtx_5090_spins_fans_at_100/</comments>
+      <pubDate>Sat, 26 Dec 2026 21:21:20 +0000</pubDate>
+      <dc:creator>u/ExplanationDeep7468</dc:creator>
+      <category>Support 📥</category>
+      <description>After 72c rtx 5090 spins fans at 100%</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/gytv9rpv0z9i1.png" alt="After 72c rtx 5090 spins fans at 100%"></p>
+<p><a href="https://www.reddit.com/r/gigabyte/comments/1yuav3c/after_72c_rtx_5090_spins_fans_at_100/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/gytv9rpv0z9i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/gytv9rpv0z9i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/gytv9rpv0z9i1.png"/>
+    </item>
+    <item>
+      <title>[Heads-up / Report] GIGABYTE AERO X16 1VH: Hard freeze (BSOD 0x12B) &amp; in-RAM page cache corruption right after running CPU-Z 3.02.1 Validate alongside GiMATE/GCC</title>
+      <link>https://www.reddit.com/r/gigabyte/comments/1yyqdut/headsup_report_gigabyte_aero_x16_1vh_hard_freeze/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gigabyte/comments/1yyqdut/headsup_report_gigabyte_aero_x16_1vh_hard_freeze/</guid>
+      <comments>https://www.reddit.com/r/gigabyte/comments/1yyqdut/headsup_report_gigabyte_aero_x16_1vh_hard_freeze/</comments>
+      <pubDate>Fri, 01 Jan 2027 09:14:42 +0000</pubDate>
+      <dc:creator>u/Anti-IntelShiter</dc:creator>
+      <category>Discussion 💬</category>
+      <description>Sharing a detailed troubleshooting report for other GIGABYTE AERO X16 owners (and anyone searching these error codes) after multiple in-RAM data corruption incidents (BSOD 0x12B, Go binary Standby cache corruption, and 4 Chrome renderer tab crashes) occurred immediately after all 3 runs of CPU-Z 3.02.1 Quick Check / Validate while GiMATE / Gigabyte Control Center (GCC) background services were active.
+
+Model: GIGABYTE AERO X16 1VH
+
+Model: GIGABYTE AERO X16 1VH
+
+CPU: AMD Ryzen AI 7 350 w/ Radeon 860M (Krackan Point, 4P Zen 5 + 4E Zen 5c, 16T)
+
+CPU: AMD Ryzen AI 7 350 w/ Radeon 860M (Krackan Point, 4P Zen 5 + 4E Zen 5c, 16T)
+
+BIOS: American Megatrends FB0A (05/28/2026)
+
+BIOS: American Megatrends FB0A (05/28/2026)
+
+RAM: 1x 16 GB Micron DDR5-5600 CL46 SO-DIMM (CT16G56C46S5.M8D1, stock JEDEC 1.10V, no XMP/EXPO)
+
+RAM: 1x 16 GB Micron DDR5-5600 CL46 SO-DIMM (CT16G56C46S5.M8D1, stock JEDEC 1.10V, no XMP/EXPO)
+
+GPU: NVIDIA GeForce RTX 5060 Laptop GPU (8 GB GDDR7, Driver 621.47) + AMD Radeon 860M
+
+GPU: NVIDIA GeForce RTX 5060 Laptop GPU (8 GB GDDR7, Driver 621.47) + AMD Radeon 860M
+
+SSD: Kingston OM8PGP41024Q-A0 1 TB NVMe PCIe 4.0 (100% health, 0 media errors)
+
+SSD: Kingston OM8PGP41024Q-A0 1 TB NVMe PCIe 4.0 (100% health, 0 media errors)
+
+OS: Windows 11 Pro 26H2 (Build 26300.10253, VBS / HVCI Memory Integrity running, Secure Boot disabled for Linux dual-boot)
+
+OS: Windows 11 Pro 26H2 (Build 26300.10253, VBS / HVCI Memory Integrity running, Secure Boot disabled for Linux dual-boot)
+
+Utilities involved: GIGABYTE GiMATE / GCC (GprocSrvc.exe, Gbt.GpuPowerGear.Service.exe, GimateServiceHelper.exe) + CPU-Z 3.02.1 (Quick Check / Validate)
+
+Utilities involved: GIGABYTE GiMATE / GCC (GprocSrvc.exe, Gbt.GpuPowerGear.Service.exe, GimateServiceHelper.exe) + CPU-Z 3.02.1 (Quick Check / Validate)
+
+Prior to installing CPU-Z (heavy gaming, large IDE/EDA installs, browsing), there were 0 BSODs and 0 Chrome/app crashes. Every single crash occurred immediately after running CPU-Z 3.02.1 Validate / Quick Check:
+
+After CPU-Z 3.02.1 Validate #1 (14:17):
+    
+        
+      
+      14:19:23 — Chrome renderer tab crashed ("Aw, Snap!"): Crashpad minidump logged 0xC0000005 (STATUS_ACCESS_VIOLATION) in chrome.dll + 0x5615347 (corrupted pointer inside V8 heap cage).
+    
+    
+      
+      14:25:20 — Second Chrome renderer tab crashed: 0x80000003 (STATUS_BREAKPOINT / CHECK() failure) in chrome.dll + 0x3F00FA9.
+    
+    
+      
+      ~14:26 — Launching GiMATE immediately hard-froze the system (requiring a hard power-off). Event Viewer logged Event ID 41 with BugcheckCode = 299 (0x12B FAULTY_HARDWARE_CORRUPTED_PAGE), parameter 0xffffffffc00002c4 (STATUS_CORRUPT_SYSTEM_FILE / compressed store page mismatch), plus volmgr 161 (dump creation failed).
+
+After CPU-Z 3.02.1 Validate #1 (14:17):
+
+14:19:23 — Chrome renderer tab crashed ("Aw, Snap!"): Crashpad minidump logged 0xC0000005 (STATUS_ACCESS_VIOLATION) in chrome.dll + 0x5615347 (corrupted pointer inside V8 heap cage).
+
+14:19:23 — Chrome renderer tab crashed ("Aw, Snap!"): Crashpad minidump logged 0xC0000005 (STATUS_ACCESS_VIOLATION) in chrome.dll + 0x5615347 (corrupted pointer inside V8 heap cage).
+
+14:25:20 — Second Chrome renderer tab crashed: 0x80000003 (STATUS_BREAKPOINT / CHECK() failure) in chrome.dll + 0x3F00FA9.
+
+14:25:20 — Second Chrome renderer tab crashed: 0x80000003 (STATUS_BREAKPOINT / CHECK() failure) in chrome.dll + 0x3F00FA9.
+
+~14:26 — Launching GiMATE immediately hard-froze the system (requiring a hard power-off). Event Viewer logged Event ID 41 with BugcheckCode = 299 (0x12B FAULTY_HARDWARE_CORRUPTED_PAGE), parameter 0xffffffffc00002c4 (STATUS_CORRUPT_SYSTEM_FILE / compressed store page mismatch), plus volmgr 161 (dump creation failed).
+
+~14:26 — Launching GiMATE immediately hard-froze the system (requiring a hard power-off). Event Viewer logged Event ID 41 with BugcheckCode = 299 (0x12B FAULTY_HARDWARE_CORRUPTED_PAGE), parameter 0xffffffffc00002c4 (STATUS_CORRUPT_SYSTEM_FILE / compressed store page mismatch), plus volmgr 161 (dump creation failed).
+
+After CPU-Z 3.02.1 Validate #2 (14:49) (without opening GiMATE UI):
+    
+        
+      
+      14:50:02 — Chrome renderer tab crashed seconds later with the exact same offset: 0xC0000005 in chrome.dll + 0x5615347 (corrupted V8 heap pointer).
+
+After CPU-Z 3.02.1 Validate #2 (14:49) (without opening GiMATE UI):
+
+14:50:02 — Chrome renderer tab crashed seconds later with the exact same offset: 0xC0000005 in chrome.dll + 0x5615347 (corrupted V8 heap pointer).
+
+14:50:02 — Chrome renderer tab crashed seconds later with the exact same offset: 0xC0000005 in chrome.dll + 0x5615347 (corrupted V8 heap pointer).
+
+After CPU-Z 3.02.1 Bench + Validate #3 (14:53) (without opening GiMATE UI):
+    
+        
+      
+      14:53:20 – 14:55:17 — Reopening an Electron/Go desktop app (language_server.exe) immediately panicked 7 times in a row with panic: DescriptorSize: invalid type descriptor (runtime.moduleTypelinks). The on-disk SHA-256 of the binary was 100% intact; rebooting Windows (flushing Standby RAM cache) fixed it immediately.
+    
+    
+      
+      14:54:56 — Fourth Chrome renderer tab crashed: 0x80000003 (CHECK() failure) in chrome.dll + 0xC5C977A.
+
+After CPU-Z 3.02.1 Bench + Validate #3 (14:53) (without opening GiMATE UI):
+
+14:53:20 – 14:55:17 — Reopening an Electron/Go desktop app (language_server.exe) immediately panicked 7 times in a row with panic: DescriptorSize: invalid type descriptor (runtime.moduleTypelinks). The on-disk SHA-256 of the binary was 100% intact; rebooting Windows (flushing Standby RAM cache) fixed it immediately.
+
+14:53:20 – 14:55:17 — Reopening an Electron/Go desktop app (language_server.exe) immediately panicked 7 times in a row with panic: DescriptorSize: invalid type descriptor (runtime.moduleTypelinks). The on-disk SHA-256 of the binary was 100% intact; rebooting Windows (flushing Standby RAM cache) fixed it immediately.
+
+14:54:56 — Fourth Chrome renderer tab crashed: 0x80000003 (CHECK() failure) in chrome.dll + 0xC5C977A.
+
+14:54:56 — Fourth Chrome renderer tab crashed: 0x80000003 (CHECK() failure) in chrome.dll + 0xC5C977A.
+
+After Rebooting &amp; Uninstalling CPU-Z (14:56 onward):
+    
+        
+      
+      0 Chrome crashes, 0 app crashes, 0 BSODs across 45 minutes of OCCT stress testing and regular browsing.
+
+After Rebooting &amp; Uninstalling CPU-Z (14:56 onward):
+
+0 Chrome crashes, 0 app crashes, 0 BSODs across 45 minutes of OCCT stress testing and regular browsing.
+
+0 Chrome crashes, 0 app crashes, 0 BSODs across 45 minutes of OCCT stress testing and regular browsing.
+
+To rule out defective physical RAM or DDR5 SPD EEPROM corruption:
+
+SMBIOS / SPD check: BIOS &amp; Windows cleanly read Micron Technology, CT16G56C46S5.M8D1, 16 GB (17,179,869,184 bytes), 5600 MT/s, 1.10V — no SPD corruption.
+
+SMBIOS / SPD check: BIOS &amp; Windows cleanly read Micron Technology, CT16G56C46S5.M8D1, 16 GB (17,179,869,184 bytes), 5600 MT/s, 1.10V — no SPD corruption.
+
+Windows Memory Diagnostic: Passed, 0 errors.
+
+Windows Memory Diagnostic: Passed, 0 errors.
+
+OCCT 18.0.4 — Memory (TM5 Extreme, 30 min, 85% RAM, 75°C): 0 errors, 0 WHEA errors.
+
+OCCT 18.0.4 — Memory (TM5 Extreme, 30 min, 85% RAM, 75°C): 0 errors, 0 WHEA errors.
+
+OCCT 18.0.4 — CPU + RAM (Large / Normal / Variable, 15 min): 0 errors, 0 WHEA errors.
+
+OCCT 18.0.4 — CPU + RAM (Large / Normal / Variable, 15 min): 0 errors, 0 WHEA errors.
+
+Because volmgr 161 prevented a kernel minidump from being saved, I cannot claim 100% root-cause proof yet — however, getting 3 out of 3 immediate memory-corruption events (affecting MemCompression, Go Standby cache, and 4 Chrome V8 renderer tabs) right after CPU-Z 3.02.1 Validate — even without opening the GiMATE UI on runs #2 and #3 — with zero errors before or during 45 min of OCCT is an extremely strong signal.
+
+Two plausible mechanisms:
+
+CPU-Z 3.02.1 (cpuz*.sys) Ring-0 polling bug / collision on Ryzen AI 300 + Win11 26H2: On this AERO X16, GiMATE's background services (GprocSrvc.exe, Gbt.GpuPowerGear.Service.exe) talk to BIOS/EC continuously through Windows ACPI/WMI (wmiacpi.sys/ACPI.sys) rather than sharing monitoring mutexes (Global\Access_PCI, Global\Access_SMBUS.HTP.Method). CPU-Z's Ring-0 driver directly writes PCI/AMD SMN index registers (0xCF8, 0x60/0xB8) and DDR5 SPD5118 MR11 page-select registers to read telemetry, which can collide with ACPI/EC/AMD PMF or trigger a kernel/driver bug on Krackan Point + 26H2.
+
+CPU-Z 3.02.1 (cpuz*.sys) Ring-0 polling bug / collision on Ryzen AI 300 + Win11 26H2: On this AERO X16, GiMATE's background services (GprocSrvc.exe, Gbt.GpuPowerGear.Service.exe) talk to BIOS/EC continuously through Windows ACPI/WMI (wmiacpi.sys/ACPI.sys) rather than sharing monitoring mutexes (Global\Access_PCI, Global\Access_SMBUS.HTP.Method). CPU-Z's Ring-0 driver directly writes PCI/AMD SMN index registers (0xCF8, 0x60/0xB8) and DDR5 SPD5118 MR11 page-select registers to read telemetry, which can collide with ACPI/EC/AMD PMF or trigger a kernel/driver bug on Krackan Point + 26H2.
+
+Transient P-state / IMC voltage droop: CPU-Z Quick Check's abrupt 5-second spike (~89°C / 78–80W dropping suddenly to idle DDR5-1996) exposing marginal IMC/RAM stability during load-to-idle transitions.
+
+Transient P-state / IMC voltage droop: CPU-Z Quick Check's abrupt 5-second spike (~89°C / 78–80W dropping suddenly to idle DDR5-1996) exposing marginal IMC/RAM stability during load-to-idle transitions.
+
+(Why did Incident #1 hard-freeze with 0x12B while the others only crashed tabs/apps? When corruption hits user-mode memory like Chrome's sandboxed V8 heap or an app's Standby cache, only that tab/process dies; when it hits kernel MemCompression or collides with GiMATE's EC/ACPI call, the whole system freezes/bugchecks.)
+
+Avoid running CPU-Z 3.02.1 (especially Validate / Quick Check) on the AERO X16 alongside GiMATE/GCC background services.
+
+Avoid running CPU-Z 3.02.1 (especially Validate / Quick Check) on the AERO X16 alongside GiMATE/GCC background services.
+
+If you want to monitor clocks, temps, or test stability alongside GiMATE, OCCT ran 45 minutes cleanly here with zero issues (or use HWiNFO64 with EC Support disabled in Settings -&gt; Safety if you hit EC/SMBus conflicts).
+
+If you want to monitor clocks, temps, or test stability alongside GiMATE, OCCT ran 45 minutes cleanly here with zero issues (or use HWiNFO64 with EC Support disabled in Settings -&gt; Safety if you hit EC/SMBus conflicts).
+
+Note that this did not physically damage the RAM or corrupt its DDR5 SPD — a full reboot cleared the corrupted RAM cache cleanly.
+
+Note that this did not physically damage the RAM or corrupt its DDR5 SPD — a full reboot cleared the corrupted RAM cache cleanly.
+
+I've uninstalled CPU-Z and will monitor normal use (plus Chrome's Crashpad\reports folder) over the next few days — will update this post if any crash recurs without CPU-Z.
+
+I've uninstalled CPU-Z and will monitor normal use (plus Chrome's Crashpad\reports folder) over the next few days — will update this post if any crash recurs without CPU-Z.</description>
+      <content:encoded><![CDATA[<p>Sharing a detailed troubleshooting report for other GIGABYTE AERO X16 owners (and anyone searching these error codes) after multiple in-RAM data corruption incidents (BSOD 0x12B, Go binary Standby cache corruption, and 4 Chrome renderer tab crashes) occurred immediately after all 3 runs of CPU-Z 3.02.1 Quick Check / Validate while GiMATE / Gigabyte Control Center (GCC) background services were active.</p>
+<p>Model: GIGABYTE AERO X16 1VH</p>
+<p>Model: GIGABYTE AERO X16 1VH</p>
+<p>CPU: AMD Ryzen AI 7 350 w/ Radeon 860M (Krackan Point, 4P Zen 5 + 4E Zen 5c, 16T)</p>
+<p>CPU: AMD Ryzen AI 7 350 w/ Radeon 860M (Krackan Point, 4P Zen 5 + 4E Zen 5c, 16T)</p>
+<p>BIOS: American Megatrends FB0A (05/28/2026)</p>
+<p>BIOS: American Megatrends FB0A (05/28/2026)</p>
+<p>RAM: 1x 16 GB Micron DDR5-5600 CL46 SO-DIMM (CT16G56C46S5.M8D1, stock JEDEC 1.10V, no XMP/EXPO)</p>
+<p>RAM: 1x 16 GB Micron DDR5-5600 CL46 SO-DIMM (CT16G56C46S5.M8D1, stock JEDEC 1.10V, no XMP/EXPO)</p>
+<p>GPU: NVIDIA GeForce RTX 5060 Laptop GPU (8 GB GDDR7, Driver 621.47) + AMD Radeon 860M</p>
+<p>GPU: NVIDIA GeForce RTX 5060 Laptop GPU (8 GB GDDR7, Driver 621.47) + AMD Radeon 860M</p>
+<p>SSD: Kingston OM8PGP41024Q-A0 1 TB NVMe PCIe 4.0 (100% health, 0 media errors)</p>
+<p>SSD: Kingston OM8PGP41024Q-A0 1 TB NVMe PCIe 4.0 (100% health, 0 media errors)</p>
+<p>OS: Windows 11 Pro 26H2 (Build 26300.10253, VBS / HVCI Memory Integrity running, Secure Boot disabled for Linux dual-boot)</p>
+<p>OS: Windows 11 Pro 26H2 (Build 26300.10253, VBS / HVCI Memory Integrity running, Secure Boot disabled for Linux dual-boot)</p>
+<p>Utilities involved: GIGABYTE GiMATE / GCC (GprocSrvc.exe, Gbt.GpuPowerGear.Service.exe, GimateServiceHelper.exe) + CPU-Z 3.02.1 (Quick Check / Validate)</p>
+<p>Utilities involved: GIGABYTE GiMATE / GCC (GprocSrvc.exe, Gbt.GpuPowerGear.Service.exe, GimateServiceHelper.exe) + CPU-Z 3.02.1 (Quick Check / Validate)</p>
+<p>Prior to installing CPU-Z (heavy gaming, large IDE/EDA installs, browsing), there were 0 BSODs and 0 Chrome/app crashes. Every single crash occurred immediately after running CPU-Z 3.02.1 Validate / Quick Check:</p>
+<p>After CPU-Z 3.02.1 Validate #1 (14:17):
+    
+        
+      
+      14:19:23 — Chrome renderer tab crashed (&quot;Aw, Snap!&quot;): Crashpad minidump logged 0xC0000005 (STATUS_ACCESS_VIOLATION) in chrome.dll + 0x5615347 (corrupted pointer inside V8 heap cage).
+    
+    
+      
+      14:25:20 — Second Chrome renderer tab crashed: 0x80000003 (STATUS_BREAKPOINT / CHECK() failure) in chrome.dll + 0x3F00FA9.
+    
+    
+      
+      ~14:26 — Launching GiMATE immediately hard-froze the system (requiring a hard power-off). Event Viewer logged Event ID 41 with BugcheckCode = 299 (0x12B FAULTY_HARDWARE_CORRUPTED_PAGE), parameter 0xffffffffc00002c4 (STATUS_CORRUPT_SYSTEM_FILE / compressed store page mismatch), plus volmgr 161 (dump creation failed).</p>
+<p>After CPU-Z 3.02.1 Validate #1 (14:17):</p>
+<p>14:19:23 — Chrome renderer tab crashed (&quot;Aw, Snap!&quot;): Crashpad minidump logged 0xC0000005 (STATUS_ACCESS_VIOLATION) in chrome.dll + 0x5615347 (corrupted pointer inside V8 heap cage).</p>
+<p>14:19:23 — Chrome renderer tab crashed (&quot;Aw, Snap!&quot;): Crashpad minidump logged 0xC0000005 (STATUS_ACCESS_VIOLATION) in chrome.dll + 0x5615347 (corrupted pointer inside V8 heap cage).</p>
+<p>14:25:20 — Second Chrome renderer tab crashed: 0x80000003 (STATUS_BREAKPOINT / CHECK() failure) in chrome.dll + 0x3F00FA9.</p>
+<p>14:25:20 — Second Chrome renderer tab crashed: 0x80000003 (STATUS_BREAKPOINT / CHECK() failure) in chrome.dll + 0x3F00FA9.</p>
+<p>~14:26 — Launching GiMATE immediately hard-froze the system (requiring a hard power-off). Event Viewer logged Event ID 41 with BugcheckCode = 299 (0x12B FAULTY_HARDWARE_CORRUPTED_PAGE), parameter 0xffffffffc00002c4 (STATUS_CORRUPT_SYSTEM_FILE / compressed store page mismatch), plus volmgr 161 (dump creation failed).</p>
+<p>~14:26 — Launching GiMATE immediately hard-froze the system (requiring a hard power-off). Event Viewer logged Event ID 41 with BugcheckCode = 299 (0x12B FAULTY_HARDWARE_CORRUPTED_PAGE), parameter 0xffffffffc00002c4 (STATUS_CORRUPT_SYSTEM_FILE / compressed store page mismatch), plus volmgr 161 (dump creation failed).</p>
+<p>After CPU-Z 3.02.1 Validate #2 (14:49) (without opening GiMATE UI):
+    
+        
+      
+      14:50:02 — Chrome renderer tab crashed seconds later with the exact same offset: 0xC0000005 in chrome.dll + 0x5615347 (corrupted V8 heap pointer).</p>
+<p>After CPU-Z 3.02.1 Validate #2 (14:49) (without opening GiMATE UI):</p>
+<p>14:50:02 — Chrome renderer tab crashed seconds later with the exact same offset: 0xC0000005 in chrome.dll + 0x5615347 (corrupted V8 heap pointer).</p>
+<p>14:50:02 — Chrome renderer tab crashed seconds later with the exact same offset: 0xC0000005 in chrome.dll + 0x5615347 (corrupted V8 heap pointer).</p>
+<p>After CPU-Z 3.02.1 Bench + Validate #3 (14:53) (without opening GiMATE UI):
+    
+        
+      
+      14:53:20 – 14:55:17 — Reopening an Electron/Go desktop app (language_server.exe) immediately panicked 7 times in a row with panic: DescriptorSize: invalid type descriptor (runtime.moduleTypelinks). The on-disk SHA-256 of the binary was 100% intact; rebooting Windows (flushing Standby RAM cache) fixed it immediately.
+    
+    
+      
+      14:54:56 — Fourth Chrome renderer tab crashed: 0x80000003 (CHECK() failure) in chrome.dll + 0xC5C977A.</p>
+<p>After CPU-Z 3.02.1 Bench + Validate #3 (14:53) (without opening GiMATE UI):</p>
+<p>14:53:20 – 14:55:17 — Reopening an Electron/Go desktop app (language_server.exe) immediately panicked 7 times in a row with panic: DescriptorSize: invalid type descriptor (runtime.moduleTypelinks). The on-disk SHA-256 of the binary was 100% intact; rebooting Windows (flushing Standby RAM cache) fixed it immediately.</p>
+<p>14:53:20 – 14:55:17 — Reopening an Electron/Go desktop app (language_server.exe) immediately panicked 7 times in a row with panic: DescriptorSize: invalid type descriptor (runtime.moduleTypelinks). The on-disk SHA-256 of the binary was 100% intact; rebooting Windows (flushing Standby RAM cache) fixed it immediately.</p>
+<p>14:54:56 — Fourth Chrome renderer tab crashed: 0x80000003 (CHECK() failure) in chrome.dll + 0xC5C977A.</p>
+<p>14:54:56 — Fourth Chrome renderer tab crashed: 0x80000003 (CHECK() failure) in chrome.dll + 0xC5C977A.</p>
+<p>After Rebooting &amp; Uninstalling CPU-Z (14:56 onward):
+    
+        
+      
+      0 Chrome crashes, 0 app crashes, 0 BSODs across 45 minutes of OCCT stress testing and regular browsing.</p>
+<p>After Rebooting &amp; Uninstalling CPU-Z (14:56 onward):</p>
+<p>0 Chrome crashes, 0 app crashes, 0 BSODs across 45 minutes of OCCT stress testing and regular browsing.</p>
+<p>0 Chrome crashes, 0 app crashes, 0 BSODs across 45 minutes of OCCT stress testing and regular browsing.</p>
+<p>To rule out defective physical RAM or DDR5 SPD EEPROM corruption:</p>
+<p>SMBIOS / SPD check: BIOS &amp; Windows cleanly read Micron Technology, CT16G56C46S5.M8D1, 16 GB (17,179,869,184 bytes), 5600 MT/s, 1.10V — no SPD corruption.</p>
+<p>SMBIOS / SPD check: BIOS &amp; Windows cleanly read Micron Technology, CT16G56C46S5.M8D1, 16 GB (17,179,869,184 bytes), 5600 MT/s, 1.10V — no SPD corruption.</p>
+<p>Windows Memory Diagnostic: Passed, 0 errors.</p>
+<p>Windows Memory Diagnostic: Passed, 0 errors.</p>
+<p>OCCT 18.0.4 — Memory (TM5 Extreme, 30 min, 85% RAM, 75°C): 0 errors, 0 WHEA errors.</p>
+<p>OCCT 18.0.4 — Memory (TM5 Extreme, 30 min, 85% RAM, 75°C): 0 errors, 0 WHEA errors.</p>
+<p>OCCT 18.0.4 — CPU + RAM (Large / Normal / Variable, 15 min): 0 errors, 0 WHEA errors.</p>
+<p>OCCT 18.0.4 — CPU + RAM (Large / Normal / Variable, 15 min): 0 errors, 0 WHEA errors.</p>
+<p>Because volmgr 161 prevented a kernel minidump from being saved, I cannot claim 100% root-cause proof yet — however, getting 3 out of 3 immediate memory-corruption events (affecting MemCompression, Go Standby cache, and 4 Chrome V8 renderer tabs) right after CPU-Z 3.02.1 Validate — even without opening the GiMATE UI on runs #2 and #3 — with zero errors before or during 45 min of OCCT is an extremely strong signal.</p>
+<p>Two plausible mechanisms:</p>
+<p>CPU-Z 3.02.1 (cpuz*.sys) Ring-0 polling bug / collision on Ryzen AI 300 + Win11 26H2: On this AERO X16, GiMATE&#x27;s background services (GprocSrvc.exe, Gbt.GpuPowerGear.Service.exe) talk to BIOS/EC continuously through Windows ACPI/WMI (wmiacpi.sys/ACPI.sys) rather than sharing monitoring mutexes (Global\Access_PCI, Global\Access_SMBUS.HTP.Method). CPU-Z&#x27;s Ring-0 driver directly writes PCI/AMD SMN index registers (0xCF8, 0x60/0xB8) and DDR5 SPD5118 MR11 page-select registers to read telemetry, which can collide with ACPI/EC/AMD PMF or trigger a kernel/driver bug on Krackan Point + 26H2.</p>
+<p>CPU-Z 3.02.1 (cpuz*.sys) Ring-0 polling bug / collision on Ryzen AI 300 + Win11 26H2: On this AERO X16, GiMATE&#x27;s background services (GprocSrvc.exe, Gbt.GpuPowerGear.Service.exe) talk to BIOS/EC continuously through Windows ACPI/WMI (wmiacpi.sys/ACPI.sys) rather than sharing monitoring mutexes (Global\Access_PCI, Global\Access_SMBUS.HTP.Method). CPU-Z&#x27;s Ring-0 driver directly writes PCI/AMD SMN index registers (0xCF8, 0x60/0xB8) and DDR5 SPD5118 MR11 page-select registers to read telemetry, which can collide with ACPI/EC/AMD PMF or trigger a kernel/driver bug on Krackan Point + 26H2.</p>
+<p>Transient P-state / IMC voltage droop: CPU-Z Quick Check&#x27;s abrupt 5-second spike (~89°C / 78–80W dropping suddenly to idle DDR5-1996) exposing marginal IMC/RAM stability during load-to-idle transitions.</p>
+<p>Transient P-state / IMC voltage droop: CPU-Z Quick Check&#x27;s abrupt 5-second spike (~89°C / 78–80W dropping suddenly to idle DDR5-1996) exposing marginal IMC/RAM stability during load-to-idle transitions.</p>
+<p>(Why did Incident #1 hard-freeze with 0x12B while the others only crashed tabs/apps? When corruption hits user-mode memory like Chrome&#x27;s sandboxed V8 heap or an app&#x27;s Standby cache, only that tab/process dies; when it hits kernel MemCompression or collides with GiMATE&#x27;s EC/ACPI call, the whole system freezes/bugchecks.)</p>
+<p>Avoid running CPU-Z 3.02.1 (especially Validate / Quick Check) on the AERO X16 alongside GiMATE/GCC background services.</p>
+<p>Avoid running CPU-Z 3.02.1 (especially Validate / Quick Check) on the AERO X16 alongside GiMATE/GCC background services.</p>
+<p>If you want to monitor clocks, temps, or test stability alongside GiMATE, OCCT ran 45 minutes cleanly here with zero issues (or use HWiNFO64 with EC Support disabled in Settings -&gt; Safety if you hit EC/SMBus conflicts).</p>
+<p>If you want to monitor clocks, temps, or test stability alongside GiMATE, OCCT ran 45 minutes cleanly here with zero issues (or use HWiNFO64 with EC Support disabled in Settings -&gt; Safety if you hit EC/SMBus conflicts).</p>
+<p>Note that this did not physically damage the RAM or corrupt its DDR5 SPD — a full reboot cleared the corrupted RAM cache cleanly.</p>
+<p>Note that this did not physically damage the RAM or corrupt its DDR5 SPD — a full reboot cleared the corrupted RAM cache cleanly.</p>
+<p>I&#x27;ve uninstalled CPU-Z and will monitor normal use (plus Chrome&#x27;s Crashpad\reports folder) over the next few days — will update this post if any crash recurs without CPU-Z.</p>
+<p>I&#x27;ve uninstalled CPU-Z and will monitor normal use (plus Chrome&#x27;s Crashpad\reports folder) over the next few days — will update this post if any crash recurs without CPU-Z.</p>
+<p><a href="https://www.reddit.com/r/gigabyte/comments/1yyqdut/headsup_report_gigabyte_aero_x16_1vh_hard_freeze/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Nothing turns on but the RAM</title>
+      <link>https://www.reddit.com/r/gigabyte/comments/1yye3bx/nothing_turns_on_but_the_ram/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gigabyte/comments/1yye3bx/nothing_turns_on_but_the_ram/</guid>
+      <comments>https://www.reddit.com/r/gigabyte/comments/1yye3bx/nothing_turns_on_but_the_ram/</comments>
+      <pubDate>Thu, 31 Dec 2026 21:04:50 +0000</pubDate>
+      <dc:creator>u/Evening_Cake_209</dc:creator>
+      <category>Support 📥</category>
+      <description>Nothing turns on but the RAM</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/nothing-turns-on-but-the-ram-v0-qkotpishmyai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=6b42d7b6d0a9707aff4a06686341061f6dfbb8b2" alt="Nothing turns on but the RAM"></p>
+<p><a href="https://www.reddit.com/r/gigabyte/comments/1yye3bx/nothing_turns_on_but_the_ram/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/nothing-turns-on-but-the-ram-v0-qkotpishmyai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=6b42d7b6d0a9707aff4a06686341061f6dfbb8b2" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/nothing-turns-on-but-the-ram-v0-qkotpishmyai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=6b42d7b6d0a9707aff4a06686341061f6dfbb8b2" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/nothing-turns-on-but-the-ram-v0-qkotpishmyai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=6b42d7b6d0a9707aff4a06686341061f6dfbb8b2"/>
+    </item>
+    <item>
+      <title>Blinking Horizontal Lines on Monitor</title>
+      <link>https://www.reddit.com/r/gigabyte/comments/1yx9zue/blinking_horizontal_lines_on_monitor/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gigabyte/comments/1yx9zue/blinking_horizontal_lines_on_monitor/</guid>
+      <comments>https://www.reddit.com/r/gigabyte/comments/1yx9zue/blinking_horizontal_lines_on_monitor/</comments>
+      <pubDate>Wed, 30 Dec 2026 13:17:49 +0000</pubDate>
+      <dc:creator>u/jermaxx_</dc:creator>
+      <description>Blinking Horizontal Lines on Monitor</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/selmd5386pai1.png" alt="Blinking Horizontal Lines on Monitor"></p>
+<p><a href="https://www.reddit.com/r/gigabyte/comments/1yx9zue/blinking_horizontal_lines_on_monitor/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/selmd5386pai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/selmd5386pai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/selmd5386pai1.png"/>
+    </item>
+    <item>
+      <title>Unable to setup secure boot - Gigabyte B850 Eagle WiFi6E AM5</title>
+      <link>https://www.reddit.com/r/gigabyte/comments/1yx63eb/unable_to_setup_secure_boot_gigabyte_b850_eagle/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gigabyte/comments/1yx63eb/unable_to_setup_secure_boot_gigabyte_b850_eagle/</guid>
+      <comments>https://www.reddit.com/r/gigabyte/comments/1yx63eb/unable_to_setup_secure_boot_gigabyte_b850_eagle/</comments>
+      <pubDate>Wed, 30 Dec 2026 09:33:32 +0000</pubDate>
+      <dc:creator>u/Duzean</dc:creator>
+      <description>Unable to setup secure boot - Gigabyte B850 Eagle WiFi6E AM5</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/unable-to-setup-secure-boot-gigabyte-b850-eagle-wifi6e-am5-v0-8m5z14g62oai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=2b47cdfe92be66ea88b4e0d057f4ea4965140529" alt="Unable to setup secure boot - Gigabyte B850 Eagle WiFi6E AM5"></p>
+<p><a href="https://www.reddit.com/r/gigabyte/comments/1yx63eb/unable_to_setup_secure_boot_gigabyte_b850_eagle/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/unable-to-setup-secure-boot-gigabyte-b850-eagle-wifi6e-am5-v0-8m5z14g62oai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=2b47cdfe92be66ea88b4e0d057f4ea4965140529" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/unable-to-setup-secure-boot-gigabyte-b850-eagle-wifi6e-am5-v0-8m5z14g62oai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=2b47cdfe92be66ea88b4e0d057f4ea4965140529" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/unable-to-setup-secure-boot-gigabyte-b850-eagle-wifi6e-am5-v0-8m5z14g62oai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=2b47cdfe92be66ea88b4e0d057f4ea4965140529"/>
+    </item>
+  </channel>
+</rss>

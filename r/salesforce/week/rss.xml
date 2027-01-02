@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/salesforce: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/salesforce/top/?t=week</link>
+    <description>The highest-scoring posts on r/salesforce over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/salesforce</category>
+    <lastBuildDate>Fri, 01 Jan 2027 14:06:41 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/salesforce/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Hooked Claude up to Salesforce through MCP and pipeline numbers don't match</title>
+      <link>https://www.reddit.com/r/salesforce/comments/1yvchf7/hooked_claude_up_to_salesforce_through_mcp_and/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/salesforce/comments/1yvchf7/hooked_claude_up_to_salesforce_through_mcp_and/</guid>
+      <comments>https://www.reddit.com/r/salesforce/comments/1yvchf7/hooked_claude_up_to_salesforce_through_mcp_and/</comments>
+      <pubDate>Mon, 28 Dec 2026 04:40:26 +0000</pubDate>
+      <dc:creator>u/SemiPros7-Greensboro</dc:creator>
+      <category>help please</category>
+      <description>Set up the Salesforce MCP with Claude a few weeks ago so the sales leads could ask pipeline questions without waiting. And the answers keep coming out different to our dashboards.
+
+Asked for Q1 commit and it added up every open opp, not just Commit. It uses Amount when we report on ARR. If I explain it in the chat it gets it right but next chat it's forgotten and someone else asking gets a different number.
+
+Is this a prompting problem or are people using something on top of Salesforce that learns how you report?</description>
+      <content:encoded><![CDATA[<p>Set up the Salesforce MCP with Claude a few weeks ago so the sales leads could ask pipeline questions without waiting. And the answers keep coming out different to our dashboards.</p>
+<p>Asked for Q1 commit and it added up every open opp, not just Commit. It uses Amount when we report on ARR. If I explain it in the chat it gets it right but next chat it&#x27;s forgotten and someone else asking gets a different number.</p>
+<p>Is this a prompting problem or are people using something on top of Salesforce that learns how you report?</p>
+<p><a href="https://www.reddit.com/r/salesforce/comments/1yvchf7/hooked_claude_up_to_salesforce_through_mcp_and/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How Exactly do you use CLI and Claude?</title>
+      <link>https://www.reddit.com/r/salesforce/comments/1ywnpmz/how_exactly_do_you_use_cli_and_claude/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/salesforce/comments/1ywnpmz/how_exactly_do_you_use_cli_and_claude/</guid>
+      <comments>https://www.reddit.com/r/salesforce/comments/1ywnpmz/how_exactly_do_you_use_cli_and_claude/</comments>
+      <pubDate>Tue, 29 Dec 2026 18:43:42 +0000</pubDate>
+      <dc:creator>u/BabySharkMadness</dc:creator>
+      <category>help please</category>
+      <description>Consultant, not a developer, here hoping to branch into using VS Code and the CLI for 2027.
+
+Is there a go-to-guide or video you recommend showcasing how to set up Claude and the CLI correctly and a demo of how to use it?
+
+I spent 2026 attending webinars hoping for someone to show how exactly they use Claude with the CLI but that never got showcased.
+
+I’m mainly concerned on how to safely connect Claude without giving any single chat access to more than the specific org I have open. It seems if you ask Claude how to do this, you’re giving it full access to all the orgs and run the risk of a single action getting applied to an instance you’re not actively working with.
+
+Also, how do you QA anything you have Claude do? I figured best practice is to log into the UI and see things there, but is there a different way to QA people do?</description>
+      <content:encoded><![CDATA[<p>Consultant, not a developer, here hoping to branch into using VS Code and the CLI for 2027.</p>
+<p>Is there a go-to-guide or video you recommend showcasing how to set up Claude and the CLI correctly and a demo of how to use it?</p>
+<p>I spent 2026 attending webinars hoping for someone to show how exactly they use Claude with the CLI but that never got showcased.</p>
+<p>I’m mainly concerned on how to safely connect Claude without giving any single chat access to more than the specific org I have open. It seems if you ask Claude how to do this, you’re giving it full access to all the orgs and run the risk of a single action getting applied to an instance you’re not actively working with.</p>
+<p>Also, how do you QA anything you have Claude do? I figured best practice is to log into the UI and see things there, but is there a different way to QA people do?</p>
+<p><a href="https://www.reddit.com/r/salesforce/comments/1ywnpmz/how_exactly_do_you_use_cli_and_claude/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Salesforce devs, what are you focusing on for 2027?</title>
+      <link>https://www.reddit.com/r/salesforce/comments/1ywfes3/salesforce_devs_what_are_you_focusing_on_for_2027/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/salesforce/comments/1ywfes3/salesforce_devs_what_are_you_focusing_on_for_2027/</guid>
+      <comments>https://www.reddit.com/r/salesforce/comments/1ywfes3/salesforce_devs_what_are_you_focusing_on_for_2027/</comments>
+      <pubDate>Tue, 29 Dec 2026 12:58:06 +0000</pubDate>
+      <dc:creator>u/e4e5force</dc:creator>
+      <category>career question</category>
+      <description>Hey
+
+Salesforce dev in Paris here, about 5 years in, mostly Apex and LWC. My project just ended and I honestly can't tell if the market is slowing down or if it's just the end of the year. I already have a bunch of certs so I don't think another one will help much. What would you work on to stay in demand in 2027, and is anyone actually getting paid Agentforce work?
+
+Thanks</description>
+      <content:encoded><![CDATA[<p>Hey</p>
+<p>Salesforce dev in Paris here, about 5 years in, mostly Apex and LWC. My project just ended and I honestly can&#x27;t tell if the market is slowing down or if it&#x27;s just the end of the year. I already have a bunch of certs so I don&#x27;t think another one will help much. What would you work on to stay in demand in 2027, and is anyone actually getting paid Agentforce work?</p>
+<p>Thanks</p>
+<p><a href="https://www.reddit.com/r/salesforce/comments/1ywfes3/salesforce_devs_what_are_you_focusing_on_for_2027/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>No customer feedback for the closed Cases anymore?</title>
+      <link>https://www.reddit.com/r/salesforce/comments/1yx9ppc/no_customer_feedback_for_the_closed_cases_anymore/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/salesforce/comments/1yx9ppc/no_customer_feedback_for_the_closed_cases_anymore/</guid>
+      <comments>https://www.reddit.com/r/salesforce/comments/1yx9ppc/no_customer_feedback_for_the_closed_cases_anymore/</comments>
+      <pubDate>Wed, 30 Dec 2026 13:04:10 +0000</pubDate>
+      <dc:creator>u/siv313</dc:creator>
+      <category>off topic</category>
+      <description>We have basic-level support, and compared to last year the resolution became much more worse and contains a ridiculous amount of polite AI-generated and frequently not related bullshit.
+
+Before, I could at least complain about this and leave feedback, but now we do not even receive surveys for cases. The official response from support:
+
+"I have checked this behaviour with our internal team. The team has confirmed that at times a survey isn't getting triggered for a certain scenarios, a few which include cases associated with chats. The pattern is inconsistent, which means that surveys get triggered too. The engineering teams are aware and they are working on priority to bring up a new customer sentiment tracking solution to address this"
+
+And they also refused to open a case for this issue</description>
+      <content:encoded><![CDATA[<p>We have basic-level support, and compared to last year the resolution became much more worse and contains a ridiculous amount of polite AI-generated and frequently not related bullshit.</p>
+<p>Before, I could at least complain about this and leave feedback, but now we do not even receive surveys for cases. The official response from support:</p>
+<p>&quot;I have checked this behaviour with our internal team. The team has confirmed that at times a survey isn&#x27;t getting triggered for a certain scenarios, a few which include cases associated with chats. The pattern is inconsistent, which means that surveys get triggered too. The engineering teams are aware and they are working on priority to bring up a new customer sentiment tracking solution to address this&quot;</p>
+<p>And they also refused to open a case for this issue</p>
+<p><a href="https://www.reddit.com/r/salesforce/comments/1yx9ppc/no_customer_feedback_for_the_closed_cases_anymore/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Career switch from KYC to SF</title>
+      <link>https://www.reddit.com/r/salesforce/comments/1yuodcq/career_switch_from_kyc_to_sf/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/salesforce/comments/1yuodcq/career_switch_from_kyc_to_sf/</guid>
+      <comments>https://www.reddit.com/r/salesforce/comments/1yuodcq/career_switch_from_kyc_to_sf/</comments>
+      <pubDate>Sun, 27 Dec 2026 09:26:20 +0000</pubDate>
+      <dc:creator>u/Zulfi6</dc:creator>
+      <category>help please</category>
+      <description>Hi everyone, Im 31 of age i joined an MNC and have 3 years of data quality experience (basically data cleansing toggling between excel sheets) and then i moved to KYC field, includes beneficial ownership and adverse media screening. Now I want to move to salesforce field and one of the trainers suggested i move to AgentForce Consultant training because admin and developer is overcrowded. Is it a wise move and do you think even if i do the agentforce well, will i be able to atleast land interviews? Please throw all your blunt advises :(</description>
+      <content:encoded><![CDATA[<p>Hi everyone, Im 31 of age i joined an MNC and have 3 years of data quality experience (basically data cleansing toggling between excel sheets) and then i moved to KYC field, includes beneficial ownership and adverse media screening. Now I want to move to salesforce field and one of the trainers suggested i move to AgentForce Consultant training because admin and developer is overcrowded. Is it a wise move and do you think even if i do the agentforce well, will i be able to atleast land interviews? Please throw all your blunt advises :(</p>
+<p><a href="https://www.reddit.com/r/salesforce/comments/1yuodcq/career_switch_from_kyc_to_sf/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Considering a Technical Architect role in Salesforce's RIS team (Hyderabad) – Need insights on GDC / Professional Services</title>
+      <link>https://www.reddit.com/r/salesforce/comments/1ywddpw/considering_a_technical_architect_role_in/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/salesforce/comments/1ywddpw/considering_a_technical_architect_role_in/</guid>
+      <comments>https://www.reddit.com/r/salesforce/comments/1ywddpw/considering_a_technical_architect_role_in/</comments>
+      <pubDate>Tue, 29 Dec 2026 11:04:48 +0000</pubDate>
+      <dc:creator>u/Mammoth-Emphasis2250</dc:creator>
+      <category>career question</category>
+      <description>Hi everyone,
+
+I have about 10 years of experience in Salesforce development and currently work as a Senior Developer at a Big 4 firm in India.
+
+Most of my experience has been across Sales Cloud, Service Cloud, and Experience Cloud. More recently, I have also spent around six months working on Salesforce Life Sciences Cloud developer , primarily on the Clinical Trials side.
+
+I have recently received an offer from Salesforce Hyderabad for a Technical Architect position in the Life Sciences Cloud domain.
+
+Heard the Layoff and culture being not what it used to be , if such news are true then the only upside I feel is that I will get some exposure of working as Technical Architect - they have told they will give about 1 month of training for New architects. Even if I quit in 6/12 months or so I will come out with Architect skills that will hopefully get me to a company where culture is somewhat better than SF.
+
+Before making a decision, I'd really appreciate some insights from people familiar with Salesforce's GDC / Professional Services vertical, particularly in India.
+
+A few things I'd like to understand:
+
+Work-life balance: How demanding is the GDC / Professional Services vertical? Is it comparable to TMP &amp; Engineering in terms of workload, long working hours, and delivery pressure?
+
+Work-life balance: How demanding is the GDC / Professional Services vertical? Is it comparable to TMP &amp; Engineering in terms of workload, long working hours, and delivery pressure?
+
+Job stability: How is the situation in terms of layoffs and job security in GDC / Professional Services compared with TMP &amp; Engineering?
+
+Job stability: How is the situation in terms of layoffs and job security in GDC / Professional Services compared with TMP &amp; Engineering?
+
+expectations: Is the accelerated delivery model sustainable, or does it generally translate into constant pressure, unrealistic timelines, and extended working hours?
+
+expectations: Is the accelerated delivery model sustainable, or does it generally translate into constant pressure, unrealistic timelines, and extended working hours?
+
+Career growth: Would working in salesforce as a Technical Architect provide good long-term exposure and career growth, particularly in the Life Sciences Cloud domain?
+
+Career growth: Would working in salesforce as a Technical Architect provide good long-term exposure and career growth, particularly in the Life Sciences Cloud domain?
+
+Overall experience: For anyone currently working in GDC, Professional Services, or RIS, would you recommend this kind of role?
+
+Overall experience: For anyone currently working in GDC, Professional Services, or RIS, would you recommend this kind of role?
+
+I understand that every team and manager can be different, but I'd love to hear about the general culture and expectations.
+
+Would you consider this a good career move, or is the accelerated delivery model likely to come with more hassle than it's worth?
+
+Thanks in advance!</description>
+      <content:encoded><![CDATA[<p>Hi everyone,</p>
+<p>I have about 10 years of experience in Salesforce development and currently work as a Senior Developer at a Big 4 firm in India.</p>
+<p>Most of my experience has been across Sales Cloud, Service Cloud, and Experience Cloud. More recently, I have also spent around six months working on Salesforce Life Sciences Cloud developer , primarily on the Clinical Trials side.</p>
+<p>I have recently received an offer from Salesforce Hyderabad for a Technical Architect position in the Life Sciences Cloud domain.</p>
+<p>Heard the Layoff and culture being not what it used to be , if such news are true then the only upside I feel is that I will get some exposure of working as Technical Architect - they have told they will give about 1 month of training for New architects. Even if I quit in 6/12 months or so I will come out with Architect skills that will hopefully get me to a company where culture is somewhat better than SF.</p>
+<p>Before making a decision, I&#x27;d really appreciate some insights from people familiar with Salesforce&#x27;s GDC / Professional Services vertical, particularly in India.</p>
+<p>A few things I&#x27;d like to understand:</p>
+<p>Work-life balance: How demanding is the GDC / Professional Services vertical? Is it comparable to TMP &amp; Engineering in terms of workload, long working hours, and delivery pressure?</p>
+<p>Work-life balance: How demanding is the GDC / Professional Services vertical? Is it comparable to TMP &amp; Engineering in terms of workload, long working hours, and delivery pressure?</p>
+<p>Job stability: How is the situation in terms of layoffs and job security in GDC / Professional Services compared with TMP &amp; Engineering?</p>
+<p>Job stability: How is the situation in terms of layoffs and job security in GDC / Professional Services compared with TMP &amp; Engineering?</p>
+<p>expectations: Is the accelerated delivery model sustainable, or does it generally translate into constant pressure, unrealistic timelines, and extended working hours?</p>
+<p>expectations: Is the accelerated delivery model sustainable, or does it generally translate into constant pressure, unrealistic timelines, and extended working hours?</p>
+<p>Career growth: Would working in salesforce as a Technical Architect provide good long-term exposure and career growth, particularly in the Life Sciences Cloud domain?</p>
+<p>Career growth: Would working in salesforce as a Technical Architect provide good long-term exposure and career growth, particularly in the Life Sciences Cloud domain?</p>
+<p>Overall experience: For anyone currently working in GDC, Professional Services, or RIS, would you recommend this kind of role?</p>
+<p>Overall experience: For anyone currently working in GDC, Professional Services, or RIS, would you recommend this kind of role?</p>
+<p>I understand that every team and manager can be different, but I&#x27;d love to hear about the general culture and expectations.</p>
+<p>Would you consider this a good career move, or is the accelerated delivery model likely to come with more hassle than it&#x27;s worth?</p>
+<p>Thanks in advance!</p>
+<p><a href="https://www.reddit.com/r/salesforce/comments/1ywddpw/considering_a_technical_architect_role_in/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Returning to Salesforce after a UPSC break. How should I prepare?</title>
+      <link>https://www.reddit.com/r/salesforce/comments/1ytfneg/returning_to_salesforce_after_a_upsc_break_how/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/salesforce/comments/1ytfneg/returning_to_salesforce_after_a_upsc_break_how/</guid>
+      <comments>https://www.reddit.com/r/salesforce/comments/1ytfneg/returning_to_salesforce_after_a_upsc_break_how/</comments>
+      <pubDate>Fri, 25 Dec 2026 17:39:52 +0000</pubDate>
+      <dc:creator>u/TheL0neWo1f_</dc:creator>
+      <category>help please</category>
+      <description>Hi everyone,
+
+I joined TCS in 2022 as a Salesforce Developer and resigned in 2025 to prepare for UPSC, with about 3 years of experience. I plan to return to a corporate job after Prelims 2027 and continue studying alongside it.
+
+Most of my work was on the admin side: Flows, Sales Cloud, Service Cloud, fields and relationships, reports, dashboards and Copado deployments. I have also worked on test classes and a few triggers.
+
+I'm now looking to strengthen my Apex, triggers and LWC.
+
+I'd love your advice:
+
+Which roles should I target: Admin, Developer or both?
+
+Which roles should I target: Admin, Developer or both?
+
+What should I focus on before interviews?
+
+What should I focus on before interviews?
+
+How should I explain my career gap?
+
+How should I explain my career gap?
+
+Which projects or certifications would actually help?
+
+Which projects or certifications would actually help?
+
+Thanks in advance!</description>
+      <content:encoded><![CDATA[<p>Hi everyone,</p>
+<p>I joined TCS in 2022 as a Salesforce Developer and resigned in 2025 to prepare for UPSC, with about 3 years of experience. I plan to return to a corporate job after Prelims 2027 and continue studying alongside it.</p>
+<p>Most of my work was on the admin side: Flows, Sales Cloud, Service Cloud, fields and relationships, reports, dashboards and Copado deployments. I have also worked on test classes and a few triggers.</p>
+<p>I&#x27;m now looking to strengthen my Apex, triggers and LWC.</p>
+<p>I&#x27;d love your advice:</p>
+<p>Which roles should I target: Admin, Developer or both?</p>
+<p>Which roles should I target: Admin, Developer or both?</p>
+<p>What should I focus on before interviews?</p>
+<p>What should I focus on before interviews?</p>
+<p>How should I explain my career gap?</p>
+<p>How should I explain my career gap?</p>
+<p>Which projects or certifications would actually help?</p>
+<p>Which projects or certifications would actually help?</p>
+<p>Thanks in advance!</p>
+<p><a href="https://www.reddit.com/r/salesforce/comments/1ytfneg/returning_to_salesforce_after_a_upsc_break_how/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Salesforce India Summer 2027 Internship (JR369932) closed early — when do the next SWE/Tech Support openings drop?</title>
+      <link>https://www.reddit.com/r/salesforce/comments/1ywwksg/salesforce_india_summer_2027_internship_jr369932/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/salesforce/comments/1ywwksg/salesforce_india_summer_2027_internship_jr369932/</guid>
+      <comments>https://www.reddit.com/r/salesforce/comments/1ywwksg/salesforce_india_summer_2027_internship_jr369932/</comments>
+      <pubDate>Wed, 30 Dec 2026 00:55:23 +0000</pubDate>
+      <dc:creator>u/WrapWorried327</dc:creator>
+      <category>help please</category>
+      <description>Hey everyone,
+
+I was planning to apply for the Summer 2027 Intern – Technical Support (JR369932) role in Bengaluru, India, which listed December 30, 2026, as the application deadline. Unfortunately, I couldn't get my application in earlier, and when I went to apply today i.e. on the 30th itself, the listing had already been taken down. Feeling pretty frustrated and disappointed right now. :(
+
+Does anyone know when Salesforce typically opens its next wave of internship roles in India (remote or on-site), specifically for SWE Intern and Technical Support Intern positions?
+
+Any insight on their hiring timeline or when the portal usually refreshes would be really appreciated!
+
+Thanks in advance for any help!</description>
+      <content:encoded><![CDATA[<p>Hey everyone,</p>
+<p>I was planning to apply for the Summer 2027 Intern – Technical Support (JR369932) role in Bengaluru, India, which listed December 30, 2026, as the application deadline. Unfortunately, I couldn&#x27;t get my application in earlier, and when I went to apply today i.e. on the 30th itself, the listing had already been taken down. Feeling pretty frustrated and disappointed right now. :(</p>
+<p>Does anyone know when Salesforce typically opens its next wave of internship roles in India (remote or on-site), specifically for SWE Intern and Technical Support Intern positions?</p>
+<p>Any insight on their hiring timeline or when the portal usually refreshes would be really appreciated!</p>
+<p>Thanks in advance for any help!</p>
+<p><a href="https://www.reddit.com/r/salesforce/comments/1ywwksg/salesforce_india_summer_2027_internship_jr369932/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Title: Starting Salesforce Apex Development – Where Should I Begin?Hi</title>
+      <link>https://www.reddit.com/r/salesforce/comments/1yxxi92/title_starting_salesforce_apex_development_where/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/salesforce/comments/1yxxi92/title_starting_salesforce_apex_development_where/</guid>
+      <comments>https://www.reddit.com/r/salesforce/comments/1yxxi92/title_starting_salesforce_apex_development_where/</comments>
+      <pubDate>Thu, 31 Dec 2026 06:50:12 +0000</pubDate>
+      <dc:creator>u/RudeDisaster1645</dc:creator>
+      <category>getting started</category>
+      <description>Hey everyone!
+
+I’m looking to get started with Salesforce Apex development. I have some background in software development, mainly Python, Django and JavaScript, but I’m fairly new to Salesforce.
+
+For those experienced with Apex, how would you recommend starting? What should I learn first, and are there any good resources, courses or YouTube channels you’d suggest?
+
+I’d also love to know which concepts I should focus on and what kind of projects I can build to get some hands-on experience.
+
+Any advice or personal learning experiences would be really helpful. Thanks!</description>
+      <content:encoded><![CDATA[<p>Hey everyone!</p>
+<p>I’m looking to get started with Salesforce Apex development. I have some background in software development, mainly Python, Django and JavaScript, but I’m fairly new to Salesforce.</p>
+<p>For those experienced with Apex, how would you recommend starting? What should I learn first, and are there any good resources, courses or YouTube channels you’d suggest?</p>
+<p>I’d also love to know which concepts I should focus on and what kind of projects I can build to get some hands-on experience.</p>
+<p>Any advice or personal learning experiences would be really helpful. Thanks!</p>
+<p><a href="https://www.reddit.com/r/salesforce/comments/1yxxi92/title_starting_salesforce_apex_development_where/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Can AgentExchange List a 2GP Umbrella Package with Multiple Agentforce Dependencies?</title>
+      <link>https://www.reddit.com/r/salesforce/comments/1ywb16b/can_agentexchange_list_a_2gp_umbrella_package/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/salesforce/comments/1ywb16b/can_agentexchange_list_a_2gp_umbrella_package/</guid>
+      <comments>https://www.reddit.com/r/salesforce/comments/1ywb16b/can_agentexchange_list_a_2gp_umbrella_package/</comments>
+      <pubDate>Tue, 29 Dec 2026 08:40:17 +0000</pubDate>
+      <dc:creator>u/Illustrious-Sign-358</dc:creator>
+      <category>help please</category>
+      <description>Hey everyone,
+
+We're building a multi-agent Agentforce solution using Salesforce managed 2GP packages.
+
+Each agent lives in its own package, and we have an umbrella package that installs everything through dependencies.
+
+Everything works fine from a packaging perspective. The packages are validated, promoted, and install together successfully.
+
+The issue comes when creating an AgentExchange listing.
+
+When we link the umbrella package, Salesforce says it can't find any Agentforce metadata. However, linking an individual agent package works, and the listing builder detects its agents and actions.
+
+It seems the listing builder might only inspect the selected package rather than its dependencies.
+
+Has anyone dealt with this?
+
+Can AgentExchange recognize Agentforce metadata across package dependencies?
+
+Is there a supported way to list a multi-package Agentforce solution under one listing?
+
+Would separate listings for each agent be the recommended approach?
+
+We're hoping to avoid restructuring packages that are already working.
+
+Any advice would be appreciated!</description>
+      <content:encoded><![CDATA[<p>Hey everyone,</p>
+<p>We&#x27;re building a multi-agent Agentforce solution using Salesforce managed 2GP packages.</p>
+<p>Each agent lives in its own package, and we have an umbrella package that installs everything through dependencies.</p>
+<p>Everything works fine from a packaging perspective. The packages are validated, promoted, and install together successfully.</p>
+<p>The issue comes when creating an AgentExchange listing.</p>
+<p>When we link the umbrella package, Salesforce says it can&#x27;t find any Agentforce metadata. However, linking an individual agent package works, and the listing builder detects its agents and actions.</p>
+<p>It seems the listing builder might only inspect the selected package rather than its dependencies.</p>
+<p>Has anyone dealt with this?</p>
+<p>Can AgentExchange recognize Agentforce metadata across package dependencies?</p>
+<p>Is there a supported way to list a multi-package Agentforce solution under one listing?</p>
+<p>Would separate listings for each agent be the recommended approach?</p>
+<p>We&#x27;re hoping to avoid restructuring packages that are already working.</p>
+<p>Any advice would be appreciated!</p>
+<p><a href="https://www.reddit.com/r/salesforce/comments/1ywb16b/can_agentexchange_list_a_2gp_umbrella_package/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/node: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/node/top/?t=month</link>
+    <description>The highest-scoring posts on r/node over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/node</category>
+    <lastBuildDate>Sat, 02 Jan 2027 13:53:33 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/node/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Node.js 26.15.1 fixes a critical vulnerability in JSON.parse</title>
+      <link>https://www.reddit.com/r/node/comments/1yndtoi/nodejs_26151_fixes_a_critical_vulnerability_in/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/node/comments/1yndtoi/nodejs_26151_fixes_a_critical_vulnerability_in/</guid>
+      <comments>https://www.reddit.com/r/node/comments/1yndtoi/nodejs_26151_fixes_a_critical_vulnerability_in/</comments>
+      <pubDate>Thu, 17 Dec 2026 21:13:34 +0000</pubDate>
+      <dc:creator>u/pimterry</dc:creator>
+      <description>Node.js 26.15.1 fixes a critical vulnerability in JSON.parse</description>
+      <content:encoded><![CDATA[<p><a href="https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability">nodejs.org</a></p>
+<p><a href="https://www.reddit.com/r/node/comments/1yndtoi/nodejs_26151_fixes_a_critical_vulnerability_in/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>My first Node.js core PR fixed how mock timers reset scheduler.wait()</title>
+      <link>https://www.reddit.com/r/node/comments/1ypgngg/my_first_nodejs_core_pr_fixed_how_mock_timers/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/node/comments/1ypgngg/my_first_nodejs_core_pr_fixed_how_mock_timers/</guid>
+      <comments>https://www.reddit.com/r/node/comments/1ypgngg/my_first_nodejs_core_pr_fixed_how_mock_timers/</comments>
+      <pubDate>Sun, 20 Dec 2026 14:59:23 +0000</pubDate>
+      <dc:creator>u/Latter-Play7003</dc:creator>
+      <description>My first Node.js core PR fixed how mock timers reset scheduler.wait()</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/n11v4966bq8i1.png" alt="My first Node.js core PR fixed how mock timers reset scheduler.wait()"></p>
+<p><a href="https://www.reddit.com/r/node/comments/1ypgngg/my_first_nodejs_core_pr_fixed_how_mock_timers/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/n11v4966bq8i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/n11v4966bq8i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/n11v4966bq8i1.png"/>
+    </item>
+    <item>
+      <title>Working with LLMs is frustrating</title>
+      <link>https://www.reddit.com/r/node/comments/1yy4c1n/working_with_llms_is_frustrating/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/node/comments/1yy4c1n/working_with_llms_is_frustrating/</guid>
+      <comments>https://www.reddit.com/r/node/comments/1yy4c1n/working_with_llms_is_frustrating/</comments>
+      <pubDate>Thu, 31 Dec 2026 13:42:56 +0000</pubDate>
+      <dc:creator>u/simple_explorer1</dc:creator>
+      <description>Yes they are useful but it is not an enjoyable experience working with them (Claude, codex), atleast for me. They also miss so many small details/nuances/intent that they give the results but are unreliable with code quality and do incoherent things tucked inside massive workable code. Also, reviewing LLM code is not a fun experience even if I do spec driven development in small iterations.
+
+I still write the code on my own whenever it's possible but Ironically, in post AI era, the complexity/kind of the tasks and the absurd expectations around the speed of delivery at work have risen substantially. So even if I don't want to, I have to reach out to LLMs either because the task is well beyond my area of expertise or very complex with tight deadlines or both.
+
+Pre AI era, this wasn't the case and when I used to to get tasks well beyond my area of expertise, that was factored in planning so I had time to learn and build on the go (that's how we grow as an engineer). Moreover, during planning we used to discuss "is this doable and how much time will it take?". Now, not so much and anything and everything is up for grabs to be done quickly despite software development being multidisciplinary and no one person has all the skills to do anything everywhere correctly.
+
+This is catch 22 at this point. I have 15+ years of experience as a developer and work as Staff engineer and working with node since 14 years.</description>
+      <content:encoded><![CDATA[<p>Yes they are useful but it is not an enjoyable experience working with them (Claude, codex), atleast for me. They also miss so many small details/nuances/intent that they give the results but are unreliable with code quality and do incoherent things tucked inside massive workable code. Also, reviewing LLM code is not a fun experience even if I do spec driven development in small iterations.</p>
+<p>I still write the code on my own whenever it&#x27;s possible but Ironically, in post AI era, the complexity/kind of the tasks and the absurd expectations around the speed of delivery at work have risen substantially. So even if I don&#x27;t want to, I have to reach out to LLMs either because the task is well beyond my area of expertise or very complex with tight deadlines or both.</p>
+<p>Pre AI era, this wasn&#x27;t the case and when I used to to get tasks well beyond my area of expertise, that was factored in planning so I had time to learn and build on the go (that&#x27;s how we grow as an engineer). Moreover, during planning we used to discuss &quot;is this doable and how much time will it take?&quot;. Now, not so much and anything and everything is up for grabs to be done quickly despite software development being multidisciplinary and no one person has all the skills to do anything everywhere correctly.</p>
+<p>This is catch 22 at this point. I have 15+ years of experience as a developer and work as Staff engineer and working with node since 14 years.</p>
+<p><a href="https://www.reddit.com/r/node/comments/1yy4c1n/working_with_llms_is_frustrating/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Node.js fixes 17 flaws in its December security release, including an HTTP/2 crash anyone can trigger</title>
+      <link>https://www.reddit.com/r/node/comments/1ygpqps/nodejs_fixes_17_flaws_in_its_december_security/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/node/comments/1ygpqps/nodejs_fixes_17_flaws_in_its_december_security/</guid>
+      <comments>https://www.reddit.com/r/node/comments/1ygpqps/nodejs_fixes_17_flaws_in_its_december_security/</comments>
+      <pubDate>Wed, 09 Dec 2026 13:13:23 +0000</pubDate>
+      <dc:creator>u/kantorcodes1</dc:creator>
+      <description>Node.js released its December security update on December 9 for all current lines, 26.x, 24.x and 22.x. The patched builds are 26.15.0, 24.24.0 and 22.24.0. There are 17 vulnerabilities fixed in total; 4 are high. None of the 17 is reported as exploited, and there is no public exploit code for any of them.
+
+The worst of the highs is a use-after-free in HTTP/2 file responses (CVE-2026-143941): a remote client with no account can crash a server that serves files through stream.respondWithFD() by resetting the stream while a file read is still pending. It works over TLS and cleartext HTTP/2 at default settings. A second high lets a crafted PEM public key freeze an application that parses untrusted keys, because OpenSSL stops to ask for a passphrase and blocks the event loop on the read. The other two are certificate checks that end up saying yes when they should say no: a client certificate that fails verification during TLS 1.2 renegotiation can still be treated as authorized, and a bracketed IPv6 address can be matched against a certificate's DNS names instead of its IP addresses.
+
+Worth knowing if you patched last month: 8 of the 17 fixes are second attempts at flaws earlier releases were meant to close, including two of November's HTTP/2 fixes. The December builds are the ones that settle them.
+
+Full write-up with the affected versions and the check to run: https://hol.org/blog/cve-2026-143941-nodejs-december-2026-security-releases</description>
+      <content:encoded><![CDATA[<p>Node.js released its December security update on December 9 for all current lines, 26.x, 24.x and 22.x. The patched builds are 26.15.0, 24.24.0 and 22.24.0. There are 17 vulnerabilities fixed in total; 4 are high. None of the 17 is reported as exploited, and there is no public exploit code for any of them.</p>
+<p>The worst of the highs is a use-after-free in HTTP/2 file responses (CVE-2026-143941): a remote client with no account can crash a server that serves files through stream.respondWithFD() by resetting the stream while a file read is still pending. It works over TLS and cleartext HTTP/2 at default settings. A second high lets a crafted PEM public key freeze an application that parses untrusted keys, because OpenSSL stops to ask for a passphrase and blocks the event loop on the read. The other two are certificate checks that end up saying yes when they should say no: a client certificate that fails verification during TLS 1.2 renegotiation can still be treated as authorized, and a bracketed IPv6 address can be matched against a certificate&#x27;s DNS names instead of its IP addresses.</p>
+<p>Worth knowing if you patched last month: 8 of the 17 fixes are second attempts at flaws earlier releases were meant to close, including two of November&#x27;s HTTP/2 fixes. The December builds are the ones that settle them.</p>
+<p>Full write-up with the affected versions and the check to run: https://hol.org/blog/cve-2026-143941-nodejs-december-2026-security-releases</p>
+<p><a href="https://www.reddit.com/r/node/comments/1ygpqps/nodejs_fixes_17_flaws_in_its_december_security/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>pnpm could send your NPM_TOKEN to a cloned repo's registry in the User-Agent header (GHSA-288g-9q44-phgg)</title>
+      <link>https://www.reddit.com/r/node/comments/1yrplfu/pnpm_could_send_your_npm_token_to_a_cloned_repos/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/node/comments/1yrplfu/pnpm_could_send_your_npm_token_to_a_cloned_repos/</guid>
+      <comments>https://www.reddit.com/r/node/comments/1yrplfu/pnpm_could_send_your_npm_token_to_a_cloned_repos/</comments>
+      <pubDate>Wed, 23 Dec 2026 09:50:24 +0000</pubDate>
+      <dc:creator>u/kantorcodes1</dc:creator>
+      <description>pnpm could send your NPM_TOKEN to a cloned repo's registry in the User-Agent header (GHSA-288g-9q44-phgg)</description>
+      <content:encoded><![CDATA[<p><a href="https://hol.org/blog/pnpm-useragent-env-secret-exfiltration">hol.org</a></p>
+<p><a href="https://www.reddit.com/r/node/comments/1yrplfu/pnpm_could_send_your_npm_token_to_a_cloned_repos/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Anyone actually using Node's built-in test runner instead of Vitest/Jest for real projects?</title>
+      <link>https://www.reddit.com/r/node/comments/1ykmfb1/anyone_actually_using_nodes_builtin_test_runner/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/node/comments/1ykmfb1/anyone_actually_using_nodes_builtin_test_runner/</guid>
+      <comments>https://www.reddit.com/r/node/comments/1ykmfb1/anyone_actually_using_nodes_builtin_test_runner/</comments>
+      <pubDate>Mon, 14 Dec 2026 13:03:26 +0000</pubDate>
+      <dc:creator>u/Curious_Employer5695</dc:creator>
+      <description>For small scripts I keep reaching for `node --test` just because there is nothing to install and nothing to configure. It is fast and boring in a good way.
+
+But the moment I want decent mocking, coverage thresholds, or watch mode that behaves nicely with TypeScript, I start missing Vitest.
+
+Where is the line for you? Built-in runner for everything, only for libraries/small tools, or not at all? Curious if anyone migrated a bigger suite and stayed.</description>
+      <content:encoded><![CDATA[<p>For small scripts I keep reaching for `node --test` just because there is nothing to install and nothing to configure. It is fast and boring in a good way.</p>
+<p>But the moment I want decent mocking, coverage thresholds, or watch mode that behaves nicely with TypeScript, I start missing Vitest.</p>
+<p>Where is the line for you? Built-in runner for everything, only for libraries/small tools, or not at all? Curious if anyone migrated a bigger suite and stayed.</p>
+<p><a href="https://www.reddit.com/r/node/comments/1ykmfb1/anyone_actually_using_nodes_builtin_test_runner/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>29, no degree, starting over with Node.js. Could really use guidance</title>
+      <link>https://www.reddit.com/r/node/comments/1ydm9t5/29_no_degree_starting_over_with_nodejs_could/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/node/comments/1ydm9t5/29_no_degree_starting_over_with_nodejs_could/</guid>
+      <comments>https://www.reddit.com/r/node/comments/1ydm9t5/29_no_degree_starting_over_with_nodejs_could/</comments>
+      <pubDate>Sat, 05 Dec 2026 16:48:15 +0000</pubDate>
+      <dc:creator>u/Nervous-Yellow-4250</dc:creator>
+      <description>Hi everyone, sorry to post something this heavy, but I've reached a point where I feel the only way out is to just the end. Depression has been wearing me down for a long time, and I don't have anyone to ask for help except here.
+
+I'm 29. I had a rough life with trauma that made me an introvert, and I've always struggled to connect with people. Along with my own mistakes, I feel like I've destroyed my life. I have no degree and nothing to fall back on, and most of my friends have drifted away.
+
+But I've loved computers since I was a kid, and learning Node.js is the first thing in a long time that gives me hope. I want to rebuild my life, starting with an entry-level tech job and growing from there.
+
+So far I've subscribed Frontendmasters and started javascript and their nodejs course . I also don't know how to go about landing a job, so any advice on that would help too, whether it's resumes, where to apply, or how to get my first interview.
+
+If anyone is willing to guide me along the way, I'd be more grateful than words can describe. I don't need much, just a little direction. A roadmap, project ideas, job-hunting tips, or a study buddy would all mean the world to me.
+
+I will be able to give 8 hours every day to this and would be grateful for any guidance.</description>
+      <content:encoded><![CDATA[<p>Hi everyone, sorry to post something this heavy, but I&#x27;ve reached a point where I feel the only way out is to just the end. Depression has been wearing me down for a long time, and I don&#x27;t have anyone to ask for help except here.</p>
+<p>I&#x27;m 29. I had a rough life with trauma that made me an introvert, and I&#x27;ve always struggled to connect with people. Along with my own mistakes, I feel like I&#x27;ve destroyed my life. I have no degree and nothing to fall back on, and most of my friends have drifted away.</p>
+<p>But I&#x27;ve loved computers since I was a kid, and learning Node.js is the first thing in a long time that gives me hope. I want to rebuild my life, starting with an entry-level tech job and growing from there.</p>
+<p>So far I&#x27;ve subscribed Frontendmasters and started javascript and their nodejs course . I also don&#x27;t know how to go about landing a job, so any advice on that would help too, whether it&#x27;s resumes, where to apply, or how to get my first interview.</p>
+<p>If anyone is willing to guide me along the way, I&#x27;d be more grateful than words can describe. I don&#x27;t need much, just a little direction. A roadmap, project ideas, job-hunting tips, or a study buddy would all mean the world to me.</p>
+<p>I will be able to give 8 hours every day to this and would be grateful for any guidance.</p>
+<p><a href="https://www.reddit.com/r/node/comments/1ydm9t5/29_no_degree_starting_over_with_nodejs_could/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>ffmpeg.wasm v0.13 is out: run any ffmpeg operation in Node/the browser, now on ffmpeg 9 with better correctness, performance, tooling</title>
+      <link>https://www.reddit.com/r/node/comments/1ypye5x/ffmpegwasm_v013_is_out_run_any_ffmpeg_operation/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/node/comments/1ypye5x/ffmpegwasm_v013_is_out_run_any_ffmpeg_operation/</guid>
+      <comments>https://www.reddit.com/r/node/comments/1ypye5x/ffmpegwasm_v013_is_out_run_any_ffmpeg_operation/</comments>
+      <pubDate>Mon, 21 Dec 2026 04:59:25 +0000</pubDate>
+      <dc:creator>u/lucasgelfond</dc:creator>
+      <description>ffmpeg.wasm v0.13 is out: run any ffmpeg operation in Node/the browser, now on ffmpeg 9 with better correctness, performance, tooling</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/ffmpegwasm/ffmpeg.wasm/releases/tag/v0.13.0">github.com</a></p>
+<p><a href="https://www.reddit.com/r/node/comments/1ypye5x/ffmpegwasm_v013_is_out_run_any_ffmpeg_operation/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How a 13-byte addition to our logs increased the size of our gzipped log archive by 85%</title>
+      <link>https://www.reddit.com/r/node/comments/1ylup19/how_a_13byte_addition_to_our_logs_increased_the/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/node/comments/1ylup19/how_a_13byte_addition_to_our_logs_increased_the/</guid>
+      <comments>https://www.reddit.com/r/node/comments/1ylup19/how_a_13byte_addition_to_our_logs_increased_the/</comments>
+      <pubDate>Tue, 15 Dec 2026 23:34:13 +0000</pubDate>
+      <dc:creator>u/Cool-Click1253</dc:creator>
+      <description>How a 13-byte addition to our logs increased the size of our gzipped log archive by 85%</description>
+      <content:encoded><![CDATA[<p><a href="https://octri.dev/blog/how-13-bytes-increased-our-gzipped-logs-by-85-percent">octri.dev</a></p>
+<p><a href="https://www.reddit.com/r/node/comments/1ylup19/how_a_13byte_addition_to_our_logs_increased_the/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Fast Node.js is mostly about doing less</title>
+      <link>https://www.reddit.com/r/node/comments/1ycytnc/fast_nodejs_is_mostly_about_doing_less/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/node/comments/1ycytnc/fast_nodejs_is_mostly_about_doing_less/</guid>
+      <comments>https://www.reddit.com/r/node/comments/1ycytnc/fast_nodejs_is_mostly_about_doing_less/</comments>
+      <pubDate>Fri, 04 Dec 2026 20:41:18 +0000</pubDate>
+      <dc:creator>u/Consistent-Chart-594</dc:creator>
+      <description>Fast Node.js is mostly about doing less</description>
+      <content:encoded><![CDATA[<p><a href="https://www.thenodebook.com/blog/fast-nodejs-doing-less">thenodebook.com</a></p>
+<p><a href="https://www.reddit.com/r/node/comments/1ycytnc/fast_nodejs_is_mostly_about_doing_less/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

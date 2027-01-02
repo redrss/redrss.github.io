@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/1Password: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/1Password/top/?t=week</link>
+    <description>The highest-scoring posts on r/1Password over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/1Password</category>
+    <lastBuildDate>Fri, 01 Jan 2027 14:36:37 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/1password/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Moving off Bitwarden, back to 1Password</title>
+      <link>https://www.reddit.com/r/1Password/comments/1yw7vge/moving_off_bitwarden_back_to_1password/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/1Password/comments/1yw7vge/moving_off_bitwarden_back_to_1password/</guid>
+      <comments>https://www.reddit.com/r/1Password/comments/1yw7vge/moving_off_bitwarden_back_to_1password/</comments>
+      <pubDate>Tue, 29 Dec 2026 05:36:35 +0000</pubDate>
+      <dc:creator>u/m4r1k_</dc:creator>
+      <category>Discussion</category>
+      <description>Earlier this year, after about 7 or 8 years with 1Password, I decided to migrate to Bitwarden. Self-hosted, paying for Premium, the whole package. Even curating the way the service is exposed online.
+
+The client experience sucks!! Bitwarden is painfully slow and I still cannot wrap my head around the fact that in 2026 I'm unable to do something as basic as sorting my logins by date of creation. And then you go on the forum and discover that people have been asking for this for literally a decade...
+
+But what bothers me the most is that their OSS experience feels somewhat fake. I tried submitting PRs and opening feature requests upstream, on GitHub, only to be redirected to their own forum. Features needs to gain traction there first, remember the sorting asked 10 years ago, right? They release the code, yet you don't seem to fully embrace OSS (and yes, I'm well aware that 1Password is closed source).
+
+I then asked about MCP and AI agent integration only to hear a flat NO. Nobody is forcing anyone to use AI agents to sign in, BUT not even giving users the option is, in my opinion, a colossal gap.
+
+I genuinely wanted Bitwarden to work for me. I went through the trouble of deploying and maintaining my own instance, setting up automated backups and even writing custom code to migrate 15/20 years worth of credentials from various password managers.
+
+Well, less than a year later I'm writing code to migrate everything back. My money and my data are going elsewhere.</description>
+      <content:encoded><![CDATA[<p>Earlier this year, after about 7 or 8 years with 1Password, I decided to migrate to Bitwarden. Self-hosted, paying for Premium, the whole package. Even curating the way the service is exposed online.</p>
+<p>The client experience sucks!! Bitwarden is painfully slow and I still cannot wrap my head around the fact that in 2026 I&#x27;m unable to do something as basic as sorting my logins by date of creation. And then you go on the forum and discover that people have been asking for this for literally a decade...</p>
+<p>But what bothers me the most is that their OSS experience feels somewhat fake. I tried submitting PRs and opening feature requests upstream, on GitHub, only to be redirected to their own forum. Features needs to gain traction there first, remember the sorting asked 10 years ago, right? They release the code, yet you don&#x27;t seem to fully embrace OSS (and yes, I&#x27;m well aware that 1Password is closed source).</p>
+<p>I then asked about MCP and AI agent integration only to hear a flat NO. Nobody is forcing anyone to use AI agents to sign in, BUT not even giving users the option is, in my opinion, a colossal gap.</p>
+<p>I genuinely wanted Bitwarden to work for me. I went through the trouble of deploying and maintaining my own instance, setting up automated backups and even writing custom code to migrate 15/20 years worth of credentials from various password managers.</p>
+<p>Well, less than a year later I&#x27;m writing code to migrate everything back. My money and my data are going elsewhere.</p>
+<p><a href="https://www.reddit.com/r/1Password/comments/1yw7vge/moving_off_bitwarden_back_to_1password/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>1Password vs Apple Passwords, worth renewing?</title>
+      <link>https://www.reddit.com/r/1Password/comments/1ywe6fc/1password_vs_apple_passwords_worth_renewing/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/1Password/comments/1ywe6fc/1password_vs_apple_passwords_worth_renewing/</guid>
+      <comments>https://www.reddit.com/r/1Password/comments/1ywe6fc/1password_vs_apple_passwords_worth_renewing/</comments>
+      <pubDate>Tue, 29 Dec 2026 11:51:36 +0000</pubDate>
+      <dc:creator>u/jkcr</dc:creator>
+      <category>Discussion</category>
+      <description>My 1Password renewal is due next week and the price is going up by about a third. Money's a bit tight, so I'm weighing up whether to stay or move to Apple Passwords.
+
+I'm all Apple (iPhone, Mac, Apple Watch). I use passkeys and 2FA wherever I can, and I keep my authenticator codes in Google Auth. My details were also caught up in a recent data breaches, so I'm more security-conscious than usual right now.
+
+For anyone who's switched either way, what did you gain or lose? Is there anything 1Password does that's genuinely worth paying for over Apple's free option?</description>
+      <content:encoded><![CDATA[<p>My 1Password renewal is due next week and the price is going up by about a third. Money&#x27;s a bit tight, so I&#x27;m weighing up whether to stay or move to Apple Passwords.</p>
+<p>I&#x27;m all Apple (iPhone, Mac, Apple Watch). I use passkeys and 2FA wherever I can, and I keep my authenticator codes in Google Auth. My details were also caught up in a recent data breaches, so I&#x27;m more security-conscious than usual right now.</p>
+<p>For anyone who&#x27;s switched either way, what did you gain or lose? Is there anything 1Password does that&#x27;s genuinely worth paying for over Apple&#x27;s free option?</p>
+<p><a href="https://www.reddit.com/r/1Password/comments/1ywe6fc/1password_vs_apple_passwords_worth_renewing/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>New phishing attempt ongoing</title>
+      <link>https://www.reddit.com/r/1Password/comments/1yvx7i9/new_phishing_attempt_ongoing/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/1Password/comments/1yvx7i9/new_phishing_attempt_ongoing/</guid>
+      <comments>https://www.reddit.com/r/1Password/comments/1yvx7i9/new_phishing_attempt_ongoing/</comments>
+      <pubDate>Mon, 28 Dec 2026 21:18:14 +0000</pubDate>
+      <dc:creator>u/cwanja</dc:creator>
+      <category>Discussion</category>
+      <description>Got this email about 15 minutes ago. Pretty obvious from the email (spelt wrong). But sharing regardless. Forwarded as an attachment to abuse@1password.com</description>
+      <content:encoded><![CDATA[<p>Got this email about 15 minutes ago. Pretty obvious from the email (spelt wrong). But sharing regardless. Forwarded as an attachment to abuse@1password.com</p>
+<p><a href="https://www.reddit.com/r/1Password/comments/1yvx7i9/new_phishing_attempt_ongoing/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>1Password: Help me exercise my right to be forgotten</title>
+      <link>https://www.reddit.com/r/1Password/comments/1yul0tu/1password_help_me_exercise_my_right_to_be/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/1Password/comments/1yul0tu/1password_help_me_exercise_my_right_to_be/</guid>
+      <comments>https://www.reddit.com/r/1Password/comments/1yul0tu/1password_help_me_exercise_my_right_to_be/</comments>
+      <pubDate>Sun, 27 Dec 2026 06:01:37 +0000</pubDate>
+      <dc:creator>u/Charliedotau</dc:creator>
+      <category>Feature Request</category>
+      <description>I have a feature request.
+
+I’d like 1Password to help me exercise my right to be forgotten.  The larger platforms - thanks to things like GDPR - have a delete account button.
+
+I’d like 1Password to help me identify candidates for accounts to delete/close.   This would be a kind of venn diagram of accounts for platforms that support easy deletion (incidentally you’re pretty much shit out of luck if the account is an Australian platform thanks to our lax privacy laws) and accounts on those platforms you’re clearly not actively using.
+
+For instance my family had I believe 5 separate Zoom accounts entirely as a result of the pandemic. Not one of those accounts has been needed since the pandemic ended.
+
+1Password is perfectly placed to offer a friendly nudge (via Watchtower for instance) to close those Zoom accounts that are clearly inactive.
+
+This feature might even serve to make visible the platforms who aren’t making it easy for users to exercise their right to be forgotten.
+
+Would you use this feature if it existed?</description>
+      <content:encoded><![CDATA[<p>I have a feature request.</p>
+<p>I’d like 1Password to help me exercise my right to be forgotten.  The larger platforms - thanks to things like GDPR - have a delete account button.</p>
+<p>I’d like 1Password to help me identify candidates for accounts to delete/close.   This would be a kind of venn diagram of accounts for platforms that support easy deletion (incidentally you’re pretty much shit out of luck if the account is an Australian platform thanks to our lax privacy laws) and accounts on those platforms you’re clearly not actively using.</p>
+<p>For instance my family had I believe 5 separate Zoom accounts entirely as a result of the pandemic. Not one of those accounts has been needed since the pandemic ended.</p>
+<p>1Password is perfectly placed to offer a friendly nudge (via Watchtower for instance) to close those Zoom accounts that are clearly inactive.</p>
+<p>This feature might even serve to make visible the platforms who aren’t making it easy for users to exercise their right to be forgotten.</p>
+<p>Would you use this feature if it existed?</p>
+<p><a href="https://www.reddit.com/r/1Password/comments/1yul0tu/1password_help_me_exercise_my_right_to_be/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Require Yubikey On Every Login?</title>
+      <link>https://www.reddit.com/r/1Password/comments/1yv1eek/require_yubikey_on_every_login/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/1Password/comments/1yv1eek/require_yubikey_on_every_login/</guid>
+      <comments>https://www.reddit.com/r/1Password/comments/1yv1eek/require_yubikey_on_every_login/</comments>
+      <pubDate>Sun, 27 Dec 2026 19:58:22 +0000</pubDate>
+      <dc:creator>u/Dave__5280</dc:creator>
+      <category>Discussion</category>
+      <description>I’m trying out 1Password and I want it to require the use of a Yubikey on each login, so is there a way to do that on all devices, including PC, IPad, and iPhone?
+
+I read it only does it once and then that device becomes trusted and then when I log in it doesn’t even ask for the Yubikey, just a password and you get in.
+
+Thanks for any help offered!</description>
+      <content:encoded><![CDATA[<p>I’m trying out 1Password and I want it to require the use of a Yubikey on each login, so is there a way to do that on all devices, including PC, IPad, and iPhone?</p>
+<p>I read it only does it once and then that device becomes trusted and then when I log in it doesn’t even ask for the Yubikey, just a password and you get in.</p>
+<p>Thanks for any help offered!</p>
+<p><a href="https://www.reddit.com/r/1Password/comments/1yv1eek/require_yubikey_on_every_login/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Feature Request: Emergency Access Similar to Bitwarden</title>
+      <link>https://www.reddit.com/r/1Password/comments/1yxu75l/feature_request_emergency_access_similar_to/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/1Password/comments/1yxu75l/feature_request_emergency_access_similar_to/</guid>
+      <comments>https://www.reddit.com/r/1Password/comments/1yxu75l/feature_request_emergency_access_similar_to/</comments>
+      <pubDate>Thu, 31 Dec 2026 03:51:09 +0000</pubDate>
+      <dc:creator>u/djmikmik</dc:creator>
+      <category>Feature Request</category>
+      <description>I’m considering migrating from Bitwarden to 1Password, but one feature that’s holding me back is Bitwarden’s Emergency Access.I want my spouse to be able to access my vault if I pass away or become incapacitated.I understand that 1Password offers an Emergency Kit, which can be stored securely alongside my account password and a backup YubiKey in my case. However, I would prefer an emergency access mechanism that provides:
+
+Designation of a trusted emergency contact.
+
+Designation of a trusted emergency contact.
+
+A configurable waiting period (e.g., 7 or 14 days).
+
+A configurable waiting period (e.g., 7 or 14 days).
+
+Notifications when emergency access is requested.
+
+Notifications when emergency access is requested.
+
+The ability to approve or deny the request.
+
+The ability to approve or deny the request.
+
+View-only or full account takeover permissions.
+
+View-only or full account takeover permissions.
+
+No requirement to share my account password, Secret Key or physical security key in advance.
+
+No requirement to share my account password, Secret Key or physical security key in advance.
+
+Ideally, the emergency contact would not need a paid 1Password subscription.Has 1Password considered implementing something similar? Are there technical or security challenges related to the Secret Key architecture that make this difficult?I really like 1Password’s security architecture, YubiKey support and AI integrations, but I believe a dedicated emergency access feature would make it a more complete solution for digital estate planning.Would anyone else find this useful?
+
+Thanks! 🙏</description>
+      <content:encoded><![CDATA[<p>I’m considering migrating from Bitwarden to 1Password, but one feature that’s holding me back is Bitwarden’s Emergency Access.I want my spouse to be able to access my vault if I pass away or become incapacitated.I understand that 1Password offers an Emergency Kit, which can be stored securely alongside my account password and a backup YubiKey in my case. However, I would prefer an emergency access mechanism that provides:</p>
+<p>Designation of a trusted emergency contact.</p>
+<p>Designation of a trusted emergency contact.</p>
+<p>A configurable waiting period (e.g., 7 or 14 days).</p>
+<p>A configurable waiting period (e.g., 7 or 14 days).</p>
+<p>Notifications when emergency access is requested.</p>
+<p>Notifications when emergency access is requested.</p>
+<p>The ability to approve or deny the request.</p>
+<p>The ability to approve or deny the request.</p>
+<p>View-only or full account takeover permissions.</p>
+<p>View-only or full account takeover permissions.</p>
+<p>No requirement to share my account password, Secret Key or physical security key in advance.</p>
+<p>No requirement to share my account password, Secret Key or physical security key in advance.</p>
+<p>Ideally, the emergency contact would not need a paid 1Password subscription.Has 1Password considered implementing something similar? Are there technical or security challenges related to the Secret Key architecture that make this difficult?I really like 1Password’s security architecture, YubiKey support and AI integrations, but I believe a dedicated emergency access feature would make it a more complete solution for digital estate planning.Would anyone else find this useful?</p>
+<p>Thanks! 🙏</p>
+<p><a href="https://www.reddit.com/r/1Password/comments/1yxu75l/feature_request_emergency_access_similar_to/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Citibank/Costco Visa and 1Password</title>
+      <link>https://www.reddit.com/r/1Password/comments/1yu17dn/citibankcostco_visa_and_1password/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/1Password/comments/1yu17dn/citibankcostco_visa_and_1password/</guid>
+      <comments>https://www.reddit.com/r/1Password/comments/1yu17dn/citibankcostco_visa_and_1password/</comments>
+      <pubDate>Sat, 26 Dec 2026 14:06:04 +0000</pubDate>
+      <dc:creator>u/pagemap1</dc:creator>
+      <category>Discussion</category>
+      <description>Citibank/Costco Visa and 1Password</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/ws3s0z5xuw9i1.png" alt="Citibank/Costco Visa and 1Password"></p>
+<p><a href="https://www.reddit.com/r/1Password/comments/1yu17dn/citibankcostco_visa_and_1password/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/ws3s0z5xuw9i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/ws3s0z5xuw9i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/ws3s0z5xuw9i1.png"/>
+    </item>
+    <item>
+      <title>Feature Request: Markdown preview in notes</title>
+      <link>https://www.reddit.com/r/1Password/comments/1ytgzdl/feature_request_markdown_preview_in_notes/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/1Password/comments/1ytgzdl/feature_request_markdown_preview_in_notes/</guid>
+      <comments>https://www.reddit.com/r/1Password/comments/1ytgzdl/feature_request_markdown_preview_in_notes/</comments>
+      <pubDate>Fri, 25 Dec 2026 18:44:30 +0000</pubDate>
+      <dc:creator>u/ConfettiVirus</dc:creator>
+      <category>Feature Request</category>
+      <description>It would be nice if the notes field supported a rendered Markdown preview while editing.
+
+Right now, we have to save it to see how it looks. It'd be much more convenient to preview the formatted output before committing.</description>
+      <content:encoded><![CDATA[<p>It would be nice if the notes field supported a rendered Markdown preview while editing.</p>
+<p>Right now, we have to save it to see how it looks. It&#x27;d be much more convenient to preview the formatted output before committing.</p>
+<p><a href="https://www.reddit.com/r/1Password/comments/1ytgzdl/feature_request_markdown_preview_in_notes/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>OTP code copied text not disappearing</title>
+      <link>https://www.reddit.com/r/1Password/comments/1yua39l/otp_code_copied_text_not_disappearing/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/1Password/comments/1yua39l/otp_code_copied_text_not_disappearing/</guid>
+      <comments>https://www.reddit.com/r/1Password/comments/1yua39l/otp_code_copied_text_not_disappearing/</comments>
+      <pubDate>Sat, 26 Dec 2026 20:45:36 +0000</pubDate>
+      <dc:creator>u/ThungstenMetal</dc:creator>
+      <category>Windows</category>
+      <description>When I copy OTP codes on Windows app (1Password for Windows 8.12.50 (81250023) that popup is not going away unless I close it myself. Why?
+
+Edit.
+
+Just found out that this is happening in all copied fields</description>
+      <content:encoded><![CDATA[<p>When I copy OTP codes on Windows app (1Password for Windows 8.12.50 (81250023) that popup is not going away unless I close it myself. Why?</p>
+<p>Edit.</p>
+<p>Just found out that this is happening in all copied fields</p>
+<p><a href="https://www.reddit.com/r/1Password/comments/1yua39l/otp_code_copied_text_not_disappearing/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Data lost after inactivity</title>
+      <link>https://www.reddit.com/r/1Password/comments/1yypo80/data_lost_after_inactivity/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/1Password/comments/1yypo80/data_lost_after_inactivity/</guid>
+      <comments>https://www.reddit.com/r/1Password/comments/1yypo80/data_lost_after_inactivity/</comments>
+      <pubDate>Fri, 01 Jan 2027 08:27:03 +0000</pubDate>
+      <dc:creator>u/dazzadaking</dc:creator>
+      <category>Feature Request</category>
+      <description>Hi, bit of feedback for the team, ive been changing around a few projects, logins and stuff on some sites, I had all the changes and passwords on a note in 1pass. I left this page open, and carried on working, 1pass logged me out and did not save the note automatically.
+
+Not a huge deal for me this time, but I could see times where this would be a big deal. This is something that should be fixed.</description>
+      <content:encoded><![CDATA[<p>Hi, bit of feedback for the team, ive been changing around a few projects, logins and stuff on some sites, I had all the changes and passwords on a note in 1pass. I left this page open, and carried on working, 1pass logged me out and did not save the note automatically.</p>
+<p>Not a huge deal for me this time, but I could see times where this would be a big deal. This is something that should be fixed.</p>
+<p><a href="https://www.reddit.com/r/1Password/comments/1yypo80/data_lost_after_inactivity/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

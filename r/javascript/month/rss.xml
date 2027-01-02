@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/javascript: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/javascript/top/?t=month</link>
+    <description>The highest-scoring posts on r/javascript over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/javascript</category>
+    <lastBuildDate>Sat, 02 Jan 2027 14:38:27 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/javascript/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GTA.js: A reimplementation of the original 1997 Grand Theft Auto engine in JavaScript and WebGL.</title>
+      <link>https://www.reddit.com/r/javascript/comments/1yhh3g7/gtajs_a_reimplementation_of_the_original_1997/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/javascript/comments/1yhh3g7/gtajs_a_reimplementation_of_the_original_1997/</guid>
+      <comments>https://www.reddit.com/r/javascript/comments/1yhh3g7/gtajs_a_reimplementation_of_the_original_1997/</comments>
+      <pubDate>Thu, 10 Dec 2026 12:02:31 +0000</pubDate>
+      <dc:creator>u/bogdanelcs</dc:creator>
+      <description>GTA.js: A reimplementation of the original 1997 Grand Theft Auto engine in JavaScript and WebGL.</description>
+      <content:encoded><![CDATA[<p><a href="https://gtajs.wtf/">gtajs.wtf</a></p>
+<p><a href="https://www.reddit.com/r/javascript/comments/1yhh3g7/gtajs_a_reimplementation_of_the_original_1997/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Announcing TypeScript 7.1</title>
+      <link>https://www.reddit.com/r/javascript/comments/1yndzza/announcing_typescript_71/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/javascript/comments/1yndzza/announcing_typescript_71/</guid>
+      <comments>https://www.reddit.com/r/javascript/comments/1yndzza/announcing_typescript_71/</comments>
+      <pubDate>Thu, 17 Dec 2026 21:21:10 +0000</pubDate>
+      <dc:creator>u/DanielRosenwasser</dc:creator>
+      <description>Announcing TypeScript 7.1</description>
+      <content:encoded><![CDATA[<p><a href="https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/?r">devblogs.microsoft.com</a></p>
+<p><a href="https://www.reddit.com/r/javascript/comments/1yndzza/announcing_typescript_71/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Announcing TypeScript 7.1 RC</title>
+      <link>https://www.reddit.com/r/javascript/comments/1ycw3n1/announcing_typescript_71_rc/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/javascript/comments/1ycw3n1/announcing_typescript_71_rc/</guid>
+      <comments>https://www.reddit.com/r/javascript/comments/1ycw3n1/announcing_typescript_71_rc/</comments>
+      <pubDate>Fri, 04 Dec 2026 18:50:50 +0000</pubDate>
+      <dc:creator>u/DanielRosenwasser</dc:creator>
+      <description>Announcing TypeScript 7.1 RC</description>
+      <content:encoded><![CDATA[<p><a href="https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/?r">devblogs.microsoft.com</a></p>
+<p><a href="https://www.reddit.com/r/javascript/comments/1ycw3n1/announcing_typescript_71_rc/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Introducing VerifyScript - Formal verification for JavaScript and TypeScript</title>
+      <link>https://www.reddit.com/r/javascript/comments/1yymn9w/introducing_verifyscript_formal_verification_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/javascript/comments/1yymn9w/introducing_verifyscript_formal_verification_for/</guid>
+      <comments>https://www.reddit.com/r/javascript/comments/1yymn9w/introducing_verifyscript_formal_verification_for/</comments>
+      <pubDate>Fri, 01 Jan 2027 05:10:39 +0000</pubDate>
+      <dc:creator>u/Insensibilities</dc:creator>
+      <description>Introducing VerifyScript - Formal verification for JavaScript and TypeScript</description>
+      <content:encoded><![CDATA[<p><a href="https://verifyscript.org">verifyscript.org</a></p>
+<p><a href="https://www.reddit.com/r/javascript/comments/1yymn9w/introducing_verifyscript_formal_verification_for/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Attackers are running code on exposed Vite dev servers, and patching alone does not clear a hit machine (CVE-2026-140097)</title>
+      <link>https://www.reddit.com/r/javascript/comments/1yi43i2/attackers_are_running_code_on_exposed_vite_dev/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/javascript/comments/1yi43i2/attackers_are_running_code_on_exposed_vite_dev/</guid>
+      <comments>https://www.reddit.com/r/javascript/comments/1yi43i2/attackers_are_running_code_on_exposed_vite_dev/</comments>
+      <pubDate>Fri, 11 Dec 2026 05:50:12 +0000</pubDate>
+      <dc:creator>u/kantorcodes1</dc:creator>
+      <description>Attackers are running code on exposed Vite dev servers, and patching alone does not clear a hit machine (CVE-2026-140097)</description>
+      <content:encoded><![CDATA[<p><a href="https://hol.org/blog/cve-2026-140097-vite-dev-server-rce">hol.org</a></p>
+<p><a href="https://www.reddit.com/r/javascript/comments/1yi43i2/attackers_are_running_code_on_exposed_vite_dev/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Critical Node.js 26 V8 JSON.parse flaw (CVE-2026-143945) can crash processes or run code; upgrade to 26.15.1</title>
+      <link>https://www.reddit.com/r/javascript/comments/1ynhekp/critical_nodejs_26_v8_jsonparse_flaw/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/javascript/comments/1ynhekp/critical_nodejs_26_v8_jsonparse_flaw/</guid>
+      <comments>https://www.reddit.com/r/javascript/comments/1ynhekp/critical_nodejs_26_v8_jsonparse_flaw/</comments>
+      <pubDate>Thu, 17 Dec 2026 23:58:13 +0000</pubDate>
+      <dc:creator>u/ryanmerket</dc:creator>
+      <description>Critical Node.js 26 V8 JSON.parse flaw (CVE-2026-143945) can crash processes or run code; upgrade to 26.15.1</description>
+      <content:encoded><![CDATA[<p><a href="https://runtimewire.com/article/claude-assisted-find-exposes-critical-node-js-26-json-parse-flaw-that-can-run">runtimewire.com</a></p>
+<p><a href="https://www.reddit.com/r/javascript/comments/1ynhekp/critical_nodejs_26_v8_jsonparse_flaw/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>PSA: The "Glyphfinder" link in the matter-js README now leads to a fake Cloudflare CAPTCHA that installs malware</title>
+      <link>https://www.reddit.com/r/javascript/comments/1yca6xo/psa_the_glyphfinder_link_in_the_matterjs_readme/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/javascript/comments/1yca6xo/psa_the_glyphfinder_link_in_the_matterjs_readme/</guid>
+      <comments>https://www.reddit.com/r/javascript/comments/1yca6xo/psa_the_glyphfinder_link_in_the_matterjs_readme/</comments>
+      <pubDate>Fri, 04 Dec 2026 00:30:45 +0000</pubDate>
+      <dc:creator>u/yettezxc</dc:creator>
+      <description>PSA: The "Glyphfinder" link in the matter-js README now leads to a fake Cloudflare CAPTCHA that installs malware</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/liabru/matter-js/issues/1361">github.com</a></p>
+<p><a href="https://www.reddit.com/r/javascript/comments/1yca6xo/psa_the_glyphfinder_link_in_the_matterjs_readme/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>ArkType 3.0: TypeScript's smallest, fastest validator</title>
+      <link>https://www.reddit.com/r/javascript/comments/1ybzcwt/arktype_30_typescripts_smallest_fastest_validator/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/javascript/comments/1ybzcwt/arktype_30_typescripts_smallest_fastest_validator/</guid>
+      <comments>https://www.reddit.com/r/javascript/comments/1ybzcwt/arktype_30_typescripts_smallest_fastest_validator/</comments>
+      <pubDate>Thu, 03 Dec 2026 17:07:12 +0000</pubDate>
+      <dc:creator>u/ssalbdivad</dc:creator>
+      <description>ArkType 3.0: TypeScript's smallest, fastest validator</description>
+      <content:encoded><![CDATA[<p><a href="https://arktype.io/docs/blog/3.0">arktype.io</a></p>
+<p><a href="https://www.reddit.com/r/javascript/comments/1ybzcwt/arktype_30_typescripts_smallest_fastest_validator/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>ffmpeg.wasm v0.13 is out: run any ffmpeg operation in Node/the browser, now on ffmpeg 9 / JSPI with better correctness, performance, tooling</title>
+      <link>https://www.reddit.com/r/javascript/comments/1ypydwe/ffmpegwasm_v013_is_out_run_any_ffmpeg_operation/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/javascript/comments/1ypydwe/ffmpegwasm_v013_is_out_run_any_ffmpeg_operation/</guid>
+      <comments>https://www.reddit.com/r/javascript/comments/1ypydwe/ffmpegwasm_v013_is_out_run_any_ffmpeg_operation/</comments>
+      <pubDate>Mon, 21 Dec 2026 04:58:59 +0000</pubDate>
+      <dc:creator>u/lucasgelfond</dc:creator>
+      <description>ffmpeg.wasm v0.13 is out: run any ffmpeg operation in Node/the browser, now on ffmpeg 9 / JSPI with better correctness, performance, tooling</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/ffmpegwasm/ffmpeg.wasm/releases/tag/v0.13.0">github.com</a></p>
+<p><a href="https://www.reddit.com/r/javascript/comments/1ypydwe/ffmpegwasm_v013_is_out_run_any_ffmpeg_operation/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Type-checking js with Haskell-like comments</title>
+      <link>https://www.reddit.com/r/javascript/comments/1yinom6/typechecking_js_with_haskelllike_comments/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/javascript/comments/1yinom6/typechecking_js_with_haskelllike_comments/</guid>
+      <comments>https://www.reddit.com/r/javascript/comments/1yinom6/typechecking_js_with_haskelllike_comments/</comments>
+      <pubDate>Fri, 11 Dec 2026 22:01:26 +0000</pubDate>
+      <dc:creator>u/refql</dc:creator>
+      <description>Type-checking js with Haskell-like comments</description>
+      <content:encoded><![CDATA[<p><a href="https://tureluren.github.io/hinmil/">tureluren.github.io</a></p>
+<p><a href="https://www.reddit.com/r/javascript/comments/1yinom6/typechecking_js_with_haskelllike_comments/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/AZURE: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/AZURE/top/?t=week</link>
+    <description>The highest-scoring posts on r/AZURE over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/AZURE</category>
+    <lastBuildDate>Sat, 02 Jan 2027 15:55:36 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/azure/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Foxit Admin Console breach: stolen Entra secrets are being used to sign in to customer tenants</title>
+      <link>https://www.reddit.com/r/AZURE/comments/1yyozx0/foxit_admin_console_breach_stolen_entra_secrets/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AZURE/comments/1yyozx0/foxit_admin_console_breach_stolen_entra_secrets/</guid>
+      <comments>https://www.reddit.com/r/AZURE/comments/1yyozx0/foxit_admin_console_breach_stolen_entra_secrets/</comments>
+      <pubDate>Fri, 01 Jan 2027 07:42:51 +0000</pubDate>
+      <dc:creator>u/kantorcodes1</dc:creator>
+      <category>Discussion</category>
+      <description>Foxit Admin Console breach: stolen Entra secrets are being used to sign in to customer tenants</description>
+      <content:encoded><![CDATA[<p><a href="https://hol.org/blog/foxit-admin-console-entra-secrets">hol.org</a></p>
+<p><a href="https://www.reddit.com/r/AZURE/comments/1yyozx0/foxit_admin_console_breach_stolen_entra_secrets/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cross-Tenant Authentication with Azure Container Apps, Managed Identity and Federated Credentials</title>
+      <link>https://www.reddit.com/r/AZURE/comments/1yupcmd/crosstenant_authentication_with_azure_container/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AZURE/comments/1yupcmd/crosstenant_authentication_with_azure_container/</guid>
+      <comments>https://www.reddit.com/r/AZURE/comments/1yupcmd/crosstenant_authentication_with_azure_container/</comments>
+      <pubDate>Sun, 27 Dec 2026 10:27:00 +0000</pubDate>
+      <dc:creator>u/brianveldman</dc:creator>
+      <category>Media</category>
+      <description>Cross-Tenant Authentication with Azure Container Apps, Managed Identity and Federated Credentials</description>
+      <content:encoded><![CDATA[<p><a href="https://cloudtips.nl/cross-tenant-authentication-with-azure-container-apps-managed-identity-and-federated-credentials-361f02cf17a2">cloudtips.nl</a></p>
+<p><a href="https://www.reddit.com/r/AZURE/comments/1yupcmd/crosstenant_authentication_with_azure_container/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How are you running Azure as an internal platform? Landing zones, guardrails, and who owns what?</title>
+      <link>https://www.reddit.com/r/AZURE/comments/1yuuz3f/how_are_you_running_azure_as_an_internal_platform/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AZURE/comments/1yuuz3f/how_are_you_running_azure_as_an_internal_platform/</guid>
+      <comments>https://www.reddit.com/r/AZURE/comments/1yuuz3f/how_are_you_running_azure_as_an_internal_platform/</comments>
+      <pubDate>Sun, 27 Dec 2026 15:27:13 +0000</pubDate>
+      <dc:creator>u/MukundMurali</dc:creator>
+      <category>Discussion</category>
+      <description>I work as a Technical Product Manager for an Azure core platform team. Our internal customers are app teams running 250+ applications, and we treat the platform like a product: landing zones, guardrails, and a lot of automation so teams can self-serve without breaking policy.
+
+I'm curious how other companies structure this:
+
+Who owns the landing zone — a central platform team, or each app team with central guardrails?
+
+Who owns the landing zone — a central platform team, or each app team with central guardrails?
+
+How do you handle demand intake? Tickets, a portal, or something automated?
+
+How do you handle demand intake? Tickets, a portal, or something automated?
+
+Where do you draw the line between "platform provides" and "app team owns"?
+
+Where do you draw the line between "platform provides" and "app team owns"?
+
+What's one automation that saved your team the most toil?
+
+What's one automation that saved your team the most toil?
+
+Happy to share what we're doing if useful. Mostly here to learn how others run it.</description>
+      <content:encoded><![CDATA[<p>I work as a Technical Product Manager for an Azure core platform team. Our internal customers are app teams running 250+ applications, and we treat the platform like a product: landing zones, guardrails, and a lot of automation so teams can self-serve without breaking policy.</p>
+<p>I&#x27;m curious how other companies structure this:</p>
+<p>Who owns the landing zone — a central platform team, or each app team with central guardrails?</p>
+<p>Who owns the landing zone — a central platform team, or each app team with central guardrails?</p>
+<p>How do you handle demand intake? Tickets, a portal, or something automated?</p>
+<p>How do you handle demand intake? Tickets, a portal, or something automated?</p>
+<p>Where do you draw the line between &quot;platform provides&quot; and &quot;app team owns&quot;?</p>
+<p>Where do you draw the line between &quot;platform provides&quot; and &quot;app team owns&quot;?</p>
+<p>What&#x27;s one automation that saved your team the most toil?</p>
+<p>What&#x27;s one automation that saved your team the most toil?</p>
+<p>Happy to share what we&#x27;re doing if useful. Mostly here to learn how others run it.</p>
+<p><a href="https://www.reddit.com/r/AZURE/comments/1yuuz3f/how_are_you_running_azure_as_an_internal_platform/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Teach Tuesday] Share any resources that you've used to improve your knowledge in Azure in this thread!</title>
+      <link>https://www.reddit.com/r/AZURE/comments/1ywec9o/teach_tuesday_share_any_resources_that_youve_used/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AZURE/comments/1ywec9o/teach_tuesday_share_any_resources_that_youve_used/</guid>
+      <comments>https://www.reddit.com/r/AZURE/comments/1ywec9o/teach_tuesday_share_any_resources_that_youve_used/</comments>
+      <pubDate>Tue, 29 Dec 2026 12:00:37 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <category>Discussion</category>
+      <description>All content in this thread must be free and accessible to anyone. No links to paid content, services, or consulting groups. No affiliate links, no sponsored content, etc... you get the idea.
+
+Found something useful?  Share it below!</description>
+      <content:encoded><![CDATA[<p>All content in this thread must be free and accessible to anyone. No links to paid content, services, or consulting groups. No affiliate links, no sponsored content, etc... you get the idea.</p>
+<p>Found something useful?  Share it below!</p>
+<p><a href="https://www.reddit.com/r/AZURE/comments/1ywec9o/teach_tuesday_share_any_resources_that_youve_used/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Resources for practical knowledge?</title>
+      <link>https://www.reddit.com/r/AZURE/comments/1yy9unz/resources_for_practical_knowledge/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AZURE/comments/1yy9unz/resources_for_practical_knowledge/</guid>
+      <comments>https://www.reddit.com/r/AZURE/comments/1yy9unz/resources_for_practical_knowledge/</comments>
+      <pubDate>Thu, 31 Dec 2026 17:49:16 +0000</pubDate>
+      <dc:creator>u/ReallyPratik</dc:creator>
+      <category>Question</category>
+      <description>I want some quick hands on knowledge on azure services, especially related to data analytics and data engineering. What are some resources where I can learn practical things quickly?</description>
+      <content:encoded><![CDATA[<p>I want some quick hands on knowledge on azure services, especially related to data analytics and data engineering. What are some resources where I can learn practical things quickly?</p>
+<p><a href="https://www.reddit.com/r/AZURE/comments/1yy9unz/resources_for_practical_knowledge/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>GoDaddy's Horrible New Defederation Process</title>
+      <link>https://www.reddit.com/r/AZURE/comments/1ywmnkj/godaddys_horrible_new_defederation_process/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AZURE/comments/1ywmnkj/godaddys_horrible_new_defederation_process/</guid>
+      <comments>https://www.reddit.com/r/AZURE/comments/1ywmnkj/godaddys_horrible_new_defederation_process/</comments>
+      <pubDate>Tue, 29 Dec 2026 18:02:06 +0000</pubDate>
+      <dc:creator>u/Ok_Listen_9353</dc:creator>
+      <category>Discussion</category>
+      <description>A warning for anyone who needs to Defederate. Since they have removed all Global Admins from their Microsoft Office 365 Tenants, they now require you to call them to do the Defederation. They went ahead and did it during business hours, didn't notify anyone and left us without a Global Admin account! I tried calling twice already to get the global admin issue fixed, I get to the email migration team and then they put me on hold to check my account and then the call disconnects. This is my third time calling and I am hoping the same thing doesn't happen or that they can at least call me back if it does!  Anyways, I want anyone who needs to do this for anyone to be aware of this.</description>
+      <content:encoded><![CDATA[<p>A warning for anyone who needs to Defederate. Since they have removed all Global Admins from their Microsoft Office 365 Tenants, they now require you to call them to do the Defederation. They went ahead and did it during business hours, didn&#x27;t notify anyone and left us without a Global Admin account! I tried calling twice already to get the global admin issue fixed, I get to the email migration team and then they put me on hold to check my account and then the call disconnects. This is my third time calling and I am hoping the same thing doesn&#x27;t happen or that they can at least call me back if it does!  Anyways, I want anyone who needs to do this for anyone to be aware of this.</p>
+<p><a href="https://www.reddit.com/r/AZURE/comments/1ywmnkj/godaddys_horrible_new_defederation_process/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Best SBOM tools for showing which packages in our AKS base images the services load at runtime?</title>
+      <link>https://www.reddit.com/r/AZURE/comments/1yx2kvm/best_sbom_tools_for_showing_which_packages_in_our/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AZURE/comments/1yx2kvm/best_sbom_tools_for_showing_which_packages_in_our/</guid>
+      <comments>https://www.reddit.com/r/AZURE/comments/1yx2kvm/best_sbom_tools_for_showing_which_packages_in_our/</comments>
+      <pubDate>Wed, 30 Dec 2026 05:59:07 +0000</pubDate>
+      <dc:creator>u/Different_Pain5781</dc:creator>
+      <category>Question</category>
+      <description>One of our bigger customers wrote SBOM delivery into the contract this year, so every release of our 18 AKS services now ships with a CycloneDX file straight out of the Azure DevOps pipeline. The catch is that their security team reads them. After each release they send back a sheet with every CVE tied to a package in the SBOM and want affected or not affected against each line, and around 80% of those lines are Debian base image packages like perl and the apt tooling that our C# services never touch. Right now I answer form memory, which won't hold up for long. The routes I've come across are reachability analysis bolted onto what the build already produces, RapidFort's RBOM, described as a continuously updated record of the components executed at runtime across container workloads, or the workload sensor in the cloud posture tool we already have. What are the best SBOM tools for proving which base image packages our AKS services load at runtime?</description>
+      <content:encoded><![CDATA[<p>One of our bigger customers wrote SBOM delivery into the contract this year, so every release of our 18 AKS services now ships with a CycloneDX file straight out of the Azure DevOps pipeline. The catch is that their security team reads them. After each release they send back a sheet with every CVE tied to a package in the SBOM and want affected or not affected against each line, and around 80% of those lines are Debian base image packages like perl and the apt tooling that our C# services never touch. Right now I answer form memory, which won&#x27;t hold up for long. The routes I&#x27;ve come across are reachability analysis bolted onto what the build already produces, RapidFort&#x27;s RBOM, described as a continuously updated record of the components executed at runtime across container workloads, or the workload sensor in the cloud posture tool we already have. What are the best SBOM tools for proving which base image packages our AKS services load at runtime?</p>
+<p><a href="https://www.reddit.com/r/AZURE/comments/1yx2kvm/best_sbom_tools_for_showing_which_packages_in_our/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Azure Recovery Services vaults: How long are you keeping backups immutable?</title>
+      <link>https://www.reddit.com/r/AZURE/comments/1yvddw6/azure_recovery_services_vaults_how_long_are_you/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AZURE/comments/1yvddw6/azure_recovery_services_vaults_how_long_are_you/</guid>
+      <comments>https://www.reddit.com/r/AZURE/comments/1yvddw6/azure_recovery_services_vaults_how_long_are_you/</comments>
+      <pubDate>Mon, 28 Dec 2026 05:27:57 +0000</pubDate>
+      <dc:creator>u/bsonnek</dc:creator>
+      <category>Question</category>
+      <description>With the addition of time-based immutability in Azure Recovery Services vaults, I'm curious how other MSPs are approaching their backup strategies.
+
+We're reviewing our standards and considering different immutability durations (30, 90, 180 and 365 days) based on workload criticality, independent of longer-term backup retention.
+
+Most of our clients are SMBs without extensive regulatory requirements, so our focus is improving our ransomware resilience.
+
+What durations are you comfortable with?
+
+Are you separating workloads into different vaults?
+
+Have you run into any challenges with locked immutability, particularly around customer offboarding?
+
+Interested in hearing what others have implemented and what's influenced their decisions.</description>
+      <content:encoded><![CDATA[<p>With the addition of time-based immutability in Azure Recovery Services vaults, I&#x27;m curious how other MSPs are approaching their backup strategies.</p>
+<p>We&#x27;re reviewing our standards and considering different immutability durations (30, 90, 180 and 365 days) based on workload criticality, independent of longer-term backup retention.</p>
+<p>Most of our clients are SMBs without extensive regulatory requirements, so our focus is improving our ransomware resilience.</p>
+<p>What durations are you comfortable with?</p>
+<p>Are you separating workloads into different vaults?</p>
+<p>Have you run into any challenges with locked immutability, particularly around customer offboarding?</p>
+<p>Interested in hearing what others have implemented and what&#x27;s influenced their decisions.</p>
+<p><a href="https://www.reddit.com/r/AZURE/comments/1yvddw6/azure_recovery_services_vaults_how_long_are_you/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Front Door free tier</title>
+      <link>https://www.reddit.com/r/AZURE/comments/1yuayo4/front_door_free_tier/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AZURE/comments/1yuayo4/front_door_free_tier/</guid>
+      <comments>https://www.reddit.com/r/AZURE/comments/1yuayo4/front_door_free_tier/</comments>
+      <pubDate>Sat, 26 Dec 2026 21:26:03 +0000</pubDate>
+      <dc:creator>u/Brave-Ad-2789</dc:creator>
+      <category>Question</category>
+      <description>To host an app on AWS I can get free storage on S3 for static assets, free compute for the API on Lambda, free DB via Dynamo and a free CDN via CloudFront. Azure seems to have alternatives for most of them except the CDN? How do you usually host static apps?</description>
+      <content:encoded><![CDATA[<p>To host an app on AWS I can get free storage on S3 for static assets, free compute for the API on Lambda, free DB via Dynamo and a free CDN via CloudFront. Azure seems to have alternatives for most of them except the CDN? How do you usually host static apps?</p>
+<p><a href="https://www.reddit.com/r/AZURE/comments/1yuayo4/front_door_free_tier/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Microsoft Practice exam vs Real exam</title>
+      <link>https://www.reddit.com/r/AZURE/comments/1yxi0ss/microsoft_practice_exam_vs_real_exam/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AZURE/comments/1yxi0ss/microsoft_practice_exam_vs_real_exam/</guid>
+      <comments>https://www.reddit.com/r/AZURE/comments/1yxi0ss/microsoft_practice_exam_vs_real_exam/</comments>
+      <pubDate>Wed, 30 Dec 2026 18:48:05 +0000</pubDate>
+      <dc:creator>u/myers_h</dc:creator>
+      <category>Certifications</category>
+      <description>Hey guys, i just wanna know if the Microsoft sandbox practice exam questions have the same difficulty as the real exam. I have booked for the AZ104 Administrator exam. So to those who have taken it and also previously practiced with the sandbox test. Is the difficulty the same or is the exam more difficult?</description>
+      <content:encoded><![CDATA[<p>Hey guys, i just wanna know if the Microsoft sandbox practice exam questions have the same difficulty as the real exam. I have booked for the AZ104 Administrator exam. So to those who have taken it and also previously practiced with the sandbox test. Is the difficulty the same or is the exam more difficult?</p>
+<p><a href="https://www.reddit.com/r/AZURE/comments/1yxi0ss/microsoft_practice_exam_vs_real_exam/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

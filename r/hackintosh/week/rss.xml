@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/hackintosh: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/hackintosh/top/?t=week</link>
+    <description>The highest-scoring posts on r/hackintosh over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/hackintosh</category>
+    <lastBuildDate>Sat, 02 Jan 2027 01:57:02 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/hackintosh/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>it runs well on a Pi 8GB</title>
+      <link>https://www.reddit.com/r/hackintosh/comments/1yve2ko/it_runs_well_on_a_pi_8gb/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/hackintosh/comments/1yve2ko/it_runs_well_on_a_pi_8gb/</guid>
+      <comments>https://www.reddit.com/r/hackintosh/comments/1yve2ko/it_runs_well_on_a_pi_8gb/</comments>
+      <pubDate>Mon, 28 Dec 2026 06:06:17 +0000</pubDate>
+      <dc:creator>u/IveyTheHockeyWitch</dc:creator>
+      <category>SUCCESS</category>
+      <description>it runs well on a Pi 8GB</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/nnereaq2r8ai1.jpeg" alt="it runs well on a Pi 8GB"></p>
+<p><a href="https://www.reddit.com/r/hackintosh/comments/1yve2ko/it_runs_well_on_a_pi_8gb/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/nnereaq2r8ai1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/nnereaq2r8ai1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/nnereaq2r8ai1.jpeg"/>
+    </item>
+    <item>
+      <title>macOS 27.3 on Xiaomi 13 Phone! Almost everything works including 4K 60hz display output</title>
+      <link>https://www.reddit.com/r/hackintosh/comments/1yz2et0/macos_273_on_xiaomi_13_phone_almost_everything/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/hackintosh/comments/1yz2et0/macos_273_on_xiaomi_13_phone_almost_everything/</guid>
+      <comments>https://www.reddit.com/r/hackintosh/comments/1yz2et0/macos_273_on_xiaomi_13_phone_almost_everything/</comments>
+      <pubDate>Fri, 01 Jan 2027 19:22:15 +0000</pubDate>
+      <dc:creator>u/matrix_algebra</dc:creator>
+      <category>SUCCESS</category>
+      <description>macOS 27.3 on Xiaomi 13 Phone! Almost everything works including 4K 60hz display output</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/macos-27-3-on-xiaomi-13-phone-almost-everything-works-v0-b7g8wbl395bi1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=a664d8d7a1641de630509e4334438068b1b5a147" alt="macOS 27.3 on Xiaomi 13 Phone! Almost everything works including 4K 60hz display output"></p>
+<p><a href="https://www.reddit.com/r/hackintosh/comments/1yz2et0/macos_273_on_xiaomi_13_phone_almost_everything/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/macos-27-3-on-xiaomi-13-phone-almost-everything-works-v0-b7g8wbl395bi1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=a664d8d7a1641de630509e4334438068b1b5a147" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/macos-27-3-on-xiaomi-13-phone-almost-everything-works-v0-b7g8wbl395bi1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=a664d8d7a1641de630509e4334438068b1b5a147" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/macos-27-3-on-xiaomi-13-phone-almost-everything-works-v0-b7g8wbl395bi1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=a664d8d7a1641de630509e4334438068b1b5a147"/>
+    </item>
+    <item>
+      <title>anathema: the "impossible" macos 27 hackintosh now runs on 25 pc's and it can on yours too, faster than any translator.</title>
+      <link>https://www.reddit.com/r/hackintosh/comments/1yvyfrv/anathema_the_impossible_macos_27_hackintosh_now/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/hackintosh/comments/1yvyfrv/anathema_the_impossible_macos_27_hackintosh_now/</guid>
+      <comments>https://www.reddit.com/r/hackintosh/comments/1yvyfrv/anathema_the_impossible_macos_27_hackintosh_now/</comments>
+      <pubDate>Mon, 28 Dec 2026 22:10:01 +0000</pubDate>
+      <dc:creator>u/riftaway7-code</dc:creator>
+      <category>DEV</category>
+      <description>Last month this only got to Recovery in a VM. Now macOS 27.3 is running on 25 different real PCs that we have photos of, and there's a USB installer so you can try it on yours. The first photo is my own PC, on bare metal at 240Hz with our NVIDIA driver that's coming in a later release.
+
+There's a good chance yours is close to one that already booted:
+
+- Intel: i5-4210U, i5-4570S, ThinkPad T480, i5-9400F + Arc B580, i9-9900K, i9-10900, i7-11800H, i9-14900HX
+
+- AMD: Ryzen 3 4100, 5 5500, 5 5600G, 7 5700X, 9 9900X + RX 7900 XTX, Zenbook S16 (Ryzen AI 9)
+
+4th to 10th gen Intel works best right now. Ryzen and newer Intel are newer territory, but people keep getting them booted.
+
+What people are already doing on it:
+
+- installing in as little as 12 minutes
+
+- browsing in Safari and Chrome, and watching YouTube
+
+- getting sound, Ethernet and Wi-Fi working on a bunch of setups
+
+- keeping Windows on the same PC
+
+How it works: Apple still makes an Intel kernel for 27.3, in its Kernel Debug Kit. Our own UEFI loader boots it directly, without OpenCore. ARM-only system programs like Finder and the Dock are recompiled to x86 ahead of time, not emulated live.
+
+What's next: GPU acceleration. Our NVIDIA driver already draws the full desktop on a real GTX 1650 PC. After that, Bluetooth, sleep and more Wi-Fi cards.
+
+Want to try it? Grab a USB stick, a spare drive and an Ethernet cable if you can. back up first and keep private stuff off it. On a laptop, have a USB keyboard and mouse ready.
+
+Download, source and hardware list (preferred download): https://github.com/summythq/anathema
+
+Discord: https://discord.gg/os27
+
+Website (downloadable here too, but sometimes outdated): https://anathema.summyt.net
+
+The code and this post were AI-assisted.</description>
+      <content:encoded><![CDATA[<p>Last month this only got to Recovery in a VM. Now macOS 27.3 is running on 25 different real PCs that we have photos of, and there&#x27;s a USB installer so you can try it on yours. The first photo is my own PC, on bare metal at 240Hz with our NVIDIA driver that&#x27;s coming in a later release.</p>
+<p>There&#x27;s a good chance yours is close to one that already booted:</p>
+<p>- Intel: i5-4210U, i5-4570S, ThinkPad T480, i5-9400F + Arc B580, i9-9900K, i9-10900, i7-11800H, i9-14900HX</p>
+<p>- AMD: Ryzen 3 4100, 5 5500, 5 5600G, 7 5700X, 9 9900X + RX 7900 XTX, Zenbook S16 (Ryzen AI 9)</p>
+<p>4th to 10th gen Intel works best right now. Ryzen and newer Intel are newer territory, but people keep getting them booted.</p>
+<p>What people are already doing on it:</p>
+<p>- installing in as little as 12 minutes</p>
+<p>- browsing in Safari and Chrome, and watching YouTube</p>
+<p>- getting sound, Ethernet and Wi-Fi working on a bunch of setups</p>
+<p>- keeping Windows on the same PC</p>
+<p>How it works: Apple still makes an Intel kernel for 27.3, in its Kernel Debug Kit. Our own UEFI loader boots it directly, without OpenCore. ARM-only system programs like Finder and the Dock are recompiled to x86 ahead of time, not emulated live.</p>
+<p>What&#x27;s next: GPU acceleration. Our NVIDIA driver already draws the full desktop on a real GTX 1650 PC. After that, Bluetooth, sleep and more Wi-Fi cards.</p>
+<p>Want to try it? Grab a USB stick, a spare drive and an Ethernet cable if you can. back up first and keep private stuff off it. On a laptop, have a USB keyboard and mouse ready.</p>
+<p>Download, source and hardware list (preferred download): https://github.com/summythq/anathema</p>
+<p>Discord: https://discord.gg/os27</p>
+<p>Website (downloadable here too, but sometimes outdated): https://anathema.summyt.net</p>
+<p>The code and this post were AI-assisted.</p>
+<p><a href="https://www.reddit.com/r/hackintosh/comments/1yvyfrv/anathema_the_impossible_macos_27_hackintosh_now/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Anathema on a Surface Book 2</title>
+      <link>https://www.reddit.com/r/hackintosh/comments/1yy7fii/anathema_on_a_surface_book_2/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/hackintosh/comments/1yy7fii/anathema_on_a_surface_book_2/</guid>
+      <comments>https://www.reddit.com/r/hackintosh/comments/1yy7fii/anathema_on_a_surface_book_2/</comments>
+      <pubDate>Thu, 31 Dec 2026 16:03:45 +0000</pubDate>
+      <dc:creator>u/alterbang</dc:creator>
+      <category>SUCCESS</category>
+      <description>Anathema on a Surface Book 2</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/weer0pwr4xai1.jpeg" alt="Anathema on a Surface Book 2"></p>
+<p><a href="https://www.reddit.com/r/hackintosh/comments/1yy7fii/anathema_on_a_surface_book_2/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/weer0pwr4xai1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/weer0pwr4xai1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/weer0pwr4xai1.jpeg"/>
+    </item>
+    <item>
+      <title>[SUCCESS] My ThinkPad T14 Gen 1 is basically a MacBook now: Tahoe 26.7.5 with AirDrop + Continuity, iMessage, AirPods Spatial Audio, Live Text, dual monitors and sleep, SIP + FileVault on</title>
+      <link>https://www.reddit.com/r/hackintosh/comments/1ywr9uk/success_my_thinkpad_t14_gen_1_is_basically_a/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/hackintosh/comments/1ywr9uk/success_my_thinkpad_t14_gen_1_is_basically_a/</guid>
+      <comments>https://www.reddit.com/r/hackintosh/comments/1ywr9uk/success_my_thinkpad_t14_gen_1_is_basically_a/</comments>
+      <pubDate>Tue, 29 Dec 2026 21:04:34 +0000</pubDate>
+      <dc:creator>u/WholeDot919</dc:creator>
+      <category>SUCCESS</category>
+      <description>[SUCCESS] My ThinkPad T14 Gen 1 is basically a MacBook now: Tahoe 26.7.5 with AirDrop + Continuity, iMessage, AirPods Spatial Audio, Live Text, dual monitors and sleep, SIP + FileVault on</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/success-my-thinkpad-t14-gen-1-is-basically-a-macbook-now-v0-3li7nnrybkai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=e9c6326383debfc12f57dadc949b226ade01657c" alt="[SUCCESS] My ThinkPad T14 Gen 1 is basically a MacBook now: Tahoe 26.7.5 with AirDrop + Continuity, iMessage, AirPods Spatial Audio, Live Text, dual monitors and sleep, SIP + FileVault on"></p>
+<p><a href="https://www.reddit.com/r/hackintosh/comments/1ywr9uk/success_my_thinkpad_t14_gen_1_is_basically_a/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/success-my-thinkpad-t14-gen-1-is-basically-a-macbook-now-v0-3li7nnrybkai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=e9c6326383debfc12f57dadc949b226ade01657c" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/success-my-thinkpad-t14-gen-1-is-basically-a-macbook-now-v0-3li7nnrybkai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=e9c6326383debfc12f57dadc949b226ade01657c" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/success-my-thinkpad-t14-gen-1-is-basically-a-macbook-now-v0-3li7nnrybkai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=e9c6326383debfc12f57dadc949b226ade01657c"/>
+    </item>
+    <item>
+      <title>hackinosh macos27 with 4050 6gb game test ( Minecraft Java )!</title>
+      <link>https://www.reddit.com/r/hackintosh/comments/1yvkk00/hackinosh_macos27_with_4050_6gb_game_test/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/hackintosh/comments/1yvkk00/hackinosh_macos27_with_4050_6gb_game_test/</guid>
+      <comments>https://www.reddit.com/r/hackintosh/comments/1yvkk00/hackinosh_macos27_with_4050_6gb_game_test/</comments>
+      <pubDate>Mon, 28 Dec 2026 12:33:00 +0000</pubDate>
+      <dc:creator>u/taideptrai10010</dc:creator>
+      <category>DEV</category>
+      <description>hackinosh macos27 with 4050 6gb game test ( Minecraft Java )!</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/hackinosh-macos27-with-4050-6gb-game-test-minecraft-java-v0-amp1bjF3bDFvYWFpMS4s49nJlWmvZCTVSkjONszzSJ9y-Hoe6G0lxfvYv5k4.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=b24ad64b12aaa581e6d37ed58180207e4eeda3ac" alt="hackinosh macos27 with 4050 6gb game test ( Minecraft Java )!"></p>
+<p><a href="https://www.reddit.com/r/hackintosh/comments/1yvkk00/hackinosh_macos27_with_4050_6gb_game_test/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/hackinosh-macos27-with-4050-6gb-game-test-minecraft-java-v0-amp1bjF3bDFvYWFpMS4s49nJlWmvZCTVSkjONszzSJ9y-Hoe6G0lxfvYv5k4.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=b24ad64b12aaa581e6d37ed58180207e4eeda3ac" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/hackinosh-macos27-with-4050-6gb-game-test-minecraft-java-v0-amp1bjF3bDFvYWFpMS4s49nJlWmvZCTVSkjONszzSJ9y-Hoe6G0lxfvYv5k4.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=b24ad64b12aaa581e6d37ed58180207e4eeda3ac" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/hackinosh-macos27-with-4050-6gb-game-test-minecraft-java-v0-amp1bjF3bDFvYWFpMS4s49nJlWmvZCTVSkjONszzSJ9y-Hoe6G0lxfvYv5k4.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=b24ad64b12aaa581e6d37ed58180207e4eeda3ac"/>
+    </item>
+    <item>
+      <title>Hello, from anathema.</title>
+      <link>https://www.reddit.com/r/hackintosh/comments/1yvdmm2/hello_from_anathema/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/hackintosh/comments/1yvdmm2/hello_from_anathema/</guid>
+      <comments>https://www.reddit.com/r/hackintosh/comments/1yvdmm2/hello_from_anathema/</comments>
+      <pubDate>Mon, 28 Dec 2026 05:41:44 +0000</pubDate>
+      <dc:creator>u/miguel-1510</dc:creator>
+      <category>DEV</category>
+      <description>Hello, from anathema.</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/2f5hrvxsl8ai1.png" alt="Hello, from anathema."></p>
+<p><a href="https://www.reddit.com/r/hackintosh/comments/1yvdmm2/hello_from_anathema/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/2f5hrvxsl8ai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/2f5hrvxsl8ai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/2f5hrvxsl8ai1.png"/>
+    </item>
+    <item>
+      <title>macOS 27 running natively on the Raspberry Pi 5! 🤯</title>
+      <link>https://www.reddit.com/r/hackintosh/comments/1yv9rpz/macos_27_running_natively_on_the_raspberry_pi_5/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/hackintosh/comments/1yv9rpz/macos_27_running_natively_on_the_raspberry_pi_5/</guid>
+      <comments>https://www.reddit.com/r/hackintosh/comments/1yv9rpz/macos_27_running_natively_on_the_raspberry_pi_5/</comments>
+      <pubDate>Mon, 28 Dec 2026 02:19:47 +0000</pubDate>
+      <dc:creator>u/even1ee</dc:creator>
+      <category>SUCCESS</category>
+      <description>macOS 27 running natively on the Raspberry Pi 5! 🤯</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/Cosmo/pectin">github.com</a></p>
+<p><a href="https://www.reddit.com/r/hackintosh/comments/1yv9rpz/macos_27_running_natively_on_the_raspberry_pi_5/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hardware-accelerated macOS 27 on Intel Raptor Lake graphics: AnathemaXe, our open-source Metal driver (early, not installable yet)</title>
+      <link>https://www.reddit.com/r/hackintosh/comments/1yw63us/hardwareaccelerated_macos_27_on_intel_raptor_lake/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/hackintosh/comments/1yw63us/hardwareaccelerated_macos_27_on_intel_raptor_lake/</guid>
+      <comments>https://www.reddit.com/r/hackintosh/comments/1yw63us/hardwareaccelerated_macos_27_on_intel_raptor_lake/</comments>
+      <pubDate>Tue, 29 Dec 2026 04:04:33 +0000</pubDate>
+      <dc:creator>u/Emergency-Lie5897</dc:creator>
+      <category>DEV</category>
+      <description>Hardware-accelerated macOS 27 on Intel Raptor Lake graphics: AnathemaXe, our open-source Metal driver (early, not installable yet)</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/e2lvbv2nafai1.jpeg" alt="Hardware-accelerated macOS 27 on Intel Raptor Lake graphics: AnathemaXe, our open-source Metal driver (early, not installable yet)"></p>
+<p><a href="https://www.reddit.com/r/hackintosh/comments/1yw63us/hardwareaccelerated_macos_27_on_intel_raptor_lake/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/e2lvbv2nafai1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/e2lvbv2nafai1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/e2lvbv2nafai1.jpeg"/>
+    </item>
+    <item>
+      <title>XeGfx v0.3.1 now supports Intel + NVIDIA hybrid graphics switching (Optimus-style) and GC6 power gating on Hackintosh laptops</title>
+      <link>https://www.reddit.com/r/hackintosh/comments/1yvov60/xegfx_v031_now_supports_intel_nvidia_hybrid/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/hackintosh/comments/1yvov60/xegfx_v031_now_supports_intel_nvidia_hybrid/</guid>
+      <comments>https://www.reddit.com/r/hackintosh/comments/1yvov60/xegfx_v031_now_supports_intel_nvidia_hybrid/</comments>
+      <pubDate>Mon, 28 Dec 2026 15:46:44 +0000</pubDate>
+      <dc:creator>u/MysteriousHat8376</dc:creator>
+      <category>SUCCESS</category>
+      <description>XeGfx v0.3.1 now supports Intel + NVIDIA hybrid graphics switching (Optimus-style) and GC6 power gating on Hackintosh laptops</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/xegfx-v0-3-1-now-supports-intel-nvidia-hybrid-graphics-v0-cDZrZnR3Zm1tYmFpMbilcQI91IOm5xNLnQABRzxS8nJP-31zqXSEuKXkcOaO.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=f90e5b30a5b7246d02ca6d6d187c416d036decc5" alt="XeGfx v0.3.1 now supports Intel + NVIDIA hybrid graphics switching (Optimus-style) and GC6 power gating on Hackintosh laptops"></p>
+<p><a href="https://www.reddit.com/r/hackintosh/comments/1yvov60/xegfx_v031_now_supports_intel_nvidia_hybrid/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/xegfx-v0-3-1-now-supports-intel-nvidia-hybrid-graphics-v0-cDZrZnR3Zm1tYmFpMbilcQI91IOm5xNLnQABRzxS8nJP-31zqXSEuKXkcOaO.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=f90e5b30a5b7246d02ca6d6d187c416d036decc5" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/xegfx-v0-3-1-now-supports-intel-nvidia-hybrid-graphics-v0-cDZrZnR3Zm1tYmFpMbilcQI91IOm5xNLnQABRzxS8nJP-31zqXSEuKXkcOaO.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=f90e5b30a5b7246d02ca6d6d187c416d036decc5" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/xegfx-v0-3-1-now-supports-intel-nvidia-hybrid-graphics-v0-cDZrZnR3Zm1tYmFpMbilcQI91IOm5xNLnQABRzxS8nJP-31zqXSEuKXkcOaO.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=f90e5b30a5b7246d02ca6d6d187c416d036decc5"/>
+    </item>
+  </channel>
+</rss>

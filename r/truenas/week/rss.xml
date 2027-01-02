@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/truenas: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/truenas/top/?t=week</link>
+    <description>The highest-scoring posts on r/truenas over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/truenas</category>
+    <lastBuildDate>Sat, 02 Jan 2027 03:19:01 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/truenas/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>UGREEN NASync BIOS ships the leaked AMI test Platform Key as its Secure Boot default (PKfail). Check before enabling Secure Boot</title>
+      <link>https://www.reddit.com/r/truenas/comments/1yx7d7o/ugreen_nasync_bios_ships_the_leaked_ami_test/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/truenas/comments/1yx7d7o/ugreen_nasync_bios_ships_the_leaked_ami_test/</guid>
+      <comments>https://www.reddit.com/r/truenas/comments/1yx7d7o/ugreen_nasync_bios_ships_the_leaked_ami_test/</comments>
+      <pubDate>Wed, 30 Dec 2026 10:53:17 +0000</pubDate>
+      <dc:creator>u/aussiesteveau</dc:creator>
+      <category>General</category>
+      <description>With Secure Boot support coming to TrueNAS, a warning for anyone running it on UGREEN NASync hardware.
+
+On my DXP480T Plus (AMI BIOS 5.26, 23 Feb 2024), the firmware's factory default Platform Key is DO NOT TRUST - AMI Test PK, the leaked AMI test key (PKfail, CVE-2024-8105). As shipped it's dormant: the firmware is in Setup Mode (no Platform Key enrolled) with Secure Boot off. But choosing "install / restore default keys" in the BIOS enrolls it, and Secure Boot would then rest on a key whose private half is public. The defaults also hold only Microsoft's 2011 certificates, which expired in 2026, and a years-old dbx. UGREEN doesn't appear to publish BIOS updates.
+
+Check from the TrueNAS shell (no extra tools needed):
+
+sudo grep -ai "DO NOT TRUST" /sys/firmware/efi/efivars/PKDefault-*
+
+Any output means your factory defaults contain the test key.
+
+Check whether you're in Setup Mode:
+
+od -An -tu1 /sys/firmware/efi/efivars/SetupMode-*
+
+A last number of 1 means Setup Mode (no keys enrolled).
+
+If you're affected: don't load the default keys. When you enable Secure Boot, enroll your own Platform Key and KEK while in Setup Mode, then add the vendor or Microsoft certificates your boot chain needs.
+
+Reported to UGREEN on 30 Dec. Support acknowledged it the same day and passed it to their technical team. If you have another NASync model (DXP2800/4800/6800/8800, 480T), please post your model, BIOS version (cat /sys/class/dmi/id/bios_version)</description>
+      <content:encoded><![CDATA[<p>With Secure Boot support coming to TrueNAS, a warning for anyone running it on UGREEN NASync hardware.</p>
+<p>On my DXP480T Plus (AMI BIOS 5.26, 23 Feb 2024), the firmware&#x27;s factory default Platform Key is DO NOT TRUST - AMI Test PK, the leaked AMI test key (PKfail, CVE-2024-8105). As shipped it&#x27;s dormant: the firmware is in Setup Mode (no Platform Key enrolled) with Secure Boot off. But choosing &quot;install / restore default keys&quot; in the BIOS enrolls it, and Secure Boot would then rest on a key whose private half is public. The defaults also hold only Microsoft&#x27;s 2011 certificates, which expired in 2026, and a years-old dbx. UGREEN doesn&#x27;t appear to publish BIOS updates.</p>
+<p>Check from the TrueNAS shell (no extra tools needed):</p>
+<p>sudo grep -ai &quot;DO NOT TRUST&quot; /sys/firmware/efi/efivars/PKDefault-*</p>
+<p>Any output means your factory defaults contain the test key.</p>
+<p>Check whether you&#x27;re in Setup Mode:</p>
+<p>od -An -tu1 /sys/firmware/efi/efivars/SetupMode-*</p>
+<p>A last number of 1 means Setup Mode (no keys enrolled).</p>
+<p>If you&#x27;re affected: don&#x27;t load the default keys. When you enable Secure Boot, enroll your own Platform Key and KEK while in Setup Mode, then add the vendor or Microsoft certificates your boot chain needs.</p>
+<p>Reported to UGREEN on 30 Dec. Support acknowledged it the same day and passed it to their technical team. If you have another NASync model (DXP2800/4800/6800/8800, 480T), please post your model, BIOS version (cat /sys/class/dmi/id/bios_version)</p>
+<p><a href="https://www.reddit.com/r/truenas/comments/1yx7d7o/ugreen_nasync_bios_ships_the_leaked_ami_test/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I think I am going insane...</title>
+      <link>https://www.reddit.com/r/truenas/comments/1yw1g63/i_think_i_am_going_insane/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/truenas/comments/1yw1g63/i_think_i_am_going_insane/</guid>
+      <comments>https://www.reddit.com/r/truenas/comments/1yw1g63/i_think_i_am_going_insane/</comments>
+      <pubDate>Tue, 29 Dec 2026 00:18:27 +0000</pubDate>
+      <dc:creator>u/Automatic_Team243</dc:creator>
+      <category>Community Edition</category>
+      <description>Finally made the plunge to ditch my old trusty Intel NUC running my Plex server and have it all run on my truenas server (Microserver Gen 8). Install Plex, Get my libraries imported and go to app.plex.tv on my laptop, click on an episode of adventure time to be greeted with a message telling me to buy a remote watch pass... I'm on the same network.
+
+So far I have made sure that plex network settings on truenas are set to Host Network. I've checked that Plex network settings on server have the correct adapter set, custom url pointing to truenas ip (http:192.168.0.117:32400) and that network is ipv4.
+
+Nothing changes. Still constantly shows as indirect asking me to buy a remote watch pass. It is also doing this on my phone. If I go to http:192.168.0.117:32400 it works fine. I don't understand what is stopping it from realising my device is on my local network.
+
+People of reddit help me please! lol</description>
+      <content:encoded><![CDATA[<p>Finally made the plunge to ditch my old trusty Intel NUC running my Plex server and have it all run on my truenas server (Microserver Gen 8). Install Plex, Get my libraries imported and go to app.plex.tv on my laptop, click on an episode of adventure time to be greeted with a message telling me to buy a remote watch pass... I&#x27;m on the same network.</p>
+<p>So far I have made sure that plex network settings on truenas are set to Host Network. I&#x27;ve checked that Plex network settings on server have the correct adapter set, custom url pointing to truenas ip (http:192.168.0.117:32400) and that network is ipv4.</p>
+<p>Nothing changes. Still constantly shows as indirect asking me to buy a remote watch pass. It is also doing this on my phone. If I go to http:192.168.0.117:32400 it works fine. I don&#x27;t understand what is stopping it from realising my device is on my local network.</p>
+<p>People of reddit help me please! lol</p>
+<p><a href="https://www.reddit.com/r/truenas/comments/1yw1g63/i_think_i_am_going_insane/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Long resilvering time?</title>
+      <link>https://www.reddit.com/r/truenas/comments/1yu4lis/long_resilvering_time/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/truenas/comments/1yu4lis/long_resilvering_time/</guid>
+      <comments>https://www.reddit.com/r/truenas/comments/1yu4lis/long_resilvering_time/</comments>
+      <pubDate>Sat, 26 Dec 2026 16:45:15 +0000</pubDate>
+      <dc:creator>u/Oh__Archie</dc:creator>
+      <category>General</category>
+      <description>Is 72 hours a long time for a 4x 4Tb Raidz1 to resilver after a single drive replacement? I was at about 57% capacity, or about 6Tb of data. 16Gb ECC ram. CMR drives.
+
+The alert cleared successfully which I learned via email. I’m out of town and I don’t have remote access turned on but I’m guessing all is well?</description>
+      <content:encoded><![CDATA[<p>Is 72 hours a long time for a 4x 4Tb Raidz1 to resilver after a single drive replacement? I was at about 57% capacity, or about 6Tb of data. 16Gb ECC ram. CMR drives.</p>
+<p>The alert cleared successfully which I learned via email. I’m out of town and I don’t have remote access turned on but I’m guessing all is well?</p>
+<p><a href="https://www.reddit.com/r/truenas/comments/1yu4lis/long_resilvering_time/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>First attempt at a Homelab Server, having trouble seeing the drives</title>
+      <link>https://www.reddit.com/r/truenas/comments/1ywqx0w/first_attempt_at_a_homelab_server_having_trouble/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/truenas/comments/1ywqx0w/first_attempt_at_a_homelab_server_having_trouble/</guid>
+      <comments>https://www.reddit.com/r/truenas/comments/1ywqx0w/first_attempt_at_a_homelab_server_having_trouble/</comments>
+      <pubDate>Tue, 29 Dec 2026 20:50:00 +0000</pubDate>
+      <dc:creator>u/SubstantialBed6634</dc:creator>
+      <category>Hardware</category>
+      <description>Hello All,I was able to get my hands on a used SuperMicro X11SSH-F [Intel(R) Xeon(R) CPU E3-1280 v6 @ 3.90GHz, 64 GB ECC ddr4 RAM] from a local auction site.  Server came without any drives, but I added m.2 drive for the OS and was able to score eight 1TB SATA drives on the cheap.  I have been able to install TrueNAS Scale 25.10.08, and upgrade to 25.10.10.  The server also had a dual 10 gb NIC installed and came with a graphics card, not installed.  I've downloaded the manuals for the Mobo and back plane.  I will need to check the NIC, Graphics Card and PCIe to SATA and pull their manuals as well.
+
+My plan for the use of this server is to learn about homelabs, home automation, remote backups of cellphones &amp; tablets, and a media server to take the load off of my older low powered pre-built consumer desktop NAS.  Possibly will find more use cases as my knowledge and comfort expand.
+
+What I am unable to do is to see any of the SATA drives to start allocating pools.  The server came with a PCIe to SATA card that was connected to the 8-drive back plane.  I think this is the issue, but I'm unsure how to diagnose or move forward.  Any guidance would be greatly appreciated.  Thank you in advance.</description>
+      <content:encoded><![CDATA[<p>Hello All,I was able to get my hands on a used SuperMicro X11SSH-F [Intel(R) Xeon(R) CPU E3-1280 v6 @ 3.90GHz, 64 GB ECC ddr4 RAM] from a local auction site.  Server came without any drives, but I added m.2 drive for the OS and was able to score eight 1TB SATA drives on the cheap.  I have been able to install TrueNAS Scale 25.10.08, and upgrade to 25.10.10.  The server also had a dual 10 gb NIC installed and came with a graphics card, not installed.  I&#x27;ve downloaded the manuals for the Mobo and back plane.  I will need to check the NIC, Graphics Card and PCIe to SATA and pull their manuals as well.</p>
+<p>My plan for the use of this server is to learn about homelabs, home automation, remote backups of cellphones &amp; tablets, and a media server to take the load off of my older low powered pre-built consumer desktop NAS.  Possibly will find more use cases as my knowledge and comfort expand.</p>
+<p>What I am unable to do is to see any of the SATA drives to start allocating pools.  The server came with a PCIe to SATA card that was connected to the 8-drive back plane.  I think this is the issue, but I&#x27;m unsure how to diagnose or move forward.  Any guidance would be greatly appreciated.  Thank you in advance.</p>
+<p><a href="https://www.reddit.com/r/truenas/comments/1ywqx0w/first_attempt_at_a_homelab_server_having_trouble/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What qnap would call JBOD</title>
+      <link>https://www.reddit.com/r/truenas/comments/1ywddci/what_qnap_would_call_jbod/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/truenas/comments/1ywddci/what_qnap_would_call_jbod/</guid>
+      <comments>https://www.reddit.com/r/truenas/comments/1ywddci/what_qnap_would_call_jbod/</comments>
+      <pubDate>Tue, 29 Dec 2026 11:04:13 +0000</pubDate>
+      <dc:creator>u/Fresh-Albatross-7931</dc:creator>
+      <category>Community Edition</category>
+      <description>All i want to do is combine 2 of my SATA disks these are going to hold non important data, all my important data is on a raid 5 on my sas controller. i just want them to be in one volume on my SMB share just to make my life easier without doubling the chance of data loss. I don't want it stripped just sequentially storing data. Thank you!!</description>
+      <content:encoded><![CDATA[<p>All i want to do is combine 2 of my SATA disks these are going to hold non important data, all my important data is on a raid 5 on my sas controller. i just want them to be in one volume on my SMB share just to make my life easier without doubling the chance of data loss. I don&#x27;t want it stripped just sequentially storing data. Thank you!!</p>
+<p><a href="https://www.reddit.com/r/truenas/comments/1ywddci/what_qnap_would_call_jbod/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How do certificates work?</title>
+      <link>https://www.reddit.com/r/truenas/comments/1yyyuev/how_do_certificates_work/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/truenas/comments/1yyyuev/how_do_certificates_work/</guid>
+      <comments>https://www.reddit.com/r/truenas/comments/1yyyuev/how_do_certificates_work/</comments>
+      <pubDate>Fri, 01 Jan 2027 16:54:56 +0000</pubDate>
+      <dc:creator>u/CinderBlockCock420</dc:creator>
+      <category>Community Edition</category>
+      <description>Hello everyone, I've been using TrueNAS for a while now, but I'm not very knowledgeable with how everything works. My question is about accessing things that need certificates. Specifically, I have the Actual Budget Community app installed, and it worked fine for a while, but now it's not letting me access it over https, and it really doesn't like being accessed through http. How can I add a certificate for it work probably? I only access it from in my house, I don't need to access it from outside my LAN.</description>
+      <content:encoded><![CDATA[<p>Hello everyone, I&#x27;ve been using TrueNAS for a while now, but I&#x27;m not very knowledgeable with how everything works. My question is about accessing things that need certificates. Specifically, I have the Actual Budget Community app installed, and it worked fine for a while, but now it&#x27;s not letting me access it over https, and it really doesn&#x27;t like being accessed through http. How can I add a certificate for it work probably? I only access it from in my house, I don&#x27;t need to access it from outside my LAN.</p>
+<p><a href="https://www.reddit.com/r/truenas/comments/1yyyuev/how_do_certificates_work/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>App IPv6 working</title>
+      <link>https://www.reddit.com/r/truenas/comments/1yu4grf/app_ipv6_working/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/truenas/comments/1yu4grf/app_ipv6_working/</guid>
+      <comments>https://www.reddit.com/r/truenas/comments/1yu4grf/app_ipv6_working/</comments>
+      <pubDate>Sat, 26 Dec 2026 16:39:15 +0000</pubDate>
+      <dc:creator>u/wallacebrf</dc:creator>
+      <category>Community Edition</category>
+      <description>I noticed by accident when looking at my tail scale status that tailscale is now getting a working IPV6 address. Previously it would say IPv6 was unavailable though host supports it.
+
+I also checked in my chromium app at "what is my IP" and I am also getting a working IPv6 address where previously it never had a working IPv6.
+
+Does anyone know when IPv6 began working on the apps? I am excited to have Ipv6 working on the apps now</description>
+      <content:encoded><![CDATA[<p>I noticed by accident when looking at my tail scale status that tailscale is now getting a working IPV6 address. Previously it would say IPv6 was unavailable though host supports it.</p>
+<p>I also checked in my chromium app at &quot;what is my IP&quot; and I am also getting a working IPv6 address where previously it never had a working IPv6.</p>
+<p>Does anyone know when IPv6 began working on the apps? I am excited to have Ipv6 working on the apps now</p>
+<p><a href="https://www.reddit.com/r/truenas/comments/1yu4grf/app_ipv6_working/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Plex missing Web UI button on TrueNAS SCALE (fix)</title>
+      <link>https://www.reddit.com/r/truenas/comments/1yxd9zg/plex_missing_web_ui_button_on_truenas_scale_fix/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/truenas/comments/1yxd9zg/plex_missing_web_ui_button_on_truenas_scale_fix/</guid>
+      <comments>https://www.reddit.com/r/truenas/comments/1yxd9zg/plex_missing_web_ui_button_on_truenas_scale_fix/</comments>
+      <pubDate>Wed, 30 Dec 2026 15:41:19 +0000</pubDate>
+      <dc:creator>u/LAMcNamara</dc:creator>
+      <category>Community Edition</category>
+      <description>The Web UI button for Plex was missing on my setup in TrueNAS even though Plex was running fine and I could still access it directly via:
+
+http://&lt;TrueNAS-IP&gt;:32400/web
+
+I'm on TrueNAS 25.04.2.4 with Plex 1.3.34 and Host Network enabled. I didn't want to disable host networking just to get the button back, as I could get to the webui other ways.
+
+Turns out the portal entry was empty in both of the application metadata files.
+
+You'll need to open your Truenas System&gt;Shell or SSH into it.
+
+You can check by running:
+
+midclt call app.query '[["name","=","plex"]]' | jq '.[0].portals'
+
+midclt prods the TrueNAS middleware for the app named "plex"and pipe the JSON result to jq, which selects the portals field from the first matching app.
+
+Mine returned an empty object:
+
+{}
+
+There are two files that need to be modified, and it's worth backing these up first.
+
+backup=$(mktemp -d /root/plex-portal-backup.XXXXXX)
+
+cp -a /mnt/.ix-apps/app_configs/plex/metadata.yaml "$backup/plex-metadata.yaml"
+
+cp -a /mnt/.ix-apps/metadata.yaml "$backup/global-metadata.yaml"
+
+echo "Backups saved to: $backup"
+
+mktemp -d makes a backup directory and saves its path in $backup. Both thecp commands copy individual metadata files into it and preserve their permissions/attributes.
+
+I ran the following to add the portal back to the individual Plex metadata:
+
+sed -i 's|^portals: {}$|portals:\n  Web UI: "http://0.0.0.0:32400/web"|' /mnt/.ix-apps/app_configs/plex/metadata.yaml
+
+sed -i edits the file in place, looks for an exact line containing portals: {} and replaces it with a Web UI entry using port 32400. TrueNAS uses 0.0.0.0 for the host address when opening the portal.
+
+And then updated the combined metadata file:
+
+sed -i '/^plex:$/,/^[^[:space:]]/ s|^  portals: {}$|  portals:\n    Web UI: "http://0.0.0.0:32400/web"|' /mnt/.ix-apps/metadata.yaml
+
+This does the same thing as before, but restricts the edit to the section starting with plex: and ending at the next top-level entry, so the portals for other apps are left alone. The extra indentation keeps the YAML nested correctly.
+
+Test this with the following
+
+midclt call app.query '[["name","=","plex"]]' | jq '.[0].portals'
+
+you should be getting something like this:
+
+{
+  "Web UI": "http://0.0.0.0:32400/web"
+}
+
+After refreshing the TrueNAS page, the Web UI button was back. Didn't need to restart Plex, reboot, or change any network settings.
+
+Not sure how well this will persist through app updates since TrueNAS manages these files, and obviously this isn't an officially supported fix, but figured I'd share in case anyone else runs into the same issue.
+
+Rollback:
+
+If anything goes wrong, you can restore the two metadata files from the backup made earlier.
+
+ls -d /root/plex-portal-backup.*
+
+backup=/root/plex-portal-backup.XXXXXX
+
+set backup to the actual directory you created.
+
+Before restoring, check what changed:
+
+diff -u "$backup/plex-metadata.yaml" /mnt/.ix-apps/app_configs/plex/metadata.yaml
+
+diff -u "$backup/global-metadata.yaml" /mnt/.ix-apps/metadata.yaml
+
+If the only changes are the portal entries added above, restore both files:
+
+cp -a "$backup/plex-metadata.yaml" /mnt/.ix-apps/app_configs/plex/metadata.yaml
+
+cp -a "$backup/global-metadata.yaml" /mnt/.ix-apps/metadata.yaml
+
+Run the original midclt command again and refresh the page. The portal should return to {}. Plex should still be accessible directly on port 32400.
+
+You don't want to restore an old copy of the combined metadata file if you've installed, updated or changed any apps since making the backup. That could overwrite unrelated app metadata. In that case, just remove the portal entry added above from the Plex section of both current files, returning it to portals: {} if it hasn't otherwise changed.
+
+Use this as a simple guide for what I had to do to fix it, your issue might not be the same. Use at your own discretion, I'm not familiar with your setup, just wanted to share what I had to do to fix my setup.</description>
+      <content:encoded><![CDATA[<p>The Web UI button for Plex was missing on my setup in TrueNAS even though Plex was running fine and I could still access it directly via:</p>
+<p>http://&lt;TrueNAS-IP&gt;:32400/web</p>
+<p>I&#x27;m on TrueNAS 25.04.2.4 with Plex 1.3.34 and Host Network enabled. I didn&#x27;t want to disable host networking just to get the button back, as I could get to the webui other ways.</p>
+<p>Turns out the portal entry was empty in both of the application metadata files.</p>
+<p>You&#x27;ll need to open your Truenas System&gt;Shell or SSH into it.</p>
+<p>You can check by running:</p>
+<p>midclt call app.query &#x27;[[&quot;name&quot;,&quot;=&quot;,&quot;plex&quot;]]&#x27; | jq &#x27;.[0].portals&#x27;</p>
+<p>midclt prods the TrueNAS middleware for the app named &quot;plex&quot;and pipe the JSON result to jq, which selects the portals field from the first matching app.</p>
+<p>Mine returned an empty object:</p>
+<p>{}</p>
+<p>There are two files that need to be modified, and it&#x27;s worth backing these up first.</p>
+<p>backup=$(mktemp -d /root/plex-portal-backup.XXXXXX)</p>
+<p>cp -a /mnt/.ix-apps/app_configs/plex/metadata.yaml &quot;$backup/plex-metadata.yaml&quot;</p>
+<p>cp -a /mnt/.ix-apps/metadata.yaml &quot;$backup/global-metadata.yaml&quot;</p>
+<p>echo &quot;Backups saved to: $backup&quot;</p>
+<p>mktemp -d makes a backup directory and saves its path in $backup. Both thecp commands copy individual metadata files into it and preserve their permissions/attributes.</p>
+<p>I ran the following to add the portal back to the individual Plex metadata:</p>
+<p>sed -i &#x27;s|^portals: {}$|portals:\n  Web UI: &quot;http://0.0.0.0:32400/web&quot;|&#x27; /mnt/.ix-apps/app_configs/plex/metadata.yaml</p>
+<p>sed -i edits the file in place, looks for an exact line containing portals: {} and replaces it with a Web UI entry using port 32400. TrueNAS uses 0.0.0.0 for the host address when opening the portal.</p>
+<p>And then updated the combined metadata file:</p>
+<p>sed -i &#x27;/^plex:$/,/^[^[:space:]]/ s|^  portals: {}$|  portals:\n    Web UI: &quot;http://0.0.0.0:32400/web&quot;|&#x27; /mnt/.ix-apps/metadata.yaml</p>
+<p>This does the same thing as before, but restricts the edit to the section starting with plex: and ending at the next top-level entry, so the portals for other apps are left alone. The extra indentation keeps the YAML nested correctly.</p>
+<p>Test this with the following</p>
+<p>midclt call app.query &#x27;[[&quot;name&quot;,&quot;=&quot;,&quot;plex&quot;]]&#x27; | jq &#x27;.[0].portals&#x27;</p>
+<p>you should be getting something like this:</p>
+<p>{
+  &quot;Web UI&quot;: &quot;http://0.0.0.0:32400/web&quot;
+}</p>
+<p>After refreshing the TrueNAS page, the Web UI button was back. Didn&#x27;t need to restart Plex, reboot, or change any network settings.</p>
+<p>Not sure how well this will persist through app updates since TrueNAS manages these files, and obviously this isn&#x27;t an officially supported fix, but figured I&#x27;d share in case anyone else runs into the same issue.</p>
+<p>Rollback:</p>
+<p>If anything goes wrong, you can restore the two metadata files from the backup made earlier.</p>
+<p>ls -d /root/plex-portal-backup.*</p>
+<p>backup=/root/plex-portal-backup.XXXXXX</p>
+<p>set backup to the actual directory you created.</p>
+<p>Before restoring, check what changed:</p>
+<p>diff -u &quot;$backup/plex-metadata.yaml&quot; /mnt/.ix-apps/app_configs/plex/metadata.yaml</p>
+<p>diff -u &quot;$backup/global-metadata.yaml&quot; /mnt/.ix-apps/metadata.yaml</p>
+<p>If the only changes are the portal entries added above, restore both files:</p>
+<p>cp -a &quot;$backup/plex-metadata.yaml&quot; /mnt/.ix-apps/app_configs/plex/metadata.yaml</p>
+<p>cp -a &quot;$backup/global-metadata.yaml&quot; /mnt/.ix-apps/metadata.yaml</p>
+<p>Run the original midclt command again and refresh the page. The portal should return to {}. Plex should still be accessible directly on port 32400.</p>
+<p>You don&#x27;t want to restore an old copy of the combined metadata file if you&#x27;ve installed, updated or changed any apps since making the backup. That could overwrite unrelated app metadata. In that case, just remove the portal entry added above from the Plex section of both current files, returning it to portals: {} if it hasn&#x27;t otherwise changed.</p>
+<p>Use this as a simple guide for what I had to do to fix it, your issue might not be the same. Use at your own discretion, I&#x27;m not familiar with your setup, just wanted to share what I had to do to fix my setup.</p>
+<p><a href="https://www.reddit.com/r/truenas/comments/1yxd9zg/plex_missing_web_ui_button_on_truenas_scale_fix/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>External SSD needs approved via "boltctl" or udev</title>
+      <link>https://www.reddit.com/r/truenas/comments/1yxfvll/external_ssd_needs_approved_via_boltctl_or_udev/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/truenas/comments/1yxfvll/external_ssd_needs_approved_via_boltctl_or_udev/</guid>
+      <comments>https://www.reddit.com/r/truenas/comments/1yxfvll/external_ssd_needs_approved_via_boltctl_or_udev/</comments>
+      <pubDate>Wed, 30 Dec 2026 17:24:22 +0000</pubDate>
+      <dc:creator>u/Alternative_Dig8221</dc:creator>
+      <category>Community Edition</category>
+      <description>Hi,
+
+I have an external USB-C SSD enclosure I'd like to use but it needs "approved" each time with boltctl or update udev rules so it's seen on boot.  If I try the udev route then the config vanishes, probably some background "patrol" that truenas does to stop modifications, and boltctl is just for the current boot
+
+Is there any way to make this work in some semi-approved way or is my only choice to get new hardware that lets me have the SSD directly attached without the USB-C dance?
+
+I realise that no enterprise deployment would do this, and that is TrueNAS's main focus, and it's a bit of an edge case so thank you for any suggestions</description>
+      <content:encoded><![CDATA[<p>Hi,</p>
+<p>I have an external USB-C SSD enclosure I&#x27;d like to use but it needs &quot;approved&quot; each time with boltctl or update udev rules so it&#x27;s seen on boot.  If I try the udev route then the config vanishes, probably some background &quot;patrol&quot; that truenas does to stop modifications, and boltctl is just for the current boot</p>
+<p>Is there any way to make this work in some semi-approved way or is my only choice to get new hardware that lets me have the SSD directly attached without the USB-C dance?</p>
+<p>I realise that no enterprise deployment would do this, and that is TrueNAS&#x27;s main focus, and it&#x27;s a bit of an edge case so thank you for any suggestions</p>
+<p><a href="https://www.reddit.com/r/truenas/comments/1yxfvll/external_ssd_needs_approved_via_boltctl_or_udev/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>TrueNas Scale dedicated server help</title>
+      <link>https://www.reddit.com/r/truenas/comments/1yx6gbv/truenas_scale_dedicated_server_help/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/truenas/comments/1yx6gbv/truenas_scale_dedicated_server_help/</guid>
+      <comments>https://www.reddit.com/r/truenas/comments/1yx6gbv/truenas_scale_dedicated_server_help/</comments>
+      <pubDate>Wed, 30 Dec 2026 09:56:43 +0000</pubDate>
+      <dc:creator>u/JKAF3</dc:creator>
+      <category>General</category>
+      <description>TrueNas Scale dedicated server help</description>
+      <content:encoded><![CDATA[<p><a href="https://www.reddit.com/r/truenas/comments/1yx6gbv/truenas_scale_dedicated_server_help/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

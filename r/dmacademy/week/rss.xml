@@ -1,0 +1,566 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/DMAcademy: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/DMAcademy/top/?t=week</link>
+    <description>The highest-scoring posts on r/DMAcademy over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/DMAcademy</category>
+    <lastBuildDate>Sat, 02 Jan 2027 09:14:34 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/dmacademy/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>PC keeps climbing things</title>
+      <link>https://www.reddit.com/r/DMAcademy/comments/1yyv5b1/pc_keeps_climbing_things/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/DMAcademy/comments/1yyv5b1/pc_keeps_climbing_things/</guid>
+      <comments>https://www.reddit.com/r/DMAcademy/comments/1yyv5b1/pc_keeps_climbing_things/</comments>
+      <pubDate>Fri, 01 Jan 2027 14:07:11 +0000</pubDate>
+      <dc:creator>u/Lukinsblob</dc:creator>
+      <category>Need Advice: Encounters &amp; Adventures</category>
+      <description>One of my PCs keeps climbing things to put themselves out of danger. During a fight they will climb a wall or tree or statue. They will camp out on the thing until the coast in clear, or they will make themselves such a ridiculously high effort target to reach that the enemies will be more efficient attacking someone else. It feels kind of dumb, like an adventurer climbing a tree to hide from goblins while their friends beat up the goblins. Not unfair, not unallowed, but kind of dumb, yet he seems to enjoy it so I have no problem with his climbing and it's all within the mechanics of the game's rules.
+
+Anyway, the enemies are getting more capable, and climbing stuff might keep you safe from animals but I don't think being 10 feet off the ground will keep you safe from capable warriors in the same way. How do you deal with PCs who climb things and hide in their little tree forts? If the whole party on the ground is killed I suppose we could play out X enemies vs 1 PC, the enemies could conga line up the tree to fight the PC, but that seems like idiotic behavior. It is probably more realistic they would cut down the tree or wait for the PC to come down. Assume the enemies have no ranged weapons in this case, if they could just go get some bows and shoot the PC that's a solution, but pretend there are no bows readily available.
+
+To me this feels like the start of a situation where the rules / mechanics are bent to create a goofy situation, like we end up referencing climbing rules and mechanics to describe how the mindless automaton enemies would have to act to get at the guy in the tree, but no intelligent enemies would do that. Ideas?
+
+(I suppose this could be part of a broader discussion of when the mechanics stop being effective, like the chase rules brought up very recently.)
+
+EDIT: 30+ responses in 30 minutes holy shit, thank you so much to everyone for your thoughts. I'm getting the picture that you have lots of creative ways to take down trees so I have some reading to do on mechanics like pushing things over. Thanks for the ideas!</description>
+      <content:encoded><![CDATA[<p>One of my PCs keeps climbing things to put themselves out of danger. During a fight they will climb a wall or tree or statue. They will camp out on the thing until the coast in clear, or they will make themselves such a ridiculously high effort target to reach that the enemies will be more efficient attacking someone else. It feels kind of dumb, like an adventurer climbing a tree to hide from goblins while their friends beat up the goblins. Not unfair, not unallowed, but kind of dumb, yet he seems to enjoy it so I have no problem with his climbing and it&#x27;s all within the mechanics of the game&#x27;s rules.</p>
+<p>Anyway, the enemies are getting more capable, and climbing stuff might keep you safe from animals but I don&#x27;t think being 10 feet off the ground will keep you safe from capable warriors in the same way. How do you deal with PCs who climb things and hide in their little tree forts? If the whole party on the ground is killed I suppose we could play out X enemies vs 1 PC, the enemies could conga line up the tree to fight the PC, but that seems like idiotic behavior. It is probably more realistic they would cut down the tree or wait for the PC to come down. Assume the enemies have no ranged weapons in this case, if they could just go get some bows and shoot the PC that&#x27;s a solution, but pretend there are no bows readily available.</p>
+<p>To me this feels like the start of a situation where the rules / mechanics are bent to create a goofy situation, like we end up referencing climbing rules and mechanics to describe how the mindless automaton enemies would have to act to get at the guy in the tree, but no intelligent enemies would do that. Ideas?</p>
+<p>(I suppose this could be part of a broader discussion of when the mechanics stop being effective, like the chase rules brought up very recently.)</p>
+<p>EDIT: 30+ responses in 30 minutes holy shit, thank you so much to everyone for your thoughts. I&#x27;m getting the picture that you have lots of creative ways to take down trees so I have some reading to do on mechanics like pushing things over. Thanks for the ideas!</p>
+<p><a href="https://www.reddit.com/r/DMAcademy/comments/1yyv5b1/pc_keeps_climbing_things/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Chase Rules: Insight from a DM that uses them regularly</title>
+      <link>https://www.reddit.com/r/DMAcademy/comments/1yu2m5b/chase_rules_insight_from_a_dm_that_uses_them/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/DMAcademy/comments/1yu2m5b/chase_rules_insight_from_a_dm_that_uses_them/</guid>
+      <comments>https://www.reddit.com/r/DMAcademy/comments/1yu2m5b/chase_rules_insight_from_a_dm_that_uses_them/</comments>
+      <pubDate>Sat, 26 Dec 2026 15:15:21 +0000</pubDate>
+      <dc:creator>u/ProjectPT</dc:creator>
+      <category>Offering Advice</category>
+      <description>As a DM that use Chase mechanics regularly and notice complaints about these rules pop up, I wanted to give a few insights. Often I notice the rules are essentially used at the wrong times, but the DMG admittedly gives one very simple example. I want to bring up the rules in parts to help show when the rules should be used, and contrast that with common issues I notice.
+
+So a Chase will boil down to a challenge where movement is the determining factor to success, the introduction of the rules gives us two very important things to keep in mind.
+
+Faster creatures always catch up to slower ones, while creatures with the same Speed never close the distance between each other. Use the following rules to introduce random elements that make chases more exciting.
+
+Faster creatures always catch up to slower ones, while creatures with the same Speed never close the distance between each other. Use the following rules to introduce random elements that make chases more exciting.
+
+Know the capabilities of the characters in your party before you make a chase an important feature of an adventure. A character with a high Speed or the right spell (such as Dimension Door, Fly, or Hold Monster) can often end a chase before it begins.
+
+Know the capabilities of the characters in your party before you make a chase an important feature of an adventure. A character with a high Speed or the right spell (such as Dimension Door, Fly, or Hold Monster) can often end a chase before it begins.
+
+This often brings up the first issues, when people attempt to use Chase rules the distance between the Quarry and the Players is so close the chase is over. A Ranger as an example at first level can fire 600ft (at disadvantage) and use Ensnaring Strike to restrain and end the chase. The starting distance of your chase has to be larger than the immediate tools to solve the problem
+
+Fortunately as a DM, unlike a combat where an imbalance ends in a TPK, players failing a Chase doesn't need to lead into a TPK. Just remember with all TTRPG problems failure should still move the story in a direction to avoid the "that was a waste of time" moment. When you design your chase, consider what failure means.
+
+So when we look at some of the unique rules of Chases:
+
+Dashing
+
+Dashing
+
+A chase participant can take the Dash action a number of times equal to 3 plus its Constitution modifier (minimum of once). Each additional Dash action it takes during the chase requires the creature to succeed on a DC 10 Constitution saving throw at the end of its turn or gain 1 Exhaustion level. A participant drops out of the chase if it has 5 Exhaustion levels. A creature can remove the Exhaustion levels it gained during the chase by finishing a Short or Long Rest.
+
+A chase participant can take the Dash action a number of times equal to 3 plus its Constitution modifier (minimum of once). Each additional Dash action it takes during the chase requires the creature to succeed on a DC 10 Constitution saving throw at the end of its turn or gain 1 Exhaustion level. A participant drops out of the chase if it has 5 Exhaustion levels. A creature can remove the Exhaustion levels it gained during the chase by finishing a Short or Long Rest.
+
+So we are given an alternate fail state of 5 Exhaustion which notably is all cleared on a Short Rest rather than the normal 1 per Long Rest. Interestingly it also doesn't count Rounds Dashing but number of Dashes, so a Rogue, Monk or Hasted person double/triple dashing runs into these checks faster. 2024 Ruleset also gives you the -2 to D20s and -5ft movement per Exhaustion. So if 5 Exhaustion is a potential end of the Chase we should aim to design for 10 Rounds Chase ( 3+ 2 [Con] + 5 do not worry Chase rounds are very quick when you are comfortable doing them )
+
+Chase participants can’t normally make Opportunity Attacks against each other, since they are all assumed to be moving in the same direction at the same time. However, participants can still be the targets of Opportunity Attacks from creatures not participating in the chase.
+
+Chase participants can’t normally make Opportunity Attacks against each other, since they are all assumed to be moving in the same direction at the same time. However, participants can still be the targets of Opportunity Attacks from creatures not participating in the chase.
+
+So no Attacks of Opportunities for participants of chases. But we get interesting rules when trying to end the Chase
+
+If neither side gives up the chase, the quarry makes a Dexterity (Stealth) check on Initiative count 0 each round, after every participant in the chase has taken its turn. If the quarry is never out of the lead pursuer’s sight, the check fails automatically. Otherwise, compare the check’s total to the Passive Perception scores of the pursuers.
+
+If neither side gives up the chase, the quarry makes a Dexterity (Stealth) check on Initiative count 0 each round, after every participant in the chase has taken its turn. If the quarry is never out of the lead pursuer’s sight, the check fails automatically. Otherwise, compare the check’s total to the Passive Perception scores of the pursuers.
+
+So you need to determine what are the conditions to allow the Quarry to break Line of Sight, making it too easy to break Line of Sight can end the Chase too quickly. These encounters use more abstract battlemaps and in the Attack of Opportunity section it talks about how all the movement is assuming to happen at the same time.
+
+From this point it talks about changinge the rolls and allowing multiple Quarries and in a very simple sense you should realize, the faster group should be the Chase and the slower group should be the Quarry. The opposite would require a starting distance that ends the Chase immediately, or never allows interaction.
+
+But before we talk about the Chase Complications tables, I want to mention how slightly adjusting the theme but using the same rules creates great problems.
+
+When players need to escape from a situation; underground city collapsing, lava caverns erupting, a city sieged by a swarm of dragons the chase rules work perfectly here. You set a distance required for them to "start escaping" and when they achieve that distance at initiative 0 they attempt a check to get away. Instead of a Stealth Check as they aren't hiding from a thing, it could be a Nature Check to know you are safe from the erupting lava flows. Escape from exploding/collapsing thing is an absolute classic trope these rules help with.
+
+Chase Complications is what makes your chase fun.
+
+Each participant in the chase rolls 1d12 at the end of its turn. Consult the appropriate table to determine whether a complication occurs. If it does, it affects the next chase participant in the Initiative order, not the participant who rolled the die.
+
+Each participant in the chase rolls 1d12 at the end of its turn. Consult the appropriate table to determine whether a complication occurs. If it does, it affects the next chase participant in the Initiative order, not the participant who rolled the die.
+
+Essentially Random Lair Action targeting next player.
+
+The DMG tells you specifically to make your own and gives you two low level examples, so referencing one:
+
+If we simplify:
+
+Take Attack from CR appropriate creature
+
+Take Attack from CR appropriate creature
+
+Str or Dex Save if failed Difficult Terrain
+
+Str or Dex Save if failed Difficult Terrain
+
+Con Save if failed Blinded + Half Movement
+
+Con Save if failed Blinded + Half Movement
+
+Dex Save if failed fall ( and fall damage causes prone )
+
+Dex Save if failed fall ( and fall damage causes prone )
+
+Dex Save or reduced movement, or take damage
+
+Dex Save or reduced movement, or take damage
+
+Wis or Cha Save if failed a creature joins the chase
+
+Wis or Cha Save if failed a creature joins the chase
+
+-12. Nothing.
+
+-12. Nothing.
+
+And these complications are supposed to affect the enemies too. Both examples give us a 50% chance of no complication. These are all saves and most complications have an modifier to movement.
+
+So when we build our own table we should keep those details in mind. At this point it may be very useful to look at the Improvised Trap table from later in the DMG:
+
+The damage values given in our example fall under Nuisance Trap damage for 1-4 Characters. And it should be very easy to argue that the presented Chase example fit that tier of Characters. Increase the values as appropriate to your party level.
+
+Players may choose to end a Chase purely on damage taken, just make sure it is themed appropriately for the biome/problem. We just need Save Type + Movement Debuff + Damage + Flavor.
+
+So lets create an odd example to demonstrate how versatile these rules are.
+
+The party know learns of a necromatic laboratory beneath a village but they do not know which building it is under, but unfortunately the village is now swarmed with thousands various mindless undead infested the grounds. So much so that there is about a 750ft worth of undead from tiny to gargantuan to the nearest home, there are 6 homes spaced roughly 100ft from each other.
+
+So the players need to make an Investigation Check inside each village, and rather than populating an entire village of thousands of various undead, we turn the entire swarm into a Chase, so we remake the table:
+
+Giant Undead throws a boulder ( ranged attack with auto prone )
+
+Giant Undead throws a boulder ( ranged attack with auto prone )
+
+Grasping Undead ( Str or Dex Save if failed Difficult Terrain )
+
+Grasping Undead ( Str or Dex Save if failed Difficult Terrain )
+
+Vapor Plumes ( Con Save if failed Blinded + Half Movement )
+
+Vapor Plumes ( Con Save if failed Blinded + Half Movement )
+
+Spectral Mists ( Reduced Movement Speed )
+
+Spectral Mists ( Reduced Movement Speed )
+
+Dreadful Dead ( Wis Save if failed Frightened until start of next turn )
+
+Dreadful Dead ( Wis Save if failed Frightened until start of next turn )
+
+Wis or Cha Save if failed a Will-o'-Wisp joins the chase
+
+Wis or Cha Save if failed a Will-o'-Wisp joins the chase
+
+-12. Nothing.
+
+-12. Nothing.
+
+And this allows us to create a situation where the party needs to force past a defensive location to find an entrance to the next problem. There are also variable strategies the party get to utilize, by each attempting different locations they could solve the problem faster, but unable to help if something goes badly for another member. You could risk Flying to avoid certain problems, but if you get knocked prone could be in a worse situation.
+
+And oddly it doesn't take us much time to fit in elaborate situations. By adjusting distance, damage, DC and debuffs this could be a T1 player problem, or a T4 player problem.
+
+Hope this is insightful and makes the Chase rules more approachable.</description>
+      <content:encoded><![CDATA[<p>As a DM that use Chase mechanics regularly and notice complaints about these rules pop up, I wanted to give a few insights. Often I notice the rules are essentially used at the wrong times, but the DMG admittedly gives one very simple example. I want to bring up the rules in parts to help show when the rules should be used, and contrast that with common issues I notice.</p>
+<p>So a Chase will boil down to a challenge where movement is the determining factor to success, the introduction of the rules gives us two very important things to keep in mind.</p>
+<p>Faster creatures always catch up to slower ones, while creatures with the same Speed never close the distance between each other. Use the following rules to introduce random elements that make chases more exciting.</p>
+<p>Faster creatures always catch up to slower ones, while creatures with the same Speed never close the distance between each other. Use the following rules to introduce random elements that make chases more exciting.</p>
+<p>Know the capabilities of the characters in your party before you make a chase an important feature of an adventure. A character with a high Speed or the right spell (such as Dimension Door, Fly, or Hold Monster) can often end a chase before it begins.</p>
+<p>Know the capabilities of the characters in your party before you make a chase an important feature of an adventure. A character with a high Speed or the right spell (such as Dimension Door, Fly, or Hold Monster) can often end a chase before it begins.</p>
+<p>This often brings up the first issues, when people attempt to use Chase rules the distance between the Quarry and the Players is so close the chase is over. A Ranger as an example at first level can fire 600ft (at disadvantage) and use Ensnaring Strike to restrain and end the chase. The starting distance of your chase has to be larger than the immediate tools to solve the problem</p>
+<p>Fortunately as a DM, unlike a combat where an imbalance ends in a TPK, players failing a Chase doesn&#x27;t need to lead into a TPK. Just remember with all TTRPG problems failure should still move the story in a direction to avoid the &quot;that was a waste of time&quot; moment. When you design your chase, consider what failure means.</p>
+<p>So when we look at some of the unique rules of Chases:</p>
+<p>Dashing</p>
+<p>Dashing</p>
+<p>A chase participant can take the Dash action a number of times equal to 3 plus its Constitution modifier (minimum of once). Each additional Dash action it takes during the chase requires the creature to succeed on a DC 10 Constitution saving throw at the end of its turn or gain 1 Exhaustion level. A participant drops out of the chase if it has 5 Exhaustion levels. A creature can remove the Exhaustion levels it gained during the chase by finishing a Short or Long Rest.</p>
+<p>A chase participant can take the Dash action a number of times equal to 3 plus its Constitution modifier (minimum of once). Each additional Dash action it takes during the chase requires the creature to succeed on a DC 10 Constitution saving throw at the end of its turn or gain 1 Exhaustion level. A participant drops out of the chase if it has 5 Exhaustion levels. A creature can remove the Exhaustion levels it gained during the chase by finishing a Short or Long Rest.</p>
+<p>So we are given an alternate fail state of 5 Exhaustion which notably is all cleared on a Short Rest rather than the normal 1 per Long Rest. Interestingly it also doesn&#x27;t count Rounds Dashing but number of Dashes, so a Rogue, Monk or Hasted person double/triple dashing runs into these checks faster. 2024 Ruleset also gives you the -2 to D20s and -5ft movement per Exhaustion. So if 5 Exhaustion is a potential end of the Chase we should aim to design for 10 Rounds Chase ( 3+ 2 [Con] + 5 do not worry Chase rounds are very quick when you are comfortable doing them )</p>
+<p>Chase participants can’t normally make Opportunity Attacks against each other, since they are all assumed to be moving in the same direction at the same time. However, participants can still be the targets of Opportunity Attacks from creatures not participating in the chase.</p>
+<p>Chase participants can’t normally make Opportunity Attacks against each other, since they are all assumed to be moving in the same direction at the same time. However, participants can still be the targets of Opportunity Attacks from creatures not participating in the chase.</p>
+<p>So no Attacks of Opportunities for participants of chases. But we get interesting rules when trying to end the Chase</p>
+<p>If neither side gives up the chase, the quarry makes a Dexterity (Stealth) check on Initiative count 0 each round, after every participant in the chase has taken its turn. If the quarry is never out of the lead pursuer’s sight, the check fails automatically. Otherwise, compare the check’s total to the Passive Perception scores of the pursuers.</p>
+<p>If neither side gives up the chase, the quarry makes a Dexterity (Stealth) check on Initiative count 0 each round, after every participant in the chase has taken its turn. If the quarry is never out of the lead pursuer’s sight, the check fails automatically. Otherwise, compare the check’s total to the Passive Perception scores of the pursuers.</p>
+<p>So you need to determine what are the conditions to allow the Quarry to break Line of Sight, making it too easy to break Line of Sight can end the Chase too quickly. These encounters use more abstract battlemaps and in the Attack of Opportunity section it talks about how all the movement is assuming to happen at the same time.</p>
+<p>From this point it talks about changinge the rolls and allowing multiple Quarries and in a very simple sense you should realize, the faster group should be the Chase and the slower group should be the Quarry. The opposite would require a starting distance that ends the Chase immediately, or never allows interaction.</p>
+<p>But before we talk about the Chase Complications tables, I want to mention how slightly adjusting the theme but using the same rules creates great problems.</p>
+<p>When players need to escape from a situation; underground city collapsing, lava caverns erupting, a city sieged by a swarm of dragons the chase rules work perfectly here. You set a distance required for them to &quot;start escaping&quot; and when they achieve that distance at initiative 0 they attempt a check to get away. Instead of a Stealth Check as they aren&#x27;t hiding from a thing, it could be a Nature Check to know you are safe from the erupting lava flows. Escape from exploding/collapsing thing is an absolute classic trope these rules help with.</p>
+<p>Chase Complications is what makes your chase fun.</p>
+<p>Each participant in the chase rolls 1d12 at the end of its turn. Consult the appropriate table to determine whether a complication occurs. If it does, it affects the next chase participant in the Initiative order, not the participant who rolled the die.</p>
+<p>Each participant in the chase rolls 1d12 at the end of its turn. Consult the appropriate table to determine whether a complication occurs. If it does, it affects the next chase participant in the Initiative order, not the participant who rolled the die.</p>
+<p>Essentially Random Lair Action targeting next player.</p>
+<p>The DMG tells you specifically to make your own and gives you two low level examples, so referencing one:</p>
+<p>If we simplify:</p>
+<p>Take Attack from CR appropriate creature</p>
+<p>Take Attack from CR appropriate creature</p>
+<p>Str or Dex Save if failed Difficult Terrain</p>
+<p>Str or Dex Save if failed Difficult Terrain</p>
+<p>Con Save if failed Blinded + Half Movement</p>
+<p>Con Save if failed Blinded + Half Movement</p>
+<p>Dex Save if failed fall ( and fall damage causes prone )</p>
+<p>Dex Save if failed fall ( and fall damage causes prone )</p>
+<p>Dex Save or reduced movement, or take damage</p>
+<p>Dex Save or reduced movement, or take damage</p>
+<p>Wis or Cha Save if failed a creature joins the chase</p>
+<p>Wis or Cha Save if failed a creature joins the chase</p>
+<p>-12. Nothing.</p>
+<p>-12. Nothing.</p>
+<p>And these complications are supposed to affect the enemies too. Both examples give us a 50% chance of no complication. These are all saves and most complications have an modifier to movement.</p>
+<p>So when we build our own table we should keep those details in mind. At this point it may be very useful to look at the Improvised Trap table from later in the DMG:</p>
+<p>The damage values given in our example fall under Nuisance Trap damage for 1-4 Characters. And it should be very easy to argue that the presented Chase example fit that tier of Characters. Increase the values as appropriate to your party level.</p>
+<p>Players may choose to end a Chase purely on damage taken, just make sure it is themed appropriately for the biome/problem. We just need Save Type + Movement Debuff + Damage + Flavor.</p>
+<p>So lets create an odd example to demonstrate how versatile these rules are.</p>
+<p>The party know learns of a necromatic laboratory beneath a village but they do not know which building it is under, but unfortunately the village is now swarmed with thousands various mindless undead infested the grounds. So much so that there is about a 750ft worth of undead from tiny to gargantuan to the nearest home, there are 6 homes spaced roughly 100ft from each other.</p>
+<p>So the players need to make an Investigation Check inside each village, and rather than populating an entire village of thousands of various undead, we turn the entire swarm into a Chase, so we remake the table:</p>
+<p>Giant Undead throws a boulder ( ranged attack with auto prone )</p>
+<p>Giant Undead throws a boulder ( ranged attack with auto prone )</p>
+<p>Grasping Undead ( Str or Dex Save if failed Difficult Terrain )</p>
+<p>Grasping Undead ( Str or Dex Save if failed Difficult Terrain )</p>
+<p>Vapor Plumes ( Con Save if failed Blinded + Half Movement )</p>
+<p>Vapor Plumes ( Con Save if failed Blinded + Half Movement )</p>
+<p>Spectral Mists ( Reduced Movement Speed )</p>
+<p>Spectral Mists ( Reduced Movement Speed )</p>
+<p>Dreadful Dead ( Wis Save if failed Frightened until start of next turn )</p>
+<p>Dreadful Dead ( Wis Save if failed Frightened until start of next turn )</p>
+<p>Wis or Cha Save if failed a Will-o&#x27;-Wisp joins the chase</p>
+<p>Wis or Cha Save if failed a Will-o&#x27;-Wisp joins the chase</p>
+<p>-12. Nothing.</p>
+<p>-12. Nothing.</p>
+<p>And this allows us to create a situation where the party needs to force past a defensive location to find an entrance to the next problem. There are also variable strategies the party get to utilize, by each attempting different locations they could solve the problem faster, but unable to help if something goes badly for another member. You could risk Flying to avoid certain problems, but if you get knocked prone could be in a worse situation.</p>
+<p>And oddly it doesn&#x27;t take us much time to fit in elaborate situations. By adjusting distance, damage, DC and debuffs this could be a T1 player problem, or a T4 player problem.</p>
+<p>Hope this is insightful and makes the Chase rules more approachable.</p>
+<p><a href="https://www.reddit.com/r/DMAcademy/comments/1yu2m5b/chase_rules_insight_from_a_dm_that_uses_them/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How do you DM for a table where 3/4 don't want to RP?</title>
+      <link>https://www.reddit.com/r/DMAcademy/comments/1yvqz3a/how_do_you_dm_for_a_table_where_34_dont_want_to_rp/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/DMAcademy/comments/1yvqz3a/how_do_you_dm_for_a_table_where_34_dont_want_to_rp/</guid>
+      <comments>https://www.reddit.com/r/DMAcademy/comments/1yvqz3a/how_do_you_dm_for_a_table_where_34_dont_want_to_rp/</comments>
+      <pubDate>Mon, 28 Dec 2026 17:09:37 +0000</pubDate>
+      <dc:creator>u/J-Shade</dc:creator>
+      <category>Need Advice: Other</category>
+      <description>tl;dr, I'm running two tables. One table is full of people who love RP and the vibe is incredible. The other table is mostly people who aren't into RP, one who doesn't want to RP at all, but one person does like RP but is too shy to start it. The vibe is not great. Would appreciate advice on fixing the vibe, as these are long-time friends and I don't want the table to fall apart.
+
+Long version: WoW sucks right now so I decided to do some DMing for my guildies as a way to keep hanging out. The Warcraft sourcebook is pretty hit-or-miss so we threw it out and mostly just reskinned mainline sources with me homebrewing a better Azeroth circa-WotLK (when most of us started playing). I got more interest than expected, so I'm running two full tables at different times, same table-prep for session one as I thought it would be cool to see the different directions each table goes with the same starting point. The vibes could not be more different.
+
+Table A is a dream come true for me. I'm kind of a combo worldbuilder-novelist-guide DM. I've built my campaign around a few primary plotpoints but letting my players choose when to pursue them, giving them lots of clues buried in an immense sandbox and just waiting patiently for them to dig around and find them. They gave me great backstories with plenty of knives to leave out and push them into, and they even helped worldbuild their hometowns, patrons, deities. It's great. Their backstories, aesthetic, and table chemistry are making this huge, dynamic, living world, and I can even just take a half hour break while they talk in character during a short rest or whatever. I couldn't ask for a better table.
+
+Table B is the complete opposite. We barely got out of Session Zero. My main motivation in DMing is creating a world for people to explore, stories for folk to find on the way, and improving NPCs that my players enjoy getting to know. These guys don't care about any of that. They are:
+
+-A married couple. One said she was open to RP but not super interested in it, though her backstory was excellent and showed clear effort. Her husband, on the other hand, said he'd prefer to avoid RP and would like to be left out of any RP that might come up. His backstory was just a short paragraph that came down to, "I'm a bandit and I'm here for the loot." A friend who had DMed for them previously said they were prone to go murder-hobo. They play for combat.
+
+-A generic elven ranger character who did not send a backstory. Has more D&amp;D experience than any of us but still asks about basic rules and had to redo his character sheet because he'd done it wrong. Says he's open to RP but really just likes to hang out and go with the vibe. Sounds like the kind of player who will be on his phone? We're doing this online so I'm worried he'll be alt-tabbed in Overwatch or something.
+
+-A player who actually wants to RP, put effort into her backstory, and came up with a really cute concept. But she's shy and hasn't met any of these people before, so will probably need some encouragement to speak up in a scene. I can do my best to coax her out through NPCs, but I can only imagine that the table she needs is one with more experienced RPers who would take an interest in her character.
+
+I'm a pretty new DM when it comes to D&amp;D, but I've got lots of experience with RP in general and I'm confident in my ability to coax the two reluctant players into at least making decisions about their characters and responding to direct in-character questions and inquiries. However, I can feel myself becoming part of the problem, because I'm already thinking about these tables as a 'main' table that I'm worldbuilding around and a 'side' table that I'm just also running. I've made custom magic items for Table A, pre-made NPCs that tie to their backstories and picked out a few places those NPCs might show up and trigger cool moments, and I've done more worldbuilding around the areas that Table A's players seem more interested in.
+
+I wish I could do the same for Table B, but I feel like I'm not getting anything to work with. Worse yet, I feel like most of Table B wouldn't care if I did. I guess they just want me to give them side-quests, dungeons, the occasional villain to pick a fight with? I've asked them what they're looking for and they couldn't really tell me. They're just like, 'Oh, the usual.' Guys, what is the usual? Your usual and my usual is not the same. I don't think you all even have the same usual.
+
+I want to do well for Table B. They're all long-time friends of mine that I want to continue spending time with. But only one of them is interested in rp, two don't care, and one is vocally against it, and the vibe is driving me a little batty. My wife (who is a player in Table A) has suggested that I just have my NPCs ask direct questions toward the one RP-interested character and target my character-focused worldbuilding on her, while the others receive mostly binary yes/no this/that choices from NPCs. But that sounds so... boring?
+
+Other details that might be helpful: Tables meeting every two weeks. Starting at level 1 with hopes to reach level 3 within four sessions. The overarching story has a serious tone but I improvise funny sidequests and I infuse humor into my RP when I get nervous, which is often. All the key players are long-time WoW guildies (like 10+ years) except the RP-positive player at Table B. Yes, this is my primary social life. I do all the worldbuilding myself not because I'm unemployed but because my adhd superpowers are hand-drawn maps and NPC backstories. Yes, I do stay up until 3am every night worldbuilding. No, it's not a problem. I can stop anytime I want. You're not my mom.
+
+I'd be interested in any advice on how to be a better DM for a table that mixes RP-negative, RP-neutral, and RP-positive players. Or on any of the other problems that I might've written about. I understand this might be a case where the DM and the table are mismatched, or where the players at the table might have a base incompatibility, but I really want to keep this table together because my primary goal is to spend time with these specific friends. The RP-positive player is already flagging that she might drop out. I'd like to avoid that! Help me succeed!
+
+EDIT TO UPDATE: Shy RPer cannot move to Table A because limited availability. For her it's either Table B or nothing.
+
+Had a session with Table B last night. I did my normal narrative opening and asked them directly what their characters would do. Got some RP-light answers which is more than I expected tbh, but they didn't show much interest in engaging with one another or any of the hooks I'd set up around the scene (Table A, given the exact same setup, spent 40 minutes RPing on their own). So I prompted some perception/investigation rolls and rewarded them with bonus initiative and threw some enemies their way.
+
+Surprising outcome: they're not very good at the game and their party comp sucks, so they almost got TPKed immediately. But they had a blast so I guess that's right where they want to be. I'm going to take the advice of (most) commenters and feed them a steady diet of dungeons and loot pinatas while occasionally testing their taste for puzzles, traps, investigation, that kind of thing. One of them is a rogue so maybe they'd enjoy a heist.
+
+At any rate, I want to try to learn how to DM for the kind of D&amp;D they're looking for, and if I end up not enjoying it much, I'll just be upfront about it. I'll also keep checking in with the one RPer to make sure she's having fun and maybe she can help me come up with a solution if she's not. Wonder if there's a good way to target small moments of RP at her during a session without making her feel singled out or derailing. I'll just have to experiment with that maybe. I'll see what feels natural in the moment going forward.</description>
+      <content:encoded><![CDATA[<p>tl;dr, I&#x27;m running two tables. One table is full of people who love RP and the vibe is incredible. The other table is mostly people who aren&#x27;t into RP, one who doesn&#x27;t want to RP at all, but one person does like RP but is too shy to start it. The vibe is not great. Would appreciate advice on fixing the vibe, as these are long-time friends and I don&#x27;t want the table to fall apart.</p>
+<p>Long version: WoW sucks right now so I decided to do some DMing for my guildies as a way to keep hanging out. The Warcraft sourcebook is pretty hit-or-miss so we threw it out and mostly just reskinned mainline sources with me homebrewing a better Azeroth circa-WotLK (when most of us started playing). I got more interest than expected, so I&#x27;m running two full tables at different times, same table-prep for session one as I thought it would be cool to see the different directions each table goes with the same starting point. The vibes could not be more different.</p>
+<p>Table A is a dream come true for me. I&#x27;m kind of a combo worldbuilder-novelist-guide DM. I&#x27;ve built my campaign around a few primary plotpoints but letting my players choose when to pursue them, giving them lots of clues buried in an immense sandbox and just waiting patiently for them to dig around and find them. They gave me great backstories with plenty of knives to leave out and push them into, and they even helped worldbuild their hometowns, patrons, deities. It&#x27;s great. Their backstories, aesthetic, and table chemistry are making this huge, dynamic, living world, and I can even just take a half hour break while they talk in character during a short rest or whatever. I couldn&#x27;t ask for a better table.</p>
+<p>Table B is the complete opposite. We barely got out of Session Zero. My main motivation in DMing is creating a world for people to explore, stories for folk to find on the way, and improving NPCs that my players enjoy getting to know. These guys don&#x27;t care about any of that. They are:</p>
+<p>-A married couple. One said she was open to RP but not super interested in it, though her backstory was excellent and showed clear effort. Her husband, on the other hand, said he&#x27;d prefer to avoid RP and would like to be left out of any RP that might come up. His backstory was just a short paragraph that came down to, &quot;I&#x27;m a bandit and I&#x27;m here for the loot.&quot; A friend who had DMed for them previously said they were prone to go murder-hobo. They play for combat.</p>
+<p>-A generic elven ranger character who did not send a backstory. Has more D&amp;D experience than any of us but still asks about basic rules and had to redo his character sheet because he&#x27;d done it wrong. Says he&#x27;s open to RP but really just likes to hang out and go with the vibe. Sounds like the kind of player who will be on his phone? We&#x27;re doing this online so I&#x27;m worried he&#x27;ll be alt-tabbed in Overwatch or something.</p>
+<p>-A player who actually wants to RP, put effort into her backstory, and came up with a really cute concept. But she&#x27;s shy and hasn&#x27;t met any of these people before, so will probably need some encouragement to speak up in a scene. I can do my best to coax her out through NPCs, but I can only imagine that the table she needs is one with more experienced RPers who would take an interest in her character.</p>
+<p>I&#x27;m a pretty new DM when it comes to D&amp;D, but I&#x27;ve got lots of experience with RP in general and I&#x27;m confident in my ability to coax the two reluctant players into at least making decisions about their characters and responding to direct in-character questions and inquiries. However, I can feel myself becoming part of the problem, because I&#x27;m already thinking about these tables as a &#x27;main&#x27; table that I&#x27;m worldbuilding around and a &#x27;side&#x27; table that I&#x27;m just also running. I&#x27;ve made custom magic items for Table A, pre-made NPCs that tie to their backstories and picked out a few places those NPCs might show up and trigger cool moments, and I&#x27;ve done more worldbuilding around the areas that Table A&#x27;s players seem more interested in.</p>
+<p>I wish I could do the same for Table B, but I feel like I&#x27;m not getting anything to work with. Worse yet, I feel like most of Table B wouldn&#x27;t care if I did. I guess they just want me to give them side-quests, dungeons, the occasional villain to pick a fight with? I&#x27;ve asked them what they&#x27;re looking for and they couldn&#x27;t really tell me. They&#x27;re just like, &#x27;Oh, the usual.&#x27; Guys, what is the usual? Your usual and my usual is not the same. I don&#x27;t think you all even have the same usual.</p>
+<p>I want to do well for Table B. They&#x27;re all long-time friends of mine that I want to continue spending time with. But only one of them is interested in rp, two don&#x27;t care, and one is vocally against it, and the vibe is driving me a little batty. My wife (who is a player in Table A) has suggested that I just have my NPCs ask direct questions toward the one RP-interested character and target my character-focused worldbuilding on her, while the others receive mostly binary yes/no this/that choices from NPCs. But that sounds so... boring?</p>
+<p>Other details that might be helpful: Tables meeting every two weeks. Starting at level 1 with hopes to reach level 3 within four sessions. The overarching story has a serious tone but I improvise funny sidequests and I infuse humor into my RP when I get nervous, which is often. All the key players are long-time WoW guildies (like 10+ years) except the RP-positive player at Table B. Yes, this is my primary social life. I do all the worldbuilding myself not because I&#x27;m unemployed but because my adhd superpowers are hand-drawn maps and NPC backstories. Yes, I do stay up until 3am every night worldbuilding. No, it&#x27;s not a problem. I can stop anytime I want. You&#x27;re not my mom.</p>
+<p>I&#x27;d be interested in any advice on how to be a better DM for a table that mixes RP-negative, RP-neutral, and RP-positive players. Or on any of the other problems that I might&#x27;ve written about. I understand this might be a case where the DM and the table are mismatched, or where the players at the table might have a base incompatibility, but I really want to keep this table together because my primary goal is to spend time with these specific friends. The RP-positive player is already flagging that she might drop out. I&#x27;d like to avoid that! Help me succeed!</p>
+<p>EDIT TO UPDATE: Shy RPer cannot move to Table A because limited availability. For her it&#x27;s either Table B or nothing.</p>
+<p>Had a session with Table B last night. I did my normal narrative opening and asked them directly what their characters would do. Got some RP-light answers which is more than I expected tbh, but they didn&#x27;t show much interest in engaging with one another or any of the hooks I&#x27;d set up around the scene (Table A, given the exact same setup, spent 40 minutes RPing on their own). So I prompted some perception/investigation rolls and rewarded them with bonus initiative and threw some enemies their way.</p>
+<p>Surprising outcome: they&#x27;re not very good at the game and their party comp sucks, so they almost got TPKed immediately. But they had a blast so I guess that&#x27;s right where they want to be. I&#x27;m going to take the advice of (most) commenters and feed them a steady diet of dungeons and loot pinatas while occasionally testing their taste for puzzles, traps, investigation, that kind of thing. One of them is a rogue so maybe they&#x27;d enjoy a heist.</p>
+<p>At any rate, I want to try to learn how to DM for the kind of D&amp;D they&#x27;re looking for, and if I end up not enjoying it much, I&#x27;ll just be upfront about it. I&#x27;ll also keep checking in with the one RPer to make sure she&#x27;s having fun and maybe she can help me come up with a solution if she&#x27;s not. Wonder if there&#x27;s a good way to target small moments of RP at her during a session without making her feel singled out or derailing. I&#x27;ll just have to experiment with that maybe. I&#x27;ll see what feels natural in the moment going forward.</p>
+<p><a href="https://www.reddit.com/r/DMAcademy/comments/1yvqz3a/how_do_you_dm_for_a_table_where_34_dont_want_to_rp/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Exhaustion is an underused mechanic</title>
+      <link>https://www.reddit.com/r/DMAcademy/comments/1ywjbp9/exhaustion_is_an_underused_mechanic/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/DMAcademy/comments/1ywjbp9/exhaustion_is_an_underused_mechanic/</guid>
+      <comments>https://www.reddit.com/r/DMAcademy/comments/1ywjbp9/exhaustion_is_an_underused_mechanic/</comments>
+      <pubDate>Tue, 29 Dec 2026 15:50:00 +0000</pubDate>
+      <dc:creator>u/ahyatt</dc:creator>
+      <category>Offering Advice</category>
+      <description>A level of exhaustion from an ability is strictly more interesting than once-per-long-rest abilities. Gaining a level of exhaustion affects you after the use of whatever caused it, which makes the decision more consequential. After a long rest, you lose a level of exhaustion, so in effect it is an ability that can normally be used once per long result. But it can also be used more than once, which carries a significant price of having exhaustion that carries over even after a long rest, making the ability use more flexible but even more consequential. It allows, in a particularly consequential fight, for the ability to be used in clutch situations over and over until the character dies from their exhaustion, which is the kind of extremely heroic sacrifice that would be incredible to play. It feels narratively better too: some acts are hard enough that they do take something out of the character in a way that seems realistic, where once-per-long-rest seems like a rule without a clear mechanism of why it couldn't be repeated.
+
+Furthermore, some abilities could require several levels of exhaustion, giving the mechanic even more flexibility and power.
+
+I'd start with just substituting new custom feats or item abilities that would normally be once per long rest, be a level of exhaustion instead. You can also make it variable: two levels of exhaustion will make it twice as possible, three will make it thrice as powerful, etc. Or it can be especially powerful, but cost 2 levels of exhaustion.
+
+Something I'd like to try out in my next campaign is to make many abilities that are once-per-day abilities into level of exhaustion abilities. I feel like this would help fix D&amp;D's weakness is that it's too easy to heal back to full strength with a single nights rest. Many people do the gritty realism rest rules to make things like dungeon crawls more difficult, and to avoid the difficulty of having 6-8 encounters while in a town. If players would be racking up exhaustion, I feel like you wouldn't need that as much. It'd have to be something that affects everyone equally, but I feel like there's room for things like spell slots to add up to levels of exhaustion. I'm re-reading DragonLance Chronicles right now, and Raistlin is clearly exhausted after just casting a few spells; the exhaustion is a much better narrative mechanism than just being fine, running out, but still being fine.
+
+A high-level way to think about this is to remember that D&amp;D is a resource management game.  Exhaustion is one of the very few mechanisms that let you go into debt.
+
+I haven't read anyone talking about exhaustion much. Is anyone else making heavy use of it? If so, what are your experiences?</description>
+      <content:encoded><![CDATA[<p>A level of exhaustion from an ability is strictly more interesting than once-per-long-rest abilities. Gaining a level of exhaustion affects you after the use of whatever caused it, which makes the decision more consequential. After a long rest, you lose a level of exhaustion, so in effect it is an ability that can normally be used once per long result. But it can also be used more than once, which carries a significant price of having exhaustion that carries over even after a long rest, making the ability use more flexible but even more consequential. It allows, in a particularly consequential fight, for the ability to be used in clutch situations over and over until the character dies from their exhaustion, which is the kind of extremely heroic sacrifice that would be incredible to play. It feels narratively better too: some acts are hard enough that they do take something out of the character in a way that seems realistic, where once-per-long-rest seems like a rule without a clear mechanism of why it couldn&#x27;t be repeated.</p>
+<p>Furthermore, some abilities could require several levels of exhaustion, giving the mechanic even more flexibility and power.</p>
+<p>I&#x27;d start with just substituting new custom feats or item abilities that would normally be once per long rest, be a level of exhaustion instead. You can also make it variable: two levels of exhaustion will make it twice as possible, three will make it thrice as powerful, etc. Or it can be especially powerful, but cost 2 levels of exhaustion.</p>
+<p>Something I&#x27;d like to try out in my next campaign is to make many abilities that are once-per-day abilities into level of exhaustion abilities. I feel like this would help fix D&amp;D&#x27;s weakness is that it&#x27;s too easy to heal back to full strength with a single nights rest. Many people do the gritty realism rest rules to make things like dungeon crawls more difficult, and to avoid the difficulty of having 6-8 encounters while in a town. If players would be racking up exhaustion, I feel like you wouldn&#x27;t need that as much. It&#x27;d have to be something that affects everyone equally, but I feel like there&#x27;s room for things like spell slots to add up to levels of exhaustion. I&#x27;m re-reading DragonLance Chronicles right now, and Raistlin is clearly exhausted after just casting a few spells; the exhaustion is a much better narrative mechanism than just being fine, running out, but still being fine.</p>
+<p>A high-level way to think about this is to remember that D&amp;D is a resource management game.  Exhaustion is one of the very few mechanisms that let you go into debt.</p>
+<p>I haven&#x27;t read anyone talking about exhaustion much. Is anyone else making heavy use of it? If so, what are your experiences?</p>
+<p><a href="https://www.reddit.com/r/DMAcademy/comments/1ywjbp9/exhaustion_is_an_underused_mechanic/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>6+ years campaign ending was EPIC (+ Ask Me Anything re:DMing tips)</title>
+      <link>https://www.reddit.com/r/DMAcademy/comments/1yusq2r/6_years_campaign_ending_was_epic_ask_me_anything/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/DMAcademy/comments/1yusq2r/6_years_campaign_ending_was_epic_ask_me_anything/</guid>
+      <comments>https://www.reddit.com/r/DMAcademy/comments/1yusq2r/6_years_campaign_ending_was_epic_ask_me_anything/</comments>
+      <pubDate>Sun, 27 Dec 2026 13:43:22 +0000</pubDate>
+      <dc:creator>u/Signal-Imagination-4</dc:creator>
+      <category>Offering Advice</category>
+      <description>Apologies for the self indulgent post but I just have to share this with everyone. English is not my first language. Check TL;DR.
+
+A few days ago I posted in this same forum about me being nervous about DMing the ending of a 6+ years campaign. Same 5 friends, 4PCs+DM, same characters all the way through.
+
+We played yesterday. It was EPIC.
+
+I would like to say massive thank you to everyone that posted on the other thread with advice and words of encouragement. Also, everyone that shared advice on past threads I made. I took it on board.
+
+Sometimes as a DM is easy to lose focus on what are we doing, so it's great to check in with strangers on the internet to come back down, chill and enjoy things as they are.
+
+My players all reached level 20:
+
+- Level 20 half orc moon druid
+
+- Level 18 open hand monk + 2 bard forest gnome
+
+- Level 17 berserk barbarian + 3 fighter half orc
+
+- Level 16 wild sorcerer + 4 tempest cleric
+
+We played 3 hours in the afternoon. 1st: Combat vs mind flayers on the nautiloid, they took the nautiloid and ended up crashing it against the heavily spell protected massive door entrance to the cave where the opening of the stargate was to happen in the next minute. All on the moon. The entrance itself was an encounter as it was heavily protected by spells, glyphs, etc. So they avoided that encounter by crashing the nautiloid on it. Players loved that.
+
+Then a combat vs the BBEG's minions all fused in one big monster inspired by the looks of  Kyuss artwork. Very lovecraftian  inspired with graviturgy spells, throwing worms, etc. 1h30' ish.
+
+And finally the BBEG. A weird mix of wizard/warlock who wants to open the stargate and bring Hadar (chaos) into the material planes. 3 hours for 6 ish rounds:
+
+3 rounds of pure ruthless combat, the stargate is not open yet, the equinox hasn't started, evil guy is fighting them alone since he has sacrificed everyone of his cultists to power the stargate before opening it (no minions, but lots of legendary actions). The party is trying to kill him. They did massive damage but unfortunately, not enough.
+
+Throughout the combat the stargate is reactive to the spells of the evil guy and it is pulsating with energy. It shines more and more bright every round.
+
+Came the end of round 4 and BBEG in his turn, announces the equinox has started, and opens the stargate. They are out of counterspells, so he goes ahead. I narrated it but I also kind of told them straight away: he is right now concentrating on the stargate. If you don't make him lose concentration, or dispel the stargate (attempt a level 10 dispel with narrative cost) or kill him, the stargate becomes self sustaining by the end of round 5. You have one round to stop this.
+
+This was one of the most suspenseful rounds. It was doable but the dices were not in their favour despite their strong start.
+
+Round 6 starts, the stargate becomes self sustaining, radiation starts affecting reality. Now they have 2 issues: BBEG is still alive (althougn super close to dying), stargate is self sustaining and out of the rules of the game.
+
+Loads happened in that round. They managed to kill the BBEG but before, he disintegrated the barbarian, left the sorcerer on death saves (although rolled a 20 gaining 1hp), monk on low health and archdruid (who is just immortal...) had consumed lots of slots already.
+
+The stargate kept getting more and more energy through the essence of the BBEG. In my campaign a super high level character that has a life mission which is disrupted, can instinctively retain his essence after death. This was not new in the campaign (they had met NPCs that had gone through this, some evil, some good, closest to deities in the setting). The archdruid and me had discussed that if they don't destroy the stargate, at the time of her death she would 'create a demiplane'. Some sort of like becoming a patron, or her essence lingering to guide other people or protect.
+
+I handed them a prompt each I had prepared in case it reached this point. There are not 10 level spells in the book so it is all narrative. The prompt contained ideas on how to do this. This did not come new, there was precedent of casting out of the rules in the campaign, usually at a massive cost. The druid knew a homebrew 'mending plane' type of spell so it would have to use their essence as arcane focus to make the spell level 10. The monk introduced ki and reversed the flow of energy of the stargate. The sorcerer used wild magic to create an overload....
+
+The berserk had been disintegrated. He had unfinished business which meant his essence was lingering (I asked the player). We were out of initiative at that point. The players were discussing exactly how to do the final round. Tron Legacy: Recognizer was on the background ... The player asked me, is there anything I can do to help, even though my body is not there?
+
+I texted him on the phone with an idea while the other were talking. 'If you would like, you can drag the essence of the BBEG through the portal taking with you the cataclysmic reaction/explosion. It is entirely up to you and do not feel pressure to do it, but this is essence vs essence, no rolls required. However, you would self sacrifice and your essence will literally dissolve, not into chaos but in order. Meaning you can not be brought back by any means' (and in my campaign there is no Wish spell from the start).
+
+The other players were already discussing sacrificing themselves maintaining the whole overload until the very end, that way the stargate would be broken. That would cause a massive cataclysm but at least reality would survive. So they start describing what they are doing one by one.
+
+I look a the berseker and give him a nod. He says, I am not corporeal anymore, I don't sense time and space, but my essence is made of Order and in front of me I have the essence of the BBEG which is pure Chaos. Even after death, I'm still pissed off. Screeming in rage, I drag him to the other side of the portal. Immediately the archdruid who is the real life wife of the berserk starts crying, 'noooooooo, all of us or nobody'. Berserk doubted a bit and he goes, 'no, I do it'.
+
+I had to improvise a final text as I didn't have an ending in which one player sacrified themselves but I did have a 'The World is saved option'. Queued Victory (orchestral version) from Thomas Bergensen and started reading how the stargate implodes toward the side of Chaos thanks to the sacrifice of his companion. Also how their beloved NPCs react from their home planet as the equinox passes and the World is saved. I struggled to finish reading the text... We shared a few tears, hugged, cheered and took a photo which is going straight into my wall. Ordered food and had a chat about the game.
+
+On New Years Eve, we will do an epilogue session. I said to the surviving players to think about where they see themselves short term, mid term and at the end of life. And I will talk to the berserk player because even though he can not be brought back as his essence dilutes in Order, maybe there are subtle signs of him in the World, but I'll check with him. Something like at the end of Pans Labyrinth but berserk style. In his case, a Schwarzenegger style scream in the distance every time there's thunder or something like that.
+
+This game is one of the best things I have ever done in my life. 145 sessions, average 3.5 hours each, lots of adventures like a TV series with an epic finale.
+
+I might be able to offer some advice so feel free to ask anything regarding style of play, rules, or general DMing tips, etc.
+
+TL;DR: 6+ year campaign (level 1 to 20 in a homebrew World) ends in an EPIC finale. Berserk player sacrifices himself in the very last second. This game is one of the best things I've done in my life. Thanks reddit for the advice! Feel free to ask anything regarding DMing a long campaign.</description>
+      <content:encoded><![CDATA[<p>Apologies for the self indulgent post but I just have to share this with everyone. English is not my first language. Check TL;DR.</p>
+<p>A few days ago I posted in this same forum about me being nervous about DMing the ending of a 6+ years campaign. Same 5 friends, 4PCs+DM, same characters all the way through.</p>
+<p>We played yesterday. It was EPIC.</p>
+<p>I would like to say massive thank you to everyone that posted on the other thread with advice and words of encouragement. Also, everyone that shared advice on past threads I made. I took it on board.</p>
+<p>Sometimes as a DM is easy to lose focus on what are we doing, so it&#x27;s great to check in with strangers on the internet to come back down, chill and enjoy things as they are.</p>
+<p>My players all reached level 20:</p>
+<p>- Level 20 half orc moon druid</p>
+<p>- Level 18 open hand monk + 2 bard forest gnome</p>
+<p>- Level 17 berserk barbarian + 3 fighter half orc</p>
+<p>- Level 16 wild sorcerer + 4 tempest cleric</p>
+<p>We played 3 hours in the afternoon. 1st: Combat vs mind flayers on the nautiloid, they took the nautiloid and ended up crashing it against the heavily spell protected massive door entrance to the cave where the opening of the stargate was to happen in the next minute. All on the moon. The entrance itself was an encounter as it was heavily protected by spells, glyphs, etc. So they avoided that encounter by crashing the nautiloid on it. Players loved that.</p>
+<p>Then a combat vs the BBEG&#x27;s minions all fused in one big monster inspired by the looks of  Kyuss artwork. Very lovecraftian  inspired with graviturgy spells, throwing worms, etc. 1h30&#x27; ish.</p>
+<p>And finally the BBEG. A weird mix of wizard/warlock who wants to open the stargate and bring Hadar (chaos) into the material planes. 3 hours for 6 ish rounds:</p>
+<p>3 rounds of pure ruthless combat, the stargate is not open yet, the equinox hasn&#x27;t started, evil guy is fighting them alone since he has sacrificed everyone of his cultists to power the stargate before opening it (no minions, but lots of legendary actions). The party is trying to kill him. They did massive damage but unfortunately, not enough.</p>
+<p>Throughout the combat the stargate is reactive to the spells of the evil guy and it is pulsating with energy. It shines more and more bright every round.</p>
+<p>Came the end of round 4 and BBEG in his turn, announces the equinox has started, and opens the stargate. They are out of counterspells, so he goes ahead. I narrated it but I also kind of told them straight away: he is right now concentrating on the stargate. If you don&#x27;t make him lose concentration, or dispel the stargate (attempt a level 10 dispel with narrative cost) or kill him, the stargate becomes self sustaining by the end of round 5. You have one round to stop this.</p>
+<p>This was one of the most suspenseful rounds. It was doable but the dices were not in their favour despite their strong start.</p>
+<p>Round 6 starts, the stargate becomes self sustaining, radiation starts affecting reality. Now they have 2 issues: BBEG is still alive (althougn super close to dying), stargate is self sustaining and out of the rules of the game.</p>
+<p>Loads happened in that round. They managed to kill the BBEG but before, he disintegrated the barbarian, left the sorcerer on death saves (although rolled a 20 gaining 1hp), monk on low health and archdruid (who is just immortal...) had consumed lots of slots already.</p>
+<p>The stargate kept getting more and more energy through the essence of the BBEG. In my campaign a super high level character that has a life mission which is disrupted, can instinctively retain his essence after death. This was not new in the campaign (they had met NPCs that had gone through this, some evil, some good, closest to deities in the setting). The archdruid and me had discussed that if they don&#x27;t destroy the stargate, at the time of her death she would &#x27;create a demiplane&#x27;. Some sort of like becoming a patron, or her essence lingering to guide other people or protect.</p>
+<p>I handed them a prompt each I had prepared in case it reached this point. There are not 10 level spells in the book so it is all narrative. The prompt contained ideas on how to do this. This did not come new, there was precedent of casting out of the rules in the campaign, usually at a massive cost. The druid knew a homebrew &#x27;mending plane&#x27; type of spell so it would have to use their essence as arcane focus to make the spell level 10. The monk introduced ki and reversed the flow of energy of the stargate. The sorcerer used wild magic to create an overload....</p>
+<p>The berserk had been disintegrated. He had unfinished business which meant his essence was lingering (I asked the player). We were out of initiative at that point. The players were discussing exactly how to do the final round. Tron Legacy: Recognizer was on the background ... The player asked me, is there anything I can do to help, even though my body is not there?</p>
+<p>I texted him on the phone with an idea while the other were talking. &#x27;If you would like, you can drag the essence of the BBEG through the portal taking with you the cataclysmic reaction/explosion. It is entirely up to you and do not feel pressure to do it, but this is essence vs essence, no rolls required. However, you would self sacrifice and your essence will literally dissolve, not into chaos but in order. Meaning you can not be brought back by any means&#x27; (and in my campaign there is no Wish spell from the start).</p>
+<p>The other players were already discussing sacrificing themselves maintaining the whole overload until the very end, that way the stargate would be broken. That would cause a massive cataclysm but at least reality would survive. So they start describing what they are doing one by one.</p>
+<p>I look a the berseker and give him a nod. He says, I am not corporeal anymore, I don&#x27;t sense time and space, but my essence is made of Order and in front of me I have the essence of the BBEG which is pure Chaos. Even after death, I&#x27;m still pissed off. Screeming in rage, I drag him to the other side of the portal. Immediately the archdruid who is the real life wife of the berserk starts crying, &#x27;noooooooo, all of us or nobody&#x27;. Berserk doubted a bit and he goes, &#x27;no, I do it&#x27;.</p>
+<p>I had to improvise a final text as I didn&#x27;t have an ending in which one player sacrified themselves but I did have a &#x27;The World is saved option&#x27;. Queued Victory (orchestral version) from Thomas Bergensen and started reading how the stargate implodes toward the side of Chaos thanks to the sacrifice of his companion. Also how their beloved NPCs react from their home planet as the equinox passes and the World is saved. I struggled to finish reading the text... We shared a few tears, hugged, cheered and took a photo which is going straight into my wall. Ordered food and had a chat about the game.</p>
+<p>On New Years Eve, we will do an epilogue session. I said to the surviving players to think about where they see themselves short term, mid term and at the end of life. And I will talk to the berserk player because even though he can not be brought back as his essence dilutes in Order, maybe there are subtle signs of him in the World, but I&#x27;ll check with him. Something like at the end of Pans Labyrinth but berserk style. In his case, a Schwarzenegger style scream in the distance every time there&#x27;s thunder or something like that.</p>
+<p>This game is one of the best things I have ever done in my life. 145 sessions, average 3.5 hours each, lots of adventures like a TV series with an epic finale.</p>
+<p>I might be able to offer some advice so feel free to ask anything regarding style of play, rules, or general DMing tips, etc.</p>
+<p>TL;DR: 6+ year campaign (level 1 to 20 in a homebrew World) ends in an EPIC finale. Berserk player sacrifices himself in the very last second. This game is one of the best things I&#x27;ve done in my life. Thanks reddit for the advice! Feel free to ask anything regarding DMing a long campaign.</p>
+<p><a href="https://www.reddit.com/r/DMAcademy/comments/1yusq2r/6_years_campaign_ending_was_epic_ask_me_anything/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How to make my players stick with their characters?</title>
+      <link>https://www.reddit.com/r/DMAcademy/comments/1yuesnr/how_to_make_my_players_stick_with_their_characters/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/DMAcademy/comments/1yuesnr/how_to_make_my_players_stick_with_their_characters/</guid>
+      <comments>https://www.reddit.com/r/DMAcademy/comments/1yuesnr/how_to_make_my_players_stick_with_their_characters/</comments>
+      <pubDate>Sun, 27 Dec 2026 00:28:08 +0000</pubDate>
+      <dc:creator>u/panzer073</dc:creator>
+      <category>Need Advice: Other</category>
+      <description>So for context, I'm about to run a homebrew campaign that has been 4 years in the making with my main group. The thing is that i've discussed certain things with my players already and one of the things one specific player pointed out to me was the length. As it stands now it does seem that to complete this campaign there will be a large amount of sessions needed (high estimates about 120 - 150). We had already all agreed that we would split it up like seasons in a tv show: do about 20 sessions for a story arc, progressing the main plot at the same time, then take a break and play other things and then go back to this campaign. But the one player pointed out to me that even with these breaks there's a chance everyone would get bored of their characters or just be done with them. Now my question would be, how could I solve that issue or at least make the game good enough for my players to actually want to stay with the same characters throughout the main plot.
+
+Edit: i should clarify, me and my players basically built this world together and most of those four years went into building it, statting it and also building the player characters. With regards to the story itself we had only built the skeleton framework of the main plot but no specifics nor what actually happens in each session. The reason my estimate for the campaign length is based off of things my players would like to happen in the campaign and how we have played games before, we kind of slow players and all take a lot of time exploring every single nook and cranny in each house which can take up hours in and off itself (still fun though)</description>
+      <content:encoded><![CDATA[<p>So for context, I&#x27;m about to run a homebrew campaign that has been 4 years in the making with my main group. The thing is that i&#x27;ve discussed certain things with my players already and one of the things one specific player pointed out to me was the length. As it stands now it does seem that to complete this campaign there will be a large amount of sessions needed (high estimates about 120 - 150). We had already all agreed that we would split it up like seasons in a tv show: do about 20 sessions for a story arc, progressing the main plot at the same time, then take a break and play other things and then go back to this campaign. But the one player pointed out to me that even with these breaks there&#x27;s a chance everyone would get bored of their characters or just be done with them. Now my question would be, how could I solve that issue or at least make the game good enough for my players to actually want to stay with the same characters throughout the main plot.</p>
+<p>Edit: i should clarify, me and my players basically built this world together and most of those four years went into building it, statting it and also building the player characters. With regards to the story itself we had only built the skeleton framework of the main plot but no specifics nor what actually happens in each session. The reason my estimate for the campaign length is based off of things my players would like to happen in the campaign and how we have played games before, we kind of slow players and all take a lot of time exploring every single nook and cranny in each house which can take up hours in and off itself (still fun though)</p>
+<p><a href="https://www.reddit.com/r/DMAcademy/comments/1yuesnr/how_to_make_my_players_stick_with_their_characters/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How do I stop my players from just speedrunning the game?</title>
+      <link>https://www.reddit.com/r/DMAcademy/comments/1yvf1zl/how_do_i_stop_my_players_from_just_speedrunning/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/DMAcademy/comments/1yvf1zl/how_do_i_stop_my_players_from_just_speedrunning/</guid>
+      <comments>https://www.reddit.com/r/DMAcademy/comments/1yvf1zl/how_do_i_stop_my_players_from_just_speedrunning/</comments>
+      <pubDate>Mon, 28 Dec 2026 07:03:09 +0000</pubDate>
+      <dc:creator>u/Vealzy</dc:creator>
+      <category>Need Advice: Other</category>
+      <description>Hello everyone, I'm a fairly new DM that just started a new campaign in the Warcraft universe with a few of my friends. Before this one I did 2 other campaigns that kinda fizzled out around session 10-12. So I'm not entirely new to this but wouldn't say I have too much experience.
+
+We are 3 sessions in and everything is going great this campaign, but my players seem to be very focused on the main story and nothing else. Like they get to a village that has interest points like an apothecary for the character that is an alchemist, 2-3 side quests that are related to helping that village, a notice board where they can find what is going on in the kingdom etc. but they go straight to the patrolling guard and ask about the contact they have to meet to infiltrate a bandit band. After a quick chat with them they go to the inn and find him.
+
+He tells them that they need to do a task for him to gain his trust and it involves recovering something from a mine infested with kobolds and some kobolds ear to know that they can fight. So their are like "Ok, off to the mine". They get there, kill the kobolds, find some crates with some clues about the story and are like "Ok, back to the guy". They don't really talk about what they found, they don't make any plans, they don't consider the fact that they could do something else entirely rather than go back to that dude.
+
+They get back to the village go straight to talking to him and he tells them that if they are looking for more work there is a camp in the woods where the bandits they are trying to infiltrate are located. And they are like cool, lets go there.
+
+They are playing like they are speedrunning the game like accept quest, go to quest objective, do it, return to quest giver, take next quest, repeat and I don't know how to incentivise them to do more side content, or talk more to each other to find about their backstories, or be more creative in how they solve the quests. I try to give them 3-4 ways of solving any quest/issue they have but they always seems to just focus on the first thing they see.
+
+Should I just accept this and prepare for the fact that they story I thought will take 20-25 sessions will probably take more like 10-15?
+
+Should I time gate the story and find reasons for why they have to just wait for 1 week before they can do the next thing? Would that be a fun time of exploring and getting immerse in the world or would it feel forced for the players?
+
+Any other advice on how I can show them that they can do so much more in the game?
+
+Thank you all for reading and have a great day!</description>
+      <content:encoded><![CDATA[<p>Hello everyone, I&#x27;m a fairly new DM that just started a new campaign in the Warcraft universe with a few of my friends. Before this one I did 2 other campaigns that kinda fizzled out around session 10-12. So I&#x27;m not entirely new to this but wouldn&#x27;t say I have too much experience.</p>
+<p>We are 3 sessions in and everything is going great this campaign, but my players seem to be very focused on the main story and nothing else. Like they get to a village that has interest points like an apothecary for the character that is an alchemist, 2-3 side quests that are related to helping that village, a notice board where they can find what is going on in the kingdom etc. but they go straight to the patrolling guard and ask about the contact they have to meet to infiltrate a bandit band. After a quick chat with them they go to the inn and find him.</p>
+<p>He tells them that they need to do a task for him to gain his trust and it involves recovering something from a mine infested with kobolds and some kobolds ear to know that they can fight. So their are like &quot;Ok, off to the mine&quot;. They get there, kill the kobolds, find some crates with some clues about the story and are like &quot;Ok, back to the guy&quot;. They don&#x27;t really talk about what they found, they don&#x27;t make any plans, they don&#x27;t consider the fact that they could do something else entirely rather than go back to that dude.</p>
+<p>They get back to the village go straight to talking to him and he tells them that if they are looking for more work there is a camp in the woods where the bandits they are trying to infiltrate are located. And they are like cool, lets go there.</p>
+<p>They are playing like they are speedrunning the game like accept quest, go to quest objective, do it, return to quest giver, take next quest, repeat and I don&#x27;t know how to incentivise them to do more side content, or talk more to each other to find about their backstories, or be more creative in how they solve the quests. I try to give them 3-4 ways of solving any quest/issue they have but they always seems to just focus on the first thing they see.</p>
+<p>Should I just accept this and prepare for the fact that they story I thought will take 20-25 sessions will probably take more like 10-15?</p>
+<p>Should I time gate the story and find reasons for why they have to just wait for 1 week before they can do the next thing? Would that be a fun time of exploring and getting immerse in the world or would it feel forced for the players?</p>
+<p>Any other advice on how I can show them that they can do so much more in the game?</p>
+<p>Thank you all for reading and have a great day!</p>
+<p><a href="https://www.reddit.com/r/DMAcademy/comments/1yvf1zl/how_do_i_stop_my_players_from_just_speedrunning/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How do I make my BBEG's first encounter terrifying without killing half the party or taking away player agency?</title>
+      <link>https://www.reddit.com/r/DMAcademy/comments/1yus07a/how_do_i_make_my_bbegs_first_encounter_terrifying/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/DMAcademy/comments/1yus07a/how_do_i_make_my_bbegs_first_encounter_terrifying/</guid>
+      <comments>https://www.reddit.com/r/DMAcademy/comments/1yus07a/how_do_i_make_my_bbegs_first_encounter_terrifying/</comments>
+      <pubDate>Sun, 27 Dec 2026 13:05:46 +0000</pubDate>
+      <dc:creator>u/Potential-Big6110</dc:creator>
+      <category>Need Advice: Worldbuilding</category>
+      <description>Hey hey everyone,
+
+I could use some advice regarding the first encounter with my campaign's BBEG. My players have been interfering with his plans for quite some time now, breaking agreements they made with him and generally making his life more difficult. They've killed quite a few of his goons and even managed to kill his right-hand woman twice now. Up until now, they haven't actually met him in person. However, we're slowly approaching the point where he's had enough of their interference and decides to deal with them personally.
+
+For some context, my BBEG is an ancient being belonging to a species known as the Formless, which were essentially walking weapons of mass destruction. Even among his own kind, he was considered one of the worst, earning himself quite a reputation due to his ruthlessness and effectiveness.
+
+One of the things that made his species so incredibly dangerous was how difficult they were to actually kill. They're immune to a large variety of damage types and capable of rapidly regenerating from injuries. His ultimate goal is to free his people from tyranny and restore their freedom. He genuinely believes what he's doing is right, and to some extent, it is. The problem is that he's willing to do pretty much anything to accomplish that goal, regardless of who suffers in the process. The party is also currently travelling with an NPC, who is essential to the BBEG's plans.
+
+The thing about him is that he isn't particularly angry with the party. He doesn't hate them, nor does he have some personal vendetta against them. They've simply become enough of a nuisance to warrant his personal attention. He's still very much focused on his main goal, which is considerably bigger than the party. And I think that indifference is part of what should make him scary.
+
+I want this first encounter to establish just how much of a threat he actually is. I want him to feel like an enormous mountain the players will eventually have to climb, something that makes them reconsider how prepared they actually are to face him.
+
+However, I don't want to accomplish this by killing half the party or having him conveniently counter everything the players throw at him. Considering his natural resistances, immunities and regenerative abilities, I'm somewhat worried that fighting him could quickly become frustrating for the players. I want the players to have as much agency as possible during this encounter. And potentially even accomplish something meaningful despite the considerable difference in strength.
+
+Another issue I'm facing is finding a believable reason for this encounter to end before it becomes the final confrontation of the campaign. I really dislike the typical villain trope of beating the party within an inch of their lives and then walking away for absolutely no reason. Especially considering that this particular villain is known for being ruthlessly efficient. If he has a reason to kill someone and the opportunity to do so, he generally will.
+
+TL;DR: My party has been interfering with my BBEG's plans, breaking agreements and killing his right-hand woman twice. He's finally decided to deal with them personally. He's an incredibly powerful ancient being with numerous damage immunities and rapid regeneration, determined to free his people from tyranny at any cost. An NPC travelling with the party is essential to his plans. How do I make their first encounter genuinely terrifying, establish his overwhelming strength without killing half the party, preserve player agency and find a believable reason to postpone the final confrontation without making him act out of character?</description>
+      <content:encoded><![CDATA[<p>Hey hey everyone,</p>
+<p>I could use some advice regarding the first encounter with my campaign&#x27;s BBEG. My players have been interfering with his plans for quite some time now, breaking agreements they made with him and generally making his life more difficult. They&#x27;ve killed quite a few of his goons and even managed to kill his right-hand woman twice now. Up until now, they haven&#x27;t actually met him in person. However, we&#x27;re slowly approaching the point where he&#x27;s had enough of their interference and decides to deal with them personally.</p>
+<p>For some context, my BBEG is an ancient being belonging to a species known as the Formless, which were essentially walking weapons of mass destruction. Even among his own kind, he was considered one of the worst, earning himself quite a reputation due to his ruthlessness and effectiveness.</p>
+<p>One of the things that made his species so incredibly dangerous was how difficult they were to actually kill. They&#x27;re immune to a large variety of damage types and capable of rapidly regenerating from injuries. His ultimate goal is to free his people from tyranny and restore their freedom. He genuinely believes what he&#x27;s doing is right, and to some extent, it is. The problem is that he&#x27;s willing to do pretty much anything to accomplish that goal, regardless of who suffers in the process. The party is also currently travelling with an NPC, who is essential to the BBEG&#x27;s plans.</p>
+<p>The thing about him is that he isn&#x27;t particularly angry with the party. He doesn&#x27;t hate them, nor does he have some personal vendetta against them. They&#x27;ve simply become enough of a nuisance to warrant his personal attention. He&#x27;s still very much focused on his main goal, which is considerably bigger than the party. And I think that indifference is part of what should make him scary.</p>
+<p>I want this first encounter to establish just how much of a threat he actually is. I want him to feel like an enormous mountain the players will eventually have to climb, something that makes them reconsider how prepared they actually are to face him.</p>
+<p>However, I don&#x27;t want to accomplish this by killing half the party or having him conveniently counter everything the players throw at him. Considering his natural resistances, immunities and regenerative abilities, I&#x27;m somewhat worried that fighting him could quickly become frustrating for the players. I want the players to have as much agency as possible during this encounter. And potentially even accomplish something meaningful despite the considerable difference in strength.</p>
+<p>Another issue I&#x27;m facing is finding a believable reason for this encounter to end before it becomes the final confrontation of the campaign. I really dislike the typical villain trope of beating the party within an inch of their lives and then walking away for absolutely no reason. Especially considering that this particular villain is known for being ruthlessly efficient. If he has a reason to kill someone and the opportunity to do so, he generally will.</p>
+<p>TL;DR: My party has been interfering with my BBEG&#x27;s plans, breaking agreements and killing his right-hand woman twice. He&#x27;s finally decided to deal with them personally. He&#x27;s an incredibly powerful ancient being with numerous damage immunities and rapid regeneration, determined to free his people from tyranny at any cost. An NPC travelling with the party is essential to his plans. How do I make their first encounter genuinely terrifying, establish his overwhelming strength without killing half the party, preserve player agency and find a believable reason to postpone the final confrontation without making him act out of character?</p>
+<p><a href="https://www.reddit.com/r/DMAcademy/comments/1yus07a/how_do_i_make_my_bbegs_first_encounter_terrifying/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Greatsword Spellcasting Ruling Advance</title>
+      <link>https://www.reddit.com/r/DMAcademy/comments/1yxd81r/greatsword_spellcasting_ruling_advance/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/DMAcademy/comments/1yxd81r/greatsword_spellcasting_ruling_advance/</guid>
+      <comments>https://www.reddit.com/r/DMAcademy/comments/1yxd81r/greatsword_spellcasting_ruling_advance/</comments>
+      <pubDate>Wed, 30 Dec 2026 15:39:03 +0000</pubDate>
+      <dc:creator>u/AwareCartographer378</dc:creator>
+      <category>Need Advice: Rules &amp; Mechanics</category>
+      <description>Basically, a player is wanting to play a Paladin with a greatsword.
+
+Normally I thought it would make sense that they wouldn't be able to hold one and cast spells since you can't perform the somatic components of spells when you have weapons or a shield in one or both hands.However the player pointed out the rules in the handbook for it.
+
+D&amp;D Beyond 2014 Basic Rules: Equipment: Under Weapon Properties -&gt; Two-Handed, the errata clarifies that a two-handed weapon requires two hands only when you attack with it, allowing you to hold it in one hand while casting spells.
+
+It seems ok, I just want a second opinion.</description>
+      <content:encoded><![CDATA[<p>Basically, a player is wanting to play a Paladin with a greatsword.</p>
+<p>Normally I thought it would make sense that they wouldn&#x27;t be able to hold one and cast spells since you can&#x27;t perform the somatic components of spells when you have weapons or a shield in one or both hands.However the player pointed out the rules in the handbook for it.</p>
+<p>D&amp;D Beyond 2014 Basic Rules: Equipment: Under Weapon Properties -&gt; Two-Handed, the errata clarifies that a two-handed weapon requires two hands only when you attack with it, allowing you to hold it in one hand while casting spells.</p>
+<p>It seems ok, I just want a second opinion.</p>
+<p><a href="https://www.reddit.com/r/DMAcademy/comments/1yxd81r/greatsword_spellcasting_ruling_advance/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How the hell do you run a dungeon crawl?</title>
+      <link>https://www.reddit.com/r/DMAcademy/comments/1yw7oal/how_the_hell_do_you_run_a_dungeon_crawl/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/DMAcademy/comments/1yw7oal/how_the_hell_do_you_run_a_dungeon_crawl/</guid>
+      <comments>https://www.reddit.com/r/DMAcademy/comments/1yw7oal/how_the_hell_do_you_run_a_dungeon_crawl/</comments>
+      <pubDate>Tue, 29 Dec 2026 05:25:53 +0000</pubDate>
+      <dc:creator>u/Cuboos</dc:creator>
+      <category>Need Advice: Rules &amp; Mechanics</category>
+      <description>Sorry about the slightly brash title, but i'm getting a little frustrated with running dungeons.
+
+So i've been DMing for about 3 years now. For the first year-and-half i only played through VTTs, and running dungeons on a VTT is a breeze. But, life circumstances have changed, and now i only run games IRL right now, which has become some what of a pain.
+
+Whenever my players enter a room, i describe what's in there and what they're able to see, though i don't really physically draw anything unless there's a combat encounter. Problem is, players have a hard time keeping track of where they've been and what i tell them. Like they'll ask, "i'll check out the south door", and to which i have to tell them, "you just came through that door". Even if i tell them there are things like desks and book shelves, they'll often forget those details if something distracts them, like a random encounter or a trap. They also back track and circle around a lot because we're not sure how best to keep track of where they've been without just given them an entire map of the dungeon, and risking spoilers.
+
+I'm running Phandelver and Below, which is fairly dungeon heavy, especially the later chapters.
+
+So i could really use some advice on how to run a dungeon crawl. How do i help my players keep track of where they've been? How do i help them keep track of details they should be aware of or remember.</description>
+      <content:encoded><![CDATA[<p>Sorry about the slightly brash title, but i&#x27;m getting a little frustrated with running dungeons.</p>
+<p>So i&#x27;ve been DMing for about 3 years now. For the first year-and-half i only played through VTTs, and running dungeons on a VTT is a breeze. But, life circumstances have changed, and now i only run games IRL right now, which has become some what of a pain.</p>
+<p>Whenever my players enter a room, i describe what&#x27;s in there and what they&#x27;re able to see, though i don&#x27;t really physically draw anything unless there&#x27;s a combat encounter. Problem is, players have a hard time keeping track of where they&#x27;ve been and what i tell them. Like they&#x27;ll ask, &quot;i&#x27;ll check out the south door&quot;, and to which i have to tell them, &quot;you just came through that door&quot;. Even if i tell them there are things like desks and book shelves, they&#x27;ll often forget those details if something distracts them, like a random encounter or a trap. They also back track and circle around a lot because we&#x27;re not sure how best to keep track of where they&#x27;ve been without just given them an entire map of the dungeon, and risking spoilers.</p>
+<p>I&#x27;m running Phandelver and Below, which is fairly dungeon heavy, especially the later chapters.</p>
+<p>So i could really use some advice on how to run a dungeon crawl. How do i help my players keep track of where they&#x27;ve been? How do i help them keep track of details they should be aware of or remember.</p>
+<p><a href="https://www.reddit.com/r/DMAcademy/comments/1yw7oal/how_the_hell_do_you_run_a_dungeon_crawl/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

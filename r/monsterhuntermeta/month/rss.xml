@@ -1,0 +1,1233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/MonsterHunterMeta: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/MonsterHunterMeta/top/?t=month</link>
+    <description>The highest-scoring posts on r/MonsterHunterMeta over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/MonsterHunterMeta</category>
+    <lastBuildDate>Fri, 01 Jan 2027 21:32:47 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/monsterhuntermeta/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[Wilds] Flayer tested extensively (maybe too much) with Great Sword</title>
+      <link>https://www.reddit.com/r/MonsterHunterMeta/comments/1yv6p7b/wilds_flayer_tested_extensively_maybe_too_much/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/MonsterHunterMeta/comments/1yv6p7b/wilds_flayer_tested_extensively_maybe_too_much/</guid>
+      <comments>https://www.reddit.com/r/MonsterHunterMeta/comments/1yv6p7b/wilds_flayer_tested_extensively_maybe_too_much/</comments>
+      <pubDate>Sun, 27 Dec 2026 23:55:49 +0000</pubDate>
+      <dc:creator>u/Krubeswci_Fabie</dc:creator>
+      <category>Wilds</category>
+      <description>Hey hunters!
+
+What started as a simple question about whether I should replace Flayer 1 with Evade Window 4 on my Crit Draw GS build somehow turned into an entire evening of hitting the training dummy in the name of science.
+
+I wanted to share my experimental results, as some of the information available about Flayer appears to be contradictory.
+
+All in-game testing was performed manually in the Training Area. I do have to inform that I did use an AI (GPT Sol 6.2 for anyone curious) throughout my testing to help redacting everything, he also ofc did all the weird math stuff that he wanted to do. I still checked everything that was said so pliz don't yell at me. It was still quite interesting to test this skill
+
+Raw, critical hits and Critical Boost all increase Flayer buildup.
+
+Raw, critical hits and Critical Boost all increase Flayer buildup.
+
+Buildup appears to scale with Motion Values.
+
+Buildup appears to scale with Motion Values.
+
+Hitzones and sharpness do not appear to affect buildup.
+
+Hitzones and sharpness do not appear to affect buildup.
+
+Flayer 1 and Flayer 5 required the same number of successful applications under identical conditions.
+
+Flayer 1 and Flayer 5 required the same number of successful applications under identical conditions.
+
+The training dummy has an apparent Flayer resistance cap.
+
+The training dummy has an apparent Flayer resistance cap.
+
+Protective Polish does not prevent Flayer applications.
+
+Protective Polish does not prevent Flayer applications.
+
+Shattering Reflection's isolated secondary hit does not appear to contribute meaningful Flayer buildup.
+
+Shattering Reflection's isolated secondary hit does not appear to contribute meaningful Flayer buildup.
+
+The results strongly support the previously proposed Raw × MV × Crit Modifier formula.
+
+The results strongly support the previously proposed Raw × MV × Crit Modifier formula.
+
+Instead of counting every attack, I counted only successful Flayer applications, identified by the white spark effect.
+
+This removes most of the application RNG from the measurements and makes it possible to investigate buildup without directly reading the hidden status gauge.
+
+My main setup used:
+
+Shatterseal Drakesnest
+
+Shatterseal Drakesnest
+
+241 true raw
+
+241 true raw
+
+Critical Draw 3 when testing critical hits
+
+Critical Draw 3 when testing critical hits
+
+Critical Boost 0 or 5 depending on the test
+
+Critical Boost 0 or 5 depending on the test
+
+Flayer 1
+
+Flayer 1
+
+White sharpness
+
+White sharpness
+
+Hard Hide
+
+Hard Hide
+
+Charged Slash Lv2, to avoid triggering Shattering Reflection
+
+Charged Slash Lv2, to avoid triggering Shattering Reflection
+
+I sheathed between attacks to ensure consistent Critical Draw activation.
+
+Unless otherwise specified, subsequent comparisons were performed at maximum apparent Flayer resistance.
+
+Three configurations were tested with identical raw and attack types.
+
+Each configuration was repeated three times, with identical results across all repetitions.
+
+Both critical hits and Critical Boost reduced the number of successful applications required to trigger Flayer.
+
+Interestingly, stopping after the first burst would have suggested that critical hits had no effect at all. Stopping after the third might also have hidden the effect of Critical Boost.
+
+Testing multiple resistance thresholds is therefore important.
+
+I extended configuration C to ten consecutive bursts:
+
+2, 3, 4, 5, 6, 7, 7, 7, 7, 7
+
+I then tested all three configurations at maximum apparent resistance.
+
+An earlier extended non-critical test produced:
+
+2, 4, 5, 7, 8, 9, 10, 10, 11, 10
+
+The isolated 9 and 11 may have resulted from counting errors, although I cannot conclusively rule out another mechanic.
+
+The stable plateau measurements suggest that excess buildup may be discarded after each burst. This remains a hypothesis, not a confirmed mechanic.
+
+Using configuration C, I changed the dummy's Hide Settings from Hard to Soft.
+
+Despite the attack dealing approximately twice as much damage, the entire Flayer resistance progression remained identical.
+
+This rules out buildup being directly proportional to displayed attack damage under these conditions.
+
+Using configuration C with Hard Hide:
+
+Reducing true raw increased the number of successful applications required.
+
+The Shatterseal Drakesnest has an absurd amount of white sharpness, so I crafted the Ravager Blade to make this test practical.
+
+With 251 true raw, Critical Draw 3, Critical Boost 5 and Charged Slash Lv2:
+
+A reduction of approximately 20.5% in attack damage had no observable effect on Flayer buildup.
+
+The normal sharpness damage multiplier therefore does not appear to apply to Flayer buildup.
+
+I kept the Ravager Blade to avoid Shattering Reflection interfering with Lv3 charge testing.
+
+251 true raw, guaranteed critical hits, Critical Boost 5, white sharpness.
+
+The results matched the predictions of a Motion Value-based buildup model.
+
+A model based solely on conventional status multipliers did not explain these results.
+
+This also suggests that slow, powerful GS attacks are not inherently disadvantaged when it comes to Flayer buildup.
+
+This was probably the most interesting test for my specific build.
+
+It is possible to position the Shatterseal Drakesnest so that only its secondary AoE hits the training dummy.
+
+Test conditions:
+
+241 true raw
+
+241 true raw
+
+Critical Draw 3
+
+Critical Draw 3
+
+Critical Boost 5
+
+Critical Boost 5
+
+Hard Hide
+
+Hard Hide
+
+White sharpness
+
+White sharpness
+
+Flayer 1
+
+Flayer 1
+
+Maximum apparent resistance
+
+Maximum apparent resistance
+
+Secondary hit damage: 80.2
+
+Secondary hit damage: 80.2
+
+Procedure:
+
+Trigger a Flayer burst.
+
+Trigger a Flayer burst.
+
+Perform six successful Flayer applications with Charged Slash Lv2.
+
+Perform six successful Flayer applications with Charged Slash Lv2.
+
+Land 30 isolated Shattering Reflection AoE hits.
+
+Land 30 isolated Shattering Reflection AoE hits.
+
+Resume Charged Slash Lv2 until the next successful application.
+
+Resume Charged Slash Lv2 until the next successful application.
+
+Results:
+
+None of the 30 AoE hits triggered a Flayer burst.
+
+None of the 30 AoE hits triggered a Flayer burst.
+
+The very next successful Charged Slash Lv2 application immediately triggered the burst.
+
+The very next successful Charged Slash Lv2 application immediately triggered the burst.
+
+The secondary hit's visual effects made identifying white sparks difficult, which is why I preloaded the gauge and used a positive control afterwards.
+
+Under the normal buildup model and an assumed independent 50% application chance, obtaining so few applications from 30 hits would be extremely unlikely.
+
+This strongly suggests that the isolated Shattering Reflection hit does not contribute meaningful Flayer buildup.
+
+Whether it behaves differently when the main attack also connects remains untested.
+
+I also noticed that isolated Shattering Reflection hits did not visibly consume sharpness.
+
+This raised the question of whether an attack needs to consume sharpness to apply Flayer.
+
+However, successful Flayer applications were observed while Protective Polish was active.
+
+Actual sharpness consumption is therefore not required.
+
+There may still be a correlation between attacks that naturally consume sharpness and attacks eligible for additional damage skills, but I would not consider this a universal rule.
+
+I adjusted my equipment to achieve identical raw and critical modifiers at both skill levels.
+
+No difference in buildup was observed.
+
+This supports the idea that increasing Flayer's level primarily increases burst damage and its wound-related effect, rather than the rate at which the hidden burst gauge fills.
+
+The documented High Rank burst damage values are:
+
+I directly observed the 140 damage burst from Flayer 1. The other damage values are from existing game data.
+
+Assuming equal buildup, Flayer 1 provides 35% of Flayer 5's direct burst damage for only 20% of the skill-point investment.
+
+My results strongly support the previously published formula:
+
+Flayer buildup ∝ True Raw × Motion Value × Critical Modifier
+
+For modelling purposes, I normalized a non-critical Charged Slash Lv2 at 241 true raw to 100 buildup units.
+
+This gives:
+
+Non-critical hit: 100
+
+Non-critical hit: 100
+
+Critical hit without CB: 125
+
+Critical hit without CB: 125
+
+Critical hit with CB5: 140
+
+Critical hit with CB5: 140
+
+Assuming proportional scaling and a complete reset after each burst, the stable plateau measurements constrain the dummy's maximum resistance to approximately:
+
+939.34 &lt; normalized threshold ≤ 950.46
+
+A hypothetical threshold of 945 reproduces the stable plateau measurements, including the raw and Motion Value tests.
+
+These are normalized modelling values, not the actual internal status values.
+
+The exact formula, rounding behaviour and absence of residual buildup have not been conclusively proven.
+
+At maximum dummy resistance, my original Crit Draw setup required seven successful Lv2 Charged Slash applications for a 140-damage Flayer burst.
+
+Assuming a 50% application chance:
+
+14 attacks per burst on average
+
+14 attacks per burst on average
+
+10 additional damage per attack
+
+10 additional damage per attack
+
+Approximately 4.17% additional direct damage against the Hard Hide dummy
+
+Approximately 4.17% additional direct damage against the Hard Hide dummy
+
+Against Soft Hide, this falls to approximately 2.08%, because the same Flayer contribution is divided by much higher attack damage.
+
+These are controlled training dummy estimates, NOT universal hunt DPS gains.
+
+Actual performance will depend on monster-specific thresholds, hitzones, attack rotations, eligible attacks and hunt duration.
+
+Personally, I'm now much more inclined to keep Flayer 1 as an offensive filler on my Crit Draw GS build.
+
+I still think Evade Window 4 is a perfectly reasonable alternative, particularly when it improves Adrenaline Rush uptime or prevents damage that would disable Peak Performance.
+
+This is not intended to claim that all these mechanics are newly discovered. Much of the testing independently corroborates previous community research.
+
+Wounding &amp; Flayer Explained — EchoesPartOne and collaborators
+
+Wounding &amp; Flayer Explained — EchoesPartOne and collaborators
+
+Les Carnets de la Wycadémie — Skills
+
+Les Carnets de la Wycadémie — Skills
+
+Special Damage Skills Move Limitations
+
+Special Damage Skills Move Limitations
+
+Monster Hunter Wilds Database — Flayer
+
+Monster Hunter Wilds Database — Flayer
+
+One reason I wanted to publish these results is that some existing resources state that affinity does not influence Flayer buildup, whereas the critical-hit and Critical Boost tests consistently show otherwise.
+
+I'd be particularly interested in seeing whether someone with access to a status buildup overlay can reproduce these findings, identify the actual training dummy thresholds, or confirm the behaviour of excess buildup after a burst.
+
+Further testing on actual monsters and other weapon types would also be welcome.
+
+Thanks for reading, and please feel free to challenge the methodology or reproduce the tests!
+
+Now, if you'll excuse me, I'm finally going to hunt an actual monster instead of hitting a wooden barrel.
+
+Happy hunting!</description>
+      <content:encoded><![CDATA[<p>Hey hunters!</p>
+<p>What started as a simple question about whether I should replace Flayer 1 with Evade Window 4 on my Crit Draw GS build somehow turned into an entire evening of hitting the training dummy in the name of science.</p>
+<p>I wanted to share my experimental results, as some of the information available about Flayer appears to be contradictory.</p>
+<p>All in-game testing was performed manually in the Training Area. I do have to inform that I did use an AI (GPT Sol 6.2 for anyone curious) throughout my testing to help redacting everything, he also ofc did all the weird math stuff that he wanted to do. I still checked everything that was said so pliz don&#x27;t yell at me. It was still quite interesting to test this skill</p>
+<p>Raw, critical hits and Critical Boost all increase Flayer buildup.</p>
+<p>Raw, critical hits and Critical Boost all increase Flayer buildup.</p>
+<p>Buildup appears to scale with Motion Values.</p>
+<p>Buildup appears to scale with Motion Values.</p>
+<p>Hitzones and sharpness do not appear to affect buildup.</p>
+<p>Hitzones and sharpness do not appear to affect buildup.</p>
+<p>Flayer 1 and Flayer 5 required the same number of successful applications under identical conditions.</p>
+<p>Flayer 1 and Flayer 5 required the same number of successful applications under identical conditions.</p>
+<p>The training dummy has an apparent Flayer resistance cap.</p>
+<p>The training dummy has an apparent Flayer resistance cap.</p>
+<p>Protective Polish does not prevent Flayer applications.</p>
+<p>Protective Polish does not prevent Flayer applications.</p>
+<p>Shattering Reflection&#x27;s isolated secondary hit does not appear to contribute meaningful Flayer buildup.</p>
+<p>Shattering Reflection&#x27;s isolated secondary hit does not appear to contribute meaningful Flayer buildup.</p>
+<p>The results strongly support the previously proposed Raw × MV × Crit Modifier formula.</p>
+<p>The results strongly support the previously proposed Raw × MV × Crit Modifier formula.</p>
+<p>Instead of counting every attack, I counted only successful Flayer applications, identified by the white spark effect.</p>
+<p>This removes most of the application RNG from the measurements and makes it possible to investigate buildup without directly reading the hidden status gauge.</p>
+<p>My main setup used:</p>
+<p>Shatterseal Drakesnest</p>
+<p>Shatterseal Drakesnest</p>
+<p>241 true raw</p>
+<p>241 true raw</p>
+<p>Critical Draw 3 when testing critical hits</p>
+<p>Critical Draw 3 when testing critical hits</p>
+<p>Critical Boost 0 or 5 depending on the test</p>
+<p>Critical Boost 0 or 5 depending on the test</p>
+<p>Flayer 1</p>
+<p>Flayer 1</p>
+<p>White sharpness</p>
+<p>White sharpness</p>
+<p>Hard Hide</p>
+<p>Hard Hide</p>
+<p>Charged Slash Lv2, to avoid triggering Shattering Reflection</p>
+<p>Charged Slash Lv2, to avoid triggering Shattering Reflection</p>
+<p>I sheathed between attacks to ensure consistent Critical Draw activation.</p>
+<p>Unless otherwise specified, subsequent comparisons were performed at maximum apparent Flayer resistance.</p>
+<p>Three configurations were tested with identical raw and attack types.</p>
+<p>Each configuration was repeated three times, with identical results across all repetitions.</p>
+<p>Both critical hits and Critical Boost reduced the number of successful applications required to trigger Flayer.</p>
+<p>Interestingly, stopping after the first burst would have suggested that critical hits had no effect at all. Stopping after the third might also have hidden the effect of Critical Boost.</p>
+<p>Testing multiple resistance thresholds is therefore important.</p>
+<p>I extended configuration C to ten consecutive bursts:</p>
+<p>2, 3, 4, 5, 6, 7, 7, 7, 7, 7</p>
+<p>I then tested all three configurations at maximum apparent resistance.</p>
+<p>An earlier extended non-critical test produced:</p>
+<p>2, 4, 5, 7, 8, 9, 10, 10, 11, 10</p>
+<p>The isolated 9 and 11 may have resulted from counting errors, although I cannot conclusively rule out another mechanic.</p>
+<p>The stable plateau measurements suggest that excess buildup may be discarded after each burst. This remains a hypothesis, not a confirmed mechanic.</p>
+<p>Using configuration C, I changed the dummy&#x27;s Hide Settings from Hard to Soft.</p>
+<p>Despite the attack dealing approximately twice as much damage, the entire Flayer resistance progression remained identical.</p>
+<p>This rules out buildup being directly proportional to displayed attack damage under these conditions.</p>
+<p>Using configuration C with Hard Hide:</p>
+<p>Reducing true raw increased the number of successful applications required.</p>
+<p>The Shatterseal Drakesnest has an absurd amount of white sharpness, so I crafted the Ravager Blade to make this test practical.</p>
+<p>With 251 true raw, Critical Draw 3, Critical Boost 5 and Charged Slash Lv2:</p>
+<p>A reduction of approximately 20.5% in attack damage had no observable effect on Flayer buildup.</p>
+<p>The normal sharpness damage multiplier therefore does not appear to apply to Flayer buildup.</p>
+<p>I kept the Ravager Blade to avoid Shattering Reflection interfering with Lv3 charge testing.</p>
+<p>251 true raw, guaranteed critical hits, Critical Boost 5, white sharpness.</p>
+<p>The results matched the predictions of a Motion Value-based buildup model.</p>
+<p>A model based solely on conventional status multipliers did not explain these results.</p>
+<p>This also suggests that slow, powerful GS attacks are not inherently disadvantaged when it comes to Flayer buildup.</p>
+<p>This was probably the most interesting test for my specific build.</p>
+<p>It is possible to position the Shatterseal Drakesnest so that only its secondary AoE hits the training dummy.</p>
+<p>Test conditions:</p>
+<p>241 true raw</p>
+<p>241 true raw</p>
+<p>Critical Draw 3</p>
+<p>Critical Draw 3</p>
+<p>Critical Boost 5</p>
+<p>Critical Boost 5</p>
+<p>Hard Hide</p>
+<p>Hard Hide</p>
+<p>White sharpness</p>
+<p>White sharpness</p>
+<p>Flayer 1</p>
+<p>Flayer 1</p>
+<p>Maximum apparent resistance</p>
+<p>Maximum apparent resistance</p>
+<p>Secondary hit damage: 80.2</p>
+<p>Secondary hit damage: 80.2</p>
+<p>Procedure:</p>
+<p>Trigger a Flayer burst.</p>
+<p>Trigger a Flayer burst.</p>
+<p>Perform six successful Flayer applications with Charged Slash Lv2.</p>
+<p>Perform six successful Flayer applications with Charged Slash Lv2.</p>
+<p>Land 30 isolated Shattering Reflection AoE hits.</p>
+<p>Land 30 isolated Shattering Reflection AoE hits.</p>
+<p>Resume Charged Slash Lv2 until the next successful application.</p>
+<p>Resume Charged Slash Lv2 until the next successful application.</p>
+<p>Results:</p>
+<p>None of the 30 AoE hits triggered a Flayer burst.</p>
+<p>None of the 30 AoE hits triggered a Flayer burst.</p>
+<p>The very next successful Charged Slash Lv2 application immediately triggered the burst.</p>
+<p>The very next successful Charged Slash Lv2 application immediately triggered the burst.</p>
+<p>The secondary hit&#x27;s visual effects made identifying white sparks difficult, which is why I preloaded the gauge and used a positive control afterwards.</p>
+<p>Under the normal buildup model and an assumed independent 50% application chance, obtaining so few applications from 30 hits would be extremely unlikely.</p>
+<p>This strongly suggests that the isolated Shattering Reflection hit does not contribute meaningful Flayer buildup.</p>
+<p>Whether it behaves differently when the main attack also connects remains untested.</p>
+<p>I also noticed that isolated Shattering Reflection hits did not visibly consume sharpness.</p>
+<p>This raised the question of whether an attack needs to consume sharpness to apply Flayer.</p>
+<p>However, successful Flayer applications were observed while Protective Polish was active.</p>
+<p>Actual sharpness consumption is therefore not required.</p>
+<p>There may still be a correlation between attacks that naturally consume sharpness and attacks eligible for additional damage skills, but I would not consider this a universal rule.</p>
+<p>I adjusted my equipment to achieve identical raw and critical modifiers at both skill levels.</p>
+<p>No difference in buildup was observed.</p>
+<p>This supports the idea that increasing Flayer&#x27;s level primarily increases burst damage and its wound-related effect, rather than the rate at which the hidden burst gauge fills.</p>
+<p>The documented High Rank burst damage values are:</p>
+<p>I directly observed the 140 damage burst from Flayer 1. The other damage values are from existing game data.</p>
+<p>Assuming equal buildup, Flayer 1 provides 35% of Flayer 5&#x27;s direct burst damage for only 20% of the skill-point investment.</p>
+<p>My results strongly support the previously published formula:</p>
+<p>Flayer buildup ∝ True Raw × Motion Value × Critical Modifier</p>
+<p>For modelling purposes, I normalized a non-critical Charged Slash Lv2 at 241 true raw to 100 buildup units.</p>
+<p>This gives:</p>
+<p>Non-critical hit: 100</p>
+<p>Non-critical hit: 100</p>
+<p>Critical hit without CB: 125</p>
+<p>Critical hit without CB: 125</p>
+<p>Critical hit with CB5: 140</p>
+<p>Critical hit with CB5: 140</p>
+<p>Assuming proportional scaling and a complete reset after each burst, the stable plateau measurements constrain the dummy&#x27;s maximum resistance to approximately:</p>
+<p>939.34 &lt; normalized threshold ≤ 950.46</p>
+<p>A hypothetical threshold of 945 reproduces the stable plateau measurements, including the raw and Motion Value tests.</p>
+<p>These are normalized modelling values, not the actual internal status values.</p>
+<p>The exact formula, rounding behaviour and absence of residual buildup have not been conclusively proven.</p>
+<p>At maximum dummy resistance, my original Crit Draw setup required seven successful Lv2 Charged Slash applications for a 140-damage Flayer burst.</p>
+<p>Assuming a 50% application chance:</p>
+<p>14 attacks per burst on average</p>
+<p>14 attacks per burst on average</p>
+<p>10 additional damage per attack</p>
+<p>10 additional damage per attack</p>
+<p>Approximately 4.17% additional direct damage against the Hard Hide dummy</p>
+<p>Approximately 4.17% additional direct damage against the Hard Hide dummy</p>
+<p>Against Soft Hide, this falls to approximately 2.08%, because the same Flayer contribution is divided by much higher attack damage.</p>
+<p>These are controlled training dummy estimates, NOT universal hunt DPS gains.</p>
+<p>Actual performance will depend on monster-specific thresholds, hitzones, attack rotations, eligible attacks and hunt duration.</p>
+<p>Personally, I&#x27;m now much more inclined to keep Flayer 1 as an offensive filler on my Crit Draw GS build.</p>
+<p>I still think Evade Window 4 is a perfectly reasonable alternative, particularly when it improves Adrenaline Rush uptime or prevents damage that would disable Peak Performance.</p>
+<p>This is not intended to claim that all these mechanics are newly discovered. Much of the testing independently corroborates previous community research.</p>
+<p>Wounding &amp; Flayer Explained — EchoesPartOne and collaborators</p>
+<p>Wounding &amp; Flayer Explained — EchoesPartOne and collaborators</p>
+<p>Les Carnets de la Wycadémie — Skills</p>
+<p>Les Carnets de la Wycadémie — Skills</p>
+<p>Special Damage Skills Move Limitations</p>
+<p>Special Damage Skills Move Limitations</p>
+<p>Monster Hunter Wilds Database — Flayer</p>
+<p>Monster Hunter Wilds Database — Flayer</p>
+<p>One reason I wanted to publish these results is that some existing resources state that affinity does not influence Flayer buildup, whereas the critical-hit and Critical Boost tests consistently show otherwise.</p>
+<p>I&#x27;d be particularly interested in seeing whether someone with access to a status buildup overlay can reproduce these findings, identify the actual training dummy thresholds, or confirm the behaviour of excess buildup after a burst.</p>
+<p>Further testing on actual monsters and other weapon types would also be welcome.</p>
+<p>Thanks for reading, and please feel free to challenge the methodology or reproduce the tests!</p>
+<p>Now, if you&#x27;ll excuse me, I&#x27;m finally going to hunt an actual monster instead of hitting a wooden barrel.</p>
+<p>Happy hunting!</p>
+<p><a href="https://www.reddit.com/r/MonsterHunterMeta/comments/1yv6p7b/wilds_flayer_tested_extensively_maybe_too_much/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Some Acendance SnS findings</title>
+      <link>https://www.reddit.com/r/MonsterHunterMeta/comments/1yin11d/some_acendance_sns_findings/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/MonsterHunterMeta/comments/1yin11d/some_acendance_sns_findings/</guid>
+      <comments>https://www.reddit.com/r/MonsterHunterMeta/comments/1yin11d/some_acendance_sns_findings/</comments>
+      <pubDate>Fri, 11 Dec 2026 21:31:55 +0000</pubDate>
+      <dc:creator>u/Suikama</dc:creator>
+      <category>Wilds</category>
+      <description>Breaking a wound gives about half the gauge back while boosted, and it doesn’t have to be broken by a focus strike
+
+Breaking a wound gives about half the gauge back while boosted, and it doesn’t have to be broken by a focus strike
+
+This can only be done 3 times per boost
+
+This can only be done 3 times per boost
+
+Boost drive does not run out in the middle of a combo like Perfect rush
+
+Boost drive does not run out in the middle of a combo like Perfect rush
+
+So normally you can fit 3 perfect rushes within the time of the boost gauge, but if you can start the fourth before the time runs out it will keep going until the final hit
+
+So normally you can fit 3 perfect rushes within the time of the boost gauge, but if you can start the fourth before the time runs out it will keep going until the final hit
+
+Perfect rush is also faster while boosted
+
+Perfect rush is also faster while boosted
+
+Whirlwind charged chop does not have an “empowered” mode like base charged chop so you can loop rising slash &gt; whirlwind charged chop over and over
+
+Whirlwind charged chop does not have an “empowered” mode like base charged chop so you can loop rising slash &gt; whirlwind charged chop over and over
+
+This also means any other time where normally you can do a charged chop but wouldn’t want to because it would not be empowered you can do while boosted, like sliding slash &gt; whirlwind &gt; sliding slash
+
+This also means any other time where normally you can do a charged chop but wouldn’t want to because it would not be empowered you can do while boosted, like sliding slash &gt; whirlwind &gt; sliding slash
+
+Sns has a new aerial slash which works almost like a mid air double jump and can combo into falling bash
+
+Sns has a new aerial slash which works almost like a mid air double jump and can combo into falling bash
+
+You can immediately turn a normal “boostable” move into the boosted version by mashing RB during the move, or you can just L3+R3 to boost at any time
+
+You can immediately turn a normal “boostable” move into the boosted version by mashing RB during the move, or you can just L3+R3 to boost at any time
+
+Combing the above two points means you can jump off the seikret, do an aerial slash, followed up by boosted falling bash which is an offset
+
+Combing the above two points means you can jump off the seikret, do an aerial slash, followed up by boosted falling bash which is an offset
+
+Bladecost slash can be done with the item wheel. All you do is mash Y during the item start animation
+
+Bladecost slash can be done with the item wheel. All you do is mash Y during the item start animation
+
+Hard to tell exactly which combo is the best to do while boosted. Perfect Rush with Reaper + Whirlwind ender does a bit more damage than the regular finisher, but it’s also a bit slower so you can only fit 3 of them instead of 4.
+
+Hard to tell exactly which combo is the best to do while boosted. Perfect Rush with Reaper + Whirlwind ender does a bit more damage than the regular finisher, but it’s also a bit slower so you can only fit 3 of them instead of 4.
+
+Thoughts after fighting Araketa and Teostra
+
+Boost bracer is definitely a higher skill cap tool, it’s not something you can spam to make the game easier
+
+Boost bracer is definitely a higher skill cap tool, it’s not something you can spam to make the game easier
+
+best use so far is just for high damaged bursts during downtimes, using it outside of that result it in being wasted more often than not
+
+best use so far is just for high damaged bursts during downtimes, using it outside of that result it in being wasted more often than not
+
+Boost drive is really nice for getting you to the monsters weak point the moment they start toppling
+
+Boost drive is really nice for getting you to the monsters weak point the moment they start toppling
+
+The drive combo I used most was enemy downed &gt; boost driver &gt; perfect rush &gt; falling bash &gt; spinning reaper &gt; whirlwind finish
+
+The drive combo I used most was enemy downed &gt; boost driver &gt; perfect rush &gt; falling bash &gt; spinning reaper &gt; whirlwind finish
+
+The above combo I can fit 3 of them in one boost and did over 9k dmg
+
+The above combo I can fit 3 of them in one boost and did over 9k dmg
+
+the long range wound grab is really hard to use because it has start up, travel time, and you need to aim it
+
+the long range wound grab is really hard to use because it has start up, travel time, and you need to aim it
+
+Wounds are best saved to extend boost now
+
+Wounds are best saved to extend boost now
+
+Blade coating slash is absolutely goated but takes some time to get used to
+
+Blade coating slash is absolutely goated but takes some time to get used to
+
+Bladecoat healing seems to be based on MVs. I healed the same amount using the same combo on strong vs weak hitzones
+
+Bladecoat healing seems to be based on MVs. I healed the same amount using the same combo on strong vs weak hitzones
+
+I didn’t notice a difference in lifesteal healing when using a normal potion vs mega potion, just the initial heal was more
+
+I didn’t notice a difference in lifesteal healing when using a normal potion vs mega potion, just the initial heal was more</description>
+      <content:encoded><![CDATA[<p>Breaking a wound gives about half the gauge back while boosted, and it doesn’t have to be broken by a focus strike</p>
+<p>Breaking a wound gives about half the gauge back while boosted, and it doesn’t have to be broken by a focus strike</p>
+<p>This can only be done 3 times per boost</p>
+<p>This can only be done 3 times per boost</p>
+<p>Boost drive does not run out in the middle of a combo like Perfect rush</p>
+<p>Boost drive does not run out in the middle of a combo like Perfect rush</p>
+<p>So normally you can fit 3 perfect rushes within the time of the boost gauge, but if you can start the fourth before the time runs out it will keep going until the final hit</p>
+<p>So normally you can fit 3 perfect rushes within the time of the boost gauge, but if you can start the fourth before the time runs out it will keep going until the final hit</p>
+<p>Perfect rush is also faster while boosted</p>
+<p>Perfect rush is also faster while boosted</p>
+<p>Whirlwind charged chop does not have an “empowered” mode like base charged chop so you can loop rising slash &gt; whirlwind charged chop over and over</p>
+<p>Whirlwind charged chop does not have an “empowered” mode like base charged chop so you can loop rising slash &gt; whirlwind charged chop over and over</p>
+<p>This also means any other time where normally you can do a charged chop but wouldn’t want to because it would not be empowered you can do while boosted, like sliding slash &gt; whirlwind &gt; sliding slash</p>
+<p>This also means any other time where normally you can do a charged chop but wouldn’t want to because it would not be empowered you can do while boosted, like sliding slash &gt; whirlwind &gt; sliding slash</p>
+<p>Sns has a new aerial slash which works almost like a mid air double jump and can combo into falling bash</p>
+<p>Sns has a new aerial slash which works almost like a mid air double jump and can combo into falling bash</p>
+<p>You can immediately turn a normal “boostable” move into the boosted version by mashing RB during the move, or you can just L3+R3 to boost at any time</p>
+<p>You can immediately turn a normal “boostable” move into the boosted version by mashing RB during the move, or you can just L3+R3 to boost at any time</p>
+<p>Combing the above two points means you can jump off the seikret, do an aerial slash, followed up by boosted falling bash which is an offset</p>
+<p>Combing the above two points means you can jump off the seikret, do an aerial slash, followed up by boosted falling bash which is an offset</p>
+<p>Bladecost slash can be done with the item wheel. All you do is mash Y during the item start animation</p>
+<p>Bladecost slash can be done with the item wheel. All you do is mash Y during the item start animation</p>
+<p>Hard to tell exactly which combo is the best to do while boosted. Perfect Rush with Reaper + Whirlwind ender does a bit more damage than the regular finisher, but it’s also a bit slower so you can only fit 3 of them instead of 4.</p>
+<p>Hard to tell exactly which combo is the best to do while boosted. Perfect Rush with Reaper + Whirlwind ender does a bit more damage than the regular finisher, but it’s also a bit slower so you can only fit 3 of them instead of 4.</p>
+<p>Thoughts after fighting Araketa and Teostra</p>
+<p>Boost bracer is definitely a higher skill cap tool, it’s not something you can spam to make the game easier</p>
+<p>Boost bracer is definitely a higher skill cap tool, it’s not something you can spam to make the game easier</p>
+<p>best use so far is just for high damaged bursts during downtimes, using it outside of that result it in being wasted more often than not</p>
+<p>best use so far is just for high damaged bursts during downtimes, using it outside of that result it in being wasted more often than not</p>
+<p>Boost drive is really nice for getting you to the monsters weak point the moment they start toppling</p>
+<p>Boost drive is really nice for getting you to the monsters weak point the moment they start toppling</p>
+<p>The drive combo I used most was enemy downed &gt; boost driver &gt; perfect rush &gt; falling bash &gt; spinning reaper &gt; whirlwind finish</p>
+<p>The drive combo I used most was enemy downed &gt; boost driver &gt; perfect rush &gt; falling bash &gt; spinning reaper &gt; whirlwind finish</p>
+<p>The above combo I can fit 3 of them in one boost and did over 9k dmg</p>
+<p>The above combo I can fit 3 of them in one boost and did over 9k dmg</p>
+<p>the long range wound grab is really hard to use because it has start up, travel time, and you need to aim it</p>
+<p>the long range wound grab is really hard to use because it has start up, travel time, and you need to aim it</p>
+<p>Wounds are best saved to extend boost now</p>
+<p>Wounds are best saved to extend boost now</p>
+<p>Blade coating slash is absolutely goated but takes some time to get used to</p>
+<p>Blade coating slash is absolutely goated but takes some time to get used to</p>
+<p>Bladecoat healing seems to be based on MVs. I healed the same amount using the same combo on strong vs weak hitzones</p>
+<p>Bladecoat healing seems to be based on MVs. I healed the same amount using the same combo on strong vs weak hitzones</p>
+<p>I didn’t notice a difference in lifesteal healing when using a normal potion vs mega potion, just the initial heal was more</p>
+<p>I didn’t notice a difference in lifesteal healing when using a normal potion vs mega potion, just the initial heal was more</p>
+<p><a href="https://www.reddit.com/r/MonsterHunterMeta/comments/1yin11d/some_acendance_sns_findings/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Some hammer numbers testing from Ascendance beta</title>
+      <link>https://www.reddit.com/r/MonsterHunterMeta/comments/1yj3h2s/some_hammer_numbers_testing_from_ascendance_beta/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/MonsterHunterMeta/comments/1yj3h2s/some_hammer_numbers_testing_from_ascendance_beta/</guid>
+      <comments>https://www.reddit.com/r/MonsterHunterMeta/comments/1yj3h2s/some_hammer_numbers_testing_from_ascendance_beta/</comments>
+      <pubDate>Sat, 12 Dec 2026 13:08:02 +0000</pubDate>
+      <dc:creator>u/Enxchiol</dc:creator>
+      <category>Wilds</category>
+      <description>I did some damage testing with the Ascendance beta hammer. We are provided the Araketa hammer with 300 attack, 0% affinity and white sharpness. I recorded the damage numbers of the main attacks and combos on the training dummy with no wounds and no crits, then crafted an artian hammer in the current wilds version that has excactly 300 attack power and white sharpness and recorded the damage numbers too. These are the results:
+
+Side smash: 72-&gt;76
+
+Golfswing 1: 129-&gt;155
+
+Golfswing 2: 142-&gt;171
+
+Golfswing 3: 301-&gt;361
+
+Charge1: 79-&gt;104
+
+Charge2: 221-&gt;275
+
+Charge3: 63+412-&gt;76+494
+
+MCharge1: 412-&gt;494
+
+MCharge2: 63+63+663-&gt;76+76+760
+
+BB1: 136-&gt;142
+
+BB2: 152-&gt;158
+
+BB3: 221-&gt;237
+
+BB4: 285-&gt;316
+
+BB5: 88+88+412-&gt;88+88+459(554 in boost)
+
+Spin: 57x+316-&gt;69x+380
+
+Ascendance only moves
+
+Charged golfswing tier 1: 380
+
+Charged golfswing tier 2: 437
+
+Charged golfswing tier 3: 506
+
+Boost driver: 57+57+253+316
+
+Pulverize: 79+522
+
+Leaping slash: 285
+
+I like this very much. Seems like hammer has gotten a 20-25% motion value boost on basically every attack except the big bang combo.
+
+The charged upswing seems very powerful too. Hammer also has the unique skill Charge Up, which buffs all charged attacks by 5%. I imagine Focus 3 will become a mainstay on hammer because of this, when before it was a personal preference.</description>
+      <content:encoded><![CDATA[<p>I did some damage testing with the Ascendance beta hammer. We are provided the Araketa hammer with 300 attack, 0% affinity and white sharpness. I recorded the damage numbers of the main attacks and combos on the training dummy with no wounds and no crits, then crafted an artian hammer in the current wilds version that has excactly 300 attack power and white sharpness and recorded the damage numbers too. These are the results:</p>
+<p>Side smash: 72-&gt;76</p>
+<p>Golfswing 1: 129-&gt;155</p>
+<p>Golfswing 2: 142-&gt;171</p>
+<p>Golfswing 3: 301-&gt;361</p>
+<p>Charge1: 79-&gt;104</p>
+<p>Charge2: 221-&gt;275</p>
+<p>Charge3: 63+412-&gt;76+494</p>
+<p>MCharge1: 412-&gt;494</p>
+<p>MCharge2: 63+63+663-&gt;76+76+760</p>
+<p>BB1: 136-&gt;142</p>
+<p>BB2: 152-&gt;158</p>
+<p>BB3: 221-&gt;237</p>
+<p>BB4: 285-&gt;316</p>
+<p>BB5: 88+88+412-&gt;88+88+459(554 in boost)</p>
+<p>Spin: 57x+316-&gt;69x+380</p>
+<p>Ascendance only moves</p>
+<p>Charged golfswing tier 1: 380</p>
+<p>Charged golfswing tier 2: 437</p>
+<p>Charged golfswing tier 3: 506</p>
+<p>Boost driver: 57+57+253+316</p>
+<p>Pulverize: 79+522</p>
+<p>Leaping slash: 285</p>
+<p>I like this very much. Seems like hammer has gotten a 20-25% motion value boost on basically every attack except the big bang combo.</p>
+<p>The charged upswing seems very powerful too. Hammer also has the unique skill Charge Up, which buffs all charged attacks by 5%. I imagine Focus 3 will become a mainstay on hammer because of this, when before it was a personal preference.</p>
+<p><a href="https://www.reddit.com/r/MonsterHunterMeta/comments/1yj3h2s/some_hammer_numbers_testing_from_ascendance_beta/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Let’s talk Greatsword..</title>
+      <link>https://www.reddit.com/r/MonsterHunterMeta/comments/1ygj7b8/lets_talk_greatsword/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/MonsterHunterMeta/comments/1ygj7b8/lets_talk_greatsword/</guid>
+      <comments>https://www.reddit.com/r/MonsterHunterMeta/comments/1ygj7b8/lets_talk_greatsword/</comments>
+      <pubDate>Wed, 09 Dec 2026 06:17:13 +0000</pubDate>
+      <dc:creator>u/Dazzling-Gene6445</dc:creator>
+      <category>Wilds</category>
+      <description>Alright I’ve been sitting on this for a while but I feel like something needs to be addressed with Greatsword because this weapon feels genuinely miserable to play even against monsters it thrives against. I’ve got around 700-800 hunts with gs and have regularly mained it through every series of the game, I play every weapon however Greatsword is always my BEST weapon.
+
+Let’s start with damage because while it’s not discussed a lot outside of speedrunning, the weapons dps just caps out far too early, this is just a longtime capcom issue where they balance the weapons by dps and not per unit. It’s super disheartening to get your big numbers out just for them to never even see the quad digits, even the most dps rounded builds are hitting for around 700-900 on AT arkveld. The weapon lost its TCS orientated meta for offsets but why couldn’t we have both? LBG gets to wreak havoc with its basic 500 dps a shot bs but ya nah an extra 3% or so motion value will help GS.
+
+Next is skill economy, yes I know there are a lot of weapons that suffer from this but Greatsword has to slot it skills it shouldnt even need to rely on, divine blessing and stun resistance 3 in particular since offsets and tackles do NOT resist these effects, divine blessing is there bc if you’re running hasten recovery or super recovery you can just stay unsheathed forever which should just be base kit with the offset (not accumulating stuns and far less impact damage especially in 10 star). This always puts Greatsword into a weird limbo where it’s either you build for comfort and have mediocre damage or you build for dps and are having to pop a mega potion every 20-30 seconds. Most of the shortest run times on AT Arkveld you’ll see Greatsword sitting around 7-8 minutes using fortify and heroics, only for a base kit charge blade to outpace it by minutes.
+
+Last one I have is more of just quality of life but I think this weapon and a lot of others deserve a change and that’s the input buffering system. I cant tell you how many times I intuitively go to charge my next attack like I have 1000 times before only for my character to just lift up their weapon back into idle stance, or even worse just randomly sheathe their weapon (yes I have auto sheathe turned off too). The offset itself also has some much needed bug fixes, there are times where your offset just won’t offset at all, or worse you time it perfectly, your weapon goes through the attack as it should and instead you eat a fat hit. Vet GS players will know you can turn your weapon with focus mode to line the offset hitbox up with the monsters attack, like arkvelds chain that can reach behind your offset and hit the player, however I’m just talking about straight up the game ignoring what it’s intended to do. Quality of life id like to see also is a range increase, I know where getting mobility in ascendance but the Greatsword just doesn’t feel very great when I’m standing 2ft away from the monster and my attack misses, or those annoying times where you’re aimed at a weakpoint and the startup of your attack prefers the hardspot and deal no damage. Playing around with the other weapons too I notice that pretty much all of them get innate hyper armour, atleast HBG and hammer I’m unsure about SA and IG, why would it be too strong to offset through a roar? Or offset an elemental attack? I’d also reeeally like to see a rework on alluring pelt bc I swear this skill does not help at all no matter how many times I whack the monster.
+
+What do you reckon, am I just coping? Although Greatsword is my best weapon, I’d still get better uptime using any other weapon, maybe besides IG or GL but I just straight up suck at those. Lmk your thoughts, even if it’s just a comparison to your own main, I know there’s quite a lot of other weapons suffering from similar issues too.</description>
+      <content:encoded><![CDATA[<p>Alright I’ve been sitting on this for a while but I feel like something needs to be addressed with Greatsword because this weapon feels genuinely miserable to play even against monsters it thrives against. I’ve got around 700-800 hunts with gs and have regularly mained it through every series of the game, I play every weapon however Greatsword is always my BEST weapon.</p>
+<p>Let’s start with damage because while it’s not discussed a lot outside of speedrunning, the weapons dps just caps out far too early, this is just a longtime capcom issue where they balance the weapons by dps and not per unit. It’s super disheartening to get your big numbers out just for them to never even see the quad digits, even the most dps rounded builds are hitting for around 700-900 on AT arkveld. The weapon lost its TCS orientated meta for offsets but why couldn’t we have both? LBG gets to wreak havoc with its basic 500 dps a shot bs but ya nah an extra 3% or so motion value will help GS.</p>
+<p>Next is skill economy, yes I know there are a lot of weapons that suffer from this but Greatsword has to slot it skills it shouldnt even need to rely on, divine blessing and stun resistance 3 in particular since offsets and tackles do NOT resist these effects, divine blessing is there bc if you’re running hasten recovery or super recovery you can just stay unsheathed forever which should just be base kit with the offset (not accumulating stuns and far less impact damage especially in 10 star). This always puts Greatsword into a weird limbo where it’s either you build for comfort and have mediocre damage or you build for dps and are having to pop a mega potion every 20-30 seconds. Most of the shortest run times on AT Arkveld you’ll see Greatsword sitting around 7-8 minutes using fortify and heroics, only for a base kit charge blade to outpace it by minutes.</p>
+<p>Last one I have is more of just quality of life but I think this weapon and a lot of others deserve a change and that’s the input buffering system. I cant tell you how many times I intuitively go to charge my next attack like I have 1000 times before only for my character to just lift up their weapon back into idle stance, or even worse just randomly sheathe their weapon (yes I have auto sheathe turned off too). The offset itself also has some much needed bug fixes, there are times where your offset just won’t offset at all, or worse you time it perfectly, your weapon goes through the attack as it should and instead you eat a fat hit. Vet GS players will know you can turn your weapon with focus mode to line the offset hitbox up with the monsters attack, like arkvelds chain that can reach behind your offset and hit the player, however I’m just talking about straight up the game ignoring what it’s intended to do. Quality of life id like to see also is a range increase, I know where getting mobility in ascendance but the Greatsword just doesn’t feel very great when I’m standing 2ft away from the monster and my attack misses, or those annoying times where you’re aimed at a weakpoint and the startup of your attack prefers the hardspot and deal no damage. Playing around with the other weapons too I notice that pretty much all of them get innate hyper armour, atleast HBG and hammer I’m unsure about SA and IG, why would it be too strong to offset through a roar? Or offset an elemental attack? I’d also reeeally like to see a rework on alluring pelt bc I swear this skill does not help at all no matter how many times I whack the monster.</p>
+<p>What do you reckon, am I just coping? Although Greatsword is my best weapon, I’d still get better uptime using any other weapon, maybe besides IG or GL but I just straight up suck at those. Lmk your thoughts, even if it’s just a comparison to your own main, I know there’s quite a lot of other weapons suffering from similar issues too.</p>
+<p><a href="https://www.reddit.com/r/MonsterHunterMeta/comments/1ygj7b8/lets_talk_greatsword/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>MHWA OBT - Teostra Top 3 per weapon &amp; comparison to base Wilds (no Bombs / no H</title>
+      <link>https://www.reddit.com/r/MonsterHunterMeta/comments/1ynd5by/mhwa_obt_teostra_top_3_per_weapon_comparison_to/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/MonsterHunterMeta/comments/1ynd5by/mhwa_obt_teostra_top_3_per_weapon_comparison_to/</guid>
+      <comments>https://www.reddit.com/r/MonsterHunterMeta/comments/1ynd5by/mhwa_obt_teostra_top_3_per_weapon_comparison_to/</comments>
+      <pubDate>Thu, 17 Dec 2026 20:45:06 +0000</pubDate>
+      <dc:creator>u/fox_invictus</dc:creator>
+      <category>Wilds</category>
+      <description>The Open Beta is over and no further issue reports came in, so I went through all the runs one last time and re-categorized them. Every run that used Bombs (even a single barrel bomb) or the Heroics skill now has its own separate category on the site. That means the clear times in the main ranking are a bit longer, but in return they're no longer skewed by the very strong bombs.
+
+Below are the 3 fastest Standard runs per weapon in 5★ Slay the Teostra, with their DPS. On the right you can see the Top 3 ratio compared to base MH Wilds. For Wilds, only no-Heroics runs were used.
+
+Times in mm:ss, DPS in brackets.
+
+How the ratio works
+
+1.00 = average of all 14 weapons, higher = faster.
+
+1.00 = average of all 14 weapons, higher = faster.
+
+Each weapon's 3 fastest runs are compared with the same place of the other weapons (1st with 1st, 2nd with 2nd, 3rd with 3rd).
+
+Each weapon's 3 fastest runs are compared with the same place of the other weapons (1st with 1st, 2nd with 2nd, 3rd with 3rd).
+
+OBT = this quest only. Wilds = all 16 quests of base Wilds with at least 10 weapons (incl. archive), the same values as "Realistic" in Weapon Strength on the site.
+
+OBT = this quest only. Wilds = all 16 quests of base Wilds with at least 10 weapons (incl. archive), the same values as "Realistic" in Weapon Strength on the site.
+
+Note on beta gear: The beta uses preset gear without weapon-specific skills. Weapons that rely heavily on such skills look weaker here than they really are, so for them these values say little. Example: in base Wilds, Dual Blades have been No. 1 in the No Heroics category for a long time.
+
+About the 🐞 on Lance: Lance currently has a glitch: if you spam Guard while charging, you get a ton more hits, and you can get even more with FPS shenanigans. This will most likely just be patched out, but the fact that Lance needs this just to get middle-of-the-pack times is kinda sad.
+
+Tomorrow I'll post something about the weapon balance across the different main titles, so stay tuned.
+
+Full leaderboards with all categories and videos: MH Speedrun Leaderboards
+
+thanks a lot to everyone who submitted and reported runs</description>
+      <content:encoded><![CDATA[<p>The Open Beta is over and no further issue reports came in, so I went through all the runs one last time and re-categorized them. Every run that used Bombs (even a single barrel bomb) or the Heroics skill now has its own separate category on the site. That means the clear times in the main ranking are a bit longer, but in return they&#x27;re no longer skewed by the very strong bombs.</p>
+<p>Below are the 3 fastest Standard runs per weapon in 5★ Slay the Teostra, with their DPS. On the right you can see the Top 3 ratio compared to base MH Wilds. For Wilds, only no-Heroics runs were used.</p>
+<p>Times in mm:ss, DPS in brackets.</p>
+<p>How the ratio works</p>
+<p>1.00 = average of all 14 weapons, higher = faster.</p>
+<p>1.00 = average of all 14 weapons, higher = faster.</p>
+<p>Each weapon&#x27;s 3 fastest runs are compared with the same place of the other weapons (1st with 1st, 2nd with 2nd, 3rd with 3rd).</p>
+<p>Each weapon&#x27;s 3 fastest runs are compared with the same place of the other weapons (1st with 1st, 2nd with 2nd, 3rd with 3rd).</p>
+<p>OBT = this quest only. Wilds = all 16 quests of base Wilds with at least 10 weapons (incl. archive), the same values as &quot;Realistic&quot; in Weapon Strength on the site.</p>
+<p>OBT = this quest only. Wilds = all 16 quests of base Wilds with at least 10 weapons (incl. archive), the same values as &quot;Realistic&quot; in Weapon Strength on the site.</p>
+<p>Note on beta gear: The beta uses preset gear without weapon-specific skills. Weapons that rely heavily on such skills look weaker here than they really are, so for them these values say little. Example: in base Wilds, Dual Blades have been No. 1 in the No Heroics category for a long time.</p>
+<p>About the 🐞 on Lance: Lance currently has a glitch: if you spam Guard while charging, you get a ton more hits, and you can get even more with FPS shenanigans. This will most likely just be patched out, but the fact that Lance needs this just to get middle-of-the-pack times is kinda sad.</p>
+<p>Tomorrow I&#x27;ll post something about the weapon balance across the different main titles, so stay tuned.</p>
+<p>Full leaderboards with all categories and videos: MH Speedrun Leaderboards</p>
+<p>thanks a lot to everyone who submitted and reported runs</p>
+<p><a href="https://www.reddit.com/r/MonsterHunterMeta/comments/1ynd5by/mhwa_obt_teostra_top_3_per_weapon_comparison_to/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Boosted PR Placebo</title>
+      <link>https://www.reddit.com/r/MonsterHunterMeta/comments/1yvw55q/boosted_pr_placebo/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/MonsterHunterMeta/comments/1yvw55q/boosted_pr_placebo/</guid>
+      <comments>https://www.reddit.com/r/MonsterHunterMeta/comments/1yvw55q/boosted_pr_placebo/</comments>
+      <pubDate>Mon, 28 Dec 2026 20:34:57 +0000</pubDate>
+      <dc:creator>u/MH-Fox</dc:creator>
+      <category>Wilds</category>
+      <description>Hello, I am MH-Fox better known as Fon. I am a small part of the MH sns guide team, I help with set theorycrafting and combo optimization.
+
+This is a short and sweet post regarding the sns boosted PR, the boosted PR "is faster" effect has essentially been a mass placebo that quite a lot of us suffered. I apologize for linking a video instantly on my first post, but it shows a side by side comparison of both versions of PR being accomplished to showcase this effect.
+
+https://youtu.be/22QFm74J9Gs?si=3tAWRY21EQ2jlf-5
+
+PR is still of course still looking to be extremely useful in boost, both as an extension of boost (boost will not deactivate when a boost combo is being used). And as safer to execute in slightly smaller windows due to boosted FB offset, and boosted reaper having iframes. (And with PR into FB reaper ECC beating out whirl spam due to so much backloaded MV's, if barely)
+
+Of course capcom can always decide to change this on launch.</description>
+      <content:encoded><![CDATA[<p>Hello, I am MH-Fox better known as Fon. I am a small part of the MH sns guide team, I help with set theorycrafting and combo optimization.</p>
+<p>This is a short and sweet post regarding the sns boosted PR, the boosted PR &quot;is faster&quot; effect has essentially been a mass placebo that quite a lot of us suffered. I apologize for linking a video instantly on my first post, but it shows a side by side comparison of both versions of PR being accomplished to showcase this effect.</p>
+<p>https://youtu.be/22QFm74J9Gs?si=3tAWRY21EQ2jlf-5</p>
+<p>PR is still of course still looking to be extremely useful in boost, both as an extension of boost (boost will not deactivate when a boost combo is being used). And as safer to execute in slightly smaller windows due to boosted FB offset, and boosted reaper having iframes. (And with PR into FB reaper ECC beating out whirl spam due to so much backloaded MV&#x27;s, if barely)</p>
+<p>Of course capcom can always decide to change this on launch.</p>
+<p><a href="https://www.reddit.com/r/MonsterHunterMeta/comments/1yvw55q/boosted_pr_placebo/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ascendance Beta GL and Hammer: Combo Optimization Analysis</title>
+      <link>https://www.reddit.com/r/MonsterHunterMeta/comments/1yegvtf/ascendance_beta_gl_and_hammer_combo_optimization/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/MonsterHunterMeta/comments/1yegvtf/ascendance_beta_gl_and_hammer_combo_optimization/</guid>
+      <comments>https://www.reddit.com/r/MonsterHunterMeta/comments/1yegvtf/ascendance_beta_gl_and_hammer_combo_optimization/</comments>
+      <pubDate>Sun, 06 Dec 2026 18:24:16 +0000</pubDate>
+      <dc:creator>u/Radiant-Dong</dc:creator>
+      <category>Wilds</category>
+      <description>12/11/26 Update: This post is accurate as of the release of the beta! The main difference is MCU vs. Pulverize, details amended below.
+
+See mined MV's here thanks to dtlnor: https://docs.google.com/spreadsheets/d/1FGD2j89g5HaakAHy5DemXIRxVuIYl8q3vyaPMYU0hkA/edit?usp=sharing
+
+See Frozenseraphim's detailed post on WSRB mechanics here: https://www.reddit.com/r/Gunlance/s/N9eKBMWcpD
+
+GL TLDR: All of the added moves and added combo paths are excellent; notably Loading Slash and Assault Dash -&gt; Assault: Drake Auger.
+
+Optimal combos currently lean towards Long and Wide. Combos vary depending on WF availability, boost driver availability, and topple duration. See GL combos here.
+
+Optimal combos leverage Loading Slash to fit in an extra WSC/WSRB before entering the WSFB -&gt; MWSFB loop. The optimal boost combo takes advantage of Assault Dash to quickly reposition and reload shells; this follows up into Assault: Drake Auger to quickly execute WSC/WSRB -&gt; Loading Slash.
+
+Hammer TLDR: Hammer's options have greatly expanded. It regains Big Bang as an optimal topple combo, since it can now follow up Mighty Charge after Big Bang Finisher. All of Hammer's added moves fulfill a purposeful niche. Pulverize, initially thought to sit in an awkward position, actually hits quite hard and sees practical use as a combo extension when available as the very last hit in a string only. See Hammer combos here.
+
+NOTE: This is all based off of the newest beta test footage and earlier TGS footage from ~2 months ago. This is all subject to change on launch. This is still valuable information as it gives us a launching point to start optimizing from. Credit to Mikarai, Matcha, and Triple Cart Team for providing very detailed Ascendance beta footage.
+
+I can't add images directly, reference screenshots can all be found here.
+
+All source reference screenshots may be found here.
+
+An overview of all new attacks and actions can be found here.
+
+Equipment: all equipment in the Ascendance beta is 300 raw. Source image confirms this. Testing below supports this as well.
+
+HZV: Teostra is an amazing reference since we have historical (Rise) values as a starting frame of reference, and it's immune to fire (good for determining shell MV's without fire element skewing data).
+
+Teostra's Rise Head HZV = 50 sever, 55 blunt. Ascendance footage confirms both. Starting with sever HZV:
+
+GL Rising Slash MV = 38True Raw = Weapon Raw (no attack boosting skills in beta loadout)EFR = True Raw * Sharpness Mod = 300 * 1.32 = 396Raw Damage Dealt = EFR * HZV/100 * MV/100 = 396 * 0.50 * 0.38 = 75.2Beta Rising Slash Damage Dealt to Head = 75 (integer values display rounded down)Source: Matcha's TGS GL video 0:14
+
+GL Rising Slash MV = 38True Raw = Weapon Raw (no attack boosting skills in beta loadout)EFR = True Raw * Sharpness Mod = 300 * 1.32 = 396Raw Damage Dealt = EFR * HZV/100 * MV/100 = 396 * 0.50 * 0.38 = 75.2Beta Rising Slash Damage Dealt to Head = 75 (integer values display rounded down)Source: Matcha's TGS GL video 0:14
+
+GL Overhead Slam MV = 57Raw DD (same formula) = 112.9Beta OH Slam DD to Head = 112Source: Matcha's TGS GL video 1:14
+
+GL Overhead Slam MV = 57Raw DD (same formula) = 112.9Beta OH Slam DD to Head = 112Source: Matcha's TGS GL video 1:14
+
+We can also confirm that the beta GL has slightly strong strength. I'm not going to timestamp every source going forward to save time, unless notable. All sources can be found as screenshots here.
+
+GL Normal Shell Slightly Strong MV = 9EFR = True Raw = 300Raw Damage Dealt = EFR * MV/100 = 300 * 0.09 = 27.0Beta Normal Shell Damage = 27Source: Matcha
+
+GL Normal Shell Slightly Strong MV = 9EFR = True Raw = 300Raw Damage Dealt = EFR * MV/100 = 300 * 0.09 = 27.0Beta Normal Shell Damage = 27Source: Matcha
+
+GL Normal Shell Slightly Strong Full Burst "MV" = 9*1.4 = 12.6Raw DD (same formula for shell) = 300 * 0.126 = 37.8Beta Full Burst Damage = 37Source: Matcha
+
+GL Normal Shell Slightly Strong Full Burst "MV" = 9*1.4 = 12.6Raw DD (same formula for shell) = 300 * 0.126 = 37.8Beta Full Burst Damage = 37Source: Matcha
+
+Teostra takes 5% more damage from all sources while in its enhanced state. I don't know if this has always been the case, but it's most apparent in Matcha's TGS GL video: 6:17. A marked up screenshot has also been provided showing this.
+
+GL Normal Slightly Strong WF MV = 47Raw DD = 300 * 0.47 = 141
+
+GL Normal Slightly Strong WF MV = 47Raw DD = 300 * 0.47 = 141
+
+Raw DD to Enhanced Teostra = 300 * 0.47 * 1.05 = 148.1
+
+Beta WF damage to Teostra while enhanced = 148Beta WF damage to Teostra while unenhanced (base Teo) = 141
+
+Determining MV's is dependent on taking Teo's enhanced state into account where applicable, or else numbers will be skewed incorrectly.
+
+Confirming blunt overhead damage was difficult as a lot of Hammer's MV's have been buffed in the beta and Teostra's enhanced state makes him take more damage.
+
+Finding an attack that hasn't been buffed was difficult, needed to confirm the blunt HZV is still 55 to start. One attack found unchanged was the Big Bang Finisher first and second hits.
+
+Big Bang Finisher - Hit 1 &amp; 2 MV = 28EFR = 300 * 1.32 = 396Raw DD = 396 * 0.55 * 0.28 = 61.0Beta Big Bang Finisher - Hit 1 &amp; 2 Damage = 61Source: Mikarai
+
+Big Bang Finisher - Hit 1 &amp; 2 MV = 28EFR = 300 * 1.32 = 396Raw DD = 396 * 0.55 * 0.28 = 61.0Beta Big Bang Finisher - Hit 1 &amp; 2 Damage = 61Source: Mikarai
+
+Hammer MV changes will be covered later in its dedicated section below. Another HZV proof was done using Side Smash as it was used on unenhanced Teo's head (55 HZV) and enhanced Teo's abdomen (24 HZV)
+
+Side Smash (newly buffed) MV = 24 (was 23)Side Smash DD to Head = 396 * 0.55 * 0.24 = 52.3Side Smash DD to Abdomen = 396 * 0.24 * 0.24 * 1.05 (Enhanced Teo) = 24.0
+
+Side Smash (newly buffed) MV = 24 (was 23)Side Smash DD to Head = 396 * 0.55 * 0.24 = 52.3Side Smash DD to Abdomen = 396 * 0.24 * 0.24 * 1.05 (Enhanced Teo) = 24.0
+
+Beta Side Smash damage to Head (unenhanced) = 52Beta Side Smash damage to Abdomen (enhanced) = 24Source: Mikarai
+
+Using Teostra footage, the MV's and duration of each new move was determined. Duration is counted as the time taken from the moment the action (input) begins, to the moment the next action after can be registered. Durations were counted for instances on the highest HZV's possible, to best account for hitstop.
+
+Attacks
+
+Sources: Mikarai, Matcha
+
+1Beta equipment does not have Load Shells. Load Shells decreases reload time by 16.7%. Decreasing the duration of each of these in kind to match LS2 reduces the duration of Loading Slash and Assault Reload to what we expect with proper skills in game.
+
+2Loading Slash cancels out WSC endlag (~0.7s). This is subtracted from its duration (1.3s with LS2), as its use effectively saves you that amount of time after a WSC/WSRB.
+
+3Loading Slash was difficult since it was rarely used in the clips shown against Teostra. Scrubbing Araketa clips, the closest estimate I was able to get was approximately 25 MV. This is the most inaccurate MV collected, likely within +- 5 MV.
+
+Double Wide Sweep can be used after a Perfect Guard.
+
+Boosted WSFB and MWSFB is ~27% faster than unboosted but deals the same amount of damage: boosted has a duration of 5.1 seconds (includes LS2, a 5.2 - 0.1s reduction), 1.9 seconds faster than its unboosted counterpart = 7 seconds.
+
+An important note is that Loading Slash combos directly into WSFB
+
+An important note is that Loading Slash combos directly into WSFB
+
+Each shell used in Wyrmstake Rapid Burst (WSRB) deals damage equivalent to full burst and has a duration of ~3.2 seconds.
+
+Ex: each normal shell deals x1.4 more damage than normal with WSRB, the same increase seen with Full Burst
+
+Ex: each normal shell deals x1.4 more damage than normal with WSRB, the same increase seen with Full Burst
+
+I was unable to observe how much more damage WSRB's WSC deals when heated up though, no clips observed landed a clean hit with it on Teostra. For now I assumed the damage increase from WSC -&gt; WSRB was negligible to be conservative.
+
+I was unable to observe how much more damage WSRB's WSC deals when heated up though, no clips observed landed a clean hit with it on Teostra. For now I assumed the damage increase from WSC -&gt; WSRB was negligible to be conservative.
+
+1.2 seconds from action start thrust -&gt; first WSRB shell
+
+1.2 seconds from action start thrust -&gt; first WSRB shell
+
+1.3 seconds to fire 5 normal shells and plant the WSC, ~0.25 seconds per shell
+
+1.3 seconds to fire 5 normal shells and plant the WSC, ~0.25 seconds per shell
+
+0.7 seconds of standard WSC endlag
+    
+        
+      
+      Recall this can be cancelled with Loading Slash
+
+0.7 seconds of standard WSC endlag
+
+Recall this can be cancelled with Loading Slash
+
+Recall this can be cancelled with Loading Slash
+
+It is unknown if WSRB's duration changes based off of shelling type, or what effect the number of shells has on its boosted WSC damage
+
+It is unknown if WSRB's duration changes based off of shelling type, or what effect the number of shells has on its boosted WSC damage
+
+In any case, an optimized WSRB has the potential to deal as much damage, if not more, than a WSFB in a similar amount of time, making it a valuable combo extension when appropriate. It can notably combo into Loading Slash -&gt; WSFB
+
+In any case, an optimized WSRB has the potential to deal as much damage, if not more, than a WSFB in a similar amount of time, making it a valuable combo extension when appropriate. It can notably combo into Loading Slash -&gt; WSFB
+
+Boosted Assault Dash reloads all shells and WSC.
+
+Offset Burst Fire deals the same amount of damage as regular Burst Fire. The full combo has a duration of 5 seconds: Boosted Assault Dash -&gt; Offset Burst Fire -&gt; Assault Dive -&gt; WSC.
+
+Assault: Drake Auger's full combo lasts ~3.6/5.9 seconds with WSC/WSRB, and follows up quickly into WSC by skipping the WSC startup animation. Combo: Boosted Assault Dash -&gt; Assault: Drake Auger -&gt; WSC/WSRB -&gt; Loading Slash
+
+Dash -&gt; Auger lasts 2.3 seconds
+
+Dash -&gt; Auger lasts 2.3 seconds
+
+WSC's duration as part of this combo is effectively 0 seconds since Assault: Drake Auger skips its startup, and Loading Slash skips its endlag
+
+WSC's duration as part of this combo is effectively 0 seconds since Assault: Drake Auger skips its startup, and Loading Slash skips its endlag
+
+For WSRB, the thrust animation is skipped but the lance fold animation still occurs which lasts 1 second. This saves only 0.2 seconds for WSRB's startup. 0.7 seconds of endlag is ignored due to Loading Slash. WSRB duration is counted as 2.3 seconds for this attack.
+
+For WSRB, the thrust animation is skipped but the lance fold animation still occurs which lasts 1 second. This saves only 0.2 seconds for WSRB's startup. 0.7 seconds of endlag is ignored due to Loading Slash. WSRB duration is counted as 2.3 seconds for this attack.
+
+Loading slash duration is counted for its full duration of 1.3 seconds with LS2.
+
+Loading slash duration is counted for its full duration of 1.3 seconds with LS2.
+
+This is superior to Shell -&gt; Moving Wide Sweep (+2.3 seconds) for setting up WSFB
+
+This is superior to Shell -&gt; Moving Wide Sweep (+2.3 seconds) for setting up WSFB
+
+Combos
+
+Using the data gathered, along with existing base game shelling strength information for levels 1-7, the following combos were pieced together and compared to one another based off of their MV/sec. See here.
+
+Overall, GL's damage is still predominantly shelling, however more and more of it's damage is starting to come from WSC's due to the added utility Assault Dash, Assault: Drake Auger, and Loading Slash provide. This is a large step in the right direction that finally makes Long viable.
+
+While the optimal combos favor Long and Wide, Normal will still likely catch up and fill its niche with full burst damage. Long also gains access to a unique short perfect block combo with a high % of damage that can crit and a high elemental modifier. Long may start to branch off and try to build raw &gt; affinity &gt; element. Wide will still build for raw for the foreseeable future, and may dip into affinity for WSC during WSFB/WSRB. Normal appears stuck between the two which makes sense.
+
+The elephant in the room is elemental charged shells, which we still have no information on. Despite this and the missing info on WSRB, the information found up to this point lays a strong foundation for how to approach optimizing GL as we approach release.
+
+Using Teostra footage, the MV's and duration of all moves were determined. Many of Hammer's attacks in the beta have been buffed, whether this is intentional or not remains to be determined. Duration is counted as the time taken from the moment the action (input) begins, to the moment the next action after can be registered. Durations were counted for instances on the highest HZV's possible, to best account for hitstop.
+
+Attacks
+
+Sources: Mikarai, Triple Cart Team
+
+Most attacks have received a 20% MV buff. While the big bang combo wasn't buffed by 20%, the enhanced finisher buff and combo duration reduction provided by boost results in a ~25% MV/sec (MVS) buff
+
+Base Wilds Big Bang Combo MVS = 456 / 7.6 = 60.0
+
+Base Wilds Big Bang Combo MVS = 456 / 7.6 = 60.0
+
+Beta Enhanced Big Bang Combo MVS = 501 / 6.7 = 74.8
+
+Beta Enhanced Big Bang Combo MVS = 501 / 6.7 = 74.8
+
+74.8 / 60.0 = 24.6%
+
+74.8 / 60.0 = 24.6%
+
+Pulverize can be used after Charged Big Bang, MCS, Boosted Soaring Hammer (BSH), and Leaping Smash.
+
+Mighty Charge can now be entered after (Enhanced) Big Bang Finisher.
+
+Leaping Smash can combo into Spinning Strong Upswing, Mighty Charge, or Pulverize.
+
+Combos
+
+Using the data gathered, the following combos were pieced together and compared to one another based off of their MV/sec. See here.
+
+Overall, Hammer's options have greatly expanded. It regains Big Bang as an optimal topple combo, since it can now follow up Mighty Charge after Big Bang Finisher. All of Hammer's added moves fulfill a purposeful niche.</description>
+      <content:encoded><![CDATA[<p>12/11/26 Update: This post is accurate as of the release of the beta! The main difference is MCU vs. Pulverize, details amended below.</p>
+<p>See mined MV&#x27;s here thanks to dtlnor: https://docs.google.com/spreadsheets/d/1FGD2j89g5HaakAHy5DemXIRxVuIYl8q3vyaPMYU0hkA/edit?usp=sharing</p>
+<p>See Frozenseraphim&#x27;s detailed post on WSRB mechanics here: https://www.reddit.com/r/Gunlance/s/N9eKBMWcpD</p>
+<p>GL TLDR: All of the added moves and added combo paths are excellent; notably Loading Slash and Assault Dash -&gt; Assault: Drake Auger.</p>
+<p>Optimal combos currently lean towards Long and Wide. Combos vary depending on WF availability, boost driver availability, and topple duration. See GL combos here.</p>
+<p>Optimal combos leverage Loading Slash to fit in an extra WSC/WSRB before entering the WSFB -&gt; MWSFB loop. The optimal boost combo takes advantage of Assault Dash to quickly reposition and reload shells; this follows up into Assault: Drake Auger to quickly execute WSC/WSRB -&gt; Loading Slash.</p>
+<p>Hammer TLDR: Hammer&#x27;s options have greatly expanded. It regains Big Bang as an optimal topple combo, since it can now follow up Mighty Charge after Big Bang Finisher. All of Hammer&#x27;s added moves fulfill a purposeful niche. Pulverize, initially thought to sit in an awkward position, actually hits quite hard and sees practical use as a combo extension when available as the very last hit in a string only. See Hammer combos here.</p>
+<p>NOTE: This is all based off of the newest beta test footage and earlier TGS footage from ~2 months ago. This is all subject to change on launch. This is still valuable information as it gives us a launching point to start optimizing from. Credit to Mikarai, Matcha, and Triple Cart Team for providing very detailed Ascendance beta footage.</p>
+<p>I can&#x27;t add images directly, reference screenshots can all be found here.</p>
+<p>All source reference screenshots may be found here.</p>
+<p>An overview of all new attacks and actions can be found here.</p>
+<p>Equipment: all equipment in the Ascendance beta is 300 raw. Source image confirms this. Testing below supports this as well.</p>
+<p>HZV: Teostra is an amazing reference since we have historical (Rise) values as a starting frame of reference, and it&#x27;s immune to fire (good for determining shell MV&#x27;s without fire element skewing data).</p>
+<p>Teostra&#x27;s Rise Head HZV = 50 sever, 55 blunt. Ascendance footage confirms both. Starting with sever HZV:</p>
+<p>GL Rising Slash MV = 38True Raw = Weapon Raw (no attack boosting skills in beta loadout)EFR = True Raw * Sharpness Mod = 300 * 1.32 = 396Raw Damage Dealt = EFR * HZV/100 * MV/100 = 396 * 0.50 * 0.38 = 75.2Beta Rising Slash Damage Dealt to Head = 75 (integer values display rounded down)Source: Matcha&#x27;s TGS GL video 0:14</p>
+<p>GL Rising Slash MV = 38True Raw = Weapon Raw (no attack boosting skills in beta loadout)EFR = True Raw * Sharpness Mod = 300 * 1.32 = 396Raw Damage Dealt = EFR * HZV/100 * MV/100 = 396 * 0.50 * 0.38 = 75.2Beta Rising Slash Damage Dealt to Head = 75 (integer values display rounded down)Source: Matcha&#x27;s TGS GL video 0:14</p>
+<p>GL Overhead Slam MV = 57Raw DD (same formula) = 112.9Beta OH Slam DD to Head = 112Source: Matcha&#x27;s TGS GL video 1:14</p>
+<p>GL Overhead Slam MV = 57Raw DD (same formula) = 112.9Beta OH Slam DD to Head = 112Source: Matcha&#x27;s TGS GL video 1:14</p>
+<p>We can also confirm that the beta GL has slightly strong strength. I&#x27;m not going to timestamp every source going forward to save time, unless notable. All sources can be found as screenshots here.</p>
+<p>GL Normal Shell Slightly Strong MV = 9EFR = True Raw = 300Raw Damage Dealt = EFR * MV/100 = 300 * 0.09 = 27.0Beta Normal Shell Damage = 27Source: Matcha</p>
+<p>GL Normal Shell Slightly Strong MV = 9EFR = True Raw = 300Raw Damage Dealt = EFR * MV/100 = 300 * 0.09 = 27.0Beta Normal Shell Damage = 27Source: Matcha</p>
+<p>GL Normal Shell Slightly Strong Full Burst &quot;MV&quot; = 9*1.4 = 12.6Raw DD (same formula for shell) = 300 * 0.126 = 37.8Beta Full Burst Damage = 37Source: Matcha</p>
+<p>GL Normal Shell Slightly Strong Full Burst &quot;MV&quot; = 9*1.4 = 12.6Raw DD (same formula for shell) = 300 * 0.126 = 37.8Beta Full Burst Damage = 37Source: Matcha</p>
+<p>Teostra takes 5% more damage from all sources while in its enhanced state. I don&#x27;t know if this has always been the case, but it&#x27;s most apparent in Matcha&#x27;s TGS GL video: 6:17. A marked up screenshot has also been provided showing this.</p>
+<p>GL Normal Slightly Strong WF MV = 47Raw DD = 300 * 0.47 = 141</p>
+<p>GL Normal Slightly Strong WF MV = 47Raw DD = 300 * 0.47 = 141</p>
+<p>Raw DD to Enhanced Teostra = 300 * 0.47 * 1.05 = 148.1</p>
+<p>Beta WF damage to Teostra while enhanced = 148Beta WF damage to Teostra while unenhanced (base Teo) = 141</p>
+<p>Determining MV&#x27;s is dependent on taking Teo&#x27;s enhanced state into account where applicable, or else numbers will be skewed incorrectly.</p>
+<p>Confirming blunt overhead damage was difficult as a lot of Hammer&#x27;s MV&#x27;s have been buffed in the beta and Teostra&#x27;s enhanced state makes him take more damage.</p>
+<p>Finding an attack that hasn&#x27;t been buffed was difficult, needed to confirm the blunt HZV is still 55 to start. One attack found unchanged was the Big Bang Finisher first and second hits.</p>
+<p>Big Bang Finisher - Hit 1 &amp; 2 MV = 28EFR = 300 * 1.32 = 396Raw DD = 396 * 0.55 * 0.28 = 61.0Beta Big Bang Finisher - Hit 1 &amp; 2 Damage = 61Source: Mikarai</p>
+<p>Big Bang Finisher - Hit 1 &amp; 2 MV = 28EFR = 300 * 1.32 = 396Raw DD = 396 * 0.55 * 0.28 = 61.0Beta Big Bang Finisher - Hit 1 &amp; 2 Damage = 61Source: Mikarai</p>
+<p>Hammer MV changes will be covered later in its dedicated section below. Another HZV proof was done using Side Smash as it was used on unenhanced Teo&#x27;s head (55 HZV) and enhanced Teo&#x27;s abdomen (24 HZV)</p>
+<p>Side Smash (newly buffed) MV = 24 (was 23)Side Smash DD to Head = 396 * 0.55 * 0.24 = 52.3Side Smash DD to Abdomen = 396 * 0.24 * 0.24 * 1.05 (Enhanced Teo) = 24.0</p>
+<p>Side Smash (newly buffed) MV = 24 (was 23)Side Smash DD to Head = 396 * 0.55 * 0.24 = 52.3Side Smash DD to Abdomen = 396 * 0.24 * 0.24 * 1.05 (Enhanced Teo) = 24.0</p>
+<p>Beta Side Smash damage to Head (unenhanced) = 52Beta Side Smash damage to Abdomen (enhanced) = 24Source: Mikarai</p>
+<p>Using Teostra footage, the MV&#x27;s and duration of each new move was determined. Duration is counted as the time taken from the moment the action (input) begins, to the moment the next action after can be registered. Durations were counted for instances on the highest HZV&#x27;s possible, to best account for hitstop.</p>
+<p>Attacks</p>
+<p>Sources: Mikarai, Matcha</p>
+<p>1Beta equipment does not have Load Shells. Load Shells decreases reload time by 16.7%. Decreasing the duration of each of these in kind to match LS2 reduces the duration of Loading Slash and Assault Reload to what we expect with proper skills in game.</p>
+<p>2Loading Slash cancels out WSC endlag (~0.7s). This is subtracted from its duration (1.3s with LS2), as its use effectively saves you that amount of time after a WSC/WSRB.</p>
+<p>3Loading Slash was difficult since it was rarely used in the clips shown against Teostra. Scrubbing Araketa clips, the closest estimate I was able to get was approximately 25 MV. This is the most inaccurate MV collected, likely within +- 5 MV.</p>
+<p>Double Wide Sweep can be used after a Perfect Guard.</p>
+<p>Boosted WSFB and MWSFB is ~27% faster than unboosted but deals the same amount of damage: boosted has a duration of 5.1 seconds (includes LS2, a 5.2 - 0.1s reduction), 1.9 seconds faster than its unboosted counterpart = 7 seconds.</p>
+<p>An important note is that Loading Slash combos directly into WSFB</p>
+<p>An important note is that Loading Slash combos directly into WSFB</p>
+<p>Each shell used in Wyrmstake Rapid Burst (WSRB) deals damage equivalent to full burst and has a duration of ~3.2 seconds.</p>
+<p>Ex: each normal shell deals x1.4 more damage than normal with WSRB, the same increase seen with Full Burst</p>
+<p>Ex: each normal shell deals x1.4 more damage than normal with WSRB, the same increase seen with Full Burst</p>
+<p>I was unable to observe how much more damage WSRB&#x27;s WSC deals when heated up though, no clips observed landed a clean hit with it on Teostra. For now I assumed the damage increase from WSC -&gt; WSRB was negligible to be conservative.</p>
+<p>I was unable to observe how much more damage WSRB&#x27;s WSC deals when heated up though, no clips observed landed a clean hit with it on Teostra. For now I assumed the damage increase from WSC -&gt; WSRB was negligible to be conservative.</p>
+<p>1.2 seconds from action start thrust -&gt; first WSRB shell</p>
+<p>1.2 seconds from action start thrust -&gt; first WSRB shell</p>
+<p>1.3 seconds to fire 5 normal shells and plant the WSC, ~0.25 seconds per shell</p>
+<p>1.3 seconds to fire 5 normal shells and plant the WSC, ~0.25 seconds per shell</p>
+<p>0.7 seconds of standard WSC endlag
+    
+        
+      
+      Recall this can be cancelled with Loading Slash</p>
+<p>0.7 seconds of standard WSC endlag</p>
+<p>Recall this can be cancelled with Loading Slash</p>
+<p>Recall this can be cancelled with Loading Slash</p>
+<p>It is unknown if WSRB&#x27;s duration changes based off of shelling type, or what effect the number of shells has on its boosted WSC damage</p>
+<p>It is unknown if WSRB&#x27;s duration changes based off of shelling type, or what effect the number of shells has on its boosted WSC damage</p>
+<p>In any case, an optimized WSRB has the potential to deal as much damage, if not more, than a WSFB in a similar amount of time, making it a valuable combo extension when appropriate. It can notably combo into Loading Slash -&gt; WSFB</p>
+<p>In any case, an optimized WSRB has the potential to deal as much damage, if not more, than a WSFB in a similar amount of time, making it a valuable combo extension when appropriate. It can notably combo into Loading Slash -&gt; WSFB</p>
+<p>Boosted Assault Dash reloads all shells and WSC.</p>
+<p>Offset Burst Fire deals the same amount of damage as regular Burst Fire. The full combo has a duration of 5 seconds: Boosted Assault Dash -&gt; Offset Burst Fire -&gt; Assault Dive -&gt; WSC.</p>
+<p>Assault: Drake Auger&#x27;s full combo lasts ~3.6/5.9 seconds with WSC/WSRB, and follows up quickly into WSC by skipping the WSC startup animation. Combo: Boosted Assault Dash -&gt; Assault: Drake Auger -&gt; WSC/WSRB -&gt; Loading Slash</p>
+<p>Dash -&gt; Auger lasts 2.3 seconds</p>
+<p>Dash -&gt; Auger lasts 2.3 seconds</p>
+<p>WSC&#x27;s duration as part of this combo is effectively 0 seconds since Assault: Drake Auger skips its startup, and Loading Slash skips its endlag</p>
+<p>WSC&#x27;s duration as part of this combo is effectively 0 seconds since Assault: Drake Auger skips its startup, and Loading Slash skips its endlag</p>
+<p>For WSRB, the thrust animation is skipped but the lance fold animation still occurs which lasts 1 second. This saves only 0.2 seconds for WSRB&#x27;s startup. 0.7 seconds of endlag is ignored due to Loading Slash. WSRB duration is counted as 2.3 seconds for this attack.</p>
+<p>For WSRB, the thrust animation is skipped but the lance fold animation still occurs which lasts 1 second. This saves only 0.2 seconds for WSRB&#x27;s startup. 0.7 seconds of endlag is ignored due to Loading Slash. WSRB duration is counted as 2.3 seconds for this attack.</p>
+<p>Loading slash duration is counted for its full duration of 1.3 seconds with LS2.</p>
+<p>Loading slash duration is counted for its full duration of 1.3 seconds with LS2.</p>
+<p>This is superior to Shell -&gt; Moving Wide Sweep (+2.3 seconds) for setting up WSFB</p>
+<p>This is superior to Shell -&gt; Moving Wide Sweep (+2.3 seconds) for setting up WSFB</p>
+<p>Combos</p>
+<p>Using the data gathered, along with existing base game shelling strength information for levels 1-7, the following combos were pieced together and compared to one another based off of their MV/sec. See here.</p>
+<p>Overall, GL&#x27;s damage is still predominantly shelling, however more and more of it&#x27;s damage is starting to come from WSC&#x27;s due to the added utility Assault Dash, Assault: Drake Auger, and Loading Slash provide. This is a large step in the right direction that finally makes Long viable.</p>
+<p>While the optimal combos favor Long and Wide, Normal will still likely catch up and fill its niche with full burst damage. Long also gains access to a unique short perfect block combo with a high % of damage that can crit and a high elemental modifier. Long may start to branch off and try to build raw &gt; affinity &gt; element. Wide will still build for raw for the foreseeable future, and may dip into affinity for WSC during WSFB/WSRB. Normal appears stuck between the two which makes sense.</p>
+<p>The elephant in the room is elemental charged shells, which we still have no information on. Despite this and the missing info on WSRB, the information found up to this point lays a strong foundation for how to approach optimizing GL as we approach release.</p>
+<p>Using Teostra footage, the MV&#x27;s and duration of all moves were determined. Many of Hammer&#x27;s attacks in the beta have been buffed, whether this is intentional or not remains to be determined. Duration is counted as the time taken from the moment the action (input) begins, to the moment the next action after can be registered. Durations were counted for instances on the highest HZV&#x27;s possible, to best account for hitstop.</p>
+<p>Attacks</p>
+<p>Sources: Mikarai, Triple Cart Team</p>
+<p>Most attacks have received a 20% MV buff. While the big bang combo wasn&#x27;t buffed by 20%, the enhanced finisher buff and combo duration reduction provided by boost results in a ~25% MV/sec (MVS) buff</p>
+<p>Base Wilds Big Bang Combo MVS = 456 / 7.6 = 60.0</p>
+<p>Base Wilds Big Bang Combo MVS = 456 / 7.6 = 60.0</p>
+<p>Beta Enhanced Big Bang Combo MVS = 501 / 6.7 = 74.8</p>
+<p>Beta Enhanced Big Bang Combo MVS = 501 / 6.7 = 74.8</p>
+<p>74.8 / 60.0 = 24.6%</p>
+<p>74.8 / 60.0 = 24.6%</p>
+<p>Pulverize can be used after Charged Big Bang, MCS, Boosted Soaring Hammer (BSH), and Leaping Smash.</p>
+<p>Mighty Charge can now be entered after (Enhanced) Big Bang Finisher.</p>
+<p>Leaping Smash can combo into Spinning Strong Upswing, Mighty Charge, or Pulverize.</p>
+<p>Combos</p>
+<p>Using the data gathered, the following combos were pieced together and compared to one another based off of their MV/sec. See here.</p>
+<p>Overall, Hammer&#x27;s options have greatly expanded. It regains Big Bang as an optimal topple combo, since it can now follow up Mighty Charge after Big Bang Finisher. All of Hammer&#x27;s added moves fulfill a purposeful niche.</p>
+<p><a href="https://www.reddit.com/r/MonsterHunterMeta/comments/1yegvtf/ascendance_beta_gl_and_hammer_combo_optimization/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>MH Wilds Ascendance MV (Beta 1.110) (Preliminary)</title>
+      <link>https://www.reddit.com/r/MonsterHunterMeta/comments/1yjh15r/mh_wilds_ascendance_mv_beta_1110_preliminary/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/MonsterHunterMeta/comments/1yjh15r/mh_wilds_ascendance_mv_beta_1110_preliminary/</guid>
+      <comments>https://www.reddit.com/r/MonsterHunterMeta/comments/1yjh15r/mh_wilds_ascendance_mv_beta_1110_preliminary/</comments>
+      <pubDate>Sat, 12 Dec 2026 23:45:51 +0000</pubDate>
+      <dc:creator>u/717999vlr</dc:creator>
+      <category>Wilds</category>
+      <description>MH Wilds Ascendance MV (Beta 1.110) (Preliminary)</description>
+      <content:encoded><![CDATA[<p><a href="https://www.reddit.com/r/MonsterHunterMeta/comments/1yjh15r/mh_wilds_ascendance_mv_beta_1110_preliminary/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>MHWilds support hunters....scaling to player dps/activity?</title>
+      <link>https://www.reddit.com/r/MonsterHunterMeta/comments/1ybmjmf/mhwilds_support_huntersscaling_to_player/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/MonsterHunterMeta/comments/1ybmjmf/mhwilds_support_huntersscaling_to_player/</guid>
+      <comments>https://www.reddit.com/r/MonsterHunterMeta/comments/1ybmjmf/mhwilds_support_huntersscaling_to_player/</comments>
+      <pubDate>Thu, 03 Dec 2026 06:06:41 +0000</pubDate>
+      <dc:creator>u/Fastidieux</dc:creator>
+      <category>Wilds</category>
+      <description>https://www.reddit.com/r/MHWilds/comments/1o02zo4/support_hunters_do_considerable_amount_of_damage/
+
+https://steamcommunity.com/app/2246340/discussions/0/592939664045937323/?utm_source=chatgpt.com
+
+https://www.youtube.com/watch?v=tVsI2DHtQvI
+
+Anyone have concrete data?
+
+Im going to be starting Wilds soon for the first time but i was wondering about making a partbreaker build anyways and the train of thought led to me thinking about making a build that fishes for wounds+pop damage and as a % of monster HP that also scales MP damage...could be something to think about right?
+
+What other kind of 'quirks' are there with these npc hunters? If they scale off your dps then like hunting horn + anything that enables higher player dps is ideal right? (offsets/stuns?)
+
+Do those NPC hunters even benefit from buffs? Omega IG/HH?
+
+I can't play now but could anyone test this with a dps meter+partbreaker?
+
+It seems Bow does the most 'pop' damage....notably i've heard people mention leaving the 'pops' to a dedicated bow user.
+
+Also, which weapons are really good with a potential Flayer/partbreaker build, what kind of setup produces the most wounds for the pop damage? --- I really like the idea, even solo but maybe bow isn't the best for that as bow shines brighter when the monster focuses you.
+
+How do these wounds fit into a fight script? Any other tips for a thousands of hours MH veteran going into Wilds?</description>
+      <content:encoded><![CDATA[<p>https://www.reddit.com/r/MHWilds/comments/1o02zo4/support_hunters_do_considerable_amount_of_damage/</p>
+<p>https://steamcommunity.com/app/2246340/discussions/0/592939664045937323/?utm_source=chatgpt.com</p>
+<p>https://www.youtube.com/watch?v=tVsI2DHtQvI</p>
+<p>Anyone have concrete data?</p>
+<p>Im going to be starting Wilds soon for the first time but i was wondering about making a partbreaker build anyways and the train of thought led to me thinking about making a build that fishes for wounds+pop damage and as a % of monster HP that also scales MP damage...could be something to think about right?</p>
+<p>What other kind of &#x27;quirks&#x27; are there with these npc hunters? If they scale off your dps then like hunting horn + anything that enables higher player dps is ideal right? (offsets/stuns?)</p>
+<p>Do those NPC hunters even benefit from buffs? Omega IG/HH?</p>
+<p>I can&#x27;t play now but could anyone test this with a dps meter+partbreaker?</p>
+<p>It seems Bow does the most &#x27;pop&#x27; damage....notably i&#x27;ve heard people mention leaving the &#x27;pops&#x27; to a dedicated bow user.</p>
+<p>Also, which weapons are really good with a potential Flayer/partbreaker build, what kind of setup produces the most wounds for the pop damage? --- I really like the idea, even solo but maybe bow isn&#x27;t the best for that as bow shines brighter when the monster focuses you.</p>
+<p>How do these wounds fit into a fight script? Any other tips for a thousands of hours MH veteran going into Wilds?</p>
+<p><a href="https://www.reddit.com/r/MonsterHunterMeta/comments/1ybmjmf/mhwilds_support_huntersscaling_to_player/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Gargwa/Egg hammer is supposed to be a brainless build.</title>
+      <link>https://www.reddit.com/r/MonsterHunterMeta/comments/1ye39u2/gargwaegg_hammer_is_supposed_to_be_a_brainless/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/MonsterHunterMeta/comments/1ye39u2/gargwaegg_hammer_is_supposed_to_be_a_brainless/</guid>
+      <comments>https://www.reddit.com/r/MonsterHunterMeta/comments/1ye39u2/gargwaegg_hammer_is_supposed_to_be_a_brainless/</comments>
+      <pubDate>Sun, 06 Dec 2026 06:32:56 +0000</pubDate>
+      <dc:creator>u/Other_Star905</dc:creator>
+      <category>Rise</category>
+      <description>I unlocked the egg hammer a couple weeks ago, on my first playthrough of rise. Thought I'd look up any builds based on it and was honestly disappointed. The few I found seemed so caught up trying to cancel out the negative affinity and extend sharpness they forgot to make an actual build.
+
+Here's been my experience: it's brainless.
+
+Bludgeoner, and Minds Eye are all you really need. In MR pair with the brutal rampage decoration to offset the small chance of uncrits.
+
+The sharpness is not a problem to fix. It's the essence of the weapon. The blue is not something you want to keep, it's a shell you need to crack to get to the good stuff.
+
+Hear me out. At peak sharpness, purple, you get a 1.39 physical damage multiplier, essentially increasing your damage by 39%. You can dump all your resources into extending that to, what, maybe a dozen good hits?
+
+At Green you get a 1.05 multiplier, essentially a 5% buff. At yellow you're still at the full 1.00.
+
+Bludgeoner gives you a constant 10% damage buff as long as you're green or lower. Minds eye gives you a 30% damage buff whenever you would deflect, and in my experience playing in HR/MR, yellow/green sharpness deflects off of practically everything but weakspots respectively.
+
+So if you just ignore the sharpness, and embrace it, don't avoid hard parts, you're getting a 40% damage buff as long as you're green/yellow, just don't sharpen it til it's orange. Compared to 39% from extending sharpness for a few hits. Unless my math is just completely wrong
+
+It doesn't peak very high in High rank in my experience, but it's enough to get through to rank 7 at least. in sun break it really shines when you get another upgrade, increasing affinity to -20% and pairing with brutal to offset.
+
+It's not game breaking or gonna break any speed run records but so far I've been trashing through MR quests with it, I'm about to try pairing with snowshear for full attack boost. Think less about hitting the right spot and more about just being DPS and it really shines.</description>
+      <content:encoded><![CDATA[<p>I unlocked the egg hammer a couple weeks ago, on my first playthrough of rise. Thought I&#x27;d look up any builds based on it and was honestly disappointed. The few I found seemed so caught up trying to cancel out the negative affinity and extend sharpness they forgot to make an actual build.</p>
+<p>Here&#x27;s been my experience: it&#x27;s brainless.</p>
+<p>Bludgeoner, and Minds Eye are all you really need. In MR pair with the brutal rampage decoration to offset the small chance of uncrits.</p>
+<p>The sharpness is not a problem to fix. It&#x27;s the essence of the weapon. The blue is not something you want to keep, it&#x27;s a shell you need to crack to get to the good stuff.</p>
+<p>Hear me out. At peak sharpness, purple, you get a 1.39 physical damage multiplier, essentially increasing your damage by 39%. You can dump all your resources into extending that to, what, maybe a dozen good hits?</p>
+<p>At Green you get a 1.05 multiplier, essentially a 5% buff. At yellow you&#x27;re still at the full 1.00.</p>
+<p>Bludgeoner gives you a constant 10% damage buff as long as you&#x27;re green or lower. Minds eye gives you a 30% damage buff whenever you would deflect, and in my experience playing in HR/MR, yellow/green sharpness deflects off of practically everything but weakspots respectively.</p>
+<p>So if you just ignore the sharpness, and embrace it, don&#x27;t avoid hard parts, you&#x27;re getting a 40% damage buff as long as you&#x27;re green/yellow, just don&#x27;t sharpen it til it&#x27;s orange. Compared to 39% from extending sharpness for a few hits. Unless my math is just completely wrong</p>
+<p>It doesn&#x27;t peak very high in High rank in my experience, but it&#x27;s enough to get through to rank 7 at least. in sun break it really shines when you get another upgrade, increasing affinity to -20% and pairing with brutal to offset.</p>
+<p>It&#x27;s not game breaking or gonna break any speed run records but so far I&#x27;ve been trashing through MR quests with it, I&#x27;m about to try pairing with snowshear for full attack boost. Think less about hitting the right spot and more about just being DPS and it really shines.</p>
+<p><a href="https://www.reddit.com/r/MonsterHunterMeta/comments/1ye39u2/gargwaegg_hammer_is_supposed_to_be_a_brainless/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

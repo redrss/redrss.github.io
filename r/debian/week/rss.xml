@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/debian: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/debian/top/?t=week</link>
+    <description>The highest-scoring posts on r/debian over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/debian</category>
+    <lastBuildDate>Sat, 02 Jan 2027 09:23:17 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/debian/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian</title>
+      <link>https://www.reddit.com/r/debian/comments/1yuxoom/google_uncovers_linux_backdoor_hidden_in_anacron/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/debian/comments/1yuxoom/google_uncovers_linux_backdoor_hidden_in_anacron/</guid>
+      <comments>https://www.reddit.com/r/debian/comments/1yuxoom/google_uncovers_linux_backdoor_hidden_in_anacron/</comments>
+      <pubDate>Sun, 27 Dec 2026 17:22:51 +0000</pubDate>
+      <dc:creator>u/swe129</dc:creator>
+      <description>Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian</description>
+      <content:encoded><![CDATA[<p><a href="https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html">thehackernews.com</a></p>
+<p><a href="https://www.reddit.com/r/debian/comments/1yuxoom/google_uncovers_linux_backdoor_hidden_in_anacron/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Wakefield exploit can be used by local users to get root on many of the main Linux distributions, using a glibc vulnerability from 26 years ago, CVE-2026-136270</title>
+      <link>https://www.reddit.com/r/debian/comments/1ywuieq/wakefield_exploit_can_be_used_by_local_users_to/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/debian/comments/1ywuieq/wakefield_exploit_can_be_used_by_local_users_to/</guid>
+      <comments>https://www.reddit.com/r/debian/comments/1ywuieq/wakefield_exploit_can_be_used_by_local_users_to/</comments>
+      <pubDate>Tue, 29 Dec 2026 23:25:31 +0000</pubDate>
+      <dc:creator>u/kantorcodes1</dc:creator>
+      <description>Wakefield exploit can be used by local users to get root on many of the main Linux distributions, using a glibc vulnerability from 26 years ago, CVE-2026-136270</description>
+      <content:encoded><![CDATA[<p><a href="https://hol.org/blog/glibc-output-charset-local-root-cve-2026-136270">hol.org</a></p>
+<p><a href="https://www.reddit.com/r/debian/comments/1ywuieq/wakefield_exploit_can_be_used_by_local_users_to/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>After several distro's I've settled on Debian 13 KDE DE</title>
+      <link>https://www.reddit.com/r/debian/comments/1yv6db3/after_several_distros_ive_settled_on_debian_13/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/debian/comments/1yv6db3/after_several_distros_ive_settled_on_debian_13/</guid>
+      <comments>https://www.reddit.com/r/debian/comments/1yv6db3/after_several_distros_ive_settled_on_debian_13/</comments>
+      <pubDate>Sun, 27 Dec 2026 23:40:17 +0000</pubDate>
+      <dc:creator>u/IMacGirl</dc:creator>
+      <description>I have a late 2015 iMac 27" stuck on Montery. It's long past it's usfullness. New Mac apps won't install, older ones won't upgrade. I have Fedora 45 KDE running on my 2013 and 2018 MacMini's so I thought I'd give it a go on my iMac. It had wifi problems. I tried Mint 27, MX. I wasn't happy with any of them. So I installed Debian 13 KDE. It installed and works great out of the box. It even recognized the Broardcom WiFi. The only downside it the increadibly long boot time, athough it gives me time to make coffee. I guess the only solution would be to remove the HDD and put in an SSD.</description>
+      <content:encoded><![CDATA[<p>I have a late 2015 iMac 27&quot; stuck on Montery. It&#x27;s long past it&#x27;s usfullness. New Mac apps won&#x27;t install, older ones won&#x27;t upgrade. I have Fedora 45 KDE running on my 2013 and 2018 MacMini&#x27;s so I thought I&#x27;d give it a go on my iMac. It had wifi problems. I tried Mint 27, MX. I wasn&#x27;t happy with any of them. So I installed Debian 13 KDE. It installed and works great out of the box. It even recognized the Broardcom WiFi. The only downside it the increadibly long boot time, athough it gives me time to make coffee. I guess the only solution would be to remove the HDD and put in an SSD.</p>
+<p><a href="https://www.reddit.com/r/debian/comments/1yv6db3/after_several_distros_ive_settled_on_debian_13/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Debian is truly the saviour of my laptop with S3 sleep bugs</title>
+      <link>https://www.reddit.com/r/debian/comments/1yvlf8n/debian_is_truly_the_saviour_of_my_laptop_with_s3/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/debian/comments/1yvlf8n/debian_is_truly_the_saviour_of_my_laptop_with_s3/</guid>
+      <comments>https://www.reddit.com/r/debian/comments/1yvlf8n/debian_is_truly_the_saviour_of_my_laptop_with_s3/</comments>
+      <pubDate>Mon, 28 Dec 2026 13:16:39 +0000</pubDate>
+      <dc:creator>u/DamtHeBallader</dc:creator>
+      <description>Debian is truly the saviour of my laptop with S3 sleep bugs</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/debian-is-truly-the-saviour-of-my-laptop-with-s3-sleep-bugs-v0-wf5m6xzunaai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=c0f28e2753e64b93e7da699944a0386f8004578c" alt="Debian is truly the saviour of my laptop with S3 sleep bugs"></p>
+<p><a href="https://www.reddit.com/r/debian/comments/1yvlf8n/debian_is_truly_the_saviour_of_my_laptop_with_s3/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/debian-is-truly-the-saviour-of-my-laptop-with-s3-sleep-bugs-v0-wf5m6xzunaai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=c0f28e2753e64b93e7da699944a0386f8004578c" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/debian-is-truly-the-saviour-of-my-laptop-with-s3-sleep-bugs-v0-wf5m6xzunaai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=c0f28e2753e64b93e7da699944a0386f8004578c" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/debian-is-truly-the-saviour-of-my-laptop-with-s3-sleep-bugs-v0-wf5m6xzunaai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=c0f28e2753e64b93e7da699944a0386f8004578c"/>
+    </item>
+    <item>
+      <title>Is there any way to center the applications menu?</title>
+      <link>https://www.reddit.com/r/debian/comments/1yu46xe/is_there_any_way_to_center_the_applications_menu/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/debian/comments/1yu46xe/is_there_any_way_to_center_the_applications_menu/</guid>
+      <comments>https://www.reddit.com/r/debian/comments/1yu46xe/is_there_any_way_to_center_the_applications_menu/</comments>
+      <pubDate>Sat, 26 Dec 2026 16:27:05 +0000</pubDate>
+      <dc:creator>u/International_Dot_22</dc:creator>
+      <category>Debian Testing Question</category>
+      <description>Is there any way to center the applications menu?</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/e1nu6g15kx9i1.png" alt="Is there any way to center the applications menu?"></p>
+<p><a href="https://www.reddit.com/r/debian/comments/1yu46xe/is_there_any_way_to_center_the_applications_menu/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/e1nu6g15kx9i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/e1nu6g15kx9i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/e1nu6g15kx9i1.png"/>
+    </item>
+    <item>
+      <title>I decided to switch to Debian.</title>
+      <link>https://www.reddit.com/r/debian/comments/1ywcz75/i_decided_to_switch_to_debian/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/debian/comments/1ywcz75/i_decided_to_switch_to_debian/</guid>
+      <comments>https://www.reddit.com/r/debian/comments/1ywcz75/i_decided_to_switch_to_debian/</comments>
+      <pubDate>Tue, 29 Dec 2026 10:40:34 +0000</pubDate>
+      <dc:creator>u/Additional-Memory121</dc:creator>
+      <description>Has anyone used Debian + Wayland + any virtual machine + any Wayland-oriented desktop environment? How did you set it up? In plan Mango wm or dwl.</description>
+      <content:encoded><![CDATA[<p>Has anyone used Debian + Wayland + any virtual machine + any Wayland-oriented desktop environment? How did you set it up? In plan Mango wm or dwl.</p>
+<p><a href="https://www.reddit.com/r/debian/comments/1ywcz75/i_decided_to_switch_to_debian/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Linux 7.3 branch is listed as LTS</title>
+      <link>https://www.reddit.com/r/debian/comments/1yxj8e9/linux_73_branch_is_listed_as_lts/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/debian/comments/1yxj8e9/linux_73_branch_is_listed_as_lts/</guid>
+      <comments>https://www.reddit.com/r/debian/comments/1yxj8e9/linux_73_branch_is_listed_as_lts/</comments>
+      <pubDate>Wed, 30 Dec 2026 19:35:46 +0000</pubDate>
+      <dc:creator>u/Pleistoros_wolf</dc:creator>
+      <description>According to kernel.org, the Linux 7.3 branch is listed as LTS . Given that Debian 14 (Forky) is still in development, which kernel do you estimate it will ship with upon its stable release? Will it stay on 7.3 LTS, or do you think the Debian team will switch to the next LTS?</description>
+      <content:encoded><![CDATA[<p>According to kernel.org, the Linux 7.3 branch is listed as LTS . Given that Debian 14 (Forky) is still in development, which kernel do you estimate it will ship with upon its stable release? Will it stay on 7.3 LTS, or do you think the Debian team will switch to the next LTS?</p>
+<p><a href="https://www.reddit.com/r/debian/comments/1yxj8e9/linux_73_branch_is_listed_as_lts/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Mac Cube for a debian server?Ok Computer?</title>
+      <link>https://www.reddit.com/r/debian/comments/1yurtbh/mac_cube_for_a_debian_serverok_computer/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/debian/comments/1yurtbh/mac_cube_for_a_debian_serverok_computer/</guid>
+      <comments>https://www.reddit.com/r/debian/comments/1yurtbh/mac_cube_for_a_debian_serverok_computer/</comments>
+      <pubDate>Sun, 27 Dec 2026 12:56:11 +0000</pubDate>
+      <dc:creator>u/toihanonkiwa</dc:creator>
+      <description>Mac Cube for a debian server?Ok Computer?</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/mac-cube-for-a-debian-server-ok-computer-v0-a0r4n2rln3ai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=b25371bbb089b026063b4b2072386a13217279ce" alt="Mac Cube for a debian server?Ok Computer?"></p>
+<p><a href="https://www.reddit.com/r/debian/comments/1yurtbh/mac_cube_for_a_debian_serverok_computer/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/mac-cube-for-a-debian-server-ok-computer-v0-a0r4n2rln3ai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=b25371bbb089b026063b4b2072386a13217279ce" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/mac-cube-for-a-debian-server-ok-computer-v0-a0r4n2rln3ai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=b25371bbb089b026063b4b2072386a13217279ce" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/mac-cube-for-a-debian-server-ok-computer-v0-a0r4n2rln3ai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=b25371bbb089b026063b4b2072386a13217279ce"/>
+    </item>
+    <item>
+      <title>I get this error when trying to apt upgrade</title>
+      <link>https://www.reddit.com/r/debian/comments/1yuyjx6/i_get_this_error_when_trying_to_apt_upgrade/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/debian/comments/1yuyjx6/i_get_this_error_when_trying_to_apt_upgrade/</guid>
+      <comments>https://www.reddit.com/r/debian/comments/1yuyjx6/i_get_this_error_when_trying_to_apt_upgrade/</comments>
+      <pubDate>Sun, 27 Dec 2026 17:59:35 +0000</pubDate>
+      <dc:creator>u/Icy_Passion2279</dc:creator>
+      <category>General Debian Question</category>
+      <description>I get this error when trying to apt upgrade</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/i-get-this-error-when-trying-to-apt-upgrade-v0-ckxj4ztr55ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=67e847422ba3688050581280c1130674a66f0554" alt="I get this error when trying to apt upgrade"></p>
+<p><a href="https://www.reddit.com/r/debian/comments/1yuyjx6/i_get_this_error_when_trying_to_apt_upgrade/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/i-get-this-error-when-trying-to-apt-upgrade-v0-ckxj4ztr55ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=67e847422ba3688050581280c1130674a66f0554" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/i-get-this-error-when-trying-to-apt-upgrade-v0-ckxj4ztr55ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=67e847422ba3688050581280c1130674a66f0554" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/i-get-this-error-when-trying-to-apt-upgrade-v0-ckxj4ztr55ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=67e847422ba3688050581280c1130674a66f0554"/>
+    </item>
+    <item>
+      <title>[Guide] Cleanest way to install NVIDIA drivers on Debian (and avoid black or broken KDE Plasma desktop)</title>
+      <link>https://www.reddit.com/r/debian/comments/1yw4892/guide_cleanest_way_to_install_nvidia_drivers_on/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/debian/comments/1yw4892/guide_cleanest_way_to_install_nvidia_drivers_on/</guid>
+      <comments>https://www.reddit.com/r/debian/comments/1yw4892/guide_cleanest_way_to_install_nvidia_drivers_on/</comments>
+      <pubDate>Tue, 29 Dec 2026 02:31:31 +0000</pubDate>
+      <dc:creator>u/GonzaStd</dc:creator>
+      <category>Community</category>
+      <description>WARNING: THIS WAS NOT MADE BY A PROFESSIONAL SO THERE CAN BE MISTAKES. USE CAREFULLY. I'M NOT RESPONSIBLE FOR A BROKEN SYSTEM DUE TO NVIDIA DRIVERS.
+
+WARNING: THIS WAS NOT MADE BY A PROFESSIONAL SO THERE CAN BE MISTAKES. USE CAREFULLY. I'M NOT RESPONSIBLE FOR A BROKEN SYSTEM DUE TO NVIDIA DRIVERS.
+
+This guide explains which package to pick for your GPU, how to avoid problems like KDE Plasma desktop black screen issue.
+
+Make sure you have contrib, non-free, and non-free-firmware components from debian repositories on/etc/apt/sources.list.
+
+Make sure you have contrib, non-free, and non-free-firmware components from debian repositories on/etc/apt/sources.list.
+
+Update and install nvidia detector: sudo apt update &amp;&amp; sudo apt install -y nvidia-detect
+
+Update and install nvidia detector: sudo apt update &amp;&amp; sudo apt install -y nvidia-detect
+
+It tells you which driver branch your GPU needs. Read its output before installing anything.
+
+As u/kydeshou said in r/debian post "Which of the 3 wiki method for installing nvidia drivers is best", don't install linux-headers-$(uname -r) directly. If you need headers, install the metapackage (linux-headers-amd64) as it always tracks the current kernel.
+
+As u/kydeshou said in r/debian post "Which of the 3 wiki method for installing nvidia drivers is best", don't install linux-headers-$(uname -r) directly. If you need headers, install the metapackage (linux-headers-amd64) as it always tracks the current kernel.
+
+3. Choose the package you need for your GPU
+
+To do that, it is good to first understand what branches mean.
+
+NVIDIA numbers its driver releases as branches (also called "series"). A branch is a major version line, like the 580 branch, the 595 branch, etc. Each branch supports a specific set of GPU generations and receives its own updates. Newer branches support newer GPUs and newer kernel features; older branches are kept alive for older GPUs that are no longer supported by the newest branch. When a guide says "pin the 580 branch," it means "install the newest driver from the 580.x series instead of whatever the newest series is." You only need to care about this if nvidia-detect tells you your GPU requires a specific legacy branch, or if you need a specific feature.
+
+WARNING: This is not a step to follow, this is a picture for you to understand what branches are
+
+WARNING: This is not a step to follow, this is a picture for you to understand what branches are
+
+You can manually search for a specific driver depending on your GPU and its series here: https://www.nvidia.com/en-us/drivers/
+
+When you find your driver, the driver version will be in x.y.z format, where x is the branch
+
+Note: This guide intents to guide you to install driver automatically, not manually as the example above.
+
+Note: This guide intents to guide you to install driver automatically, not manually as the example above.
+
+Decision table
+
+For performance: prefer nvidia-open from extrepo.
+
+For stability: prefer nvidia-driver from debian repositories.
+
+4. Install:
+
+If nvidia-detect says your GPU is supported by the current driver, install nvidia-driver. If it says you need a legacy branch, install the exact package it names (e.g. nvidia-legacy-470xx-driver). If your GPU is Turing or newer and you want the open modules, install nvidia-open.
+
+If nvidia-detect says your GPU is supported by the current driver, install nvidia-driver. If it says you need a legacy branch, install the exact package it names (e.g. nvidia-legacy-470xx-driver). If your GPU is Turing or newer and you want the open modules, install nvidia-open.
+
+A. Debian repositories (propietary)
+
+If you accidentally installed drivers with NVIDIA / CUDA repository and now you regret and want to install by this stable way, make sure you:
+
+If you accidentally installed drivers with NVIDIA / CUDA repository and now you regret and want to install by this stable way, make sure you:
+
+Remove NVIDIA / CUDA extrepo repository: sudo rm /etc/apt/sources.list.d/extrepo_nvidia-cuda.sources and sudo apt update so now you don't install packages from that repo anymore.
+
+Remove NVIDIA / CUDA extrepo repository: sudo rm /etc/apt/sources.list.d/extrepo_nvidia-cuda.sources and sudo apt update so now you don't install packages from that repo anymore.
+
+Purge NVIDIA driver and all its dependencies so you don't have mismatching dependencies versions and so you can install a different version of the driver without troubles: sudo apt remove --purge 'nvidia-*' 'libnvidia-*' 'xserver-xorg-video-nvidia*' 'libcuda1*' &amp;&amp; sudo apt autoremove --purge -y
+
+Purge NVIDIA driver and all its dependencies so you don't have mismatching dependencies versions and so you can install a different version of the driver without troubles: sudo apt remove --purge 'nvidia-*' 'libnvidia-*' 'xserver-xorg-video-nvidia*' 'libcuda1*' &amp;&amp; sudo apt autoremove --purge -y
+
+If nvidia-detect says you need a legacy branch, replace nvidia-driver with the exact package it names.
+
+sudo apt install -y nvidia-driver nvidia-smi nvidia-settings
+
+B. Official NVIDIA / CUDA repository via extrepo (open)
+
+Again, credits to u/kydeshou comment for explaining how to install nvidia-open driver with cuda repositories and for giving advice.
+
+extrepo is a Debian tool that adds third-party apt repositories. Is the simplest way to get the NVIDIA repo without manually downloading cuda-keyring. To add the repository run:
+
+sudo apt install extrepo
+sudo extrepo enable nvidia-cuda
+sudo apt update
+
+Then install the driver and the header metapackage together:
+
+sudo apt install build-essential linux-headers-amd64
+sudo apt install nvidia-open
+
+The NVIDIA repo drivers generally give better performance and better Wayland support than the Debian-packaged ones, but the default Debian-packaged 550 (branch) drivers are considered the "most stable" option, as u/kydeshou said.
+
+See the official Debian wiki page on NVIDIA drivers for details.
+
+5. Avoid graphics glitches: enable kernel modesetting
+
+Apparently, it is a common problem (at least on KDE Plasma, the desktop environment that I use) is that the desktop fails to load and you get a black screen/desktop. This is usually because kernel modesetting (KMS) is not enabled for the NVIDIA driver.
+
+I fixed it by adding nvidia-drm.modeset=1 as a kernel parameter. To fix this:
+
+Edit /etc/default/grub with sudo permissions and with an editor like vim or nano. Then modify the next variable to something like this: GRUB_CMDLINE_LINUX_DEFAULT="quiet splash nvidia-drm.modeset=1" and finally apply the changes (with :wq or Ctrl+O Enter respectively for each editor).
+
+WARNING: Make sure you made the changes right. If you didn't, you'll probably get an error when starting grub.
+
+WARNING: Make sure you made the changes right. If you didn't, you'll probably get an error when starting grub.
+
+If you are sure you haven't make any typo or mistake, update grub with sudo update-grub.
+
+6. Add modules to the initial ram filesystem so they load nvidia drivers early
+
+The initramfs (initial RAM filesystem) is a small compressed filesystem that the kernel loads before mounting the real system. It exists to provide the minimal modules and tools needed to:
+
+Mount the root disk (disk drivers, LVM, encryption, etc.)
+
+Mount the root disk (disk drivers, LVM, encryption, etc.)
+
+Load drivers that are needed early in the boot process
+
+Load drivers that are needed early in the boot process
+
+When you boot, the kernel doesn't have access to /lib/modules on your real system (because the disk isn't mounted yet). So critical modules have to be inside the initramfs.
+
+As u/David_Connors3451 said in its comment, it is needed to add this modules to it. You can do it by running this:
+
+sudo echo -e "nvidia\nnvidia_modeset\nnvidia_uvm\nnvidia_drm" &gt;&gt; /etc/initramfs-tools/modules
+
+Regenerate the initramfs so the change takes effect:
+
+sudo update-initramfs -u -k all
+
+this parameters mean:-u -&gt; update existing initramfs-k -&gt; apply to all kernel version(s)
+
+this parameters mean:-u -&gt; update existing initramfs-k -&gt; apply to all kernel version(s)
+
+7. Finally, reboot (sudo reboot)
+
+After rebooting, KDE Plasma (and maybe other compositors) should start correctly.
+
+EDITS:- Formatting- Added clarifications. Added nvidia drivers and dkms modules integration to initramfs (thanks to u/David_Connors3451 for sharing this)- Warning at the top.- Instructions for uninstalling open nvidia driver</description>
+      <content:encoded><![CDATA[<p>WARNING: THIS WAS NOT MADE BY A PROFESSIONAL SO THERE CAN BE MISTAKES. USE CAREFULLY. I&#x27;M NOT RESPONSIBLE FOR A BROKEN SYSTEM DUE TO NVIDIA DRIVERS.</p>
+<p>WARNING: THIS WAS NOT MADE BY A PROFESSIONAL SO THERE CAN BE MISTAKES. USE CAREFULLY. I&#x27;M NOT RESPONSIBLE FOR A BROKEN SYSTEM DUE TO NVIDIA DRIVERS.</p>
+<p>This guide explains which package to pick for your GPU, how to avoid problems like KDE Plasma desktop black screen issue.</p>
+<p>Make sure you have contrib, non-free, and non-free-firmware components from debian repositories on/etc/apt/sources.list.</p>
+<p>Make sure you have contrib, non-free, and non-free-firmware components from debian repositories on/etc/apt/sources.list.</p>
+<p>Update and install nvidia detector: sudo apt update &amp;&amp; sudo apt install -y nvidia-detect</p>
+<p>Update and install nvidia detector: sudo apt update &amp;&amp; sudo apt install -y nvidia-detect</p>
+<p>It tells you which driver branch your GPU needs. Read its output before installing anything.</p>
+<p>As u/kydeshou said in r/debian post &quot;Which of the 3 wiki method for installing nvidia drivers is best&quot;, don&#x27;t install linux-headers-$(uname -r) directly. If you need headers, install the metapackage (linux-headers-amd64) as it always tracks the current kernel.</p>
+<p>As u/kydeshou said in r/debian post &quot;Which of the 3 wiki method for installing nvidia drivers is best&quot;, don&#x27;t install linux-headers-$(uname -r) directly. If you need headers, install the metapackage (linux-headers-amd64) as it always tracks the current kernel.</p>
+<p>3. Choose the package you need for your GPU</p>
+<p>To do that, it is good to first understand what branches mean.</p>
+<p>NVIDIA numbers its driver releases as branches (also called &quot;series&quot;). A branch is a major version line, like the 580 branch, the 595 branch, etc. Each branch supports a specific set of GPU generations and receives its own updates. Newer branches support newer GPUs and newer kernel features; older branches are kept alive for older GPUs that are no longer supported by the newest branch. When a guide says &quot;pin the 580 branch,&quot; it means &quot;install the newest driver from the 580.x series instead of whatever the newest series is.&quot; You only need to care about this if nvidia-detect tells you your GPU requires a specific legacy branch, or if you need a specific feature.</p>
+<p>WARNING: This is not a step to follow, this is a picture for you to understand what branches are</p>
+<p>WARNING: This is not a step to follow, this is a picture for you to understand what branches are</p>
+<p>You can manually search for a specific driver depending on your GPU and its series here: https://www.nvidia.com/en-us/drivers/</p>
+<p>When you find your driver, the driver version will be in x.y.z format, where x is the branch</p>
+<p>Note: This guide intents to guide you to install driver automatically, not manually as the example above.</p>
+<p>Note: This guide intents to guide you to install driver automatically, not manually as the example above.</p>
+<p>Decision table</p>
+<p>For performance: prefer nvidia-open from extrepo.</p>
+<p>For stability: prefer nvidia-driver from debian repositories.</p>
+<p>4. Install:</p>
+<p>If nvidia-detect says your GPU is supported by the current driver, install nvidia-driver. If it says you need a legacy branch, install the exact package it names (e.g. nvidia-legacy-470xx-driver). If your GPU is Turing or newer and you want the open modules, install nvidia-open.</p>
+<p>If nvidia-detect says your GPU is supported by the current driver, install nvidia-driver. If it says you need a legacy branch, install the exact package it names (e.g. nvidia-legacy-470xx-driver). If your GPU is Turing or newer and you want the open modules, install nvidia-open.</p>
+<p>A. Debian repositories (propietary)</p>
+<p>If you accidentally installed drivers with NVIDIA / CUDA repository and now you regret and want to install by this stable way, make sure you:</p>
+<p>If you accidentally installed drivers with NVIDIA / CUDA repository and now you regret and want to install by this stable way, make sure you:</p>
+<p>Remove NVIDIA / CUDA extrepo repository: sudo rm /etc/apt/sources.list.d/extrepo_nvidia-cuda.sources and sudo apt update so now you don&#x27;t install packages from that repo anymore.</p>
+<p>Remove NVIDIA / CUDA extrepo repository: sudo rm /etc/apt/sources.list.d/extrepo_nvidia-cuda.sources and sudo apt update so now you don&#x27;t install packages from that repo anymore.</p>
+<p>Purge NVIDIA driver and all its dependencies so you don&#x27;t have mismatching dependencies versions and so you can install a different version of the driver without troubles: sudo apt remove --purge &#x27;nvidia-*&#x27; &#x27;libnvidia-*&#x27; &#x27;xserver-xorg-video-nvidia*&#x27; &#x27;libcuda1*&#x27; &amp;&amp; sudo apt autoremove --purge -y</p>
+<p>Purge NVIDIA driver and all its dependencies so you don&#x27;t have mismatching dependencies versions and so you can install a different version of the driver without troubles: sudo apt remove --purge &#x27;nvidia-*&#x27; &#x27;libnvidia-*&#x27; &#x27;xserver-xorg-video-nvidia*&#x27; &#x27;libcuda1*&#x27; &amp;&amp; sudo apt autoremove --purge -y</p>
+<p>If nvidia-detect says you need a legacy branch, replace nvidia-driver with the exact package it names.</p>
+<p>sudo apt install -y nvidia-driver nvidia-smi nvidia-settings</p>
+<p>B. Official NVIDIA / CUDA repository via extrepo (open)</p>
+<p>Again, credits to u/kydeshou comment for explaining how to install nvidia-open driver with cuda repositories and for giving advice.</p>
+<p>extrepo is a Debian tool that adds third-party apt repositories. Is the simplest way to get the NVIDIA repo without manually downloading cuda-keyring. To add the repository run:</p>
+<p>sudo apt install extrepo
+sudo extrepo enable nvidia-cuda
+sudo apt update</p>
+<p>Then install the driver and the header metapackage together:</p>
+<p>sudo apt install build-essential linux-headers-amd64
+sudo apt install nvidia-open</p>
+<p>The NVIDIA repo drivers generally give better performance and better Wayland support than the Debian-packaged ones, but the default Debian-packaged 550 (branch) drivers are considered the &quot;most stable&quot; option, as u/kydeshou said.</p>
+<p>See the official Debian wiki page on NVIDIA drivers for details.</p>
+<p>5. Avoid graphics glitches: enable kernel modesetting</p>
+<p>Apparently, it is a common problem (at least on KDE Plasma, the desktop environment that I use) is that the desktop fails to load and you get a black screen/desktop. This is usually because kernel modesetting (KMS) is not enabled for the NVIDIA driver.</p>
+<p>I fixed it by adding nvidia-drm.modeset=1 as a kernel parameter. To fix this:</p>
+<p>Edit /etc/default/grub with sudo permissions and with an editor like vim or nano. Then modify the next variable to something like this: GRUB_CMDLINE_LINUX_DEFAULT=&quot;quiet splash nvidia-drm.modeset=1&quot; and finally apply the changes (with :wq or Ctrl+O Enter respectively for each editor).</p>
+<p>WARNING: Make sure you made the changes right. If you didn&#x27;t, you&#x27;ll probably get an error when starting grub.</p>
+<p>WARNING: Make sure you made the changes right. If you didn&#x27;t, you&#x27;ll probably get an error when starting grub.</p>
+<p>If you are sure you haven&#x27;t make any typo or mistake, update grub with sudo update-grub.</p>
+<p>6. Add modules to the initial ram filesystem so they load nvidia drivers early</p>
+<p>The initramfs (initial RAM filesystem) is a small compressed filesystem that the kernel loads before mounting the real system. It exists to provide the minimal modules and tools needed to:</p>
+<p>Mount the root disk (disk drivers, LVM, encryption, etc.)</p>
+<p>Mount the root disk (disk drivers, LVM, encryption, etc.)</p>
+<p>Load drivers that are needed early in the boot process</p>
+<p>Load drivers that are needed early in the boot process</p>
+<p>When you boot, the kernel doesn&#x27;t have access to /lib/modules on your real system (because the disk isn&#x27;t mounted yet). So critical modules have to be inside the initramfs.</p>
+<p>As u/David_Connors3451 said in its comment, it is needed to add this modules to it. You can do it by running this:</p>
+<p>sudo echo -e &quot;nvidia\nnvidia_modeset\nnvidia_uvm\nnvidia_drm&quot; &gt;&gt; /etc/initramfs-tools/modules</p>
+<p>Regenerate the initramfs so the change takes effect:</p>
+<p>sudo update-initramfs -u -k all</p>
+<p>this parameters mean:-u -&gt; update existing initramfs-k -&gt; apply to all kernel version(s)</p>
+<p>this parameters mean:-u -&gt; update existing initramfs-k -&gt; apply to all kernel version(s)</p>
+<p>7. Finally, reboot (sudo reboot)</p>
+<p>After rebooting, KDE Plasma (and maybe other compositors) should start correctly.</p>
+<p>EDITS:- Formatting- Added clarifications. Added nvidia drivers and dkms modules integration to initramfs (thanks to u/David_Connors3451 for sharing this)- Warning at the top.- Instructions for uninstalling open nvidia driver</p>
+<p><a href="https://www.reddit.com/r/debian/comments/1yw4892/guide_cleanest_way_to_install_nvidia_drivers_on/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

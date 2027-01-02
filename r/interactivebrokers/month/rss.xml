@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/interactivebrokers: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/interactivebrokers/top/?t=month</link>
+    <description>The highest-scoring posts on r/interactivebrokers over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/interactivebrokers</category>
+    <lastBuildDate>Sat, 02 Jan 2027 16:29:34 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/interactivebrokers/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>PSA: enable “Transfer Lock” to protect against ACATS fraud</title>
+      <link>https://www.reddit.com/r/interactivebrokers/comments/1yx126q/psa_enable_transfer_lock_to_protect_against_acats/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/interactivebrokers/comments/1yx126q/psa_enable_transfer_lock_to_protect_against_acats/</guid>
+      <comments>https://www.reddit.com/r/interactivebrokers/comments/1yx126q/psa_enable_transfer_lock_to_protect_against_acats/</comments>
+      <pubDate>Wed, 30 Dec 2026 04:36:53 +0000</pubDate>
+      <dc:creator>u/Huge-Albatross9284</dc:creator>
+      <category>Deposits, Withdrawals, Transfers</category>
+      <description>Enable this in your account settings to protect your account from fraudulent transfers!
+
+In web: Account Management -&gt; User Settings -&gt; Security -&gt; Transfer Lock
+
+ACATS/transfer fraud is a growing problem. There have been cases reported in the media.
+
+Someone who steals your identity and your IBKR account number can fraudulently transfer your assets away without needing to access your account, without knowing your IBKR username/password/IB key/2FA etc.
+
+With the lock enabled no transfer is possible. And the lock can only be disabled with access to the IBKR account.</description>
+      <content:encoded><![CDATA[<p>Enable this in your account settings to protect your account from fraudulent transfers!</p>
+<p>In web: Account Management -&gt; User Settings -&gt; Security -&gt; Transfer Lock</p>
+<p>ACATS/transfer fraud is a growing problem. There have been cases reported in the media.</p>
+<p>Someone who steals your identity and your IBKR account number can fraudulently transfer your assets away without needing to access your account, without knowing your IBKR username/password/IB key/2FA etc.</p>
+<p>With the lock enabled no transfer is possible. And the lock can only be disabled with access to the IBKR account.</p>
+<p><a href="https://www.reddit.com/r/interactivebrokers/comments/1yx126q/psa_enable_transfer_lock_to_protect_against_acats/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>IBKR Canada: Has anyone else had unauthorized trades despite having 2FA enabled? I had to call to stop the activity.</title>
+      <link>https://www.reddit.com/r/interactivebrokers/comments/1ywlae2/ibkr_canada_has_anyone_else_had_unauthorized/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/interactivebrokers/comments/1ywlae2/ibkr_canada_has_anyone_else_had_unauthorized/</guid>
+      <comments>https://www.reddit.com/r/interactivebrokers/comments/1ywlae2/ibkr_canada_has_anyone_else_had_unauthorized/</comments>
+      <pubDate>Tue, 29 Dec 2026 17:08:27 +0000</pubDate>
+      <dc:creator>u/Physical_Escape_3424</dc:creator>
+      <category>General Question</category>
+      <description>i’m an Interactive Brokers customer in Canada. Early on December 11, while I was asleep, more than 670 transactions took place in my account without my authorization in my TFSA account. My registered email address was also changed without my consent. I had two-factor authentication (2FA) enabled and normally used Face ID to access IBKR on my iPhone.
+
+I strongly believe i did not click on any phishing emails , i don't access my emails regularly and as part of my job i do get training on cyberattacks every quarter so i am full aware of these incidents.
+
+I did not shared my passwords with anyone either.
+
+I was the one who noticed the activity and called IBKR to ask them to stop it. I hadn’t received a warning from IBKR about the trading before I called. Around the same time, I received a Google notification about a denied login attempt ( i already had both passkey and 2fa on my gmail account back in 2017) . I don’t know whether the two events were connected.
+
+Later  after this incident i also got gmail login activity for last 1 year through google takeouts and i did not find any unauthorized logins on gmail. I also had other bank apps on same phone but not of them got hacked.
+
+I’m concerned that IBKR may have been negligent in monitoring and responding to the activity. Three questions in particular remain unanswered for me:
+
+- How did someone gain access to my account with 2FA enabled? Do IBKR’s records show a new login and a 2FA approval, or activity through an existing session?
+
+- What verification took place when my registered email address was changed, and was any notice sent to my original address?
+
+- Did the volume of transactions trigger an internal alert? If so, when did IBKR act on it? If it didn’t, why did this activity go unflagged until I called?
+
+I’ve reported the incident to IBKR, the Canadian Investment Regulatory Organization (CIRO), and the police. I’ve also spoken with a litigation lawyer. I’m still looking for an explanation of what happened.
+
+Few days later after reporting this incident to IBKR , i got call from IBKR security team and asked me if i click on any phishing emails with WEQ  or did i receive any verification code to my email on Nov 23rd?
+
+i have verified all my gmail activity. i did not receive any verification on Nov 23rd, is it possible verification code might not delivered to email? how can i prove this incase they blame me ?
+
+with all these questions from them  , where do you think their investigation is leading to ?
+
+i am very confident i did not click on any phishing emails or did not received verification code on email.
+
+Further actions:
+
+i want to take this matter to my own hand and start investigation from my end  while waiting for IBKR to conclude on their investigation, any further leads on what else i should verify ?
+
+i will report to OBSI once IBKR concludes their investigation and if i am not satisfactory
+
+i am planning to escalate this to media.
+
+i am also planning to take this to court.
+
+what's your prediction on this outcome ? do you think IBKR tries to reject/partial or full settlement?
+
+If you’ve personally experienced unauthorized trading in an IBKR account, I’d like to hear from you, even if your case is already resolved. What first alerted you? Did IBKR contact you or did you have to call them? Did you receive a written explanation or reimbursement, either directly or after taking your complaint to the Ombudsman for Banking Services and Investments (OBSI)?
+
+Please comment or send me a Reddit message if you’re comfortable comparing experiences.</description>
+      <content:encoded><![CDATA[<p>i’m an Interactive Brokers customer in Canada. Early on December 11, while I was asleep, more than 670 transactions took place in my account without my authorization in my TFSA account. My registered email address was also changed without my consent. I had two-factor authentication (2FA) enabled and normally used Face ID to access IBKR on my iPhone.</p>
+<p>I strongly believe i did not click on any phishing emails , i don&#x27;t access my emails regularly and as part of my job i do get training on cyberattacks every quarter so i am full aware of these incidents.</p>
+<p>I did not shared my passwords with anyone either.</p>
+<p>I was the one who noticed the activity and called IBKR to ask them to stop it. I hadn’t received a warning from IBKR about the trading before I called. Around the same time, I received a Google notification about a denied login attempt ( i already had both passkey and 2fa on my gmail account back in 2017) . I don’t know whether the two events were connected.</p>
+<p>Later  after this incident i also got gmail login activity for last 1 year through google takeouts and i did not find any unauthorized logins on gmail. I also had other bank apps on same phone but not of them got hacked.</p>
+<p>I’m concerned that IBKR may have been negligent in monitoring and responding to the activity. Three questions in particular remain unanswered for me:</p>
+<p>- How did someone gain access to my account with 2FA enabled? Do IBKR’s records show a new login and a 2FA approval, or activity through an existing session?</p>
+<p>- What verification took place when my registered email address was changed, and was any notice sent to my original address?</p>
+<p>- Did the volume of transactions trigger an internal alert? If so, when did IBKR act on it? If it didn’t, why did this activity go unflagged until I called?</p>
+<p>I’ve reported the incident to IBKR, the Canadian Investment Regulatory Organization (CIRO), and the police. I’ve also spoken with a litigation lawyer. I’m still looking for an explanation of what happened.</p>
+<p>Few days later after reporting this incident to IBKR , i got call from IBKR security team and asked me if i click on any phishing emails with WEQ  or did i receive any verification code to my email on Nov 23rd?</p>
+<p>i have verified all my gmail activity. i did not receive any verification on Nov 23rd, is it possible verification code might not delivered to email? how can i prove this incase they blame me ?</p>
+<p>with all these questions from them  , where do you think their investigation is leading to ?</p>
+<p>i am very confident i did not click on any phishing emails or did not received verification code on email.</p>
+<p>Further actions:</p>
+<p>i want to take this matter to my own hand and start investigation from my end  while waiting for IBKR to conclude on their investigation, any further leads on what else i should verify ?</p>
+<p>i will report to OBSI once IBKR concludes their investigation and if i am not satisfactory</p>
+<p>i am planning to escalate this to media.</p>
+<p>i am also planning to take this to court.</p>
+<p>what&#x27;s your prediction on this outcome ? do you think IBKR tries to reject/partial or full settlement?</p>
+<p>If you’ve personally experienced unauthorized trading in an IBKR account, I’d like to hear from you, even if your case is already resolved. What first alerted you? Did IBKR contact you or did you have to call them? Did you receive a written explanation or reimbursement, either directly or after taking your complaint to the Ombudsman for Banking Services and Investments (OBSI)?</p>
+<p>Please comment or send me a Reddit message if you’re comfortable comparing experiences.</p>
+<p><a href="https://www.reddit.com/r/interactivebrokers/comments/1ywlae2/ibkr_canada_has_anyone_else_had_unauthorized/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cybersecurity and IBKR</title>
+      <link>https://www.reddit.com/r/interactivebrokers/comments/1yurbsk/cybersecurity_and_ibkr/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/interactivebrokers/comments/1yurbsk/cybersecurity_and_ibkr/</guid>
+      <comments>https://www.reddit.com/r/interactivebrokers/comments/1yurbsk/cybersecurity_and_ibkr/</comments>
+      <pubDate>Sun, 27 Dec 2026 12:28:25 +0000</pubDate>
+      <dc:creator>u/Ok_Knowledge_4977</dc:creator>
+      <category>General Question</category>
+      <description>With the rampant cybersecurity breach happening worldwide, banks, gov services getting hacked, how is IBKR responding to These threats?
+
+I am not sure but it is only a matter of time.
+
+Btw I am outside the US if that matters.</description>
+      <content:encoded><![CDATA[<p>With the rampant cybersecurity breach happening worldwide, banks, gov services getting hacked, how is IBKR responding to These threats?</p>
+<p>I am not sure but it is only a matter of time.</p>
+<p>Btw I am outside the US if that matters.</p>
+<p><a href="https://www.reddit.com/r/interactivebrokers/comments/1yurbsk/cybersecurity_and_ibkr/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Has anyone connected AI to their brokerage account?</title>
+      <link>https://www.reddit.com/r/interactivebrokers/comments/1yg0omz/has_anyone_connected_ai_to_their_brokerage_account/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/interactivebrokers/comments/1yg0omz/has_anyone_connected_ai_to_their_brokerage_account/</guid>
+      <comments>https://www.reddit.com/r/interactivebrokers/comments/1yg0omz/has_anyone_connected_ai_to_their_brokerage_account/</comments>
+      <pubDate>Tue, 08 Dec 2026 15:56:08 +0000</pubDate>
+      <dc:creator>u/juggman00</dc:creator>
+      <category>General Question</category>
+      <description>Hey traders! Has anyone here connected AI to their brokerage account? Curious to hear your experience. Did you use ChatGPT or Claude, and which one worked better for you?</description>
+      <content:encoded><![CDATA[<p>Hey traders! Has anyone here connected AI to their brokerage account? Curious to hear your experience. Did you use ChatGPT or Claude, and which one worked better for you?</p>
+<p><a href="https://www.reddit.com/r/interactivebrokers/comments/1yg0omz/has_anyone_connected_ai_to_their_brokerage_account/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Just did my first purchase</title>
+      <link>https://www.reddit.com/r/interactivebrokers/comments/1yx7a43/just_did_my_first_purchase/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/interactivebrokers/comments/1yx7a43/just_did_my_first_purchase/</guid>
+      <comments>https://www.reddit.com/r/interactivebrokers/comments/1yx7a43/just_did_my_first_purchase/</comments>
+      <pubDate>Wed, 30 Dec 2026 10:47:59 +0000</pubDate>
+      <dc:creator>u/anvorguesa1</dc:creator>
+      <category>Fees, Commissions, Market Data</category>
+      <description>Just did my first purchase</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/xbbzdc0jfoai1.jpeg" alt="Just did my first purchase"></p>
+<p><a href="https://www.reddit.com/r/interactivebrokers/comments/1yx7a43/just_did_my_first_purchase/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/xbbzdc0jfoai1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/xbbzdc0jfoai1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/xbbzdc0jfoai1.jpeg"/>
+    </item>
+    <item>
+      <title>IBKR starts 24/7 US Stock Trading</title>
+      <link>https://www.reddit.com/r/interactivebrokers/comments/1ynjtf0/ibkr_starts_247_us_stock_trading/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/interactivebrokers/comments/1ynjtf0/ibkr_starts_247_us_stock_trading/</guid>
+      <comments>https://www.reddit.com/r/interactivebrokers/comments/1ynjtf0/ibkr_starts_247_us_stock_trading/</comments>
+      <pubDate>Fri, 18 Dec 2026 01:58:42 +0000</pubDate>
+      <dc:creator>u/FrankMartinTransport</dc:creator>
+      <category>Trading &amp; Technicals</category>
+      <description>Received the following email:
+
+Interactive Brokers has extended US stock trading to weekends. Clients will be able to trade eligible US stocks from Friday 8:00 pm ET until Monday 8:00 pm ET, in addition to our existing weeknight sessions. Weekend orders are routed automatically through SMART to Bruce Markets ATS, a US alternative trading system. Note, orders cannot be routed to Bruce Markets ATS directly.
+
+Regular = Mon - Fri, 9:30 am - 4:00 pm
+
+Extended (23/5) = Sun 9:00 pm – Fri 8:00 pm, including pre-market and post-market
+
+24/7 Trading = Fri 8:00 pm – Mon 8:00 pm, including weekends, and weeknights from 8:00 pm</description>
+      <content:encoded><![CDATA[<p>Received the following email:</p>
+<p>Interactive Brokers has extended US stock trading to weekends. Clients will be able to trade eligible US stocks from Friday 8:00 pm ET until Monday 8:00 pm ET, in addition to our existing weeknight sessions. Weekend orders are routed automatically through SMART to Bruce Markets ATS, a US alternative trading system. Note, orders cannot be routed to Bruce Markets ATS directly.</p>
+<p>Regular = Mon - Fri, 9:30 am - 4:00 pm</p>
+<p>Extended (23/5) = Sun 9:00 pm – Fri 8:00 pm, including pre-market and post-market</p>
+<p>24/7 Trading = Fri 8:00 pm – Mon 8:00 pm, including weekends, and weeknights from 8:00 pm</p>
+<p><a href="https://www.reddit.com/r/interactivebrokers/comments/1ynjtf0/ibkr_starts_247_us_stock_trading/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Not seeing the 23/5 Trading Hours</title>
+      <link>https://www.reddit.com/r/interactivebrokers/comments/1yeyxrp/not_seeing_the_235_trading_hours/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/interactivebrokers/comments/1yeyxrp/not_seeing_the_235_trading_hours/</guid>
+      <comments>https://www.reddit.com/r/interactivebrokers/comments/1yeyxrp/not_seeing_the_235_trading_hours/</comments>
+      <pubDate>Mon, 07 Dec 2026 09:25:41 +0000</pubDate>
+      <dc:creator>u/Boring_Career2394</dc:creator>
+      <category>General Question</category>
+      <description>Hey guys,
+
+It was expected that NYSE and Nasdaq change their trading hours to a 23/5 starting on the 6th of Decemeber and IBKR has posted these changes as well as updated their app mentioning the same.
+
+However, when I access my portfolio, stocks still show up as outside RTH.
+
+Anybody experiencing the same?
+
+https://www.ibkrguides.com/releasenotes/mobile-android-2026.htm
+
+https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html?__source=androidappshare</description>
+      <content:encoded><![CDATA[<p>Hey guys,</p>
+<p>It was expected that NYSE and Nasdaq change their trading hours to a 23/5 starting on the 6th of Decemeber and IBKR has posted these changes as well as updated their app mentioning the same.</p>
+<p>However, when I access my portfolio, stocks still show up as outside RTH.</p>
+<p>Anybody experiencing the same?</p>
+<p>https://www.ibkrguides.com/releasenotes/mobile-android-2026.htm</p>
+<p>https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html?__source=androidappshare</p>
+<p><a href="https://www.reddit.com/r/interactivebrokers/comments/1yeyxrp/not_seeing_the_235_trading_hours/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>IBKR just randomly wiped my entire watchlist for the second time in two weeks.</title>
+      <link>https://www.reddit.com/r/interactivebrokers/comments/1yib9s6/ibkr_just_randomly_wiped_my_entire_watchlist_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/interactivebrokers/comments/1yib9s6/ibkr_just_randomly_wiped_my_entire_watchlist_for/</guid>
+      <comments>https://www.reddit.com/r/interactivebrokers/comments/1yib9s6/ibkr_just_randomly_wiped_my_entire_watchlist_for/</comments>
+      <pubDate>Fri, 11 Dec 2026 13:17:25 +0000</pubDate>
+      <dc:creator>u/greenrabbitears</dc:creator>
+      <category>General Question</category>
+      <description>IBKR just randomly wiped my entire watchlist for the second time in two weeks.</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/az7kotj7kx6i1.png" alt="IBKR just randomly wiped my entire watchlist for the second time in two weeks."></p>
+<p><a href="https://www.reddit.com/r/interactivebrokers/comments/1yib9s6/ibkr_just_randomly_wiped_my_entire_watchlist_for/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/az7kotj7kx6i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/az7kotj7kx6i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/az7kotj7kx6i1.png"/>
+    </item>
+    <item>
+      <title>Phone stolen – Unable to migrate IB Key to new device despite having the same phone number</title>
+      <link>https://www.reddit.com/r/interactivebrokers/comments/1yh1nek/phone_stolen_unable_to_migrate_ib_key_to_new/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/interactivebrokers/comments/1yh1nek/phone_stolen_unable_to_migrate_ib_key_to_new/</guid>
+      <comments>https://www.reddit.com/r/interactivebrokers/comments/1yh1nek/phone_stolen_unable_to_migrate_ib_key_to_new/</comments>
+      <pubDate>Wed, 09 Dec 2026 21:37:39 +0000</pubDate>
+      <dc:creator>u/Jovamoon</dc:creator>
+      <category>Account Question</category>
+      <description>Hi everyone,
+
+My phone was recently stolen, and I'm trying to regain access to my Interactive Brokers account on my new Android device.
+
+I have already recovered my original phone number and can receive SMS messages normally. I also know my IBKR username and password.
+
+However, when I try to log in, the app only offers two authentication methods:
+
+IB Key
+
+IB Key
+
+Mobile Authenticator app
+
+Mobile Authenticator app
+
+When I select IB Key, I receive a challenge code and am asked to generate a response code using my primary authentication device, which is unfortunately the stolen phone.
+
+I've checked the official IBKR instructions, but neither the "Migrate IB Key" nor the "Recover Setup" option appears anywhere in my app.
+
+Has anyone experienced this issue recently? Is there any way to reset or migrate IB Key using SMS verification without access to the original device?
+
+Is contacting customer support by phone the only solution? (im from overseas, not US based)
+
+Any help would be greatly appreciated. Thank you!</description>
+      <content:encoded><![CDATA[<p>Hi everyone,</p>
+<p>My phone was recently stolen, and I&#x27;m trying to regain access to my Interactive Brokers account on my new Android device.</p>
+<p>I have already recovered my original phone number and can receive SMS messages normally. I also know my IBKR username and password.</p>
+<p>However, when I try to log in, the app only offers two authentication methods:</p>
+<p>IB Key</p>
+<p>IB Key</p>
+<p>Mobile Authenticator app</p>
+<p>Mobile Authenticator app</p>
+<p>When I select IB Key, I receive a challenge code and am asked to generate a response code using my primary authentication device, which is unfortunately the stolen phone.</p>
+<p>I&#x27;ve checked the official IBKR instructions, but neither the &quot;Migrate IB Key&quot; nor the &quot;Recover Setup&quot; option appears anywhere in my app.</p>
+<p>Has anyone experienced this issue recently? Is there any way to reset or migrate IB Key using SMS verification without access to the original device?</p>
+<p>Is contacting customer support by phone the only solution? (im from overseas, not US based)</p>
+<p>Any help would be greatly appreciated. Thank you!</p>
+<p><a href="https://www.reddit.com/r/interactivebrokers/comments/1yh1nek/phone_stolen_unable_to_migrate_ib_key_to_new/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>iOS widget for Interactive Brokers / IBKR</title>
+      <link>https://www.reddit.com/r/interactivebrokers/comments/1yfqb5f/ios_widget_for_interactive_brokers_ibkr/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/interactivebrokers/comments/1yfqb5f/ios_widget_for_interactive_brokers_ibkr/</guid>
+      <comments>https://www.reddit.com/r/interactivebrokers/comments/1yfqb5f/ios_widget_for_interactive_brokers_ibkr/</comments>
+      <pubDate>Tue, 08 Dec 2026 06:27:57 +0000</pubDate>
+      <dc:creator>u/BlacksmithDue1205</dc:creator>
+      <category>General Question</category>
+      <description>iOS widget for Interactive Brokers / IBKR</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/4fegia035a6i1.jpeg" alt="iOS widget for Interactive Brokers / IBKR"></p>
+<p><a href="https://www.reddit.com/r/interactivebrokers/comments/1yfqb5f/ios_widget_for_interactive_brokers_ibkr/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/4fegia035a6i1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/4fegia035a6i1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/4fegia035a6i1.jpeg"/>
+    </item>
+  </channel>
+</rss>

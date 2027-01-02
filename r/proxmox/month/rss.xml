@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/Proxmox: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/Proxmox/top/?t=month</link>
+    <description>The highest-scoring posts on r/Proxmox over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/Proxmox</category>
+    <lastBuildDate>Fri, 01 Jan 2027 22:46:45 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/proxmox/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>CVE-2026-158251: Critical Proxmox CVE where network-only role could get root on every node</title>
+      <link>https://www.reddit.com/r/Proxmox/comments/1yrv3vf/cve2026158251_critical_proxmox_cve_where/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Proxmox/comments/1yrv3vf/cve2026158251_critical_proxmox_cve_where/</guid>
+      <comments>https://www.reddit.com/r/Proxmox/comments/1yrv3vf/cve2026158251_critical_proxmox_cve_where/</comments>
+      <pubDate>Wed, 23 Dec 2026 14:48:18 +0000</pubDate>
+      <dc:creator>u/PriorPuzzleheaded880</dc:creator>
+      <category>Security</category>
+      <description>CVE-2026-158251: Critical Proxmox CVE where network-only role could get root on every node</description>
+      <content:encoded><![CDATA[<p><a href="https://escape.tech/blog/escape-research-command-injection-proxmox-cve-2026-158251/">escape.tech</a></p>
+<p><a href="https://www.reddit.com/r/Proxmox/comments/1yrv3vf/cve2026158251_critical_proxmox_cve_where/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>ProxCloud: turn your Proxmox VE cluster into a self-service private cloud, with projects, quotas and usage billing (open source, Apache-2.0)</title>
+      <link>https://www.reddit.com/r/Proxmox/comments/1yeodar/proxcloud_turn_your_proxmox_ve_cluster_into_a/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Proxmox/comments/1yeodar/proxcloud_turn_your_proxmox_ve_cluster_into_a/</guid>
+      <comments>https://www.reddit.com/r/Proxmox/comments/1yeodar/proxcloud_turn_your_proxmox_ve_cluster_into_a/</comments>
+      <pubDate>Sun, 06 Dec 2026 23:51:01 +0000</pubDate>
+      <dc:creator>u/Perfect-Category-470</dc:creator>
+      <category>Community Showcase!</category>
+      <description>ProxCloud: turn your Proxmox VE cluster into a self-service private cloud, with projects, quotas and usage billing (open source, Apache-2.0)</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/xqxm5d72116i1.gif" alt="ProxCloud: turn your Proxmox VE cluster into a self-service private cloud, with projects, quotas and usage billing (open source, Apache-2.0)"></p>
+<p><a href="https://www.reddit.com/r/Proxmox/comments/1yeodar/proxcloud_turn_your_proxmox_ve_cluster_into_a/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/xqxm5d72116i1.gif" length="0" type="image/gif"/>
+      <media:content url="https://i.redd.it/xqxm5d72116i1.gif" medium="image" type="image/gif"/>
+      <media:thumbnail url="https://i.redd.it/xqxm5d72116i1.gif"/>
+    </item>
+    <item>
+      <title>Moved Docker Containers from VMs to LXCs, and memory usage went way down</title>
+      <link>https://www.reddit.com/r/Proxmox/comments/1yfy8za/moved_docker_containers_from_vms_to_lxcs_and/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Proxmox/comments/1yfy8za/moved_docker_containers_from_vms_to_lxcs_and/</guid>
+      <comments>https://www.reddit.com/r/Proxmox/comments/1yfy8za/moved_docker_containers_from_vms_to_lxcs_and/</comments>
+      <pubDate>Tue, 08 Dec 2026 14:11:56 +0000</pubDate>
+      <dc:creator>u/jbarr107</dc:creator>
+      <category>Homelab</category>
+      <description>This may be obvious to many, but it completely shifted the direction of my homelab.
+
+I wanted to increase RAM on my Proxmox VE homelab server from 32 GB to 48 or 64 GB, but I certainly wasn't excited about the cost. The server was consistently at about 85-90% memory usage.
+
+After reviewing my setup, I decided to redeploy two sizable Debian VMs hosting Docker Containers as three LXCs, separating the Docker Containers into more useful groups. After setting everything up, testing, and removing the original VM, my memory usage dropped to about 60%. This leaves me with plenty of room to grow without spending anything. (CPU usage is also down slightly, though that was never an issue.)
+
+YMMV, of course, and while this scenario has its pros and cons, everything is stable, reliable, and very performant.</description>
+      <content:encoded><![CDATA[<p>This may be obvious to many, but it completely shifted the direction of my homelab.</p>
+<p>I wanted to increase RAM on my Proxmox VE homelab server from 32 GB to 48 or 64 GB, but I certainly wasn&#x27;t excited about the cost. The server was consistently at about 85-90% memory usage.</p>
+<p>After reviewing my setup, I decided to redeploy two sizable Debian VMs hosting Docker Containers as three LXCs, separating the Docker Containers into more useful groups. After setting everything up, testing, and removing the original VM, my memory usage dropped to about 60%. This leaves me with plenty of room to grow without spending anything. (CPU usage is also down slightly, though that was never an issue.)</p>
+<p>YMMV, of course, and while this scenario has its pros and cons, everything is stable, reliable, and very performant.</p>
+<p><a href="https://www.reddit.com/r/Proxmox/comments/1yfy8za/moved_docker_containers_from_vms_to_lxcs_and/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Veeam adds support for Proxmox v9.3</title>
+      <link>https://www.reddit.com/r/Proxmox/comments/1ys59qd/veeam_adds_support_for_proxmox_v93/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Proxmox/comments/1ys59qd/veeam_adds_support_for_proxmox_v93/</guid>
+      <comments>https://www.reddit.com/r/Proxmox/comments/1ys59qd/veeam_adds_support_for_proxmox_v93/</comments>
+      <pubDate>Wed, 23 Dec 2026 21:58:30 +0000</pubDate>
+      <dc:creator>u/xXNorthXx</dc:creator>
+      <category>Enterprise</category>
+      <description>Veeam adds support for Proxmox v9.3</description>
+      <content:encoded><![CDATA[<p><a href="https://helpcenter.veeam.com/docs/vbr/userguide/platform_support_proxmox.html?ver=13">helpcenter.veeam.com</a></p>
+<p><a href="https://www.reddit.com/r/Proxmox/comments/1ys59qd/veeam_adds_support_for_proxmox_v93/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Proxmox VE &amp;lt;= 9.3: hypervisor takeover from a container or VM console</title>
+      <link>https://www.reddit.com/r/Proxmox/comments/1yrp4fo/proxmox_ve_lt_93_hypervisor_takeover_from_a/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Proxmox/comments/1yrp4fo/proxmox_ve_lt_93_hypervisor_takeover_from_a/</guid>
+      <comments>https://www.reddit.com/r/Proxmox/comments/1yrp4fo/proxmox_ve_lt_93_hypervisor_takeover_from_a/</comments>
+      <pubDate>Wed, 23 Dec 2026 09:19:18 +0000</pubDate>
+      <dc:creator>u/DerBootsMann</dc:creator>
+      <category>Design</category>
+      <description>Proxmox VE &amp;lt;= 9.3: hypervisor takeover from a container or VM console</description>
+      <content:encoded><![CDATA[<p><a href="https://johnjean.io/advisories/proxmox-ve-hypervisor-takeover-from-console/">johnjean.io</a></p>
+<p><a href="https://www.reddit.com/r/Proxmox/comments/1yrp4fo/proxmox_ve_lt_93_hypervisor_takeover_from_a/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>AutoRPO's Free Community Edition for Homelabs</title>
+      <link>https://www.reddit.com/r/Proxmox/comments/1ykhffh/autorpos_free_community_edition_for_homelabs/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Proxmox/comments/1ykhffh/autorpos_free_community_edition_for_homelabs/</guid>
+      <comments>https://www.reddit.com/r/Proxmox/comments/1ykhffh/autorpos_free_community_edition_for_homelabs/</comments>
+      <pubDate>Mon, 14 Dec 2026 07:53:18 +0000</pubDate>
+      <dc:creator>u/bblueue</dc:creator>
+      <category>Community Showcase!</category>
+      <description>AutoRPO's Free Community Edition for Homelabs</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/xioxeypfch7i1.png" alt="AutoRPO&#x27;s Free Community Edition for Homelabs"></p>
+<p><a href="https://www.reddit.com/r/Proxmox/comments/1ykhffh/autorpos_free_community_edition_for_homelabs/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/xioxeypfch7i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/xioxeypfch7i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/xioxeypfch7i1.png"/>
+    </item>
+    <item>
+      <title>Win 11 VM upgrade 24H2... Health Check Fails - QEMU Virtual CPU version 2.5+</title>
+      <link>https://www.reddit.com/r/Proxmox/comments/1yv7dbs/win_11_vm_upgrade_24h2_health_check_fails_qemu/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Proxmox/comments/1yv7dbs/win_11_vm_upgrade_24h2_health_check_fails_qemu/</guid>
+      <comments>https://www.reddit.com/r/Proxmox/comments/1yv7dbs/win_11_vm_upgrade_24h2_health_check_fails_qemu/</comments>
+      <pubDate>Mon, 28 Dec 2026 00:22:31 +0000</pubDate>
+      <dc:creator>u/entilza05</dc:creator>
+      <category>Question</category>
+      <description>Win 11 VM upgrade 24H2... Health Check Fails - QEMU Virtual CPU version 2.5+</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/2mvtlldz17ai1.png" alt="Win 11 VM upgrade 24H2... Health Check Fails - QEMU Virtual CPU version 2.5+"></p>
+<p><a href="https://www.reddit.com/r/Proxmox/comments/1yv7dbs/win_11_vm_upgrade_24h2_health_check_fails_qemu/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/2mvtlldz17ai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/2mvtlldz17ai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/2mvtlldz17ai1.png"/>
+    </item>
+    <item>
+      <title>Update: PVE-UPS 4.5: simulate a power outage before it happens, replay one afterwards, and e-mail notifications are back</title>
+      <link>https://www.reddit.com/r/Proxmox/comments/1yfbqm1/update_pveups_45_simulate_a_power_outage_before/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Proxmox/comments/1yfbqm1/update_pveups_45_simulate_a_power_outage_before/</guid>
+      <comments>https://www.reddit.com/r/Proxmox/comments/1yfbqm1/update_pveups_45_simulate_a_power_outage_before/</comments>
+      <pubDate>Mon, 07 Dec 2026 19:10:39 +0000</pubDate>
+      <dc:creator>u/1FFin</dc:creator>
+      <category>Community Showcase!</category>
+      <description>Update: PVE-UPS 4.5: simulate a power outage before it happens, replay one afterwards, and e-mail notifications are back</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/swuoaxy8s66i1.jpeg" alt="Update: PVE-UPS 4.5: simulate a power outage before it happens, replay one afterwards, and e-mail notifications are back"></p>
+<p><a href="https://www.reddit.com/r/Proxmox/comments/1yfbqm1/update_pveups_45_simulate_a_power_outage_before/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/swuoaxy8s66i1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/swuoaxy8s66i1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/swuoaxy8s66i1.jpeg"/>
+    </item>
+    <item>
+      <title>When to use LXC containers or Docker?</title>
+      <link>https://www.reddit.com/r/Proxmox/comments/1yl9mtp/when_to_use_lxc_containers_or_docker/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Proxmox/comments/1yl9mtp/when_to_use_lxc_containers_or_docker/</guid>
+      <comments>https://www.reddit.com/r/Proxmox/comments/1yl9mtp/when_to_use_lxc_containers_or_docker/</comments>
+      <pubDate>Tue, 15 Dec 2026 06:32:04 +0000</pubDate>
+      <dc:creator>u/steakhutzeee</dc:creator>
+      <category>Question</category>
+      <description>Hi! I'm in the process of building my first Proxmox server and reading the docs.
+
+Would like to ask about when to use an LXC container and when to use Docker.
+
+I see there are handy helper scripts for basically everything I usually have on my stack like qBIttorrent, Immich, Paperless-ngx and others to sping up LXC containers easily.
+
+But why and more importantly, when, should I use Docker instead of an LXC container?
+
+Thank you!</description>
+      <content:encoded><![CDATA[<p>Hi! I&#x27;m in the process of building my first Proxmox server and reading the docs.</p>
+<p>Would like to ask about when to use an LXC container and when to use Docker.</p>
+<p>I see there are handy helper scripts for basically everything I usually have on my stack like qBIttorrent, Immich, Paperless-ngx and others to sping up LXC containers easily.</p>
+<p>But why and more importantly, when, should I use Docker instead of an LXC container?</p>
+<p>Thank you!</p>
+<p><a href="https://www.reddit.com/r/Proxmox/comments/1yl9mtp/when_to_use_lxc_containers_or_docker/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Recommended Hardware for Proxmox</title>
+      <link>https://www.reddit.com/r/Proxmox/comments/1yprabd/recommended_hardware_for_proxmox/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Proxmox/comments/1yprabd/recommended_hardware_for_proxmox/</guid>
+      <comments>https://www.reddit.com/r/Proxmox/comments/1yprabd/recommended_hardware_for_proxmox/</comments>
+      <pubDate>Sun, 20 Dec 2026 22:50:36 +0000</pubDate>
+      <dc:creator>u/Fireman86336</dc:creator>
+      <category>Question</category>
+      <description>I work for a non-profit 911 EMS company.  We have been operating on a Dell Poweredge R730 with the vSphere 8 Essentials License.  I'm looking to upgrade to the newest version so i reached out to Broadcom and CDW to get a price for support.  After some back and forth, they came back with the lowest plan they offer:
+
+VMware vSphere Express Subscription License 128 cores = $10,536.58
+
+It doesn't matter if you have 128 Cores or 10 cores, that's the price.  I run 3 VMs on this server so that cost is not even worth it.
+
+My question is, what would be a decent server to purchase to install proxmox onto then migrate the servers over.  I'm very familiar with Proxmox as i use it at home, im just looking for recommendations on hardware and maybe a site to purchase from.</description>
+      <content:encoded><![CDATA[<p>I work for a non-profit 911 EMS company.  We have been operating on a Dell Poweredge R730 with the vSphere 8 Essentials License.  I&#x27;m looking to upgrade to the newest version so i reached out to Broadcom and CDW to get a price for support.  After some back and forth, they came back with the lowest plan they offer:</p>
+<p>VMware vSphere Express Subscription License 128 cores = $10,536.58</p>
+<p>It doesn&#x27;t matter if you have 128 Cores or 10 cores, that&#x27;s the price.  I run 3 VMs on this server so that cost is not even worth it.</p>
+<p>My question is, what would be a decent server to purchase to install proxmox onto then migrate the servers over.  I&#x27;m very familiar with Proxmox as i use it at home, im just looking for recommendations on hardware and maybe a site to purchase from.</p>
+<p><a href="https://www.reddit.com/r/Proxmox/comments/1yprabd/recommended_hardware_for_proxmox/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

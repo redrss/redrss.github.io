@@ -1,0 +1,724 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/uBlockOrigin: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/uBlockOrigin/top/?t=month</link>
+    <description>The highest-scoring posts on r/uBlockOrigin over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/uBlockOrigin</category>
+    <lastBuildDate>Sat, 02 Jan 2027 17:23:47 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/ublockorigin/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Any way to bypass this?</title>
+      <link>https://www.reddit.com/r/uBlockOrigin/comments/1yftcxk/any_way_to_bypass_this/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/uBlockOrigin/comments/1yftcxk/any_way_to_bypass_this/</guid>
+      <comments>https://www.reddit.com/r/uBlockOrigin/comments/1yftcxk/any_way_to_bypass_this/</comments>
+      <pubDate>Tue, 08 Dec 2026 09:36:58 +0000</pubDate>
+      <dc:creator>u/Zygarde_1998</dc:creator>
+      <category>Answered (No)</category>
+      <description>Any way to bypass this?</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/dnozhl9q2b6i1.png" alt="Any way to bypass this?"></p>
+<p><a href="https://www.reddit.com/r/uBlockOrigin/comments/1yftcxk/any_way_to_bypass_this/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/dnozhl9q2b6i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/dnozhl9q2b6i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/dnozhl9q2b6i1.png"/>
+    </item>
+    <item>
+      <title>Really cool to see uBO's ClickFix protection in action</title>
+      <link>https://www.reddit.com/r/uBlockOrigin/comments/1ycapl7/really_cool_to_see_ubos_clickfix_protection_in/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/uBlockOrigin/comments/1ycapl7/really_cool_to_see_ubos_clickfix_protection_in/</guid>
+      <comments>https://www.reddit.com/r/uBlockOrigin/comments/1ycapl7/really_cool_to_see_ubos_clickfix_protection_in/</comments>
+      <pubDate>Fri, 04 Dec 2026 00:55:52 +0000</pubDate>
+      <dc:creator>u/Shot-Inevitable7524</dc:creator>
+      <category>uBO Appreciation Post</category>
+      <description>Really cool to see uBO's ClickFix protection in action</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/3a1tweftxf5i1.png" alt="Really cool to see uBO&#x27;s ClickFix protection in action"></p>
+<p><a href="https://www.reddit.com/r/uBlockOrigin/comments/1ycapl7/really_cool_to_see_ubos_clickfix_protection_in/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/3a1tweftxf5i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/3a1tweftxf5i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/3a1tweftxf5i1.png"/>
+    </item>
+    <item>
+      <title>uBlock Origin (uBO) 1.78.* Announcement Thread</title>
+      <link>https://www.reddit.com/r/uBlockOrigin/comments/1yq2hdk/ublock_origin_ubo_178_announcement_thread/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/uBlockOrigin/comments/1yq2hdk/ublock_origin_ubo_178_announcement_thread/</guid>
+      <comments>https://www.reddit.com/r/uBlockOrigin/comments/1yq2hdk/ublock_origin_ubo_178_announcement_thread/</comments>
+      <pubDate>Mon, 21 Dec 2026 09:10:11 +0000</pubDate>
+      <dc:creator>u/RraaLL</dc:creator>
+      <category>News</category>
+      <description>New minimum browser requirements: Firefox 128, chromium 119.
+
+https://github.com/gorhill/uBlock/releases/tag/1.78.2
+
+[snfe] Fix regression for long patterns with uppercase characters
+
+[snfe] Fix regression for long patterns with uppercase characters
+
+Fix trusted status of about:blank and other such pages
+
+Fix trusted status of about:blank and other such pages
+
+Fix "Illegal invocation" when trapping native accessor properties
+
+Fix "Illegal invocation" when trapping native accessor properties
+
+https://github.com/gorhill/uBlock/releases/tag/1.78.0
+
+[chromium] Set minimum version of Chromium to 119
+
+[chromium] Set minimum version of Chromium to 119
+
+Add zee-media-video scriptlet
+
+Add zee-media-video scriptlet
+
+Add new static filter class for long patterns
+
+Add new static filter class for long patterns
+
+Do not replace contentWindow of cross-origin frames in trusted-prevent-dom-bypass by @rigaz29
+
+Do not replace contentWindow of cross-origin frames in trusted-prevent-dom-bypass by @rigaz29
+
+Handle frames nested in the inserted nodes in trusted-prevent-dom-bypass by @rigaz29
+
+Handle frames nested in the inserted nodes in trusted-prevent-dom-bypass by @rigaz29
+
+Drop WASM support
+
+Drop WASM support
+
+Improve trusted-prevent-dom-bypass scriptlet
+
+Improve trusted-prevent-dom-bypass scriptlet
+
+[security] Ensure usage of untainted BroadcastChannel.prototype.postMessage
+
+[security] Ensure usage of untainted BroadcastChannel.prototype.postMessage
+
+Improve trusted-replace-argument scriptlet
+
+Improve trusted-replace-argument scriptlet
+
+Dynamically import modules which may not be needed
+
+Dynamically import modules which may not be needed
+
+[picker] Do not use self.crypto.raondomUUID() for random attribute name
+
+[picker] Do not use self.crypto.raondomUUID() for random attribute name
+
+Use Pi-hole version for "Phishing URL Blocklist"
+
+Use Pi-hole version for "Phishing URL Blocklist"
+
+Use Pi-hole version for "Online Malicious URL Blocklist"
+
+Use Pi-hole version for "Online Malicious URL Blocklist"
+
+[firefox][perf] Do not serialize selfies saved to storage.local by @steven-se
+
+[firefox][perf] Do not serialize selfies saved to storage.local by @steven-se
+
+[perf] Only collect request headers where requestheader= filters can match by @dumbmoron
+
+[perf] Only collect request headers where requestheader= filters can match by @dumbmoron
+
+[css-tree] Update css-tree library to version 3.2.1 (from 2.2.1)
+
+[css-tree] Update css-tree library to version 3.2.1 (from 2.2.1)
+
+[no-scripting] Increase block count when inline scripts are blocked
+
+[no-scripting] Increase block count when inline scripts are blocked
+
+Only own 1st-party allow rule can disable scriptlets
+
+Only own 1st-party allow rule can disable scriptlets
+
+Use built-in methods to compute checksums
+
+Use built-in methods to compute checksums
+
+Rewrite toolbar icon-related code
+
+Rewrite toolbar icon-related code
+
+Add ability to create multiple instances of static network filtering engine
+
+Add ability to create multiple instances of static network filtering engine
+
+[scriptlets] Fix packaging unused functions in generated content scripts
+
+[scriptlets] Fix packaging unused functions in generated content scripts
+
+[diff updater] Terminate if worker is not responding
+
+[diff updater] Terminate if worker is not responding
+
+Refactor network-related code
+
+Refactor network-related code
+
+[shims] Add fundingchoices-reject.js and transcend-reject.js resources by @ryanbr
+
+[shims] Add fundingchoices-reject.js and transcend-reject.js resources by @ryanbr
+
+Refactor messaging-related code
+
+Refactor messaging-related code
+
+[picker] Improve pairing logic and ensure dependencies are present
+
+[picker] Improve pairing logic and ensure dependencies are present
+
+Remove per-tab network request journaling
+
+Remove per-tab network request journaling
+
+Refactor contexts (tabs/frames) management
+
+Refactor contexts (tabs/frames) management
+
+[picker] Improve reliability of element picker launch
+
+[picker] Improve reliability of element picker launch
+
+[firefox] Set minimum version of Firefox to 128.0
+
+[firefox] Set minimum version of Firefox to 128.0
+
+Visit GitHub releases page for more information.
+
+Extension will be auto-updated after browser restart! (when available for your platform)
+
+If you want to update manually:
+
+Do NOT use links from the release page's "Assets" section - these are not signed.
+
+Do NOT use links from the release page's "Assets" section - these are not signed.
+
+Use your add-on store or links in release description on the GitHub releases page when they are available.
+    
+        
+      
+      Firefox will have a (signed) direct install link. Other browsers will link to their uBO extension store pages.
+
+Use your add-on store or links in release description on the GitHub releases page when they are available.
+
+Firefox will have a (signed) direct install link. Other browsers will link to their uBO extension store pages.
+
+Firefox will have a (signed) direct install link. Other browsers will link to their uBO extension store pages.
+
+In some cases, installation may be blocked until browser restart. This is protection against accidental mid-session reloads, Issue #717.
+
+In some cases, installation may be blocked until browser restart. This is protection against accidental mid-session reloads, Issue #717.
+
+Or force an update via Manage extensions:
+
+Firefox
+    
+        
+      
+      Firefox Add-ons (AMO) - Available since 21 Dec, 2026.
+    
+    
+      
+      uBO is a recommended extension on AMO, and as such it must undergo a formal code review each time a new version is published.
+
+Firefox
+
+Firefox Add-ons (AMO) - Available since 21 Dec, 2026.
+
+Firefox Add-ons (AMO) - Available since 21 Dec, 2026.
+
+uBO is a recommended extension on AMO, and as such it must undergo a formal code review each time a new version is published.
+
+uBO is a recommended extension on AMO, and as such it must undergo a formal code review each time a new version is published.
+
+Chromium
+    
+        
+      
+      Install the signed .crx file from GitHub releases, if your browser still allows MV2 installs. Chrome no longer does.
+    
+    
+      
+      Once installed, it should then update automatically for future releases. If the browser still supports MV2.
+
+Chromium
+
+Install the signed .crx file from GitHub releases, if your browser still allows MV2 installs. Chrome no longer does.
+
+Install the signed .crx file from GitHub releases, if your browser still allows MV2 installs. Chrome no longer does.
+
+Once installed, it should then update automatically for future releases. If the browser still supports MV2.
+
+Once installed, it should then update automatically for future releases. If the browser still supports MV2.
+
+Edge
+    
+        
+      
+      Edge Add-ons - Available since 21 Dec, 2026.
+    
+    
+      
+      Warning:  importing a profile from Chrome may cause issues.
+    
+        
+      
+      You may need to reinstall uBO on Edge to fix this.
+    
+    
+      
+      You can transfer your uBO config by creating and then restoring a backup at the bottom of uBO's Dashboard &gt; Settings.
+
+Edge
+
+Edge Add-ons - Available since 21 Dec, 2026.
+
+Edge Add-ons - Available since 21 Dec, 2026.
+
+Warning:  importing a profile from Chrome may cause issues.
+    
+        
+      
+      You may need to reinstall uBO on Edge to fix this.
+    
+    
+      
+      You can transfer your uBO config by creating and then restoring a backup at the bottom of uBO's Dashboard &gt; Settings.
+
+Warning:  importing a profile from Chrome may cause issues.
+
+You may need to reinstall uBO on Edge to fix this.
+
+You may need to reinstall uBO on Edge to fix this.
+
+You can transfer your uBO config by creating and then restoring a backup at the bottom of uBO's Dashboard &gt; Settings.
+
+You can transfer your uBO config by creating and then restoring a backup at the bottom of uBO's Dashboard &gt; Settings.
+
+Opera
+    
+        
+      
+      Opera add-ons - Available since 21 Dec, 2026.
+    
+    
+      
+      Usually, it's submitted a week after bug-free version is published in AMO.
+
+Opera
+
+Opera add-ons - Available since 21 Dec, 2026.
+
+Opera add-ons - Available since 21 Dec, 2026.
+
+Usually, it's submitted a week after bug-free version is published in AMO.
+
+Usually, it's submitted a week after bug-free version is published in AMO.
+
+Brave
+    
+        
+      
+      Brave now Self-Hosts uBO. It installs via a special setting and updates automatically or when prompted via the Extensions' Developer mode. After Brave updates the file on their servers.
+    
+    
+      
+      If you installed it via CWS, it's best to make a backup and install the self-hosted version instead.
+    
+    
+      
+      Brave installation video.
+
+Brave
+
+Brave now Self-Hosts uBO. It installs via a special setting and updates automatically or when prompted via the Extensions' Developer mode. After Brave updates the file on their servers.
+
+Brave now Self-Hosts uBO. It installs via a special setting and updates automatically or when prompted via the Extensions' Developer mode. After Brave updates the file on their servers.
+
+If you installed it via CWS, it's best to make a backup and install the self-hosted version instead.
+
+If you installed it via CWS, it's best to make a backup and install the self-hosted version instead.
+
+Brave installation video.
+
+Brave installation video.
+
+Previous announcement thread: https://www.reddit.com/r/uBlockOrigin/comments/1y2rqo6/ublock_origin_ubo_177_announcement_thread/</description>
+      <content:encoded><![CDATA[<p>New minimum browser requirements: Firefox 128, chromium 119.</p>
+<p>https://github.com/gorhill/uBlock/releases/tag/1.78.2</p>
+<p>[snfe] Fix regression for long patterns with uppercase characters</p>
+<p>[snfe] Fix regression for long patterns with uppercase characters</p>
+<p>Fix trusted status of about:blank and other such pages</p>
+<p>Fix trusted status of about:blank and other such pages</p>
+<p>Fix &quot;Illegal invocation&quot; when trapping native accessor properties</p>
+<p>Fix &quot;Illegal invocation&quot; when trapping native accessor properties</p>
+<p>https://github.com/gorhill/uBlock/releases/tag/1.78.0</p>
+<p>[chromium] Set minimum version of Chromium to 119</p>
+<p>[chromium] Set minimum version of Chromium to 119</p>
+<p>Add zee-media-video scriptlet</p>
+<p>Add zee-media-video scriptlet</p>
+<p>Add new static filter class for long patterns</p>
+<p>Add new static filter class for long patterns</p>
+<p>Do not replace contentWindow of cross-origin frames in trusted-prevent-dom-bypass by @rigaz29</p>
+<p>Do not replace contentWindow of cross-origin frames in trusted-prevent-dom-bypass by @rigaz29</p>
+<p>Handle frames nested in the inserted nodes in trusted-prevent-dom-bypass by @rigaz29</p>
+<p>Handle frames nested in the inserted nodes in trusted-prevent-dom-bypass by @rigaz29</p>
+<p>Drop WASM support</p>
+<p>Drop WASM support</p>
+<p>Improve trusted-prevent-dom-bypass scriptlet</p>
+<p>Improve trusted-prevent-dom-bypass scriptlet</p>
+<p>[security] Ensure usage of untainted BroadcastChannel.prototype.postMessage</p>
+<p>[security] Ensure usage of untainted BroadcastChannel.prototype.postMessage</p>
+<p>Improve trusted-replace-argument scriptlet</p>
+<p>Improve trusted-replace-argument scriptlet</p>
+<p>Dynamically import modules which may not be needed</p>
+<p>Dynamically import modules which may not be needed</p>
+<p>[picker] Do not use self.crypto.raondomUUID() for random attribute name</p>
+<p>[picker] Do not use self.crypto.raondomUUID() for random attribute name</p>
+<p>Use Pi-hole version for &quot;Phishing URL Blocklist&quot;</p>
+<p>Use Pi-hole version for &quot;Phishing URL Blocklist&quot;</p>
+<p>Use Pi-hole version for &quot;Online Malicious URL Blocklist&quot;</p>
+<p>Use Pi-hole version for &quot;Online Malicious URL Blocklist&quot;</p>
+<p>[firefox][perf] Do not serialize selfies saved to storage.local by @steven-se</p>
+<p>[firefox][perf] Do not serialize selfies saved to storage.local by @steven-se</p>
+<p>[perf] Only collect request headers where requestheader= filters can match by @dumbmoron</p>
+<p>[perf] Only collect request headers where requestheader= filters can match by @dumbmoron</p>
+<p>[css-tree] Update css-tree library to version 3.2.1 (from 2.2.1)</p>
+<p>[css-tree] Update css-tree library to version 3.2.1 (from 2.2.1)</p>
+<p>[no-scripting] Increase block count when inline scripts are blocked</p>
+<p>[no-scripting] Increase block count when inline scripts are blocked</p>
+<p>Only own 1st-party allow rule can disable scriptlets</p>
+<p>Only own 1st-party allow rule can disable scriptlets</p>
+<p>Use built-in methods to compute checksums</p>
+<p>Use built-in methods to compute checksums</p>
+<p>Rewrite toolbar icon-related code</p>
+<p>Rewrite toolbar icon-related code</p>
+<p>Add ability to create multiple instances of static network filtering engine</p>
+<p>Add ability to create multiple instances of static network filtering engine</p>
+<p>[scriptlets] Fix packaging unused functions in generated content scripts</p>
+<p>[scriptlets] Fix packaging unused functions in generated content scripts</p>
+<p>[diff updater] Terminate if worker is not responding</p>
+<p>[diff updater] Terminate if worker is not responding</p>
+<p>Refactor network-related code</p>
+<p>Refactor network-related code</p>
+<p>[shims] Add fundingchoices-reject.js and transcend-reject.js resources by @ryanbr</p>
+<p>[shims] Add fundingchoices-reject.js and transcend-reject.js resources by @ryanbr</p>
+<p>Refactor messaging-related code</p>
+<p>Refactor messaging-related code</p>
+<p>[picker] Improve pairing logic and ensure dependencies are present</p>
+<p>[picker] Improve pairing logic and ensure dependencies are present</p>
+<p>Remove per-tab network request journaling</p>
+<p>Remove per-tab network request journaling</p>
+<p>Refactor contexts (tabs/frames) management</p>
+<p>Refactor contexts (tabs/frames) management</p>
+<p>[picker] Improve reliability of element picker launch</p>
+<p>[picker] Improve reliability of element picker launch</p>
+<p>[firefox] Set minimum version of Firefox to 128.0</p>
+<p>[firefox] Set minimum version of Firefox to 128.0</p>
+<p>Visit GitHub releases page for more information.</p>
+<p>Extension will be auto-updated after browser restart! (when available for your platform)</p>
+<p>If you want to update manually:</p>
+<p>Do NOT use links from the release page&#x27;s &quot;Assets&quot; section - these are not signed.</p>
+<p>Do NOT use links from the release page&#x27;s &quot;Assets&quot; section - these are not signed.</p>
+<p>Use your add-on store or links in release description on the GitHub releases page when they are available.
+    
+        
+      
+      Firefox will have a (signed) direct install link. Other browsers will link to their uBO extension store pages.</p>
+<p>Use your add-on store or links in release description on the GitHub releases page when they are available.</p>
+<p>Firefox will have a (signed) direct install link. Other browsers will link to their uBO extension store pages.</p>
+<p>Firefox will have a (signed) direct install link. Other browsers will link to their uBO extension store pages.</p>
+<p>In some cases, installation may be blocked until browser restart. This is protection against accidental mid-session reloads, Issue #717.</p>
+<p>In some cases, installation may be blocked until browser restart. This is protection against accidental mid-session reloads, Issue #717.</p>
+<p>Or force an update via Manage extensions:</p>
+<p>Firefox
+    
+        
+      
+      Firefox Add-ons (AMO) - Available since 21 Dec, 2026.
+    
+    
+      
+      uBO is a recommended extension on AMO, and as such it must undergo a formal code review each time a new version is published.</p>
+<p>Firefox</p>
+<p>Firefox Add-ons (AMO) - Available since 21 Dec, 2026.</p>
+<p>Firefox Add-ons (AMO) - Available since 21 Dec, 2026.</p>
+<p>uBO is a recommended extension on AMO, and as such it must undergo a formal code review each time a new version is published.</p>
+<p>uBO is a recommended extension on AMO, and as such it must undergo a formal code review each time a new version is published.</p>
+<p>Chromium
+    
+        
+      
+      Install the signed .crx file from GitHub releases, if your browser still allows MV2 installs. Chrome no longer does.
+    
+    
+      
+      Once installed, it should then update automatically for future releases. If the browser still supports MV2.</p>
+<p>Chromium</p>
+<p>Install the signed .crx file from GitHub releases, if your browser still allows MV2 installs. Chrome no longer does.</p>
+<p>Install the signed .crx file from GitHub releases, if your browser still allows MV2 installs. Chrome no longer does.</p>
+<p>Once installed, it should then update automatically for future releases. If the browser still supports MV2.</p>
+<p>Once installed, it should then update automatically for future releases. If the browser still supports MV2.</p>
+<p>Edge
+    
+        
+      
+      Edge Add-ons - Available since 21 Dec, 2026.
+    
+    
+      
+      Warning:  importing a profile from Chrome may cause issues.
+    
+        
+      
+      You may need to reinstall uBO on Edge to fix this.
+    
+    
+      
+      You can transfer your uBO config by creating and then restoring a backup at the bottom of uBO&#x27;s Dashboard &gt; Settings.</p>
+<p>Edge</p>
+<p>Edge Add-ons - Available since 21 Dec, 2026.</p>
+<p>Edge Add-ons - Available since 21 Dec, 2026.</p>
+<p>Warning:  importing a profile from Chrome may cause issues.
+    
+        
+      
+      You may need to reinstall uBO on Edge to fix this.
+    
+    
+      
+      You can transfer your uBO config by creating and then restoring a backup at the bottom of uBO&#x27;s Dashboard &gt; Settings.</p>
+<p>Warning:  importing a profile from Chrome may cause issues.</p>
+<p>You may need to reinstall uBO on Edge to fix this.</p>
+<p>You may need to reinstall uBO on Edge to fix this.</p>
+<p>You can transfer your uBO config by creating and then restoring a backup at the bottom of uBO&#x27;s Dashboard &gt; Settings.</p>
+<p>You can transfer your uBO config by creating and then restoring a backup at the bottom of uBO&#x27;s Dashboard &gt; Settings.</p>
+<p>Opera
+    
+        
+      
+      Opera add-ons - Available since 21 Dec, 2026.
+    
+    
+      
+      Usually, it&#x27;s submitted a week after bug-free version is published in AMO.</p>
+<p>Opera</p>
+<p>Opera add-ons - Available since 21 Dec, 2026.</p>
+<p>Opera add-ons - Available since 21 Dec, 2026.</p>
+<p>Usually, it&#x27;s submitted a week after bug-free version is published in AMO.</p>
+<p>Usually, it&#x27;s submitted a week after bug-free version is published in AMO.</p>
+<p>Brave
+    
+        
+      
+      Brave now Self-Hosts uBO. It installs via a special setting and updates automatically or when prompted via the Extensions&#x27; Developer mode. After Brave updates the file on their servers.
+    
+    
+      
+      If you installed it via CWS, it&#x27;s best to make a backup and install the self-hosted version instead.
+    
+    
+      
+      Brave installation video.</p>
+<p>Brave</p>
+<p>Brave now Self-Hosts uBO. It installs via a special setting and updates automatically or when prompted via the Extensions&#x27; Developer mode. After Brave updates the file on their servers.</p>
+<p>Brave now Self-Hosts uBO. It installs via a special setting and updates automatically or when prompted via the Extensions&#x27; Developer mode. After Brave updates the file on their servers.</p>
+<p>If you installed it via CWS, it&#x27;s best to make a backup and install the self-hosted version instead.</p>
+<p>If you installed it via CWS, it&#x27;s best to make a backup and install the self-hosted version instead.</p>
+<p>Brave installation video.</p>
+<p>Brave installation video.</p>
+<p>Previous announcement thread: https://www.reddit.com/r/uBlockOrigin/comments/1y2rqo6/ublock_origin_ubo_177_announcement_thread/</p>
+<p><a href="https://www.reddit.com/r/uBlockOrigin/comments/1yq2hdk/ublock_origin_ubo_178_announcement_thread/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>PSA about recent issues with TwitchAdSolutions</title>
+      <link>https://www.reddit.com/r/uBlockOrigin/comments/1yequxr/psa_about_recent_issues_with_twitchadsolutions/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/uBlockOrigin/comments/1yequxr/psa_about_recent_issues_with_twitchadsolutions/</guid>
+      <comments>https://www.reddit.com/r/uBlockOrigin/comments/1yequxr/psa_about_recent_issues_with_twitchadsolutions/</comments>
+      <pubDate>Mon, 07 Dec 2026 01:50:02 +0000</pubDate>
+      <dc:creator>u/blackcation</dc:creator>
+      <category>duplicate (try TwitchAdSolutions)</category>
+      <description>Just wanted to give a PSA regarding some recent issues in blocking ads on Twitch using TwitchAdSolutions, since there's not much info about it.
+
+In the last week or two, Twitch seems to have made some changes in how they deliver ads on their platform. It appears to have synchronized the ads across all their different distribution methods. This has broken the scripts that allow the display of a stream during the ad break. To understand what's going on with this, some context is necessary.
+
+For those that don't know the history, the original repository, https://github.com/pixeltris/TwitchAdSolutions, was archived earlier this year after pixeltris abandoned the project. A fork being maintained with Claude, https://github.com/ryanbr/TwitchAdSolutions, became the main branch for the project and the one that is recommended on this subreddit.
+
+To keep it simple, these scripts work by detecting an ad and swapping the video out for a "backup stream". When the ad is done, it switches you back to the original video. Doing it this way allows you to both avoid the ad and continue watching the stream.
+
+The backup stream is fetched from another source on Twitch such as an embedded video or from their mobile site. TwitchAdSolutions switches between them until it finds a stable one. If it can't find a stable one, it strips the ad but doesn't supply a video.
+
+Both the original pixeltris archive and ryanbr's fork broke when it failed to deliver a backup stream. The ad wouldn't be played, but the backup wouldn't play either. Further, when the ad was done, the original stream wasn't being replaced. ryanbr's fork appears to have fixed the issue causing the original stream to not load after the ad break, but is unable to display the stream during the ad break (so you just see a black screen).
+
+It's important to note that this is not a failure of the script. Twitch has effectively patched the exploit the script was using. This means either another method of supplying a backup stream is necessary or that some other workaround is required in order to restore this function.
+
+The issue has been raised on ryanbr's github, but near as I can tell they've been replying with LLM generated responses saying effectively what I've written here. Some people on there have been workshopping ideas on how to get around this, but it's tricky.
+
+If anyone has any has more information or ideas on how to work around this issue, please share them! Maybe we can find some way around this.
+
+Edit:
+
+*** Update ***
+
+There's a lot of inconsistent reports on here and on ryanbr's issues page on github. If something is working for you, it's important to test this for an hour or longer, if not regular watching for a few days. It's also important to test this on different channels with different content. This is to avoid the different ways streamers display ads on their channel (such as voluntary ad breaks to avoid pre-roll ads or having multiple short ad segments per hour or one very large ad segment once an hour), but also to see if the adblock method you're using is consistently able to apply the solution in all situations.
+
+It's also important to include additional information if you can, such as what browser you're using, similar browser extensions (ubo, adguard, tampermonkey, noscript, etc.), their version, any scripts you're running and how (through ubo, tampermonkey, violentmonkey, etc.), and if you're using something like pihole, VPN, etc.
+
+If something stops working for you, edit your original post and append an update saying your solution is no longer working. That helps everyone know what works and what doesn't.
+
+For example, there are some people reporting that v16 of pixeltris' TwitchAdSolutions is blocking ads for them, but others are reporting that it breaks after a couple of hours. People apply this script in different ways and seem to get different results. Others are saying that it's not working for them at all.
+
+From the sound of it, Twitch may not have rolled these changes out uniformly. It may affect some people and not others. It may only affect specific geographic regions. It may only affect certain channels, such as thegameawards, twitch partners, or channels that have specific ad settings. It's hard to say. The more details we can get from people, the easier it will be to see a pattern.
+
+Thanks for your help!</description>
+      <content:encoded><![CDATA[<p>Just wanted to give a PSA regarding some recent issues in blocking ads on Twitch using TwitchAdSolutions, since there&#x27;s not much info about it.</p>
+<p>In the last week or two, Twitch seems to have made some changes in how they deliver ads on their platform. It appears to have synchronized the ads across all their different distribution methods. This has broken the scripts that allow the display of a stream during the ad break. To understand what&#x27;s going on with this, some context is necessary.</p>
+<p>For those that don&#x27;t know the history, the original repository, https://github.com/pixeltris/TwitchAdSolutions, was archived earlier this year after pixeltris abandoned the project. A fork being maintained with Claude, https://github.com/ryanbr/TwitchAdSolutions, became the main branch for the project and the one that is recommended on this subreddit.</p>
+<p>To keep it simple, these scripts work by detecting an ad and swapping the video out for a &quot;backup stream&quot;. When the ad is done, it switches you back to the original video. Doing it this way allows you to both avoid the ad and continue watching the stream.</p>
+<p>The backup stream is fetched from another source on Twitch such as an embedded video or from their mobile site. TwitchAdSolutions switches between them until it finds a stable one. If it can&#x27;t find a stable one, it strips the ad but doesn&#x27;t supply a video.</p>
+<p>Both the original pixeltris archive and ryanbr&#x27;s fork broke when it failed to deliver a backup stream. The ad wouldn&#x27;t be played, but the backup wouldn&#x27;t play either. Further, when the ad was done, the original stream wasn&#x27;t being replaced. ryanbr&#x27;s fork appears to have fixed the issue causing the original stream to not load after the ad break, but is unable to display the stream during the ad break (so you just see a black screen).</p>
+<p>It&#x27;s important to note that this is not a failure of the script. Twitch has effectively patched the exploit the script was using. This means either another method of supplying a backup stream is necessary or that some other workaround is required in order to restore this function.</p>
+<p>The issue has been raised on ryanbr&#x27;s github, but near as I can tell they&#x27;ve been replying with LLM generated responses saying effectively what I&#x27;ve written here. Some people on there have been workshopping ideas on how to get around this, but it&#x27;s tricky.</p>
+<p>If anyone has any has more information or ideas on how to work around this issue, please share them! Maybe we can find some way around this.</p>
+<p>Edit:</p>
+<p>*** Update ***</p>
+<p>There&#x27;s a lot of inconsistent reports on here and on ryanbr&#x27;s issues page on github. If something is working for you, it&#x27;s important to test this for an hour or longer, if not regular watching for a few days. It&#x27;s also important to test this on different channels with different content. This is to avoid the different ways streamers display ads on their channel (such as voluntary ad breaks to avoid pre-roll ads or having multiple short ad segments per hour or one very large ad segment once an hour), but also to see if the adblock method you&#x27;re using is consistently able to apply the solution in all situations.</p>
+<p>It&#x27;s also important to include additional information if you can, such as what browser you&#x27;re using, similar browser extensions (ubo, adguard, tampermonkey, noscript, etc.), their version, any scripts you&#x27;re running and how (through ubo, tampermonkey, violentmonkey, etc.), and if you&#x27;re using something like pihole, VPN, etc.</p>
+<p>If something stops working for you, edit your original post and append an update saying your solution is no longer working. That helps everyone know what works and what doesn&#x27;t.</p>
+<p>For example, there are some people reporting that v16 of pixeltris&#x27; TwitchAdSolutions is blocking ads for them, but others are reporting that it breaks after a couple of hours. People apply this script in different ways and seem to get different results. Others are saying that it&#x27;s not working for them at all.</p>
+<p>From the sound of it, Twitch may not have rolled these changes out uniformly. It may affect some people and not others. It may only affect specific geographic regions. It may only affect certain channels, such as thegameawards, twitch partners, or channels that have specific ad settings. It&#x27;s hard to say. The more details we can get from people, the easier it will be to see a pattern.</p>
+<p>Thanks for your help!</p>
+<p><a href="https://www.reddit.com/r/uBlockOrigin/comments/1yequxr/psa_about_recent_issues_with_twitchadsolutions/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>uBlock Lite and uBlock Origin have stopped blocking ads on Twitter (X)</title>
+      <link>https://www.reddit.com/r/uBlockOrigin/comments/1yh0609/ublock_lite_and_ublock_origin_have_stopped/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/uBlockOrigin/comments/1yh0609/ublock_lite_and_ublock_origin_have_stopped/</guid>
+      <comments>https://www.reddit.com/r/uBlockOrigin/comments/1yh0609/ublock_lite_and_ublock_origin_have_stopped/</comments>
+      <pubDate>Wed, 09 Dec 2026 20:32:27 +0000</pubDate>
+      <dc:creator>u/Izumi_Mya</dc:creator>
+      <category>Solved</category>
+      <description>uBlock Lite and uBlock Origin have stopped blocking ads on Twitter (X)</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/79tkqv3kgl6i1.png" alt="uBlock Lite and uBlock Origin have stopped blocking ads on Twitter (X)"></p>
+<p><a href="https://www.reddit.com/r/uBlockOrigin/comments/1yh0609/ublock_lite_and_ublock_origin_have_stopped/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/79tkqv3kgl6i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/79tkqv3kgl6i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/79tkqv3kgl6i1.png"/>
+    </item>
+    <item>
+      <title>Twitch VOD Ads no longer blocked</title>
+      <link>https://www.reddit.com/r/uBlockOrigin/comments/1ylrace/twitch_vod_ads_no_longer_blocked/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/uBlockOrigin/comments/1ylrace/twitch_vod_ads_no_longer_blocked/</guid>
+      <comments>https://www.reddit.com/r/uBlockOrigin/comments/1ylrace/twitch_vod_ads_no_longer_blocked/</comments>
+      <pubDate>Tue, 15 Dec 2026 21:03:28 +0000</pubDate>
+      <dc:creator>u/uy5gf</dc:creator>
+      <category>duplicate (try TwitchAdSolutions)</category>
+      <description>Up until today I didn't have Ads when watching VODs on twitch.tv, but now they aren't getting blocked. I have these filters from long time ago:
+
+twitch.tv##+js(twitch-videoad)
+
+twitch.tv###directory-banner
+
+twitch.tv###directory-rectangle
+
+twitch.tv##.channel-info-content &gt; div &gt; div &gt; .kbdfeJ.Layout-sc-1xcs6mc-0
+
+twitch.tv##.tw-root--theme-light.hoAkTp.inWwYB.ScLayoutCssVars-sc-10awzi2-1.Layout-sc-1xcs6mc-0</description>
+      <content:encoded><![CDATA[<p>Up until today I didn&#x27;t have Ads when watching VODs on twitch.tv, but now they aren&#x27;t getting blocked. I have these filters from long time ago:</p>
+<p>twitch.tv##+js(twitch-videoad)</p>
+<p>twitch.tv###directory-banner</p>
+<p>twitch.tv###directory-rectangle</p>
+<p>twitch.tv##.channel-info-content &gt; div &gt; div &gt; .kbdfeJ.Layout-sc-1xcs6mc-0</p>
+<p>twitch.tv##.tw-root--theme-light.hoAkTp.inWwYB.ScLayoutCssVars-sc-10awzi2-1.Layout-sc-1xcs6mc-0</p>
+<p><a href="https://www.reddit.com/r/uBlockOrigin/comments/1ylrace/twitch_vod_ads_no_longer_blocked/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I don't know what to do to block Twitch ads anymore</title>
+      <link>https://www.reddit.com/r/uBlockOrigin/comments/1yo48ap/i_dont_know_what_to_do_to_block_twitch_ads_anymore/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/uBlockOrigin/comments/1yo48ap/i_dont_know_what_to_do_to_block_twitch_ads_anymore/</guid>
+      <comments>https://www.reddit.com/r/uBlockOrigin/comments/1yo48ap/i_dont_know_what_to_do_to_block_twitch_ads_anymore/</comments>
+      <pubDate>Fri, 18 Dec 2026 19:35:15 +0000</pubDate>
+      <dc:creator>u/Spenta_Mainyu</dc:creator>
+      <category>duplicate (try TwitchAdSolutions)</category>
+      <description>Yes, I've read the whole Twitch Ad Solution github page. Applies the ryanbr userResourceLocation, and when an ad comes up, the stream freezes for as long as the ad is running.
+
+Please, what am I doing wrong? Is there something I am missing?
+
+Thanks in advance.</description>
+      <content:encoded><![CDATA[<p>Yes, I&#x27;ve read the whole Twitch Ad Solution github page. Applies the ryanbr userResourceLocation, and when an ad comes up, the stream freezes for as long as the ad is running.</p>
+<p>Please, what am I doing wrong? Is there something I am missing?</p>
+<p>Thanks in advance.</p>
+<p><a href="https://www.reddit.com/r/uBlockOrigin/comments/1yo48ap/i_dont_know_what_to_do_to_block_twitch_ads_anymore/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Is there a way to block AI-tagged videos to come up in my parents' YouTube feed on the computer?</title>
+      <link>https://www.reddit.com/r/uBlockOrigin/comments/1yuufk7/is_there_a_way_to_block_aitagged_videos_to_come/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/uBlockOrigin/comments/1yuufk7/is_there_a_way_to_block_aitagged_videos_to_come/</guid>
+      <comments>https://www.reddit.com/r/uBlockOrigin/comments/1yuufk7/is_there_a_way_to_block_aitagged_videos_to_come/</comments>
+      <pubDate>Sun, 27 Dec 2026 15:02:56 +0000</pubDate>
+      <dc:creator>u/SeanKilpatrickFan</dc:creator>
+      <category>Answered</category>
+      <description>I got a glimpse of their YouTube feed over the holidays and they're plagued with the no name AI text to speech slop videos or AI stories.
+
+When I tell a specific video is AI they tune it out but they still keep clicking. Those videos have the AI tag below the title but it's too small for them to always see it.
+
+Can I block it for their greater good. It's mostly just slop content or fearmongering about the war</description>
+      <content:encoded><![CDATA[<p>I got a glimpse of their YouTube feed over the holidays and they&#x27;re plagued with the no name AI text to speech slop videos or AI stories.</p>
+<p>When I tell a specific video is AI they tune it out but they still keep clicking. Those videos have the AI tag below the title but it&#x27;s too small for them to always see it.</p>
+<p>Can I block it for their greater good. It&#x27;s mostly just slop content or fearmongering about the war</p>
+<p><a href="https://www.reddit.com/r/uBlockOrigin/comments/1yuufk7/is_there_a_way_to_block_aitagged_videos_to_come/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Online Malicious URL Blocklist - the recent rapid list growth may lead to filtering issues for users who use it on uBO</title>
+      <link>https://www.reddit.com/r/uBlockOrigin/comments/1yie97o/online_malicious_url_blocklist_the_recent_rapid/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/uBlockOrigin/comments/1yie97o/online_malicious_url_blocklist_the_recent_rapid/</guid>
+      <comments>https://www.reddit.com/r/uBlockOrigin/comments/1yie97o/online_malicious_url_blocklist_the_recent_rapid/</comments>
+      <pubDate>Fri, 11 Dec 2026 15:28:53 +0000</pubDate>
+      <dc:creator>u/RraaLL</dc:creator>
+      <category>News</category>
+      <description>From gorhill:
+
+"Online Malicious URL Blocklist" is still growing every day, the URL of the list has been changed but the change may take days to reach users, and meanwhile I suspect this can cause weird network filtering issues with uBO. Here is a URL to pass around, user can click it to force an update of assets.json:
+
+"Online Malicious URL Blocklist" is still growing every day, the URL of the list has been changed but the change may take days to reach users, and meanwhile I suspect this can cause weird network filtering issues with uBO. Here is a URL to pass around, user can click it to force an update of assets.json:
+
+Edit:
+
+By "weird network filtering issues" I mean inexplicably blocking too much or not enough. Example: uBlockOrigin/uBlock-issues#4250
+
+By "weird network filtering issues" I mean inexplicably blocking too much or not enough. Example: uBlockOrigin/uBlock-issues#4250</description>
+      <content:encoded><![CDATA[<p>From gorhill:</p>
+<p>&quot;Online Malicious URL Blocklist&quot; is still growing every day, the URL of the list has been changed but the change may take days to reach users, and meanwhile I suspect this can cause weird network filtering issues with uBO. Here is a URL to pass around, user can click it to force an update of assets.json:</p>
+<p>&quot;Online Malicious URL Blocklist&quot; is still growing every day, the URL of the list has been changed but the change may take days to reach users, and meanwhile I suspect this can cause weird network filtering issues with uBO. Here is a URL to pass around, user can click it to force an update of assets.json:</p>
+<p>Edit:</p>
+<p>By &quot;weird network filtering issues&quot; I mean inexplicably blocking too much or not enough. Example: uBlockOrigin/uBlock-issues#4250</p>
+<p>By &quot;weird network filtering issues&quot; I mean inexplicably blocking too much or not enough. Example: uBlockOrigin/uBlock-issues#4250</p>
+<p><a href="https://www.reddit.com/r/uBlockOrigin/comments/1yie97o/online_malicious_url_blocklist_the_recent_rapid/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Any ways to remove this "new" ask AI button? I'm sick of this sh*t</title>
+      <link>https://www.reddit.com/r/uBlockOrigin/comments/1yn159b/any_ways_to_remove_this_new_ask_ai_button_im_sick/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/uBlockOrigin/comments/1yn159b/any_ways_to_remove_this_new_ask_ai_button_im_sick/</guid>
+      <comments>https://www.reddit.com/r/uBlockOrigin/comments/1yn159b/any_ways_to_remove_this_new_ask_ai_button_im_sick/</comments>
+      <pubDate>Thu, 17 Dec 2026 12:08:03 +0000</pubDate>
+      <dc:creator>u/xFIRKx</dc:creator>
+      <category>Waiting for feedback</category>
+      <description>Any ways to remove this "new" ask AI button? I'm sick of this sh*t</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/cm8gk0cp148i1.png" alt="Any ways to remove this &quot;new&quot; ask AI button? I&#x27;m sick of this sh*t"></p>
+<p><a href="https://www.reddit.com/r/uBlockOrigin/comments/1yn159b/any_ways_to_remove_this_new_ask_ai_button_im_sick/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/cm8gk0cp148i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/cm8gk0cp148i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/cm8gk0cp148i1.png"/>
+    </item>
+  </channel>
+</rss>

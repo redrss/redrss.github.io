@@ -1,0 +1,533 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/nus: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/nus/top/?t=month</link>
+    <description>The highest-scoring posts on r/nus over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/nus</category>
+    <lastBuildDate>Fri, 01 Jan 2027 16:41:03 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/nus/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Analysis of AY26/27 Sem 1's Buffet Response Team Chat</title>
+      <link>https://www.reddit.com/r/nus/comments/1yus2qj/analysis_of_ay2627_sem_1s_buffet_response_team/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nus/comments/1yus2qj/analysis_of_ay2627_sem_1s_buffet_response_team/</guid>
+      <comments>https://www.reddit.com/r/nus/comments/1yus2qj/analysis_of_ay2627_sem_1s_buffet_response_team/</comments>
+      <pubDate>Sun, 27 Dec 2026 13:09:26 +0000</pubDate>
+      <dc:creator>u/VegetableSalad_Bot</dc:creator>
+      <category>Misc</category>
+      <description>For those not in the know, the Buffet Response Team is a Telegram group where buffet organisers can notify members when a buffet has finished serving its intended guests but still has food left over. Everyone wins: less food goes to waste, people get free meals, and the cleanup crew has less to clear.
+
+The difficulty, however, is predicting when and where these buffets are likely to happen. I had noticed some patterns; e.g. Shaw Foundation Alumni House seems to host quite a few of these free buffets. But since I'm an engineer-in-training, and gut feelings have no place in engineering beyond making initial estimates, I decided to analyse the chat data instead.
+
+A quick disclaimer: I'm not a DSA major, and the last time I studied pure statistics was in Year 1, so this isn't intended to be a rigorous statistical study. Rather, I've focused on analysing the chat through metrics that I think would be practically useful to the wider NUS population.
+
+These metrics are:
+
+Which venues get meals most often?
+
+Which venues get meals most often?
+
+On what days of the week are meals most available?
+
+On what days of the week are meals most available?
+
+What does the rate of free meals look like through the semester?
+
+What does the rate of free meals look like through the semester?
+
+At what times of a day, per day of the week, are meals most common?
+
+At what times of a day, per day of the week, are meals most common?
+
+Without further mucking about here are my findings.
+
+Quick answer:
+
+UTown as a zone
+
+UTown as a zone
+
+Stephen Riady Centre and Education Resource Centre each as individual venues
+
+Stephen Riady Centre and Education Resource Centre each as individual venues
+
+To make things simpler, I'm going to classify by zones, usually related to faculties for ease of reference. They are:
+
+Breaking down each:
+
+UTown:
+
+Education Resource Centre, Stephen Riady Centre - both tied for 14
+
+Education Resource Centre, Stephen Riady Centre - both tied for 14
+
+NUSC / former YNC - 7
+
+NUSC / former YNC - 7
+
+Acacia - 2
+
+Acacia - 2
+
+CREATE, RC3, UTR - all tied for 1
+
+CREATE, RC3, UTR - all tied for 1
+
+BizCom:
+
+COM3 - 11
+
+COM3 - 11
+
+Shaw Foundation Alumni House - 7
+
+Shaw Foundation Alumni House - 7
+
+Innovation 4.0, I-Cube - both tied for 4
+
+Innovation 4.0, I-Cube - both tied for 4
+
+Terrace - 3
+
+Terrace - 3
+
+COM1, BIZ1 - both tied for 1
+
+COM1, BIZ1 - both tied for 1
+
+Science:
+
+LT27 - 7
+
+LT27 - 7
+
+Frontier, Medicine+Science Library - both tied for 4
+
+Frontier, Medicine+Science Library - both tied for 4
+
+Multipurpose Room C4-02-01 (Dept. of Chemistry), S11 - both tied for 3
+
+Multipurpose Room C4-02-01 (Dept. of Chemistry), S11 - both tied for 3
+
+S10, LT26, S3 - both tied for 2
+
+S10, LT26, S3 - both tied for 2
+
+MISC:
+
+Yusof Ishak House - 11
+
+Yusof Ishak House - 11
+
+Raffles Hall, Central Library -  both tied for 3
+
+Raffles Hall, Central Library -  both tied for 3
+
+Bukit Timah Campus, University Cultural Centre, Prince George's Park - all tied for 2
+
+Bukit Timah Campus, University Cultural Centre, Prince George's Park - all tied for 2
+
+Medicine:
+
+MD11 - 7
+
+MD11 - 7
+
+MD6 - 6
+
+MD6 - 6
+
+MD1 - 3
+
+MD1 - 3
+
+CDE:
+
+LT6 - 5
+
+LT6 - 5
+
+SDE3, EA - both tied for 3
+
+SDE3, EA - both tied for 3
+
+SDE4, E4 - both tied for 2
+
+SDE4, E4 - both tied for 2
+
+FASS:
+
+AS8 - 5
+
+AS8 - 5
+
+LT15 - 3
+
+LT15 - 3
+
+AS5, AS6 - both tied for 2
+
+AS5, AS6 - both tied for 2
+
+Now that that's out of the way,
+
+Quick answer: Wednesday.
+
+In descending order of average meal announcements per day of the week:
+
+Wednesday - 2.94
+
+Wednesday - 2.94
+
+Friday - 2.59
+
+Friday - 2.59
+
+Tuesday - 1.78
+
+Tuesday - 1.78
+
+Thursday - 1.76
+
+Thursday - 1.76
+
+Saturday - 1.53
+
+Saturday - 1.53
+
+Monday - 0.94
+
+Monday - 0.94
+
+Sunday - 0.47
+
+Sunday - 0.47
+
+Quick answer: No consistent pattern or trend emerges. Or I'm not learned enough to find a trend. Then again, anything can be a linear correlation if you're brave (or desperate) enough.
+
+Recess Week had the most (17)
+
+Recess Week had the most (17)
+
+Week 10 had the least (4)
+
+Week 10 had the least (4)
+
+There was an average of 11.6 meals/week
+
+There was an average of 11.6 meals/week
+
+Quick answer: Lunchtime dominates overall. On a day-by-day basis, this holds true as well. The sole exception is Sunday, but so few meals ever get announced then that you could probably dismiss it as anomalous data.
+
+I couldn't be assed to plot all seven day-by-day graphs, so I had Claude do it. Thank goodness for AI.
+
+Free food is great, because no matter how shit the food itself is, well, it's still free. I ate at 7 of these and never got ill, so it's probably safe (or I have a strong stomach).
+
+So go out there and get those free lunches, because God knows that everything else in life is only going to get more expensive!
+
+Disclaimer: I excluded Exam Week 2 because most of us are probably already gone by then.</description>
+      <content:encoded><![CDATA[<p>For those not in the know, the Buffet Response Team is a Telegram group where buffet organisers can notify members when a buffet has finished serving its intended guests but still has food left over. Everyone wins: less food goes to waste, people get free meals, and the cleanup crew has less to clear.</p>
+<p>The difficulty, however, is predicting when and where these buffets are likely to happen. I had noticed some patterns; e.g. Shaw Foundation Alumni House seems to host quite a few of these free buffets. But since I&#x27;m an engineer-in-training, and gut feelings have no place in engineering beyond making initial estimates, I decided to analyse the chat data instead.</p>
+<p>A quick disclaimer: I&#x27;m not a DSA major, and the last time I studied pure statistics was in Year 1, so this isn&#x27;t intended to be a rigorous statistical study. Rather, I&#x27;ve focused on analysing the chat through metrics that I think would be practically useful to the wider NUS population.</p>
+<p>These metrics are:</p>
+<p>Which venues get meals most often?</p>
+<p>Which venues get meals most often?</p>
+<p>On what days of the week are meals most available?</p>
+<p>On what days of the week are meals most available?</p>
+<p>What does the rate of free meals look like through the semester?</p>
+<p>What does the rate of free meals look like through the semester?</p>
+<p>At what times of a day, per day of the week, are meals most common?</p>
+<p>At what times of a day, per day of the week, are meals most common?</p>
+<p>Without further mucking about here are my findings.</p>
+<p>Quick answer:</p>
+<p>UTown as a zone</p>
+<p>UTown as a zone</p>
+<p>Stephen Riady Centre and Education Resource Centre each as individual venues</p>
+<p>Stephen Riady Centre and Education Resource Centre each as individual venues</p>
+<p>To make things simpler, I&#x27;m going to classify by zones, usually related to faculties for ease of reference. They are:</p>
+<p>Breaking down each:</p>
+<p>UTown:</p>
+<p>Education Resource Centre, Stephen Riady Centre - both tied for 14</p>
+<p>Education Resource Centre, Stephen Riady Centre - both tied for 14</p>
+<p>NUSC / former YNC - 7</p>
+<p>NUSC / former YNC - 7</p>
+<p>Acacia - 2</p>
+<p>Acacia - 2</p>
+<p>CREATE, RC3, UTR - all tied for 1</p>
+<p>CREATE, RC3, UTR - all tied for 1</p>
+<p>BizCom:</p>
+<p>COM3 - 11</p>
+<p>COM3 - 11</p>
+<p>Shaw Foundation Alumni House - 7</p>
+<p>Shaw Foundation Alumni House - 7</p>
+<p>Innovation 4.0, I-Cube - both tied for 4</p>
+<p>Innovation 4.0, I-Cube - both tied for 4</p>
+<p>Terrace - 3</p>
+<p>Terrace - 3</p>
+<p>COM1, BIZ1 - both tied for 1</p>
+<p>COM1, BIZ1 - both tied for 1</p>
+<p>Science:</p>
+<p>LT27 - 7</p>
+<p>LT27 - 7</p>
+<p>Frontier, Medicine+Science Library - both tied for 4</p>
+<p>Frontier, Medicine+Science Library - both tied for 4</p>
+<p>Multipurpose Room C4-02-01 (Dept. of Chemistry), S11 - both tied for 3</p>
+<p>Multipurpose Room C4-02-01 (Dept. of Chemistry), S11 - both tied for 3</p>
+<p>S10, LT26, S3 - both tied for 2</p>
+<p>S10, LT26, S3 - both tied for 2</p>
+<p>MISC:</p>
+<p>Yusof Ishak House - 11</p>
+<p>Yusof Ishak House - 11</p>
+<p>Raffles Hall, Central Library -  both tied for 3</p>
+<p>Raffles Hall, Central Library -  both tied for 3</p>
+<p>Bukit Timah Campus, University Cultural Centre, Prince George&#x27;s Park - all tied for 2</p>
+<p>Bukit Timah Campus, University Cultural Centre, Prince George&#x27;s Park - all tied for 2</p>
+<p>Medicine:</p>
+<p>MD11 - 7</p>
+<p>MD11 - 7</p>
+<p>MD6 - 6</p>
+<p>MD6 - 6</p>
+<p>MD1 - 3</p>
+<p>MD1 - 3</p>
+<p>CDE:</p>
+<p>LT6 - 5</p>
+<p>LT6 - 5</p>
+<p>SDE3, EA - both tied for 3</p>
+<p>SDE3, EA - both tied for 3</p>
+<p>SDE4, E4 - both tied for 2</p>
+<p>SDE4, E4 - both tied for 2</p>
+<p>FASS:</p>
+<p>AS8 - 5</p>
+<p>AS8 - 5</p>
+<p>LT15 - 3</p>
+<p>LT15 - 3</p>
+<p>AS5, AS6 - both tied for 2</p>
+<p>AS5, AS6 - both tied for 2</p>
+<p>Now that that&#x27;s out of the way,</p>
+<p>Quick answer: Wednesday.</p>
+<p>In descending order of average meal announcements per day of the week:</p>
+<p>Wednesday - 2.94</p>
+<p>Wednesday - 2.94</p>
+<p>Friday - 2.59</p>
+<p>Friday - 2.59</p>
+<p>Tuesday - 1.78</p>
+<p>Tuesday - 1.78</p>
+<p>Thursday - 1.76</p>
+<p>Thursday - 1.76</p>
+<p>Saturday - 1.53</p>
+<p>Saturday - 1.53</p>
+<p>Monday - 0.94</p>
+<p>Monday - 0.94</p>
+<p>Sunday - 0.47</p>
+<p>Sunday - 0.47</p>
+<p>Quick answer: No consistent pattern or trend emerges. Or I&#x27;m not learned enough to find a trend. Then again, anything can be a linear correlation if you&#x27;re brave (or desperate) enough.</p>
+<p>Recess Week had the most (17)</p>
+<p>Recess Week had the most (17)</p>
+<p>Week 10 had the least (4)</p>
+<p>Week 10 had the least (4)</p>
+<p>There was an average of 11.6 meals/week</p>
+<p>There was an average of 11.6 meals/week</p>
+<p>Quick answer: Lunchtime dominates overall. On a day-by-day basis, this holds true as well. The sole exception is Sunday, but so few meals ever get announced then that you could probably dismiss it as anomalous data.</p>
+<p>I couldn&#x27;t be assed to plot all seven day-by-day graphs, so I had Claude do it. Thank goodness for AI.</p>
+<p>Free food is great, because no matter how shit the food itself is, well, it&#x27;s still free. I ate at 7 of these and never got ill, so it&#x27;s probably safe (or I have a strong stomach).</p>
+<p>So go out there and get those free lunches, because God knows that everything else in life is only going to get more expensive!</p>
+<p>Disclaimer: I excluded Exam Week 2 because most of us are probably already gone by then.</p>
+<p><a href="https://www.reddit.com/r/nus/comments/1yus2qj/analysis_of_ay2627_sem_1s_buffet_response_team/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>NUS Chatgpt: Where Paying Gets You A Worse Experience</title>
+      <link>https://www.reddit.com/r/nus/comments/1yrjd6n/nus_chatgpt_where_paying_gets_you_a_worse/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nus/comments/1yrjd6n/nus_chatgpt_where_paying_gets_you_a_worse/</guid>
+      <comments>https://www.reddit.com/r/nus/comments/1yrjd6n/nus_chatgpt_where_paying_gets_you_a_worse/</comments>
+      <pubDate>Wed, 23 Dec 2026 03:33:41 +0000</pubDate>
+      <dc:creator>u/Various-Welder5544</dc:creator>
+      <category>Meme</category>
+      <description>NUS Chatgpt: Where Paying Gets You A Worse Experience</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/3hq1g4lgb89i1.jpeg" alt="NUS Chatgpt: Where Paying Gets You A Worse Experience"></p>
+<p><a href="https://www.reddit.com/r/nus/comments/1yrjd6n/nus_chatgpt_where_paying_gets_you_a_worse/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/3hq1g4lgb89i1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/3hq1g4lgb89i1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/3hq1g4lgb89i1.jpeg"/>
+    </item>
+    <item>
+      <title>For every nus event, there exist a tote bag (95% confident)</title>
+      <link>https://www.reddit.com/r/nus/comments/1yf1moi/for_every_nus_event_there_exist_a_tote_bag_95/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nus/comments/1yf1moi/for_every_nus_event_there_exist_a_tote_bag_95/</guid>
+      <comments>https://www.reddit.com/r/nus/comments/1yf1moi/for_every_nus_event_there_exist_a_tote_bag_95/</comments>
+      <pubDate>Mon, 07 Dec 2026 12:10:03 +0000</pubDate>
+      <dc:creator>u/ch3mcer</dc:creator>
+      <category>Misc</category>
+      <description>Genuine question, why do almost every nus event or welfare come with a tote bag?
+
+Take for example, end of sem welfare. Without a fail, nussu always include a tote bag every EoS welfare distribution, which who rly uses it afterwards? Yes they are very convenient to store the items (and to store my bcrs cans and bottles), it just feels excessive
+
+And a slightly minor note, every welfare pack means wasting people's time to pack it
+
+This isn't like ndp where there is a constant stream of people, where 1 slow request slows down the incoming 1000 requests</description>
+      <content:encoded><![CDATA[<p>Genuine question, why do almost every nus event or welfare come with a tote bag?</p>
+<p>Take for example, end of sem welfare. Without a fail, nussu always include a tote bag every EoS welfare distribution, which who rly uses it afterwards? Yes they are very convenient to store the items (and to store my bcrs cans and bottles), it just feels excessive</p>
+<p>And a slightly minor note, every welfare pack means wasting people&#x27;s time to pack it</p>
+<p>This isn&#x27;t like ndp where there is a constant stream of people, where 1 slow request slows down the incoming 1000 requests</p>
+<p><a href="https://www.reddit.com/r/nus/comments/1yf1moi/for_every_nus_event_there_exist_a_tote_bag_95/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂</title>
+      <link>https://www.reddit.com/r/nus/comments/1yymyqk/_/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nus/comments/1yymyqk/_/</guid>
+      <comments>https://www.reddit.com/r/nus/comments/1yymyqk/_/</comments>
+      <pubDate>Fri, 01 Jan 2027 05:30:28 +0000</pubDate>
+      <dc:creator>u/Standard-Chest-976</dc:creator>
+      <category>Meme</category>
+      <description>😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/ilpn9qcp41bi1.jpeg" alt="😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂"></p>
+<p><a href="https://www.reddit.com/r/nus/comments/1yymyqk/_/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/ilpn9qcp41bi1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/ilpn9qcp41bi1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/ilpn9qcp41bi1.jpeg"/>
+    </item>
+    <item>
+      <title>Results out tomorrow guys</title>
+      <link>https://www.reddit.com/r/nus/comments/1ypxy5f/results_out_tomorrow_guys/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nus/comments/1ypxy5f/results_out_tomorrow_guys/</guid>
+      <comments>https://www.reddit.com/r/nus/comments/1ypxy5f/results_out_tomorrow_guys/</comments>
+      <pubDate>Mon, 21 Dec 2026 04:34:03 +0000</pubDate>
+      <dc:creator>u/ProductEastern7840</dc:creator>
+      <category>Misc</category>
+      <description>I'm freaking out here. Not an easy sem for me haha</description>
+      <content:encoded><![CDATA[<p>I&#x27;m freaking out here. Not an easy sem for me haha</p>
+<p><a href="https://www.reddit.com/r/nus/comments/1ypxy5f/results_out_tomorrow_guys/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>You should probably buy your own travel insurance</title>
+      <link>https://www.reddit.com/r/nus/comments/1yeasyi/you_should_probably_buy_your_own_travel_insurance/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nus/comments/1yeasyi/you_should_probably_buy_your_own_travel_insurance/</guid>
+      <comments>https://www.reddit.com/r/nus/comments/1yeasyi/you_should_probably_buy_your_own_travel_insurance/</comments>
+      <pubDate>Sun, 06 Dec 2026 14:03:03 +0000</pubDate>
+      <dc:creator>u/iaskedmylove</dc:creator>
+      <category>Misc</category>
+      <description>Tl;dr: For those going for overseas programmes, my opinion is that you should buy your own travel insurance too, due to the difficulty in getting claims approved
+
+I lost my phone overseas and filed a claim under NUS travel insurance. They got back to me, stating that I had not done everything I reasonably could to protect my phone. After disputing, they sent me about 10 questions, which, in my opinion, defeats the whole point of having insurance, peace of mind when accidents happen. Meanwhile, my other insurer promptly approved the maximum payout for my claim.
+
+Side note, NUS travel insurance only covers emergency calls to ISOS. So, for calling your banks to suspend your cards, etc, they are not covered.
+
+For more context, I was on a bus and was putting on my jacket. I placed the phone on the seat beside me, and the bus jerked to a stop. My phone fell, and after a few seconds of putting on my jacket, I reached for it on the floor only to find that it was missing.</description>
+      <content:encoded><![CDATA[<p>Tl;dr: For those going for overseas programmes, my opinion is that you should buy your own travel insurance too, due to the difficulty in getting claims approved</p>
+<p>I lost my phone overseas and filed a claim under NUS travel insurance. They got back to me, stating that I had not done everything I reasonably could to protect my phone. After disputing, they sent me about 10 questions, which, in my opinion, defeats the whole point of having insurance, peace of mind when accidents happen. Meanwhile, my other insurer promptly approved the maximum payout for my claim.</p>
+<p>Side note, NUS travel insurance only covers emergency calls to ISOS. So, for calling your banks to suspend your cards, etc, they are not covered.</p>
+<p>For more context, I was on a bus and was putting on my jacket. I placed the phone on the seat beside me, and the bus jerked to a stop. My phone fell, and after a few seconds of putting on my jacket, I reached for it on the floor only to find that it was missing.</p>
+<p><a href="https://www.reddit.com/r/nus/comments/1yeasyi/you_should_probably_buy_your_own_travel_insurance/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>(More) Public AI/ML/NLP Lecture Notes</title>
+      <link>https://www.reddit.com/r/nus/comments/1yrhxad/more_public_aimlnlp_lecture_notes/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nus/comments/1yrhxad/more_public_aimlnlp_lecture_notes/</guid>
+      <comments>https://www.reddit.com/r/nus/comments/1yrhxad/more_public_aimlnlp_lecture_notes/</comments>
+      <pubDate>Wed, 23 Dec 2026 02:17:20 +0000</pubDate>
+      <dc:creator>u/chrisvdweth</dc:creator>
+      <category>Misc</category>
+      <description>(More) Public AI/ML/NLP Lecture Notes
+
+This is a quick follow-up to my previous post since the new semester is already looming and we just uploaded our 100th notebook yesterday. 🥳
+
+As a refresher: The SELENE project is a growing repository of Jupyter notebooks towards an open, large-scale, interactive textbook with a main focus on AI/ML/NLP. The focus is on the fundamentals, so the target audience are beginners but who are comfortable with basic math (linear algebra, calculus, probability theory). Most algorithms, methods, and models come with the motivation/intuition, the theory/math, as well as a basic implementation from scratch for a better understanding.
+
+For a quick overview, you can check out the overview page. I think, since the last post, we added several notebooks about AI agents, BERT &amp; Sentence BERT, LLM Post-Training, RLHF, (Post-Training) Quantization, KV Caching, Intro to CNNs, and others.
+
+Some additional comments:
+
+Each notebook also comes with a Colab-ready and HTML version for accessibility
+
+Each notebook also comes with a Colab-ready and HTML version for accessibility
+
+Each notebook should run on decent consumer hardware, even ones such as "Training an LLM from Scratch" or "RLHF from Scratch". Just don't expect good results for those :).
+
+Each notebook should run on decent consumer hardware, even ones such as "Training an LLM from Scratch" or "RLHF from Scratch". Just don't expect good results for those :).
+
+If you are considering taking CS4248 or CS5246 next semester, you will definitely see some of those notebooks as part of the recommended reading :).
+
+I'm also very happy to announce that the NUS SoC AI Society jumped on board and offered to develop a much better online platform to navigate topics, suggest learning paths, and more. A first version is almost ready, and I will probably post it here for your feedback. For any other updates, we have a Discord server.
+
+Happy Holidays, a Happy New Year, and a good start into the coming semester!</description>
+      <content:encoded><![CDATA[<p>(More) Public AI/ML/NLP Lecture Notes</p>
+<p>This is a quick follow-up to my previous post since the new semester is already looming and we just uploaded our 100th notebook yesterday. 🥳</p>
+<p>As a refresher: The SELENE project is a growing repository of Jupyter notebooks towards an open, large-scale, interactive textbook with a main focus on AI/ML/NLP. The focus is on the fundamentals, so the target audience are beginners but who are comfortable with basic math (linear algebra, calculus, probability theory). Most algorithms, methods, and models come with the motivation/intuition, the theory/math, as well as a basic implementation from scratch for a better understanding.</p>
+<p>For a quick overview, you can check out the overview page. I think, since the last post, we added several notebooks about AI agents, BERT &amp; Sentence BERT, LLM Post-Training, RLHF, (Post-Training) Quantization, KV Caching, Intro to CNNs, and others.</p>
+<p>Some additional comments:</p>
+<p>Each notebook also comes with a Colab-ready and HTML version for accessibility</p>
+<p>Each notebook also comes with a Colab-ready and HTML version for accessibility</p>
+<p>Each notebook should run on decent consumer hardware, even ones such as &quot;Training an LLM from Scratch&quot; or &quot;RLHF from Scratch&quot;. Just don&#x27;t expect good results for those :).</p>
+<p>Each notebook should run on decent consumer hardware, even ones such as &quot;Training an LLM from Scratch&quot; or &quot;RLHF from Scratch&quot;. Just don&#x27;t expect good results for those :).</p>
+<p>If you are considering taking CS4248 or CS5246 next semester, you will definitely see some of those notebooks as part of the recommended reading :).</p>
+<p>I&#x27;m also very happy to announce that the NUS SoC AI Society jumped on board and offered to develop a much better online platform to navigate topics, suggest learning paths, and more. A first version is almost ready, and I will probably post it here for your feedback. For any other updates, we have a Discord server.</p>
+<p>Happy Holidays, a Happy New Year, and a good start into the coming semester!</p>
+<p><a href="https://www.reddit.com/r/nus/comments/1yrhxad/more_public_aimlnlp_lecture_notes/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Open Call for DYOC in Spoken Teochew (Sem 2, AY26-27)</title>
+      <link>https://www.reddit.com/r/nus/comments/1yie7g7/open_call_for_dyoc_in_spoken_teochew_sem_2_ay2627/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nus/comments/1yie7g7/open_call_for_dyoc_in_spoken_teochew_sem_2_ay2627/</guid>
+      <comments>https://www.reddit.com/r/nus/comments/1yie7g7/open_call_for_dyoc_in_spoken_teochew_sem_2_ay2627/</comments>
+      <pubDate>Fri, 11 Dec 2026 15:26:50 +0000</pubDate>
+      <dc:creator>u/ezpzexp</dc:creator>
+      <category>Module</category>
+      <description>Helping my prof share this:
+
+Remember Dear You (《给阿嬷的情书》) in June? The Teochew screenings sold out. Many of us queued for a film we could barely follow. What if you could speak the Teochew you grew up hearing?
+
+LAST CALL: we are looking for students to start a DYOC in Spoken Teochew.
+
+- Practice-based, no exam- 4 units, graded CS/CU- One small task a week with a Teochew speaker you know- Guest speakers from the Teochew community- No prior knowledge required- One lesson a week: Wednesday or Friday, 6 to 7:35 pm, depending on which day has more takers- NUS undergraduates only (Not eligible: Exchange, Medicine, Dentistry or Law students)
+
+Sign up by Sunday 20 December using the link in the poster.</description>
+      <content:encoded><![CDATA[<p>Helping my prof share this:</p>
+<p>Remember Dear You (《给阿嬷的情书》) in June? The Teochew screenings sold out. Many of us queued for a film we could barely follow. What if you could speak the Teochew you grew up hearing?</p>
+<p>LAST CALL: we are looking for students to start a DYOC in Spoken Teochew.</p>
+<p>- Practice-based, no exam- 4 units, graded CS/CU- One small task a week with a Teochew speaker you know- Guest speakers from the Teochew community- No prior knowledge required- One lesson a week: Wednesday or Friday, 6 to 7:35 pm, depending on which day has more takers- NUS undergraduates only (Not eligible: Exchange, Medicine, Dentistry or Law students)</p>
+<p>Sign up by Sunday 20 December using the link in the poster.</p>
+<p><a href="https://www.reddit.com/r/nus/comments/1yie7g7/open_call_for_dyoc_in_spoken_teochew_sem_2_ay2627/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>exam results</title>
+      <link>https://www.reddit.com/r/nus/comments/1yqsrev/exam_results/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nus/comments/1yqsrev/exam_results/</guid>
+      <comments>https://www.reddit.com/r/nus/comments/1yqsrev/exam_results/</comments>
+      <pubDate>Tue, 22 Dec 2026 05:56:33 +0000</pubDate>
+      <dc:creator>u/Remarkable-Sun-3830</dc:creator>
+      <category>Question</category>
+      <description>hi y1 here, i was wondering what is considered a good GPA for a y1 fos student? i keep hearing stuff like “oh ur gpa will only get worse after year 1 so y1 shld be good” or smt and im like ☹️. also additionally im trying to apply for midterm scholarships, what minimum sem 1 gpa do they look for? wld they only accept pre su gpa? what abt for sep 😀 i keep hearing horror stories of 4.9 gpa students getting rejected wtf….
+
+additionally is it worth sending grades for review?</description>
+      <content:encoded><![CDATA[<p>hi y1 here, i was wondering what is considered a good GPA for a y1 fos student? i keep hearing stuff like “oh ur gpa will only get worse after year 1 so y1 shld be good” or smt and im like ☹️. also additionally im trying to apply for midterm scholarships, what minimum sem 1 gpa do they look for? wld they only accept pre su gpa? what abt for sep 😀 i keep hearing horror stories of 4.9 gpa students getting rejected wtf….</p>
+<p>additionally is it worth sending grades for review?</p>
+<p><a href="https://www.reddit.com/r/nus/comments/1yqsrev/exam_results/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>NUS Krillion Game</title>
+      <link>https://www.reddit.com/r/nus/comments/1yslwfa/nus_krillion_game/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nus/comments/1yslwfa/nus_krillion_game/</guid>
+      <comments>https://www.reddit.com/r/nus/comments/1yslwfa/nus_krillion_game/</comments>
+      <pubDate>Thu, 24 Dec 2026 13:38:12 +0000</pubDate>
+      <dc:creator>u/JustPig03</dc:creator>
+      <category>Discussion</category>
+      <description>One of my friends decided to make Krillion but for NUS.
+
+nusillion.com
+
+Its vibe-coded and quite new so some answers may not be there. please check it out and any feedback just give.
+
+Merry Christmas!</description>
+      <content:encoded><![CDATA[<p>One of my friends decided to make Krillion but for NUS.</p>
+<p>nusillion.com</p>
+<p>Its vibe-coded and quite new so some answers may not be there. please check it out and any feedback just give.</p>
+<p>Merry Christmas!</p>
+<p><a href="https://www.reddit.com/r/nus/comments/1yslwfa/nus_krillion_game/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

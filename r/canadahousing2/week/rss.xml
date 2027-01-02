@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/CanadaHousing2: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/CanadaHousing2/top/?t=week</link>
+    <description>The highest-scoring posts on r/CanadaHousing2 over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/CanadaHousing2</category>
+    <lastBuildDate>Fri, 01 Jan 2027 18:10:20 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/canadahousing2/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>When the system makes things worse for everyone</title>
+      <link>https://www.reddit.com/r/CanadaHousing2/comments/1ywrhs7/when_the_system_makes_things_worse_for_everyone/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/CanadaHousing2/comments/1ywrhs7/when_the_system_makes_things_worse_for_everyone/</guid>
+      <comments>https://www.reddit.com/r/CanadaHousing2/comments/1ywrhs7/when_the_system_makes_things_worse_for_everyone/</comments>
+      <pubDate>Tue, 29 Dec 2026 21:13:16 +0000</pubDate>
+      <dc:creator>u/slykethephoxenix</dc:creator>
+      <category>Opinion / Discussion</category>
+      <description>When the system makes things worse for everyone</description>
+      <content:encoded><![CDATA[<p><a href="https://www.youtube.com/watch?v=u4XSH6x8Kd8">youtube.com</a></p>
+<p><a href="https://www.reddit.com/r/CanadaHousing2/comments/1ywrhs7/when_the_system_makes_things_worse_for_everyone/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How Moderation Filters Shape Topic Share And Cross-Posting Across 7 Canadian Subreddits (N = 1,981)</title>
+      <link>https://www.reddit.com/r/CanadaHousing2/comments/1yxorwn/how_moderation_filters_shape_topic_share_and/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/CanadaHousing2/comments/1yxorwn/how_moderation_filters_shape_topic_share_and/</guid>
+      <comments>https://www.reddit.com/r/CanadaHousing2/comments/1yxorwn/how_moderation_filters_shape_topic_share_and/</comments>
+      <pubDate>Wed, 30 Dec 2026 23:33:55 +0000</pubDate>
+      <dc:creator>u/Canada-Scam-8570</dc:creator>
+      <description>A widely shared post recently argued that smaller Canadian subreddits focused on immigration and housing show signs of artificial astroturfing because their topic share, rapid cross-posting, and top-poster concentration differ sharply from larger hubs like canada, onguardforthee, and canadapolitics.
+
+Comparing heavily filtered subreddits to minimally filtered ones without controlling for moderation mechanics skews that comparison. To test how removal rules and submission composition affect those metrics, I analyzed 1,981 submissions archived across seven Canadian subreddits during the same 13-day window (October 1 to October 13, 2026), alongside public human moderator rosters retrieved on December 30, 2026.
+
+| **Subreddit** | **Total Posts (Self / Link)** | **Self-Posts Removed** | **Link Posts Removed** | **Local Mod / AutoMod Removals** | **Policy Keyword Matches** | **Human Mods (Shared: canada / toronto)** |
+
+|---|---|---|---|---|---|---|
+
+| **canada** | 456 (83 / 373) | 100.0% (83/83) | 33.5% (125/373) | 41.4% (189) | 3.3% (15) | 29 (Base / 7) |
+
+| **vancouver** | 397 (159 / 238) | 71.7% (114/159) | 55.5% (132/238) | 59.4% (236) | 2.5% (10) | 22 (6 / 6) |
+
+| **toronto** | 464 (180 / 284) | 30.0% (54/180) | 18.7% (53/284) | 2.8% (13) | 1.1% (5) | 29 (7 / Base) |
+
+| **onguardforthee** | 276 (17 / 259) | 100.0% (17/17) | 8.9% (23/259) | 4.7% (13) | 1.4% (4) | 14 (5 / 6) |
+
+| **canadapolitics** | 261 (23 / 238) | 87.0% (20/23) | 17.6% (42/238) | 7.7% (20) | 2.7% (7) | 26 (2 / 2) |
+
+| **CanadianVisaReform** | 87 (28 / 59) | 3.6% (1/28) | 16.9% (10/59) | 0.0% (0) | 33.3% (29) | 13 (3 / 3) |
+
+| **canadia** | 40 (8 / 32) | 0.0% (0/8) | 3.1% (1/32) | 0.0% (0) | 5.0% (2) | 6 (0 / 0) |
+
+**1. Self-Post Removals And Publisher Concentration In Larger Hubs**
+
+The earlier analysis treated canada and onguardforthee as an organic baseline because combined immigration, visa, and housing keywords appeared in only 3.3% (15 of 456) and 1.4% (4 of 276) of their sampled submissions, compared to 33.3% (29 of 87) on CanadianVisaReform.
+
+In this sample, however, user-written text posts were consistently filtered out on the largest political hubs. Every sampled self-post on canada (83 of 83) and onguardforthee (17 of 17) was removed, along with 87.0% (20 of 23) on canadapolitics and 71.7% (114 of 159) on vancouver. By contrast, CanadianVisaReform and canadia recorded zero local moderator or AutoModerator removals across the entire window (their 11 and 1 removed submissions were flagged by Reddit's sitewide spam filter).
+
+Because all sampled self-posts were removed on canada and onguardforthee, 100% of the remaining submissions in their captured datasets consisted of external links. On canada, excluding all 208 removed submissions (83 self-posts and 125 link posts) leaves 248 remaining submissions in the captured dataset; three publishers (cbc.ca with 67 posts, ctvnews.ca with 39, and theglobeandmail.com with 26) accounted for 132 of those 248 remaining posts (53.2%), and the top six news domains accounted for 65.7%. While observational archive data cannot measure how many unsubmitted threads were deterred or prove that moderation alone accounts for every difference, heavy self-post filtering and link concentration toward major news domains offer a structural alternative to assuming public disinterest.
+
+**2. Rapid Cross-Posting Occurs Primarily Among The Larger Subreddits**
+
+The original report cited rapid cross-posting across smaller subreddits as evidence of coordinated amplification. Measuring consecutive transitions where the same non-deleted account submitted to two different subreddits within 10 minutes across all 1,981 posts shows that rapid cross-posting is concentrated in the five larger hubs.
+
+Across the seven communities, 46 unique accounts generated 67 pairwise rapid cross-post events within 10 minutes (with the single most active account responsible for 11 events, all within the five larger hubs). Of those 67 events, 65 (97.0%) occurred strictly between canada, canadapolitics, onguardforthee, vancouver, and toronto, led by canada and canadapolitics with 28 combined events and canada and onguardforthee with 11. Excluding the single most active account leaves 54 of 56 events (96.4%) strictly inside those five hubs, and sensitivity checks using identical pairwise rules at 5-minute (51 of 53, or 96.2%) and 30-minute (77 of 80, or 96.2%) windows yield nearly identical shares. Several accounts posting across those hubs recorded median intervals between 6 and 25 seconds.
+
+Because each pairwise event involves two communities, the 67 events represent 134 total subreddit appearances (130 across the five larger hubs and 2 involving CanadianVisaReform). Normalizing subreddit event appearances per 100 total submissions shows that smaller boards were not uniquely elevated: canadapolitics recorded 16.9 appearances per 100 submissions (44 of 261), canada 10.1 (46 of 456), onguardforthee 8.0 (22 of 276), vancouver 3.0 (12 of 397), CanadianVisaReform 2.3 (2 of 87), toronto 1.7 (8 of 464), and canadia 0.0 (0 of 40).
+
+**3. Top-Poster Concentration And Human Moderator Overlap**
+
+Top-10 submission-attempt concentration varies widely across both small and large author pools. Using non-author-deleted submissions as the denominator across all seven communities (retaining moderator-removed and sitewide-filtered items so deleted author fields do not inflate concentration), the top 10 accounts generated 87.5% of submission attempts on canadia (35/40 across 15 unique authors) and 59.8% on CanadianVisaReform (52/87 across 45 unique authors). On higher-volume hubs, top-10 accounts generated 34.9% of non-author-deleted submission attempts on canadapolitics (89/255 across 115 authors) and 30.4% on onguardforthee (83/273 across 146 authors), compared to 20.6% on canada (93/452 across 284 authors), 11.2% on vancouver (44/394 across 338 authors), and 8.9% on toronto (41/459 across 392 authors).
+
+Human moderator rosters also show overlap among the largest hubs once automated utility accounts like AutoModerator and bot helpers are excluded. While roster overlap reflects governance structure on the retrieval date rather than active moderation behavior or coordinated editorial action, canada's 29 human moderators include 7 who also moderate toronto, 6 on vancouver, and 5 on onguardforthee. Combined, 6 of onguardforthee's 14 distinct human moderators (42.9%) moderate either canada or toronto (5 shared with both canada and toronto, plus 1 shared only with toronto), whereas canadia's 6 human moderators share zero overlap with any other subreddit in the sample.
+
+**Data And Methodology**
+
+All 1,981 submissions were retrieved on December 30, 2026 from the PullPush Reddit archive API covering October 1 to October 13, 2026. Because PullPush is an external ingestion archive without an independent completeness audit against private Reddit logs, missingness cannot be ruled out across communities. Total removed posts equal the sum of self-post and link-post removals and combine local moderator/AutoModerator removals (moderator, automod_filtered), sitewide Reddit spam/crowd-control removals (reddit), author deletions (deleted), and minor copyright/other removals (for example, toronto's 107 total removals comprise 13 local mod removals, 89 sitewide Reddit filter removals, 4 author deletions, and 1 other). Rapid cross-post events are defined by sorting each non-deleted author's submissions chronologically and counting consecutive transitions between two different subreddits within the specified time window (a 3-subreddit chain counts as 2 consecutive transitions). Policy keyword matches reflect title-keyword screening against combined immigration, visa, and housing terms (immigration, visa, lmia, tfw, foreign worker, refugee, asylum, international student, housing, rent, border, ircc, deport, permanent resident); this measures keyword prevalence and is subject to false positives on broader terms like rent or border as well as false negatives where policy topics are phrased indirectly. Moderator counts were retrieved from public /about/moderators.json endpoints on December 30, 2026 (reflecting December governance rosters rather than October snapshots) and filtered to exclude AutoModerator and utility bots.</description>
+      <content:encoded><![CDATA[<p>A widely shared post recently argued that smaller Canadian subreddits focused on immigration and housing show signs of artificial astroturfing because their topic share, rapid cross-posting, and top-poster concentration differ sharply from larger hubs like canada, onguardforthee, and canadapolitics.</p>
+<p>Comparing heavily filtered subreddits to minimally filtered ones without controlling for moderation mechanics skews that comparison. To test how removal rules and submission composition affect those metrics, I analyzed 1,981 submissions archived across seven Canadian subreddits during the same 13-day window (October 1 to October 13, 2026), alongside public human moderator rosters retrieved on December 30, 2026.</p>
+<p>| **Subreddit** | **Total Posts (Self / Link)** | **Self-Posts Removed** | **Link Posts Removed** | **Local Mod / AutoMod Removals** | **Policy Keyword Matches** | **Human Mods (Shared: canada / toronto)** |</p>
+<p>|---|---|---|---|---|---|---|</p>
+<p>| **canada** | 456 (83 / 373) | 100.0% (83/83) | 33.5% (125/373) | 41.4% (189) | 3.3% (15) | 29 (Base / 7) |</p>
+<p>| **vancouver** | 397 (159 / 238) | 71.7% (114/159) | 55.5% (132/238) | 59.4% (236) | 2.5% (10) | 22 (6 / 6) |</p>
+<p>| **toronto** | 464 (180 / 284) | 30.0% (54/180) | 18.7% (53/284) | 2.8% (13) | 1.1% (5) | 29 (7 / Base) |</p>
+<p>| **onguardforthee** | 276 (17 / 259) | 100.0% (17/17) | 8.9% (23/259) | 4.7% (13) | 1.4% (4) | 14 (5 / 6) |</p>
+<p>| **canadapolitics** | 261 (23 / 238) | 87.0% (20/23) | 17.6% (42/238) | 7.7% (20) | 2.7% (7) | 26 (2 / 2) |</p>
+<p>| **CanadianVisaReform** | 87 (28 / 59) | 3.6% (1/28) | 16.9% (10/59) | 0.0% (0) | 33.3% (29) | 13 (3 / 3) |</p>
+<p>| **canadia** | 40 (8 / 32) | 0.0% (0/8) | 3.1% (1/32) | 0.0% (0) | 5.0% (2) | 6 (0 / 0) |</p>
+<p>**1. Self-Post Removals And Publisher Concentration In Larger Hubs**</p>
+<p>The earlier analysis treated canada and onguardforthee as an organic baseline because combined immigration, visa, and housing keywords appeared in only 3.3% (15 of 456) and 1.4% (4 of 276) of their sampled submissions, compared to 33.3% (29 of 87) on CanadianVisaReform.</p>
+<p>In this sample, however, user-written text posts were consistently filtered out on the largest political hubs. Every sampled self-post on canada (83 of 83) and onguardforthee (17 of 17) was removed, along with 87.0% (20 of 23) on canadapolitics and 71.7% (114 of 159) on vancouver. By contrast, CanadianVisaReform and canadia recorded zero local moderator or AutoModerator removals across the entire window (their 11 and 1 removed submissions were flagged by Reddit&#x27;s sitewide spam filter).</p>
+<p>Because all sampled self-posts were removed on canada and onguardforthee, 100% of the remaining submissions in their captured datasets consisted of external links. On canada, excluding all 208 removed submissions (83 self-posts and 125 link posts) leaves 248 remaining submissions in the captured dataset; three publishers (cbc.ca with 67 posts, ctvnews.ca with 39, and theglobeandmail.com with 26) accounted for 132 of those 248 remaining posts (53.2%), and the top six news domains accounted for 65.7%. While observational archive data cannot measure how many unsubmitted threads were deterred or prove that moderation alone accounts for every difference, heavy self-post filtering and link concentration toward major news domains offer a structural alternative to assuming public disinterest.</p>
+<p>**2. Rapid Cross-Posting Occurs Primarily Among The Larger Subreddits**</p>
+<p>The original report cited rapid cross-posting across smaller subreddits as evidence of coordinated amplification. Measuring consecutive transitions where the same non-deleted account submitted to two different subreddits within 10 minutes across all 1,981 posts shows that rapid cross-posting is concentrated in the five larger hubs.</p>
+<p>Across the seven communities, 46 unique accounts generated 67 pairwise rapid cross-post events within 10 minutes (with the single most active account responsible for 11 events, all within the five larger hubs). Of those 67 events, 65 (97.0%) occurred strictly between canada, canadapolitics, onguardforthee, vancouver, and toronto, led by canada and canadapolitics with 28 combined events and canada and onguardforthee with 11. Excluding the single most active account leaves 54 of 56 events (96.4%) strictly inside those five hubs, and sensitivity checks using identical pairwise rules at 5-minute (51 of 53, or 96.2%) and 30-minute (77 of 80, or 96.2%) windows yield nearly identical shares. Several accounts posting across those hubs recorded median intervals between 6 and 25 seconds.</p>
+<p>Because each pairwise event involves two communities, the 67 events represent 134 total subreddit appearances (130 across the five larger hubs and 2 involving CanadianVisaReform). Normalizing subreddit event appearances per 100 total submissions shows that smaller boards were not uniquely elevated: canadapolitics recorded 16.9 appearances per 100 submissions (44 of 261), canada 10.1 (46 of 456), onguardforthee 8.0 (22 of 276), vancouver 3.0 (12 of 397), CanadianVisaReform 2.3 (2 of 87), toronto 1.7 (8 of 464), and canadia 0.0 (0 of 40).</p>
+<p>**3. Top-Poster Concentration And Human Moderator Overlap**</p>
+<p>Top-10 submission-attempt concentration varies widely across both small and large author pools. Using non-author-deleted submissions as the denominator across all seven communities (retaining moderator-removed and sitewide-filtered items so deleted author fields do not inflate concentration), the top 10 accounts generated 87.5% of submission attempts on canadia (35/40 across 15 unique authors) and 59.8% on CanadianVisaReform (52/87 across 45 unique authors). On higher-volume hubs, top-10 accounts generated 34.9% of non-author-deleted submission attempts on canadapolitics (89/255 across 115 authors) and 30.4% on onguardforthee (83/273 across 146 authors), compared to 20.6% on canada (93/452 across 284 authors), 11.2% on vancouver (44/394 across 338 authors), and 8.9% on toronto (41/459 across 392 authors).</p>
+<p>Human moderator rosters also show overlap among the largest hubs once automated utility accounts like AutoModerator and bot helpers are excluded. While roster overlap reflects governance structure on the retrieval date rather than active moderation behavior or coordinated editorial action, canada&#x27;s 29 human moderators include 7 who also moderate toronto, 6 on vancouver, and 5 on onguardforthee. Combined, 6 of onguardforthee&#x27;s 14 distinct human moderators (42.9%) moderate either canada or toronto (5 shared with both canada and toronto, plus 1 shared only with toronto), whereas canadia&#x27;s 6 human moderators share zero overlap with any other subreddit in the sample.</p>
+<p>**Data And Methodology**</p>
+<p>All 1,981 submissions were retrieved on December 30, 2026 from the PullPush Reddit archive API covering October 1 to October 13, 2026. Because PullPush is an external ingestion archive without an independent completeness audit against private Reddit logs, missingness cannot be ruled out across communities. Total removed posts equal the sum of self-post and link-post removals and combine local moderator/AutoModerator removals (moderator, automod_filtered), sitewide Reddit spam/crowd-control removals (reddit), author deletions (deleted), and minor copyright/other removals (for example, toronto&#x27;s 107 total removals comprise 13 local mod removals, 89 sitewide Reddit filter removals, 4 author deletions, and 1 other). Rapid cross-post events are defined by sorting each non-deleted author&#x27;s submissions chronologically and counting consecutive transitions between two different subreddits within the specified time window (a 3-subreddit chain counts as 2 consecutive transitions). Policy keyword matches reflect title-keyword screening against combined immigration, visa, and housing terms (immigration, visa, lmia, tfw, foreign worker, refugee, asylum, international student, housing, rent, border, ircc, deport, permanent resident); this measures keyword prevalence and is subject to false positives on broader terms like rent or border as well as false negatives where policy topics are phrased indirectly. Moderator counts were retrieved from public /about/moderators.json endpoints on December 30, 2026 (reflecting December governance rosters rather than October snapshots) and filtered to exclude AutoModerator and utility bots.</p>
+<p><a href="https://www.reddit.com/r/CanadaHousing2/comments/1yxorwn/how_moderation_filters_shape_topic_share_and/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/obs: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/obs/top/?t=week</link>
+    <description>The highest-scoring posts on r/obs over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/obs</category>
+    <lastBuildDate>Sat, 02 Jan 2027 09:41:03 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/obs/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OBS Studio 33.1 Released: VST3 for everyone, ASIO for Windows</title>
+      <link>https://www.reddit.com/r/obs/comments/1yx96et/obs_studio_331_released_vst3_for_everyone_asio/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/obs/comments/1yx96et/obs_studio_331_released_vst3_for_everyone_asio/</guid>
+      <comments>https://www.reddit.com/r/obs/comments/1yx96et/obs_studio_331_released_vst3_for_everyone_asio/</comments>
+      <pubDate>Wed, 30 Dec 2026 12:36:37 +0000</pubDate>
+      <dc:creator>u/WizrdCM</dc:creator>
+      <category>Announcement</category>
+      <description>OBS Studio 33.1 is now available for everyone! If you already have OBS installed, you’ll soon receive an update alert. If you’re downloading OBS for the first time, or would like to use a portable version, you can download it from our website. If you dismiss the update notification, it can be triggered manually from the Help menu on both Windows and macOS once it's rolling out.
+
+VST3 Audio Filters
+
+You can now use VST3 audio filters from a ton of providers on any of your audio sources. Similar to the existing VST2 filters, select one from the dropdown and open its specialised configuration window.
+
+If any VST3 filters do not work properly, please report them via GitHub Issues so we can verify if it's something we can fix on our end, or if the VST provider needs to follow the specification.
+
+ASIO on Windows
+
+Input: Add any ASIO audio source into your scenes! ASIO provides significantly lower latency and the ability to choose/split individual incoming channels into separate sources, with the downside of only supporting one application at a time. If your ASIO input source doesn't work, make sure it's not being used anywhere else.
+
+Output: Send Audio Monitoring or any OBS Audio Track to your ASIO devices! This includes selecting individual channels, so you can mix and match. Find this option in the Tools menu. The same limitations apply, the device can only be used by 1 application at a time.
+
+Additional Changes
+
+Certain plugins will intentionally no longer load if their version number is old enough, in an effort to improve stability and reduce crashes. If you are affected by this, either update the plugin, or contact the developer(s) of the plugin(s) directly and request an updated release.
+
+A change to Decklink audio output introduced in 33.0 has been reverted. While the fix in 33.0 did resolve the original issue for some users, it introduced audio desync issues for others. It is unclear at this time whether the solution will be revisited, as each solution has its downsides.
+
+As this is a minor release, most plugins should continue to work without requiring an update. Additionally, this is intentionally a smaller out-of-band update directly targeting the addition of ASIO and VST3, significantly limiting the scope of what may have changed.
+
+You can find the full release notes in the update dialog or the GitHub Releases page.</description>
+      <content:encoded><![CDATA[<p>OBS Studio 33.1 is now available for everyone! If you already have OBS installed, you’ll soon receive an update alert. If you’re downloading OBS for the first time, or would like to use a portable version, you can download it from our website. If you dismiss the update notification, it can be triggered manually from the Help menu on both Windows and macOS once it&#x27;s rolling out.</p>
+<p>VST3 Audio Filters</p>
+<p>You can now use VST3 audio filters from a ton of providers on any of your audio sources. Similar to the existing VST2 filters, select one from the dropdown and open its specialised configuration window.</p>
+<p>If any VST3 filters do not work properly, please report them via GitHub Issues so we can verify if it&#x27;s something we can fix on our end, or if the VST provider needs to follow the specification.</p>
+<p>ASIO on Windows</p>
+<p>Input: Add any ASIO audio source into your scenes! ASIO provides significantly lower latency and the ability to choose/split individual incoming channels into separate sources, with the downside of only supporting one application at a time. If your ASIO input source doesn&#x27;t work, make sure it&#x27;s not being used anywhere else.</p>
+<p>Output: Send Audio Monitoring or any OBS Audio Track to your ASIO devices! This includes selecting individual channels, so you can mix and match. Find this option in the Tools menu. The same limitations apply, the device can only be used by 1 application at a time.</p>
+<p>Additional Changes</p>
+<p>Certain plugins will intentionally no longer load if their version number is old enough, in an effort to improve stability and reduce crashes. If you are affected by this, either update the plugin, or contact the developer(s) of the plugin(s) directly and request an updated release.</p>
+<p>A change to Decklink audio output introduced in 33.0 has been reverted. While the fix in 33.0 did resolve the original issue for some users, it introduced audio desync issues for others. It is unclear at this time whether the solution will be revisited, as each solution has its downsides.</p>
+<p>As this is a minor release, most plugins should continue to work without requiring an update. Additionally, this is intentionally a smaller out-of-band update directly targeting the addition of ASIO and VST3, significantly limiting the scope of what may have changed.</p>
+<p>You can find the full release notes in the update dialog or the GitHub Releases page.</p>
+<p><a href="https://www.reddit.com/r/obs/comments/1yx96et/obs_studio_331_released_vst3_for_everyone_asio/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Recently got a ultrawide monitor, how do I make recording look better</title>
+      <link>https://www.reddit.com/r/obs/comments/1yvotbl/recently_got_a_ultrawide_monitor_how_do_i_make/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/obs/comments/1yvotbl/recently_got_a_ultrawide_monitor_how_do_i_make/</guid>
+      <comments>https://www.reddit.com/r/obs/comments/1yvotbl/recently_got_a_ultrawide_monitor_how_do_i_make/</comments>
+      <pubDate>Mon, 28 Dec 2026 15:44:44 +0000</pubDate>
+      <dc:creator>u/sevenace-7</dc:creator>
+      <category>Question</category>
+      <description>I record minecraft a lot and was about to start recording again but couldn't find out how I could make it look good whilst keeping my monitor at 3440 x 1440, so I changed the resolution back to 2560 x 1440 temporarily but having the black bars on the monitor is kinda annoying me.
+
+I know that it probably isn't possible as it records the gameplay at the resolution that is being used, in my usual case, 3440 x 1440. I would ideally want to maintain everything in frame but when I tried it looked squished.
+
+Just wondering if anyone has any good work arounds for this?</description>
+      <content:encoded><![CDATA[<p>I record minecraft a lot and was about to start recording again but couldn&#x27;t find out how I could make it look good whilst keeping my monitor at 3440 x 1440, so I changed the resolution back to 2560 x 1440 temporarily but having the black bars on the monitor is kinda annoying me.</p>
+<p>I know that it probably isn&#x27;t possible as it records the gameplay at the resolution that is being used, in my usual case, 3440 x 1440. I would ideally want to maintain everything in frame but when I tried it looked squished.</p>
+<p>Just wondering if anyone has any good work arounds for this?</p>
+<p><a href="https://www.reddit.com/r/obs/comments/1yvotbl/recently_got_a_ultrawide_monitor_how_do_i_make/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Why are my videos coming out choppy?</title>
+      <link>https://www.reddit.com/r/obs/comments/1ywyk6c/why_are_my_videos_coming_out_choppy/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/obs/comments/1ywyk6c/why_are_my_videos_coming_out_choppy/</guid>
+      <comments>https://www.reddit.com/r/obs/comments/1ywyk6c/why_are_my_videos_coming_out_choppy/</comments>
+      <pubDate>Wed, 30 Dec 2026 02:31:26 +0000</pubDate>
+      <dc:creator>u/Street_Mobile_9402</dc:creator>
+      <category>Help</category>
+      <description>Its my first time using OBS and my videos look fine in the app while recoding but as soon as I save them or post them they're extremely choppy. I'm using a capture card so that might be it but it also might be that my computer is just crappy.</description>
+      <content:encoded><![CDATA[<p>Its my first time using OBS and my videos look fine in the app while recoding but as soon as I save them or post them they&#x27;re extremely choppy. I&#x27;m using a capture card so that might be it but it also might be that my computer is just crappy.</p>
+<p><a href="https://www.reddit.com/r/obs/comments/1ywyk6c/why_are_my_videos_coming_out_choppy/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Large FPS drops and glitchy stream</title>
+      <link>https://www.reddit.com/r/obs/comments/1ytx1ek/large_fps_drops_and_glitchy_stream/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/obs/comments/1ytx1ek/large_fps_drops_and_glitchy_stream/</guid>
+      <comments>https://www.reddit.com/r/obs/comments/1ytx1ek/large_fps_drops_and_glitchy_stream/</comments>
+      <pubDate>Sat, 26 Dec 2026 09:54:27 +0000</pubDate>
+      <dc:creator>u/Carlcursor_</dc:creator>
+      <category>Help</category>
+      <description>https://obsproject.com/logs/sxHzWQPMObqMNOukMy laptop is pretty shabby with processor Intel(R) N97 (2.00 GHz) and 16gb ramI dont know why but my streams are constantly lagging and skipping tons of frames. My minecraft game is also dropping in frames by a lot. I usually get 70-100 fps and while streaming i got max 20 and dipping as low as 2. Please help me find solutions and fixes!
+
+Edit: After changing my encoder to quicksync and setting my bitrate to 4500 the performance on both my game and stream sky rocketed! I got my fps at a consistent 60-70 and my stream looked smooth. I just wish the quality was a bit cleaner and not as crunchy but im fine with it. Thank you to everyone who helped!</description>
+      <content:encoded><![CDATA[<p>https://obsproject.com/logs/sxHzWQPMObqMNOukMy laptop is pretty shabby with processor Intel(R) N97 (2.00 GHz) and 16gb ramI dont know why but my streams are constantly lagging and skipping tons of frames. My minecraft game is also dropping in frames by a lot. I usually get 70-100 fps and while streaming i got max 20 and dipping as low as 2. Please help me find solutions and fixes!</p>
+<p>Edit: After changing my encoder to quicksync and setting my bitrate to 4500 the performance on both my game and stream sky rocketed! I got my fps at a consistent 60-70 and my stream looked smooth. I just wish the quality was a bit cleaner and not as crunchy but im fine with it. Thank you to everyone who helped!</p>
+<p><a href="https://www.reddit.com/r/obs/comments/1ytx1ek/large_fps_drops_and_glitchy_stream/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Please help me get clear quality!</title>
+      <link>https://www.reddit.com/r/obs/comments/1yxogaq/please_help_me_get_clear_quality/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/obs/comments/1yxogaq/please_help_me_get_clear_quality/</guid>
+      <comments>https://www.reddit.com/r/obs/comments/1yxogaq/please_help_me_get_clear_quality/</comments>
+      <pubDate>Wed, 30 Dec 2026 23:19:18 +0000</pubDate>
+      <dc:creator>u/Velihkor</dc:creator>
+      <category>Help</category>
+      <description>I want to be a gaming YouTuber but my quality sucks. I’m currently posting clips social media but the quality of my videos are slightly crusty. Even I’d skip my videos because of the quality. I’ve been trying to fix it for months but nothing seems to help or change anything.
+
+Here’s my Log File: https://obsproject.com/logs/CLFmfEMr95Wb5H9C</description>
+      <content:encoded><![CDATA[<p>I want to be a gaming YouTuber but my quality sucks. I’m currently posting clips social media but the quality of my videos are slightly crusty. Even I’d skip my videos because of the quality. I’ve been trying to fix it for months but nothing seems to help or change anything.</p>
+<p>Here’s my Log File: https://obsproject.com/logs/CLFmfEMr95Wb5H9C</p>
+<p><a href="https://www.reddit.com/r/obs/comments/1yxogaq/please_help_me_get_clear_quality/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Can anyone tell me what I should change to make my video size smaller?</title>
+      <link>https://www.reddit.com/r/obs/comments/1yv6cpi/can_anyone_tell_me_what_i_should_change_to_make/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/obs/comments/1yv6cpi/can_anyone_tell_me_what_i_should_change_to_make/</guid>
+      <comments>https://www.reddit.com/r/obs/comments/1yv6cpi/can_anyone_tell_me_what_i_should_change_to_make/</comments>
+      <pubDate>Sun, 27 Dec 2026 23:39:32 +0000</pubDate>
+      <dc:creator>u/LisquXD</dc:creator>
+      <category>Answered</category>
+      <description>Hi, I'm using osb just to clip games and a want to know is there a way to make this clips sizs smaller.
+
+Now I'm using this settings and maybe you know what I should change or you know some tips with other settings or smth.
+
+Base (Canvas) Resolution - 2560x1440
+
+Output (Scaled) Resolution - 1920x1080
+
+FPS - 60
+
+Downscale Filter - Bicubic (Sharpened scaling, 16 samples)
+
+Bitrate - **6500 Kbps (**bellow that artefacts appears)
+
+Format - Hybrid mp4
+
+Do you know what can I change in thia or other settings to make my clips smaller without loosing too much quality of videos?</description>
+      <content:encoded><![CDATA[<p>Hi, I&#x27;m using osb just to clip games and a want to know is there a way to make this clips sizs smaller.</p>
+<p>Now I&#x27;m using this settings and maybe you know what I should change or you know some tips with other settings or smth.</p>
+<p>Base (Canvas) Resolution - 2560x1440</p>
+<p>Output (Scaled) Resolution - 1920x1080</p>
+<p>FPS - 60</p>
+<p>Downscale Filter - Bicubic (Sharpened scaling, 16 samples)</p>
+<p>Bitrate - **6500 Kbps (**bellow that artefacts appears)</p>
+<p>Format - Hybrid mp4</p>
+<p>Do you know what can I change in thia or other settings to make my clips smaller without loosing too much quality of videos?</p>
+<p><a href="https://www.reddit.com/r/obs/comments/1yv6cpi/can_anyone_tell_me_what_i_should_change_to_make/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bitrate Issues, Please Help!</title>
+      <link>https://www.reddit.com/r/obs/comments/1yuhbzm/bitrate_issues_please_help/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/obs/comments/1yuhbzm/bitrate_issues_please_help/</guid>
+      <comments>https://www.reddit.com/r/obs/comments/1yuhbzm/bitrate_issues_please_help/</comments>
+      <pubDate>Sun, 27 Dec 2026 02:38:59 +0000</pubDate>
+      <dc:creator>u/ExcaliberSSBU</dc:creator>
+      <category>Help</category>
+      <description>I am at a complete loss at this point.  My bitrate when streaming jumps from 6000mbps down to 1300 (sometimes even to zero!) and then hovers back around 3500mbps before maybe going up to 6000 again.  I have tried everything, I got new ethernet cables and a new $200 router, I called the ISP and they said everything looks fine, I ran speed tests and they come back 2GB down 55mbps up, and nothing fixes the issue.  If I turn off the Dynamically change bitrate setting I drop 30% of frames (it says it’s because of network by the way). I am beyond frustrated at this point.  I ran a Twitch Bandwidth test multiple times, and I get a quality score of anywhere from ZERO to 25 at best.  What am I missing here???  Thanks in advance!</description>
+      <content:encoded><![CDATA[<p>I am at a complete loss at this point.  My bitrate when streaming jumps from 6000mbps down to 1300 (sometimes even to zero!) and then hovers back around 3500mbps before maybe going up to 6000 again.  I have tried everything, I got new ethernet cables and a new $200 router, I called the ISP and they said everything looks fine, I ran speed tests and they come back 2GB down 55mbps up, and nothing fixes the issue.  If I turn off the Dynamically change bitrate setting I drop 30% of frames (it says it’s because of network by the way). I am beyond frustrated at this point.  I ran a Twitch Bandwidth test multiple times, and I get a quality score of anywhere from ZERO to 25 at best.  What am I missing here???  Thanks in advance!</p>
+<p><a href="https://www.reddit.com/r/obs/comments/1yuhbzm/bitrate_issues_please_help/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Very beginner question about lag</title>
+      <link>https://www.reddit.com/r/obs/comments/1yueqs0/very_beginner_question_about_lag/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/obs/comments/1yueqs0/very_beginner_question_about_lag/</guid>
+      <comments>https://www.reddit.com/r/obs/comments/1yueqs0/very_beginner_question_about_lag/</comments>
+      <pubDate>Sun, 27 Dec 2026 00:25:25 +0000</pubDate>
+      <dc:creator>u/gx9fight</dc:creator>
+      <category>Help</category>
+      <description>When I hit start recording to record my screen, the program lags for 10 to 15 seconds before it starts. It didn't always do it but now whenever I open OBS and try to start it always does it on the first attempt to start recording, then every one after it works fine until I close the program and the cycle restarts. Any way to fix this? It's nothing too bad just mildly annoying</description>
+      <content:encoded><![CDATA[<p>When I hit start recording to record my screen, the program lags for 10 to 15 seconds before it starts. It didn&#x27;t always do it but now whenever I open OBS and try to start it always does it on the first attempt to start recording, then every one after it works fine until I close the program and the cycle restarts. Any way to fix this? It&#x27;s nothing too bad just mildly annoying</p>
+<p><a href="https://www.reddit.com/r/obs/comments/1yueqs0/very_beginner_question_about_lag/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>No audio or video capture, no scripts</title>
+      <link>https://www.reddit.com/r/obs/comments/1yz12u6/no_audio_or_video_capture_no_scripts/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/obs/comments/1yz12u6/no_audio_or_video_capture_no_scripts/</guid>
+      <comments>https://www.reddit.com/r/obs/comments/1yz12u6/no_audio_or_video_capture_no_scripts/</comments>
+      <pubDate>Fri, 01 Jan 2027 18:27:32 +0000</pubDate>
+      <dc:creator>u/Kobrabiss</dc:creator>
+      <category>Help</category>
+      <description>Starting OBS today (using it almost daily), I had no sound, no video and a popup hinting that my scripts wont load.I reinstalled, backed up and reloaded collections, triple checked non-exclusive modes on the audio devices and that the correct ones are selected both in windows and OBS. Even the Transition sound doesn't play anymore. The animation does and I can hear the sound when activating audio monitoring for the transiton, doesn't work for either of the desktop sound sources.I use voicemeeter banana.
+
+What I could get working again so far:Video (had to manually change capture method from automatic to "modern (WGC)" as dxgi only returns blackscreen, no matter which source.Microphone, simply re-selecting the audio source.Scripts (sorta) by just getting the scripts again, although not all of them as they all appear to just have been outright deleted and custom ones are just gone.
+
+I did not update OBS on startup but did once I couldn't resolve the issues, but the update didn't fix anything.My fix for now is rerouting my desktop audio to the second Mic output in Voicemeeter and use that as "desktop" sound</description>
+      <content:encoded><![CDATA[<p>Starting OBS today (using it almost daily), I had no sound, no video and a popup hinting that my scripts wont load.I reinstalled, backed up and reloaded collections, triple checked non-exclusive modes on the audio devices and that the correct ones are selected both in windows and OBS. Even the Transition sound doesn&#x27;t play anymore. The animation does and I can hear the sound when activating audio monitoring for the transiton, doesn&#x27;t work for either of the desktop sound sources.I use voicemeeter banana.</p>
+<p>What I could get working again so far:Video (had to manually change capture method from automatic to &quot;modern (WGC)&quot; as dxgi only returns blackscreen, no matter which source.Microphone, simply re-selecting the audio source.Scripts (sorta) by just getting the scripts again, although not all of them as they all appear to just have been outright deleted and custom ones are just gone.</p>
+<p>I did not update OBS on startup but did once I couldn&#x27;t resolve the issues, but the update didn&#x27;t fix anything.My fix for now is rerouting my desktop audio to the second Mic output in Voicemeeter and use that as &quot;desktop&quot; sound</p>
+<p><a href="https://www.reddit.com/r/obs/comments/1yz12u6/no_audio_or_video_capture_no_scripts/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Audio is not working</title>
+      <link>https://www.reddit.com/r/obs/comments/1yyjkph/audio_is_not_working/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/obs/comments/1yyjkph/audio_is_not_working/</guid>
+      <comments>https://www.reddit.com/r/obs/comments/1yyjkph/audio_is_not_working/</comments>
+      <pubDate>Fri, 01 Jan 2027 02:02:15 +0000</pubDate>
+      <dc:creator>u/Scenecore_King</dc:creator>
+      <category>Help</category>
+      <description>Hi so Disclaimer the Text might sound robotic because I first asked Gemini In My own Languae so I just put My Request to Gemini that I wrote through Google translate because im DESPERATE im about 5 Seconds from eating My PC
+
+Why is there no audio coming from my stream? It used to work fine, but one day, in the middle of a stream, the viewers could still hear the sounds through their headphones, while I couldn't hear anything myself. Ever since then, I’ve had to set it up so that the audio plays through the TV speakers, and when I want to speak, I wear my headset around my neck. I haven’t streamed from my PC using OBS for months, and now, for some reason, when I say something, it can’t be heard on the stream—and the same goes for any music I try to play; it’s not audible on the stream either.</description>
+      <content:encoded><![CDATA[<p>Hi so Disclaimer the Text might sound robotic because I first asked Gemini In My own Languae so I just put My Request to Gemini that I wrote through Google translate because im DESPERATE im about 5 Seconds from eating My PC</p>
+<p>Why is there no audio coming from my stream? It used to work fine, but one day, in the middle of a stream, the viewers could still hear the sounds through their headphones, while I couldn&#x27;t hear anything myself. Ever since then, I’ve had to set it up so that the audio plays through the TV speakers, and when I want to speak, I wear my headset around my neck. I haven’t streamed from my PC using OBS for months, and now, for some reason, when I say something, it can’t be heard on the stream—and the same goes for any music I try to play; it’s not audible on the stream either.</p>
+<p><a href="https://www.reddit.com/r/obs/comments/1yyjkph/audio_is_not_working/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

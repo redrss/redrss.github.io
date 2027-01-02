@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/1Password: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/1Password/top/?t=month</link>
+    <description>The highest-scoring posts on r/1Password over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/1Password</category>
+    <lastBuildDate>Sat, 02 Jan 2027 16:00:28 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/1password/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>1Password's Autofill Menu Leaked Your Name, Email and Card Digits to Any Web Page</title>
+      <link>https://www.reddit.com/r/1Password/comments/1ynqqdj/1passwords_autofill_menu_leaked_your_name_email/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/1Password/comments/1ynqqdj/1passwords_autofill_menu_leaked_your_name_email/</guid>
+      <comments>https://www.reddit.com/r/1Password/comments/1ynqqdj/1passwords_autofill_menu_leaked_your_name_email/</comments>
+      <pubDate>Fri, 18 Dec 2026 08:43:24 +0000</pubDate>
+      <dc:creator>u/envirosuit_</dc:creator>
+      <category>Browser Extension</category>
+      <description>1Password's Autofill Menu Leaked Your Name, Email and Card Digits to Any Web Page</description>
+      <content:encoded><![CDATA[<p><a href="https://www.terra.security/blog/1leak-1password-autofill-leak">terra.security</a></p>
+<p><a href="https://www.reddit.com/r/1Password/comments/1ynqqdj/1passwords_autofill_menu_leaked_your_name_email/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Moving off Bitwarden, back to 1Password</title>
+      <link>https://www.reddit.com/r/1Password/comments/1yw7vge/moving_off_bitwarden_back_to_1password/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/1Password/comments/1yw7vge/moving_off_bitwarden_back_to_1password/</guid>
+      <comments>https://www.reddit.com/r/1Password/comments/1yw7vge/moving_off_bitwarden_back_to_1password/</comments>
+      <pubDate>Tue, 29 Dec 2026 05:36:35 +0000</pubDate>
+      <dc:creator>u/m4r1k_</dc:creator>
+      <category>Discussion</category>
+      <description>Earlier this year, after about 7 or 8 years with 1Password, I decided to migrate to Bitwarden. Self-hosted, paying for Premium, the whole package. Even curating the way the service is exposed online.
+
+The client experience sucks!! Bitwarden is painfully slow and I still cannot wrap my head around the fact that in 2026 I'm unable to do something as basic as sorting my logins by date of creation. And then you go on the forum and discover that people have been asking for this for literally a decade...
+
+But what bothers me the most is that their OSS experience feels somewhat fake. I tried submitting PRs and opening feature requests upstream, on GitHub, only to be redirected to their own forum. Features needs to gain traction there first, remember the sorting asked 10 years ago, right? They release the code, yet you don't seem to fully embrace OSS (and yes, I'm well aware that 1Password is closed source).
+
+I then asked about MCP and AI agent integration only to hear a flat NO. Nobody is forcing anyone to use AI agents to sign in, BUT not even giving users the option is, in my opinion, a colossal gap.
+
+I genuinely wanted Bitwarden to work for me. I went through the trouble of deploying and maintaining my own instance, setting up automated backups and even writing custom code to migrate 15/20 years worth of credentials from various password managers.
+
+Well, less than a year later I'm writing code to migrate everything back. My money and my data are going elsewhere.</description>
+      <content:encoded><![CDATA[<p>Earlier this year, after about 7 or 8 years with 1Password, I decided to migrate to Bitwarden. Self-hosted, paying for Premium, the whole package. Even curating the way the service is exposed online.</p>
+<p>The client experience sucks!! Bitwarden is painfully slow and I still cannot wrap my head around the fact that in 2026 I&#x27;m unable to do something as basic as sorting my logins by date of creation. And then you go on the forum and discover that people have been asking for this for literally a decade...</p>
+<p>But what bothers me the most is that their OSS experience feels somewhat fake. I tried submitting PRs and opening feature requests upstream, on GitHub, only to be redirected to their own forum. Features needs to gain traction there first, remember the sorting asked 10 years ago, right? They release the code, yet you don&#x27;t seem to fully embrace OSS (and yes, I&#x27;m well aware that 1Password is closed source).</p>
+<p>I then asked about MCP and AI agent integration only to hear a flat NO. Nobody is forcing anyone to use AI agents to sign in, BUT not even giving users the option is, in my opinion, a colossal gap.</p>
+<p>I genuinely wanted Bitwarden to work for me. I went through the trouble of deploying and maintaining my own instance, setting up automated backups and even writing custom code to migrate 15/20 years worth of credentials from various password managers.</p>
+<p>Well, less than a year later I&#x27;m writing code to migrate everything back. My money and my data are going elsewhere.</p>
+<p><a href="https://www.reddit.com/r/1Password/comments/1yw7vge/moving_off_bitwarden_back_to_1password/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>1Password vs Apple Passwords, worth renewing?</title>
+      <link>https://www.reddit.com/r/1Password/comments/1ywe6fc/1password_vs_apple_passwords_worth_renewing/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/1Password/comments/1ywe6fc/1password_vs_apple_passwords_worth_renewing/</guid>
+      <comments>https://www.reddit.com/r/1Password/comments/1ywe6fc/1password_vs_apple_passwords_worth_renewing/</comments>
+      <pubDate>Tue, 29 Dec 2026 11:51:36 +0000</pubDate>
+      <dc:creator>u/jkcr</dc:creator>
+      <category>Discussion</category>
+      <description>My 1Password renewal is due next week and the price is going up by about a third. Money's a bit tight, so I'm weighing up whether to stay or move to Apple Passwords.
+
+I'm all Apple (iPhone, Mac, Apple Watch). I use passkeys and 2FA wherever I can, and I keep my authenticator codes in Google Auth. My details were also caught up in a recent data breaches, so I'm more security-conscious than usual right now.
+
+For anyone who's switched either way, what did you gain or lose? Is there anything 1Password does that's genuinely worth paying for over Apple's free option?</description>
+      <content:encoded><![CDATA[<p>My 1Password renewal is due next week and the price is going up by about a third. Money&#x27;s a bit tight, so I&#x27;m weighing up whether to stay or move to Apple Passwords.</p>
+<p>I&#x27;m all Apple (iPhone, Mac, Apple Watch). I use passkeys and 2FA wherever I can, and I keep my authenticator codes in Google Auth. My details were also caught up in a recent data breaches, so I&#x27;m more security-conscious than usual right now.</p>
+<p>For anyone who&#x27;s switched either way, what did you gain or lose? Is there anything 1Password does that&#x27;s genuinely worth paying for over Apple&#x27;s free option?</p>
+<p><a href="https://www.reddit.com/r/1Password/comments/1ywe6fc/1password_vs_apple_passwords_worth_renewing/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Am I doing something wrong? 3 different competing pickers now</title>
+      <link>https://www.reddit.com/r/1Password/comments/1ydasat/am_i_doing_something_wrong_3_different_competing/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/1Password/comments/1ydasat/am_i_doing_something_wrong_3_different_competing/</guid>
+      <comments>https://www.reddit.com/r/1Password/comments/1ydasat/am_i_doing_something_wrong_3_different_competing/</comments>
+      <pubDate>Sat, 05 Dec 2026 06:25:46 +0000</pubDate>
+      <dc:creator>u/peabnuts123</dc:creator>
+      <category>Browser Extension</category>
+      <description>Am I doing something wrong? 3 different competing pickers now</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/ji61sootmo5i1.png" alt="Am I doing something wrong? 3 different competing pickers now"></p>
+<p><a href="https://www.reddit.com/r/1Password/comments/1ydasat/am_i_doing_something_wrong_3_different_competing/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/ji61sootmo5i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/ji61sootmo5i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/ji61sootmo5i1.png"/>
+    </item>
+    <item>
+      <title>Your .env file, minus the plaintext. 1Password Environments now works with your scripts via the CLI and SDKs.</title>
+      <link>https://www.reddit.com/r/1Password/comments/1ymcfcg/your_env_file_minus_the_plaintext_1password/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/1Password/comments/1ymcfcg/your_env_file_minus_the_plaintext_1password/</guid>
+      <comments>https://www.reddit.com/r/1Password/comments/1ymcfcg/your_env_file_minus_the_plaintext_1password/</comments>
+      <pubDate>Wed, 16 Dec 2026 15:32:32 +0000</pubDate>
+      <dc:creator>u/1P_Vithyea</dc:creator>
+      <category>Announcement</category>
+      <description>Hey r/1Password! 👋🏼
+
+Most projects still keep their secrets in a .env file. It works, but it means credentials sit in plaintext on disk. They get forgotten, committed by accident, passed around in chat, and any dev tool or AI coding agent on your machine can read them.
+
+1Password Environments fixes that. Each project gets its own home for its secrets and environment variables, like API keys, database credentials, and app config.
+
+Your app keeps using environment variables as usual
+
+Your app keeps using environment variables as usual
+
+1Password provides the values when needed, with no plaintext .env file on disk
+
+1Password provides the values when needed, with no plaintext .env file on disk
+
+Share an Environment with your team instead of passing files around
+
+Share an Environment with your team instead of passing files around
+
+What’s new: you can now fully manage Environments and their secrets with the 1Password CLI and SDKs, right from your scripts and workflows.
+
+Here’s a few ideas to get you started:
+
+🧱 Set up a new project’s Environment and its starting secrets from a setup script
+
+🧱 Set up a new project’s Environment and its starting secrets from a setup script
+
+🔄 Write rotated credentials straight in from your rotation job
+
+🔄 Write rotated credentials straight in from your rotation job
+
+🧹 Clean up an Environment when you retire a service
+
+🧹 Clean up an Environment when you retire a service
+
+…or build whatever workflow your team needs.
+
+👉🏼 Get started: 1password.dev/environments
+
+What should we tackle next for Environments? Let us know in the comments below!</description>
+      <content:encoded><![CDATA[<p>Hey r/1Password! 👋🏼</p>
+<p>Most projects still keep their secrets in a .env file. It works, but it means credentials sit in plaintext on disk. They get forgotten, committed by accident, passed around in chat, and any dev tool or AI coding agent on your machine can read them.</p>
+<p>1Password Environments fixes that. Each project gets its own home for its secrets and environment variables, like API keys, database credentials, and app config.</p>
+<p>Your app keeps using environment variables as usual</p>
+<p>Your app keeps using environment variables as usual</p>
+<p>1Password provides the values when needed, with no plaintext .env file on disk</p>
+<p>1Password provides the values when needed, with no plaintext .env file on disk</p>
+<p>Share an Environment with your team instead of passing files around</p>
+<p>Share an Environment with your team instead of passing files around</p>
+<p>What’s new: you can now fully manage Environments and their secrets with the 1Password CLI and SDKs, right from your scripts and workflows.</p>
+<p>Here’s a few ideas to get you started:</p>
+<p>🧱 Set up a new project’s Environment and its starting secrets from a setup script</p>
+<p>🧱 Set up a new project’s Environment and its starting secrets from a setup script</p>
+<p>🔄 Write rotated credentials straight in from your rotation job</p>
+<p>🔄 Write rotated credentials straight in from your rotation job</p>
+<p>🧹 Clean up an Environment when you retire a service</p>
+<p>🧹 Clean up an Environment when you retire a service</p>
+<p>…or build whatever workflow your team needs.</p>
+<p>👉🏼 Get started: 1password.dev/environments</p>
+<p>What should we tackle next for Environments? Let us know in the comments below!</p>
+<p><a href="https://www.reddit.com/r/1Password/comments/1ymcfcg/your_env_file_minus_the_plaintext_1password/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>“2fa Qr” That’s not how you spell it!</title>
+      <link>https://www.reddit.com/r/1Password/comments/1yoj49n/2fa_qr_thats_not_how_you_spell_it/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/1Password/comments/1yoj49n/2fa_qr_thats_not_how_you_spell_it/</guid>
+      <comments>https://www.reddit.com/r/1Password/comments/1yoj49n/2fa_qr_thats_not_how_you_spell_it/</comments>
+      <pubDate>Sat, 19 Dec 2026 08:38:38 +0000</pubDate>
+      <dc:creator>u/Gaycel68</dc:creator>
+      <category>iOS</category>
+      <description>“2fa Qr” That’s not how you spell it!</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/la4o8q5fah8i1.jpeg" alt="“2fa Qr” That’s not how you spell it!"></p>
+<p><a href="https://www.reddit.com/r/1Password/comments/1yoj49n/2fa_qr_thats_not_how_you_spell_it/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/la4o8q5fah8i1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/la4o8q5fah8i1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/la4o8q5fah8i1.jpeg"/>
+    </item>
+    <item>
+      <title>New phishing attempt ongoing</title>
+      <link>https://www.reddit.com/r/1Password/comments/1yvx7i9/new_phishing_attempt_ongoing/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/1Password/comments/1yvx7i9/new_phishing_attempt_ongoing/</guid>
+      <comments>https://www.reddit.com/r/1Password/comments/1yvx7i9/new_phishing_attempt_ongoing/</comments>
+      <pubDate>Mon, 28 Dec 2026 21:18:14 +0000</pubDate>
+      <dc:creator>u/cwanja</dc:creator>
+      <category>Discussion</category>
+      <description>Got this email about 15 minutes ago. Pretty obvious from the email (spelt wrong). But sharing regardless. Forwarded as an attachment to abuse@1password.com</description>
+      <content:encoded><![CDATA[<p>Got this email about 15 minutes ago. Pretty obvious from the email (spelt wrong). But sharing regardless. Forwarded as an attachment to abuse@1password.com</p>
+<p><a href="https://www.reddit.com/r/1Password/comments/1yvx7i9/new_phishing_attempt_ongoing/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>1Password: Help me exercise my right to be forgotten</title>
+      <link>https://www.reddit.com/r/1Password/comments/1yul0tu/1password_help_me_exercise_my_right_to_be/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/1Password/comments/1yul0tu/1password_help_me_exercise_my_right_to_be/</guid>
+      <comments>https://www.reddit.com/r/1Password/comments/1yul0tu/1password_help_me_exercise_my_right_to_be/</comments>
+      <pubDate>Sun, 27 Dec 2026 06:01:37 +0000</pubDate>
+      <dc:creator>u/Charliedotau</dc:creator>
+      <category>Feature Request</category>
+      <description>I have a feature request.
+
+I’d like 1Password to help me exercise my right to be forgotten.  The larger platforms - thanks to things like GDPR - have a delete account button.
+
+I’d like 1Password to help me identify candidates for accounts to delete/close.   This would be a kind of venn diagram of accounts for platforms that support easy deletion (incidentally you’re pretty much shit out of luck if the account is an Australian platform thanks to our lax privacy laws) and accounts on those platforms you’re clearly not actively using.
+
+For instance my family had I believe 5 separate Zoom accounts entirely as a result of the pandemic. Not one of those accounts has been needed since the pandemic ended.
+
+1Password is perfectly placed to offer a friendly nudge (via Watchtower for instance) to close those Zoom accounts that are clearly inactive.
+
+This feature might even serve to make visible the platforms who aren’t making it easy for users to exercise their right to be forgotten.
+
+Would you use this feature if it existed?</description>
+      <content:encoded><![CDATA[<p>I have a feature request.</p>
+<p>I’d like 1Password to help me exercise my right to be forgotten.  The larger platforms - thanks to things like GDPR - have a delete account button.</p>
+<p>I’d like 1Password to help me identify candidates for accounts to delete/close.   This would be a kind of venn diagram of accounts for platforms that support easy deletion (incidentally you’re pretty much shit out of luck if the account is an Australian platform thanks to our lax privacy laws) and accounts on those platforms you’re clearly not actively using.</p>
+<p>For instance my family had I believe 5 separate Zoom accounts entirely as a result of the pandemic. Not one of those accounts has been needed since the pandemic ended.</p>
+<p>1Password is perfectly placed to offer a friendly nudge (via Watchtower for instance) to close those Zoom accounts that are clearly inactive.</p>
+<p>This feature might even serve to make visible the platforms who aren’t making it easy for users to exercise their right to be forgotten.</p>
+<p>Would you use this feature if it existed?</p>
+<p><a href="https://www.reddit.com/r/1Password/comments/1yul0tu/1password_help_me_exercise_my_right_to_be/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>SSH key &amp; agent support for mldsa44_ed25519 and ecdsa (at 384k bits) request</title>
+      <link>https://www.reddit.com/r/1Password/comments/1yngrns/ssh_key_agent_support_for_mldsa44_ed25519_and/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/1Password/comments/1yngrns/ssh_key_agent_support_for_mldsa44_ed25519_and/</guid>
+      <comments>https://www.reddit.com/r/1Password/comments/1yngrns/ssh_key_agent_support_for_mldsa44_ed25519_and/</comments>
+      <pubDate>Thu, 17 Dec 2026 23:27:06 +0000</pubDate>
+      <dc:creator>u/pleasantone</dc:creator>
+      <category>Feature Request</category>
+      <description>It looks like the latest ssh recommendations are to migrate keys to:
+
+- mldsa44_ed25519 (best for now)
+
+- ecdsa (at 384+ bits -- 256 is assumed vulnerable)
+
+- ed25519 (meh, probably very weak, for backwards compatibility)
+
+- rsa (at 4096, still difficult to break, but as a personal key, not awful temporarily, for backwards compatibility because post quantum is less important since we don't replay these keys)
+
+Unfortunately. 1P and its SSH agent don't appear to support the two newest ones. Could we get a timeframe for mldsa and ecdsa?</description>
+      <content:encoded><![CDATA[<p>It looks like the latest ssh recommendations are to migrate keys to:</p>
+<p>- mldsa44_ed25519 (best for now)</p>
+<p>- ecdsa (at 384+ bits -- 256 is assumed vulnerable)</p>
+<p>- ed25519 (meh, probably very weak, for backwards compatibility)</p>
+<p>- rsa (at 4096, still difficult to break, but as a personal key, not awful temporarily, for backwards compatibility because post quantum is less important since we don&#x27;t replay these keys)</p>
+<p>Unfortunately. 1P and its SSH agent don&#x27;t appear to support the two newest ones. Could we get a timeframe for mldsa and ecdsa?</p>
+<p><a href="https://www.reddit.com/r/1Password/comments/1yngrns/ssh_key_agent_support_for_mldsa44_ed25519_and/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>email masking</title>
+      <link>https://www.reddit.com/r/1Password/comments/1yqogyv/email_masking/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/1Password/comments/1yqogyv/email_masking/</guid>
+      <comments>https://www.reddit.com/r/1Password/comments/1yqogyv/email_masking/</comments>
+      <pubDate>Tue, 22 Dec 2026 02:07:56 +0000</pubDate>
+      <dc:creator>u/Ninjawithtwoswords</dc:creator>
+      <category>Feature Request</category>
+      <description>1password can you folks add email masking as part of the overall package, it would be really helpful. Lots of other providers like nord pass offer it.Cheers</description>
+      <content:encoded><![CDATA[<p>1password can you folks add email masking as part of the overall package, it would be really helpful. Lots of other providers like nord pass offer it.Cheers</p>
+<p><a href="https://www.reddit.com/r/1Password/comments/1yqogyv/email_masking/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

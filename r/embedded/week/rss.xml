@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/embedded: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/embedded/top/?t=week</link>
+    <description>The highest-scoring posts on r/embedded over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/embedded</category>
+    <lastBuildDate>Sat, 02 Jan 2027 16:08:44 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/embedded/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>I made a low-cost FIDO2 passkey with ch32x035 RISCV (0.25€)</title>
+      <link>https://www.reddit.com/r/embedded/comments/1yurgqe/i_made_a_lowcost_fido2_passkey_with_ch32x035/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/embedded/comments/1yurgqe/i_made_a_lowcost_fido2_passkey_with_ch32x035/</guid>
+      <comments>https://www.reddit.com/r/embedded/comments/1yurgqe/i_made_a_lowcost_fido2_passkey_with_ch32x035/</comments>
+      <pubDate>Sun, 27 Dec 2026 12:36:19 +0000</pubDate>
+      <dc:creator>u/ob1_kenob</dc:creator>
+      <description>I made a low-cost FIDO2 passkey with ch32x035 RISCV (0.25€)</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/klpy5wloj3ai1.jpeg" alt="I made a low-cost FIDO2 passkey with ch32x035 RISCV (0.25€)"></p>
+<p><a href="https://www.reddit.com/r/embedded/comments/1yurgqe/i_made_a_lowcost_fido2_passkey_with_ch32x035/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/klpy5wloj3ai1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/klpy5wloj3ai1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/klpy5wloj3ai1.jpeg"/>
+    </item>
+    <item>
+      <title>Should AI project posts be banned under the low effort post rule?</title>
+      <link>https://www.reddit.com/r/embedded/comments/1yxf768/should_ai_project_posts_be_banned_under_the_low/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/embedded/comments/1yxf768/should_ai_project_posts_be_banned_under_the_low/</guid>
+      <comments>https://www.reddit.com/r/embedded/comments/1yxf768/should_ai_project_posts_be_banned_under_the_low/</comments>
+      <pubDate>Wed, 30 Dec 2026 16:57:48 +0000</pubDate>
+      <dc:creator>u/Montzterrr</dc:creator>
+      <category>Meta</category>
+      <description>All I’m seeing on this sub anymore are AI slop projects. Feels like it’s killing the sub… should they be banned?</description>
+      <content:encoded><![CDATA[<p>All I’m seeing on this sub anymore are AI slop projects. Feels like it’s killing the sub… should they be banned?</p>
+<p><a href="https://www.reddit.com/r/embedded/comments/1yxf768/should_ai_project_posts_be_banned_under_the_low/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How can we adjust the rules of this subreddit to ban AI led project (ai slop) posts?</title>
+      <link>https://www.reddit.com/r/embedded/comments/1yxk4kj/how_can_we_adjust_the_rules_of_this_subreddit_to/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/embedded/comments/1yxk4kj/how_can_we_adjust_the_rules_of_this_subreddit_to/</guid>
+      <comments>https://www.reddit.com/r/embedded/comments/1yxk4kj/how_can_we_adjust_the_rules_of_this_subreddit_to/</comments>
+      <pubDate>Wed, 30 Dec 2026 20:11:26 +0000</pubDate>
+      <dc:creator>u/Montzterrr</dc:creator>
+      <category>Meta</category>
+      <description>The post that was on top of r/embedded asking if AI projects should be banned from this subreddit had overwhelming support, 90% upvotes ratio, huge engagement, and was subsequently removed by mods without reason. Clearly we agree the rules need to be modified to protect our subreddit from being flooded with slop. What is the process to introduce this change? Can we get it started?</description>
+      <content:encoded><![CDATA[<p>The post that was on top of r/embedded asking if AI projects should be banned from this subreddit had overwhelming support, 90% upvotes ratio, huge engagement, and was subsequently removed by mods without reason. Clearly we agree the rules need to be modified to protect our subreddit from being flooded with slop. What is the process to introduce this change? Can we get it started?</p>
+<p><a href="https://www.reddit.com/r/embedded/comments/1yxk4kj/how_can_we_adjust_the_rules_of_this_subreddit_to/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>The SX1262's "random number" register is actually raw radio</title>
+      <link>https://www.reddit.com/r/embedded/comments/1ywq350/the_sx1262s_random_number_register_is_actually/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/embedded/comments/1ywq350/the_sx1262s_random_number_register_is_actually/</guid>
+      <comments>https://www.reddit.com/r/embedded/comments/1ywq350/the_sx1262s_random_number_register_is_actually/</comments>
+      <pubDate>Tue, 29 Dec 2026 20:16:46 +0000</pubDate>
+      <dc:creator>u/SensibleHumanBeing</dc:creator>
+      <description>I was poking around the LoRa chip on a cheap XIAO board and noticed its random numbers were raw samples of whatever the antenna hears.
+
+Here's the repo</description>
+      <content:encoded><![CDATA[<p>I was poking around the LoRa chip on a cheap XIAO board and noticed its random numbers were raw samples of whatever the antenna hears.</p>
+<p>Here&#x27;s the repo</p>
+<p><a href="https://www.reddit.com/r/embedded/comments/1ywq350/the_sx1262s_random_number_register_is_actually/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>We booted Android and a Home Assistant dashboard on a locked lululemon Mirror 1.1 entirely in RAM, remotely</title>
+      <link>https://www.reddit.com/r/embedded/comments/1yw9yex/we_booted_android_and_a_home_assistant_dashboard/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/embedded/comments/1yw9yex/we_booted_android_and_a_home_assistant_dashboard/</guid>
+      <comments>https://www.reddit.com/r/embedded/comments/1yw9yex/we_booted_android_and_a_home_assistant_dashboard/</comments>
+      <pubDate>Tue, 29 Dec 2026 07:34:12 +0000</pubDate>
+      <dc:creator>u/aguilaair</dc:creator>
+      <description>We booted Android and a Home Assistant dashboard on a locked lululemon Mirror 1.1 entirely in RAM, remotely</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/50ct4rm1cgai1.jpeg" alt="We booted Android and a Home Assistant dashboard on a locked lululemon Mirror 1.1 entirely in RAM, remotely"></p>
+<p><a href="https://www.reddit.com/r/embedded/comments/1yw9yex/we_booted_android_and_a_home_assistant_dashboard/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/50ct4rm1cgai1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/50ct4rm1cgai1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/50ct4rm1cgai1.jpeg"/>
+    </item>
+    <item>
+      <title>What do they ask in interviews these days?</title>
+      <link>https://www.reddit.com/r/embedded/comments/1yw19ig/what_do_they_ask_in_interviews_these_days/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/embedded/comments/1yw19ig/what_do_they_ask_in_interviews_these_days/</guid>
+      <comments>https://www.reddit.com/r/embedded/comments/1yw19ig/what_do_they_ask_in_interviews_these_days/</comments>
+      <pubDate>Tue, 29 Dec 2026 00:10:18 +0000</pubDate>
+      <dc:creator>u/Living_King_3179</dc:creator>
+      <description>So, I have a job, and for me, most of the development looks like prompting ai and evaluating its output. I still route PCBs by hand, but I barely draw any schematics, and I stopped writing code about half a year ago. However, I'm not happy with my current salary and every time I open LinkedIn, I'm genuinely clueless - these postings say nothing about actual responsibilities; Since my hard skills have mostly faded, I don't know what to prepare to anymore. And it only seems to be getting worse</description>
+      <content:encoded><![CDATA[<p>So, I have a job, and for me, most of the development looks like prompting ai and evaluating its output. I still route PCBs by hand, but I barely draw any schematics, and I stopped writing code about half a year ago. However, I&#x27;m not happy with my current salary and every time I open LinkedIn, I&#x27;m genuinely clueless - these postings say nothing about actual responsibilities; Since my hard skills have mostly faded, I don&#x27;t know what to prepare to anymore. And it only seems to be getting worse</p>
+<p><a href="https://www.reddit.com/r/embedded/comments/1yw19ig/what_do_they_ask_in_interviews_these_days/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>LuckFox Pico RV1103 - 16MB RAM recovered</title>
+      <link>https://www.reddit.com/r/embedded/comments/1yuvaa2/luckfox_pico_rv1103_16mb_ram_recovered/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/embedded/comments/1yuvaa2/luckfox_pico_rv1103_16mb_ram_recovered/</guid>
+      <comments>https://www.reddit.com/r/embedded/comments/1yuvaa2/luckfox_pico_rv1103_16mb_ram_recovered/</comments>
+      <pubDate>Sun, 27 Dec 2026 15:40:56 +0000</pubDate>
+      <dc:creator>u/tuwimek</dc:creator>
+      <description>LuckFox Pico RV1103 - 16MB RAM recovered</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/sisse0usg4ai1.jpeg" alt="LuckFox Pico RV1103 - 16MB RAM recovered"></p>
+<p><a href="https://www.reddit.com/r/embedded/comments/1yuvaa2/luckfox_pico_rv1103_16mb_ram_recovered/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/sisse0usg4ai1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/sisse0usg4ai1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/sisse0usg4ai1.jpeg"/>
+    </item>
+    <item>
+      <title>The latest revision of my ESP32 S3 based handheld prototype just arrived! It looks and feels excellent.</title>
+      <link>https://www.reddit.com/r/embedded/comments/1ywnad8/the_latest_revision_of_my_esp32_s3_based_handheld/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/embedded/comments/1ywnad8/the_latest_revision_of_my_esp32_s3_based_handheld/</guid>
+      <comments>https://www.reddit.com/r/embedded/comments/1ywnad8/the_latest_revision_of_my_esp32_s3_based_handheld/</comments>
+      <pubDate>Tue, 29 Dec 2026 18:26:46 +0000</pubDate>
+      <dc:creator>u/PhonicUK</dc:creator>
+      <description>The latest revision of my ESP32 S3 based handheld prototype just arrived! It looks and feels excellent.</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/dt65vlagkjai1.jpeg" alt="The latest revision of my ESP32 S3 based handheld prototype just arrived! It looks and feels excellent."></p>
+<p><a href="https://www.reddit.com/r/embedded/comments/1ywnad8/the_latest_revision_of_my_esp32_s3_based_handheld/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/dt65vlagkjai1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/dt65vlagkjai1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/dt65vlagkjai1.jpeg"/>
+    </item>
+    <item>
+      <title>CE certification for selling a DIY kit?</title>
+      <link>https://www.reddit.com/r/embedded/comments/1yy37nd/ce_certification_for_selling_a_diy_kit/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/embedded/comments/1yy37nd/ce_certification_for_selling_a_diy_kit/</guid>
+      <comments>https://www.reddit.com/r/embedded/comments/1yy37nd/ce_certification_for_selling_a_diy_kit/</comments>
+      <pubDate>Thu, 31 Dec 2026 12:44:50 +0000</pubDate>
+      <dc:creator>u/TomXygen</dc:creator>
+      <description>I am building a simple DIY kit with an ESP32 with touch screen, a speaker, a microphone, a battery and a 3D-printed case.
+
+Customers will receive the kit and they will assemble it. Nothing comes pre-assembled.
+
+Do I really need a CE certification if I sell in the EU?</description>
+      <content:encoded><![CDATA[<p>I am building a simple DIY kit with an ESP32 with touch screen, a speaker, a microphone, a battery and a 3D-printed case.</p>
+<p>Customers will receive the kit and they will assemble it. Nothing comes pre-assembled.</p>
+<p>Do I really need a CE certification if I sell in the EU?</p>
+<p><a href="https://www.reddit.com/r/embedded/comments/1yy37nd/ce_certification_for_selling_a_diy_kit/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What to learn as an Electrical and Electronics Engineering student who wants to focus on embedded? What should I know?</title>
+      <link>https://www.reddit.com/r/embedded/comments/1yvrhqe/what_to_learn_as_an_electrical_and_electronics/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/embedded/comments/1yvrhqe/what_to_learn_as_an_electrical_and_electronics/</guid>
+      <comments>https://www.reddit.com/r/embedded/comments/1yvrhqe/what_to_learn_as_an_electrical_and_electronics/</comments>
+      <pubDate>Mon, 28 Dec 2026 17:30:17 +0000</pubDate>
+      <dc:creator>u/Equal-Landscape-6088</dc:creator>
+      <description>Hi, everybody. I am an an Electrical and Electronics Engineering. I want to focus on Embedded. In fourth year, my next year, my department offers different options. What I want to go is computer option which has Data structures, Computer Architecture 1, Computer Architecture 2, Introduction to Microprocessors.This summer I have already done an embedded internship where I used esp32 and ESP-IDF with C++.What would you guys recommend me to learn in my free time or what do you guys think is necessary know to penetrate into this field successfully or what is nice to know? I am open to all ideas.</description>
+      <content:encoded><![CDATA[<p>Hi, everybody. I am an an Electrical and Electronics Engineering. I want to focus on Embedded. In fourth year, my next year, my department offers different options. What I want to go is computer option which has Data structures, Computer Architecture 1, Computer Architecture 2, Introduction to Microprocessors.This summer I have already done an embedded internship where I used esp32 and ESP-IDF with C++.What would you guys recommend me to learn in my free time or what do you guys think is necessary know to penetrate into this field successfully or what is nice to know? I am open to all ideas.</p>
+<p><a href="https://www.reddit.com/r/embedded/comments/1yvrhqe/what_to_learn_as_an_electrical_and_electronics/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

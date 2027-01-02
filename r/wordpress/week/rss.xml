@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/Wordpress: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/Wordpress/top/?t=week</link>
+    <description>The highest-scoring posts on r/Wordpress over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/Wordpress</category>
+    <lastBuildDate>Fri, 01 Jan 2027 21:04:19 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/wordpress/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The SEO plugin is dead</title>
+      <link>https://www.reddit.com/r/Wordpress/comments/1yud0nw/the_seo_plugin_is_dead/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Wordpress/comments/1yud0nw/the_seo_plugin_is_dead/</guid>
+      <comments>https://www.reddit.com/r/Wordpress/comments/1yud0nw/the_seo_plugin_is_dead/</comments>
+      <pubDate>Sat, 26 Dec 2026 23:03:36 +0000</pubDate>
+      <dc:creator>u/jroberts67</dc:creator>
+      <description>A fantastic must read article: https://www.jonoalderson.com/conjecture/the-seo-plugin-is-dead/</description>
+      <content:encoded><![CDATA[<p>A fantastic must read article: https://www.jonoalderson.com/conjecture/the-seo-plugin-is-dead/</p>
+<p><a href="https://www.reddit.com/r/Wordpress/comments/1yud0nw/the_seo_plugin_is_dead/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Massive spike in bot downloads on WordPress.org</title>
+      <link>https://www.reddit.com/r/Wordpress/comments/1ywhjii/massive_spike_in_bot_downloads_on_wordpressorg/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Wordpress/comments/1ywhjii/massive_spike_in_bot_downloads_on_wordpressorg/</guid>
+      <comments>https://www.reddit.com/r/Wordpress/comments/1ywhjii/massive_spike_in_bot_downloads_on_wordpressorg/</comments>
+      <pubDate>Tue, 29 Dec 2026 14:36:39 +0000</pubDate>
+      <dc:creator>u/Flat-Guarantee6049</dc:creator>
+      <description>Massive spike in bot downloads on WordPress.org</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/nisdw4uefiai1.jpeg" alt="Massive spike in bot downloads on WordPress.org"></p>
+<p><a href="https://www.reddit.com/r/Wordpress/comments/1ywhjii/massive_spike_in_bot_downloads_on_wordpressorg/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/nisdw4uefiai1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/nisdw4uefiai1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/nisdw4uefiai1.jpeg"/>
+    </item>
+    <item>
+      <title>Sudden WordPress bot attack causing PHP-FPM request spikes – How to stop it at the AWS/Apache level?</title>
+      <link>https://www.reddit.com/r/Wordpress/comments/1yvcxt2/sudden_wordpress_bot_attack_causing_phpfpm/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Wordpress/comments/1yvcxt2/sudden_wordpress_bot_attack_causing_phpfpm/</guid>
+      <comments>https://www.reddit.com/r/Wordpress/comments/1yvcxt2/sudden_wordpress_bot_attack_causing_phpfpm/</comments>
+      <pubDate>Mon, 28 Dec 2026 05:04:00 +0000</pubDate>
+      <dc:creator>u/CollegeElegant4843</dc:creator>
+      <description>Hi everyone,
+
+I manage a WordPress WooCommerce website and have been experiencing a sudden increase in bot traffic since December 24, 2026.
+
+Bots are continuously hitting endpoints such as:
+
+/wp-login.php
+
+/wp-login.php
+
+/xmlrpc.php
+
+/xmlrpc.php
+
+Other WordPress PHP endpoints
+
+Other WordPress PHP endpoints
+
+The requests are coming from constantly changing IP addresses and countries, so Wordfence rate limiting and IP/country blocking are not stopping the attack effectively.
+
+My current infrastructure:
+
+AWS EC2 (4 vCPU, 7GB RAM)
+
+AWS EC2 (4 vCPU, 7GB RAM)
+
+Apache 2.4.62
+
+Apache 2.4.62
+
+PHP 8.4 with PHP-FPM
+
+PHP 8.4 with PHP-FPM
+
+AWS RDS MySQL
+
+AWS RDS MySQL
+
+WordPress and WooCommerce
+
+WordPress and WooCommerce
+
+All WordPress core and plugins are updated
+
+All WordPress core and plugins are updated
+
+Wordfence enabled with rate limiting and blocking rules
+
+Wordfence enabled with rate limiting and blocking rules
+
+WP-Cron disabled and configured through server cron
+
+WP-Cron disabled and configured through server cron
+
+My main concern is that even when Wordfence blocks the requests, the traffic still reaches the server and causes PHP-FPM request spikes, potentially exhausting workers and increasing CPU load or database connections.
+
+What I want to achieve:
+
+Block malicious requests before they reach Apache/PHP-FPM or WordPress.
+
+Block malicious requests before they reach Apache/PHP-FPM or WordPress.
+
+Prevent sudden spikes in PHP-FPM workers and server load caused by bot traffic.
+
+Prevent sudden spikes in PHP-FPM workers and server load caused by bot traffic.
+
+Protect AWS EC2 and RDS without simply increasing server resources.
+
+Protect AWS EC2 and RDS without simply increasing server resources.
+
+Identify the most effective permanent mitigation for rotating IPs and distributed bot attacks.
+
+Identify the most effective permanent mitigation for rotating IPs and distributed bot attacks.
+
+Understand whether Cloudflare WAF/Bot protection, AWS WAF, Apache-level rules, Fail2Ban or another solution is best for this setup.
+
+Understand whether Cloudflare WAF/Bot protection, AWS WAF, Apache-level rules, Fail2Ban or another solution is best for this setup.
+
+I understand that completely eliminating bots may not be possible, but I want to prevent them from consuming server resources.
+
+Questions for experienced AWS and WordPress administrators:
+
+Would Cloudflare proxy + WAF rules be the best first step to stop these requests before reaching EC2?
+
+Would Cloudflare proxy + WAF rules be the best first step to stop these requests before reaching EC2?
+
+Is AWS WAF with rate-based rules worth implementing for this type of attack?
+
+Is AWS WAF with rate-based rules worth implementing for this type of attack?
+
+What is the best way to block wp-login.php and xmlrpc.php at the Apache or firewall level without loading WordPress?
+
+What is the best way to block wp-login.php and xmlrpc.php at the Apache or firewall level without loading WordPress?
+
+Are there recommended PHP-FPM configurations to prevent worker exhaustion during sudden request spikes?
+
+Are there recommended PHP-FPM configurations to prevent worker exhaustion during sudden request spikes?
+
+What additional AWS monitoring, caching, or infrastructure-level protection would you recommend?
+
+What additional AWS monitoring, caching, or infrastructure-level protection would you recommend?
+
+Has anyone experienced a similar attack on a production WooCommerce site and successfully reduced PHP-FPM load?
+
+I would appreciate practical, production-tested solutions rather than just WordPress security plugin recommendations.
+
+Thanks!</description>
+      <content:encoded><![CDATA[<p>Hi everyone,</p>
+<p>I manage a WordPress WooCommerce website and have been experiencing a sudden increase in bot traffic since December 24, 2026.</p>
+<p>Bots are continuously hitting endpoints such as:</p>
+<p>/wp-login.php</p>
+<p>/wp-login.php</p>
+<p>/xmlrpc.php</p>
+<p>/xmlrpc.php</p>
+<p>Other WordPress PHP endpoints</p>
+<p>Other WordPress PHP endpoints</p>
+<p>The requests are coming from constantly changing IP addresses and countries, so Wordfence rate limiting and IP/country blocking are not stopping the attack effectively.</p>
+<p>My current infrastructure:</p>
+<p>AWS EC2 (4 vCPU, 7GB RAM)</p>
+<p>AWS EC2 (4 vCPU, 7GB RAM)</p>
+<p>Apache 2.4.62</p>
+<p>Apache 2.4.62</p>
+<p>PHP 8.4 with PHP-FPM</p>
+<p>PHP 8.4 with PHP-FPM</p>
+<p>AWS RDS MySQL</p>
+<p>AWS RDS MySQL</p>
+<p>WordPress and WooCommerce</p>
+<p>WordPress and WooCommerce</p>
+<p>All WordPress core and plugins are updated</p>
+<p>All WordPress core and plugins are updated</p>
+<p>Wordfence enabled with rate limiting and blocking rules</p>
+<p>Wordfence enabled with rate limiting and blocking rules</p>
+<p>WP-Cron disabled and configured through server cron</p>
+<p>WP-Cron disabled and configured through server cron</p>
+<p>My main concern is that even when Wordfence blocks the requests, the traffic still reaches the server and causes PHP-FPM request spikes, potentially exhausting workers and increasing CPU load or database connections.</p>
+<p>What I want to achieve:</p>
+<p>Block malicious requests before they reach Apache/PHP-FPM or WordPress.</p>
+<p>Block malicious requests before they reach Apache/PHP-FPM or WordPress.</p>
+<p>Prevent sudden spikes in PHP-FPM workers and server load caused by bot traffic.</p>
+<p>Prevent sudden spikes in PHP-FPM workers and server load caused by bot traffic.</p>
+<p>Protect AWS EC2 and RDS without simply increasing server resources.</p>
+<p>Protect AWS EC2 and RDS without simply increasing server resources.</p>
+<p>Identify the most effective permanent mitigation for rotating IPs and distributed bot attacks.</p>
+<p>Identify the most effective permanent mitigation for rotating IPs and distributed bot attacks.</p>
+<p>Understand whether Cloudflare WAF/Bot protection, AWS WAF, Apache-level rules, Fail2Ban or another solution is best for this setup.</p>
+<p>Understand whether Cloudflare WAF/Bot protection, AWS WAF, Apache-level rules, Fail2Ban or another solution is best for this setup.</p>
+<p>I understand that completely eliminating bots may not be possible, but I want to prevent them from consuming server resources.</p>
+<p>Questions for experienced AWS and WordPress administrators:</p>
+<p>Would Cloudflare proxy + WAF rules be the best first step to stop these requests before reaching EC2?</p>
+<p>Would Cloudflare proxy + WAF rules be the best first step to stop these requests before reaching EC2?</p>
+<p>Is AWS WAF with rate-based rules worth implementing for this type of attack?</p>
+<p>Is AWS WAF with rate-based rules worth implementing for this type of attack?</p>
+<p>What is the best way to block wp-login.php and xmlrpc.php at the Apache or firewall level without loading WordPress?</p>
+<p>What is the best way to block wp-login.php and xmlrpc.php at the Apache or firewall level without loading WordPress?</p>
+<p>Are there recommended PHP-FPM configurations to prevent worker exhaustion during sudden request spikes?</p>
+<p>Are there recommended PHP-FPM configurations to prevent worker exhaustion during sudden request spikes?</p>
+<p>What additional AWS monitoring, caching, or infrastructure-level protection would you recommend?</p>
+<p>What additional AWS monitoring, caching, or infrastructure-level protection would you recommend?</p>
+<p>Has anyone experienced a similar attack on a production WooCommerce site and successfully reduced PHP-FPM load?</p>
+<p>I would appreciate practical, production-tested solutions rather than just WordPress security plugin recommendations.</p>
+<p>Thanks!</p>
+<p><a href="https://www.reddit.com/r/Wordpress/comments/1yvcxt2/sudden_wordpress_bot_attack_causing_phpfpm/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites</title>
+      <link>https://www.reddit.com/r/Wordpress/comments/1ytzhie/attacker_abuses_universitys_firewall_in_wordpress/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Wordpress/comments/1ytzhie/attacker_abuses_universitys_firewall_in_wordpress/</guid>
+      <comments>https://www.reddit.com/r/Wordpress/comments/1ytzhie/attacker_abuses_universitys_firewall_in_wordpress/</comments>
+      <pubDate>Sat, 26 Dec 2026 12:33:29 +0000</pubDate>
+      <dc:creator>u/Life-Challenge7407</dc:creator>
+      <description>Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites</description>
+      <content:encoded><![CDATA[<p><a href="https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html?m=1">thehackernews.com</a></p>
+<p><a href="https://www.reddit.com/r/Wordpress/comments/1ytzhie/attacker_abuses_universitys_firewall_in_wordpress/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Happy New Year</title>
+      <link>https://www.reddit.com/r/Wordpress/comments/1yyhzll/happy_new_year/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Wordpress/comments/1yyhzll/happy_new_year/</guid>
+      <comments>https://www.reddit.com/r/Wordpress/comments/1yyhzll/happy_new_year/</comments>
+      <pubDate>Fri, 01 Jan 2027 00:28:33 +0000</pubDate>
+      <dc:creator>u/retr00two</dc:creator>
+      <description>Best wishes to all of you, dear WP-ers.
+
+Nice sail through troublesome WP ocean.</description>
+      <content:encoded><![CDATA[<p>Best wishes to all of you, dear WP-ers.</p>
+<p>Nice sail through troublesome WP ocean.</p>
+<p><a href="https://www.reddit.com/r/Wordpress/comments/1yyhzll/happy_new_year/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Anyone else experiencing sudden traffic spikes on their WordPress homepage and archive pages?</title>
+      <link>https://www.reddit.com/r/Wordpress/comments/1yupats/anyone_else_experiencing_sudden_traffic_spikes_on/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Wordpress/comments/1yupats/anyone_else_experiencing_sudden_traffic_spikes_on/</guid>
+      <comments>https://www.reddit.com/r/Wordpress/comments/1yupats/anyone_else_experiencing_sudden_traffic_spikes_on/</comments>
+      <pubDate>Sun, 27 Dec 2026 10:23:52 +0000</pubDate>
+      <dc:creator>u/nicocaldo</dc:creator>
+      <description>I've noticed a surge in traffic hitting my WordPress website, particularly on the homepage and archive pages.
+
+Has anyone else experienced something similar? Could this be bot traffic, repeated requests from crawlers, AI?
+
+Also, the screen resolution seems strange (mostly 800x600 and 375x812)
+
+I'd be interested to hear whether others have noticed the same pattern and how you went about identifying the source of the traffic.
+
+For context the site is using Cloudflare page caching, along with a separate HTML full-page cache at the origin server.
+
+I'm seeing the traffic on Google Analytics</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve noticed a surge in traffic hitting my WordPress website, particularly on the homepage and archive pages.</p>
+<p>Has anyone else experienced something similar? Could this be bot traffic, repeated requests from crawlers, AI?</p>
+<p>Also, the screen resolution seems strange (mostly 800x600 and 375x812)</p>
+<p>I&#x27;d be interested to hear whether others have noticed the same pattern and how you went about identifying the source of the traffic.</p>
+<p>For context the site is using Cloudflare page caching, along with a separate HTML full-page cache at the origin server.</p>
+<p>I&#x27;m seeing the traffic on Google Analytics</p>
+<p><a href="https://www.reddit.com/r/Wordpress/comments/1yupats/anyone_else_experiencing_sudden_traffic_spikes_on/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Wordfence + Cloudflare + AI</title>
+      <link>https://www.reddit.com/r/Wordpress/comments/1yws0x9/wordfence_cloudflare_ai/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Wordpress/comments/1yws0x9/wordfence_cloudflare_ai/</guid>
+      <comments>https://www.reddit.com/r/Wordpress/comments/1yws0x9/wordfence_cloudflare_ai/</comments>
+      <pubDate>Tue, 29 Dec 2026 21:36:00 +0000</pubDate>
+      <dc:creator>u/Juice-Surge-Deluxe</dc:creator>
+      <description>Ey yall, Sorry this is kind of long ....
+
+I'm trying to find a balance between keeping my WordPress sites secure and making them as AI-friendly ​o​r ​"Agent Ready​" as ​muach as possible.
+
+I want to block malicious bots ​obviously, but without accidentally blocking legitimate AI crawlers and agents. I'd also like to improve the chances of my sites being referenced or recommended by ChatGPT, Gemini, Claude, Perplexity, etc.
+
+So far, I've followed Elementor's ​and Cloudflare's Agent Ready recommendations ​as well as ask Claude/ChatGPT for advice ... and completed pretty much everything except exposing the website through an MCP server. I've also added schema markup to the appropriate pages, and I believe every page has a Markdown (.md) version available.​ I am using Cloudflare as well as Wordfence, and I would like to use them both in unison as one can catch what the other did not and as well as the security features Wordfence has with WP.
+
+I'm curious how everyone else is handling this:
+
+What Cloudflare WAF rules are you using​ and are there any Wordfence settings that conflict with Cloudflare or are redundant when using both?
+
+What Cloudflare WAF rules are you using​ and are there any Wordfence settings that conflict with Cloudflare or are redundant when using both?
+
+Are you relying on verified bots or creating your own allowlists and exceptions?
+
+Are you relying on verified bots or creating your own allowlists and exceptions?
+
+Also, how are you securing the WordPress REST API? Every time I try to lock it down, something in the WordPress admin or a plugin stops working. Do I need individual skip rules, or is there a better approach?
+
+Also, how are you securing the WordPress REST API? Every time I try to lock it down, something in the WordPress admin or a plugin stops working. Do I need individual skip rules, or is there a better approach?
+
+Are there any security or bot protection settings that could negatively affect AI visibility?
+
+Are there any security or bot protection settings that could negatively affect AI visibility?
+
+Is it worth setting up an MCP server, and are there any security concerns with doing so?​ The website I am working on has no Ecomerce, and from my undestanding that is one of the main reasons to have an MCP or if there is an API.
+
+Is it worth setting up an MCP server, and are there any security concerns with doing so?​ The website I am working on has no Ecomerce, and from my undestanding that is one of the main reasons to have an MCP or if there is an API.
+
+​Would it help to show my cloudflare rules, and my Wordfence settings? or is there like a "master list" of settings I should follow for best practices?
+
+​Would it help to show my cloudflare rules, and my Wordfence settings? or is there like a "master list" of settings I should follow for best practices?
+
+I'm still learning about some of this AI stuff, so forgive me if I'm not using all the correct terminology. I knew AEO was important, but I did not realize it was this indepth. I have indeed learned a llot with my research.
+
+I'd really appreciate any examples of WAF rules, ​or recommended settings​. Thank you all in advance! I used Claude a little bit to help me construct this post. Please do not hate me lol.
+
+Thanks for your help, much love!</description>
+      <content:encoded><![CDATA[<p>Ey yall, Sorry this is kind of long ....</p>
+<p>I&#x27;m trying to find a balance between keeping my WordPress sites secure and making them as AI-friendly ​o​r ​&quot;Agent Ready​&quot; as ​muach as possible.</p>
+<p>I want to block malicious bots ​obviously, but without accidentally blocking legitimate AI crawlers and agents. I&#x27;d also like to improve the chances of my sites being referenced or recommended by ChatGPT, Gemini, Claude, Perplexity, etc.</p>
+<p>So far, I&#x27;ve followed Elementor&#x27;s ​and Cloudflare&#x27;s Agent Ready recommendations ​as well as ask Claude/ChatGPT for advice ... and completed pretty much everything except exposing the website through an MCP server. I&#x27;ve also added schema markup to the appropriate pages, and I believe every page has a Markdown (.md) version available.​ I am using Cloudflare as well as Wordfence, and I would like to use them both in unison as one can catch what the other did not and as well as the security features Wordfence has with WP.</p>
+<p>I&#x27;m curious how everyone else is handling this:</p>
+<p>What Cloudflare WAF rules are you using​ and are there any Wordfence settings that conflict with Cloudflare or are redundant when using both?</p>
+<p>What Cloudflare WAF rules are you using​ and are there any Wordfence settings that conflict with Cloudflare or are redundant when using both?</p>
+<p>Are you relying on verified bots or creating your own allowlists and exceptions?</p>
+<p>Are you relying on verified bots or creating your own allowlists and exceptions?</p>
+<p>Also, how are you securing the WordPress REST API? Every time I try to lock it down, something in the WordPress admin or a plugin stops working. Do I need individual skip rules, or is there a better approach?</p>
+<p>Also, how are you securing the WordPress REST API? Every time I try to lock it down, something in the WordPress admin or a plugin stops working. Do I need individual skip rules, or is there a better approach?</p>
+<p>Are there any security or bot protection settings that could negatively affect AI visibility?</p>
+<p>Are there any security or bot protection settings that could negatively affect AI visibility?</p>
+<p>Is it worth setting up an MCP server, and are there any security concerns with doing so?​ The website I am working on has no Ecomerce, and from my undestanding that is one of the main reasons to have an MCP or if there is an API.</p>
+<p>Is it worth setting up an MCP server, and are there any security concerns with doing so?​ The website I am working on has no Ecomerce, and from my undestanding that is one of the main reasons to have an MCP or if there is an API.</p>
+<p>​Would it help to show my cloudflare rules, and my Wordfence settings? or is there like a &quot;master list&quot; of settings I should follow for best practices?</p>
+<p>​Would it help to show my cloudflare rules, and my Wordfence settings? or is there like a &quot;master list&quot; of settings I should follow for best practices?</p>
+<p>I&#x27;m still learning about some of this AI stuff, so forgive me if I&#x27;m not using all the correct terminology. I knew AEO was important, but I did not realize it was this indepth. I have indeed learned a llot with my research.</p>
+<p>I&#x27;d really appreciate any examples of WAF rules, ​or recommended settings​. Thank you all in advance! I used Claude a little bit to help me construct this post. Please do not hate me lol.</p>
+<p>Thanks for your help, much love!</p>
+<p><a href="https://www.reddit.com/r/Wordpress/comments/1yws0x9/wordfence_cloudflare_ai/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I tested what 500+ WordPress plugins leave in your database after you delete them</title>
+      <link>https://www.reddit.com/r/Wordpress/comments/1yxmzt3/i_tested_what_500_wordpress_plugins_leave_in_your/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Wordpress/comments/1yxmzt3/i_tested_what_500_wordpress_plugins_leave_in_your/</guid>
+      <comments>https://www.reddit.com/r/Wordpress/comments/1yxmzt3/i_tested_what_500_wordpress_plugins_leave_in_your/</comments>
+      <pubDate>Wed, 30 Dec 2026 22:14:39 +0000</pubDate>
+      <dc:creator>u/rehangillani</dc:creator>
+      <description>I run a small lab that installs free plugins on a clean WordPress site, uses them with default settings, then deletes them from the Plugins screen and records what is still in the database. Some results:
+
+MailPoet left 44 tables. WooCommerce left 40 tables, 219 settings and 4 scheduled tasks (by design: it only cleans up if you add define( 'WC_REMOVE_ALL_DATA', true ); to wp-config.php first).
+
+MailPoet left 44 tables. WooCommerce left 40 tables, 219 settings and 4 scheduled tasks (by design: it only cleans up if you add define( 'WC_REMOVE_ALL_DATA', true ); to wp-config.php first).
+
+Of the 122 plugins with full reports, 21 removed everything they created, including LiteSpeed Cache, WP-Optimize, BackWPup and Loginizer.
+
+Of the 122 plugins with full reports, 21 removed everything they created, including LiteSpeed Cache, WP-Optimize, BackWPup and Loginizer.
+
+action_scheduler_run_queue and the four wp_actionscheduler_ tables come from a shared library that 10 of those plugins bundle, so don't drop them while any plugin that uses them is still installed.
+
+action_scheduler_run_queue and the four wp_actionscheduler_ tables come from a shared library that 10 of those plugins bundle, so don't drop them while any plugin that uses them is still installed.
+
+Many plugins have a "remove data on uninstall" switch that is off by default (Complianz, WPForms, Code Snippets, for example).
+
+Many plugins have a "remove data on uninstall" switch that is off by default (Complianz, WPForms, Code Snippets, for example).
+
+If you find a table or option you don't recognise in your database, ask here and I'll check whether we have recorded which plugin created it.
+
+Happy to test plugins people want checked.</description>
+      <content:encoded><![CDATA[<p>I run a small lab that installs free plugins on a clean WordPress site, uses them with default settings, then deletes them from the Plugins screen and records what is still in the database. Some results:</p>
+<p>MailPoet left 44 tables. WooCommerce left 40 tables, 219 settings and 4 scheduled tasks (by design: it only cleans up if you add define( &#x27;WC_REMOVE_ALL_DATA&#x27;, true ); to wp-config.php first).</p>
+<p>MailPoet left 44 tables. WooCommerce left 40 tables, 219 settings and 4 scheduled tasks (by design: it only cleans up if you add define( &#x27;WC_REMOVE_ALL_DATA&#x27;, true ); to wp-config.php first).</p>
+<p>Of the 122 plugins with full reports, 21 removed everything they created, including LiteSpeed Cache, WP-Optimize, BackWPup and Loginizer.</p>
+<p>Of the 122 plugins with full reports, 21 removed everything they created, including LiteSpeed Cache, WP-Optimize, BackWPup and Loginizer.</p>
+<p>action_scheduler_run_queue and the four wp_actionscheduler_ tables come from a shared library that 10 of those plugins bundle, so don&#x27;t drop them while any plugin that uses them is still installed.</p>
+<p>action_scheduler_run_queue and the four wp_actionscheduler_ tables come from a shared library that 10 of those plugins bundle, so don&#x27;t drop them while any plugin that uses them is still installed.</p>
+<p>Many plugins have a &quot;remove data on uninstall&quot; switch that is off by default (Complianz, WPForms, Code Snippets, for example).</p>
+<p>Many plugins have a &quot;remove data on uninstall&quot; switch that is off by default (Complianz, WPForms, Code Snippets, for example).</p>
+<p>If you find a table or option you don&#x27;t recognise in your database, ask here and I&#x27;ll check whether we have recorded which plugin created it.</p>
+<p>Happy to test plugins people want checked.</p>
+<p><a href="https://www.reddit.com/r/Wordpress/comments/1yxmzt3/i_tested_what_500_wordpress_plugins_leave_in_your/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Monitoring &amp; analyzing different types of recent attacks on WordPress websites</title>
+      <link>https://www.reddit.com/r/Wordpress/comments/1yymmx4/monitoring_analyzing_different_types_of_recent/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Wordpress/comments/1yymmx4/monitoring_analyzing_different_types_of_recent/</guid>
+      <comments>https://www.reddit.com/r/Wordpress/comments/1yymmx4/monitoring_analyzing_different_types_of_recent/</comments>
+      <pubDate>Fri, 01 Jan 2027 05:10:08 +0000</pubDate>
+      <dc:creator>u/FireZig</dc:creator>
+      <description>Monitoring &amp; analyzing different types of recent attacks on WordPress websites</description>
+      <content:encoded><![CDATA[<p><a href="https://blog.cleanthis.io/posts/web-shell-tells-on-its-burglar.html">blog.cleanthis.io</a></p>
+<p><a href="https://www.reddit.com/r/Wordpress/comments/1yymmx4/monitoring_analyzing_different_types_of_recent/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>tired of doing malware checks on multiple wordpress sites</title>
+      <link>https://www.reddit.com/r/Wordpress/comments/1yyz2om/tired_of_doing_malware_checks_on_multiple/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Wordpress/comments/1yyz2om/tired_of_doing_malware_checks_on_multiple/</guid>
+      <comments>https://www.reddit.com/r/Wordpress/comments/1yyz2om/tired_of_doing_malware_checks_on_multiple/</comments>
+      <pubDate>Fri, 01 Jan 2027 17:04:18 +0000</pubDate>
+      <dc:creator>u/Meknesy_Odito</dc:creator>
+      <description>what are you guys using for malware protection across a bunch of small wp sites?
+
+had a client send me a screenshot of their site redirecting to some spam page last week. looked fine on my end until i tried clicking through from a search result in a private window. spent most of the evening on that one site and then went through the others one by one the next morning.
+
+they're all on litespeed and right now i run scans from inside each wp install. i've looked at a few paid options but the per site cost adds up pretty quick for sites i barely touch most months.
+
+what's been worth paying for in your experience?</description>
+      <content:encoded><![CDATA[<p>what are you guys using for malware protection across a bunch of small wp sites?</p>
+<p>had a client send me a screenshot of their site redirecting to some spam page last week. looked fine on my end until i tried clicking through from a search result in a private window. spent most of the evening on that one site and then went through the others one by one the next morning.</p>
+<p>they&#x27;re all on litespeed and right now i run scans from inside each wp install. i&#x27;ve looked at a few paid options but the per site cost adds up pretty quick for sites i barely touch most months.</p>
+<p>what&#x27;s been worth paying for in your experience?</p>
+<p><a href="https://www.reddit.com/r/Wordpress/comments/1yyz2om/tired_of_doing_malware_checks_on_multiple/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

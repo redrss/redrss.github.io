@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/Physics: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/Physics/top/?t=month</link>
+    <description>The highest-scoring posts on r/Physics over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/Physics</category>
+    <lastBuildDate>Sat, 02 Jan 2027 03:10:33 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/physics/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Three-Body problem has been proven to be PSPACE-hard</title>
+      <link>https://www.reddit.com/r/Physics/comments/1yoji2i/the_threebody_problem_has_been_proven_to_be/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Physics/comments/1yoji2i/the_threebody_problem_has_been_proven_to_be/</guid>
+      <comments>https://www.reddit.com/r/Physics/comments/1yoji2i/the_threebody_problem_has_been_proven_to_be/</comments>
+      <pubDate>Sat, 19 Dec 2026 09:04:05 +0000</pubDate>
+      <dc:creator>u/adivinemessenger</dc:creator>
+      <category>Image</category>
+      <description>The Three-Body problem has been proven to be PSPACE-hard</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/h7zjwjooeh8i1.jpeg" alt="The Three-Body problem has been proven to be PSPACE-hard"></p>
+<p><a href="https://www.reddit.com/r/Physics/comments/1yoji2i/the_threebody_problem_has_been_proven_to_be/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/h7zjwjooeh8i1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/h7zjwjooeh8i1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/h7zjwjooeh8i1.jpeg"/>
+    </item>
+    <item>
+      <title>The strongest evidence against dark matter just evaporated</title>
+      <link>https://www.reddit.com/r/Physics/comments/1ys1678/the_strongest_evidence_against_dark_matter_just/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Physics/comments/1ys1678/the_strongest_evidence_against_dark_matter_just/</guid>
+      <comments>https://www.reddit.com/r/Physics/comments/1ys1678/the_strongest_evidence_against_dark_matter_just/</comments>
+      <pubDate>Wed, 23 Dec 2026 18:58:41 +0000</pubDate>
+      <dc:creator>u/kzhou7</dc:creator>
+      <description>The strongest evidence against dark matter just evaporated</description>
+      <content:encoded><![CDATA[<p><a href="https://bigthink.com/starts-with-a-bang/evidence-against-dark-matter-evaporated/">bigthink.com</a></p>
+<p><a href="https://www.reddit.com/r/Physics/comments/1ys1678/the_strongest_evidence_against_dark_matter_just/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>AI research during PhD feels like being a PhD supervisor</title>
+      <link>https://www.reddit.com/r/Physics/comments/1yqwh9n/ai_research_during_phd_feels_like_being_a_phd/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Physics/comments/1yqwh9n/ai_research_during_phd_feels_like_being_a_phd/</guid>
+      <comments>https://www.reddit.com/r/Physics/comments/1yqwh9n/ai_research_during_phd_feels_like_being_a_phd/</comments>
+      <pubDate>Tue, 22 Dec 2026 09:48:45 +0000</pubDate>
+      <dc:creator>u/Far-Winner5182</dc:creator>
+      <description>I am now in my third year of my PhD and I felt the full evolution of AI models from "haha, look, it can do funny stuff" to "omg, it solved three Millenium problems". My PhD felt exactly the same. The first year was fun but didnt give much constructive output. In the second year I got a few nice ideas, slightly improved them with AI, and used it as a coding assistant. Both years led to roughly one paper each.
+
+Two weeks ago I asked Claude if it can improve a subroutine of my quantum algorithm further (which was already better than state of the art). It basically said "Your approach is nice but here: This is even better." I noticed that its idea was correct and that one might even be able use it in a different algorithm as well, although I didnt immediately see how. So I asked it again and iterated for three days with Claude and GPT without reading the draft but just understanding the basic idea. Now I have a 60 page paper on my desk to review. (Including Appendix; probably way too long, but I wanted to keep it pedagogical for now.) Every theorem is verified in Lean.
+
+This is not the only paper that came out of the idea, in total I am approaching a set of 4 potential papers that were created this way and all of them look promising and come with verifications in Lean and numerical checks.
+
+While I think that papers like these have high significance for science, I dont feel like I really deserve a PhD for this part of my PhD. I feel like a supervisor of a PhD student that roughly understands what the student is doing and has to review it. This is an important task but it's not what a PhD is usually given for.
+
+I still have to talk to my professor about the results, but my other supervisors are all very excited by the progress we achieved and just say "That's the way it is now". I don't really worry that I won't get my PhD; it just feels weird and I wonder what the future of PhDs will look like or if they will just die out.
+
+I'm curious what you think and if you also have experiences like this.</description>
+      <content:encoded><![CDATA[<p>I am now in my third year of my PhD and I felt the full evolution of AI models from &quot;haha, look, it can do funny stuff&quot; to &quot;omg, it solved three Millenium problems&quot;. My PhD felt exactly the same. The first year was fun but didnt give much constructive output. In the second year I got a few nice ideas, slightly improved them with AI, and used it as a coding assistant. Both years led to roughly one paper each.</p>
+<p>Two weeks ago I asked Claude if it can improve a subroutine of my quantum algorithm further (which was already better than state of the art). It basically said &quot;Your approach is nice but here: This is even better.&quot; I noticed that its idea was correct and that one might even be able use it in a different algorithm as well, although I didnt immediately see how. So I asked it again and iterated for three days with Claude and GPT without reading the draft but just understanding the basic idea. Now I have a 60 page paper on my desk to review. (Including Appendix; probably way too long, but I wanted to keep it pedagogical for now.) Every theorem is verified in Lean.</p>
+<p>This is not the only paper that came out of the idea, in total I am approaching a set of 4 potential papers that were created this way and all of them look promising and come with verifications in Lean and numerical checks.</p>
+<p>While I think that papers like these have high significance for science, I dont feel like I really deserve a PhD for this part of my PhD. I feel like a supervisor of a PhD student that roughly understands what the student is doing and has to review it. This is an important task but it&#x27;s not what a PhD is usually given for.</p>
+<p>I still have to talk to my professor about the results, but my other supervisors are all very excited by the progress we achieved and just say &quot;That&#x27;s the way it is now&quot;. I don&#x27;t really worry that I won&#x27;t get my PhD; it just feels weird and I wonder what the future of PhDs will look like or if they will just die out.</p>
+<p>I&#x27;m curious what you think and if you also have experiences like this.</p>
+<p><a href="https://www.reddit.com/r/Physics/comments/1yqwh9n/ai_research_during_phd_feels_like_being_a_phd/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>arXiv suspends new user registration until December 28, states "we are not amused"</title>
+      <link>https://www.reddit.com/r/Physics/comments/1yu7d5i/arxiv_suspends_new_user_registration_until/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Physics/comments/1yu7d5i/arxiv_suspends_new_user_registration_until/</guid>
+      <comments>https://www.reddit.com/r/Physics/comments/1yu7d5i/arxiv_suspends_new_user_registration_until/</comments>
+      <pubDate>Sat, 26 Dec 2026 18:44:49 +0000</pubDate>
+      <dc:creator>u/kzhou7</dc:creator>
+      <description>arXiv suspends new user registration until December 28, states "we are not amused"</description>
+      <content:encoded><![CDATA[<p><a href="https://science20.com/quantum_gravity/20261225/arxivorg_has_suspended_new_user_registration-300225">science20.com</a></p>
+<p><a href="https://www.reddit.com/r/Physics/comments/1yu7d5i/arxiv_suspends_new_user_registration_until/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Historic Drop in Physics Graduate Enrollments -1st yr graduate enrollments among non-US citizens have fallen by an estimated 33% over the past two years, compared with 9% among US citizens</title>
+      <link>https://www.reddit.com/r/Physics/comments/1yqhn18/historic_drop_in_physics_graduate_enrollments_1st/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Physics/comments/1yqhn18/historic_drop_in_physics_graduate_enrollments_1st/</guid>
+      <comments>https://www.reddit.com/r/Physics/comments/1yqhn18/historic_drop_in_physics_graduate_enrollments_1st/</comments>
+      <pubDate>Mon, 21 Dec 2026 20:53:00 +0000</pubDate>
+      <dc:creator>u/vfvaetf</dc:creator>
+      <description>Historic Drop in Physics Graduate Enrollments -1st yr graduate enrollments among non-US citizens have fallen by an estimated 33% over the past two years, compared with 9% among US citizens</description>
+      <content:encoded><![CDATA[<p><a href="https://jobs.physicstoday.org/article/international-student-decline-fuels-historic-drop-in-physics-graduate-enrollments/">jobs.physicstoday.org</a></p>
+<p><a href="https://www.reddit.com/r/Physics/comments/1yqhn18/historic_drop_in_physics_graduate_enrollments_1st/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem | Quanta Magazine</title>
+      <link>https://www.reddit.com/r/Physics/comments/1ygy0r0/ai_comes_for_quantum_field_theory_partially/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Physics/comments/1ygy0r0/ai_comes_for_quantum_field_theory_partially/</guid>
+      <comments>https://www.reddit.com/r/Physics/comments/1ygy0r0/ai_comes_for_quantum_field_theory_partially/</comments>
+      <pubDate>Wed, 09 Dec 2026 19:04:16 +0000</pubDate>
+      <dc:creator>u/sylvyrfyre</dc:creator>
+      <category>Article</category>
+      <description>AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem | Quanta Magazine</description>
+      <content:encoded><![CDATA[<p><a href="https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/">quantamagazine.org</a></p>
+<p><a href="https://www.reddit.com/r/Physics/comments/1ygy0r0/ai_comes_for_quantum_field_theory_partially/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claimed Disproof of both Weak and Strong Cosmic Censorship</title>
+      <link>https://www.reddit.com/r/Physics/comments/1yyi4i0/claimed_disproof_of_both_weak_and_strong_cosmic/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Physics/comments/1yyi4i0/claimed_disproof_of_both_weak_and_strong_cosmic/</guid>
+      <comments>https://www.reddit.com/r/Physics/comments/1yyi4i0/claimed_disproof_of_both_weak_and_strong_cosmic/</comments>
+      <pubDate>Fri, 01 Jan 2027 00:36:14 +0000</pubDate>
+      <dc:creator>u/alphacolony21</dc:creator>
+      <description>OpenAI claims to have disproven both the weak and strong cosmic censorship conjectures.
+
+If correct, the results establish that classical GR permits the formation of naked singularities (singularities not hidden behind event horizons) without fine tuned initial conditions.
+
+I should note though that just because GR permits the existence such naked singularities, this still does not necessarily mean that they occur in nature.
+
+Happy new year folks.
+
+Paper: https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf
+
+Lean formalization: https://github.com/openai/math/blob/main/lean/docs/390.md</description>
+      <content:encoded><![CDATA[<p>OpenAI claims to have disproven both the weak and strong cosmic censorship conjectures.</p>
+<p>If correct, the results establish that classical GR permits the formation of naked singularities (singularities not hidden behind event horizons) without fine tuned initial conditions.</p>
+<p>I should note though that just because GR permits the existence such naked singularities, this still does not necessarily mean that they occur in nature.</p>
+<p>Happy new year folks.</p>
+<p>Paper: https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf</p>
+<p>Lean formalization: https://github.com/openai/math/blob/main/lean/docs/390.md</p>
+<p><a href="https://www.reddit.com/r/Physics/comments/1yyi4i0/claimed_disproof_of_both_weak_and_strong_cosmic/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Completed decade long project to make quantum computing &amp; physics intuitive</title>
+      <link>https://www.reddit.com/r/Physics/comments/1ynwrfn/completed_decade_long_project_to_make_quantum/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Physics/comments/1ynwrfn/completed_decade_long_project_to_make_quantum/</guid>
+      <comments>https://www.reddit.com/r/Physics/comments/1ynwrfn/completed_decade_long_project_to_make_quantum/</comments>
+      <pubDate>Fri, 18 Dec 2026 14:25:50 +0000</pubDate>
+      <dc:creator>u/QuantumOdysseyGame</dc:creator>
+      <description>Completed decade long project to make quantum computing &amp; physics intuitive</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/completed-decade-long-project-to-make-quantum-computing-v0-43tgumaxub8i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=0b0b8d9cc27343e62c0afec2b90f7b8e7d1797a6" alt="Completed decade long project to make quantum computing &amp; physics intuitive"></p>
+<p><a href="https://www.reddit.com/r/Physics/comments/1ynwrfn/completed_decade_long_project_to_make_quantum/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/completed-decade-long-project-to-make-quantum-computing-v0-43tgumaxub8i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=0b0b8d9cc27343e62c0afec2b90f7b8e7d1797a6" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/completed-decade-long-project-to-make-quantum-computing-v0-43tgumaxub8i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=0b0b8d9cc27343e62c0afec2b90f7b8e7d1797a6" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/completed-decade-long-project-to-make-quantum-computing-v0-43tgumaxub8i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=0b0b8d9cc27343e62c0afec2b90f7b8e7d1797a6"/>
+    </item>
+    <item>
+      <title>Theoretical physicists brace for AI’s impact</title>
+      <link>https://www.reddit.com/r/Physics/comments/1yelpv2/theoretical_physicists_brace_for_ais_impact/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Physics/comments/1yelpv2/theoretical_physicists_brace_for_ais_impact/</guid>
+      <comments>https://www.reddit.com/r/Physics/comments/1yelpv2/theoretical_physicists_brace_for_ais_impact/</comments>
+      <pubDate>Sun, 06 Dec 2026 21:48:52 +0000</pubDate>
+      <dc:creator>u/vfvaetf</dc:creator>
+      <category>News</category>
+      <description>Theoretical physicists brace for AI’s impact</description>
+      <content:encoded><![CDATA[<p><a href="https://www.sciencenews.org/article/theoretical-physics-ai-calculation">sciencenews.org</a></p>
+<p><a href="https://www.reddit.com/r/Physics/comments/1yelpv2/theoretical_physicists_brace_for_ais_impact/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Physics departments revisit GRE for graduate admissions</title>
+      <link>https://www.reddit.com/r/Physics/comments/1yuul0r/physics_departments_revisit_gre_for_graduate/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Physics/comments/1yuul0r/physics_departments_revisit_gre_for_graduate/</guid>
+      <comments>https://www.reddit.com/r/Physics/comments/1yuul0r/physics_departments_revisit_gre_for_graduate/</comments>
+      <pubDate>Sun, 27 Dec 2026 15:09:40 +0000</pubDate>
+      <dc:creator>u/vfvaetf</dc:creator>
+      <category>News</category>
+      <description>Physics departments revisit GRE for graduate admissions</description>
+      <content:encoded><![CDATA[<p><a href="https://physicstoday.aip.org/news/physics-departments-revisit-gre-for-graduate-admissions">physicstoday.aip.org</a></p>
+<p><a href="https://www.reddit.com/r/Physics/comments/1yuul0r/physics_departments_revisit_gre_for_graduate/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

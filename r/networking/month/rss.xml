@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/networking: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/networking/top/?t=month</link>
+    <description>The highest-scoring posts on r/networking over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/networking</category>
+    <lastBuildDate>Sat, 02 Jan 2027 05:11:00 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/networking/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Boss wants to move DNS/DHCP to Layer 3 Switches/Firewall</title>
+      <link>https://www.reddit.com/r/networking/comments/1yp6yha/boss_wants_to_move_dnsdhcp_to_layer_3/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/networking/comments/1yp6yha/boss_wants_to_move_dnsdhcp_to_layer_3/</guid>
+      <comments>https://www.reddit.com/r/networking/comments/1yp6yha/boss_wants_to_move_dnsdhcp_to_layer_3/</comments>
+      <pubDate>Sun, 20 Dec 2026 05:15:35 +0000</pubDate>
+      <dc:creator>u/BareBearHands</dc:creator>
+      <category>Design</category>
+      <description>My boss wants us to move DNS and DHCP services off of our domain controllers and on to our Layer 3 Cisco switches or our Palo Alto firewalls at each of our locations. His reasoning is that even if the servers go down, people will still be able to get DNS resolution to other locations/the internet, and their computers can still receive IPs from DHCP.
+
+He claims this is how a bunch of other companies he's worked at have done it and that this is the normal in midsize enterprise environments. For context, we are a 500 person company with 3 office locations, 1 data center space, and an office-data center hybrid location.
+
+This is my first Network Engineer job so I don't have the experience to push back on him but running these services on network equipment and not on a server seems wrong. One person I spoke to said you don't want your devices wasting processing on tasks they weren't designed for, and I agree with that. I'm just wondering what other's experience is with this, and, if I'm correct, what other reasons I could give for leaving the services on the domain controllers.
+
+Thanks!</description>
+      <content:encoded><![CDATA[<p>My boss wants us to move DNS and DHCP services off of our domain controllers and on to our Layer 3 Cisco switches or our Palo Alto firewalls at each of our locations. His reasoning is that even if the servers go down, people will still be able to get DNS resolution to other locations/the internet, and their computers can still receive IPs from DHCP.</p>
+<p>He claims this is how a bunch of other companies he&#x27;s worked at have done it and that this is the normal in midsize enterprise environments. For context, we are a 500 person company with 3 office locations, 1 data center space, and an office-data center hybrid location.</p>
+<p>This is my first Network Engineer job so I don&#x27;t have the experience to push back on him but running these services on network equipment and not on a server seems wrong. One person I spoke to said you don&#x27;t want your devices wasting processing on tasks they weren&#x27;t designed for, and I agree with that. I&#x27;m just wondering what other&#x27;s experience is with this, and, if I&#x27;m correct, what other reasons I could give for leaving the services on the domain controllers.</p>
+<p>Thanks!</p>
+<p><a href="https://www.reddit.com/r/networking/comments/1yp6yha/boss_wants_to_move_dnsdhcp_to_layer_3/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Have you found a significant use for AI within your role as a Network Engineer/Architect/Support?</title>
+      <link>https://www.reddit.com/r/networking/comments/1ygrnt5/have_you_found_a_significant_use_for_ai_within/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/networking/comments/1ygrnt5/have_you_found_a_significant_use_for_ai_within/</guid>
+      <comments>https://www.reddit.com/r/networking/comments/1ygrnt5/have_you_found_a_significant_use_for_ai_within/</comments>
+      <pubDate>Wed, 09 Dec 2026 14:43:28 +0000</pubDate>
+      <dc:creator>u/thesarcasmic</dc:creator>
+      <category>Other</category>
+      <description>I've seen Cisco's AI Canvas the last two years at CiscoLive and both times the instructor led lab didn't work. I personally have mostly used it for assistance with Python scripting. I hear from other teams in AI about all of the uses cases they've found but I'm struggling to find a use case in my role on the network side. Maybe it's because I don't know what the possibilities are or what to ask.</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve seen Cisco&#x27;s AI Canvas the last two years at CiscoLive and both times the instructor led lab didn&#x27;t work. I personally have mostly used it for assistance with Python scripting. I hear from other teams in AI about all of the uses cases they&#x27;ve found but I&#x27;m struggling to find a use case in my role on the network side. Maybe it&#x27;s because I don&#x27;t know what the possibilities are or what to ask.</p>
+<p><a href="https://www.reddit.com/r/networking/comments/1ygrnt5/have_you_found_a_significant_use_for_ai_within/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Confidence is shot after being laid off</title>
+      <link>https://www.reddit.com/r/networking/comments/1ymazi0/confidence_is_shot_after_being_laid_off/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/networking/comments/1ymazi0/confidence_is_shot_after_being_laid_off/</guid>
+      <comments>https://www.reddit.com/r/networking/comments/1ymazi0/confidence_is_shot_after_being_laid_off/</comments>
+      <pubDate>Wed, 16 Dec 2026 14:31:21 +0000</pubDate>
+      <dc:creator>u/middlofthebrook</dc:creator>
+      <category>Career Advice</category>
+      <description>So i was laid off from my infrastructure engineer job in May and i completely destroyed my confidence. Trying to navigate unemployment , bills, job hunting,etc was just too stressful. I bombed every interview and couldn't remember basic things, even the device models had me stumped. So i decided to keave the country to get my mind right and shut everything out for a few months, no troubleshooting, config changes, ticketing system, etc . so now ive returned and want to get back in the groove of things and wondered where should i start? Reading books, watching videos, all the above? I'm also worried about my mind blanking on interviews again, so I'm nervous about that. Should i just go back to help desk to get my feet wet or is getting back into an engineer role the best thing?</description>
+      <content:encoded><![CDATA[<p>So i was laid off from my infrastructure engineer job in May and i completely destroyed my confidence. Trying to navigate unemployment , bills, job hunting,etc was just too stressful. I bombed every interview and couldn&#x27;t remember basic things, even the device models had me stumped. So i decided to keave the country to get my mind right and shut everything out for a few months, no troubleshooting, config changes, ticketing system, etc . so now ive returned and want to get back in the groove of things and wondered where should i start? Reading books, watching videos, all the above? I&#x27;m also worried about my mind blanking on interviews again, so I&#x27;m nervous about that. Should i just go back to help desk to get my feet wet or is getting back into an engineer role the best thing?</p>
+<p><a href="https://www.reddit.com/r/networking/comments/1ymazi0/confidence_is_shot_after_being_laid_off/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Where can you find good network experts nowadays?</title>
+      <link>https://www.reddit.com/r/networking/comments/1yyvk35/where_can_you_find_good_network_experts_nowadays/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/networking/comments/1yyvk35/where_can_you_find_good_network_experts_nowadays/</guid>
+      <comments>https://www.reddit.com/r/networking/comments/1yyvk35/where_can_you_find_good_network_experts_nowadays/</comments>
+      <pubDate>Fri, 01 Jan 2027 14:27:19 +0000</pubDate>
+      <dc:creator>u/th0rnfr33</dc:creator>
+      <category>Career Advice</category>
+      <description>We've been trying to find a network engineer for our internal IT team for almost a year now, but so far, none of the candidates have really met our expectations. I'm sure there are plenty of talented people out there, so I'm starting to wonder whether our recruiters are not the sharpest...
+
+I was thinking about promoting the job a bit more myself, so I had a look at LinkedIn. But honestly, what has happened to that platform? It's become absolutely terrible and practically useless.
+
+Do you have any recommendations on where else we could advertise the position, or is this global trend?
+
+Disclaimer: Just to be clear, I'm not recruiting or advertising the vacancy here. This isn't the right platform for that, and I'm sure the mods wouldn't appreciate it. Just looking for advice and recommendations.</description>
+      <content:encoded><![CDATA[<p>We&#x27;ve been trying to find a network engineer for our internal IT team for almost a year now, but so far, none of the candidates have really met our expectations. I&#x27;m sure there are plenty of talented people out there, so I&#x27;m starting to wonder whether our recruiters are not the sharpest...</p>
+<p>I was thinking about promoting the job a bit more myself, so I had a look at LinkedIn. But honestly, what has happened to that platform? It&#x27;s become absolutely terrible and practically useless.</p>
+<p>Do you have any recommendations on where else we could advertise the position, or is this global trend?</p>
+<p>Disclaimer: Just to be clear, I&#x27;m not recruiting or advertising the vacancy here. This isn&#x27;t the right platform for that, and I&#x27;m sure the mods wouldn&#x27;t appreciate it. Just looking for advice and recommendations.</p>
+<p><a href="https://www.reddit.com/r/networking/comments/1yyvk35/where_can_you_find_good_network_experts_nowadays/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Anyone go from management back to network engineering?</title>
+      <link>https://www.reddit.com/r/networking/comments/1yr3vfe/anyone_go_from_management_back_to_network/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/networking/comments/1yr3vfe/anyone_go_from_management_back_to_network/</guid>
+      <comments>https://www.reddit.com/r/networking/comments/1yr3vfe/anyone_go_from_management_back_to_network/</comments>
+      <pubDate>Tue, 22 Dec 2026 16:02:51 +0000</pubDate>
+      <dc:creator>u/tuna_st</dc:creator>
+      <category>Career Advice</category>
+      <description>Been in IT management for about a year now and honestly I'm not enjoying it. Been doing a good job just not enjoying this type of problem-solving.
+
+Just got an offer for a Sr. Network Admin job but it'd be a 50k pay cut (145 to 95, LCOL). Hard to swallow but I'm seriously thinking about it.
+
+Anybody here done this? Do you regret it?</description>
+      <content:encoded><![CDATA[<p>Been in IT management for about a year now and honestly I&#x27;m not enjoying it. Been doing a good job just not enjoying this type of problem-solving.</p>
+<p>Just got an offer for a Sr. Network Admin job but it&#x27;d be a 50k pay cut (145 to 95, LCOL). Hard to swallow but I&#x27;m seriously thinking about it.</p>
+<p>Anybody here done this? Do you regret it?</p>
+<p><a href="https://www.reddit.com/r/networking/comments/1yr3vfe/anyone_go_from_management_back_to_network/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What SD-WAN are you guys using?</title>
+      <link>https://www.reddit.com/r/networking/comments/1yotk89/what_sdwan_are_you_guys_using/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/networking/comments/1yotk89/what_sdwan_are_you_guys_using/</guid>
+      <comments>https://www.reddit.com/r/networking/comments/1yotk89/what_sdwan_are_you_guys_using/</comments>
+      <pubDate>Sat, 19 Dec 2026 17:56:05 +0000</pubDate>
+      <dc:creator>u/Inner-Upstairs-231</dc:creator>
+      <category>Other</category>
+      <description>I'll keep it short, I'm just curious to know what SD-WAN solutions you guys use and why you chose them.
+
+What do you like most about them? What would you improve or what do you feel is missing? If you had to choose again, would you go with the same one?
+
+And for those who don't use SD-WAN, how do you connect your sites?
+
+I'm all ears</description>
+      <content:encoded><![CDATA[<p>I&#x27;ll keep it short, I&#x27;m just curious to know what SD-WAN solutions you guys use and why you chose them.</p>
+<p>What do you like most about them? What would you improve or what do you feel is missing? If you had to choose again, would you go with the same one?</p>
+<p>And for those who don&#x27;t use SD-WAN, how do you connect your sites?</p>
+<p>I&#x27;m all ears</p>
+<p><a href="https://www.reddit.com/r/networking/comments/1yotk89/what_sdwan_are_you_guys_using/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Google Network Engineer — Python screen prep &amp; real experiences?</title>
+      <link>https://www.reddit.com/r/networking/comments/1yw7nea/google_network_engineer_python_screen_prep_real/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/networking/comments/1yw7nea/google_network_engineer_python_screen_prep_real/</guid>
+      <comments>https://www.reddit.com/r/networking/comments/1yw7nea/google_network_engineer_python_screen_prep_real/</comments>
+      <pubDate>Tue, 29 Dec 2026 05:24:35 +0000</pubDate>
+      <dc:creator>u/Suspicious-Nail8768</dc:creator>
+      <category>Routing</category>
+      <description>I am interviewing for a Google Network Engineer (GEN) role. I already passed the IP routing screen, and my next screen is a Python coding round in January. Coding is my weak spot, so I don’t know what Python or automation questions to expect. If I pass, I feel very confident about the networking loop rounds. If you come from a networking background and had automation or python interview with Google what should I study and based on your experience, could you share what this round was really like?</description>
+      <content:encoded><![CDATA[<p>I am interviewing for a Google Network Engineer (GEN) role. I already passed the IP routing screen, and my next screen is a Python coding round in January. Coding is my weak spot, so I don’t know what Python or automation questions to expect. If I pass, I feel very confident about the networking loop rounds. If you come from a networking background and had automation or python interview with Google what should I study and based on your experience, could you share what this round was really like?</p>
+<p><a href="https://www.reddit.com/r/networking/comments/1yw7nea/google_network_engineer_python_screen_prep_real/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What Firewall vendor is best prepared for the future?</title>
+      <link>https://www.reddit.com/r/networking/comments/1yld8dx/what_firewall_vendor_is_best_prepared_for_the/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/networking/comments/1yld8dx/what_firewall_vendor_is_best_prepared_for_the/</guid>
+      <comments>https://www.reddit.com/r/networking/comments/1yld8dx/what_firewall_vendor_is_best_prepared_for_the/</comments>
+      <pubDate>Tue, 15 Dec 2026 10:33:39 +0000</pubDate>
+      <dc:creator>u/InternationalElk9370</dc:creator>
+      <category>Other</category>
+      <description>With all the CVEs popping up lately, I guess it makes sense that the bigger vendors get more attention. More products, bigger attack surface, and probably more people actively looking for vulnerabilities. So I dont think that the amount of CVEs fortinet has necessrily explains that their products are worse.
+
+But I'm wondering, does that actually give smaller players like Sophos an advantage over Fortinet?
+
+Also curious about your experiences with different firewall vendors. Who's actually good at pushing out patches, hotfixes, pattern updates, etc. quickly? And more importantly, whose updates are actually stable and don't break stuff every other time?
+
+Our Sophos licenses expire next year, so we're at a point where we need to decide whether to stick with them or take the opportunity to switch to something else. Ideally, we'd want a vendor that's quick to react when things go wrong but also doesn't introduce a bunch of new problems with every update. I saying this because there is a push in the department to go full cisco stack, including firewalls and I've heard many bad things about updating HA clusters.
+
+Would really appreciate hearing your experiences, even if you've only worked with one vendor. Are you happy with them? Any regrets or things that annoy you? Do you feel like they have dealt with the recent attacks well?
+
+Fyi 10+ locations, ~1000 endpoints</description>
+      <content:encoded><![CDATA[<p>With all the CVEs popping up lately, I guess it makes sense that the bigger vendors get more attention. More products, bigger attack surface, and probably more people actively looking for vulnerabilities. So I dont think that the amount of CVEs fortinet has necessrily explains that their products are worse.</p>
+<p>But I&#x27;m wondering, does that actually give smaller players like Sophos an advantage over Fortinet?</p>
+<p>Also curious about your experiences with different firewall vendors. Who&#x27;s actually good at pushing out patches, hotfixes, pattern updates, etc. quickly? And more importantly, whose updates are actually stable and don&#x27;t break stuff every other time?</p>
+<p>Our Sophos licenses expire next year, so we&#x27;re at a point where we need to decide whether to stick with them or take the opportunity to switch to something else. Ideally, we&#x27;d want a vendor that&#x27;s quick to react when things go wrong but also doesn&#x27;t introduce a bunch of new problems with every update. I saying this because there is a push in the department to go full cisco stack, including firewalls and I&#x27;ve heard many bad things about updating HA clusters.</p>
+<p>Would really appreciate hearing your experiences, even if you&#x27;ve only worked with one vendor. Are you happy with them? Any regrets or things that annoy you? Do you feel like they have dealt with the recent attacks well?</p>
+<p>Fyi 10+ locations, ~1000 endpoints</p>
+<p><a href="https://www.reddit.com/r/networking/comments/1yld8dx/what_firewall_vendor_is_best_prepared_for_the/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Moving behind Cloudflare: terminate everything at the edge, or keep a layered L3–L7 design?</title>
+      <link>https://www.reddit.com/r/networking/comments/1ywgymr/moving_behind_cloudflare_terminate_everything_at/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/networking/comments/1ywgymr/moving_behind_cloudflare_terminate_everything_at/</guid>
+      <comments>https://www.reddit.com/r/networking/comments/1ywgymr/moving_behind_cloudflare_terminate_everything_at/</comments>
+      <pubDate>Tue, 29 Dec 2026 14:11:02 +0000</pubDate>
+      <dc:creator>u/Rb6795</dc:creator>
+      <category>Design</category>
+      <description>I recently inherited a network security role from my predecessor. Because of the recent wave of AI-driven attacks, we've been mandated to move our systems behind Cloudflare. We already have a Layer 3 firewall and a WAF.I'm weighing two designs:Option 1: Terminate everything at the edgeUser → Cloudflare (DDoS, TLS, WAF) → AppsSimpler, with one place to manage rules, and attacks stop before they reach us. But we'd have to rebuild app-specific WAF logic such as cookie signing, content routing and JSON policies, and lock down the origin so nobody can bypass Cloudflare.Option 2: Layered, L3–L7User → Cloudflare → L3 firewall → internal WAF → AppsCloudflare handles DDoS, bots and general rules, while our WAF keeps the app-specific controls. More defense in depth, but two rule sets, two places to troubleshoot and more cost.
+
+For those who've done this:Which design did you choose, and would you choose it again?Did you keep your internal WAF long term?What broke during cutover (SSO, cookies, client IPs, false positives)?How did you lock down the origin: IP allowlists, mutual TLS or Cloudflare Tunnel</description>
+      <content:encoded><![CDATA[<p>I recently inherited a network security role from my predecessor. Because of the recent wave of AI-driven attacks, we&#x27;ve been mandated to move our systems behind Cloudflare. We already have a Layer 3 firewall and a WAF.I&#x27;m weighing two designs:Option 1: Terminate everything at the edgeUser → Cloudflare (DDoS, TLS, WAF) → AppsSimpler, with one place to manage rules, and attacks stop before they reach us. But we&#x27;d have to rebuild app-specific WAF logic such as cookie signing, content routing and JSON policies, and lock down the origin so nobody can bypass Cloudflare.Option 2: Layered, L3–L7User → Cloudflare → L3 firewall → internal WAF → AppsCloudflare handles DDoS, bots and general rules, while our WAF keeps the app-specific controls. More defense in depth, but two rule sets, two places to troubleshoot and more cost.</p>
+<p>For those who&#x27;ve done this:Which design did you choose, and would you choose it again?Did you keep your internal WAF long term?What broke during cutover (SSO, cookies, client IPs, false positives)?How did you lock down the origin: IP allowlists, mutual TLS or Cloudflare Tunnel</p>
+<p><a href="https://www.reddit.com/r/networking/comments/1ywgymr/moving_behind_cloudflare_terminate_everything_at/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Greenfield network design - Which vendor are you picking?</title>
+      <link>https://www.reddit.com/r/networking/comments/1yi0th5/greenfield_network_design_which_vendor_are_you/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/networking/comments/1yi0th5/greenfield_network_design_which_vendor_are_you/</guid>
+      <comments>https://www.reddit.com/r/networking/comments/1yi0th5/greenfield_network_design_which_vendor_are_you/</comments>
+      <pubDate>Fri, 11 Dec 2026 02:51:24 +0000</pubDate>
+      <dc:creator>u/OCAU07</dc:creator>
+      <category>Design</category>
+      <description>In a new role and putting forward a proposal with quotes for redesigning our network. Business has grown 100% in the last few years but infrastructure hasn't kept up.
+
+Head office with 2 additional branch offices. One branch office is in a different state that could see some large growth.
+
+Minimal on premise hardware/servers and most of the company data is in Sharepoint Online. RDS gateway server, again used minimally.
+
+Nothing cutting edge required, VLANs, SD-WAN, Stateful inter vlan firewall rules etc.
+
+Last gig we rolled out Forti, wasn't only impressed with their WIFI endpoints but did like the single plane of glass. The CVE's are also a major concern so wouldn't be my first choice.
+
+If you could start from scratch today, what vendor are you picking and why? Who are you avoiding?</description>
+      <content:encoded><![CDATA[<p>In a new role and putting forward a proposal with quotes for redesigning our network. Business has grown 100% in the last few years but infrastructure hasn&#x27;t kept up.</p>
+<p>Head office with 2 additional branch offices. One branch office is in a different state that could see some large growth.</p>
+<p>Minimal on premise hardware/servers and most of the company data is in Sharepoint Online. RDS gateway server, again used minimally.</p>
+<p>Nothing cutting edge required, VLANs, SD-WAN, Stateful inter vlan firewall rules etc.</p>
+<p>Last gig we rolled out Forti, wasn&#x27;t only impressed with their WIFI endpoints but did like the single plane of glass. The CVE&#x27;s are also a major concern so wouldn&#x27;t be my first choice.</p>
+<p>If you could start from scratch today, what vendor are you picking and why? Who are you avoiding?</p>
+<p><a href="https://www.reddit.com/r/networking/comments/1yi0th5/greenfield_network_design_which_vendor_are_you/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

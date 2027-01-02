@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/OSINT: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/OSINT/top/?t=week</link>
+    <description>The highest-scoring posts on r/OSINT over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/OSINT</category>
+    <lastBuildDate>Fri, 01 Jan 2027 17:32:53 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/osint/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenGraph Intel (OGI): an open source tool for visual link analysis</title>
+      <link>https://www.reddit.com/r/OSINT/comments/1yv8uyo/opengraph_intel_ogi_an_open_source_tool_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/OSINT/comments/1yv8uyo/opengraph_intel_ogi_an_open_source_tool_for/</guid>
+      <comments>https://www.reddit.com/r/OSINT/comments/1yv8uyo/opengraph_intel_ogi_an_open_source_tool_for/</comments>
+      <pubDate>Mon, 28 Dec 2026 01:34:26 +0000</pubDate>
+      <dc:creator>u/khashashin</dc:creator>
+      <category>Tool</category>
+      <description>Hi all,
+
+About 10 months ago I tried to share my tool here. The mods removed the post, because vibe-coded tools were not allowed. After that I wrote another post and suggested to change the rule. So I am really happy about the new rules. Now I can show my project to this big community.
+
+OGI has been public for about 10 months now. People are using it, and it has more than 400 stars on GitHub. Feedback, bug reports and contributions are very welcome.
+
+What it does (one sentence): You put entities like domains, IPs or usernames on a graph, run transforms on them, and see how they are connected.
+
+The OSINT problem it solves: There is a famous link analysis tool that everybody here knows. I will not say the name. I wanted to have something like that, so I did the reasonable thing and built my own, just for myself. When it worked, I decided to make it public. It is for people who collect data from many places and want to see in one graph how it is connected.
+
+Similar existing tools, and what this adds: When I started, I looked for a free solution. What I found was either spread over many different tools, or it had everything in one place but cost money. There are good open source tools for single tasks, like Maigret for usernames. OGI brings these things together in one graph, and it is free to self-host. Every connection made by a transform stores which transform it came from, you can write your own transforms, and you can import existing graphs (MTGX, GraphML, CSV, JSON).
+
+Data sources and APIs (all of them; note which need keys or cost money):
+
+Built in, no key: DNS, WHOIS/RDAP, crt.sh, Team Cymru, ip-api.com, OpenStreetMap Nominatim, PeeringDB, WhatsMyName site list, and the target website itself
+
+Built in, no key: DNS, WHOIS/RDAP, crt.sh, Team Cymru, ip-api.com, OpenStreetMap Nominatim, PeeringDB, WhatsMyName site list, and the target website itself
+
+Built in, needs a key: VirusTotal, OpenWeather, OpenAI (costs money)
+
+Built in, needs a key: VirusTotal, OpenWeather, OpenAI (costs money)
+
+Optional from the Transform Hub, no key: GreyNoise Community, Tor Onionoo, Maigret site list, user-scanner, Google search (off by default), Hudson Rock (only counts, dates and malware families)
+
+Optional from the Transform Hub, no key: GreyNoise Community, Tor Onionoo, Maigret site list, user-scanner, Google search (off by default), Hudson Rock (only counts, dates and malware families)
+
+Optional from the Transform Hub, needs a key: Shodan (uses credits), abuse.ch, urlscan, IPinfo, Maltiverse, OpenCVE, ransomware.live, Have I Been Pwned (paid), GreyNoise history (paid)
+
+Optional from the Transform Hub, needs a key: Shodan (uses credits), abuse.ch, urlscan, IPinfo, Maltiverse, OpenCVE, ransomware.live, Have I Been Pwned (paid), GreyNoise history (paid)
+
+Where target data goes (LLM provider, cloud APIs, telemetry, or local only): The graph stays in your own database. When you run a transform, the value goes to the service behind it. Map tiles come from Esri and OpenStreetMap. If you use the AI Investigator, your prompt, entity values and results go to the LLM provider you choose. Telemetry is on by default. It sends the version, usage counts and the list of installed transforms to my server, but no target data. You can turn it off with OGI_TELEMETRY_ENABLED=false.
+
+AI disclosure:Build: pairUsed for: code, tests, docsRuntime LLM: optional, hosted (OpenAI, Gemini or Anthropic, with your own key)
+
+License and cost: AGPL-3.0, free. I also run a hosted version. It is free with a wait time between runs, or 3 USD per month without the wait, to help pay for the servers. This post is about the self-hosted version. It has no paywall.
+
+Repo (public, 30+ days old): https://github.com/khashashin/ogi (transforms: https://github.com/opengraphintel/ogi-transforms)
+
+Worked example (target, what you ran, what it found, how you verified it): Target: debian.org. I ran the DNS, certificate and ASN transforms. They found 3 mail servers, 4 name servers, 118 subdomains from crt.sh, and IPv4 addresses that belong to Fastly (AS54113). I checked the mail and name servers with nslookup and got the same result.
+
+Known limitations: Username checks can give false positives. The AI Investigator does not work with local models, and its summary has no source links, so check it against the steps of the run. Transforms need Redis and a worker, Docker starts both for you. The project is still changing a lot.</description>
+      <content:encoded><![CDATA[<p>Hi all,</p>
+<p>About 10 months ago I tried to share my tool here. The mods removed the post, because vibe-coded tools were not allowed. After that I wrote another post and suggested to change the rule. So I am really happy about the new rules. Now I can show my project to this big community.</p>
+<p>OGI has been public for about 10 months now. People are using it, and it has more than 400 stars on GitHub. Feedback, bug reports and contributions are very welcome.</p>
+<p>What it does (one sentence): You put entities like domains, IPs or usernames on a graph, run transforms on them, and see how they are connected.</p>
+<p>The OSINT problem it solves: There is a famous link analysis tool that everybody here knows. I will not say the name. I wanted to have something like that, so I did the reasonable thing and built my own, just for myself. When it worked, I decided to make it public. It is for people who collect data from many places and want to see in one graph how it is connected.</p>
+<p>Similar existing tools, and what this adds: When I started, I looked for a free solution. What I found was either spread over many different tools, or it had everything in one place but cost money. There are good open source tools for single tasks, like Maigret for usernames. OGI brings these things together in one graph, and it is free to self-host. Every connection made by a transform stores which transform it came from, you can write your own transforms, and you can import existing graphs (MTGX, GraphML, CSV, JSON).</p>
+<p>Data sources and APIs (all of them; note which need keys or cost money):</p>
+<p>Built in, no key: DNS, WHOIS/RDAP, crt.sh, Team Cymru, ip-api.com, OpenStreetMap Nominatim, PeeringDB, WhatsMyName site list, and the target website itself</p>
+<p>Built in, no key: DNS, WHOIS/RDAP, crt.sh, Team Cymru, ip-api.com, OpenStreetMap Nominatim, PeeringDB, WhatsMyName site list, and the target website itself</p>
+<p>Built in, needs a key: VirusTotal, OpenWeather, OpenAI (costs money)</p>
+<p>Built in, needs a key: VirusTotal, OpenWeather, OpenAI (costs money)</p>
+<p>Optional from the Transform Hub, no key: GreyNoise Community, Tor Onionoo, Maigret site list, user-scanner, Google search (off by default), Hudson Rock (only counts, dates and malware families)</p>
+<p>Optional from the Transform Hub, no key: GreyNoise Community, Tor Onionoo, Maigret site list, user-scanner, Google search (off by default), Hudson Rock (only counts, dates and malware families)</p>
+<p>Optional from the Transform Hub, needs a key: Shodan (uses credits), abuse.ch, urlscan, IPinfo, Maltiverse, OpenCVE, ransomware.live, Have I Been Pwned (paid), GreyNoise history (paid)</p>
+<p>Optional from the Transform Hub, needs a key: Shodan (uses credits), abuse.ch, urlscan, IPinfo, Maltiverse, OpenCVE, ransomware.live, Have I Been Pwned (paid), GreyNoise history (paid)</p>
+<p>Where target data goes (LLM provider, cloud APIs, telemetry, or local only): The graph stays in your own database. When you run a transform, the value goes to the service behind it. Map tiles come from Esri and OpenStreetMap. If you use the AI Investigator, your prompt, entity values and results go to the LLM provider you choose. Telemetry is on by default. It sends the version, usage counts and the list of installed transforms to my server, but no target data. You can turn it off with OGI_TELEMETRY_ENABLED=false.</p>
+<p>AI disclosure:Build: pairUsed for: code, tests, docsRuntime LLM: optional, hosted (OpenAI, Gemini or Anthropic, with your own key)</p>
+<p>License and cost: AGPL-3.0, free. I also run a hosted version. It is free with a wait time between runs, or 3 USD per month without the wait, to help pay for the servers. This post is about the self-hosted version. It has no paywall.</p>
+<p>Repo (public, 30+ days old): https://github.com/khashashin/ogi (transforms: https://github.com/opengraphintel/ogi-transforms)</p>
+<p>Worked example (target, what you ran, what it found, how you verified it): Target: debian.org. I ran the DNS, certificate and ASN transforms. They found 3 mail servers, 4 name servers, 118 subdomains from crt.sh, and IPv4 addresses that belong to Fastly (AS54113). I checked the mail and name servers with nslookup and got the same result.</p>
+<p>Known limitations: Username checks can give false positives. The AI Investigator does not work with local models, and its summary has no source links, so check it against the steps of the run. Transforms need Redis and a worker, Docker starts both for you. The project is still changing a lot.</p>
+<p><a href="https://www.reddit.com/r/OSINT/comments/1yv8uyo/opengraph_intel_ogi_an_open_source_tool_for/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Buisness</title>
+      <link>https://www.reddit.com/r/OSINT/comments/1yxeapc/buisness/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/OSINT/comments/1yxeapc/buisness/</guid>
+      <comments>https://www.reddit.com/r/OSINT/comments/1yxeapc/buisness/</comments>
+      <pubDate>Wed, 30 Dec 2026 16:21:36 +0000</pubDate>
+      <dc:creator>u/Quirky_Daikon5958</dc:creator>
+      <category>Question</category>
+      <description>Anyone own their own osint  buisness? Can I pick your brain about ins and outs of it. How'd you get started etc. Im coming up in the end of my military contract and need some ideas.</description>
+      <content:encoded><![CDATA[<p>Anyone own their own osint  buisness? Can I pick your brain about ins and outs of it. How&#x27;d you get started etc. Im coming up in the end of my military contract and need some ideas.</p>
+<p><a href="https://www.reddit.com/r/OSINT/comments/1yxeapc/buisness/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

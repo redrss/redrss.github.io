@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/dotnet: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/dotnet/top/?t=month</link>
+    <description>The highest-scoring posts on r/dotnet over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/dotnet</category>
+    <lastBuildDate>Sat, 02 Jan 2027 16:29:25 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/dotnet/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>David Fowler has decided to leave Microsoft</title>
+      <link>https://www.reddit.com/r/dotnet/comments/1yhsswq/david_fowler_has_decided_to_leave_microsoft/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/dotnet/comments/1yhsswq/david_fowler_has_decided_to_leave_microsoft/</guid>
+      <comments>https://www.reddit.com/r/dotnet/comments/1yhsswq/david_fowler_has_decided_to_leave_microsoft/</comments>
+      <pubDate>Thu, 10 Dec 2026 20:31:33 +0000</pubDate>
+      <dc:creator>u/pjmlp</dc:creator>
+      <description>David Fowler has decided to leave Microsoft</description>
+      <content:encoded><![CDATA[<p><a href="https://twitter.com/davidfowl/status/2131099696584429998">twitter.com</a></p>
+<p><a href="https://www.reddit.com/r/dotnet/comments/1yhsswq/david_fowler_has_decided_to_leave_microsoft/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Not your usual .NET project, a tiny café living in the Windows taskbar (C#, .NET 10 and Avalonia) who said .NET is only for enterprise?</title>
+      <link>https://www.reddit.com/r/dotnet/comments/1ydl6fd/not_your_usual_net_project_a_tiny_café_living_in/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/dotnet/comments/1ydl6fd/not_your_usual_net_project_a_tiny_café_living_in/</guid>
+      <comments>https://www.reddit.com/r/dotnet/comments/1ydl6fd/not_your_usual_net_project_a_tiny_café_living_in/</comments>
+      <pubDate>Sat, 05 Dec 2026 16:01:13 +0000</pubDate>
+      <dc:creator>u/whitebay_</dc:creator>
+      <category>Promotion</category>
+      <description>Not your usual .NET project, a tiny café living in the Windows taskbar (C#, .NET 10 and Avalonia) who said .NET is only for enterprise?</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/ewszrf7air5i1.gif" alt="Not your usual .NET project, a tiny café living in the Windows taskbar (C#, .NET 10 and Avalonia) who said .NET is only for enterprise?"></p>
+<p><a href="https://www.reddit.com/r/dotnet/comments/1ydl6fd/not_your_usual_net_project_a_tiny_café_living_in/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/ewszrf7air5i1.gif" length="0" type="image/gif"/>
+      <media:content url="https://i.redd.it/ewszrf7air5i1.gif" medium="image" type="image/gif"/>
+      <media:thumbnail url="https://i.redd.it/ewszrf7air5i1.gif"/>
+    </item>
+    <item>
+      <title>Do you have plan B for yourself?</title>
+      <link>https://www.reddit.com/r/dotnet/comments/1ymiq4e/do_you_have_plan_b_for_yourself/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/dotnet/comments/1ymiq4e/do_you_have_plan_b_for_yourself/</guid>
+      <comments>https://www.reddit.com/r/dotnet/comments/1ymiq4e/do_you_have_plan_b_for_yourself/</comments>
+      <pubDate>Wed, 16 Dec 2026 19:46:07 +0000</pubDate>
+      <dc:creator>u/youngdestroyers</dc:creator>
+      <category>Question</category>
+      <description>Yesterday I've visited LinkedIn after few weeks. It's green... Many people are looking for jobs. People with 15+ years of experience in .net. Do you have plan B for yourself when there will be no job for you?</description>
+      <content:encoded><![CDATA[<p>Yesterday I&#x27;ve visited LinkedIn after few weeks. It&#x27;s green... Many people are looking for jobs. People with 15+ years of experience in .net. Do you have plan B for yourself when there will be no job for you?</p>
+<p><a href="https://www.reddit.com/r/dotnet/comments/1ymiq4e/do_you_have_plan_b_for_yourself/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Microsoft IIS / ASP.NET Framework: one unauthenticated request runs code on a default install (NemesIIS, CVE-2026-142748)</title>
+      <link>https://www.reddit.com/r/dotnet/comments/1yga98j/microsoft_iis_aspnet_framework_one/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/dotnet/comments/1yga98j/microsoft_iis_aspnet_framework_one/</guid>
+      <comments>https://www.reddit.com/r/dotnet/comments/1yga98j/microsoft_iis_aspnet_framework_one/</comments>
+      <pubDate>Tue, 08 Dec 2026 22:30:32 +0000</pubDate>
+      <dc:creator>u/kantorcodes1</dc:creator>
+      <description>Searchlight Cyber disclosed NemesIIS today (CVE-2026-142748, 9.8): a code injection flaw in .NET Framework that lets an unauthenticated attacker run code on an IIS server with a single crafted request.
+
+According to Microsoft, specially crafted characters in the request path (encoded quotes, line breaks) escape the compiler directives in the source code that ASP.NET generates for dynamic compilation, so attacker code gets compiled and run with the permissions of the web application. The finder, Adam Kues, confirmed it on a fresh Windows install with the default website unchanged, so no custom application or special configuration is needed. Affected range is Windows Server 2012 through 2025 with IIS and ASP.NET Framework (.NET Framework 3.5 through 4.8.1). As all ASP.NET applications use the shared pipeline, third-party applications can be affected too. .NET 5+ and .NET Core are not affected.
+
+A demo video shows it working against five IIS-hosted applications. Against Exchange's Outlook Web Access the code ran as NT AUTHORITY\SYSTEM.
+
+Microsoft lists it as not exploited and exploit code unproven, and rates exploitation as more likely. Previdian reports no attempts in its honeypots so far. Searchlight Cyber is holding back the detailed writeup.
+
+What to do:
+
+Install the December 2026 .NET Framework security update for your Windows version (KB5137282 on Server 2025, KB5137287/KB5137284 on Server 2022; full list in Microsoft's record) and restart the server, because the fix takes hold with the restart.
+
+Install the December 2026 .NET Framework security update for your Windows version (KB5137282 on Server 2025, KB5137287/KB5137284 on Server 2022; full list in Microsoft's record) and restart the server, because the fix takes hold with the restart.
+
+Patch internet-facing IIS servers first, because the flaw needs nothing beyond network reach.
+
+Patch internet-facing IIS servers first, because the flaw needs nothing beyond network reach.
+
+Check third-party ASP.NET applications as well, because the vulnerable pipeline is shared.
+
+Check third-party ASP.NET applications as well, because the vulnerable pipeline is shared.
+
+If Azure WAF sits in front of an unpatched server, Microsoft published custom rules today that block the known request patterns; they complement the patch, not replace it.
+
+If Azure WAF sits in front of an unpatched server, Microsoft published custom rules today that block the known request patterns; they complement the patch, not replace it.
+
+Write-up with sources: https://hol.org/blog/cve-2026-142748-nemesiis-iis-rce</description>
+      <content:encoded><![CDATA[<p>Searchlight Cyber disclosed NemesIIS today (CVE-2026-142748, 9.8): a code injection flaw in .NET Framework that lets an unauthenticated attacker run code on an IIS server with a single crafted request.</p>
+<p>According to Microsoft, specially crafted characters in the request path (encoded quotes, line breaks) escape the compiler directives in the source code that ASP.NET generates for dynamic compilation, so attacker code gets compiled and run with the permissions of the web application. The finder, Adam Kues, confirmed it on a fresh Windows install with the default website unchanged, so no custom application or special configuration is needed. Affected range is Windows Server 2012 through 2025 with IIS and ASP.NET Framework (.NET Framework 3.5 through 4.8.1). As all ASP.NET applications use the shared pipeline, third-party applications can be affected too. .NET 5+ and .NET Core are not affected.</p>
+<p>A demo video shows it working against five IIS-hosted applications. Against Exchange&#x27;s Outlook Web Access the code ran as NT AUTHORITY\SYSTEM.</p>
+<p>Microsoft lists it as not exploited and exploit code unproven, and rates exploitation as more likely. Previdian reports no attempts in its honeypots so far. Searchlight Cyber is holding back the detailed writeup.</p>
+<p>What to do:</p>
+<p>Install the December 2026 .NET Framework security update for your Windows version (KB5137282 on Server 2025, KB5137287/KB5137284 on Server 2022; full list in Microsoft&#x27;s record) and restart the server, because the fix takes hold with the restart.</p>
+<p>Install the December 2026 .NET Framework security update for your Windows version (KB5137282 on Server 2025, KB5137287/KB5137284 on Server 2022; full list in Microsoft&#x27;s record) and restart the server, because the fix takes hold with the restart.</p>
+<p>Patch internet-facing IIS servers first, because the flaw needs nothing beyond network reach.</p>
+<p>Patch internet-facing IIS servers first, because the flaw needs nothing beyond network reach.</p>
+<p>Check third-party ASP.NET applications as well, because the vulnerable pipeline is shared.</p>
+<p>Check third-party ASP.NET applications as well, because the vulnerable pipeline is shared.</p>
+<p>If Azure WAF sits in front of an unpatched server, Microsoft published custom rules today that block the known request patterns; they complement the patch, not replace it.</p>
+<p>If Azure WAF sits in front of an unpatched server, Microsoft published custom rules today that block the known request patterns; they complement the patch, not replace it.</p>
+<p>Write-up with sources: https://hol.org/blog/cve-2026-142748-nemesiis-iis-rce</p>
+<p><a href="https://www.reddit.com/r/dotnet/comments/1yga98j/microsoft_iis_aspnet_framework_one/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>NemesIIS: ASP.NET RCE - The First 18 Hours of Exploitation so far</title>
+      <link>https://www.reddit.com/r/dotnet/comments/1yhcmkj/nemesiis_aspnet_rce_the_first_18_hours_of/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/dotnet/comments/1yhcmkj/nemesiis_aspnet_rce_the_first_18_hours_of/</guid>
+      <comments>https://www.reddit.com/r/dotnet/comments/1yhcmkj/nemesiis_aspnet_rce_the_first_18_hours_of/</comments>
+      <pubDate>Thu, 10 Dec 2026 07:08:08 +0000</pubDate>
+      <dc:creator>u/jwizew</dc:creator>
+      <description>NemesIIS: ASP.NET RCE - The First 18 Hours of Exploitation so far</description>
+      <content:encoded><![CDATA[<p><a href="https://noc.org/articles/nemesiis-cve-2026-142748-first-day-exploitations">noc.org</a></p>
+<p><a href="https://www.reddit.com/r/dotnet/comments/1yhcmkj/nemesiis_aspnet_rce_the_first_18_hours_of/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Am I the only one who thinks C# 12 primary constructors on regular classes are a bit overrated?</title>
+      <link>https://www.reddit.com/r/dotnet/comments/1yvefp2/am_i_the_only_one_who_thinks_c_12_primary/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/dotnet/comments/1yvefp2/am_i_the_only_one_who_thinks_c_12_primary/</guid>
+      <comments>https://www.reddit.com/r/dotnet/comments/1yvefp2/am_i_the_only_one_who_thinks_c_12_primary/</comments>
+      <pubDate>Mon, 28 Dec 2026 06:27:08 +0000</pubDate>
+      <dc:creator>u/hirebirhan</dc:creator>
+      <description>They look super clean, and I love them on record types. But in real-world classes, you can accidentally reassign your injected dependencies since captured params aren't readonly. And the moment you add a private readonly field to keep things safe, you're right back to writing the exact boilerplate you were trying to avoid.
+
+Anyone else still sticking with traditional constructors, or have you fully converted?</description>
+      <content:encoded><![CDATA[<p>They look super clean, and I love them on record types. But in real-world classes, you can accidentally reassign your injected dependencies since captured params aren&#x27;t readonly. And the moment you add a private readonly field to keep things safe, you&#x27;re right back to writing the exact boilerplate you were trying to avoid.</p>
+<p>Anyone else still sticking with traditional constructors, or have you fully converted?</p>
+<p><a href="https://www.reddit.com/r/dotnet/comments/1yvefp2/am_i_the_only_one_who_thinks_c_12_primary/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What is the greatest feature in .NET/C#?</title>
+      <link>https://www.reddit.com/r/dotnet/comments/1yuzolv/what_is_the_greatest_feature_in_netc/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/dotnet/comments/1yuzolv/what_is_the_greatest_feature_in_netc/</guid>
+      <comments>https://www.reddit.com/r/dotnet/comments/1yuzolv/what_is_the_greatest_feature_in_netc/</comments>
+      <pubDate>Sun, 27 Dec 2026 18:45:32 +0000</pubDate>
+      <dc:creator>u/slava-mi</dc:creator>
+      <description>My personal top:
+
+Roslyn (Source Generators + Analyzers)
+
+Roslyn (Source Generators + Analyzers)
+
+Patterns matching
+
+Patterns matching
+
+Expression Trees
+
+Expression Trees
+
+Span&lt;T&gt; and ref struct
+
+Span&lt;T&gt; and ref struct
+
+What is yours?</description>
+      <content:encoded><![CDATA[<p>My personal top:</p>
+<p>Roslyn (Source Generators + Analyzers)</p>
+<p>Roslyn (Source Generators + Analyzers)</p>
+<p>Patterns matching</p>
+<p>Patterns matching</p>
+<p>Expression Trees</p>
+<p>Expression Trees</p>
+<p>Span&lt;T&gt; and ref struct</p>
+<p>Span&lt;T&gt; and ref struct</p>
+<p>What is yours?</p>
+<p><a href="https://www.reddit.com/r/dotnet/comments/1yuzolv/what_is_the_greatest_feature_in_netc/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>An emergency IIS patch has been released to address an actively exploited vulnerability, and in some cases a compromised machine key may allow persistent access.</title>
+      <link>https://www.reddit.com/r/dotnet/comments/1yhzuwu/an_emergency_iis_patch_has_been_released_to/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/dotnet/comments/1yhzuwu/an_emergency_iis_patch_has_been_released_to/</guid>
+      <comments>https://www.reddit.com/r/dotnet/comments/1yhzuwu/an_emergency_iis_patch_has_been_released_to/</comments>
+      <pubDate>Fri, 11 Dec 2026 02:01:57 +0000</pubDate>
+      <dc:creator>u/kantorcodes1</dc:creator>
+      <description>Microsoft released an out-of-band patch for CVE-2026-105519 (Critical; CVSS 3.1 8.1) on December 10, and explicitly stated that they believe this vulnerability is being actively exploited. It was also added to CISA's KEV list on December 10, with a compliance date of December 13.
+
+This affects applications using ASP.NET Forms Authentication and further restricting access to one or more URLs at the configuration level. An unauthenticated attacker able to connect to the server will be able to bypass those restrictions and access the relevant pages. The impact varies widely, from disclosure of sensitive data up to RCE.
+
+Apply the appropriate update for your OS (KB5143580 on Windows Server 2025) and reboot. Per Microsoft, the system will remain vulnerable until after the reboot.
+
+That doesn't help if you have already been compromised. For classic ASP.NET apps, they recommend checking all machine keys and changing any that may have been leaked, because a stolen key can keep access open after the update. Changing keys won't by itself expel a currently active attacker. Several Defender rules should detect activity associated with this: Exploit:Win32/IISMemLeak.BT and "Possible IIS web shell".
+
+Not to be confused with NemesIIS (CVE-2026-142748) published under Patch Tuesday. It has a higher CVSS score and falls under a different CWE, has different requirements, and a different fix.
+
+Write-up: https://hol.org/blog/cve-2026-105519-iis-forms-auth-bypass
+
+I lead HOL, which publishes the write-up.</description>
+      <content:encoded><![CDATA[<p>Microsoft released an out-of-band patch for CVE-2026-105519 (Critical; CVSS 3.1 8.1) on December 10, and explicitly stated that they believe this vulnerability is being actively exploited. It was also added to CISA&#x27;s KEV list on December 10, with a compliance date of December 13.</p>
+<p>This affects applications using ASP.NET Forms Authentication and further restricting access to one or more URLs at the configuration level. An unauthenticated attacker able to connect to the server will be able to bypass those restrictions and access the relevant pages. The impact varies widely, from disclosure of sensitive data up to RCE.</p>
+<p>Apply the appropriate update for your OS (KB5143580 on Windows Server 2025) and reboot. Per Microsoft, the system will remain vulnerable until after the reboot.</p>
+<p>That doesn&#x27;t help if you have already been compromised. For classic ASP.NET apps, they recommend checking all machine keys and changing any that may have been leaked, because a stolen key can keep access open after the update. Changing keys won&#x27;t by itself expel a currently active attacker. Several Defender rules should detect activity associated with this: Exploit:Win32/IISMemLeak.BT and &quot;Possible IIS web shell&quot;.</p>
+<p>Not to be confused with NemesIIS (CVE-2026-142748) published under Patch Tuesday. It has a higher CVSS score and falls under a different CWE, has different requirements, and a different fix.</p>
+<p>Write-up: https://hol.org/blog/cve-2026-105519-iis-forms-auth-bypass</p>
+<p>I lead HOL, which publishes the write-up.</p>
+<p><a href="https://www.reddit.com/r/dotnet/comments/1yhzuwu/an_emergency_iis_patch_has_been_released_to/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>MassTransit is collecting YOUR data</title>
+      <link>https://www.reddit.com/r/dotnet/comments/1yy0ojf/masstransit_is_collecting_your_data/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/dotnet/comments/1yy0ojf/masstransit_is_collecting_your_data/</guid>
+      <comments>https://www.reddit.com/r/dotnet/comments/1yy0ojf/masstransit_is_collecting_your_data/</comments>
+      <pubDate>Thu, 31 Dec 2026 10:10:36 +0000</pubDate>
+      <dc:creator>u/WheelRich</dc:creator>
+      <description>Recently upgraded to MassTransit 9, licence paid.
+
+I was disappointed to discover a 'new' feature that is enabled by default (since 8.4) for collecting 'anonymous' telemetry data.
+
+https://masstransit.massient.com/reference/usage-telemetry
+
+This is not acceptable. I would expect a feature like this to be disabled by default and opting in should be an explicit, deliberate and conscious decision.
+
+It may be basic configuration data, but it is MY data.
+
+&lt;/rant&gt;
+
+EDIT: Corrected 'opt-in' wording</description>
+      <content:encoded><![CDATA[<p>Recently upgraded to MassTransit 9, licence paid.</p>
+<p>I was disappointed to discover a &#x27;new&#x27; feature that is enabled by default (since 8.4) for collecting &#x27;anonymous&#x27; telemetry data.</p>
+<p>https://masstransit.massient.com/reference/usage-telemetry</p>
+<p>This is not acceptable. I would expect a feature like this to be disabled by default and opting in should be an explicit, deliberate and conscious decision.</p>
+<p>It may be basic configuration data, but it is MY data.</p>
+<p>&lt;/rant&gt;</p>
+<p>EDIT: Corrected &#x27;opt-in&#x27; wording</p>
+<p><a href="https://www.reddit.com/r/dotnet/comments/1yy0ojf/masstransit_is_collecting_your_data/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>.NET CVE patches are late to linux package managers, help me draw MS attention</title>
+      <link>https://www.reddit.com/r/dotnet/comments/1yhip4s/net_cve_patches_are_late_to_linux_package/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/dotnet/comments/1yhip4s/net_cve_patches_are_late_to_linux_package/</guid>
+      <comments>https://www.reddit.com/r/dotnet/comments/1yhip4s/net_cve_patches_are_late_to_linux_package/</comments>
+      <pubDate>Thu, 10 Dec 2026 13:27:20 +0000</pubDate>
+      <dc:creator>u/jitbitter</dc:creator>
+      <description>Youve probably seen this image this Tuesday with dozens of CVE's patched.
+
+There's one problem owever. None of these fixes have been published to linux package managers. For example, not in Ubuntu 24 (built-in feed) not in Ubuntu 22 (ppa:dotnet/backports feed), etc
+
+So what happens is: MS published a press release about new vulnerabilities, and then there's a 1-2 week delay for hackers to go abuse.
+
+I believe they should either- release the patches sooner- OR only publish PR announcements after the patch has been deployed everywhere (called "coordinated disclosure" and no one does this these days sadly)- OR provide a custom feed to update from, like nginx or node does (or, frankly, any other software on the effing planet)
+
+Please help me draw more attention by at least "liking" this issue https://github.com/dotnet/runtime/issues/139042
+
+Thanks
+
+PS. Before you comment "just use an install script" - we are building commercial self-hosted software. That is sold to actual companies. The devops over there have enough on their plates, than managing one more crappy install script.</description>
+      <content:encoded><![CDATA[<p>Youve probably seen this image this Tuesday with dozens of CVE&#x27;s patched.</p>
+<p>There&#x27;s one problem owever. None of these fixes have been published to linux package managers. For example, not in Ubuntu 24 (built-in feed) not in Ubuntu 22 (ppa:dotnet/backports feed), etc</p>
+<p>So what happens is: MS published a press release about new vulnerabilities, and then there&#x27;s a 1-2 week delay for hackers to go abuse.</p>
+<p>I believe they should either- release the patches sooner- OR only publish PR announcements after the patch has been deployed everywhere (called &quot;coordinated disclosure&quot; and no one does this these days sadly)- OR provide a custom feed to update from, like nginx or node does (or, frankly, any other software on the effing planet)</p>
+<p>Please help me draw more attention by at least &quot;liking&quot; this issue https://github.com/dotnet/runtime/issues/139042</p>
+<p>Thanks</p>
+<p>PS. Before you comment &quot;just use an install script&quot; - we are building commercial self-hosted software. That is sold to actual companies. The devops over there have enough on their plates, than managing one more crappy install script.</p>
+<p><a href="https://www.reddit.com/r/dotnet/comments/1yhip4s/net_cve_patches_are_late_to_linux_package/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

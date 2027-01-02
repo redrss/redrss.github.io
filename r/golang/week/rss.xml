@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/golang: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/golang/top/?t=week</link>
+    <description>The highest-scoring posts on r/golang over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/golang</category>
+    <lastBuildDate>Sat, 02 Jan 2027 18:35:11 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/golang/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Go vs Rust in the age of AI (is ease of writing now less valuable?)</title>
+      <link>https://www.reddit.com/r/golang/comments/1yy2yfr/go_vs_rust_in_the_age_of_ai_is_ease_of_writing/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/golang/comments/1yy2yfr/go_vs_rust_in_the_age_of_ai_is_ease_of_writing/</guid>
+      <comments>https://www.reddit.com/r/golang/comments/1yy2yfr/go_vs_rust_in_the_age_of_ai_is_ease_of_writing/</comments>
+      <pubDate>Thu, 31 Dec 2026 12:29:46 +0000</pubDate>
+      <dc:creator>u/sot9</dc:creator>
+      <description>Go is usually regarded as a pretty good language, and among my team is known mostly for being in a nice sweet spot of easy enough to write but also fairly high performance.
+
+However, in the age of AI, how much does a language being easy for humans to write really matter? To be blunt, I’m wanting to migrate a nightmare Typescript backend to either Go or Rust + Axum, and I’m struggling to see the merits of using Go, as its primary benefit of being simple to write is moot since I’m not writing much code these days anyways.
+
+The allure of more stringent compile time checks in Rust also seems enticing, for reducing long term maintenance and bug fix burdens.
+
+In a pre-AI age I’d strongly argue for using Go here, but going into 2027 I’m less sure.</description>
+      <content:encoded><![CDATA[<p>Go is usually regarded as a pretty good language, and among my team is known mostly for being in a nice sweet spot of easy enough to write but also fairly high performance.</p>
+<p>However, in the age of AI, how much does a language being easy for humans to write really matter? To be blunt, I’m wanting to migrate a nightmare Typescript backend to either Go or Rust + Axum, and I’m struggling to see the merits of using Go, as its primary benefit of being simple to write is moot since I’m not writing much code these days anyways.</p>
+<p>The allure of more stringent compile time checks in Rust also seems enticing, for reducing long term maintenance and bug fix burdens.</p>
+<p>In a pre-AI age I’d strongly argue for using Go here, but going into 2027 I’m less sure.</p>
+<p><a href="https://www.reddit.com/r/golang/comments/1yy2yfr/go_vs_rust_in_the_age_of_ai_is_ease_of_writing/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>When is Go not worth it for a new backend in 2027?</title>
+      <link>https://www.reddit.com/r/golang/comments/1yxrecp/when_is_go_not_worth_it_for_a_new_backend_in_2027/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/golang/comments/1yxrecp/when_is_go_not_worth_it_for_a_new_backend_in_2027/</guid>
+      <comments>https://www.reddit.com/r/golang/comments/1yxrecp/when_is_go_not_worth_it_for_a_new_backend_in_2027/</comments>
+      <pubDate>Thu, 31 Dec 2026 01:32:06 +0000</pubDate>
+      <dc:creator>u/Separate_Finding3762</dc:creator>
+      <description>People often recommend Go for speed and simple deployments, so I'm trying to balance the hype before committing time to it. If you're starting a new service in 2027, what constraints make you pick Go—and what constraints make you skip it?</description>
+      <content:encoded><![CDATA[<p>People often recommend Go for speed and simple deployments, so I&#x27;m trying to balance the hype before committing time to it. If you&#x27;re starting a new service in 2027, what constraints make you pick Go—and what constraints make you skip it?</p>
+<p><a href="https://www.reddit.com/r/golang/comments/1yxrecp/when_is_go_not_worth_it_for_a_new_backend_in_2027/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>IPv6 had to be good for something.</title>
+      <link>https://www.reddit.com/r/golang/comments/1yyet4w/ipv6_had_to_be_good_for_something/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/golang/comments/1yyet4w/ipv6_had_to_be_good_for_something/</guid>
+      <comments>https://www.reddit.com/r/golang/comments/1yyet4w/ipv6_had_to_be_good_for_something/</comments>
+      <pubDate>Thu, 31 Dec 2026 21:39:52 +0000</pubDate>
+      <dc:creator>u/9D0BF2BBB4E8</dc:creator>
+      <description>os.Stdout.Write(
+    netip.MustParseAddr(
+        "4861:7070:7920:4e65:7720:5965:6172:210a",
+    ).AsSlice(),
+)</description>
+      <content:encoded><![CDATA[<p>os.Stdout.Write(
+    netip.MustParseAddr(
+        &quot;4861:7070:7920:4e65:7720:5965:6172:210a&quot;,
+    ).AsSlice(),
+)</p>
+<p><a href="https://www.reddit.com/r/golang/comments/1yyet4w/ipv6_had_to_be_good_for_something/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>If the Go community steps up, go/ast could be a massive weapon in the LLM era.</title>
+      <link>https://www.reddit.com/r/golang/comments/1yychdk/if_the_go_community_steps_up_goast_could_be_a/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/golang/comments/1yychdk/if_the_go_community_steps_up_goast_could_be_a/</guid>
+      <comments>https://www.reddit.com/r/golang/comments/1yychdk/if_the_go_community_steps_up_goast_could_be_a/</comments>
+      <pubDate>Thu, 31 Dec 2026 19:48:14 +0000</pubDate>
+      <dc:creator>u/Flat-Reference-4033</dc:creator>
+      <description>Given the recent rise of Rust in agentic coding and the emergence of languages like Blood, I believe build-time and CI static analysis is going to be a huge area of focus for a while.
+
+go/ast and go/types are privileges unique to Go that you rarely see in other languages. If the right tooling shows up at the right time, I think this could be a massive advantage in the age of LLMs.
+
+Curious to hear what others think.</description>
+      <content:encoded><![CDATA[<p>Given the recent rise of Rust in agentic coding and the emergence of languages like Blood, I believe build-time and CI static analysis is going to be a huge area of focus for a while.</p>
+<p>go/ast and go/types are privileges unique to Go that you rarely see in other languages. If the right tooling shows up at the right time, I think this could be a massive advantage in the age of LLMs.</p>
+<p>Curious to hear what others think.</p>
+<p><a href="https://www.reddit.com/r/golang/comments/1yychdk/if_the_go_community_steps_up_goast_could_be_a/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>context.Context in Go: doesn't it pollute the domain and DB? It feels fragile</title>
+      <link>https://www.reddit.com/r/golang/comments/1ywnr6y/contextcontext_in_go_doesnt_it_pollute_the_domain/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/golang/comments/1ywnr6y/contextcontext_in_go_doesnt_it_pollute_the_domain/</guid>
+      <comments>https://www.reddit.com/r/golang/comments/1ywnr6y/contextcontext_in_go_doesnt_it_pollute_the_domain/</comments>
+      <pubDate>Tue, 29 Dec 2026 18:45:23 +0000</pubDate>
+      <dc:creator>u/Ok_Two_2900</dc:creator>
+      <category>help</category>
+      <description>Hi everyone, I've been getting into net/http in Go and there are a few things about context.Context that bug me. It feels kinda fragile, and I want to know how you handle it in real-world projects.
+
+For example, if I pass r.Context() everywhere down to the services and the DB, I feel like I'm coupling everything to something that originates in HTTP.
+
+Or for example, imagine you first call the Stripe SDK, it charges fine, and right when you're about to run the INSERT into the DB, the context gets canceled (because of a timeout or because the client dropped the request). If you use r.Context(), don't you run the risk of canceling the save and leaving everything inconsistent? (I know payments are handled with webhooks/etc., it's just an example).
+
+I mean, it also feels really annoying having to pass Context everywhere. Sorry for the ignorance, how do you all handle it?</description>
+      <content:encoded><![CDATA[<p>Hi everyone, I&#x27;ve been getting into net/http in Go and there are a few things about context.Context that bug me. It feels kinda fragile, and I want to know how you handle it in real-world projects.</p>
+<p>For example, if I pass r.Context() everywhere down to the services and the DB, I feel like I&#x27;m coupling everything to something that originates in HTTP.</p>
+<p>Or for example, imagine you first call the Stripe SDK, it charges fine, and right when you&#x27;re about to run the INSERT into the DB, the context gets canceled (because of a timeout or because the client dropped the request). If you use r.Context(), don&#x27;t you run the risk of canceling the save and leaving everything inconsistent? (I know payments are handled with webhooks/etc., it&#x27;s just an example).</p>
+<p>I mean, it also feels really annoying having to pass Context everywhere. Sorry for the ignorance, how do you all handle it?</p>
+<p><a href="https://www.reddit.com/r/golang/comments/1ywnr6y/contextcontext_in_go_doesnt_it_pollute_the_domain/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Goaring &amp; Goardex 1.0: Roaring bitmaps and full-text search in Go</title>
+      <link>https://www.reddit.com/r/golang/comments/1yw9gd7/goaring_goardex_10_roaring_bitmaps_and_fulltext/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/golang/comments/1yw9gd7/goaring_goardex_10_roaring_bitmaps_and_fulltext/</guid>
+      <comments>https://www.reddit.com/r/golang/comments/1yw9gd7/goaring_goardex_10_roaring_bitmaps_and_fulltext/</comments>
+      <pubDate>Tue, 29 Dec 2026 07:04:45 +0000</pubDate>
+      <dc:creator>u/johnphilipgreen</dc:creator>
+      <category>show &amp; tell</category>
+      <description>Goaring &amp; Goardex 1.0: Roaring bitmaps and full-text search in Go</description>
+      <content:encoded><![CDATA[<p><a href="https://goaring.com">goaring.com</a></p>
+<p><a href="https://www.reddit.com/r/golang/comments/1yw9gd7/goaring_goardex_10_roaring_bitmaps_and_fulltext/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I spent the last 6 months building a GUI library for Go, and v0.1.0 is out</title>
+      <link>https://www.reddit.com/r/golang/comments/1yvnfvx/i_spent_the_last_6_months_building_a_gui_library/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/golang/comments/1yvnfvx/i_spent_the_last_6_months_building_a_gui_library/</guid>
+      <comments>https://www.reddit.com/r/golang/comments/1yvnfvx/i_spent_the_last_6_months_building_a_gui_library/</comments>
+      <pubDate>Mon, 28 Dec 2026 14:48:45 +0000</pubDate>
+      <dc:creator>u/Chemical-Calendar863</dc:creator>
+      <category>show &amp; tell</category>
+      <description>It's called oozl (say "OO-zul"). It's an immediate-mode GUI library that draws everything on the GPU with Metal and Vulkan. It's for macOS, Windows and Linux desktop apps, MIT licensed: https://github.com/oozl-ui/oozl
+
+A bit of background: I've used ImGui in C++, I have enough experience with web technologies, and I've worked on production Android apps. So I know a thing or two about how a good UI API should look and feel, how state should be managed, how much magic the library should do for you, and where animations belong. I know it's never gonna be perfect, but it's been tested and revamped a lot over these 6 months.
+
+It started as just a text renderer, after the Slug algorithm went public, and somehow became this thing. I went with Go because it's easy to use and the iteration time is fast.
+
+This is what using it looks like:
+
+name, clicks := "world", 0
+
+a.Run(func(u *ui.UI) {
+  u.Label(fmt.Sprintf("Hello, %s.", name), ui.FontSize(22))
+  u.InputBox("Name", &amp;name)
+  if u.Button("Click me", ui.Primary()).Clicked {
+    clicks++
+  }
+  u.Label(fmt.Sprintf("%d clicks", clicks))
+})
+
+`name` and `clicks` are just your variables. No bindings, no callbacks to register. If you've used ImGui you already get it, except this one only draws when something changed, so an idle app just sits there.
+
+It has the usual widgets, plus some bigger ones: tables, docking, a code editor, a terminal, a Markdown view, a node editor. File dialogs, tray icons, notifications, input methods and screen readers are in there too.
+
+Try the charts. There's line, candlestick, bar, scatter, heatmap, Sankey, Gantt, flame graph and a bunch more. You hand it your slice and that's it, and they're fast: panning around a line with a million points takes under a millisecond of CPU per frame on my M4 Max.
+
+If you're more into graphics, there's a small RHI under all of this, one API over Metal and Vulkan, and you can use it without the UI. Compute, bindless, indirect draws, but no mesh shaders or ray tracing. You write your shaders once in GLSL and `go generate` gives you typed Go for them, so if you rename a uniform your code stops compiling instead of drawing garbage. While you're working on a shader you just save it and the running app picks it up.
+
+Some pieces ended up as their own repos and don't need oozl at all: ccall (call C from Go without cgo), vulkan (1.4 bindings) and opengl (4.6 and ES 3.2, same names as go-gl).
+
+Before you use it for anything serious:
+
+It's v0, so things will probably break or change.
+
+It's v0, so things will probably break or change.
+
+I mostly test on my Mac. Linux has only run in containers so far, and this version has only been compiled for Windows, though an older one did run on a real machine.
+
+I mostly test on my Mac. Linux has only run in containers so far, and this version has only been compiled for Windows, though an older one did run on a real machine.
+
+It draws its own widgets, so your app won't look native.
+
+It draws its own widgets, so your app won't look native.
+
+I used AI (human in the loop) while building this. There's a big test suite, and I wrote down how things get checked here. If that's a dealbreaker for you, fair enough.
+
+I used AI (human in the loop) while building this. There's a big test suite, and I wrote down how things get checked here. If that's a dealbreaker for you, fair enough.
+
+If you're on Windows or Linux, please run this and tell me what happens:
+
+go run github.com/oozl-ui/oozl/examples/hello@latest
+
+There are bigger examples here (a code editor, a terminal, a database browser). And tell me what you think of the API, good or bad.
+
+I hate it now, that every clean looking thing is confused with AI Slop... sigh ... old times were good.
+
+Edit: for anyone who is more interested in git commits then the library itself, https://i.imageupload.app/ecb450117e1bc1053e97.png</description>
+      <content:encoded><![CDATA[<p>It&#x27;s called oozl (say &quot;OO-zul&quot;). It&#x27;s an immediate-mode GUI library that draws everything on the GPU with Metal and Vulkan. It&#x27;s for macOS, Windows and Linux desktop apps, MIT licensed: https://github.com/oozl-ui/oozl</p>
+<p>A bit of background: I&#x27;ve used ImGui in C++, I have enough experience with web technologies, and I&#x27;ve worked on production Android apps. So I know a thing or two about how a good UI API should look and feel, how state should be managed, how much magic the library should do for you, and where animations belong. I know it&#x27;s never gonna be perfect, but it&#x27;s been tested and revamped a lot over these 6 months.</p>
+<p>It started as just a text renderer, after the Slug algorithm went public, and somehow became this thing. I went with Go because it&#x27;s easy to use and the iteration time is fast.</p>
+<p>This is what using it looks like:</p>
+<p>name, clicks := &quot;world&quot;, 0</p>
+<p>a.Run(func(u *ui.UI) {
+  u.Label(fmt.Sprintf(&quot;Hello, %s.&quot;, name), ui.FontSize(22))
+  u.InputBox(&quot;Name&quot;, &amp;name)
+  if u.Button(&quot;Click me&quot;, ui.Primary()).Clicked {
+    clicks++
+  }
+  u.Label(fmt.Sprintf(&quot;%d clicks&quot;, clicks))
+})</p>
+<p>`name` and `clicks` are just your variables. No bindings, no callbacks to register. If you&#x27;ve used ImGui you already get it, except this one only draws when something changed, so an idle app just sits there.</p>
+<p>It has the usual widgets, plus some bigger ones: tables, docking, a code editor, a terminal, a Markdown view, a node editor. File dialogs, tray icons, notifications, input methods and screen readers are in there too.</p>
+<p>Try the charts. There&#x27;s line, candlestick, bar, scatter, heatmap, Sankey, Gantt, flame graph and a bunch more. You hand it your slice and that&#x27;s it, and they&#x27;re fast: panning around a line with a million points takes under a millisecond of CPU per frame on my M4 Max.</p>
+<p>If you&#x27;re more into graphics, there&#x27;s a small RHI under all of this, one API over Metal and Vulkan, and you can use it without the UI. Compute, bindless, indirect draws, but no mesh shaders or ray tracing. You write your shaders once in GLSL and `go generate` gives you typed Go for them, so if you rename a uniform your code stops compiling instead of drawing garbage. While you&#x27;re working on a shader you just save it and the running app picks it up.</p>
+<p>Some pieces ended up as their own repos and don&#x27;t need oozl at all: ccall (call C from Go without cgo), vulkan (1.4 bindings) and opengl (4.6 and ES 3.2, same names as go-gl).</p>
+<p>Before you use it for anything serious:</p>
+<p>It&#x27;s v0, so things will probably break or change.</p>
+<p>It&#x27;s v0, so things will probably break or change.</p>
+<p>I mostly test on my Mac. Linux has only run in containers so far, and this version has only been compiled for Windows, though an older one did run on a real machine.</p>
+<p>I mostly test on my Mac. Linux has only run in containers so far, and this version has only been compiled for Windows, though an older one did run on a real machine.</p>
+<p>It draws its own widgets, so your app won&#x27;t look native.</p>
+<p>It draws its own widgets, so your app won&#x27;t look native.</p>
+<p>I used AI (human in the loop) while building this. There&#x27;s a big test suite, and I wrote down how things get checked here. If that&#x27;s a dealbreaker for you, fair enough.</p>
+<p>I used AI (human in the loop) while building this. There&#x27;s a big test suite, and I wrote down how things get checked here. If that&#x27;s a dealbreaker for you, fair enough.</p>
+<p>If you&#x27;re on Windows or Linux, please run this and tell me what happens:</p>
+<p>go run github.com/oozl-ui/oozl/examples/hello@latest</p>
+<p>There are bigger examples here (a code editor, a terminal, a database browser). And tell me what you think of the API, good or bad.</p>
+<p>I hate it now, that every clean looking thing is confused with AI Slop... sigh ... old times were good.</p>
+<p>Edit: for anyone who is more interested in git commits then the library itself, https://i.imageupload.app/ecb450117e1bc1053e97.png</p>
+<p><a href="https://www.reddit.com/r/golang/comments/1yvnfvx/i_spent_the_last_6_months_building_a_gui_library/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Wailsv3 is the best app framework?</title>
+      <link>https://www.reddit.com/r/golang/comments/1ywgxax/wailsv3_is_the_best_app_framework/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/golang/comments/1ywgxax/wailsv3_is_the_best_app_framework/</guid>
+      <comments>https://www.reddit.com/r/golang/comments/1ywgxax/wailsv3_is_the_best_app_framework/</comments>
+      <pubDate>Tue, 29 Dec 2026 14:09:29 +0000</pubDate>
+      <dc:creator>u/Positive-Chipmunk177</dc:creator>
+      <category>discussion</category>
+      <description>I did a couple of apps with wailsv3 and I have to say it solves all the problems of porting your app to all OS. Did you guys find something better for app development?
+
+UPDATE:
+
+Thank you all for your responses, very very fucking cool ideas. I put bellow all the frameworks and conclusion from what I read from you guys.
+
+List:
+
+- https://fyne.io- https://gioui.org- https://go-gui.com- https://mygo.run- https://nsgo.dev
+
+Discussion Consensus: All of the above frameworks do the job, pick the best hammer for your nail. CGO frameworks are not currently nice to work with.
+
+I smell a tier list coming :))</description>
+      <content:encoded><![CDATA[<p>I did a couple of apps with wailsv3 and I have to say it solves all the problems of porting your app to all OS. Did you guys find something better for app development?</p>
+<p>UPDATE:</p>
+<p>Thank you all for your responses, very very fucking cool ideas. I put bellow all the frameworks and conclusion from what I read from you guys.</p>
+<p>List:</p>
+<p>- https://fyne.io- https://gioui.org- https://go-gui.com- https://mygo.run- https://nsgo.dev</p>
+<p>Discussion Consensus: All of the above frameworks do the job, pick the best hammer for your nail. CGO frameworks are not currently nice to work with.</p>
+<p>I smell a tier list coming :))</p>
+<p><a href="https://www.reddit.com/r/golang/comments/1ywgxax/wailsv3_is_the_best_app_framework/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Go utility to use ffmpeg</title>
+      <link>https://www.reddit.com/r/golang/comments/1ywl9zt/go_utility_to_use_ffmpeg/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/golang/comments/1ywl9zt/go_utility_to_use_ffmpeg/</guid>
+      <comments>https://www.reddit.com/r/golang/comments/1ywl9zt/go_utility_to_use_ffmpeg/</comments>
+      <pubDate>Tue, 29 Dec 2026 17:08:01 +0000</pubDate>
+      <dc:creator>u/Sensitive_Drama_2471</dc:creator>
+      <category>discussion</category>
+      <description>I’m working on a project that relies heavily on ffmpeg. Currently, I’m just directly running ffmpeg commands using os/exec in go. This is obviously not ideal and I would like to use a wrapper or utility for ffmpeg. A quick search returned ffmpeg-go - a library for exactly this purpose. But it still requires ffmpeg to be installed in the host system. My requirements are as follows:- I want to remove the dependency to ffmpeg on the client side.- I want to bundle the static binary with my project and automatically use the one with the corresponding platform (Darwin, Linux and Windows)
+
+Please provide suggestions and gotchas that I might find useful! Thanks in advance.</description>
+      <content:encoded><![CDATA[<p>I’m working on a project that relies heavily on ffmpeg. Currently, I’m just directly running ffmpeg commands using os/exec in go. This is obviously not ideal and I would like to use a wrapper or utility for ffmpeg. A quick search returned ffmpeg-go - a library for exactly this purpose. But it still requires ffmpeg to be installed in the host system. My requirements are as follows:- I want to remove the dependency to ffmpeg on the client side.- I want to bundle the static binary with my project and automatically use the one with the corresponding platform (Darwin, Linux and Windows)</p>
+<p>Please provide suggestions and gotchas that I might find useful! Thanks in advance.</p>
+<p><a href="https://www.reddit.com/r/golang/comments/1ywl9zt/go_utility_to_use_ffmpeg/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Small Projects</title>
+      <link>https://www.reddit.com/r/golang/comments/1yvvath/small_projects/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/golang/comments/1yvvath/small_projects/</guid>
+      <comments>https://www.reddit.com/r/golang/comments/1yvvath/small_projects/</comments>
+      <pubDate>Mon, 28 Dec 2026 20:00:56 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <category>Small Projects</category>
+      <description>This is the weekly thread for Small Projects.
+
+The point of this thread is to have looser posting standards than the main board. As such, projects are pretty much only removed from here by the mods for being completely unrelated to Go. However, Reddit often labels posts full of links as being spam, even when they are perfectly sensible things like links to projects, godocs, and an example. r/golang mods are not the ones removing things from this thread and we will allow them as we see the removals.
+
+Please also avoid posts like "why", "we've got a dozen of those", "that looks like AI slop", etc. This the place to put any project people feel like sharing without worrying about those criteria.</description>
+      <content:encoded><![CDATA[<p>This is the weekly thread for Small Projects.</p>
+<p>The point of this thread is to have looser posting standards than the main board. As such, projects are pretty much only removed from here by the mods for being completely unrelated to Go. However, Reddit often labels posts full of links as being spam, even when they are perfectly sensible things like links to projects, godocs, and an example. r/golang mods are not the ones removing things from this thread and we will allow them as we see the removals.</p>
+<p>Please also avoid posts like &quot;why&quot;, &quot;we&#x27;ve got a dozen of those&quot;, &quot;that looks like AI slop&quot;, etc. This the place to put any project people feel like sharing without worrying about those criteria.</p>
+<p><a href="https://www.reddit.com/r/golang/comments/1yvvath/small_projects/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

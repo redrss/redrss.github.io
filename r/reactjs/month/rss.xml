@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/reactjs: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/reactjs/top/?t=month</link>
+    <description>The highest-scoring posts on r/reactjs over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/reactjs</category>
+    <lastBuildDate>Fri, 01 Jan 2027 13:34:21 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/reactjs/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How are you mentoring juniors when the agent writes the components?</title>
+      <link>https://www.reddit.com/r/reactjs/comments/1ym5akm/how_are_you_mentoring_juniors_when_the_agent/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/reactjs/comments/1ym5akm/how_are_you_mentoring_juniors_when_the_agent/</guid>
+      <comments>https://www.reddit.com/r/reactjs/comments/1ym5akm/how_are_you_mentoring_juniors_when_the_agent/</comments>
+      <pubDate>Wed, 16 Dec 2026 09:10:25 +0000</pubDate>
+      <dc:creator>u/OfficialLeadDev</dc:creator>
+      <category>Discussion</category>
+      <description>How are you mentoring juniors when the agent writes the components?</description>
+      <content:encoded><![CDATA[<p><a href="https://leaddev.com/software-quality/junior-engineers-are-shipping-without-learning">leaddev.com</a></p>
+<p><a href="https://www.reddit.com/r/reactjs/comments/1ym5akm/how_are_you_mentoring_juniors_when_the_agent/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Introducing Redux Waypoint 🧭</title>
+      <link>https://www.reddit.com/r/reactjs/comments/1yqivul/introducing_redux_waypoint/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/reactjs/comments/1yqivul/introducing_redux_waypoint/</guid>
+      <comments>https://www.reddit.com/r/reactjs/comments/1yqivul/introducing_redux_waypoint/</comments>
+      <pubDate>Mon, 21 Dec 2026 21:46:42 +0000</pubDate>
+      <dc:creator>u/timdorr</dc:creator>
+      <category>Show /r/reactjs</category>
+      <description>Hey folks! I'm Tim, one of the maintainers of Redux. We just released Redux Waypoint, a full-stack React framework I've been working on for the past couple of months.
+
+We've incorporated a number of things I really like about other frameworks (particularly React Router, which I also help maintain), along with some ideas of our own. We have support for React Server Components, streaming SSR, loaders, actions, middleware, and, as you might expect, Redux Toolkit and RTK Query.
+
+One thing I'm particularly excited about is what we're calling Managed Components. Essentially, you can give any component in your app its own server-side loader.
+
+Say you have a &lt;UserCard userId={123} /&gt; that you want to display when someone hovers over a username. You can export a loader from UserCard.tsx that fetches the user's profile from your database. Whenever you render that component, Waypoint takes care of getting the data from the server. You can also export Pending and ErrorBoundary components from the same file.
+
+Managed Components have some aspects of the old React Redux connect() API that I've always liked and wanted to bring back in a more modern form.
+
+And for those of you wondering how much Redux you'll have to write, we actually get through building an entire checkout flow in our tutorial before you write your first line of Redux code.
+
+We're starting at 0.9.0 because I think we're pretty close to 1.0, but I'd love to get some feedback from you all before we get there!
+
+Announcement blog post
+
+Announcement blog post
+
+Documentation
+
+Documentation
+
+GitHub
+
+GitHub
+
+Happy to answer any questions!</description>
+      <content:encoded><![CDATA[<p>Hey folks! I&#x27;m Tim, one of the maintainers of Redux. We just released Redux Waypoint, a full-stack React framework I&#x27;ve been working on for the past couple of months.</p>
+<p>We&#x27;ve incorporated a number of things I really like about other frameworks (particularly React Router, which I also help maintain), along with some ideas of our own. We have support for React Server Components, streaming SSR, loaders, actions, middleware, and, as you might expect, Redux Toolkit and RTK Query.</p>
+<p>One thing I&#x27;m particularly excited about is what we&#x27;re calling Managed Components. Essentially, you can give any component in your app its own server-side loader.</p>
+<p>Say you have a &lt;UserCard userId={123} /&gt; that you want to display when someone hovers over a username. You can export a loader from UserCard.tsx that fetches the user&#x27;s profile from your database. Whenever you render that component, Waypoint takes care of getting the data from the server. You can also export Pending and ErrorBoundary components from the same file.</p>
+<p>Managed Components have some aspects of the old React Redux connect() API that I&#x27;ve always liked and wanted to bring back in a more modern form.</p>
+<p>And for those of you wondering how much Redux you&#x27;ll have to write, we actually get through building an entire checkout flow in our tutorial before you write your first line of Redux code.</p>
+<p>We&#x27;re starting at 0.9.0 because I think we&#x27;re pretty close to 1.0, but I&#x27;d love to get some feedback from you all before we get there!</p>
+<p>Announcement blog post</p>
+<p>Announcement blog post</p>
+<p>Documentation</p>
+<p>Documentation</p>
+<p>GitHub</p>
+<p>GitHub</p>
+<p>Happy to answer any questions!</p>
+<p><a href="https://www.reddit.com/r/reactjs/comments/1yqivul/introducing_redux_waypoint/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I built the same site with both Remix v3 and TanStack Start, here's how they compare</title>
+      <link>https://www.reddit.com/r/reactjs/comments/1yf3wd3/i_built_the_same_site_with_both_remix_v3_and/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/reactjs/comments/1yf3wd3/i_built_the_same_site_with_both_remix_v3_and/</guid>
+      <comments>https://www.reddit.com/r/reactjs/comments/1yf3wd3/i_built_the_same_site_with_both_remix_v3_and/</comments>
+      <pubDate>Mon, 07 Dec 2026 14:01:20 +0000</pubDate>
+      <dc:creator>u/Marmelab</dc:creator>
+      <category>Discussion</category>
+      <description>I’ve been keeping an eye on Remix v3 since it dropped React, and wanted to try it on something bigger than a todo app. So I built the same real estate site with Remix v3 and with TanStack Start, which my team recently used in production.
+
+It’s a fake high-end agency with search filters and an admin. Both run on the same Supabase backend and Zod schemas, so the differences come from the frameworks. I wrote most of it with Claude Code btw, which handled Remix v3 fine even though it’s newer than its training data.
+
+Remix v3 gave me lighter pages, but pretty much everything else took more work.
+
+What I got:
+
+Less JS. Remix only hydrates the components you mark as islands. On the listing page that’s three: carousel, favorite button, header counter. TanStack hydrates everything, so it evaluated 490 KB of uncompressed JS vs 132 KB for Remix.
+
+The main photo shows up sooner. 0.26 s and 0.28 s earlier on the two pages I measured (Lighthouse mobile, DevTools throttling, five runs each). First paint was the same though, and TanStack’s blocking time stayed well under the 200 ms threshold. Tbh not enough to pick one over the other on perf alone.
+
+What it cost me:
+
+Tooling. Remix v3 has no Vite and no plugin system. With TanStack, Tailwind is one plugin line. With Remix I ran the Tailwind CLI as a separate process and wired its output in by hand.
+
+Testing. Remix has its own test runner, which can’t load Testing Library since that ships CommonJS. So I ended up with CSS selectors instead of getByRole, and a separate test command in the monorepo.
+
+Re-renders. State is a plain closure variable, and a component only re-renders when you call handle.update(). If you forget it, the UI just goes stale and you get no error. The agent actually never forgot, for what it’s worth.
+
+Ecosystem. No shadcn/ui equivalent, and a lot of React libraries are just out. (Found @remix-run/ui after finishing lol, haven’t tried it yet.)
+
+For now I’d still pick TanStack for most projects, mainly since the team already knows React. Remix v3 seems good for small standalone stuff though. To be fair, it was a demo, and Remix v3 was still an RC.
+
+Anyone running Remix v3 for real, is the tooling gap something you fix once, or does it keep getting in the way?</description>
+      <content:encoded><![CDATA[<p>I’ve been keeping an eye on Remix v3 since it dropped React, and wanted to try it on something bigger than a todo app. So I built the same real estate site with Remix v3 and with TanStack Start, which my team recently used in production.</p>
+<p>It’s a fake high-end agency with search filters and an admin. Both run on the same Supabase backend and Zod schemas, so the differences come from the frameworks. I wrote most of it with Claude Code btw, which handled Remix v3 fine even though it’s newer than its training data.</p>
+<p>Remix v3 gave me lighter pages, but pretty much everything else took more work.</p>
+<p>What I got:</p>
+<p>Less JS. Remix only hydrates the components you mark as islands. On the listing page that’s three: carousel, favorite button, header counter. TanStack hydrates everything, so it evaluated 490 KB of uncompressed JS vs 132 KB for Remix.</p>
+<p>The main photo shows up sooner. 0.26 s and 0.28 s earlier on the two pages I measured (Lighthouse mobile, DevTools throttling, five runs each). First paint was the same though, and TanStack’s blocking time stayed well under the 200 ms threshold. Tbh not enough to pick one over the other on perf alone.</p>
+<p>What it cost me:</p>
+<p>Tooling. Remix v3 has no Vite and no plugin system. With TanStack, Tailwind is one plugin line. With Remix I ran the Tailwind CLI as a separate process and wired its output in by hand.</p>
+<p>Testing. Remix has its own test runner, which can’t load Testing Library since that ships CommonJS. So I ended up with CSS selectors instead of getByRole, and a separate test command in the monorepo.</p>
+<p>Re-renders. State is a plain closure variable, and a component only re-renders when you call handle.update(). If you forget it, the UI just goes stale and you get no error. The agent actually never forgot, for what it’s worth.</p>
+<p>Ecosystem. No shadcn/ui equivalent, and a lot of React libraries are just out. (Found @remix-run/ui after finishing lol, haven’t tried it yet.)</p>
+<p>For now I’d still pick TanStack for most projects, mainly since the team already knows React. Remix v3 seems good for small standalone stuff though. To be fair, it was a demo, and Remix v3 was still an RC.</p>
+<p>Anyone running Remix v3 for real, is the tooling gap something you fix once, or does it keep getting in the way?</p>
+<p><a href="https://www.reddit.com/r/reactjs/comments/1yf3wd3/i_built_the_same_site_with_both_remix_v3_and/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How much coding do you actually need to know to build a small internal react app?</title>
+      <link>https://www.reddit.com/r/reactjs/comments/1yazs59/how_much_coding_do_you_actually_need_to_know_to/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/reactjs/comments/1yazs59/how_much_coding_do_you_actually_need_to_know_to/</guid>
+      <comments>https://www.reddit.com/r/reactjs/comments/1yazs59/how_much_coding_do_you_actually_need_to_know_to/</comments>
+      <pubDate>Wed, 02 Dec 2026 14:19:46 +0000</pubDate>
+      <dc:creator>u/worldlymatron</dc:creator>
+      <category>Needs Help</category>
+      <description>Say you work at a small accounting firm and want to build something to keep track of clients, documents and deadlines instead of having everything scattered across spreadsheets. If AI builds the React part and Supabase handles the database and logins what else would you actually need?  The part that confuses me is how you make sure only the right people can access certain data. Is that something you can set up within the app or do you need to write a separate backend for it? Trying to understand how realistic this is for someone who isn't a developer.</description>
+      <content:encoded><![CDATA[<p>Say you work at a small accounting firm and want to build something to keep track of clients, documents and deadlines instead of having everything scattered across spreadsheets. If AI builds the React part and Supabase handles the database and logins what else would you actually need?  The part that confuses me is how you make sure only the right people can access certain data. Is that something you can set up within the app or do you need to write a separate backend for it? Trying to understand how realistic this is for someone who isn&#x27;t a developer.</p>
+<p><a href="https://www.reddit.com/r/reactjs/comments/1yazs59/how_much_coding_do_you_actually_need_to_know_to/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>This Week In React #310: Concurrent Stores, cache(), Suspense, Next.js, Security, Hotkeys, Rspack, INP | ExecuTorch, RN Web, Touchables, Legend List, Ibex, One, BakeNative, Xcode | Node.js, Temporal, Safari, Firefox, SWC, pnpm</title>
+      <link>https://www.reddit.com/r/reactjs/comments/1ynutce/this_week_in_react_310_concurrent_stores_cache/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/reactjs/comments/1ynutce/this_week_in_react_310_concurrent_stores_cache/</guid>
+      <comments>https://www.reddit.com/r/reactjs/comments/1ynutce/this_week_in_react_310_concurrent_stores_cache/</comments>
+      <pubDate>Fri, 18 Dec 2026 12:54:04 +0000</pubDate>
+      <dc:creator>u/sebastienlorber</dc:creator>
+      <category>News</category>
+      <description>This Week In React #310: Concurrent Stores, cache(), Suspense, Next.js, Security, Hotkeys, Rspack, INP | ExecuTorch, RN Web, Touchables, Legend List, Ibex, One, BakeNative, Xcode | Node.js, Temporal, Safari, Firefox, SWC, pnpm</description>
+      <content:encoded><![CDATA[<p><a href="https://thisweekinreact.com/newsletter/310">thisweekinreact.com</a></p>
+<p><a href="https://www.reddit.com/r/reactjs/comments/1ynutce/this_week_in_react_310_concurrent_stores_cache/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I built a React component library where every control is liquid metal, and one attribute restyles it</title>
+      <link>https://www.reddit.com/r/reactjs/comments/1yi8893/i_built_a_react_component_library_where_every/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/reactjs/comments/1yi8893/i_built_a_react_component_library_where_every/</guid>
+      <comments>https://www.reddit.com/r/reactjs/comments/1yi8893/i_built_a_react_component_library_where_every/</comments>
+      <pubDate>Fri, 11 Dec 2026 10:21:23 +0000</pubDate>
+      <dc:creator>u/Salt_Horror8783</dc:creator>
+      <category>Show /r/reactjs</category>
+      <description>I built a React component library where every control is liquid metal, and one attribute restyles it</description>
+      <content:encoded><![CDATA[<p><a href="https://galliumui.dev/">galliumui.dev</a></p>
+<p><a href="https://www.reddit.com/r/reactjs/comments/1yi8893/i_built_a_react_component_library_where_every/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Built a dense desktop Git client UI in React 19 + Tauri 2 (virtualized multi-lane commit graph, diff staging, zero component library)</title>
+      <link>https://www.reddit.com/r/reactjs/comments/1yvq47f/built_a_dense_desktop_git_client_ui_in_react_19/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/reactjs/comments/1yvq47f/built_a_dense_desktop_git_client_ui_in_react_19/</guid>
+      <comments>https://www.reddit.com/r/reactjs/comments/1yvq47f/built_a_dense_desktop_git_client_ui_in_react_19/</comments>
+      <pubDate>Mon, 28 Dec 2026 16:36:26 +0000</pubDate>
+      <dc:creator>u/K1games</dc:creator>
+      <category>Show /r/reactjs</category>
+      <description>me and a coworker built Gitilla, a free Apache-2.0 desktop Git client (Tauri 2 + Rust backend + React 19 + TypeScript frontend) because we wanted to drop our paid GitKraken subscriptions at work without running another heavy Electron app.
+
+thought i'd share the React side here since making a dense desktop UI feel snappy inside a system WebView turned out to be a pretty fun engineering problem. we avoided pulling in a giant UI component library and stuck to custom CSS tokens (supporting 12 themes) plus a few patterns that mattered most in practice:
+
+the multi-lane SVG commit graph (https://github.com/gitilla/gitilla/blob/main/src/HistoryGraph.tsx) is windowed to the visible viewport and memoized so scrolling and hovering rows don't recompute lane layout or re-render the full history. ref label truncation is calculated without DOM measurement thrashing, diffs and commit logs sit behind bounded caches, and heavier views like the command palette, integrated PTY terminal, and GitLab pipelines/live ANSI job log view are lazy-mounted only when opened. all actual git execution and filesystem watching stays on the Rust side over typed IPC.
+
+native installers stay around 4-6 MB on macOS, Windows, and Linux (.deb/.rpm; Linux AppImage is ~84 MB). one honest caveat: macOS and Windows binaries aren't signed with paid Apple/Authenticode certs yet (everything is built via GitHub Actions and you can also build from source).
+
+repo: https://github.com/gitilla/gitilla
+
+website (screenshots + 24s tour): https://gitilla.github.io/
+
+curious what perf tricks other React devs rely on for dense virtualized lists/SVGs or large diff viewers, and happy to take critique on the React structure.</description>
+      <content:encoded><![CDATA[<p>me and a coworker built Gitilla, a free Apache-2.0 desktop Git client (Tauri 2 + Rust backend + React 19 + TypeScript frontend) because we wanted to drop our paid GitKraken subscriptions at work without running another heavy Electron app.</p>
+<p>thought i&#x27;d share the React side here since making a dense desktop UI feel snappy inside a system WebView turned out to be a pretty fun engineering problem. we avoided pulling in a giant UI component library and stuck to custom CSS tokens (supporting 12 themes) plus a few patterns that mattered most in practice:</p>
+<p>the multi-lane SVG commit graph (https://github.com/gitilla/gitilla/blob/main/src/HistoryGraph.tsx) is windowed to the visible viewport and memoized so scrolling and hovering rows don&#x27;t recompute lane layout or re-render the full history. ref label truncation is calculated without DOM measurement thrashing, diffs and commit logs sit behind bounded caches, and heavier views like the command palette, integrated PTY terminal, and GitLab pipelines/live ANSI job log view are lazy-mounted only when opened. all actual git execution and filesystem watching stays on the Rust side over typed IPC.</p>
+<p>native installers stay around 4-6 MB on macOS, Windows, and Linux (.deb/.rpm; Linux AppImage is ~84 MB). one honest caveat: macOS and Windows binaries aren&#x27;t signed with paid Apple/Authenticode certs yet (everything is built via GitHub Actions and you can also build from source).</p>
+<p>repo: https://github.com/gitilla/gitilla</p>
+<p>website (screenshots + 24s tour): https://gitilla.github.io/</p>
+<p>curious what perf tricks other React devs rely on for dense virtualized lists/SVGs or large diff viewers, and happy to take critique on the React structure.</p>
+<p><a href="https://www.reddit.com/r/reactjs/comments/1yvq47f/built_a_dense_desktop_git_client_ui_in_react_19/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What happened to web frameworks in 2026?</title>
+      <link>https://www.reddit.com/r/reactjs/comments/1ymakbt/what_happened_to_web_frameworks_in_2026/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/reactjs/comments/1ymakbt/what_happened_to_web_frameworks_in_2026/</guid>
+      <comments>https://www.reddit.com/r/reactjs/comments/1ymakbt/what_happened_to_web_frameworks_in_2026/</comments>
+      <pubDate>Wed, 16 Dec 2026 14:12:46 +0000</pubDate>
+      <dc:creator>u/hottown</dc:creator>
+      <category>Resource</category>
+      <description>What happened to web frameworks in 2026?</description>
+      <content:encoded><![CDATA[<p><a href="https://wasp.sh/blog/2026/12/11/web-frameworks-2026-year-in-review">wasp.sh</a></p>
+<p><a href="https://www.reddit.com/r/reactjs/comments/1ymakbt/what_happened_to_web_frameworks_in_2026/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>React Native GTK: native GTK 4/ libadwaita apps, written in React Native</title>
+      <link>https://www.reddit.com/r/reactjs/comments/1ymyeqw/react_native_gtk_native_gtk_4_libadwaita_apps/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/reactjs/comments/1ymyeqw/react_native_gtk_native_gtk_4_libadwaita_apps/</guid>
+      <comments>https://www.reddit.com/r/reactjs/comments/1ymyeqw/react_native_gtk_native_gtk_4_libadwaita_apps/</comments>
+      <pubDate>Thu, 17 Dec 2026 09:12:52 +0000</pubDate>
+      <dc:creator>u/Melix19</dc:creator>
+      <category>Show /r/reactjs</category>
+      <description>Hi! For the past few months I've been working on React Native GTK. It lets you write Linux apps in React Native: your components become real GTK 4 and libadwaita widgets, with no webview inside, so apps look and behave like any other GNOME app.
+
+It comes with libadwaita's components (header bars, sidebars, rows, navigation), GNOME's symbolic icons, portals, and Flatpak builds. Fast Refresh shows your changes in the running app as you edit.
+
+I also benchmarked it against the same apps written in C, Rust (gtk-rs) and GTKX, which also renders GTK from React, on Node.js. React Native GTK's startup is close to C on typical screens, and it uses \~20 MiB more memory than C, where GTKX uses 87–190 MiB more. It's not optimized yet, and everything is public: https://github.com/react-native-gtk/benchmarks
+
+It's an alpha, and the docs list what's missing. Most of the code was written by AI, but the design and architecture are mine, and it's tested with screenshot tests in CI. Try it with `npm create react-native-gtk` (needs Node and Flatpak, x86\_64).
+
+I'd love your feedback! If something breaks or you're missing something, please open an issue. Happy to answer any questions in the comments.
+
+https://react-native-gtk.dev
+
+https://github.com/react-native-gtk/react-native-gtk</description>
+      <content:encoded><![CDATA[<p>Hi! For the past few months I&#x27;ve been working on React Native GTK. It lets you write Linux apps in React Native: your components become real GTK 4 and libadwaita widgets, with no webview inside, so apps look and behave like any other GNOME app.</p>
+<p>It comes with libadwaita&#x27;s components (header bars, sidebars, rows, navigation), GNOME&#x27;s symbolic icons, portals, and Flatpak builds. Fast Refresh shows your changes in the running app as you edit.</p>
+<p>I also benchmarked it against the same apps written in C, Rust (gtk-rs) and GTKX, which also renders GTK from React, on Node.js. React Native GTK&#x27;s startup is close to C on typical screens, and it uses \~20 MiB more memory than C, where GTKX uses 87–190 MiB more. It&#x27;s not optimized yet, and everything is public: https://github.com/react-native-gtk/benchmarks</p>
+<p>It&#x27;s an alpha, and the docs list what&#x27;s missing. Most of the code was written by AI, but the design and architecture are mine, and it&#x27;s tested with screenshot tests in CI. Try it with `npm create react-native-gtk` (needs Node and Flatpak, x86\_64).</p>
+<p>I&#x27;d love your feedback! If something breaks or you&#x27;re missing something, please open an issue. Happy to answer any questions in the comments.</p>
+<p>https://react-native-gtk.dev</p>
+<p>https://github.com/react-native-gtk/react-native-gtk</p>
+<p><a href="https://www.reddit.com/r/reactjs/comments/1ymyeqw/react_native_gtk_native_gtk_4_libadwaita_apps/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Showoff: Looptable, a zero-dependency React virtualized table with zero flicker on fast scrolls (1M rows)</title>
+      <link>https://www.reddit.com/r/reactjs/comments/1ykpv9n/showoff_looptable_a_zerodependency_react/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/reactjs/comments/1ykpv9n/showoff_looptable_a_zerodependency_react/</guid>
+      <comments>https://www.reddit.com/r/reactjs/comments/1ykpv9n/showoff_looptable_a_zerodependency_react/</comments>
+      <pubDate>Mon, 14 Dec 2026 15:35:12 +0000</pubDate>
+      <dc:creator>u/Adventurous-War5176</dc:creator>
+      <category>Show /r/reactjs</category>
+      <description>Showoff: Looptable, a zero-dependency React virtualized table with zero flicker on fast scrolls (1M rows)</description>
+      <content:encoded><![CDATA[<p><a href="https://showcase-ten-iota.vercel.app">showcase-ten-iota.vercel.app</a></p>
+<p><a href="https://www.reddit.com/r/reactjs/comments/1ykpv9n/showoff_looptable_a_zerodependency_react/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

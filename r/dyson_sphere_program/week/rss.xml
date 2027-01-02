@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/Dyson_Sphere_Program: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/Dyson_Sphere_Program/top/?t=week</link>
+    <description>The highest-scoring posts on r/Dyson_Sphere_Program over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/Dyson_Sphere_Program</category>
+    <lastBuildDate>Sat, 02 Jan 2027 03:55:32 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/dyson_sphere_program/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>End-Game Megamall</title>
+      <link>https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yydpka/endgame_megamall/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yydpka/endgame_megamall/</guid>
+      <comments>https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yydpka/endgame_megamall/</comments>
+      <pubDate>Thu, 31 Dec 2026 20:46:26 +0000</pubDate>
+      <dc:creator>u/TerriersAreAdorable</dc:creator>
+      <description>End-Game Megamall</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/takc5ifghyai1.png" alt="End-Game Megamall"></p>
+<p><a href="https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yydpka/endgame_megamall/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/takc5ifghyai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/takc5ifghyai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/takc5ifghyai1.png"/>
+    </item>
+    <item>
+      <title>Great Seed - 96921128 — Botein</title>
+      <link>https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yv3xu2/great_seed_96921128_botein/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yv3xu2/great_seed_96921128_botein/</guid>
+      <comments>https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yv3xu2/great_seed_96921128_botein/</comments>
+      <pubDate>Sun, 27 Dec 2026 21:49:31 +0000</pubDate>
+      <dc:creator>u/martelmungo</dc:creator>
+      <description>Hey everyone!
+
+I went down a bit of a rabbit hole recently trying to find my ideal starting seed in Dyson Sphere Program.
+
+What started as a simple search for a nearby system with six planets turned into me building a custom seed searcher with Codex and eventually searching every vanilla seed across all 33 possible galaxy sizes.
+
+I ended up indexing 5,909,636 six-body systems within 2.5 light-years of spawn. After applying my rather ridiculous list of requirements, I was left with just 12 configurations across seven unique seeds.
+
+After comparing them all, this is the one I decided to play. I figured some of you might enjoy it too!
+
+Make sure you select exactly 45 stars! Changing the star count can change the planetary configurations and resources.
+
+You start on one of two moons orbiting the same ice giant, which I thought was pretty neat in itself.
+
+Even better, your neighboring moon contains over 11 million silicon and 12 million copper, with approximately 97.6% land coverage.
+
+Your starting system has some pretty generous resources, even at 1×.
+
+You also have approximately 66% land coverage on your starting planet.
+
+Just 2.26 light-years away is this beautiful blue O-type star with six planetary bodies, including a gas giant, an ice giant and four buildable worlds.
+
+Tidally locked
+
+Tidally locked
+
+Inside the maximum Dyson sphere radius
+
+Inside the maximum Dyson sphere radius
+
+156% solar efficiency
+
+156% solar efficiency
+
+Optical grating crystals
+
+Optical grating crystals
+
+Lava ocean
+
+Lava ocean
+
+I'm particularly excited about this planet for late-game power generation and critical photon production.
+
+Hydrogen
+
+Hydrogen
+
+Deuterium
+
+Deuterium
+
+Moon of Botein II
+
+Moon of Botein II
+
+Sulfuric acid ocean
+
+Sulfuric acid ocean
+
+136% solar efficiency
+
+136% solar efficiency
+
+99.4% land coverage
+
+99.4% land coverage
+
+100% modeled land coverage
+
+100% modeled land coverage
+
+160% wind efficiency
+
+160% wind efficiency
+
+114% solar efficiency
+
+114% solar efficiency
+
+Kimberlite ore
+
+Kimberlite ore
+
+Fractal silicon
+
+Fractal silicon
+
+This is probably where I'm going to build my main megafactory.
+
+Fire ice
+
+Fire ice
+
+Hydrogen
+
+Hydrogen
+
+Moon of Botein V
+
+Moon of Botein V
+
+Water ocean
+
+Water ocean
+
+Organic crystals
+
+Organic crystals
+
+Spiniform stalagmite crystals
+
+Spiniform stalagmite crystals
+
+Crude oil
+
+Crude oil
+
+This was one of my biggest priorities when searching for a seed.
+
+Botein contains every rare mineral normally obtainable outside black hole and neutron star systems, including fire ice from its ice giant.
+
+You also have water, sulfuric acid and lava oceans all within the same system.
+
+This was actually one of the deciding factors for me when comparing the final candidates.
+
+The biggest downside to this seed is that the unipolar magnets are quite far away. However, I'm personally willing to accept the longer journey for that amount of reserves.
+
+I suspect some of you might find the search itself just as interesting as the seed.
+
+Here's how quickly the available choices narrowed down.
+
+For this search, I counted rare minerals, deuterium, sulfuric acid and lava. I excluded ordinary water and hydrogen from the resource score.
+
+I ran everything locally on my desktop.
+
+AMD Ryzen 9 7900X3D
+
+AMD Ryzen 9 7900X3D
+
+AMD Radeon RX 5700 XT
+
+AMD Radeon RX 5700 XT
+
+64 GB DDR5 RAM
+
+64 GB DDR5 RAM
+
+The searcher uses native C++, multithreading, AVX2, GPU acceleration and shared generation calculations across different galaxy sizes.
+
+Those timings are for optimized structural searches. Generating detailed planetary resources and building the searchable database took additional time.
+
+If anyone is interested in the closest possible six-buildable-planet system to spawn, I found that as well.
+
+Seed 71046244 — 42 stars
+
+Star name: Kelb
+
+Star name: Kelb
+
+O-type star
+
+O-type star
+
+Six buildable planets
+
+Six buildable planets
+
+2.434 luminosity
+
+2.434 luminosity
+
+Distance of 2.0000014672839 LY
+
+Distance of 2.0000014672839 LY</description>
+      <content:encoded><![CDATA[<p>Hey everyone!</p>
+<p>I went down a bit of a rabbit hole recently trying to find my ideal starting seed in Dyson Sphere Program.</p>
+<p>What started as a simple search for a nearby system with six planets turned into me building a custom seed searcher with Codex and eventually searching every vanilla seed across all 33 possible galaxy sizes.</p>
+<p>I ended up indexing 5,909,636 six-body systems within 2.5 light-years of spawn. After applying my rather ridiculous list of requirements, I was left with just 12 configurations across seven unique seeds.</p>
+<p>After comparing them all, this is the one I decided to play. I figured some of you might enjoy it too!</p>
+<p>Make sure you select exactly 45 stars! Changing the star count can change the planetary configurations and resources.</p>
+<p>You start on one of two moons orbiting the same ice giant, which I thought was pretty neat in itself.</p>
+<p>Even better, your neighboring moon contains over 11 million silicon and 12 million copper, with approximately 97.6% land coverage.</p>
+<p>Your starting system has some pretty generous resources, even at 1×.</p>
+<p>You also have approximately 66% land coverage on your starting planet.</p>
+<p>Just 2.26 light-years away is this beautiful blue O-type star with six planetary bodies, including a gas giant, an ice giant and four buildable worlds.</p>
+<p>Tidally locked</p>
+<p>Tidally locked</p>
+<p>Inside the maximum Dyson sphere radius</p>
+<p>Inside the maximum Dyson sphere radius</p>
+<p>156% solar efficiency</p>
+<p>156% solar efficiency</p>
+<p>Optical grating crystals</p>
+<p>Optical grating crystals</p>
+<p>Lava ocean</p>
+<p>Lava ocean</p>
+<p>I&#x27;m particularly excited about this planet for late-game power generation and critical photon production.</p>
+<p>Hydrogen</p>
+<p>Hydrogen</p>
+<p>Deuterium</p>
+<p>Deuterium</p>
+<p>Moon of Botein II</p>
+<p>Moon of Botein II</p>
+<p>Sulfuric acid ocean</p>
+<p>Sulfuric acid ocean</p>
+<p>136% solar efficiency</p>
+<p>136% solar efficiency</p>
+<p>99.4% land coverage</p>
+<p>99.4% land coverage</p>
+<p>100% modeled land coverage</p>
+<p>100% modeled land coverage</p>
+<p>160% wind efficiency</p>
+<p>160% wind efficiency</p>
+<p>114% solar efficiency</p>
+<p>114% solar efficiency</p>
+<p>Kimberlite ore</p>
+<p>Kimberlite ore</p>
+<p>Fractal silicon</p>
+<p>Fractal silicon</p>
+<p>This is probably where I&#x27;m going to build my main megafactory.</p>
+<p>Fire ice</p>
+<p>Fire ice</p>
+<p>Hydrogen</p>
+<p>Hydrogen</p>
+<p>Moon of Botein V</p>
+<p>Moon of Botein V</p>
+<p>Water ocean</p>
+<p>Water ocean</p>
+<p>Organic crystals</p>
+<p>Organic crystals</p>
+<p>Spiniform stalagmite crystals</p>
+<p>Spiniform stalagmite crystals</p>
+<p>Crude oil</p>
+<p>Crude oil</p>
+<p>This was one of my biggest priorities when searching for a seed.</p>
+<p>Botein contains every rare mineral normally obtainable outside black hole and neutron star systems, including fire ice from its ice giant.</p>
+<p>You also have water, sulfuric acid and lava oceans all within the same system.</p>
+<p>This was actually one of the deciding factors for me when comparing the final candidates.</p>
+<p>The biggest downside to this seed is that the unipolar magnets are quite far away. However, I&#x27;m personally willing to accept the longer journey for that amount of reserves.</p>
+<p>I suspect some of you might find the search itself just as interesting as the seed.</p>
+<p>Here&#x27;s how quickly the available choices narrowed down.</p>
+<p>For this search, I counted rare minerals, deuterium, sulfuric acid and lava. I excluded ordinary water and hydrogen from the resource score.</p>
+<p>I ran everything locally on my desktop.</p>
+<p>AMD Ryzen 9 7900X3D</p>
+<p>AMD Ryzen 9 7900X3D</p>
+<p>AMD Radeon RX 5700 XT</p>
+<p>AMD Radeon RX 5700 XT</p>
+<p>64 GB DDR5 RAM</p>
+<p>64 GB DDR5 RAM</p>
+<p>The searcher uses native C++, multithreading, AVX2, GPU acceleration and shared generation calculations across different galaxy sizes.</p>
+<p>Those timings are for optimized structural searches. Generating detailed planetary resources and building the searchable database took additional time.</p>
+<p>If anyone is interested in the closest possible six-buildable-planet system to spawn, I found that as well.</p>
+<p>Seed 71046244 — 42 stars</p>
+<p>Star name: Kelb</p>
+<p>Star name: Kelb</p>
+<p>O-type star</p>
+<p>O-type star</p>
+<p>Six buildable planets</p>
+<p>Six buildable planets</p>
+<p>2.434 luminosity</p>
+<p>2.434 luminosity</p>
+<p>Distance of 2.0000014672839 LY</p>
+<p>Distance of 2.0000014672839 LY</p>
+<p><a href="https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yv3xu2/great_seed_96921128_botein/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>21h into the game made my first blue prints {Don't grill me if the ratios are wrong plz D;}</title>
+      <link>https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yvdi31/21h_into_the_game_made_my_first_blue_prints_dont/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yvdi31/21h_into_the_game_made_my_first_blue_prints_dont/</guid>
+      <comments>https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yvdi31/21h_into_the_game_made_my_first_blue_prints_dont/</comments>
+      <pubDate>Mon, 28 Dec 2026 05:34:36 +0000</pubDate>
+      <dc:creator>u/Proof-Maintenance826</dc:creator>
+      <description>21h into the game made my first blue prints {Don't grill me if the ratios are wrong plz D;}</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/21h-into-the-game-made-my-first-blue-prints-dont-grill-me-v0-rtotff6yk8ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=23d590874d1564d20a5f0961320407241d8b0163" alt="21h into the game made my first blue prints {Don&#x27;t grill me if the ratios are wrong plz D;}"></p>
+<p><a href="https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yvdi31/21h_into_the_game_made_my_first_blue_prints_dont/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/21h-into-the-game-made-my-first-blue-prints-dont-grill-me-v0-rtotff6yk8ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=23d590874d1564d20a5f0961320407241d8b0163" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/21h-into-the-game-made-my-first-blue-prints-dont-grill-me-v0-rtotff6yk8ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=23d590874d1564d20a5f0961320407241d8b0163" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/21h-into-the-game-made-my-first-blue-prints-dont-grill-me-v0-rtotff6yk8ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=23d590874d1564d20a5f0961320407241d8b0163"/>
+    </item>
+    <item>
+      <title>Easter egg? What are those?</title>
+      <link>https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yu1oe5/easter_egg_what_are_those/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yu1oe5/easter_egg_what_are_those/</guid>
+      <comments>https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yu1oe5/easter_egg_what_are_those/</comments>
+      <pubDate>Sat, 26 Dec 2026 14:29:57 +0000</pubDate>
+      <dc:creator>u/Grouchy_Plastic_5898</dc:creator>
+      <description>Easter egg? What are those?</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/easter-egg-what-are-those-v0-8hbbl9pgzw9i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=f8dec3368b52dbfab401c9efe916bb0391d3b6ae" alt="Easter egg? What are those?"></p>
+<p><a href="https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yu1oe5/easter_egg_what_are_those/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/easter-egg-what-are-those-v0-8hbbl9pgzw9i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=f8dec3368b52dbfab401c9efe916bb0391d3b6ae" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/easter-egg-what-are-those-v0-8hbbl9pgzw9i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=f8dec3368b52dbfab401c9efe916bb0391d3b6ae" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/easter-egg-what-are-those-v0-8hbbl9pgzw9i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=f8dec3368b52dbfab401c9efe916bb0391d3b6ae"/>
+    </item>
+    <item>
+      <title>What is this?</title>
+      <link>https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yvomsh/what_is_this/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yvomsh/what_is_this/</guid>
+      <comments>https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yvomsh/what_is_this/</comments>
+      <pubDate>Mon, 28 Dec 2026 15:37:22 +0000</pubDate>
+      <dc:creator>u/CauliflowerHeavy9091</dc:creator>
+      <description>What is this?</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/qfdtz6hkkbai1.png" alt="What is this?"></p>
+<p><a href="https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yvomsh/what_is_this/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/qfdtz6hkkbai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/qfdtz6hkkbai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/qfdtz6hkkbai1.png"/>
+    </item>
+    <item>
+      <title>{26H} Spin to win ha ha</title>
+      <link>https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yw84vn/26h_spin_to_win_ha_ha/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yw84vn/26h_spin_to_win_ha_ha/</guid>
+      <comments>https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yw84vn/26h_spin_to_win_ha_ha/</comments>
+      <pubDate>Tue, 29 Dec 2026 05:51:04 +0000</pubDate>
+      <dc:creator>u/Proof-Maintenance826</dc:creator>
+      <description>{26H} Spin to win ha ha</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/jn98221jtfai1.png" alt="{26H} Spin to win ha ha"></p>
+<p><a href="https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yw84vn/26h_spin_to_win_ha_ha/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/jn98221jtfai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/jn98221jtfai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/jn98221jtfai1.png"/>
+    </item>
+    <item>
+      <title>Is it normal to be afk so long?</title>
+      <link>https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yuhmrl/is_it_normal_to_be_afk_so_long/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yuhmrl/is_it_normal_to_be_afk_so_long/</guid>
+      <comments>https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yuhmrl/is_it_normal_to_be_afk_so_long/</comments>
+      <pubDate>Sun, 27 Dec 2026 02:54:47 +0000</pubDate>
+      <dc:creator>u/Ill_Restaurant_377</dc:creator>
+      <description>I just recently started playing and I noticed that I often just let it run in the background while I watch youtube because the researching takes soo long. Am I doing something wrong? Should I be active at all times? I am creating Blue, red and yellow matrixes mostly automatic so I just que up the research and then occasionally restock on matrixes. It feels like I'm missing something.</description>
+      <content:encoded><![CDATA[<p>I just recently started playing and I noticed that I often just let it run in the background while I watch youtube because the researching takes soo long. Am I doing something wrong? Should I be active at all times? I am creating Blue, red and yellow matrixes mostly automatic so I just que up the research and then occasionally restock on matrixes. It feels like I&#x27;m missing something.</p>
+<p><a href="https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yuhmrl/is_it_normal_to_be_afk_so_long/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>icarus lost in his own made forest 🤣🤣🤣</title>
+      <link>https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yxvqef/icarus_lost_in_his_own_made_forest/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yxvqef/icarus_lost_in_his_own_made_forest/</guid>
+      <comments>https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yxvqef/icarus_lost_in_his_own_made_forest/</comments>
+      <pubDate>Thu, 31 Dec 2026 05:11:28 +0000</pubDate>
+      <dc:creator>u/Proof-Maintenance826</dc:creator>
+      <description>icarus lost in his own made forest 🤣🤣🤣</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/x3598tu8wtai1.png" alt="icarus lost in his own made forest 🤣🤣🤣"></p>
+<p><a href="https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yxvqef/icarus_lost_in_his_own_made_forest/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/x3598tu8wtai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/x3598tu8wtai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/x3598tu8wtai1.png"/>
+    </item>
+    <item>
+      <title>I don’t think I understand DSP.</title>
+      <link>https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yub84l/i_dont_think_i_understand_dsp/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yub84l/i_dont_think_i_understand_dsp/</guid>
+      <comments>https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yub84l/i_dont_think_i_understand_dsp/</comments>
+      <pubDate>Sat, 26 Dec 2026 21:38:27 +0000</pubDate>
+      <dc:creator>u/gonzo_gonzales</dc:creator>
+      <description>Hello everyone!
+
+I have a extensive amount of experience with Factorio, Satisfactory, Shapez 2 and even Create. In short, you get the idea - I like factory games. I’d heard a lot about DSP and when it recently went on sale, I decided to pick it up.
+
+After a week of futile attempts to get the hang of this universe, I’m just about ready to give up and admit that this game simply isn’t for me. A great many things seem very strange, inconvenient, and unnatural. After countless hours in Factorio, I’ve become so accustomed to simple quality-of-life improvements that I now notice shortcomings and issues almost everywhere. Perhaps I need some kind of guidance, a manual, or a list of commandments - on how to play this game properly.
+
+I could list many examples here of the difficulties I’ve encountered: for instance, the inability to force-build structures on top of existing ones, or the lack of a way to view one’s base on another planet. But it seems to me that listing them would be superfluous, since DSP is a different game and likely requires a different way of playing. The only thing is I still haven’t figured out what that way might be.
+
+Is there perhaps a brief guide on how to properly get into DSP and actually enjoy the process? Or maybe some basic tips - what kind of approaches should I be using? I’d really like to finish the game and build my own sphere, but right now, it feels like I’ve hit a dead end.</description>
+      <content:encoded><![CDATA[<p>Hello everyone!</p>
+<p>I have a extensive amount of experience with Factorio, Satisfactory, Shapez 2 and even Create. In short, you get the idea - I like factory games. I’d heard a lot about DSP and when it recently went on sale, I decided to pick it up.</p>
+<p>After a week of futile attempts to get the hang of this universe, I’m just about ready to give up and admit that this game simply isn’t for me. A great many things seem very strange, inconvenient, and unnatural. After countless hours in Factorio, I’ve become so accustomed to simple quality-of-life improvements that I now notice shortcomings and issues almost everywhere. Perhaps I need some kind of guidance, a manual, or a list of commandments - on how to play this game properly.</p>
+<p>I could list many examples here of the difficulties I’ve encountered: for instance, the inability to force-build structures on top of existing ones, or the lack of a way to view one’s base on another planet. But it seems to me that listing them would be superfluous, since DSP is a different game and likely requires a different way of playing. The only thing is I still haven’t figured out what that way might be.</p>
+<p>Is there perhaps a brief guide on how to properly get into DSP and actually enjoy the process? Or maybe some basic tips - what kind of approaches should I be using? I’d really like to finish the game and build my own sphere, but right now, it feels like I’ve hit a dead end.</p>
+<p><a href="https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yub84l/i_dont_think_i_understand_dsp/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hydrogen</title>
+      <link>https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yyx90i/hydrogen/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yyx90i/hydrogen/</guid>
+      <comments>https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yyx90i/hydrogen/</comments>
+      <pubDate>Fri, 01 Jan 2027 15:46:35 +0000</pubDate>
+      <dc:creator>u/SalamanderSuper2926</dc:creator>
+      <description>Okay so idk what to do with all of my hydrogen because I have to much of it to where it’s slowing down my refined oil production so I tried to burn it and it’s to slow i don’t know what to do with it all. I’ve heard that I should turn it into deut rods but wont they just back up to?
+
+Edit. I have realised I should just make more deut fuel rods as that is probably the best way to use all of the hydrogen. Thanks for the advice guys.</description>
+      <content:encoded><![CDATA[<p>Okay so idk what to do with all of my hydrogen because I have to much of it to where it’s slowing down my refined oil production so I tried to burn it and it’s to slow i don’t know what to do with it all. I’ve heard that I should turn it into deut rods but wont they just back up to?</p>
+<p>Edit. I have realised I should just make more deut fuel rods as that is probably the best way to use all of the hydrogen. Thanks for the advice guys.</p>
+<p><a href="https://www.reddit.com/r/Dyson_Sphere_Program/comments/1yyx90i/hydrogen/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

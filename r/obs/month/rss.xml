@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/obs: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/obs/top/?t=month</link>
+    <description>The highest-scoring posts on r/obs over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/obs</category>
+    <lastBuildDate>Sat, 02 Jan 2027 10:25:32 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/obs/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Sharing AI-developed tools &amp; plugins directly will be removed</title>
+      <link>https://www.reddit.com/r/obs/comments/1yckph4/sharing_aideveloped_tools_plugins_directly_will/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/obs/comments/1yckph4/sharing_aideveloped_tools_plugins_directly_will/</guid>
+      <comments>https://www.reddit.com/r/obs/comments/1yckph4/sharing_aideveloped_tools_plugins_directly_will/</comments>
+      <pubDate>Fri, 04 Dec 2026 10:13:06 +0000</pubDate>
+      <dc:creator>u/WizrdCM</dc:creator>
+      <category>Meta</category>
+      <description>This is tied to Rule 2, "no self-promotion except when required for help"
+
+As this has become increasingly common, I'm documenting this in a post.
+
+If you'd like to share your tools, please do so via the Resources section in the official Forum.
+
+Please remember to read the Forum Resource and IP Policy.</description>
+      <content:encoded><![CDATA[<p>This is tied to Rule 2, &quot;no self-promotion except when required for help&quot;</p>
+<p>As this has become increasingly common, I&#x27;m documenting this in a post.</p>
+<p>If you&#x27;d like to share your tools, please do so via the Resources section in the official Forum.</p>
+<p>Please remember to read the Forum Resource and IP Policy.</p>
+<p><a href="https://www.reddit.com/r/obs/comments/1yckph4/sharing_aideveloped_tools_plugins_directly_will/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>OBS Studio 33.1 Released: VST3 for everyone, ASIO for Windows</title>
+      <link>https://www.reddit.com/r/obs/comments/1yx96et/obs_studio_331_released_vst3_for_everyone_asio/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/obs/comments/1yx96et/obs_studio_331_released_vst3_for_everyone_asio/</guid>
+      <comments>https://www.reddit.com/r/obs/comments/1yx96et/obs_studio_331_released_vst3_for_everyone_asio/</comments>
+      <pubDate>Wed, 30 Dec 2026 12:36:37 +0000</pubDate>
+      <dc:creator>u/WizrdCM</dc:creator>
+      <category>Announcement</category>
+      <description>OBS Studio 33.1 is now available for everyone! If you already have OBS installed, you’ll soon receive an update alert. If you’re downloading OBS for the first time, or would like to use a portable version, you can download it from our website. If you dismiss the update notification, it can be triggered manually from the Help menu on both Windows and macOS once it's rolling out.
+
+VST3 Audio Filters
+
+You can now use VST3 audio filters from a ton of providers on any of your audio sources. Similar to the existing VST2 filters, select one from the dropdown and open its specialised configuration window.
+
+If any VST3 filters do not work properly, please report them via GitHub Issues so we can verify if it's something we can fix on our end, or if the VST provider needs to follow the specification.
+
+ASIO on Windows
+
+Input: Add any ASIO audio source into your scenes! ASIO provides significantly lower latency and the ability to choose/split individual incoming channels into separate sources, with the downside of only supporting one application at a time. If your ASIO input source doesn't work, make sure it's not being used anywhere else.
+
+Output: Send Audio Monitoring or any OBS Audio Track to your ASIO devices! This includes selecting individual channels, so you can mix and match. Find this option in the Tools menu. The same limitations apply, the device can only be used by 1 application at a time.
+
+Additional Changes
+
+Certain plugins will intentionally no longer load if their version number is old enough, in an effort to improve stability and reduce crashes. If you are affected by this, either update the plugin, or contact the developer(s) of the plugin(s) directly and request an updated release.
+
+A change to Decklink audio output introduced in 33.0 has been reverted. While the fix in 33.0 did resolve the original issue for some users, it introduced audio desync issues for others. It is unclear at this time whether the solution will be revisited, as each solution has its downsides.
+
+As this is a minor release, most plugins should continue to work without requiring an update. Additionally, this is intentionally a smaller out-of-band update directly targeting the addition of ASIO and VST3, significantly limiting the scope of what may have changed.
+
+You can find the full release notes in the update dialog or the GitHub Releases page.</description>
+      <content:encoded><![CDATA[<p>OBS Studio 33.1 is now available for everyone! If you already have OBS installed, you’ll soon receive an update alert. If you’re downloading OBS for the first time, or would like to use a portable version, you can download it from our website. If you dismiss the update notification, it can be triggered manually from the Help menu on both Windows and macOS once it&#x27;s rolling out.</p>
+<p>VST3 Audio Filters</p>
+<p>You can now use VST3 audio filters from a ton of providers on any of your audio sources. Similar to the existing VST2 filters, select one from the dropdown and open its specialised configuration window.</p>
+<p>If any VST3 filters do not work properly, please report them via GitHub Issues so we can verify if it&#x27;s something we can fix on our end, or if the VST provider needs to follow the specification.</p>
+<p>ASIO on Windows</p>
+<p>Input: Add any ASIO audio source into your scenes! ASIO provides significantly lower latency and the ability to choose/split individual incoming channels into separate sources, with the downside of only supporting one application at a time. If your ASIO input source doesn&#x27;t work, make sure it&#x27;s not being used anywhere else.</p>
+<p>Output: Send Audio Monitoring or any OBS Audio Track to your ASIO devices! This includes selecting individual channels, so you can mix and match. Find this option in the Tools menu. The same limitations apply, the device can only be used by 1 application at a time.</p>
+<p>Additional Changes</p>
+<p>Certain plugins will intentionally no longer load if their version number is old enough, in an effort to improve stability and reduce crashes. If you are affected by this, either update the plugin, or contact the developer(s) of the plugin(s) directly and request an updated release.</p>
+<p>A change to Decklink audio output introduced in 33.0 has been reverted. While the fix in 33.0 did resolve the original issue for some users, it introduced audio desync issues for others. It is unclear at this time whether the solution will be revisited, as each solution has its downsides.</p>
+<p>As this is a minor release, most plugins should continue to work without requiring an update. Additionally, this is intentionally a smaller out-of-band update directly targeting the addition of ASIO and VST3, significantly limiting the scope of what may have changed.</p>
+<p>You can find the full release notes in the update dialog or the GitHub Releases page.</p>
+<p><a href="https://www.reddit.com/r/obs/comments/1yx96et/obs_studio_331_released_vst3_for_everyone_asio/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I made a much better, free (no registration either) open source tool for using your phone as a webcam and mic for Windows (works anywhere, not just obs). It even supports background blurs, animations, color grading etc</title>
+      <link>https://www.reddit.com/r/obs/comments/1yc5nrg/i_made_a_much_better_free_no_registration_either/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/obs/comments/1yc5nrg/i_made_a_much_better_free_no_registration_either/</guid>
+      <comments>https://www.reddit.com/r/obs/comments/1yc5nrg/i_made_a_much_better_free_no_registration_either/</comments>
+      <pubDate>Thu, 03 Dec 2026 21:15:14 +0000</pubDate>
+      <dc:creator>u/urbabushka</dc:creator>
+      <category>Guide</category>
+      <description>in my experience its much better compared to the alternatives we have right now
+
+im not sure if its against the rules or not to link it so i'll just wait for someone to answer. but yeah you can zoom in/out, rotate your webcam, color grade it, blur the background or add some other color animation behind you etc
+
+Edit: link https://github.com/sanchxt/phone-cam-stream/releases/tag/v0.5.0</description>
+      <content:encoded><![CDATA[<p>in my experience its much better compared to the alternatives we have right now</p>
+<p>im not sure if its against the rules or not to link it so i&#x27;ll just wait for someone to answer. but yeah you can zoom in/out, rotate your webcam, color grade it, blur the background or add some other color animation behind you etc</p>
+<p>Edit: link https://github.com/sanchxt/phone-cam-stream/releases/tag/v0.5.0</p>
+<p><a href="https://www.reddit.com/r/obs/comments/1yc5nrg/i_made_a_much_better_free_no_registration_either/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>OBS multi-RTMP or Restream with 20 Mbps upload?</title>
+      <link>https://www.reddit.com/r/obs/comments/1ysj3eu/obs_multirtmp_or_restream_with_20_mbps_upload/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/obs/comments/1ysj3eu/obs_multirtmp_or_restream_with_20_mbps_upload/</guid>
+      <comments>https://www.reddit.com/r/obs/comments/1ysj3eu/obs_multirtmp_or_restream_with_20_mbps_upload/</comments>
+      <pubDate>Thu, 24 Dec 2026 10:53:07 +0000</pubDate>
+      <dc:creator>u/hytrynelien8</dc:creator>
+      <category>Question</category>
+      <description>Trying to figure out the best way to stream to Twitch and YouTube at the same time. My upload is around 20 Mbps, so I'm not sure which setup makes more sense.
+
+I could use the Multiple RTMP Outputs plugin in OBS and send two separate streams. Was thinking about 6000 kbps for each, but that's already 12 Mbps before audio and everything else. Not sure how well that would hold up if my upload speed drops a bit.
+
+The other option is just sending one stream to Restream and having it forward the stream to both platforms. Seems simpler, but I don't know if there are any downsides in terms of quality or stability.
+
+Has anyone compared these two setups? Would you stick with the same encoder settings for both outputs, or change them depending on the platform?
+
+Mostly trying to avoid dropped frames and figure out what bitrate actually makes sense with my connection.</description>
+      <content:encoded><![CDATA[<p>Trying to figure out the best way to stream to Twitch and YouTube at the same time. My upload is around 20 Mbps, so I&#x27;m not sure which setup makes more sense.</p>
+<p>I could use the Multiple RTMP Outputs plugin in OBS and send two separate streams. Was thinking about 6000 kbps for each, but that&#x27;s already 12 Mbps before audio and everything else. Not sure how well that would hold up if my upload speed drops a bit.</p>
+<p>The other option is just sending one stream to Restream and having it forward the stream to both platforms. Seems simpler, but I don&#x27;t know if there are any downsides in terms of quality or stability.</p>
+<p>Has anyone compared these two setups? Would you stick with the same encoder settings for both outputs, or change them depending on the platform?</p>
+<p>Mostly trying to avoid dropped frames and figure out what bitrate actually makes sense with my connection.</p>
+<p><a href="https://www.reddit.com/r/obs/comments/1ysj3eu/obs_multirtmp_or_restream_with_20_mbps_upload/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>For the life of me I can't make Shure sm7B sound as good as the streamers I watch</title>
+      <link>https://www.reddit.com/r/obs/comments/1yftwm5/for_the_life_of_me_i_cant_make_shure_sm7b_sound/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/obs/comments/1yftwm5/for_the_life_of_me_i_cant_make_shure_sm7b_sound/</guid>
+      <comments>https://www.reddit.com/r/obs/comments/1yftwm5/for_the_life_of_me_i_cant_make_shure_sm7b_sound/</comments>
+      <pubDate>Tue, 08 Dec 2026 10:11:20 +0000</pubDate>
+      <dc:creator>u/Doggoindafroggo</dc:creator>
+      <category>Question</category>
+      <description>How do they manage to get it all so clear.Its either cutting out the letter "f" when noise suppression is off or without it on its a constant background noise.
+
+What do I do? What settings do I use?
+
+I am using SSL2 MK2 for the interface</description>
+      <content:encoded><![CDATA[<p>How do they manage to get it all so clear.Its either cutting out the letter &quot;f&quot; when noise suppression is off or without it on its a constant background noise.</p>
+<p>What do I do? What settings do I use?</p>
+<p>I am using SSL2 MK2 for the interface</p>
+<p><a href="https://www.reddit.com/r/obs/comments/1yftwm5/for_the_life_of_me_i_cant_make_shure_sm7b_sound/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Is there any way to have a visual indicator showing I'm recording while I have an application in fullscreen that isn't OBS?</title>
+      <link>https://www.reddit.com/r/obs/comments/1ynexxx/is_there_any_way_to_have_a_visual_indicator/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/obs/comments/1ynexxx/is_there_any_way_to_have_a_visual_indicator/</guid>
+      <comments>https://www.reddit.com/r/obs/comments/1ynexxx/is_there_any_way_to_have_a_visual_indicator/</comments>
+      <pubDate>Thu, 17 Dec 2026 22:03:01 +0000</pubDate>
+      <dc:creator>u/-Tuesday</dc:creator>
+      <category>Question</category>
+      <description>I'm a bit of a dumbass so having a visual indicator showing that I'm recording would be super helpful when I'm trying to record gameplay. My ideas so far were...
+
+Having an overlay over my game with a small recording icon
+
+Having an overlay over my game with a small recording icon
+
+Having OBS make my capslock indicator flash while I'm recording
+
+Having OBS make my capslock indicator flash while I'm recording
+
+Having OBS connect to Asus Armoury Crate to change the colour of my keyboard lights while I'm recording
+
+Having OBS connect to Asus Armoury Crate to change the colour of my keyboard lights while I'm recording
+
+But I'm very new to OBS (installed it yesterday) and I'm not sure if anything like this is supported in base OBS or possible via plugins/add ons. Thank you for any help or suggestions!</description>
+      <content:encoded><![CDATA[<p>I&#x27;m a bit of a dumbass so having a visual indicator showing that I&#x27;m recording would be super helpful when I&#x27;m trying to record gameplay. My ideas so far were...</p>
+<p>Having an overlay over my game with a small recording icon</p>
+<p>Having an overlay over my game with a small recording icon</p>
+<p>Having OBS make my capslock indicator flash while I&#x27;m recording</p>
+<p>Having OBS make my capslock indicator flash while I&#x27;m recording</p>
+<p>Having OBS connect to Asus Armoury Crate to change the colour of my keyboard lights while I&#x27;m recording</p>
+<p>Having OBS connect to Asus Armoury Crate to change the colour of my keyboard lights while I&#x27;m recording</p>
+<p>But I&#x27;m very new to OBS (installed it yesterday) and I&#x27;m not sure if anything like this is supported in base OBS or possible via plugins/add ons. Thank you for any help or suggestions!</p>
+<p><a href="https://www.reddit.com/r/obs/comments/1ynexxx/is_there_any_way_to_have_a_visual_indicator/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Color correction and grading?</title>
+      <link>https://www.reddit.com/r/obs/comments/1yjxllu/color_correction_and_grading/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/obs/comments/1yjxllu/color_correction_and_grading/</guid>
+      <comments>https://www.reddit.com/r/obs/comments/1yjxllu/color_correction_and_grading/</comments>
+      <pubDate>Sun, 13 Dec 2026 15:32:57 +0000</pubDate>
+      <dc:creator>u/Full_Control9631</dc:creator>
+      <category>Question</category>
+      <description>Anyone know of a cheap tool for adjusting colors? I'm used to Lumetri in Premiere and not happy with the limited built in options. RGB-curves wouldbe super useful.</description>
+      <content:encoded><![CDATA[<p>Anyone know of a cheap tool for adjusting colors? I&#x27;m used to Lumetri in Premiere and not happy with the limited built in options. RGB-curves wouldbe super useful.</p>
+<p><a href="https://www.reddit.com/r/obs/comments/1yjxllu/color_correction_and_grading/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>My videos don't appear as 60, 90 or 120 FPS.</title>
+      <link>https://www.reddit.com/r/obs/comments/1yrxmpd/my_videos_dont_appear_as_60_90_or_120_fps/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/obs/comments/1yrxmpd/my_videos_dont_appear_as_60_90_or_120_fps/</guid>
+      <comments>https://www.reddit.com/r/obs/comments/1yrxmpd/my_videos_dont_appear_as_60_90_or_120_fps/</comments>
+      <pubDate>Wed, 23 Dec 2026 16:33:36 +0000</pubDate>
+      <dc:creator>u/Bigworrrm89</dc:creator>
+      <category>Help</category>
+      <description>Hello all. I have a 4080 Super, and I've used Nvidia Shadowplay Recording software extensively for my youtube channel, but this past graphic driver update really tested my patience as it abruptly stops recording while playing Gears E-Day.
+
+I've tinkered with OBS, but I can't seem to figure out why the output is 30 FPS, but I specified the FPS to be either 90 or 120. I've also locked Gears' FPS to 90FPS that way OBS seems stable, but that didn't work.
+
+Any ideas?</description>
+      <content:encoded><![CDATA[<p>Hello all. I have a 4080 Super, and I&#x27;ve used Nvidia Shadowplay Recording software extensively for my youtube channel, but this past graphic driver update really tested my patience as it abruptly stops recording while playing Gears E-Day.</p>
+<p>I&#x27;ve tinkered with OBS, but I can&#x27;t seem to figure out why the output is 30 FPS, but I specified the FPS to be either 90 or 120. I&#x27;ve also locked Gears&#x27; FPS to 90FPS that way OBS seems stable, but that didn&#x27;t work.</p>
+<p>Any ideas?</p>
+<p><a href="https://www.reddit.com/r/obs/comments/1yrxmpd/my_videos_dont_appear_as_60_90_or_120_fps/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>this could be a problem with my computer but but my all my videos have not been recording properly</title>
+      <link>https://www.reddit.com/r/obs/comments/1ykiiq6/this_could_be_a_problem_with_my_computer_but_but/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/obs/comments/1ykiiq6/this_could_be_a_problem_with_my_computer_but_but/</guid>
+      <comments>https://www.reddit.com/r/obs/comments/1ykiiq6/this_could_be_a_problem_with_my_computer_but_but/</comments>
+      <pubDate>Mon, 14 Dec 2026 09:05:52 +0000</pubDate>
+      <dc:creator>u/FutureAstro7034</dc:creator>
+      <category>Help</category>
+      <description>the videos are just like a bunch of images that stay for like 10 seconds each instead of an actual video</description>
+      <content:encoded><![CDATA[<p>the videos are just like a bunch of images that stay for like 10 seconds each instead of an actual video</p>
+<p><a href="https://www.reddit.com/r/obs/comments/1ykiiq6/this_could_be_a_problem_with_my_computer_but_but/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Games feel better without OBS and a gamehook running.</title>
+      <link>https://www.reddit.com/r/obs/comments/1yt3jl9/games_feel_better_without_obs_and_a_gamehook/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/obs/comments/1yt3jl9/games_feel_better_without_obs_and_a_gamehook/</guid>
+      <comments>https://www.reddit.com/r/obs/comments/1yt3jl9/games_feel_better_without_obs_and_a_gamehook/</comments>
+      <pubDate>Fri, 25 Dec 2026 05:13:04 +0000</pubDate>
+      <dc:creator>u/Vile35</dc:creator>
+      <category>Help</category>
+      <description>I have a good PC, and visually with or without OBS running they look identical but the feel is significant.
+
+without OBS running online PVP feels snappier.
+
+should I buy a capture card for a stream PC and clone display so I can play games and stream without OBS on gaming PC ?</description>
+      <content:encoded><![CDATA[<p>I have a good PC, and visually with or without OBS running they look identical but the feel is significant.</p>
+<p>without OBS running online PVP feels snappier.</p>
+<p>should I buy a capture card for a stream PC and clone display so I can play games and stream without OBS on gaming PC ?</p>
+<p><a href="https://www.reddit.com/r/obs/comments/1yt3jl9/games_feel_better_without_obs_and_a_gamehook/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

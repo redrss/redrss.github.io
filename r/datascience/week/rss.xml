@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/datascience: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/datascience/top/?t=week</link>
+    <description>The highest-scoring posts on r/datascience over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/datascience</category>
+    <lastBuildDate>Sat, 02 Jan 2027 18:58:57 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/datascience/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI actually did take my job.</title>
+      <link>https://www.reddit.com/r/datascience/comments/1yy74pu/ai_actually_did_take_my_job/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/datascience/comments/1yy74pu/ai_actually_did_take_my_job/</guid>
+      <comments>https://www.reddit.com/r/datascience/comments/1yy74pu/ai_actually_did_take_my_job/</comments>
+      <pubDate>Thu, 31 Dec 2026 15:51:30 +0000</pubDate>
+      <dc:creator>u/takenorinvalid</dc:creator>
+      <category>Discussion</category>
+      <description>Dang, it's really happening.
+
+My title is Director of Data Science, but, over time, that became a role in the Product team, focused on collaborating with Engineering to build reusable tools to make our clients and our teams more effective, consistent, and efficient.
+
+This Christmas, my employer laid off the entire Product team. We were directly told that the plan was to replace us with AI.
+
+Pretty scary world we're going into.
+
+The worst part, though, is that I kinda get why they did it. After our company gave everyone Claude subscriptions, anything we made got lower adoption. We had to find a way to make a tool work for everybody, but Claude could make everyone a tool exactly how each person wants it to work without compromises.
+
+I mean, obviously, that approach doesn't make the team more consistent or enforce standards of quality, but "you should do things my way, not your way" is getting to be a tough sell even when you are the expert.
+
+I don't know, man. There's definitely still an argument to be made that we need experts to make sure that statistical and experimental rigor are set up correctly and that data processing is efficient -- and I still think that's a valid argument -- but it's getting hard as hell to persuade leadership to care.</description>
+      <content:encoded><![CDATA[<p>Dang, it&#x27;s really happening.</p>
+<p>My title is Director of Data Science, but, over time, that became a role in the Product team, focused on collaborating with Engineering to build reusable tools to make our clients and our teams more effective, consistent, and efficient.</p>
+<p>This Christmas, my employer laid off the entire Product team. We were directly told that the plan was to replace us with AI.</p>
+<p>Pretty scary world we&#x27;re going into.</p>
+<p>The worst part, though, is that I kinda get why they did it. After our company gave everyone Claude subscriptions, anything we made got lower adoption. We had to find a way to make a tool work for everybody, but Claude could make everyone a tool exactly how each person wants it to work without compromises.</p>
+<p>I mean, obviously, that approach doesn&#x27;t make the team more consistent or enforce standards of quality, but &quot;you should do things my way, not your way&quot; is getting to be a tough sell even when you are the expert.</p>
+<p>I don&#x27;t know, man. There&#x27;s definitely still an argument to be made that we need experts to make sure that statistical and experimental rigor are set up correctly and that data processing is efficient -- and I still think that&#x27;s a valid argument -- but it&#x27;s getting hard as hell to persuade leadership to care.</p>
+<p><a href="https://www.reddit.com/r/datascience/comments/1yy74pu/ai_actually_did_take_my_job/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Using ordinal regression for unequal variances and crossing survival curves</title>
+      <link>https://www.reddit.com/r/datascience/comments/1yuxan6/using_ordinal_regression_for_unequal_variances/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/datascience/comments/1yuxan6/using_ordinal_regression_for_unequal_variances/</guid>
+      <comments>https://www.reddit.com/r/datascience/comments/1yuxan6/using_ordinal_regression_for_unequal_variances/</comments>
+      <pubDate>Sun, 27 Dec 2026 17:06:13 +0000</pubDate>
+      <dc:creator>u/rhiever</dc:creator>
+      <category>Statistics</category>
+      <description>Using ordinal regression for unequal variances and crossing survival curves</description>
+      <content:encoded><![CDATA[<p><a href="https://www.fharrell.com/post/ecpm/">fharrell.com</a></p>
+<p><a href="https://www.reddit.com/r/datascience/comments/1yuxan6/using_ordinal_regression_for_unequal_variances/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Weekly Entering &amp; Transitioning - Thread 28 Dec, 2026 - 04 Jan, 2027</title>
+      <link>https://www.reddit.com/r/datascience/comments/1yvcvqp/weekly_entering_transitioning_thread_28_dec_2026/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/datascience/comments/1yvcvqp/weekly_entering_transitioning_thread_28_dec_2026/</guid>
+      <comments>https://www.reddit.com/r/datascience/comments/1yvcvqp/weekly_entering_transitioning_thread_28_dec_2026/</comments>
+      <pubDate>Mon, 28 Dec 2026 05:01:19 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <description>Welcome to this week's entering &amp; transitioning thread! This thread is for any questions about getting started, studying, or transitioning into the data science field. Topics include:
+
+Learning resources (e.g. books, tutorials, videos)
+
+Learning resources (e.g. books, tutorials, videos)
+
+Traditional education (e.g. schools, degrees, electives)
+
+Traditional education (e.g. schools, degrees, electives)
+
+Alternative education (e.g. online courses, bootcamps)
+
+Alternative education (e.g. online courses, bootcamps)
+
+Job search questions (e.g. resumes, applying, career prospects)
+
+Job search questions (e.g. resumes, applying, career prospects)
+
+Elementary questions (e.g. where to start, what next)
+
+Elementary questions (e.g. where to start, what next)
+
+While you wait for answers from the community, check out the FAQ and Resources pages on our wiki. You can also search for answers in past weekly threads.</description>
+      <content:encoded><![CDATA[<p>Welcome to this week&#x27;s entering &amp; transitioning thread! This thread is for any questions about getting started, studying, or transitioning into the data science field. Topics include:</p>
+<p>Learning resources (e.g. books, tutorials, videos)</p>
+<p>Learning resources (e.g. books, tutorials, videos)</p>
+<p>Traditional education (e.g. schools, degrees, electives)</p>
+<p>Traditional education (e.g. schools, degrees, electives)</p>
+<p>Alternative education (e.g. online courses, bootcamps)</p>
+<p>Alternative education (e.g. online courses, bootcamps)</p>
+<p>Job search questions (e.g. resumes, applying, career prospects)</p>
+<p>Job search questions (e.g. resumes, applying, career prospects)</p>
+<p>Elementary questions (e.g. where to start, what next)</p>
+<p>Elementary questions (e.g. where to start, what next)</p>
+<p>While you wait for answers from the community, check out the FAQ and Resources pages on our wiki. You can also search for answers in past weekly threads.</p>
+<p><a href="https://www.reddit.com/r/datascience/comments/1yvcvqp/weekly_entering_transitioning_thread_28_dec_2026/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Radar DSP engineer trying to move to AI/perception. What got you interviews?</title>
+      <link>https://www.reddit.com/r/datascience/comments/1yzijsg/radar_dsp_engineer_trying_to_move_to_aiperception/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/datascience/comments/1yzijsg/radar_dsp_engineer_trying_to_move_to_aiperception/</guid>
+      <comments>https://www.reddit.com/r/datascience/comments/1yzijsg/radar_dsp_engineer_trying_to_move_to_aiperception/</comments>
+      <pubDate>Sat, 02 Jan 2027 08:54:06 +0000</pubDate>
+      <dc:creator>u/Huge-Leek844</dc:creator>
+      <category>Career | Europe</category>
+      <description>Hello all,
+
+I did my master's in robotics and AI, with my thesis on perception-aware MPC for drones. Right now, I'm about 10 months into a radar team at a big corporation. The project is legacy, partly outsourced, and mostly involves firefighting integration and support. I really want to be working on perception and learning-based methods on top of sensor data, such as tracking, classification and sensor fusion, which I'm barely touching in my current day-to-day.
+
+I built a few projects: the thesis MPC implemented in C++, a radar yaw-misalignment estimator, a radar object classifier on RadarScenes, and an MEKF for spacecraft attitude. I plan to start applying soon. For personal reasons I have to stay in my current role for about 10 more months, so I'm using that time to build and apply without rushing.
+
+Questions for people who made a similar move (radar, DSP or perception into AI, perception, sensor fusion or robotics):
+
+How long did the move take, and what was the first thing that got you interviews?
+
+How long did the move take, and what was the first thing that got you interviews?
+
+Did projects matter more than the job title, or was it mostly referrals?
+
+Did projects matter more than the job title, or was it mostly referrals?
+
+Is it worth trying an internal transfer first, or just applying externally?
+
+Is it worth trying an internal transfer first, or just applying externally?
+
+Anything you'd skip, given a limit of about 2 hours a day?
+
+Anything you'd skip, given a limit of about 2 hours a day?
+
+Thanks. Honest answers welcome.</description>
+      <content:encoded><![CDATA[<p>Hello all,</p>
+<p>I did my master&#x27;s in robotics and AI, with my thesis on perception-aware MPC for drones. Right now, I&#x27;m about 10 months into a radar team at a big corporation. The project is legacy, partly outsourced, and mostly involves firefighting integration and support. I really want to be working on perception and learning-based methods on top of sensor data, such as tracking, classification and sensor fusion, which I&#x27;m barely touching in my current day-to-day.</p>
+<p>I built a few projects: the thesis MPC implemented in C++, a radar yaw-misalignment estimator, a radar object classifier on RadarScenes, and an MEKF for spacecraft attitude. I plan to start applying soon. For personal reasons I have to stay in my current role for about 10 more months, so I&#x27;m using that time to build and apply without rushing.</p>
+<p>Questions for people who made a similar move (radar, DSP or perception into AI, perception, sensor fusion or robotics):</p>
+<p>How long did the move take, and what was the first thing that got you interviews?</p>
+<p>How long did the move take, and what was the first thing that got you interviews?</p>
+<p>Did projects matter more than the job title, or was it mostly referrals?</p>
+<p>Did projects matter more than the job title, or was it mostly referrals?</p>
+<p>Is it worth trying an internal transfer first, or just applying externally?</p>
+<p>Is it worth trying an internal transfer first, or just applying externally?</p>
+<p>Anything you&#x27;d skip, given a limit of about 2 hours a day?</p>
+<p>Anything you&#x27;d skip, given a limit of about 2 hours a day?</p>
+<p>Thanks. Honest answers welcome.</p>
+<p><a href="https://www.reddit.com/r/datascience/comments/1yzijsg/radar_dsp_engineer_trying_to_move_to_aiperception/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

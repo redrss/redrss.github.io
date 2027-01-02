@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/chrome: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/chrome/top/?t=week</link>
+    <description>The highest-scoring posts on r/chrome over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/chrome</category>
+    <lastBuildDate>Sat, 02 Jan 2027 04:02:25 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/chrome/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Chromium, Chrome and Brave: Stop Treating Older Hardware Users as Disposable</title>
+      <link>https://www.reddit.com/r/chrome/comments/1yvs3dt/chromium_chrome_and_brave_stop_treating_older/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/chrome/comments/1yvs3dt/chromium_chrome_and_brave_stop_treating_older/</guid>
+      <comments>https://www.reddit.com/r/chrome/comments/1yvs3dt/chromium_chrome_and_brave_stop_treating_older/</comments>
+      <pubDate>Mon, 28 Dec 2026 17:54:18 +0000</pubDate>
+      <dc:creator>u/InvestigatorFirst866</dc:creator>
+      <category>Troubleshooting | Windows</category>
+      <description>I have personally tested this on an integrated GPU-Chip "Intel HD Graphics 3000" on Windows 10 and 11 .
+
+Chromium v90, v91 and v92 successfully used hardware acceleration H.264 decoding through DXVAVDA kVideoDecoderName : "VDAVideoDecoder"  kIsPlatformVideoDecoder: true, evidence tested on chrome://media-internals with youtube playing at same time.
+
+Latter, Starting with Chromium v93 v94 v95....v100 and subsequent etc, the tested builds stopped using that working path and falling to the heavy and hot burner cpu software decoding kVideoDecoderName: "FFmpegVideoDecoder" kIsPlatformVideoDecoder: false  buuuuuuuuuuh.
+
+The most revealing part? A github community-maintained Chromium build restored the true legacy functional decoder: kVideoDecoderName : "VDAVideoDecoder"  kIsPlatformVideoDecoder: true.
+
+Chromium Versión 162.0.8231.0 modified by an github user
+
+successfully initialized DXVA (DirectX-Video-Aceleration) on the very same hardware on win10-11 with this web browser.
+
+https://github.com/e3kskoy7wqk/Chromium-for-windows-7-REWORK/releases
+
+With the appropriate command-line option to disable modern decoder: --disable_d3d11_video_decoder=1 or just go to chrome://flags and find:  D3D11 Video Decoder see description: Enables D3D11VideoDecoder for hardware accelerated video decoding. – Windows (put it disabled)
+
+then the annoying #d3d11-video-decoder was Disabled,  At disabling this flag so you can check true hardware aceleration at GPU-Z sensors tab &amp; chrome://media-internals playing youtube video at 1080p 60fps avc h264 at realtime.
+
+too check chrome://gpu So the hardware was not suddenly incapable.
+
+The alternative decoding path its no longer accessible on all official modern chromium based browsers, only on the customized-modded fork from github.
+
+Why should users have to depend on unofficial forks+hard command-line workarounds just to recover the prittyDXVA video acelerator functionality that our hardware demonstrably supports?
+
+This is not progress. It is needless exclusion.
+
+And the problem goes beyond of the video decoding. Users consumers of chromium software deserve transparent controls over experimental and alternative configurations. Removing useful options instead of preserving them is democratically incorrect. You developers should do it like the good gecko Firefox as the about:config policy rules or deep parameters behind an visible warning sign, all chromium based browsers takes control away from the very people who understand what they are modifying inside chrome://flags, actually it's so limited.
+
+Brave and Chromium developers should answer some uncomfortable questions:
+
+Why are functional legacy decoding paths being abandoned without a straightforward user-accessible fallback?
+
+Why are functional legacy decoding paths being abandoned without a straightforward user-accessible fallback?
+
+Why must users hunt through unofficial projects to recover hardware capabilities?
+
+Why must users hunt through unofficial projects to recover hardware capabilities?
+
+Why isn't there a documented advanced configuration for alternative decoding backends?
+
+Why isn't there a documented advanced configuration for alternative decoding backends?
+
+Why should a functioning computer be treated as obsolete simply because it does not meet the arbitrary requirements of the newest preferred expensive graphics architecture?
+
+Why should a functioning computer be treated as obsolete simply because it does not meet the arbitrary requirements of the newest preferred expensive graphics architecture?
+
+Nobody is asking developers to enable by default legacy features for everyone. We are asking them to stop confusing a safer default config with the permanent removal of user choice config.
+
+A browser should serve its users, not pressure them into replacing perfectly functional computers. This creates the appearance of planned obsolescence and premeditated commercial agenda, even when the hardware remains technically capable.
+
+If developers want users to trust their engineering decisions, they need to earn that trust through transparency, compatibility and respect.
+
+Stop treating backward compatibility as an embarrassment. For millions of users, it is the difference between a usable computer and unnecessary electronic waste, every 5 years.
+
+CHROMIUM MOD PERFORMANCE TEST ON WIN 11: Two videos with AVC-h264 codec at 1080p@60fps in two monitors trought youtube.com playing simultaniously with VDAVideoDecoder hardware aceleretad on intel hd graphics 3000, so the Intel Sandy Bridge Processor/CPU is completely free to do another multitasks at same time without lag and without high cpu temperatures in celsius. Painfully Ffmpeg video Decoder is an software imitation of hardware capabilities and only uses CPU and produce stutter, tearing, bottleneck, fps drops and leaps in cursor mouse, saturating the threads in the CPU cores leaving it highly stressed.
+
+check this beautyfull Test through GPU video Acelerated. Soo cool.
+
+The HD3000 graphics chip has enough power to handle two 1080p@60fpsAVC videos at same time with ease—without breaking a sweat, whereas relying on the CPU (ffmpegdecode) to process FHD even with a single 1080p@60fpsAVC video working with CPU it causes the PC to slow down. so that is a mandatory task for the GPU chip, not for the CPU. The true CPU job is for loading the operating system, kernel, drivers, task, services in background, browser, keep up processes and web pages loads (.json, .js, .css, .scripts, .html, cache, crx) not for decoding heavy videos, nor composing modern DWM desktop &amp; complex 3d/renders mimicking a gpu.
+
+gpu-z clocks and video memory clock and gpu load, The GPU is alive and working for the purpose it was built for
+
+real-world test: two simultaneous YouTube H.264/AVC streams at 1920×1080 and 60 FPS on the same Intel HD Graphics 3000 system. Both videos play simultaneously, with separate audio streams and playback buffers. GPU-Z is included as additional evidence of GPU activity. Is incredible, astonishing!
+
+This demonstrates that the hardware remains capable of practical multimedia workloads when the compatible DXVA decoding path is available. The question remains: why is this functionality so difficult to get or enable in mainstream Chromium-based browsers?
+
+FIREFOX NIGHLY PERFORMANCE TEST ON LINUX
+
+And keep in mind that Firefox Nightly isn't the official Firefox Stable; it would have used fewer resources if I had used  Firefox Stable,
+
+TIKTOK.COM Has many 120fps videos at proper AVC-h264 Codec.
+
+terminal command: sudo intel_gpu_top to get GPU activity
+
+Here's the proof from Linux CachyOS: Firefox Nightly is hardware-decoding a 1920×1080 AVC video at 120 FPS totally with no dropped frames during the observed playback interval, while my 60 Hz LCD display paints 60 FPS or 60 refreshes per second (60 Hz) by technology limitations on old laptop monitors. Intel's Video engine is at 53.27%, with Render/3D at 50.84%.
+
+Once the initial video buffer is full, playback is perfectly smooth. The slow buffering for 1080p 120fps is due to slow 2.4ghz wifi and three walls plus a bathroom interfering with the wireless connection.
+
+So let's be clear: this is not necessarily a hardware capability problem. The HD 3000 can still decode demanding H.264 video through a working hardware acceleration path.
+
+On Windows, Chromium 90-91-92 used DXVAVDA, while Chromium 161 (Windows 7 REWORK build) successfully used VDAVideoDecoder on this same GPU, including two simultaneous 1080p60 AVC videos without stuttering.
+
+Yet modern mainstream Chromium builds fall back to software decoding (FFmpeg) or unsupported D3D11 paths on this legacy hardware and many other users with legacy GPUs, as reported in similar cases ej: (Nvidia, Amd and Intel from past decade or even 5 years old). The same commercial planned obsolescence occurs with smartphones
+
+The question is: why abandon a working backward-compatible H.264 decoding path instead of preserving it for older GPUs?
+
+Legacy hardware doesn't suddenly stop working, is just because browser developers stop supporting its acceleration paths.
+
+Intel HD 3000 still handles 1080p@120fps AVC-h264 — so why did Chromium abandon VDA backward compatibility?</description>
+      <content:encoded><![CDATA[<p>I have personally tested this on an integrated GPU-Chip &quot;Intel HD Graphics 3000&quot; on Windows 10 and 11 .</p>
+<p>Chromium v90, v91 and v92 successfully used hardware acceleration H.264 decoding through DXVAVDA kVideoDecoderName : &quot;VDAVideoDecoder&quot;  kIsPlatformVideoDecoder: true, evidence tested on chrome://media-internals with youtube playing at same time.</p>
+<p>Latter, Starting with Chromium v93 v94 v95....v100 and subsequent etc, the tested builds stopped using that working path and falling to the heavy and hot burner cpu software decoding kVideoDecoderName: &quot;FFmpegVideoDecoder&quot; kIsPlatformVideoDecoder: false  buuuuuuuuuuh.</p>
+<p>The most revealing part? A github community-maintained Chromium build restored the true legacy functional decoder: kVideoDecoderName : &quot;VDAVideoDecoder&quot;  kIsPlatformVideoDecoder: true.</p>
+<p>Chromium Versión 162.0.8231.0 modified by an github user</p>
+<p>successfully initialized DXVA (DirectX-Video-Aceleration) on the very same hardware on win10-11 with this web browser.</p>
+<p>https://github.com/e3kskoy7wqk/Chromium-for-windows-7-REWORK/releases</p>
+<p>With the appropriate command-line option to disable modern decoder: --disable_d3d11_video_decoder=1 or just go to chrome://flags and find:  D3D11 Video Decoder see description: Enables D3D11VideoDecoder for hardware accelerated video decoding. – Windows (put it disabled)</p>
+<p>then the annoying #d3d11-video-decoder was Disabled,  At disabling this flag so you can check true hardware aceleration at GPU-Z sensors tab &amp; chrome://media-internals playing youtube video at 1080p 60fps avc h264 at realtime.</p>
+<p>too check chrome://gpu So the hardware was not suddenly incapable.</p>
+<p>The alternative decoding path its no longer accessible on all official modern chromium based browsers, only on the customized-modded fork from github.</p>
+<p>Why should users have to depend on unofficial forks+hard command-line workarounds just to recover the prittyDXVA video acelerator functionality that our hardware demonstrably supports?</p>
+<p>This is not progress. It is needless exclusion.</p>
+<p>And the problem goes beyond of the video decoding. Users consumers of chromium software deserve transparent controls over experimental and alternative configurations. Removing useful options instead of preserving them is democratically incorrect. You developers should do it like the good gecko Firefox as the about:config policy rules or deep parameters behind an visible warning sign, all chromium based browsers takes control away from the very people who understand what they are modifying inside chrome://flags, actually it&#x27;s so limited.</p>
+<p>Brave and Chromium developers should answer some uncomfortable questions:</p>
+<p>Why are functional legacy decoding paths being abandoned without a straightforward user-accessible fallback?</p>
+<p>Why are functional legacy decoding paths being abandoned without a straightforward user-accessible fallback?</p>
+<p>Why must users hunt through unofficial projects to recover hardware capabilities?</p>
+<p>Why must users hunt through unofficial projects to recover hardware capabilities?</p>
+<p>Why isn&#x27;t there a documented advanced configuration for alternative decoding backends?</p>
+<p>Why isn&#x27;t there a documented advanced configuration for alternative decoding backends?</p>
+<p>Why should a functioning computer be treated as obsolete simply because it does not meet the arbitrary requirements of the newest preferred expensive graphics architecture?</p>
+<p>Why should a functioning computer be treated as obsolete simply because it does not meet the arbitrary requirements of the newest preferred expensive graphics architecture?</p>
+<p>Nobody is asking developers to enable by default legacy features for everyone. We are asking them to stop confusing a safer default config with the permanent removal of user choice config.</p>
+<p>A browser should serve its users, not pressure them into replacing perfectly functional computers. This creates the appearance of planned obsolescence and premeditated commercial agenda, even when the hardware remains technically capable.</p>
+<p>If developers want users to trust their engineering decisions, they need to earn that trust through transparency, compatibility and respect.</p>
+<p>Stop treating backward compatibility as an embarrassment. For millions of users, it is the difference between a usable computer and unnecessary electronic waste, every 5 years.</p>
+<p>CHROMIUM MOD PERFORMANCE TEST ON WIN 11: Two videos with AVC-h264 codec at 1080p@60fps in two monitors trought youtube.com playing simultaniously with VDAVideoDecoder hardware aceleretad on intel hd graphics 3000, so the Intel Sandy Bridge Processor/CPU is completely free to do another multitasks at same time without lag and without high cpu temperatures in celsius. Painfully Ffmpeg video Decoder is an software imitation of hardware capabilities and only uses CPU and produce stutter, tearing, bottleneck, fps drops and leaps in cursor mouse, saturating the threads in the CPU cores leaving it highly stressed.</p>
+<p>check this beautyfull Test through GPU video Acelerated. Soo cool.</p>
+<p>The HD3000 graphics chip has enough power to handle two 1080p@60fpsAVC videos at same time with ease—without breaking a sweat, whereas relying on the CPU (ffmpegdecode) to process FHD even with a single 1080p@60fpsAVC video working with CPU it causes the PC to slow down. so that is a mandatory task for the GPU chip, not for the CPU. The true CPU job is for loading the operating system, kernel, drivers, task, services in background, browser, keep up processes and web pages loads (.json, .js, .css, .scripts, .html, cache, crx) not for decoding heavy videos, nor composing modern DWM desktop &amp; complex 3d/renders mimicking a gpu.</p>
+<p>gpu-z clocks and video memory clock and gpu load, The GPU is alive and working for the purpose it was built for</p>
+<p>real-world test: two simultaneous YouTube H.264/AVC streams at 1920×1080 and 60 FPS on the same Intel HD Graphics 3000 system. Both videos play simultaneously, with separate audio streams and playback buffers. GPU-Z is included as additional evidence of GPU activity. Is incredible, astonishing!</p>
+<p>This demonstrates that the hardware remains capable of practical multimedia workloads when the compatible DXVA decoding path is available. The question remains: why is this functionality so difficult to get or enable in mainstream Chromium-based browsers?</p>
+<p>FIREFOX NIGHLY PERFORMANCE TEST ON LINUX</p>
+<p>And keep in mind that Firefox Nightly isn&#x27;t the official Firefox Stable; it would have used fewer resources if I had used  Firefox Stable,</p>
+<p>TIKTOK.COM Has many 120fps videos at proper AVC-h264 Codec.</p>
+<p>terminal command: sudo intel_gpu_top to get GPU activity</p>
+<p>Here&#x27;s the proof from Linux CachyOS: Firefox Nightly is hardware-decoding a 1920×1080 AVC video at 120 FPS totally with no dropped frames during the observed playback interval, while my 60 Hz LCD display paints 60 FPS or 60 refreshes per second (60 Hz) by technology limitations on old laptop monitors. Intel&#x27;s Video engine is at 53.27%, with Render/3D at 50.84%.</p>
+<p>Once the initial video buffer is full, playback is perfectly smooth. The slow buffering for 1080p 120fps is due to slow 2.4ghz wifi and three walls plus a bathroom interfering with the wireless connection.</p>
+<p>So let&#x27;s be clear: this is not necessarily a hardware capability problem. The HD 3000 can still decode demanding H.264 video through a working hardware acceleration path.</p>
+<p>On Windows, Chromium 90-91-92 used DXVAVDA, while Chromium 161 (Windows 7 REWORK build) successfully used VDAVideoDecoder on this same GPU, including two simultaneous 1080p60 AVC videos without stuttering.</p>
+<p>Yet modern mainstream Chromium builds fall back to software decoding (FFmpeg) or unsupported D3D11 paths on this legacy hardware and many other users with legacy GPUs, as reported in similar cases ej: (Nvidia, Amd and Intel from past decade or even 5 years old). The same commercial planned obsolescence occurs with smartphones</p>
+<p>The question is: why abandon a working backward-compatible H.264 decoding path instead of preserving it for older GPUs?</p>
+<p>Legacy hardware doesn&#x27;t suddenly stop working, is just because browser developers stop supporting its acceleration paths.</p>
+<p>Intel HD 3000 still handles 1080p@120fps AVC-h264 — so why did Chromium abandon VDA backward compatibility?</p>
+<p><a href="https://www.reddit.com/r/chrome/comments/1yvs3dt/chromium_chrome_and_brave_stop_treating_older/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Why is Chrome running so slow? Meanwhile, my browser:</title>
+      <link>https://www.reddit.com/r/chrome/comments/1yxle54/why_is_chrome_running_so_slow_meanwhile_my_browser/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/chrome/comments/1yxle54/why_is_chrome_running_so_slow_meanwhile_my_browser/</guid>
+      <comments>https://www.reddit.com/r/chrome/comments/1yxle54/why_is_chrome_running_so_slow_meanwhile_my_browser/</comments>
+      <pubDate>Wed, 30 Dec 2026 21:05:22 +0000</pubDate>
+      <dc:creator>u/Previous_Fruit_2084</dc:creator>
+      <category>Discussion</category>
+      <description>Why is Chrome running so slow? Meanwhile, my browser:</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/l1lvpcmihrai1.jpeg" alt="Why is Chrome running so slow? Meanwhile, my browser:"></p>
+<p><a href="https://www.reddit.com/r/chrome/comments/1yxle54/why_is_chrome_running_so_slow_meanwhile_my_browser/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/l1lvpcmihrai1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/l1lvpcmihrai1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/l1lvpcmihrai1.jpeg"/>
+    </item>
+    <item>
+      <title>Since Google thinks it’s a good idea to make this toggle available only to users in California, you can enable it globally through Chrome Flags instead.</title>
+      <link>https://www.reddit.com/r/chrome/comments/1yz5nfl/since_google_thinks_its_a_good_idea_to_make_this/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/chrome/comments/1yz5nfl/since_google_thinks_its_a_good_idea_to_make_this/</guid>
+      <comments>https://www.reddit.com/r/chrome/comments/1yz5nfl/since_google_thinks_its_a_good_idea_to_make_this/</comments>
+      <pubDate>Fri, 01 Jan 2027 21:41:44 +0000</pubDate>
+      <dc:creator>u/soldi333r</dc:creator>
+      <category>Discussion</category>
+      <description>Since Google thinks it’s a good idea to make this toggle available only to users in California, you can enable it globally through Chrome Flags instead.</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/3ews0mlzx5bi1.jpeg" alt="Since Google thinks it’s a good idea to make this toggle available only to users in California, you can enable it globally through Chrome Flags instead."></p>
+<p><a href="https://www.reddit.com/r/chrome/comments/1yz5nfl/since_google_thinks_its_a_good_idea_to_make_this/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/3ews0mlzx5bi1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/3ews0mlzx5bi1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/3ews0mlzx5bi1.jpeg"/>
+    </item>
+    <item>
+      <title>Chrome adds a data opt-out switch in California</title>
+      <link>https://www.reddit.com/r/chrome/comments/1yx58l3/chrome_adds_a_data_optout_switch_in_california/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/chrome/comments/1yx58l3/chrome_adds_a_data_optout_switch_in_california/</guid>
+      <comments>https://www.reddit.com/r/chrome/comments/1yx58l3/chrome_adds_a_data_optout_switch_in_california/</comments>
+      <pubDate>Wed, 30 Dec 2026 08:38:50 +0000</pubDate>
+      <dc:creator>u/hpdewilde</dc:creator>
+      <category>News</category>
+      <description>Chrome adds a data opt-out switch in California</description>
+      <content:encoded><![CDATA[<p><a href="https://browsers.to/news/chrome-california-opt-out-setting">browsers.to</a></p>
+<p><a href="https://www.reddit.com/r/chrome/comments/1yx58l3/chrome_adds_a_data_optout_switch_in_california/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Any extention/addon/tool for enchancing the youtube videos quality?</title>
+      <link>https://www.reddit.com/r/chrome/comments/1yvycel/any_extentionaddontool_for_enchancing_the_youtube/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/chrome/comments/1yvycel/any_extentionaddontool_for_enchancing_the_youtube/</guid>
+      <comments>https://www.reddit.com/r/chrome/comments/1yvycel/any_extentionaddontool_for_enchancing_the_youtube/</comments>
+      <pubDate>Mon, 28 Dec 2026 22:06:06 +0000</pubDate>
+      <dc:creator>u/Fearless-Day7420</dc:creator>
+      <category>Discussion</category>
+      <description>Something easy to apply as extention, without downloading the videos.I tried Video Quality Enhancer, NextVid and I'm not satisfied at all, for few years older videos they didn't help even a bit. Thank you in advance</description>
+      <content:encoded><![CDATA[<p>Something easy to apply as extention, without downloading the videos.I tried Video Quality Enhancer, NextVid and I&#x27;m not satisfied at all, for few years older videos they didn&#x27;t help even a bit. Thank you in advance</p>
+<p><a href="https://www.reddit.com/r/chrome/comments/1yvycel/any_extentionaddontool_for_enchancing_the_youtube/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Google changing the search results</title>
+      <link>https://www.reddit.com/r/chrome/comments/1yuaz9q/google_changing_the_search_results/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/chrome/comments/1yuaz9q/google_changing_the_search_results/</guid>
+      <comments>https://www.reddit.com/r/chrome/comments/1yuaz9q/google_changing_the_search_results/</comments>
+      <pubDate>Sat, 26 Dec 2026 21:26:55 +0000</pubDate>
+      <dc:creator>u/Adept-Air2099</dc:creator>
+      <category>Discussion</category>
+      <description>When doing a search the page refreshs changing the results. Obviously the first batch of results is better or I wouldn't be complaining about it. It just vanishes with the good links in 1 second.
+
+I think that the AI is trying to give an answer and therefore remove the links to put it in the AI block. But for some results the AI can't load the answer and just vanish with the important links.
+
+Do you know how to fix or even disable the AI answer? This is pissing me off</description>
+      <content:encoded><![CDATA[<p>When doing a search the page refreshs changing the results. Obviously the first batch of results is better or I wouldn&#x27;t be complaining about it. It just vanishes with the good links in 1 second.</p>
+<p>I think that the AI is trying to give an answer and therefore remove the links to put it in the AI block. But for some results the AI can&#x27;t load the answer and just vanish with the important links.</p>
+<p>Do you know how to fix or even disable the AI answer? This is pissing me off</p>
+<p><a href="https://www.reddit.com/r/chrome/comments/1yuaz9q/google_changing_the_search_results/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How can I decide which file name is kept when downloading with addons?</title>
+      <link>https://www.reddit.com/r/chrome/comments/1yywmvd/how_can_i_decide_which_file_name_is_kept_when/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/chrome/comments/1yywmvd/how_can_i_decide_which_file_name_is_kept_when/</guid>
+      <comments>https://www.reddit.com/r/chrome/comments/1yywmvd/how_can_i_decide_which_file_name_is_kept_when/</comments>
+      <pubDate>Fri, 01 Jan 2027 15:18:06 +0000</pubDate>
+      <dc:creator>u/Willibaldchad</dc:creator>
+      <category>Troubleshooting | Windows</category>
+      <description>I use Imageeye and any other downloader for videos and the other downloads the pictures of a site.
+
+The add-ons are really good, but Imageeye somehow overwrites the file name to a random name that has nothing to do with the URL or the title of the tab. But this could be nice to have. How can I stop Imageeye being the priority?
+
+I do not see the pattern because sometimes ImageI is not the one renaming files, but it's the one being renamed.
+
+There's kind of priority going on and I do not know how to have that priority. Maybe it's because it's one of the first add-ons. I think this could be the reason.
+
+And now it's too inconsistent. I need help here. It's quite annoying because I need to switch tabs all the time and turn it off and turn it on again. And when I turn it on and recent downloads get renamed too. So it's including rating, clicking. It's very annoying. And I'm curious too what is the pattern. How can I avoid that?</description>
+      <content:encoded><![CDATA[<p>I use Imageeye and any other downloader for videos and the other downloads the pictures of a site.</p>
+<p>The add-ons are really good, but Imageeye somehow overwrites the file name to a random name that has nothing to do with the URL or the title of the tab. But this could be nice to have. How can I stop Imageeye being the priority?</p>
+<p>I do not see the pattern because sometimes ImageI is not the one renaming files, but it&#x27;s the one being renamed.</p>
+<p>There&#x27;s kind of priority going on and I do not know how to have that priority. Maybe it&#x27;s because it&#x27;s one of the first add-ons. I think this could be the reason.</p>
+<p>And now it&#x27;s too inconsistent. I need help here. It&#x27;s quite annoying because I need to switch tabs all the time and turn it off and turn it on again. And when I turn it on and recent downloads get renamed too. So it&#x27;s including rating, clicking. It&#x27;s very annoying. And I&#x27;m curious too what is the pattern. How can I avoid that?</p>
+<p><a href="https://www.reddit.com/r/chrome/comments/1yywmvd/how_can_i_decide_which_file_name_is_kept_when/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>All my tabs on android disappeared</title>
+      <link>https://www.reddit.com/r/chrome/comments/1yydde3/all_my_tabs_on_android_disappeared/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/chrome/comments/1yydde3/all_my_tabs_on_android_disappeared/</guid>
+      <comments>https://www.reddit.com/r/chrome/comments/1yydde3/all_my_tabs_on_android_disappeared/</comments>
+      <pubDate>Thu, 31 Dec 2026 20:29:38 +0000</pubDate>
+      <dc:creator>u/kingxfmischief</dc:creator>
+      <category>Troubleshooting | Android</category>
+      <description>This has happened before, but ALWAYS the tabs were saved in my tabs section. This time they aren't and I could only restore a handful from "recently closed tabs" and am missing a TON of tabs. Including all my resume and job related tabs that I needed because I was literally starting a job search Saturday. I don't know what to do or how to get these tabs back.</description>
+      <content:encoded><![CDATA[<p>This has happened before, but ALWAYS the tabs were saved in my tabs section. This time they aren&#x27;t and I could only restore a handful from &quot;recently closed tabs&quot; and am missing a TON of tabs. Including all my resume and job related tabs that I needed because I was literally starting a job search Saturday. I don&#x27;t know what to do or how to get these tabs back.</p>
+<p><a href="https://www.reddit.com/r/chrome/comments/1yydde3/all_my_tabs_on_android_disappeared/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Chrome Image Results Filtered to FB/IG/TikTok (Android app)</title>
+      <link>https://www.reddit.com/r/chrome/comments/1yuns7i/chrome_image_results_filtered_to_fbigtiktok/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/chrome/comments/1yuns7i/chrome_image_results_filtered_to_fbigtiktok/</guid>
+      <comments>https://www.reddit.com/r/chrome/comments/1yuns7i/chrome_image_results_filtered_to_fbigtiktok/</comments>
+      <pubDate>Sun, 27 Dec 2026 08:49:02 +0000</pubDate>
+      <dc:creator>u/evil_as_skeletor</dc:creator>
+      <category>Troubleshooting | Android</category>
+      <description>Chrome Image Results Filtered to FB/IG/TikTok (Android app)</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/chrome-image-results-filtered-to-fb-ig-tiktok-android-app-v0-panrns8kf2ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=695ffe2d08780cc6521b5a2ef9a6b9966b8a571d" alt="Chrome Image Results Filtered to FB/IG/TikTok (Android app)"></p>
+<p><a href="https://www.reddit.com/r/chrome/comments/1yuns7i/chrome_image_results_filtered_to_fbigtiktok/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/chrome-image-results-filtered-to-fb-ig-tiktok-android-app-v0-panrns8kf2ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=695ffe2d08780cc6521b5a2ef9a6b9966b8a571d" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/chrome-image-results-filtered-to-fb-ig-tiktok-android-app-v0-panrns8kf2ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=695ffe2d08780cc6521b5a2ef9a6b9966b8a571d" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/chrome-image-results-filtered-to-fb-ig-tiktok-android-app-v0-panrns8kf2ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=695ffe2d08780cc6521b5a2ef9a6b9966b8a571d"/>
+    </item>
+    <item>
+      <title>Chrome takes 30-40 seconds to load Google websites after a cold boot</title>
+      <link>https://www.reddit.com/r/chrome/comments/1yyo26w/chrome_takes_3040_seconds_to_load_google_websites/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/chrome/comments/1yyo26w/chrome_takes_3040_seconds_to_load_google_websites/</guid>
+      <comments>https://www.reddit.com/r/chrome/comments/1yyo26w/chrome_takes_3040_seconds_to_load_google_websites/</comments>
+      <pubDate>Fri, 01 Jan 2027 06:40:50 +0000</pubDate>
+      <dc:creator>u/bir002</dc:creator>
+      <category>Troubleshooting | Windows</category>
+      <description>Facing a strange issue with Chrome on my HP Omen (Windows 10 22H2).
+
+After the laptop has been shut down for 30+ minutes or overnight, Google websites (Google Search, Gmail, accounts.google.com) take 20–40 seconds to load.
+
+Other websites like Reddit, ChatGPT and LinkedIn load instantly. Microsoft Edge also works perfectly.
+
+Already tried:
+
+Complete Chrome reinstall.
+
+Deleted all Chrome data (Local &amp; Roaming AppData).
+
+Fresh Chrome profile.
+
+Disabled all extensions.
+
+Nothing has fixed it.
+
+Has anyone experienced this or have suggestions beyond the usual troubleshooting steps?</description>
+      <content:encoded><![CDATA[<p>Facing a strange issue with Chrome on my HP Omen (Windows 10 22H2).</p>
+<p>After the laptop has been shut down for 30+ minutes or overnight, Google websites (Google Search, Gmail, accounts.google.com) take 20–40 seconds to load.</p>
+<p>Other websites like Reddit, ChatGPT and LinkedIn load instantly. Microsoft Edge also works perfectly.</p>
+<p>Already tried:</p>
+<p>Complete Chrome reinstall.</p>
+<p>Deleted all Chrome data (Local &amp; Roaming AppData).</p>
+<p>Fresh Chrome profile.</p>
+<p>Disabled all extensions.</p>
+<p>Nothing has fixed it.</p>
+<p>Has anyone experienced this or have suggestions beyond the usual troubleshooting steps?</p>
+<p><a href="https://www.reddit.com/r/chrome/comments/1yyo26w/chrome_takes_3040_seconds_to_load_google_websites/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

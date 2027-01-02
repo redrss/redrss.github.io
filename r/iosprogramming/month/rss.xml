@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/iOSProgramming: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/iOSProgramming/top/?t=month</link>
+    <description>The highest-scoring posts on r/iOSProgramming over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/iOSProgramming</category>
+    <lastBuildDate>Fri, 01 Jan 2027 21:15:36 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/iosprogramming/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Publishing on Google Play made me appreciate how sane the App Store is</title>
+      <link>https://www.reddit.com/r/iOSProgramming/comments/1ydyk1d/publishing_on_google_play_made_me_appreciate_how/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/iOSProgramming/comments/1ydyk1d/publishing_on_google_play_made_me_appreciate_how/</guid>
+      <comments>https://www.reddit.com/r/iOSProgramming/comments/1ydyk1d/publishing_on_google_play_made_me_appreciate_how/</comments>
+      <pubDate>Sun, 06 Dec 2026 02:13:39 +0000</pubDate>
+      <dc:creator>u/Interesting-Raise900</dc:creator>
+      <category>Discussion</category>
+      <description>I used to complain about the App Store like everyone else. The $99 yearly fee, App Review, all the little rules. Then I published the Android version of my app on Google Play, and now I have a new appreciation for how reasonable Apple actually is.
+
+I built a small tennis app by myself. The iOS version went through testing and review without much drama. Some friends liked it, and a few Android users asked if I could make an Android version too.
+
+Google Play only charges a one-time $25 fee, so I thought, why not? That $25 turned out to be the cheapest part of the whole experience.
+
+For a new personal developer account, Google requires a closed test with at least 12 testers for 14 days before you can apply for production access. I am not a very social person, so finding 12 real humans was honestly harder than building the Android version.
+
+I first recruited people through a small WeChat group. After a week I had 9 names, but one person never showed up and another was an iPhone user who joined by mistake. So I really had 7.
+
+Then I found a few subreddits where indie developers test each other's apps. For several days I joined other people's testing groups and downloaded more than a dozen very random apps. In return, my testing group grew to 30+ people, which was good because some testers always disappear or run into technical problems. Even two of my original seven never managed to complete the test.
+
+Those 14 days felt very long. With iOS, I could test the app myself, submit it, and move on. TestFlight is there if you want it, but Apple does not force you to recruit a small village before you are allowed to publish.
+
+The closed test finally finished, production approval came through, and the Android app went live on November 21. I was relieved.
+
+Then I noticed my home address was publicly displayed in my Google Play listing.
+
+At first I thought only I could see it because I was logged in. Nope. For a personal developer, Google shows your name, email, phone number, and address. This is where I really started missing Apple. As an individual developer on the App Store, basically your name is shown. Apple does not publish where you live.
+
+I looked for a simple fix. A PO Box was not enough. A virtual address was not enough either, at least not for my situation. The practical solution was to form a real company and use a business address instead of my home address.
+
+So I formed an LLC. That meant choosing a company name, applying for an EIN, getting a business address and domain, applying for a DUNS number, opening a business bank account, and paying yearly maintenance costs. The money was a little over $200 a year, but the process took about a month and a lot of patience.
+
+I also bought a Pixel 10 for Android testing, which was another $800 before tax. So much for Google Play being the cheap option.
+
+Apple is definitely not perfect. I still do not love paying $99 every year, and App Review can be frustrating. But after this experience, the App Store feels much more humane to me. One person can build an app, test it, submit it, and publish it without recruiting 12 testers or putting their home address on the internet.
+
+The funny part is that I posted an earlier version of this story in an Android developer subreddit, and it was downvoted pretty quickly. Many people there seemed to think Google's rules are completely reasonable. I understand the anti-spam argument for testing, but publishing a personal developer's home address? I still cannot understand that one. Maybe they are just used to it, or maybe many of them use company accounts and never had to deal with it.
+
+Has anyone else here published on both stores and had the same feeling?</description>
+      <content:encoded><![CDATA[<p>I used to complain about the App Store like everyone else. The $99 yearly fee, App Review, all the little rules. Then I published the Android version of my app on Google Play, and now I have a new appreciation for how reasonable Apple actually is.</p>
+<p>I built a small tennis app by myself. The iOS version went through testing and review without much drama. Some friends liked it, and a few Android users asked if I could make an Android version too.</p>
+<p>Google Play only charges a one-time $25 fee, so I thought, why not? That $25 turned out to be the cheapest part of the whole experience.</p>
+<p>For a new personal developer account, Google requires a closed test with at least 12 testers for 14 days before you can apply for production access. I am not a very social person, so finding 12 real humans was honestly harder than building the Android version.</p>
+<p>I first recruited people through a small WeChat group. After a week I had 9 names, but one person never showed up and another was an iPhone user who joined by mistake. So I really had 7.</p>
+<p>Then I found a few subreddits where indie developers test each other&#x27;s apps. For several days I joined other people&#x27;s testing groups and downloaded more than a dozen very random apps. In return, my testing group grew to 30+ people, which was good because some testers always disappear or run into technical problems. Even two of my original seven never managed to complete the test.</p>
+<p>Those 14 days felt very long. With iOS, I could test the app myself, submit it, and move on. TestFlight is there if you want it, but Apple does not force you to recruit a small village before you are allowed to publish.</p>
+<p>The closed test finally finished, production approval came through, and the Android app went live on November 21. I was relieved.</p>
+<p>Then I noticed my home address was publicly displayed in my Google Play listing.</p>
+<p>At first I thought only I could see it because I was logged in. Nope. For a personal developer, Google shows your name, email, phone number, and address. This is where I really started missing Apple. As an individual developer on the App Store, basically your name is shown. Apple does not publish where you live.</p>
+<p>I looked for a simple fix. A PO Box was not enough. A virtual address was not enough either, at least not for my situation. The practical solution was to form a real company and use a business address instead of my home address.</p>
+<p>So I formed an LLC. That meant choosing a company name, applying for an EIN, getting a business address and domain, applying for a DUNS number, opening a business bank account, and paying yearly maintenance costs. The money was a little over $200 a year, but the process took about a month and a lot of patience.</p>
+<p>I also bought a Pixel 10 for Android testing, which was another $800 before tax. So much for Google Play being the cheap option.</p>
+<p>Apple is definitely not perfect. I still do not love paying $99 every year, and App Review can be frustrating. But after this experience, the App Store feels much more humane to me. One person can build an app, test it, submit it, and publish it without recruiting 12 testers or putting their home address on the internet.</p>
+<p>The funny part is that I posted an earlier version of this story in an Android developer subreddit, and it was downvoted pretty quickly. Many people there seemed to think Google&#x27;s rules are completely reasonable. I understand the anti-spam argument for testing, but publishing a personal developer&#x27;s home address? I still cannot understand that one. Maybe they are just used to it, or maybe many of them use company accounts and never had to deal with it.</p>
+<p>Has anyone else here published on both stores and had the same feeling?</p>
+<p><a href="https://www.reddit.com/r/iOSProgramming/comments/1ydyk1d/publishing_on_google_play_made_me_appreciate_how/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>A look back on 2026, and a new rule on AI-written content for 2027</title>
+      <link>https://www.reddit.com/r/iOSProgramming/comments/1yxga0p/a_look_back_on_2026_and_a_new_rule_on_aiwritten/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/iOSProgramming/comments/1yxga0p/a_look_back_on_2026_and_a_new_rule_on_aiwritten/</guid>
+      <comments>https://www.reddit.com/r/iOSProgramming/comments/1yxga0p/a_look_back_on_2026_and_a_new_rule_on_aiwritten/</comments>
+      <pubDate>Wed, 30 Dec 2026 17:40:07 +0000</pubDate>
+      <dc:creator>u/webtechmonkey</dc:creator>
+      <description>AI became a much bigger part of our day-to-day lives as developers this year, and the door is more open to new developers than ever. About 30,000 users joined the subreddit in the last 12 months, though total visits dipped to 16.3 million from 19.6 million the year before.
+
+Comment volume was down slightly, but the amount of content we removed went up substantially.
+
+This has always been a fairly low-touch subreddit to moderate. It helps that we're not a divisive or political community, and that many of you report things that don't belong. Thank you for that.
+
+Being a programming community, though, we're not immune to AI misuse. We've seen an uptick in AI-written posts filled with AI-written replies, including agents posing as regular members to promote an app, site, or service. This subreddit won't thrive if that becomes the norm.
+
+So we're introducing Rule 8: Content must be written by a human, and we'll be enforcing it more aggressively in 2027.
+
+Two things we hear often:
+
+"I wrote it, AI just polished it." This isn't allowed. We'd rather read your rough draft.
+
+"I used AI to translate." We know English isn't everyone's first language, but this isn't allowed either. Imperfect English is welcome here.
+
+If you see something that looks AI-written, please report it.</description>
+      <content:encoded><![CDATA[<p>AI became a much bigger part of our day-to-day lives as developers this year, and the door is more open to new developers than ever. About 30,000 users joined the subreddit in the last 12 months, though total visits dipped to 16.3 million from 19.6 million the year before.</p>
+<p>Comment volume was down slightly, but the amount of content we removed went up substantially.</p>
+<p>This has always been a fairly low-touch subreddit to moderate. It helps that we&#x27;re not a divisive or political community, and that many of you report things that don&#x27;t belong. Thank you for that.</p>
+<p>Being a programming community, though, we&#x27;re not immune to AI misuse. We&#x27;ve seen an uptick in AI-written posts filled with AI-written replies, including agents posing as regular members to promote an app, site, or service. This subreddit won&#x27;t thrive if that becomes the norm.</p>
+<p>So we&#x27;re introducing Rule 8: Content must be written by a human, and we&#x27;ll be enforcing it more aggressively in 2027.</p>
+<p>Two things we hear often:</p>
+<p>&quot;I wrote it, AI just polished it.&quot; This isn&#x27;t allowed. We&#x27;d rather read your rough draft.</p>
+<p>&quot;I used AI to translate.&quot; We know English isn&#x27;t everyone&#x27;s first language, but this isn&#x27;t allowed either. Imperfect English is welcome here.</p>
+<p>If you see something that looks AI-written, please report it.</p>
+<p><a href="https://www.reddit.com/r/iOSProgramming/comments/1yxga0p/a_look_back_on_2026_and_a_new_rule_on_aiwritten/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Everyone Can Build an App Now. Most People Still Won’t. Why Human Motivation, Discovery and the Pleasure of Using Software Still Matter.</title>
+      <link>https://www.reddit.com/r/iOSProgramming/comments/1yma4ev/everyone_can_build_an_app_now_most_people_still/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/iOSProgramming/comments/1yma4ev/everyone_can_build_an_app_now_most_people_still/</guid>
+      <comments>https://www.reddit.com/r/iOSProgramming/comments/1yma4ev/everyone_can_build_an_app_now_most_people_still/</comments>
+      <pubDate>Wed, 16 Dec 2026 13:52:52 +0000</pubDate>
+      <dc:creator>u/MY79</dc:creator>
+      <category>Article</category>
+      <description>Everyone Can Build an App Now. Most People Still Won’t. Why Human Motivation, Discovery and the Pleasure of Using Software Still Matter.</description>
+      <content:encoded><![CDATA[<p><a href="https://macanorak.com/just-because-you-can-build-an-app-doesnt-mean-you-want-to/">macanorak.com</a></p>
+<p><a href="https://www.reddit.com/r/iOSProgramming/comments/1yma4ev/everyone_can_build_an_app_now_most_people_still/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Reducing iOS simulator memory usage from 2.6 GB to 500 MB without breaking app functionality</title>
+      <link>https://www.reddit.com/r/iOSProgramming/comments/1ymd933/reducing_ios_simulator_memory_usage_from_26_gb_to/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/iOSProgramming/comments/1ymd933/reducing_ios_simulator_memory_usage_from_26_gb_to/</guid>
+      <comments>https://www.reddit.com/r/iOSProgramming/comments/1ymd933/reducing_ios_simulator_memory_usage_from_26_gb_to/</comments>
+      <pubDate>Wed, 16 Dec 2026 16:06:47 +0000</pubDate>
+      <dc:creator>u/interlap</dc:creator>
+      <category>Discussion</category>
+      <description>I’m the developer of simslim, an open source CLI that reduces iOS simulator resource usage by disabling unnecessary system services.
+
+The biggest problem with this approach is that some app features might stop working if they rely on those services.
+
+I’ve been experimenting with a new mode that starts services when your app needs them and shuts them down after 30 seconds of inactivity.
+
+In my tests, an iOS 27.3 simulator uses around 500 MB of RAM instead of 2.6 GB, with all the services that work on a stock simulator still working.
+
+The new mode is available in simslim 0.17.0 and supports iOS 18.5 and newer.
+
+To try it:brew install mobai-app/tap/simslimsimslim auto &lt;udid&gt;
+
+It’s still experimental, so I’d love to get some feedback from people trying it with their own apps.
+
+https://github.com/MobAI-App/simslim</description>
+      <content:encoded><![CDATA[<p>I’m the developer of simslim, an open source CLI that reduces iOS simulator resource usage by disabling unnecessary system services.</p>
+<p>The biggest problem with this approach is that some app features might stop working if they rely on those services.</p>
+<p>I’ve been experimenting with a new mode that starts services when your app needs them and shuts them down after 30 seconds of inactivity.</p>
+<p>In my tests, an iOS 27.3 simulator uses around 500 MB of RAM instead of 2.6 GB, with all the services that work on a stock simulator still working.</p>
+<p>The new mode is available in simslim 0.17.0 and supports iOS 18.5 and newer.</p>
+<p>To try it:brew install mobai-app/tap/simslimsimslim auto &lt;udid&gt;</p>
+<p>It’s still experimental, so I’d love to get some feedback from people trying it with their own apps.</p>
+<p>https://github.com/MobAI-App/simslim</p>
+<p><a href="https://www.reddit.com/r/iOSProgramming/comments/1ymd933/reducing_ios_simulator_memory_usage_from_26_gb_to/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Open source cloud iOS, Android, and macOS simulators for coding agents</title>
+      <link>https://www.reddit.com/r/iOSProgramming/comments/1ynbhan/open_source_cloud_ios_android_and_macos/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/iOSProgramming/comments/1ynbhan/open_source_cloud_ios_android_and_macos/</guid>
+      <comments>https://www.reddit.com/r/iOSProgramming/comments/1ynbhan/open_source_cloud_ios_android_and_macos/</comments>
+      <pubDate>Thu, 17 Dec 2026 19:35:31 +0000</pubDate>
+      <dc:creator>u/utpalnadiger</dc:creator>
+      <category>Solved!</category>
+      <description>Open source cloud iOS, Android, and macOS simulators for coding agents</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/bssnt6kq968i1.png" alt="Open source cloud iOS, Android, and macOS simulators for coding agents"></p>
+<p><a href="https://www.reddit.com/r/iOSProgramming/comments/1ynbhan/open_source_cloud_ios_android_and_macos/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/bssnt6kq968i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/bssnt6kq968i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/bssnt6kq968i1.png"/>
+    </item>
+    <item>
+      <title>California's age law (AB 1043) starts January 1: what it asks from a small app, and what Apple's API really gives you</title>
+      <link>https://www.reddit.com/r/iOSProgramming/comments/1ysn764/californias_age_law_ab_1043_starts_january_1_what/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/iOSProgramming/comments/1ysn764/californias_age_law_ab_1043_starts_january_1_what/</guid>
+      <comments>https://www.reddit.com/r/iOSProgramming/comments/1ysn764/californias_age_law_ab_1043_starts_january_1_what/</comments>
+      <pubDate>Thu, 24 Dec 2026 14:42:17 +0000</pubDate>
+      <dc:creator>u/djawed_12</dc:creator>
+      <category>Article</category>
+      <description>I went through this for our own apps this week. It isn't only for social networks. One law firm (Troutman) writes that a weather app "faces the same signal reception obligation as a social media platform", and none of the four law firm write-ups I read mentions an exemption for small developers or for apps rated 4+. I'm not a lawyer, so check your own case.
+
+What it asks: when someone in California downloads and launches your app, request their age bracket from the phone. Under 13, 13 to 15, 16 to 17, or 18 and over. You don't check any ID, and California has no parental consent rule (Texas does, and there the store handles it).
+
+What you get on iOS:
+
+isEligibleForAgeFeatures in the DeclaredAgeRange framework (iOS 26.2 SDK) is true when the person is in a region that requires the check, so you don't keep a list of states yourself.
+
+isEligibleForAgeFeatures in the DeclaredAgeRange framework (iOS 26.2 SDK) is true when the person is in a region that requires the check, so you don't keep a list of states yourself.
+
+When it's true, requestAgeRange(ageGates: 13, 16, 18, in: viewController) gives you a lower and an upper bound. Never a birth date.
+
+When it's true, requestAgeRange(ageGates: 13, 16, 18, in: viewController) gives you a lower and an upper bound. Never a birth date.
+
+Apple updated its page on December 23. For California the API needs iOS 27.3, and sharing is only automatic for Apple Accounts created from January 1, 2027. With an older account, expect a prompt and maybe a no, so you need a path for "no idea how old this person is".
+
+Apple updated its page on December 23. For California the API needs iOS 27.3, and sharing is only automatic for Apple Accounts created from January 1, 2027. With an older account, expect a prompt and maybe a no, so you need a path for "no idea how old this person is".
+
+You have to add the Declared Age Range capability. App Review itself doesn't change, Apple says so on the same page.
+
+You have to add the Declared Age Range capability. App Review itself doesn't change, Apple says so on the same page.
+
+Dates: January 1 for new downloads. July 1 for people who already had your app, if you've updated it since January 2026. It's up to $2,500 per affected child, $7,500 if it's intentional, and only the attorney general can go after you.
+
+The part the articles skip is what you do with the answer in a small app with no account and no ads. The simplest reading I found is to turn off analytics and ad identifiers for anyone under 16 and say it in the privacy policy.
+
+Disclosure, I make ASO Gauge and the longer version is on its blog, with the function (it compiles on Xcode 26.3), the Android side and every source: https://asogauge.com/blog/ab-1043-app-developers/
+
+Has anyone here shipped it already? I'd like to know what requestAgeRange shows to someone with an older account, the docs are vague about it.</description>
+      <content:encoded><![CDATA[<p>I went through this for our own apps this week. It isn&#x27;t only for social networks. One law firm (Troutman) writes that a weather app &quot;faces the same signal reception obligation as a social media platform&quot;, and none of the four law firm write-ups I read mentions an exemption for small developers or for apps rated 4+. I&#x27;m not a lawyer, so check your own case.</p>
+<p>What it asks: when someone in California downloads and launches your app, request their age bracket from the phone. Under 13, 13 to 15, 16 to 17, or 18 and over. You don&#x27;t check any ID, and California has no parental consent rule (Texas does, and there the store handles it).</p>
+<p>What you get on iOS:</p>
+<p>isEligibleForAgeFeatures in the DeclaredAgeRange framework (iOS 26.2 SDK) is true when the person is in a region that requires the check, so you don&#x27;t keep a list of states yourself.</p>
+<p>isEligibleForAgeFeatures in the DeclaredAgeRange framework (iOS 26.2 SDK) is true when the person is in a region that requires the check, so you don&#x27;t keep a list of states yourself.</p>
+<p>When it&#x27;s true, requestAgeRange(ageGates: 13, 16, 18, in: viewController) gives you a lower and an upper bound. Never a birth date.</p>
+<p>When it&#x27;s true, requestAgeRange(ageGates: 13, 16, 18, in: viewController) gives you a lower and an upper bound. Never a birth date.</p>
+<p>Apple updated its page on December 23. For California the API needs iOS 27.3, and sharing is only automatic for Apple Accounts created from January 1, 2027. With an older account, expect a prompt and maybe a no, so you need a path for &quot;no idea how old this person is&quot;.</p>
+<p>Apple updated its page on December 23. For California the API needs iOS 27.3, and sharing is only automatic for Apple Accounts created from January 1, 2027. With an older account, expect a prompt and maybe a no, so you need a path for &quot;no idea how old this person is&quot;.</p>
+<p>You have to add the Declared Age Range capability. App Review itself doesn&#x27;t change, Apple says so on the same page.</p>
+<p>You have to add the Declared Age Range capability. App Review itself doesn&#x27;t change, Apple says so on the same page.</p>
+<p>Dates: January 1 for new downloads. July 1 for people who already had your app, if you&#x27;ve updated it since January 2026. It&#x27;s up to $2,500 per affected child, $7,500 if it&#x27;s intentional, and only the attorney general can go after you.</p>
+<p>The part the articles skip is what you do with the answer in a small app with no account and no ads. The simplest reading I found is to turn off analytics and ad identifiers for anyone under 16 and say it in the privacy policy.</p>
+<p>Disclosure, I make ASO Gauge and the longer version is on its blog, with the function (it compiles on Xcode 26.3), the Android side and every source: https://asogauge.com/blog/ab-1043-app-developers/</p>
+<p>Has anyone here shipped it already? I&#x27;d like to know what requestAgeRange shows to someone with an older account, the docs are vague about it.</p>
+<p><a href="https://www.reddit.com/r/iOSProgramming/comments/1ysn764/californias_age_law_ab_1043_starts_january_1_what/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Xcode 27.3 is out already.</title>
+      <link>https://www.reddit.com/r/iOSProgramming/comments/1ykv3oh/xcode_273_is_out_already/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/iOSProgramming/comments/1ykv3oh/xcode_273_is_out_already/</guid>
+      <comments>https://www.reddit.com/r/iOSProgramming/comments/1ykv3oh/xcode_273_is_out_already/</comments>
+      <pubDate>Mon, 14 Dec 2026 19:02:09 +0000</pubDate>
+      <dc:creator>u/SnowPudgy</dc:creator>
+      <category>News</category>
+      <description>FYI Xcode 27.3 is out already.</description>
+      <content:encoded><![CDATA[<p>FYI Xcode 27.3 is out already.</p>
+<p><a href="https://www.reddit.com/r/iOSProgramming/comments/1ykv3oh/xcode_273_is_out_already/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Launch.storyboard for Duo?</title>
+      <link>https://www.reddit.com/r/iOSProgramming/comments/1yiilca/launchstoryboard_for_duo/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/iOSProgramming/comments/1yiilca/launchstoryboard_for_duo/</guid>
+      <comments>https://www.reddit.com/r/iOSProgramming/comments/1yiilca/launchstoryboard_for_duo/</comments>
+      <pubDate>Fri, 11 Dec 2026 18:24:10 +0000</pubDate>
+      <dc:creator>u/ke1in</dc:creator>
+      <category>Question</category>
+      <description>Launch.storyboard for Duo?</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/othdr1du2z6i1.png" alt="Launch.storyboard for Duo?"></p>
+<p><a href="https://www.reddit.com/r/iOSProgramming/comments/1yiilca/launchstoryboard_for_duo/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/othdr1du2z6i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/othdr1du2z6i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/othdr1du2z6i1.png"/>
+    </item>
+    <item>
+      <title>Did you publish your first iOS app under your own name or set up a company?</title>
+      <link>https://www.reddit.com/r/iOSProgramming/comments/1ybxqha/did_you_publish_your_first_ios_app_under_your_own/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/iOSProgramming/comments/1ybxqha/did_you_publish_your_first_ios_app_under_your_own/</guid>
+      <comments>https://www.reddit.com/r/iOSProgramming/comments/1ybxqha/did_you_publish_your_first_ios_app_under_your_own/</comments>
+      <pubDate>Thu, 03 Dec 2026 16:03:19 +0000</pubDate>
+      <dc:creator>u/aka_vexx</dc:creator>
+      <category>Question</category>
+      <description>I’m getting ready to put my first app on the App Store. I live in Romania, and setting up a company feels like a lot of paperwork when I don’t even know yet whether anyone will use the app. At the same time, I’d prefer to have a brand name on the listing.
+
+What did you do for your first app? Did you use your own name, a company you already had, or set one up just for the app? Would you do it the same way again?</description>
+      <content:encoded><![CDATA[<p>I’m getting ready to put my first app on the App Store. I live in Romania, and setting up a company feels like a lot of paperwork when I don’t even know yet whether anyone will use the app. At the same time, I’d prefer to have a brand name on the listing.</p>
+<p>What did you do for your first app? Did you use your own name, a company you already had, or set one up just for the app? Would you do it the same way again?</p>
+<p><a href="https://www.reddit.com/r/iOSProgramming/comments/1ybxqha/did_you_publish_your_first_ios_app_under_your_own/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Apple approved my Zsh terminal app in just 3 minutes???</title>
+      <link>https://www.reddit.com/r/iOSProgramming/comments/1yji86k/apple_approved_my_zsh_terminal_app_in_just_3/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/iOSProgramming/comments/1yji86k/apple_approved_my_zsh_terminal_app_in_just_3/</guid>
+      <comments>https://www.reddit.com/r/iOSProgramming/comments/1yji86k/apple_approved_my_zsh_terminal_app_in_just_3/</comments>
+      <pubDate>Sun, 13 Dec 2026 00:43:39 +0000</pubDate>
+      <dc:creator>u/LunariSpring</dc:creator>
+      <category>Discussion</category>
+      <description>Apple approved my Zsh terminal app in just 3 minutes???</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/apple-approved-my-zsh-terminal-app-in-just-3-minutes-v0-iysow2c3487i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=c3f3892014a6d627b0f5b05501c6bb0afda1bc2d" alt="Apple approved my Zsh terminal app in just 3 minutes???"></p>
+<p><a href="https://www.reddit.com/r/iOSProgramming/comments/1yji86k/apple_approved_my_zsh_terminal_app_in_just_3/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/apple-approved-my-zsh-terminal-app-in-just-3-minutes-v0-iysow2c3487i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=c3f3892014a6d627b0f5b05501c6bb0afda1bc2d" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/apple-approved-my-zsh-terminal-app-in-just-3-minutes-v0-iysow2c3487i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=c3f3892014a6d627b0f5b05501c6bb0afda1bc2d" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/apple-approved-my-zsh-terminal-app-in-just-3-minutes-v0-iysow2c3487i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=c3f3892014a6d627b0f5b05501c6bb0afda1bc2d"/>
+    </item>
+  </channel>
+</rss>

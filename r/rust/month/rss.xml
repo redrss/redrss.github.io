@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/rust: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/rust/top/?t=month</link>
+    <description>The highest-scoring posts on r/rust over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/rust</category>
+    <lastBuildDate>Sat, 02 Jan 2027 11:07:53 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/rust/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>I just found out NVIDIA is using my Rust crate for one of their CLIs</title>
+      <link>https://www.reddit.com/r/rust/comments/1ycrw3i/i_just_found_out_nvidia_is_using_my_rust_crate/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rust/comments/1ycrw3i/i_just_found_out_nvidia_is_using_my_rust_crate/</guid>
+      <comments>https://www.reddit.com/r/rust/comments/1ycrw3i/i_just_found_out_nvidia_is_using_my_rust_crate/</comments>
+      <pubDate>Fri, 04 Dec 2026 16:04:42 +0000</pubDate>
+      <dc:creator>u/GyulyVGC</dc:creator>
+      <category>🛠️ project</category>
+      <description>Some days ago I saw a post in this sub talking about how vibe-coding is taking away the joy of programming, and today while browsing one of my old crates I noticed something that made me reflect on it.
+
+I saw the download number of my crate (listeners) raising over the past weeks and hitting 1 million, so I started looking at its dependents on GitHub and crates.io and with my surprise I found out that NVIDIA is using it for its NeMo Relay CLI.
+
+Turns out this isn't even directly responsible for the increasing download number of my crate, but still this is one of the little satisfactions of a programmer life.
+
+Then I ask myself if today (with LLMs) people would even consider developing a whole library to solve an existing problem, or if they'd just put in place a quick solution in-house for their specific use case.
+
+The point of the post? No real point, just that I feel like despite I'm still young this is one of the last programming satisfactions of this kind that I experience... hope to be wrong and that new opportunities to find joy in what we do will come up though.</description>
+      <content:encoded><![CDATA[<p>Some days ago I saw a post in this sub talking about how vibe-coding is taking away the joy of programming, and today while browsing one of my old crates I noticed something that made me reflect on it.</p>
+<p>I saw the download number of my crate (listeners) raising over the past weeks and hitting 1 million, so I started looking at its dependents on GitHub and crates.io and with my surprise I found out that NVIDIA is using it for its NeMo Relay CLI.</p>
+<p>Turns out this isn&#x27;t even directly responsible for the increasing download number of my crate, but still this is one of the little satisfactions of a programmer life.</p>
+<p>Then I ask myself if today (with LLMs) people would even consider developing a whole library to solve an existing problem, or if they&#x27;d just put in place a quick solution in-house for their specific use case.</p>
+<p>The point of the post? No real point, just that I feel like despite I&#x27;m still young this is one of the last programming satisfactions of this kind that I experience... hope to be wrong and that new opportunities to find joy in what we do will come up though.</p>
+<p><a href="https://www.reddit.com/r/rust/comments/1ycrw3i/i_just_found_out_nvidia_is_using_my_rust_crate/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Blood and Rattle are the best things to happen to Rust this month.</title>
+      <link>https://www.reddit.com/r/rust/comments/1yv0c64/blood_and_rattle_are_the_best_things_to_happen_to/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rust/comments/1yv0c64/blood_and_rattle_are_the_best_things_to_happen_to/</guid>
+      <comments>https://www.reddit.com/r/rust/comments/1yv0c64/blood_and_rattle_are_the_best_things_to_happen_to/</comments>
+      <pubDate>Sun, 27 Dec 2026 19:12:54 +0000</pubDate>
+      <dc:creator>u/TheAtlasMonkey</dc:creator>
+      <description>The AI bros moved there like flies.. rewriting their old rewrite and benchmarking the void.
+
+I'm the maintainer of the state machines ruby gem, then i wrote the crate when i was learning rust. Every feature i have there, i use it in one of my project or someone does. When it break , my app stop compiling.
+
+Today i received an email from someone asking me if i'm willing to adopt his port o the FSM pattern to the org .
+
+His reason : the blood version is 54x faster than rust...
+
+let that sink... code that flip in 10ns got a speed up of 5400% :D ...
+
+I wish he opened a PR telling me for some double allocation or something i can improve code.</description>
+      <content:encoded><![CDATA[<p>The AI bros moved there like flies.. rewriting their old rewrite and benchmarking the void.</p>
+<p>I&#x27;m the maintainer of the state machines ruby gem, then i wrote the crate when i was learning rust. Every feature i have there, i use it in one of my project or someone does. When it break , my app stop compiling.</p>
+<p>Today i received an email from someone asking me if i&#x27;m willing to adopt his port o the FSM pattern to the org .</p>
+<p>His reason : the blood version is 54x faster than rust...</p>
+<p>let that sink... code that flip in 10ns got a speed up of 5400% :D ...</p>
+<p>I wish he opened a PR telling me for some double allocation or something i can improve code.</p>
+<p><a href="https://www.reddit.com/r/rust/comments/1yv0c64/blood_and_rattle_are_the_best_things_to_happen_to/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>fasterthanlime leaves the rust community; various thoughts on mental health and on AI</title>
+      <link>https://www.reddit.com/r/rust/comments/1yxylna/fasterthanlime_leaves_the_rust_community_various/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rust/comments/1yxylna/fasterthanlime_leaves_the_rust_community_various/</guid>
+      <comments>https://www.reddit.com/r/rust/comments/1yxylna/fasterthanlime_leaves_the_rust_community_various/</comments>
+      <pubDate>Thu, 31 Dec 2026 07:56:28 +0000</pubDate>
+      <dc:creator>u/ZAKMagnus</dc:creator>
+      <description>fasterthanlime leaves the rust community; various thoughts on mental health and on AI</description>
+      <content:encoded><![CDATA[<p><a href="https://fasterthanli.me/articles/where-to-find-me-2027">fasterthanli.me</a></p>
+<p><a href="https://www.reddit.com/r/rust/comments/1yxylna/fasterthanlime_leaves_the_rust_community_various/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Announcing Rust 1.101.0 | Rust Blog</title>
+      <link>https://www.reddit.com/r/rust/comments/1ysmk19/announcing_rust_11010_rust_blog/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rust/comments/1ysmk19/announcing_rust_11010_rust_blog/</guid>
+      <comments>https://www.reddit.com/r/rust/comments/1ysmk19/announcing_rust_11010_rust_blog/</comments>
+      <pubDate>Thu, 24 Dec 2026 14:10:54 +0000</pubDate>
+      <dc:creator>u/epage</dc:creator>
+      <category>🗞️ news</category>
+      <description>Announcing Rust 1.101.0 | Rust Blog</description>
+      <content:encoded><![CDATA[<p><a href="https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/">blog.rust-lang.org</a></p>
+<p><a href="https://www.reddit.com/r/rust/comments/1ysmk19/announcing_rust_11010_rust_blog/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Beating optimized CUDA by 18% with ordinary Rust</title>
+      <link>https://www.reddit.com/r/rust/comments/1yrxcpi/beating_optimized_cuda_by_18_with_ordinary_rust/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rust/comments/1yrxcpi/beating_optimized_cuda_by_18_with_ordinary_rust/</guid>
+      <comments>https://www.reddit.com/r/rust/comments/1yrxcpi/beating_optimized_cuda_by_18_with_ordinary_rust/</comments>
+      <pubDate>Wed, 23 Dec 2026 16:21:53 +0000</pubDate>
+      <dc:creator>u/LegNeato</dc:creator>
+      <description>Beating optimized CUDA by 18% with ordinary Rust</description>
+      <content:encoded><![CDATA[<p><a href="https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/">vectorware.com</a></p>
+<p><a href="https://www.reddit.com/r/rust/comments/1yrxcpi/beating_optimized_cuda_by_18_with_ordinary_rust/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Official Announcement: Rust, Post-Quantum Cryptography, and You</title>
+      <link>https://www.reddit.com/r/rust/comments/1yd5ckz/official_announcement_rust_postquantum/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rust/comments/1yd5ckz/official_announcement_rust_postquantum/</guid>
+      <comments>https://www.reddit.com/r/rust/comments/1yd5ckz/official_announcement_rust_postquantum/</comments>
+      <pubDate>Sat, 05 Dec 2026 01:35:46 +0000</pubDate>
+      <dc:creator>u/noop_noob</dc:creator>
+      <category>🗞️ news</category>
+      <description>Official Announcement: Rust, Post-Quantum Cryptography, and You</description>
+      <content:encoded><![CDATA[<p><a href="https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/">rustfoundation.org</a></p>
+<p><a href="https://www.reddit.com/r/rust/comments/1yd5ckz/official_announcement_rust_postquantum/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>New trait solver is now enabled by default on nightly!</title>
+      <link>https://www.reddit.com/r/rust/comments/1yd3e6o/new_trait_solver_is_now_enabled_by_default_on/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rust/comments/1yd3e6o/new_trait_solver_is_now_enabled_by_default_on/</guid>
+      <comments>https://www.reddit.com/r/rust/comments/1yd3e6o/new_trait_solver_is_now_enabled_by_default_on/</comments>
+      <pubDate>Sat, 05 Dec 2026 00:01:19 +0000</pubDate>
+      <dc:creator>u/tdslll</dc:creator>
+      <category>🗞️ news</category>
+      <description>New trait solver is now enabled by default on nightly!</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/rust-lang/rust/pull/164209">github.com</a></p>
+<p><a href="https://www.reddit.com/r/rust/comments/1yd3e6o/new_trait_solver_is_now_enabled_by_default_on/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>The Rising Cost of Securing hyper.rs</title>
+      <link>https://www.reddit.com/r/rust/comments/1yr518b/the_rising_cost_of_securing_hyperrs/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rust/comments/1yr518b/the_rising_cost_of_securing_hyperrs/</guid>
+      <comments>https://www.reddit.com/r/rust/comments/1yr518b/the_rising_cost_of_securing_hyperrs/</comments>
+      <pubDate>Tue, 22 Dec 2026 16:49:10 +0000</pubDate>
+      <dc:creator>u/seanmonstar</dc:creator>
+      <description>The Rising Cost of Securing hyper.rs</description>
+      <content:encoded><![CDATA[<p><a href="https://seanmonstar.com/blog/rising-cost-of-hyper-security/">seanmonstar.com</a></p>
+<p><a href="https://www.reddit.com/r/rust/comments/1yr518b/the_rising_cost_of_securing_hyperrs/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Did you guys still enjoy software engineering?</title>
+      <link>https://www.reddit.com/r/rust/comments/1yqzgd1/did_you_guys_still_enjoy_software_engineering/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rust/comments/1yqzgd1/did_you_guys_still_enjoy_software_engineering/</guid>
+      <comments>https://www.reddit.com/r/rust/comments/1yqzgd1/did_you_guys_still_enjoy_software_engineering/</comments>
+      <pubDate>Tue, 22 Dec 2026 12:45:50 +0000</pubDate>
+      <dc:creator>u/umuWaifuBeloved</dc:creator>
+      <category>🎙️ discussion</category>
+      <description>Honestly, I've been using Rust for 2 years now, but recently I tried to make an app to make it easier for people to create memories with their loved ones. I was inspired by my own love life most of my motivation comes from that. Other than that, I'm just trying to feel the joy of programming again using Rust, because the job market right now feels so rough.
+
+What about you guys? Does software engineering still feel like home to you?
+
+Sorry for my bad English it's not my native language, i'm Indonesian</description>
+      <content:encoded><![CDATA[<p>Honestly, I&#x27;ve been using Rust for 2 years now, but recently I tried to make an app to make it easier for people to create memories with their loved ones. I was inspired by my own love life most of my motivation comes from that. Other than that, I&#x27;m just trying to feel the joy of programming again using Rust, because the job market right now feels so rough.</p>
+<p>What about you guys? Does software engineering still feel like home to you?</p>
+<p>Sorry for my bad English it&#x27;s not my native language, i&#x27;m Indonesian</p>
+<p><a href="https://www.reddit.com/r/rust/comments/1yqzgd1/did_you_guys_still_enjoy_software_engineering/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>GStreamer migrates their image decoding to Rust</title>
+      <link>https://www.reddit.com/r/rust/comments/1ymzhjk/gstreamer_migrates_their_image_decoding_to_rust/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rust/comments/1ymzhjk/gstreamer_migrates_their_image_decoding_to_rust/</guid>
+      <comments>https://www.reddit.com/r/rust/comments/1ymzhjk/gstreamer_migrates_their_image_decoding_to_rust/</comments>
+      <pubDate>Thu, 17 Dec 2026 10:24:59 +0000</pubDate>
+      <dc:creator>u/Shnatsel</dc:creator>
+      <category>🗞️ news</category>
+      <description>GStreamer migrates their image decoding to Rust</description>
+      <content:encoded><![CDATA[<p><a href="https://centricular.com/devlog/2026-12/imagers/">centricular.com</a></p>
+<p><a href="https://www.reddit.com/r/rust/comments/1ymzhjk/gstreamer_migrates_their_image_decoding_to_rust/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

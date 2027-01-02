@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/cpp_questions: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/cpp_questions/top/?t=month</link>
+    <description>The highest-scoring posts on r/cpp_questions over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/cpp_questions</category>
+    <lastBuildDate>Sat, 02 Jan 2027 13:12:32 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/cpp_questions/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How is a C++ compiler itself written in C++</title>
+      <link>https://www.reddit.com/r/cpp_questions/comments/1ytvuvi/how_is_a_c_compiler_itself_written_in_c/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp_questions/comments/1ytvuvi/how_is_a_c_compiler_itself_written_in_c/</guid>
+      <comments>https://www.reddit.com/r/cpp_questions/comments/1ytvuvi/how_is_a_c_compiler_itself_written_in_c/</comments>
+      <pubDate>Sat, 26 Dec 2026 08:33:24 +0000</pubDate>
+      <dc:creator>u/Fresh_Heron_3707</dc:creator>
+      <category>OPEN</category>
+      <description>Lets look at the top dog compiler clang, shouldn't the compiler be a lower abstraction like c? What really confuses me is that it is the same language being that is compiled this feels wrong. My first language was python ,  I saw later C was doing the heavy lifting. Then I started getting the idea that the closer you got the silicon you needed another language to get closer. Like assembly language is underneath even C. However compilers are really challenge that idea.</description>
+      <content:encoded><![CDATA[<p>Lets look at the top dog compiler clang, shouldn&#x27;t the compiler be a lower abstraction like c? What really confuses me is that it is the same language being that is compiled this feels wrong. My first language was python ,  I saw later C was doing the heavy lifting. Then I started getting the idea that the closer you got the silicon you needed another language to get closer. Like assembly language is underneath even C. However compilers are really challenge that idea.</p>
+<p><a href="https://www.reddit.com/r/cpp_questions/comments/1ytvuvi/how_is_a_c_compiler_itself_written_in_c/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Why do we use references in C++ when we already have pointers?</title>
+      <link>https://www.reddit.com/r/cpp_questions/comments/1ys1fao/why_do_we_use_references_in_c_when_we_already/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp_questions/comments/1ys1fao/why_do_we_use_references_in_c_when_we_already/</guid>
+      <comments>https://www.reddit.com/r/cpp_questions/comments/1ys1fao/why_do_we_use_references_in_c_when_we_already/</comments>
+      <pubDate>Wed, 23 Dec 2026 19:09:01 +0000</pubDate>
+      <dc:creator>u/Future-Plastic-7509</dc:creator>
+      <category>OPEN</category>
+      <description>I am learning c++ and shifted from c, I was used to the pointers but I am trying to understand why the references are used in c++ instead of pointers- one thing I understand is that references make sure the type of the object being passed? Can we pass the pointers as well. Is references abstraction of pointers in a way?
+
+I was thinking about it while writing a copy constructor of a class.
+
+Particle(const Particle&amp; other);
+
+Why can't we simply use a pointer instead?
+
+Particle(const Particle* other);
+
+From what I understand, both allow us to access an existing object without copying it. References also seem like a higher-level abstraction over pointers, with additional constraints such as being non-nullable and non-rebindable.
+
+Is the motivation primarily safety and cleaner syntax, or is there a more fundamental reason behind introducing references, particularly in the context of copy constructors?</description>
+      <content:encoded><![CDATA[<p>I am learning c++ and shifted from c, I was used to the pointers but I am trying to understand why the references are used in c++ instead of pointers- one thing I understand is that references make sure the type of the object being passed? Can we pass the pointers as well. Is references abstraction of pointers in a way?</p>
+<p>I was thinking about it while writing a copy constructor of a class.</p>
+<p>Particle(const Particle&amp; other);</p>
+<p>Why can&#x27;t we simply use a pointer instead?</p>
+<p>Particle(const Particle* other);</p>
+<p>From what I understand, both allow us to access an existing object without copying it. References also seem like a higher-level abstraction over pointers, with additional constraints such as being non-nullable and non-rebindable.</p>
+<p>Is the motivation primarily safety and cleaner syntax, or is there a more fundamental reason behind introducing references, particularly in the context of copy constructors?</p>
+<p><a href="https://www.reddit.com/r/cpp_questions/comments/1ys1fao/why_do_we_use_references_in_c_when_we_already/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What is the difference between ABI and API and what does it mean to say that C++ does not have a stable ABI while apparently C has a simple and stable ABI?</title>
+      <link>https://www.reddit.com/r/cpp_questions/comments/1ycelwr/what_is_the_difference_between_abi_and_api_and/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp_questions/comments/1ycelwr/what_is_the_difference_between_abi_and_api_and/</guid>
+      <comments>https://www.reddit.com/r/cpp_questions/comments/1ycelwr/what_is_the_difference_between_abi_and_api_and/</comments>
+      <pubDate>Fri, 04 Dec 2026 04:07:58 +0000</pubDate>
+      <dc:creator>u/Impressive_Gur_471</dc:creator>
+      <category>OPEN</category>
+      <description>Can some simple examples be given to clarify this seemingly complicated topic?
+
+What exactly is at stake in making an ABI stable and simple? Who benefits?</description>
+      <content:encoded><![CDATA[<p>Can some simple examples be given to clarify this seemingly complicated topic?</p>
+<p>What exactly is at stake in making an ABI stable and simple? Who benefits?</p>
+<p><a href="https://www.reddit.com/r/cpp_questions/comments/1ycelwr/what_is_the_difference_between_abi_and_api_and/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>C++ vs rust</title>
+      <link>https://www.reddit.com/r/cpp_questions/comments/1ywk5qs/c_vs_rust/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp_questions/comments/1ywk5qs/c_vs_rust/</guid>
+      <comments>https://www.reddit.com/r/cpp_questions/comments/1ywk5qs/c_vs_rust/</comments>
+      <pubDate>Tue, 29 Dec 2026 16:23:27 +0000</pubDate>
+      <dc:creator>u/Fresh_Heron_3707</dc:creator>
+      <category>OPEN</category>
+      <description>I am c++ guy, not overly skilled but as someone who enjoys looking at the silicon and the low level architecture of a computer. However rust's memory safety is offering something that is becoming more compelling. I know Rust is like the 30th c++ "killer", so I was wondering personally what keeps you using C++ over rust. To for me personally I am still learning c++ so I don't want to jump ship for that reason. I started programing in python and C++ was my first compiled language.</description>
+      <content:encoded><![CDATA[<p>I am c++ guy, not overly skilled but as someone who enjoys looking at the silicon and the low level architecture of a computer. However rust&#x27;s memory safety is offering something that is becoming more compelling. I know Rust is like the 30th c++ &quot;killer&quot;, so I was wondering personally what keeps you using C++ over rust. To for me personally I am still learning c++ so I don&#x27;t want to jump ship for that reason. I started programing in python and C++ was my first compiled language.</p>
+<p><a href="https://www.reddit.com/r/cpp_questions/comments/1ywk5qs/c_vs_rust/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What do you think are the most annoying things in C++?</title>
+      <link>https://www.reddit.com/r/cpp_questions/comments/1yqwb6x/what_do_you_think_are_the_most_annoying_things_in/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp_questions/comments/1yqwb6x/what_do_you_think_are_the_most_annoying_things_in/</guid>
+      <comments>https://www.reddit.com/r/cpp_questions/comments/1yqwb6x/what_do_you_think_are_the_most_annoying_things_in/</comments>
+      <pubDate>Tue, 22 Dec 2026 09:37:40 +0000</pubDate>
+      <dc:creator>u/ANSystemTech</dc:creator>
+      <category>OPEN</category>
+      <description>There are a few contenders but for me I would say it’s either the around dozen keywords most of which you barely use and the baggage from C and older C++.</description>
+      <content:encoded><![CDATA[<p>There are a few contenders but for me I would say it’s either the around dozen keywords most of which you barely use and the baggage from C and older C++.</p>
+<p><a href="https://www.reddit.com/r/cpp_questions/comments/1yqwb6x/what_do_you_think_are_the_most_annoying_things_in/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Choosing a cross-platform desktop GUI for an existing C++ application (Qt ruled out)</title>
+      <link>https://www.reddit.com/r/cpp_questions/comments/1yltezc/choosing_a_crossplatform_desktop_gui_for_an/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp_questions/comments/1yltezc/choosing_a_crossplatform_desktop_gui_for_an/</guid>
+      <comments>https://www.reddit.com/r/cpp_questions/comments/1yltezc/choosing_a_crossplatform_desktop_gui_for_an/</comments>
+      <pubDate>Tue, 15 Dec 2026 22:34:37 +0000</pubDate>
+      <dc:creator>u/SheSaidTechno</dc:creator>
+      <category>OPEN</category>
+      <description>Hi all,
+
+My company is currently considering a new framework for the frontend of its C++ software, and I'd love feedback from people who have shipped something similar.
+
+Our constraints:
+
+The software runs on a rugged computer, currently on Windows
+
+The software runs on a rugged computer, currently on Windows
+
+The new GUI must be cross-platform (desktop only, no mobile)
+
+The new GUI must be cross-platform (desktop only, no mobile)
+
+Qt is ruled out because of cost, and we want to avoid vendor lock-in
+
+Qt is ruled out because of cost, and we want to avoid vendor lock-in
+
+The UI displays a live camera feed (up to 100 million pixels per frame, depending on the camera, at a lower frame rate than typical video)
+
+The UI displays a live camera feed (up to 100 million pixels per frame, depending on the camera, at a lower frame rate than typical video)
+
+The candidates I've thought of so far:
+
+wxWidgets: stays in C++, but how well does it hold up for a modern-looking UI?
+
+wxWidgets: stays in C++, but how well does it hold up for a modern-looking UI?
+
+Dear ImGui: stays in C++, but its README says it isn't aimed at average end users. Has anyone used it for a production end-user application anyway?
+
+Dear ImGui: stays in C++, but its README says it isn't aimed at average end users. Has anyone used it for a production end-user application anyway?
+
+Avalonia: attractive for UI work, but it means C# plus an interop layer with our C++ code. How painful is that to maintain across platforms?
+
+Avalonia: attractive for UI work, but it means C# plus an interop layer with our C++ code. How painful is that to maintain across platforms?
+
+What would you pick, and what do you wish you had known before choosing? Other suggestions are welcome.
+
+Thanks!</description>
+      <content:encoded><![CDATA[<p>Hi all,</p>
+<p>My company is currently considering a new framework for the frontend of its C++ software, and I&#x27;d love feedback from people who have shipped something similar.</p>
+<p>Our constraints:</p>
+<p>The software runs on a rugged computer, currently on Windows</p>
+<p>The software runs on a rugged computer, currently on Windows</p>
+<p>The new GUI must be cross-platform (desktop only, no mobile)</p>
+<p>The new GUI must be cross-platform (desktop only, no mobile)</p>
+<p>Qt is ruled out because of cost, and we want to avoid vendor lock-in</p>
+<p>Qt is ruled out because of cost, and we want to avoid vendor lock-in</p>
+<p>The UI displays a live camera feed (up to 100 million pixels per frame, depending on the camera, at a lower frame rate than typical video)</p>
+<p>The UI displays a live camera feed (up to 100 million pixels per frame, depending on the camera, at a lower frame rate than typical video)</p>
+<p>The candidates I&#x27;ve thought of so far:</p>
+<p>wxWidgets: stays in C++, but how well does it hold up for a modern-looking UI?</p>
+<p>wxWidgets: stays in C++, but how well does it hold up for a modern-looking UI?</p>
+<p>Dear ImGui: stays in C++, but its README says it isn&#x27;t aimed at average end users. Has anyone used it for a production end-user application anyway?</p>
+<p>Dear ImGui: stays in C++, but its README says it isn&#x27;t aimed at average end users. Has anyone used it for a production end-user application anyway?</p>
+<p>Avalonia: attractive for UI work, but it means C# plus an interop layer with our C++ code. How painful is that to maintain across platforms?</p>
+<p>Avalonia: attractive for UI work, but it means C# plus an interop layer with our C++ code. How painful is that to maintain across platforms?</p>
+<p>What would you pick, and what do you wish you had known before choosing? Other suggestions are welcome.</p>
+<p>Thanks!</p>
+<p><a href="https://www.reddit.com/r/cpp_questions/comments/1yltezc/choosing_a_crossplatform_desktop_gui_for_an/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What's something you wish someone told you earlier about writing good C++ multithreading</title>
+      <link>https://www.reddit.com/r/cpp_questions/comments/1yqks1z/whats_something_you_wish_someone_told_you_earlier/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp_questions/comments/1yqks1z/whats_something_you_wish_someone_told_you_earlier/</guid>
+      <comments>https://www.reddit.com/r/cpp_questions/comments/1yqks1z/whats_something_you_wish_someone_told_you_earlier/</comments>
+      <pubDate>Mon, 21 Dec 2026 23:10:22 +0000</pubDate>
+      <dc:creator>u/YogurtclosetThen6260</dc:creator>
+      <category>OPEN</category>
+      <description>I think everyone here agrees that multithreading is one of those topics that you master on the job because it requires a specific set of skills to perform them on actual critical data and programs. For someone who is transitioning from writing multithreaded programs for practice vs actually doing it on the job what's the biggest piece of advice you would give them</description>
+      <content:encoded><![CDATA[<p>I think everyone here agrees that multithreading is one of those topics that you master on the job because it requires a specific set of skills to perform them on actual critical data and programs. For someone who is transitioning from writing multithreaded programs for practice vs actually doing it on the job what&#x27;s the biggest piece of advice you would give them</p>
+<p><a href="https://www.reddit.com/r/cpp_questions/comments/1yqks1z/whats_something_you_wish_someone_told_you_earlier/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Is C++'s inheritance a real advantage over Rust?</title>
+      <link>https://www.reddit.com/r/cpp_questions/comments/1yyo0vp/is_cs_inheritance_a_real_advantage_over_rust/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp_questions/comments/1yyo0vp/is_cs_inheritance_a_real_advantage_over_rust/</guid>
+      <comments>https://www.reddit.com/r/cpp_questions/comments/1yyo0vp/is_cs_inheritance_a_real_advantage_over_rust/</comments>
+      <pubDate>Fri, 01 Jan 2027 06:38:32 +0000</pubDate>
+      <dc:creator>u/Free-Border9269</dc:creator>
+      <category>OPEN</category>
+      <description>I noticed that the Rust community doesn't really see the lack of inheritance as a drawback—in fact, many consider it a feature.
+
+https://www.reddit.com/r/rust/comments/1yyl7tq/why_doesnt_rust_support_native_inheritance/
+
+However, when you try to simulate inheritance with composition, you run into the hassle of writing forwarding boilerplate.
+
+How does the C++ community view inheritance today? Do you see it as a historical mistake, or do you think the Rust community is being a bit too dogmatic about it? Is the general attitude more along the lines of "remove it to prevent misuse," or "we give you the tool, and whether it gets misused is up to your own discipline"?</description>
+      <content:encoded><![CDATA[<p>I noticed that the Rust community doesn&#x27;t really see the lack of inheritance as a drawback—in fact, many consider it a feature.</p>
+<p>https://www.reddit.com/r/rust/comments/1yyl7tq/why_doesnt_rust_support_native_inheritance/</p>
+<p>However, when you try to simulate inheritance with composition, you run into the hassle of writing forwarding boilerplate.</p>
+<p>How does the C++ community view inheritance today? Do you see it as a historical mistake, or do you think the Rust community is being a bit too dogmatic about it? Is the general attitude more along the lines of &quot;remove it to prevent misuse,&quot; or &quot;we give you the tool, and whether it gets misused is up to your own discipline&quot;?</p>
+<p><a href="https://www.reddit.com/r/cpp_questions/comments/1yyo0vp/is_cs_inheritance_a_real_advantage_over_rust/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>When not to use [[nodiscard]]</title>
+      <link>https://www.reddit.com/r/cpp_questions/comments/1yn961b/when_not_to_use_nodiscard/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp_questions/comments/1yn961b/when_not_to_use_nodiscard/</guid>
+      <comments>https://www.reddit.com/r/cpp_questions/comments/1yn961b/when_not_to_use_nodiscard/</comments>
+      <pubDate>Thu, 17 Dec 2026 18:02:18 +0000</pubDate>
+      <dc:creator>u/silkscreen_layer</dc:creator>
+      <category>OPEN</category>
+      <description>I am working on a C++17 graduation project where most functions return a custom ErrorCode. As a result, [[nodiscard]] is scattered across almost 90% of the codebase. It feels overly repetitive—almost like AI-generated boilerplate. Is this actually considered idiomatic C++, or is there a cleaner way to handle it?</description>
+      <content:encoded><![CDATA[<p>I am working on a C++17 graduation project where most functions return a custom ErrorCode. As a result, [[nodiscard]] is scattered across almost 90% of the codebase. It feels overly repetitive—almost like AI-generated boilerplate. Is this actually considered idiomatic C++, or is there a cleaner way to handle it?</p>
+<p><a href="https://www.reddit.com/r/cpp_questions/comments/1yn961b/when_not_to_use_nodiscard/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Should std::functions be passed by reference or value?</title>
+      <link>https://www.reddit.com/r/cpp_questions/comments/1yknris/should_stdfunctions_be_passed_by_reference_or/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp_questions/comments/1yknris/should_stdfunctions_be_passed_by_reference_or/</guid>
+      <comments>https://www.reddit.com/r/cpp_questions/comments/1yknris/should_stdfunctions_be_passed_by_reference_or/</comments>
+      <pubDate>Mon, 14 Dec 2026 14:06:51 +0000</pubDate>
+      <dc:creator>u/Talc0n</dc:creator>
+      <category>SOLVED</category>
+      <description>From what I can intuit they're wrapper around a function pointer, I guess what really matters here is the following:
+
+How much space do function pointers occupy on the heap? And is the size different for a lambda vs non-lambda function?
+
+How much space do function pointers occupy on the heap? And is the size different for a lambda vs non-lambda function?
+
+When copied, do std::functions copy the pointer (like when passing shared pointers), or the contents within the heap (like when passing vectors and other containers)?
+
+When copied, do std::functions copy the pointer (like when passing shared pointers), or the contents within the heap (like when passing vectors and other containers)?
+
+Is the above even something that's defined in the standard or is it on a per implementation basis?
+
+Is the above even something that's defined in the standard or is it on a per implementation basis?
+
+Thank you all for your answers it looks like there's some stuff I have to fix in my code because of some dumb unfounded assumption. I'm also considering moving to C++26</description>
+      <content:encoded><![CDATA[<p>From what I can intuit they&#x27;re wrapper around a function pointer, I guess what really matters here is the following:</p>
+<p>How much space do function pointers occupy on the heap? And is the size different for a lambda vs non-lambda function?</p>
+<p>How much space do function pointers occupy on the heap? And is the size different for a lambda vs non-lambda function?</p>
+<p>When copied, do std::functions copy the pointer (like when passing shared pointers), or the contents within the heap (like when passing vectors and other containers)?</p>
+<p>When copied, do std::functions copy the pointer (like when passing shared pointers), or the contents within the heap (like when passing vectors and other containers)?</p>
+<p>Is the above even something that&#x27;s defined in the standard or is it on a per implementation basis?</p>
+<p>Is the above even something that&#x27;s defined in the standard or is it on a per implementation basis?</p>
+<p>Thank you all for your answers it looks like there&#x27;s some stuff I have to fix in my code because of some dumb unfounded assumption. I&#x27;m also considering moving to C++26</p>
+<p><a href="https://www.reddit.com/r/cpp_questions/comments/1yknris/should_stdfunctions_be_passed_by_reference_or/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

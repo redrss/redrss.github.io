@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/webdev: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/webdev/top/?t=week</link>
+    <description>The highest-scoring posts on r/webdev over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/webdev</category>
+    <lastBuildDate>Sat, 02 Jan 2027 09:16:10 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/webdev/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>I can't sign up for food stamps because the website is broken and 2FA isn't working lol. These jokers have jobs but I don't?</title>
+      <link>https://www.reddit.com/r/webdev/comments/1yve3e5/i_cant_sign_up_for_food_stamps_because_the/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/webdev/comments/1yve3e5/i_cant_sign_up_for_food_stamps_because_the/</guid>
+      <comments>https://www.reddit.com/r/webdev/comments/1yve3e5/i_cant_sign_up_for_food_stamps_because_the/</comments>
+      <pubDate>Mon, 28 Dec 2026 06:07:31 +0000</pubDate>
+      <dc:creator>u/lucid1014</dc:creator>
+      <description>Yeah, just the curse of being a developer and getting to deal with other shitty web developers probably pushing slop code to production without testing. That's fun, meanwhile I've applied to 200 places in the past few months and gotten only a handful of interviews.</description>
+      <content:encoded><![CDATA[<p>Yeah, just the curse of being a developer and getting to deal with other shitty web developers probably pushing slop code to production without testing. That&#x27;s fun, meanwhile I&#x27;ve applied to 200 places in the past few months and gotten only a handful of interviews.</p>
+<p><a href="https://www.reddit.com/r/webdev/comments/1yve3e5/i_cant_sign_up_for_food_stamps_because_the/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Database Mirroring: How Stripe tests database changes with production traffic</title>
+      <link>https://www.reddit.com/r/webdev/comments/1ywiay8/database_mirroring_how_stripe_tests_database/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/webdev/comments/1ywiay8/database_mirroring_how_stripe_tests_database/</guid>
+      <comments>https://www.reddit.com/r/webdev/comments/1ywiay8/database_mirroring_how_stripe_tests_database/</comments>
+      <pubDate>Tue, 29 Dec 2026 15:08:22 +0000</pubDate>
+      <dc:creator>u/fiskfisk</dc:creator>
+      <description>Database Mirroring: How Stripe tests database changes with production traffic</description>
+      <content:encoded><![CDATA[<p><a href="https://stripe.dev/blog/database-mirroring-how-stripe-tests-database-changes-with-production-traffic">stripe.dev</a></p>
+<p><a href="https://www.reddit.com/r/webdev/comments/1ywiay8/database_mirroring_how_stripe_tests_database/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Building more, but caring less - engagement analysis of /r/webdev</title>
+      <link>https://www.reddit.com/r/webdev/comments/1yv4tj2/building_more_but_caring_less_engagement_analysis/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/webdev/comments/1yv4tj2/building_more_but_caring_less_engagement_analysis/</guid>
+      <comments>https://www.reddit.com/r/webdev/comments/1yv4tj2/building_more_but_caring_less_engagement_analysis/</comments>
+      <pubDate>Sun, 27 Dec 2026 22:29:19 +0000</pubDate>
+      <dc:creator>u/kevinkace</dc:creator>
+      <category>Discussion</category>
+      <description>Building more, but caring less - engagement analysis of /r/webdev</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/building-more-but-caring-less-engagement-analysis-of-r-v0-bm24vbewh6ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=db5a6d47c3213ec56f697c071a21c9c255cb8b27" alt="Building more, but caring less - engagement analysis of /r/webdev"></p>
+<p><a href="https://www.reddit.com/r/webdev/comments/1yv4tj2/building_more_but_caring_less_engagement_analysis/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/building-more-but-caring-less-engagement-analysis-of-r-v0-bm24vbewh6ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=db5a6d47c3213ec56f697c071a21c9c255cb8b27" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/building-more-but-caring-less-engagement-analysis-of-r-v0-bm24vbewh6ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=db5a6d47c3213ec56f697c071a21c9c255cb8b27" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/building-more-but-caring-less-engagement-analysis-of-r-v0-bm24vbewh6ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=db5a6d47c3213ec56f697c071a21c9c255cb8b27"/>
+    </item>
+    <item>
+      <title>PSA: Meta’s AI training crawler ignored my Disallow for five weeks. Check your logs for meta-externalagent</title>
+      <link>https://www.reddit.com/r/webdev/comments/1yvdm1w/psa_metas_ai_training_crawler_ignored_my_disallow/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/webdev/comments/1yvdm1w/psa_metas_ai_training_crawler_ignored_my_disallow/</guid>
+      <comments>https://www.reddit.com/r/webdev/comments/1yvdm1w/psa_metas_ai_training_crawler_ignored_my_disallow/</comments>
+      <pubDate>Mon, 28 Dec 2026 05:40:53 +0000</pubDate>
+      <dc:creator>u/Phantai</dc:creator>
+      <description>My small, unlaunched site has had a robots.txt blocking all crawlers since October. Between Nov 22 and Dec 27, meta-externalagent made 1,287,145 requests to it, all verified by Vercel as real Meta traffic. It never requested robots.txt once. Meta's link-preview bot (facebookexternalhit) read the same file 374 times.
+
+How to check yours:- Search access logs for "meta-externalagent".- Then check whether any request from that UA was for /robots.txt.- On Vercel: Observability → Bots, or `vercel metrics` grouped by bot_name and request_path.
+
+How I stopped it: a firewall rule denying user agents containing "meta-externalagent". It slowed down but kept trying.
+
+It cost me over $1,000USD (a caching bug of mine made each hit heavier; fixed).
+
+Write-up with raw data:
+
+https://github.com/JimmyJimmyJimmy-svg/meta-externalagent-receipts
+
+Has anyone seen it fetch robots.txt on their site?</description>
+      <content:encoded><![CDATA[<p>My small, unlaunched site has had a robots.txt blocking all crawlers since October. Between Nov 22 and Dec 27, meta-externalagent made 1,287,145 requests to it, all verified by Vercel as real Meta traffic. It never requested robots.txt once. Meta&#x27;s link-preview bot (facebookexternalhit) read the same file 374 times.</p>
+<p>How to check yours:- Search access logs for &quot;meta-externalagent&quot;.- Then check whether any request from that UA was for /robots.txt.- On Vercel: Observability → Bots, or `vercel metrics` grouped by bot_name and request_path.</p>
+<p>How I stopped it: a firewall rule denying user agents containing &quot;meta-externalagent&quot;. It slowed down but kept trying.</p>
+<p>It cost me over $1,000USD (a caching bug of mine made each hit heavier; fixed).</p>
+<p>Write-up with raw data:</p>
+<p>https://github.com/JimmyJimmyJimmy-svg/meta-externalagent-receipts</p>
+<p>Has anyone seen it fetch robots.txt on their site?</p>
+<p><a href="https://www.reddit.com/r/webdev/comments/1yvdm1w/psa_metas_ai_training_crawler_ignored_my_disallow/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Showoff Saturday] I made an open source, native macOS alternative to Postman/Insomnia/Bruno</title>
+      <link>https://www.reddit.com/r/webdev/comments/1yu9gpc/showoff_saturday_i_made_an_open_source_native/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/webdev/comments/1yu9gpc/showoff_saturday_i_made_an_open_source_native/</guid>
+      <comments>https://www.reddit.com/r/webdev/comments/1yu9gpc/showoff_saturday_i_made_an_open_source_native/</comments>
+      <pubDate>Sat, 26 Dec 2026 20:16:51 +0000</pubDate>
+      <dc:creator>u/pixelman32</dc:creator>
+      <category>Showoff Saturday</category>
+      <description>[Showoff Saturday] I made an open source, native macOS alternative to Postman/Insomnia/Bruno</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/showoff-saturday-i-made-an-open-source-native-macos-v0-qcyyw6gfmy9i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=d487dad998c1c98de2f3b8fb512b1fdc1dfb6d39" alt="[Showoff Saturday] I made an open source, native macOS alternative to Postman/Insomnia/Bruno"></p>
+<p><a href="https://www.reddit.com/r/webdev/comments/1yu9gpc/showoff_saturday_i_made_an_open_source_native/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/showoff-saturday-i-made-an-open-source-native-macos-v0-qcyyw6gfmy9i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=d487dad998c1c98de2f3b8fb512b1fdc1dfb6d39" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/showoff-saturday-i-made-an-open-source-native-macos-v0-qcyyw6gfmy9i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=d487dad998c1c98de2f3b8fb512b1fdc1dfb6d39" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/showoff-saturday-i-made-an-open-source-native-macos-v0-qcyyw6gfmy9i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=d487dad998c1c98de2f3b8fb512b1fdc1dfb6d39"/>
+    </item>
+    <item>
+      <title>40C3: Fixing php2shell - the story behind the scenes, presented at the 40th Chaos Communication Congress</title>
+      <link>https://www.reddit.com/r/webdev/comments/1yy12lu/40c3_fixing_php2shell_the_story_behind_the_scenes/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/webdev/comments/1yy12lu/40c3_fixing_php2shell_the_story_behind_the_scenes/</guid>
+      <comments>https://www.reddit.com/r/webdev/comments/1yy12lu/40c3_fixing_php2shell_the_story_behind_the_scenes/</comments>
+      <pubDate>Thu, 31 Dec 2026 10:35:54 +0000</pubDate>
+      <dc:creator>u/fiskfisk</dc:creator>
+      <description>40C3: Fixing php2shell - the story behind the scenes, presented at the 40th Chaos Communication Congress</description>
+      <content:encoded><![CDATA[<p><a href="https://media.ccc.de/v/40c3-3932-fixing-php2shell">media.ccc.de</a></p>
+<p><a href="https://www.reddit.com/r/webdev/comments/1yy12lu/40c3_fixing_php2shell_the_story_behind_the_scenes/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Showoff Saturday] Modeled my real cat sleeping on my Three.js desk — she curls off the mat when you inspect it</title>
+      <link>https://www.reddit.com/r/webdev/comments/1yu0rsk/showoff_saturday_modeled_my_real_cat_sleeping_on/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/webdev/comments/1yu0rsk/showoff_saturday_modeled_my_real_cat_sleeping_on/</guid>
+      <comments>https://www.reddit.com/r/webdev/comments/1yu0rsk/showoff_saturday_modeled_my_real_cat_sleeping_on/</comments>
+      <pubDate>Sat, 26 Dec 2026 13:44:52 +0000</pubDate>
+      <dc:creator>u/Kn0wThatIKn0wN0thing</dc:creator>
+      <category>Showoff Saturday</category>
+      <description>[Showoff Saturday] Modeled my real cat sleeping on my Three.js desk — she curls off the mat when you inspect it</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/showoff-saturday-modeled-my-real-cat-sleeping-on-my-desk-v0-ehaene26rw9i1.gif?width=640&amp;crop=smart&amp;auto=webp&amp;s=9552356a1318026e472c8dd4065876086392d12a" alt="[Showoff Saturday] Modeled my real cat sleeping on my Three.js desk — she curls off the mat when you inspect it"></p>
+<p><a href="https://www.reddit.com/r/webdev/comments/1yu0rsk/showoff_saturday_modeled_my_real_cat_sleeping_on/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/showoff-saturday-modeled-my-real-cat-sleeping-on-my-desk-v0-ehaene26rw9i1.gif?width=640&amp;crop=smart&amp;auto=webp&amp;s=9552356a1318026e472c8dd4065876086392d12a" length="0" type="image/gif"/>
+      <media:content url="https://preview.redd.it/showoff-saturday-modeled-my-real-cat-sleeping-on-my-desk-v0-ehaene26rw9i1.gif?width=640&amp;crop=smart&amp;auto=webp&amp;s=9552356a1318026e472c8dd4065876086392d12a" medium="image" type="image/gif"/>
+      <media:thumbnail url="https://preview.redd.it/showoff-saturday-modeled-my-real-cat-sleeping-on-my-desk-v0-ehaene26rw9i1.gif?width=640&amp;crop=smart&amp;auto=webp&amp;s=9552356a1318026e472c8dd4065876086392d12a"/>
+    </item>
+    <item>
+      <title>How to add a blog section to my personal site</title>
+      <link>https://www.reddit.com/r/webdev/comments/1ywqxo8/how_to_add_a_blog_section_to_my_personal_site/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/webdev/comments/1ywqxo8/how_to_add_a_blog_section_to_my_personal_site/</guid>
+      <comments>https://www.reddit.com/r/webdev/comments/1ywqxo8/how_to_add_a_blog_section_to_my_personal_site/</comments>
+      <pubDate>Tue, 29 Dec 2026 20:50:42 +0000</pubDate>
+      <dc:creator>u/sunsetical</dc:creator>
+      <category>Question</category>
+      <description>Hey all! I've began making my own personal website (thank Github for their Github Pages lol) and one of the things I want to add is a Blog section to my own website. Every time I look this up, it's always MAKING a new site dedicated to that.
+
+Use Hugo to make an entire new website, use Jekyll for the same, use Astro for the- you get it. I can't for the life of me get it to work, and for some reason, I have massive problems with editing the HTML (&amp; CSS!) of the websites generated to match up with my own. I have 'blogs' made already in Markdown, so it's just making the sites that I want. Every alternative I've explored never once mentions including it as part of an existing website :(
+
+There's also the matter of the RSS feed, I'm not sure if I have to update it manually, and Python (what I've seen used the most) isn't a language I'm too versed in.
+
+thank you, and sorry for the dumb questions
+
+EDIT: THANKS FOR ALL THE ANSWERS! I went with the easiest solution after finding out GitHub Pages already runs Jekyll, and now I have a fully working blog on my personal site! Thank you!!</description>
+      <content:encoded><![CDATA[<p>Hey all! I&#x27;ve began making my own personal website (thank Github for their Github Pages lol) and one of the things I want to add is a Blog section to my own website. Every time I look this up, it&#x27;s always MAKING a new site dedicated to that.</p>
+<p>Use Hugo to make an entire new website, use Jekyll for the same, use Astro for the- you get it. I can&#x27;t for the life of me get it to work, and for some reason, I have massive problems with editing the HTML (&amp; CSS!) of the websites generated to match up with my own. I have &#x27;blogs&#x27; made already in Markdown, so it&#x27;s just making the sites that I want. Every alternative I&#x27;ve explored never once mentions including it as part of an existing website :(</p>
+<p>There&#x27;s also the matter of the RSS feed, I&#x27;m not sure if I have to update it manually, and Python (what I&#x27;ve seen used the most) isn&#x27;t a language I&#x27;m too versed in.</p>
+<p>thank you, and sorry for the dumb questions</p>
+<p>EDIT: THANKS FOR ALL THE ANSWERS! I went with the easiest solution after finding out GitHub Pages already runs Jekyll, and now I have a fully working blog on my personal site! Thank you!!</p>
+<p><a href="https://www.reddit.com/r/webdev/comments/1ywqxo8/how_to_add_a_blog_section_to_my_personal_site/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hanging holiday lights with CSS offset-path</title>
+      <link>https://www.reddit.com/r/webdev/comments/1yu2m2i/hanging_holiday_lights_with_css_offsetpath/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/webdev/comments/1yu2m2i/hanging_holiday_lights_with_css_offsetpath/</guid>
+      <comments>https://www.reddit.com/r/webdev/comments/1yu2m2i/hanging_holiday_lights_with_css_offsetpath/</comments>
+      <pubDate>Sat, 26 Dec 2026 15:15:15 +0000</pubDate>
+      <dc:creator>u/AllThingsSmitty</dc:creator>
+      <category>Showoff Saturday</category>
+      <description>Hanging holiday lights with CSS offset-path</description>
+      <content:encoded><![CDATA[<p><a href="https://allthingssmitty.com/2026/12/21/hanging-holiday-lights-with-css-offset-path/">allthingssmitty.com</a></p>
+<p><a href="https://www.reddit.com/r/webdev/comments/1yu2m2i/hanging_holiday_lights_with_css_offsetpath/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>is it good design to keep ctrl k menu and / search separate</title>
+      <link>https://www.reddit.com/r/webdev/comments/1yvvri6/is_it_good_design_to_keep_ctrl_k_menu_and_search/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/webdev/comments/1yvvri6/is_it_good_design_to_keep_ctrl_k_menu_and_search/</guid>
+      <comments>https://www.reddit.com/r/webdev/comments/1yvvri6/is_it_good_design_to_keep_ctrl_k_menu_and_search/</comments>
+      <pubDate>Mon, 28 Dec 2026 20:19:32 +0000</pubDate>
+      <dc:creator>u/Bulbasaur2015</dc:creator>
+      <category>Discussion</category>
+      <description>i see a lot of sites doing both, either or</description>
+      <content:encoded><![CDATA[<p>i see a lot of sites doing both, either or</p>
+<p><a href="https://www.reddit.com/r/webdev/comments/1yvvri6/is_it_good_design_to_keep_ctrl_k_menu_and_search/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

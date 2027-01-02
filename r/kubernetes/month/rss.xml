@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/kubernetes: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/kubernetes/top/?t=month</link>
+    <description>The highest-scoring posts on r/kubernetes over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/kubernetes</category>
+    <lastBuildDate>Sat, 02 Jan 2027 00:04:22 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/kubernetes/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The future of Talos Linux</title>
+      <link>https://www.reddit.com/r/kubernetes/comments/1yhjp07/the_future_of_talos_linux/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/kubernetes/comments/1yhjp07/the_future_of_talos_linux/</guid>
+      <comments>https://www.reddit.com/r/kubernetes/comments/1yhjp07/the_future_of_talos_linux/</comments>
+      <pubDate>Thu, 10 Dec 2026 14:13:41 +0000</pubDate>
+      <dc:creator>u/onedr0p</dc:creator>
+      <description>This post is a follow-up to an earlier thread: Talos Hypervisor Announced &amp; SideroLabs to be acquired by Yardi
+
+Yardi acquired Sidero Labs in September. After the acquisition, the company changed its enterprise pricing from a price per node to a price per core.
+
+Justin Garrison recently shared a video about his experience after the acquisition. This is his account.
+
+Yardi tried to make him sign a new employment contract. The contract was in effect a demotion and a pay cut. The Yardi marketing department blasted emails from his work email address without his knowledge. The department also used AI-generated images of him and a colleague in marketing campaigns. The company then fired him.
+
+https://bsky.app/profile/justingarrison.com/post/3n467iqyxyc2k
+
+https://bsky.app/profile/justingarrison.com/post/3n467iqyxyc2k
+
+https://www.youtube.com/shorts/gpa_ZyvyWmg
+
+https://www.youtube.com/shorts/gpa_ZyvyWmg
+
+These events increase my concern about the direction of Sidero Labs under Yardi. I am also concerned about the future of Talos Linux and its community.</description>
+      <content:encoded><![CDATA[<p>This post is a follow-up to an earlier thread: Talos Hypervisor Announced &amp; SideroLabs to be acquired by Yardi</p>
+<p>Yardi acquired Sidero Labs in September. After the acquisition, the company changed its enterprise pricing from a price per node to a price per core.</p>
+<p>Justin Garrison recently shared a video about his experience after the acquisition. This is his account.</p>
+<p>Yardi tried to make him sign a new employment contract. The contract was in effect a demotion and a pay cut. The Yardi marketing department blasted emails from his work email address without his knowledge. The department also used AI-generated images of him and a colleague in marketing campaigns. The company then fired him.</p>
+<p>https://bsky.app/profile/justingarrison.com/post/3n467iqyxyc2k</p>
+<p>https://bsky.app/profile/justingarrison.com/post/3n467iqyxyc2k</p>
+<p>https://www.youtube.com/shorts/gpa_ZyvyWmg</p>
+<p>https://www.youtube.com/shorts/gpa_ZyvyWmg</p>
+<p>These events increase my concern about the direction of Sidero Labs under Yardi. I am also concerned about the future of Talos Linux and its community.</p>
+<p><a href="https://www.reddit.com/r/kubernetes/comments/1yhjp07/the_future_of_talos_linux/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Talos Linux fork</title>
+      <link>https://www.reddit.com/r/kubernetes/comments/1ym4eck/talos_linux_fork/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/kubernetes/comments/1ym4eck/talos_linux_fork/</guid>
+      <comments>https://www.reddit.com/r/kubernetes/comments/1ym4eck/talos_linux_fork/</comments>
+      <pubDate>Wed, 16 Dec 2026 08:09:44 +0000</pubDate>
+      <dc:creator>u/srvg</dc:creator>
+      <description>Talos Linux fork</description>
+      <content:encoded><![CDATA[<p><a href="https://heimdallos.github.io/">heimdallos.github.io</a></p>
+<p><a href="https://www.reddit.com/r/kubernetes/comments/1ym4eck/talos_linux_fork/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Smallest Kubernetes distro</title>
+      <link>https://www.reddit.com/r/kubernetes/comments/1yfe33q/smallest_kubernetes_distro/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/kubernetes/comments/1yfe33q/smallest_kubernetes_distro/</guid>
+      <comments>https://www.reddit.com/r/kubernetes/comments/1yfe33q/smallest_kubernetes_distro/</comments>
+      <pubDate>Mon, 07 Dec 2026 20:43:08 +0000</pubDate>
+      <dc:creator>u/xrothgarx</dc:creator>
+      <description>Smallest Kubernetes distro</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/rothgar/k8s-distros-benchmarks">github.com</a></p>
+<p><a href="https://www.reddit.com/r/kubernetes/comments/1yfe33q/smallest_kubernetes_distro/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Kubernetes Pod Certificates: Mutual TLS Without a Service Mesh</title>
+      <link>https://www.reddit.com/r/kubernetes/comments/1ynzdwl/kubernetes_pod_certificates_mutual_tls_without_a/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/kubernetes/comments/1ynzdwl/kubernetes_pod_certificates_mutual_tls_without_a/</guid>
+      <comments>https://www.reddit.com/r/kubernetes/comments/1ynzdwl/kubernetes_pod_certificates_mutual_tls_without_a/</comments>
+      <pubDate>Fri, 18 Dec 2026 16:16:16 +0000</pubDate>
+      <dc:creator>u/pchico83</dc:creator>
+      <description>Kubernetes Pod Certificates: Mutual TLS Without a Service Mesh</description>
+      <content:encoded><![CDATA[<p><a href="https://www.okteto.com/blog/kubernetes-mutual-tls/">okteto.com</a></p>
+<p><a href="https://www.reddit.com/r/kubernetes/comments/1ynzdwl/kubernetes_pod_certificates_mutual_tls_without_a/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Kubernetes v1.38 Released: The Lotus of the Heart</title>
+      <link>https://www.reddit.com/r/kubernetes/comments/1ymefjn/kubernetes_v138_released_the_lotus_of_the_heart/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/kubernetes/comments/1ymefjn/kubernetes_v138_released_the_lotus_of_the_heart/</guid>
+      <comments>https://www.reddit.com/r/kubernetes/comments/1ymefjn/kubernetes_v138_released_the_lotus_of_the_heart/</comments>
+      <pubDate>Wed, 16 Dec 2026 16:54:32 +0000</pubDate>
+      <dc:creator>u/platypus-3719</dc:creator>
+      <description>Kubernetes v1.38 Released: The Lotus of the Heart</description>
+      <content:encoded><![CDATA[<p><a href="https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/">kubernetes.io</a></p>
+<p><a href="https://www.reddit.com/r/kubernetes/comments/1ymefjn/kubernetes_v138_released_the_lotus_of_the_heart/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Kubernetes disclosed two control-plane flaws today, and a low-privilege account can turn either one into cluster-wide control</title>
+      <link>https://www.reddit.com/r/kubernetes/comments/1yggjj2/kubernetes_disclosed_two_controlplane_flaws_today/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/kubernetes/comments/1yggjj2/kubernetes_disclosed_two_controlplane_flaws_today/</guid>
+      <comments>https://www.reddit.com/r/kubernetes/comments/1yggjj2/kubernetes_disclosed_two_controlplane_flaws_today/</comments>
+      <pubDate>Wed, 09 Dec 2026 03:42:41 +0000</pubDate>
+      <dc:creator>u/kantorcodes1</dc:creator>
+      <description>On December 8, the Kubernetes Security Response Committee disclosed two High flaws. With CVE-2026-126533 (8.8), a user who can create objects and control Services, Pods or Nodes can use a crafted owner reference to obtain the garbage collector's service account token, which can get, list, watch, update, patch and delete any resource in the cluster, including Secrets in every namespace. kubeadm clusters are affected. CVE-2026-124275 (8.0) allows code execution as kube-apiserver through a data race if a user can create or update a CustomResourceDefinition whose printer columns use the JSONPath range keyword and can read its custom resources. The project confirmed RCE, and the same race can crash the API server on any build. Both are fixed in 1.37.4, 1.36.8 and 1.35.12. As a temporary measure until the upgrade, the advisories publish ValidatingAdmissionPolicies that block both paths, and the CRD check is a kubectl get crd filtered for range in printer-column jsonPath. Red Hat also published CVE-2026-141373 the same day: the same root cause in OpenShift's OLM catalog-operator, scored 9.9, no patch yet, egress restriction as the mitigation. Neither Kubernetes flaw has confirmed exploitation, and the project says it has no reliable detection signature for the race, so the account audit matters as much as the patch. Write-up with policies and checks: https://hol.org/blog/kubernetes-garbage-collector-token-cve-2026-126533</description>
+      <content:encoded><![CDATA[<p>On December 8, the Kubernetes Security Response Committee disclosed two High flaws. With CVE-2026-126533 (8.8), a user who can create objects and control Services, Pods or Nodes can use a crafted owner reference to obtain the garbage collector&#x27;s service account token, which can get, list, watch, update, patch and delete any resource in the cluster, including Secrets in every namespace. kubeadm clusters are affected. CVE-2026-124275 (8.0) allows code execution as kube-apiserver through a data race if a user can create or update a CustomResourceDefinition whose printer columns use the JSONPath range keyword and can read its custom resources. The project confirmed RCE, and the same race can crash the API server on any build. Both are fixed in 1.37.4, 1.36.8 and 1.35.12. As a temporary measure until the upgrade, the advisories publish ValidatingAdmissionPolicies that block both paths, and the CRD check is a kubectl get crd filtered for range in printer-column jsonPath. Red Hat also published CVE-2026-141373 the same day: the same root cause in OpenShift&#x27;s OLM catalog-operator, scored 9.9, no patch yet, egress restriction as the mitigation. Neither Kubernetes flaw has confirmed exploitation, and the project says it has no reliable detection signature for the race, so the account audit matters as much as the patch. Write-up with policies and checks: https://hol.org/blog/kubernetes-garbage-collector-token-cve-2026-126533</p>
+<p><a href="https://www.reddit.com/r/kubernetes/comments/1yggjj2/kubernetes_disclosed_two_controlplane_flaws_today/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>My 3-node Kubernetes homelab</title>
+      <link>https://www.reddit.com/r/kubernetes/comments/1yibx5b/my_3node_kubernetes_homelab/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/kubernetes/comments/1yibx5b/my_3node_kubernetes_homelab/</guid>
+      <comments>https://www.reddit.com/r/kubernetes/comments/1yibx5b/my_3node_kubernetes_homelab/</comments>
+      <pubDate>Fri, 11 Dec 2026 13:48:46 +0000</pubDate>
+      <dc:creator>u/root0ps</dc:creator>
+      <description>My 3-node Kubernetes homelab</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/uepa34z9qx6i1.png" alt="My 3-node Kubernetes homelab"></p>
+<p><a href="https://www.reddit.com/r/kubernetes/comments/1yibx5b/my_3node_kubernetes_homelab/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/uepa34z9qx6i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/uepa34z9qx6i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/uepa34z9qx6i1.png"/>
+    </item>
+    <item>
+      <title>Calico flaw lets one pod take over the whole Kubernetes cluster (CVE-2026-129109, 9.4)</title>
+      <link>https://www.reddit.com/r/kubernetes/comments/1yd4rj0/calico_flaw_lets_one_pod_take_over_the_whole/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/kubernetes/comments/1yd4rj0/calico_flaw_lets_one_pod_take_over_the_whole/</guid>
+      <comments>https://www.reddit.com/r/kubernetes/comments/1yd4rj0/calico_flaw_lets_one_pod_take_over_the_whole/</comments>
+      <pubDate>Sat, 05 Dec 2026 01:05:48 +0000</pubDate>
+      <dc:creator>u/kantorcodes1</dc:creator>
+      <description>Tigera announced three Calico flaws today, and the worst one is an escape. All nodes run a driver specified by the Tigera Operator, which runs as root and trusted a pod label that Kubernetes never checked. If someone created a pod and changed the spelling of that label, they could point the driver at the node's own files and take the machine. If the node were part of the control plane, that would also give access to the cluster admin credentials.
+
+Upgrading to Calico 3.32.4 or 3.33.1 will fix this. The relevant field to check is the image tag used for calico-node pods. In the meantime, enforce the restricted Pod Security Standards profile where people you do not fully trust create pods.
+
+Full write-up with the other two fixes from the same day: https://hol.org/blog/cve-2026-129109-calico-flexvol-container-escape</description>
+      <content:encoded><![CDATA[<p>Tigera announced three Calico flaws today, and the worst one is an escape. All nodes run a driver specified by the Tigera Operator, which runs as root and trusted a pod label that Kubernetes never checked. If someone created a pod and changed the spelling of that label, they could point the driver at the node&#x27;s own files and take the machine. If the node were part of the control plane, that would also give access to the cluster admin credentials.</p>
+<p>Upgrading to Calico 3.32.4 or 3.33.1 will fix this. The relevant field to check is the image tag used for calico-node pods. In the meantime, enforce the restricted Pod Security Standards profile where people you do not fully trust create pods.</p>
+<p>Full write-up with the other two fixes from the same day: https://hol.org/blog/cve-2026-129109-calico-flexvol-container-escape</p>
+<p><a href="https://www.reddit.com/r/kubernetes/comments/1yd4rj0/calico_flaw_lets_one_pod_take_over_the_whole/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>The Return of the Systems Engineer in the Age of AI</title>
+      <link>https://www.reddit.com/r/kubernetes/comments/1ym739c/the_return_of_the_systems_engineer_in_the_age_of/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/kubernetes/comments/1ym739c/the_return_of_the_systems_engineer_in_the_age_of/</guid>
+      <comments>https://www.reddit.com/r/kubernetes/comments/1ym739c/the_return_of_the_systems_engineer_in_the_age_of/</comments>
+      <pubDate>Wed, 16 Dec 2026 11:08:33 +0000</pubDate>
+      <dc:creator>u/wineandcode</dc:creator>
+      <description>The Return of the Systems Engineer in the Age of AI</description>
+      <content:encoded><![CDATA[<p><a href="https://itnext.io/the-return-of-the-systems-engineer-in-the-age-of-ai-f1bab68a616c?source=friends_link&amp;sk=66378fecf0f6262195ea4c53197943ed">itnext.io</a></p>
+<p><a href="https://www.reddit.com/r/kubernetes/comments/1ym739c/the_return_of_the_systems_engineer_in_the_age_of/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Kubernetes 1.38 - New security features</title>
+      <link>https://www.reddit.com/r/kubernetes/comments/1ybxqbj/kubernetes_138_new_security_features/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/kubernetes/comments/1ybxqbj/kubernetes_138_new_security_features/</guid>
+      <comments>https://www.reddit.com/r/kubernetes/comments/1ybxqbj/kubernetes_138_new_security_features/</comments>
+      <pubDate>Thu, 03 Dec 2026 16:03:08 +0000</pubDate>
+      <dc:creator>u/capitangolo</dc:creator>
+      <description>Kubernetes 1.38 - New security features</description>
+      <content:encoded><![CDATA[<p><a href="https://www.sysdig.com/blog/kubernetes-1-38-new-security-features">sysdig.com</a></p>
+<p><a href="https://www.reddit.com/r/kubernetes/comments/1ybxqbj/kubernetes_138_new_security_features/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/brdev: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/brdev/top/?t=week</link>
+    <description>The highest-scoring posts on r/brdev over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/brdev</category>
+    <lastBuildDate>Fri, 01 Jan 2027 22:14:04 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/brdev/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Coitado de quem não acompanha o AI slop de perto</title>
+      <link>https://www.reddit.com/r/brdev/comments/1yxtcnq/coitado_de_quem_não_acompanha_o_ai_slop_de_perto/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/brdev/comments/1yxtcnq/coitado_de_quem_não_acompanha_o_ai_slop_de_perto/</guid>
+      <comments>https://www.reddit.com/r/brdev/comments/1yxtcnq/coitado_de_quem_não_acompanha_o_ai_slop_de_perto/</comments>
+      <pubDate>Thu, 31 Dec 2026 03:08:11 +0000</pubDate>
+      <dc:creator>u/hegardian</dc:creator>
+      <category>Meu relato</category>
+      <description>Pessoal, na minha visão, infelizmente é o que o título diz
+
+Trabalho como dev senior e às vezes recebo convite de consultorias para um extra, geralmente projetos rapidos. Recebi um convite para dar um apoio para terminar algumas aplicações para um cliente, era um grupo de lojas de departamento, tava precisando da grana e aceitei
+
+Quando entrei estranhei que os tickets que descreviam as tasks tinham muita cara de requisitos vibe coded, até aí tudo bem, nos tempos de hoje se funcionar tá tudo certo
+
+O problema começou quando as aplicações que já estavam em produção começaram a oscilar, uma hora funcionava direito e outra não. O cliente rodava aplicações em locais externos, com acesso por VPN e começaram a culpar a conexão e outros fatores de infra local
+
+Eu não era o primeiro acionado por ser novo no time, então só cuidava de novas features para adiantar o projeto para terminar logo conforme tinham me pedido. Apesar disso, sou curioso e fui dar uma investigada, comecei a ver os repositorios mais a fundo e as metricas da AWS. O código era enorme para coisas simples, às vezes aninhado e sem sentido, feito por IA mas aparentemente sem modelos de fronteira ou sem supervisao, testes que não testavam o que de fato importa e documentação imprecisa do tamanho de um livro. Os logs e as metricas pareciam não se sustentar, uma aplicação derrubava a outra onde não deveria haver dependência e os custos eram ladeira cima, para segurar online iam aumentando as maquinas. O PM avisou que o orçamento estava no limite
+
+Não foi pedido para eu avaliar o que ja tava pronto então não me meti no trabalho dos outros. Segui meu trabalho até que implementei uma feature e coincidentemente a aplicação caiu no dia seguinte. Claro, quiseram jogar a culpa pra mim mas como eu já estava ciente das loucuras levantei as evidências que não teve relação com o que fiz, chamei o PM, ele marcou uma reuniao e joguei no ventilador. Me limitei a falar educadamente só sobre a parte tecnica, não falei mal de ninguem, mostrei na reuniao as evidências e joguei um relatorio em thread no slack para o PO também ver. Me deram razão porque era causa objetiva e não tinham como não dar, estava claro que o desenvolvimento foi feito de forma desordenada. Me pediram para criar tasks para correções que eu tinha identificado, criei e segui o jogo
+
+O problema agravou porque o prazo para entrega das aplicações pela consultoria estava chegando e disseram que não ia dar tempo de resolver, resolveram que iam seguir do jeito que estava, fazer algo pra colocar online e entregar assim mesmo. Pra piorar o time se desfez, havia um TL, três devs (contando comigo) e um estagiario. O tech leader desapareceu, não sei se pediu para sair, se desligaram ou se foi para outro projeto, e os outros devs foram movidos para outro projeto. Os outros devs que foram movidos eram efetivos da consultoria, eu era apenas freelancer externo. Restou eu e o estagiário. Pediram para eu tocar com ele as "correções finais" e o repasse para o cliente. Claro, não gostei de empurrarem a bucha e comecei a planejar minha saída
+
+Tive contato com o time do cliente e vi que eram pessoas esforçadas, que estavam pagando caro pela consultoria e esperando que daria certo, achei uma tremenda sacanagem o que a consultoria estava fazendo e estava claro que, nao importa a maquiagem que iria ser feita, nao ia durar 2 meses para voltar a cair e o orçamento que já estava no limite ja tinha estourado. O que percebi é que iam jogar alguma culpa para alguma circunstância do cliente (como rede, maquina local etc) e esperarem renovar o contrato para lucrarem mais em cima deles (estavam falando de renovação), gerando o problema e resolvendo o problema em loop. Dei uma desculpa ao PM que surgiu um imprevisto e pulei fora, não quis ser o front do cliente no repasse e correr o risco de me queimar
+
+Sou muito a favor do uso da IA, uso todos os dias e todos sabemos como ela ajuda, no entanto acho que isso tem ampliado a vigarice de algumas pessoas e empresas, que agora lucram mais rapido e parecem decidir por qualidade baixa independente do quanto recebem, não acredito que o contrato da consultoria com o cliente era de menos de 100 mil por mês. Infelizmente já é a terceira vez que vejo algo semelhante, apesar de ser a primeira em que pulei fora devido a gravidade. Claro, não acontece em todo lugar e ainda existem pessoas honestas, mas achei valido trazer esse relato porque infelizmente nem todo mundo que agora só abre o Herdr ou Orca de fato tem experiência real para fazer algo decente, ainda que pense que tem o que acho pior ainda...</description>
+      <content:encoded><![CDATA[<p>Pessoal, na minha visão, infelizmente é o que o título diz</p>
+<p>Trabalho como dev senior e às vezes recebo convite de consultorias para um extra, geralmente projetos rapidos. Recebi um convite para dar um apoio para terminar algumas aplicações para um cliente, era um grupo de lojas de departamento, tava precisando da grana e aceitei</p>
+<p>Quando entrei estranhei que os tickets que descreviam as tasks tinham muita cara de requisitos vibe coded, até aí tudo bem, nos tempos de hoje se funcionar tá tudo certo</p>
+<p>O problema começou quando as aplicações que já estavam em produção começaram a oscilar, uma hora funcionava direito e outra não. O cliente rodava aplicações em locais externos, com acesso por VPN e começaram a culpar a conexão e outros fatores de infra local</p>
+<p>Eu não era o primeiro acionado por ser novo no time, então só cuidava de novas features para adiantar o projeto para terminar logo conforme tinham me pedido. Apesar disso, sou curioso e fui dar uma investigada, comecei a ver os repositorios mais a fundo e as metricas da AWS. O código era enorme para coisas simples, às vezes aninhado e sem sentido, feito por IA mas aparentemente sem modelos de fronteira ou sem supervisao, testes que não testavam o que de fato importa e documentação imprecisa do tamanho de um livro. Os logs e as metricas pareciam não se sustentar, uma aplicação derrubava a outra onde não deveria haver dependência e os custos eram ladeira cima, para segurar online iam aumentando as maquinas. O PM avisou que o orçamento estava no limite</p>
+<p>Não foi pedido para eu avaliar o que ja tava pronto então não me meti no trabalho dos outros. Segui meu trabalho até que implementei uma feature e coincidentemente a aplicação caiu no dia seguinte. Claro, quiseram jogar a culpa pra mim mas como eu já estava ciente das loucuras levantei as evidências que não teve relação com o que fiz, chamei o PM, ele marcou uma reuniao e joguei no ventilador. Me limitei a falar educadamente só sobre a parte tecnica, não falei mal de ninguem, mostrei na reuniao as evidências e joguei um relatorio em thread no slack para o PO também ver. Me deram razão porque era causa objetiva e não tinham como não dar, estava claro que o desenvolvimento foi feito de forma desordenada. Me pediram para criar tasks para correções que eu tinha identificado, criei e segui o jogo</p>
+<p>O problema agravou porque o prazo para entrega das aplicações pela consultoria estava chegando e disseram que não ia dar tempo de resolver, resolveram que iam seguir do jeito que estava, fazer algo pra colocar online e entregar assim mesmo. Pra piorar o time se desfez, havia um TL, três devs (contando comigo) e um estagiario. O tech leader desapareceu, não sei se pediu para sair, se desligaram ou se foi para outro projeto, e os outros devs foram movidos para outro projeto. Os outros devs que foram movidos eram efetivos da consultoria, eu era apenas freelancer externo. Restou eu e o estagiário. Pediram para eu tocar com ele as &quot;correções finais&quot; e o repasse para o cliente. Claro, não gostei de empurrarem a bucha e comecei a planejar minha saída</p>
+<p>Tive contato com o time do cliente e vi que eram pessoas esforçadas, que estavam pagando caro pela consultoria e esperando que daria certo, achei uma tremenda sacanagem o que a consultoria estava fazendo e estava claro que, nao importa a maquiagem que iria ser feita, nao ia durar 2 meses para voltar a cair e o orçamento que já estava no limite ja tinha estourado. O que percebi é que iam jogar alguma culpa para alguma circunstância do cliente (como rede, maquina local etc) e esperarem renovar o contrato para lucrarem mais em cima deles (estavam falando de renovação), gerando o problema e resolvendo o problema em loop. Dei uma desculpa ao PM que surgiu um imprevisto e pulei fora, não quis ser o front do cliente no repasse e correr o risco de me queimar</p>
+<p>Sou muito a favor do uso da IA, uso todos os dias e todos sabemos como ela ajuda, no entanto acho que isso tem ampliado a vigarice de algumas pessoas e empresas, que agora lucram mais rapido e parecem decidir por qualidade baixa independente do quanto recebem, não acredito que o contrato da consultoria com o cliente era de menos de 100 mil por mês. Infelizmente já é a terceira vez que vejo algo semelhante, apesar de ser a primeira em que pulei fora devido a gravidade. Claro, não acontece em todo lugar e ainda existem pessoas honestas, mas achei valido trazer esse relato porque infelizmente nem todo mundo que agora só abre o Herdr ou Orca de fato tem experiência real para fazer algo decente, ainda que pense que tem o que acho pior ainda...</p>
+<p><a href="https://www.reddit.com/r/brdev/comments/1yxtcnq/coitado_de_quem_não_acompanha_o_ai_slop_de_perto/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Quase 15 anos programando e nao abro mais o editor. Vou mostrar como trabalho hoje</title>
+      <link>https://www.reddit.com/r/brdev/comments/1ywjpcl/quase_15_anos_programando_e_nao_abro_mais_o/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/brdev/comments/1ywjpcl/quase_15_anos_programando_e_nao_abro_mais_o/</guid>
+      <comments>https://www.reddit.com/r/brdev/comments/1ywjpcl/quase_15_anos_programando_e_nao_abro_mais_o/</comments>
+      <pubDate>Tue, 29 Dec 2026 16:05:12 +0000</pubDate>
+      <dc:creator>u/donkillkong</dc:creator>
+      <category>Meu relato</category>
+      <description>Sempre fui VICIADO em codigo, ficava 20 horas na frente do pc só codando
+
+Hoje nao abro mais vscode, cursor, nada disso. Só terminal
+
+O fluxo é: eu peço (audio ou texto), o agente planeja, faz, testa e avalia. Se nao passou, volta pro começo. Se passou, me manda o PR e eu aprovo ou mando refazer
+
+Sao umas 15 sessoes de terminal abertas no herdr, com claude code
+
+Cada sessao tem um agente cuidando de uma coisa, e eu só apareço no começo e no final
+
+O que faz funcionar de vdd é o teste. Unitario e e2e com playwright, SEMPRE
+
+E no final o agente me manda um video da feature rodando, isso mudou tudo pra mim, pq bato o olho e ja sei se ele entendeu o que eu pedi
+
+Quando quero ver o codigo eu vejo no git
+
+E nao, isso nao quer dizer que nao precisa mais saber programar. É o contrario, quem entende de arquitetura e de codigo pede melhor e percebe rapido quando o agente fez merda
+
+A IA mudou minha vida pra melhor, trabalho bem menos e ganho mais do que ganhava antes
+
+O que me preocupa sao as bigtechs. Meia duzia de empresa com o preço, os dados e o modelo na mao, e a gente dependendo delas (eu incluso). Por isso tento deixar tudo agnostico de modelo
+
+E vcs, como tao revisando o que a IA escreve? Ainda leem linha por linha?</description>
+      <content:encoded><![CDATA[<p>Sempre fui VICIADO em codigo, ficava 20 horas na frente do pc só codando</p>
+<p>Hoje nao abro mais vscode, cursor, nada disso. Só terminal</p>
+<p>O fluxo é: eu peço (audio ou texto), o agente planeja, faz, testa e avalia. Se nao passou, volta pro começo. Se passou, me manda o PR e eu aprovo ou mando refazer</p>
+<p>Sao umas 15 sessoes de terminal abertas no herdr, com claude code</p>
+<p>Cada sessao tem um agente cuidando de uma coisa, e eu só apareço no começo e no final</p>
+<p>O que faz funcionar de vdd é o teste. Unitario e e2e com playwright, SEMPRE</p>
+<p>E no final o agente me manda um video da feature rodando, isso mudou tudo pra mim, pq bato o olho e ja sei se ele entendeu o que eu pedi</p>
+<p>Quando quero ver o codigo eu vejo no git</p>
+<p>E nao, isso nao quer dizer que nao precisa mais saber programar. É o contrario, quem entende de arquitetura e de codigo pede melhor e percebe rapido quando o agente fez merda</p>
+<p>A IA mudou minha vida pra melhor, trabalho bem menos e ganho mais do que ganhava antes</p>
+<p>O que me preocupa sao as bigtechs. Meia duzia de empresa com o preço, os dados e o modelo na mao, e a gente dependendo delas (eu incluso). Por isso tento deixar tudo agnostico de modelo</p>
+<p>E vcs, como tao revisando o que a IA escreve? Ainda leem linha por linha?</p>
+<p><a href="https://www.reddit.com/r/brdev/comments/1ywjpcl/quase_15_anos_programando_e_nao_abro_mais_o/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Fiz engenharia reversa no firmware 8051 de um hub Baseus para virar dock 4K60 HDR do Nintendo Switch 2 (e hoje o projeto saiu no Tom's Hardware)</title>
+      <link>https://www.reddit.com/r/brdev/comments/1yy7rap/fiz_engenharia_reversa_no_firmware_8051_de_um_hub/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/brdev/comments/1yy7rap/fiz_engenharia_reversa_no_firmware_8051_de_um_hub/</guid>
+      <comments>https://www.reddit.com/r/brdev/comments/1yy7rap/fiz_engenharia_reversa_no_firmware_8051_de_um_hub/</comments>
+      <pubDate>Thu, 31 Dec 2026 16:17:52 +0000</pubDate>
+      <dc:creator>u/gabireze</dc:creator>
+      <category>Projetos</category>
+      <description>Fala pessoal, queria compartilhar um projeto pessoal open source que toquei nas últimas semanas e acabou virando matéria hoje no Tom's Hardware.
+
+Eu tinha um hub USB-C comum (Baseus StarJoy 8-in-1 / BS-OH102). Plugando no Nintendo Switch 2, ele carregava normal, mas a TV ficava sem sinal porque o console exige um handshake proprietário sobre USB-PD (identidade do dock + VDMs 0x057E) antes de liberar o vídeo.
+
+Pelo próprio USB (interface Billboard 2109:8818 + WinUSB) deu para extrair os 512 KiB da flash SPI compartilhada (Puya P25Q40H):
+
+VL822 (USB hub) + VL103 (controlador USB-PD / DP Alt Mode, arquitetura 8051, FW 138.81.2.38) + Realtek "Dp1.4" (conversor HDMI) + ASIX AX88179A (Gigabit).
+
+VL822 (USB hub) + VL103 (controlador USB-PD / DP Alt Mode, arquitetura 8051, FW 138.81.2.38) + Realtek "Dp1.4" (conversor HDMI) + ASIX AX88179A (Gigabit).
+
+A parte boa: o chip Realtek desse hub já entrega 4K@60Hz HDR10 com cores normais de fábrica, sem precisar mexer nele. Todo o bloqueio estava nos 32 KiB do VL103.
+
+A parte boa: o chip Realtek desse hub já entrega 4K@60Hz HDR10 com cores normais de fábrica, sem precisar mexer nele. Todo o bloqueio estava nos 32 KiB do VL103.
+
+Como não tenho equipamento de bancada (osciloscópio, analisador lógico ou CY4500), o jeito foi investir pesado em validação offline antes de encostar na flash:
+
+Baseado em pesquisas abertas da comunidade (principalmente os repos do mkopec e do sap6).
+
+Baseado em pesquisas abertas da comunidade (principalmente os repos do mkopec e do sap6).
+
+Escrevi montador + simulador 8051 em Python (zero dependências) e fiz verificação diferencial byte a byte contra o SDCC (sdas8051 + sdld + uCsim) para garantir que nenhum opcode/offset ia sair errado.
+
+Escrevi montador + simulador 8051 em Python (zero dependências) e fiz verificação diferencial byte a byte contra o SDCC (sdas8051 + sdld + uCsim) para garantir que nenhum opcode/offset ia sair errado.
+
+Fiz um gravador dual-bank via WinUSB que obriga backup de 512 KiB, espelha o stock no FW2 e audita a flash inteira depois (testado com 192 cenários simulados de falha de disco e Ctrl+C).
+
+Fiz um gravador dual-bank via WinUSB que obriga backup de 512 KiB, espelha o stock no FW2 e audita a flash inteira depois (testado com 192 cenários simulados de falha de disco e Ctrl+C).
+
+Usei Codex e Antigravity para acelerar o disassembly, auditoria cruzada e testes. E sendo bem sincero: simulador engana muito. Várias versões passavam em 100% dos testes offline e morriam na hora que eu plugava no Switch 2 real (ex: tentar sondar a identidade do console antes do DR_SWAP travava a negociação).
+
+Usei Codex e Antigravity para acelerar o disassembly, auditoria cruzada e testes. E sendo bem sincero: simulador engana muito. Várias versões passavam em 100% dos testes offline e morriam na hora que eu plugava no Switch 2 real (ex: tentar sondar a identidade do console antes do DR_SWAP travava a negociação).
+
+Depois de 7 gravações físicas, um patch de 1.907 bytes (11 hooks) na ROM do VL103 (V7-SF-HPD2) estabilizou:
+
+4K@60Hz HDR10 + áudio HDMI, Ethernet Gigabit e teclado USB-A ao mesmo tempo carregando o Switch 2 (testado com Baseus 100 W e fonte oficial Nintendo, Switch 2 OS 23.6.0).
+
+4K@60Hz HDR10 + áudio HDMI, Ethernet Gigabit e teclado USB-A ao mesmo tempo carregando o Switch 2 (testado com Baseus 100 W e fonte oficial Nintendo, Switch 2 OS 23.6.0).
+
+Windows 11 e macOS (M3) continuam funcionando normalmente sem precisar regravar o hub.
+
+Windows 11 e macOS (M3) continuam funcionando normalmente sem precisar regravar o hub.
+
+O que não faz / limitações:
+
+Sem VRR (o conversor Realtek do hub não suporta).
+
+Sem VRR (o conversor Realtek do hub não suporta).
+
+Plugar o console já em repouso: na v0.1.7 ainda pode exigir bloquear e desbloquear conectado na 1ª tentativa (já testei atraso no Timer 2 + gate de HPD físico que subiu de 0% para ~60%, mas fechar o resto precisa de sniffer CC).
+
+Plugar o console já em repouso: na v0.1.7 ainda pode exigir bloquear e desbloquear conectado na 1ª tentativa (já testei atraso no Timer 2 + gate de HPD físico que subiu de 0% para ~60%, mas fechar o resto precisa de sniffer CC).
+
+Risco real de brick: não distribuo dumps proprietários; o usuário precisa extrair o próprio backup para gerar o patch.
+
+Risco real de brick: não distribuo dumps proprietários; o usuário precisa extrair o próprio backup para gerar o patch.
+
+Dock Switch 2 (build/flash/restore): https://github.com/gabireze/baseus-bs-oh102-switch2-dock
+
+Dock Switch 2 (build/flash/restore): https://github.com/gabireze/baseus-bs-oh102-switch2-dock
+
+Pesquisa de hardware, SPI e 8051: https://github.com/gabireze/baseus-bs-oh102-research
+
+Pesquisa de hardware, SPI e 8051: https://github.com/gabireze/baseus-bs-oh102-research
+
+Post mais detalhado no TabNews: https://www.tabnews.com.br/gabireze/engenharia-reversa-em-um-hub-usb-c-baseus-para-rodar-4k60-hdr10-no-nintendo-switch-2-patch-de-1-907-bytes-em-8051
+
+Post mais detalhado no TabNews: https://www.tabnews.com.br/gabireze/engenharia-reversa-em-um-hub-usb-c-baseus-para-rodar-4k60-hdr10-no-nintendo-switch-2-patch-de-1-907-bytes-em-8051
+
+Se alguém tiver curiosidade sobre a parte de 8051, USB-PD, gravação via WinUSB ou sobre onde a IA ajudou e onde atrapalhou nesse tipo de código, manda aí nos comentários!</description>
+      <content:encoded><![CDATA[<p>Fala pessoal, queria compartilhar um projeto pessoal open source que toquei nas últimas semanas e acabou virando matéria hoje no Tom&#x27;s Hardware.</p>
+<p>Eu tinha um hub USB-C comum (Baseus StarJoy 8-in-1 / BS-OH102). Plugando no Nintendo Switch 2, ele carregava normal, mas a TV ficava sem sinal porque o console exige um handshake proprietário sobre USB-PD (identidade do dock + VDMs 0x057E) antes de liberar o vídeo.</p>
+<p>Pelo próprio USB (interface Billboard 2109:8818 + WinUSB) deu para extrair os 512 KiB da flash SPI compartilhada (Puya P25Q40H):</p>
+<p>VL822 (USB hub) + VL103 (controlador USB-PD / DP Alt Mode, arquitetura 8051, FW 138.81.2.38) + Realtek &quot;Dp1.4&quot; (conversor HDMI) + ASIX AX88179A (Gigabit).</p>
+<p>VL822 (USB hub) + VL103 (controlador USB-PD / DP Alt Mode, arquitetura 8051, FW 138.81.2.38) + Realtek &quot;Dp1.4&quot; (conversor HDMI) + ASIX AX88179A (Gigabit).</p>
+<p>A parte boa: o chip Realtek desse hub já entrega 4K@60Hz HDR10 com cores normais de fábrica, sem precisar mexer nele. Todo o bloqueio estava nos 32 KiB do VL103.</p>
+<p>A parte boa: o chip Realtek desse hub já entrega 4K@60Hz HDR10 com cores normais de fábrica, sem precisar mexer nele. Todo o bloqueio estava nos 32 KiB do VL103.</p>
+<p>Como não tenho equipamento de bancada (osciloscópio, analisador lógico ou CY4500), o jeito foi investir pesado em validação offline antes de encostar na flash:</p>
+<p>Baseado em pesquisas abertas da comunidade (principalmente os repos do mkopec e do sap6).</p>
+<p>Baseado em pesquisas abertas da comunidade (principalmente os repos do mkopec e do sap6).</p>
+<p>Escrevi montador + simulador 8051 em Python (zero dependências) e fiz verificação diferencial byte a byte contra o SDCC (sdas8051 + sdld + uCsim) para garantir que nenhum opcode/offset ia sair errado.</p>
+<p>Escrevi montador + simulador 8051 em Python (zero dependências) e fiz verificação diferencial byte a byte contra o SDCC (sdas8051 + sdld + uCsim) para garantir que nenhum opcode/offset ia sair errado.</p>
+<p>Fiz um gravador dual-bank via WinUSB que obriga backup de 512 KiB, espelha o stock no FW2 e audita a flash inteira depois (testado com 192 cenários simulados de falha de disco e Ctrl+C).</p>
+<p>Fiz um gravador dual-bank via WinUSB que obriga backup de 512 KiB, espelha o stock no FW2 e audita a flash inteira depois (testado com 192 cenários simulados de falha de disco e Ctrl+C).</p>
+<p>Usei Codex e Antigravity para acelerar o disassembly, auditoria cruzada e testes. E sendo bem sincero: simulador engana muito. Várias versões passavam em 100% dos testes offline e morriam na hora que eu plugava no Switch 2 real (ex: tentar sondar a identidade do console antes do DR_SWAP travava a negociação).</p>
+<p>Usei Codex e Antigravity para acelerar o disassembly, auditoria cruzada e testes. E sendo bem sincero: simulador engana muito. Várias versões passavam em 100% dos testes offline e morriam na hora que eu plugava no Switch 2 real (ex: tentar sondar a identidade do console antes do DR_SWAP travava a negociação).</p>
+<p>Depois de 7 gravações físicas, um patch de 1.907 bytes (11 hooks) na ROM do VL103 (V7-SF-HPD2) estabilizou:</p>
+<p>4K@60Hz HDR10 + áudio HDMI, Ethernet Gigabit e teclado USB-A ao mesmo tempo carregando o Switch 2 (testado com Baseus 100 W e fonte oficial Nintendo, Switch 2 OS 23.6.0).</p>
+<p>4K@60Hz HDR10 + áudio HDMI, Ethernet Gigabit e teclado USB-A ao mesmo tempo carregando o Switch 2 (testado com Baseus 100 W e fonte oficial Nintendo, Switch 2 OS 23.6.0).</p>
+<p>Windows 11 e macOS (M3) continuam funcionando normalmente sem precisar regravar o hub.</p>
+<p>Windows 11 e macOS (M3) continuam funcionando normalmente sem precisar regravar o hub.</p>
+<p>O que não faz / limitações:</p>
+<p>Sem VRR (o conversor Realtek do hub não suporta).</p>
+<p>Sem VRR (o conversor Realtek do hub não suporta).</p>
+<p>Plugar o console já em repouso: na v0.1.7 ainda pode exigir bloquear e desbloquear conectado na 1ª tentativa (já testei atraso no Timer 2 + gate de HPD físico que subiu de 0% para ~60%, mas fechar o resto precisa de sniffer CC).</p>
+<p>Plugar o console já em repouso: na v0.1.7 ainda pode exigir bloquear e desbloquear conectado na 1ª tentativa (já testei atraso no Timer 2 + gate de HPD físico que subiu de 0% para ~60%, mas fechar o resto precisa de sniffer CC).</p>
+<p>Risco real de brick: não distribuo dumps proprietários; o usuário precisa extrair o próprio backup para gerar o patch.</p>
+<p>Risco real de brick: não distribuo dumps proprietários; o usuário precisa extrair o próprio backup para gerar o patch.</p>
+<p>Dock Switch 2 (build/flash/restore): https://github.com/gabireze/baseus-bs-oh102-switch2-dock</p>
+<p>Dock Switch 2 (build/flash/restore): https://github.com/gabireze/baseus-bs-oh102-switch2-dock</p>
+<p>Pesquisa de hardware, SPI e 8051: https://github.com/gabireze/baseus-bs-oh102-research</p>
+<p>Pesquisa de hardware, SPI e 8051: https://github.com/gabireze/baseus-bs-oh102-research</p>
+<p>Post mais detalhado no TabNews: https://www.tabnews.com.br/gabireze/engenharia-reversa-em-um-hub-usb-c-baseus-para-rodar-4k60-hdr10-no-nintendo-switch-2-patch-de-1-907-bytes-em-8051</p>
+<p>Post mais detalhado no TabNews: https://www.tabnews.com.br/gabireze/engenharia-reversa-em-um-hub-usb-c-baseus-para-rodar-4k60-hdr10-no-nintendo-switch-2-patch-de-1-907-bytes-em-8051</p>
+<p>Se alguém tiver curiosidade sobre a parte de 8051, USB-PD, gravação via WinUSB ou sobre onde a IA ajudou e onde atrapalhou nesse tipo de código, manda aí nos comentários!</p>
+<p><a href="https://www.reddit.com/r/brdev/comments/1yy7rap/fiz_engenharia_reversa_no_firmware_8051_de_um_hub/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Visitei a sede da empresa na Europa com meu próprio dinheiro, conheci meu chefe e diretores pessoalmente e fui demitida assim que voltei ao Brasil. Agora estou repensando minha carreira em tech.</title>
+      <link>https://www.reddit.com/r/brdev/comments/1yu4oli/visitei_a_sede_da_empresa_na_europa_com_meu/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/brdev/comments/1yu4oli/visitei_a_sede_da_empresa_na_europa_com_meu/</guid>
+      <comments>https://www.reddit.com/r/brdev/comments/1yu4oli/visitei_a_sede_da_empresa_na_europa_com_meu/</comments>
+      <pubDate>Sat, 26 Dec 2026 16:49:11 +0000</pubDate>
+      <dc:creator>u/Kooky-Internet8806</dc:creator>
+      <category>Carreira trabalhando fora do Brasil</category>
+      <description>Oi gente, recentemente fui demitida por layoff, mas acredito que também tenha rolado bastante politicagem corporativa. Não tô exatamente triste porque ganhava mal, o seguro-desemprego representa quase 50% do que eu ganhava lá e a empresa não tinha um pingo de estabilidade. Mas a situação me fez repensar minha carreira.
+
+Tenho uns 5 anos de experiência entre BI, dados, comex e automação. Minha formação é em RI, então não venho tradicionalmente de STEM, mas acabei nesse mundo porque genuinamente gosto de desenvolver e criar produtos úteis. Inclusive desenvolvo várias engines e automações pra organizar minha própria vida.
+
+Antes de ser demitida, juntei dinheiro e tive a oportunidade de trabalhar remoto da Europa, participar de eventos de tech e conhecer alguns CEOs. Fui inclusive até o país sede da empresa, conheci meu ex-chefe e alguns diretores pessoalmente. Foi só pisar no Brasil que me demitiram. Acho que foi um grande livramento, mas até agora tô chocada com a conduta deles.
+
+Participei amplamente da transformação digital dessa empresa e ajudei a implementar IA lá. Minhas lideranças nem sabiam o que era Claude Code. No final, pegaram os projetos que desenvolvi, venderam pro CEO como conquistas da área e me demitiram.
+
+Uma coisa que venho percebendo é que meu perfil híbrido tem vantagens e desvantagens. Por conta da minha formação, tenho facilidade de transitar entre negócio e tecnologia, lidar com stakeholders internacionais e entender problemas de negócio que vão muito além do código. Também tenho uma trajetória acadêmica, publico artigos e tenho certa presença nas redes. Isso me aproxima das lideranças, mas sinto que em empresas menores essa visibilidade também acaba gerando comparação, fofoca e desgaste político.
+
+Além disso, tenho facilidade pra aprender, sou muito observadora e já tive validação das minhas competências em diferentes contextos profissionais e acadêmicos, inclusive aprovações em universidades grandes do UK. Não falo isso pra me vender, mas porque comecei a questionar se o problema é realmente falta de qualificação ou se estou me posicionando mal no mercado.
+
+Depois de trabalhar com estrangeiros e passar um tempo na Europa, percebi que não existe essa superioridade toda do profissional gringo. Conheci muita gente com menos capacidade técnica e iniciativa que eu, ganhando várias vezes o meu salário. Ao mesmo tempo, vejo algumas empresas estrangeiras desmerecendo o trabalho dos latino-americanos pra justificar remunerações cada vez menores, chegando a um nível de exploração mesmo.
+
+Também me preocupa o futuro da área. Tem empresa cortando pessoal sob a justificativa de substituir por IA, mesmo quando tecnicamente não faz sentido e os serviços estão uma merda, simplesmente pra preservar caixa no curto prazo.
+
+Enfim, não quero sair de tech. Gosto de estudar arquitetura, linguagens, REST APIs, webhooks, IA agêntica etc. Tenho interesse genuíno nisso. Já consegui algumas entrevistas e tô determinada a me recolocar, mas não quero continuar acumulando competências técnicas e responsabilidades sem que isso se traduza em remuneração e perspectivas melhores de carreira (para sua referência eu ganhava menos de 2K dol no meu ultimo emprego, sim, um absurdo. Eu fui na empresa tentar negociar um salario proximo disso e acabou em demissão).
+
+Minha dúvida hoje é se vale a pena investir numa segunda graduação em CC/EC pra consolidar minha formação técnica ou fazer um mestrado na interseção entre negócios e tecnologia e usar meu perfil híbrido como diferencial.
+
+Pra quem tem mais experiência e trabalha pro mercado internacional, como vocês se posicionariam profissionalmente no meu lugar? Quero construir uma carreira que tenha perspectiva de crescimento e remuneração decente, não simplesmente conseguir o próximo emprego.</description>
+      <content:encoded><![CDATA[<p>Oi gente, recentemente fui demitida por layoff, mas acredito que também tenha rolado bastante politicagem corporativa. Não tô exatamente triste porque ganhava mal, o seguro-desemprego representa quase 50% do que eu ganhava lá e a empresa não tinha um pingo de estabilidade. Mas a situação me fez repensar minha carreira.</p>
+<p>Tenho uns 5 anos de experiência entre BI, dados, comex e automação. Minha formação é em RI, então não venho tradicionalmente de STEM, mas acabei nesse mundo porque genuinamente gosto de desenvolver e criar produtos úteis. Inclusive desenvolvo várias engines e automações pra organizar minha própria vida.</p>
+<p>Antes de ser demitida, juntei dinheiro e tive a oportunidade de trabalhar remoto da Europa, participar de eventos de tech e conhecer alguns CEOs. Fui inclusive até o país sede da empresa, conheci meu ex-chefe e alguns diretores pessoalmente. Foi só pisar no Brasil que me demitiram. Acho que foi um grande livramento, mas até agora tô chocada com a conduta deles.</p>
+<p>Participei amplamente da transformação digital dessa empresa e ajudei a implementar IA lá. Minhas lideranças nem sabiam o que era Claude Code. No final, pegaram os projetos que desenvolvi, venderam pro CEO como conquistas da área e me demitiram.</p>
+<p>Uma coisa que venho percebendo é que meu perfil híbrido tem vantagens e desvantagens. Por conta da minha formação, tenho facilidade de transitar entre negócio e tecnologia, lidar com stakeholders internacionais e entender problemas de negócio que vão muito além do código. Também tenho uma trajetória acadêmica, publico artigos e tenho certa presença nas redes. Isso me aproxima das lideranças, mas sinto que em empresas menores essa visibilidade também acaba gerando comparação, fofoca e desgaste político.</p>
+<p>Além disso, tenho facilidade pra aprender, sou muito observadora e já tive validação das minhas competências em diferentes contextos profissionais e acadêmicos, inclusive aprovações em universidades grandes do UK. Não falo isso pra me vender, mas porque comecei a questionar se o problema é realmente falta de qualificação ou se estou me posicionando mal no mercado.</p>
+<p>Depois de trabalhar com estrangeiros e passar um tempo na Europa, percebi que não existe essa superioridade toda do profissional gringo. Conheci muita gente com menos capacidade técnica e iniciativa que eu, ganhando várias vezes o meu salário. Ao mesmo tempo, vejo algumas empresas estrangeiras desmerecendo o trabalho dos latino-americanos pra justificar remunerações cada vez menores, chegando a um nível de exploração mesmo.</p>
+<p>Também me preocupa o futuro da área. Tem empresa cortando pessoal sob a justificativa de substituir por IA, mesmo quando tecnicamente não faz sentido e os serviços estão uma merda, simplesmente pra preservar caixa no curto prazo.</p>
+<p>Enfim, não quero sair de tech. Gosto de estudar arquitetura, linguagens, REST APIs, webhooks, IA agêntica etc. Tenho interesse genuíno nisso. Já consegui algumas entrevistas e tô determinada a me recolocar, mas não quero continuar acumulando competências técnicas e responsabilidades sem que isso se traduza em remuneração e perspectivas melhores de carreira (para sua referência eu ganhava menos de 2K dol no meu ultimo emprego, sim, um absurdo. Eu fui na empresa tentar negociar um salario proximo disso e acabou em demissão).</p>
+<p>Minha dúvida hoje é se vale a pena investir numa segunda graduação em CC/EC pra consolidar minha formação técnica ou fazer um mestrado na interseção entre negócios e tecnologia e usar meu perfil híbrido como diferencial.</p>
+<p>Pra quem tem mais experiência e trabalha pro mercado internacional, como vocês se posicionariam profissionalmente no meu lugar? Quero construir uma carreira que tenha perspectiva de crescimento e remuneração decente, não simplesmente conseguir o próximo emprego.</p>
+<p><a href="https://www.reddit.com/r/brdev/comments/1yu4oli/visitei_a_sede_da_empresa_na_europa_com_meu/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dicas de como não ser Layoffado, por um especialista.</title>
+      <link>https://www.reddit.com/r/brdev/comments/1ytnzme/dicas_de_como_não_ser_layoffado_por_um/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/brdev/comments/1ytnzme/dicas_de_como_não_ser_layoffado_por_um/</guid>
+      <comments>https://www.reddit.com/r/brdev/comments/1ytnzme/dicas_de_como_não_ser_layoffado_por_um/</comments>
+      <pubDate>Sat, 26 Dec 2026 00:44:21 +0000</pubDate>
+      <dc:creator>u/Any-Case1168</dc:creator>
+      <category>Carreira</category>
+      <description>Bom dia Todos, aqui nesse sub vemos muitas lamentações, e eu sinto muito por isso, cada layoff dói em todos nós da comunidade, mas eu gostaria de citar algumas atitudes que diminuem drasticamente a chance de ser dispensado e não, não tem nada de impossível na lista:
+
+1 - Aprenda sobre como a empresa ganha dinheiro. Você deve entender o fluxo completo da empresa, entenda a regra de negócio dela, procure saber, pesquise, pergunte as pessoas. Ser um desenvolvedor que entende de negócio te leva a outro nível, você não vira somente um entregado de card, mas um questionador valioso.
+
+2 - Estude System Design - sim, eu sei que esse papo é chato, de novo isso né? Mas entender da arquitetura de sistemas e como eles são construídos torna você muito mais difícil de ser substituído por qualquer IA.
+
+3 - Mostre o que você entrega, a propaganda é a alma do negócio.  Tem muita gente que entrega, mas que não divulga tudo que fez para gerência, e para eles você é apenas custo na folha de pagamento sem retorno. Aprenda a montar ppt, aprenda a postar no teams para a gerência tudo o que vocês fizeram, seja entrega de Sprint, entrega trimestral, tudo..... Essa é uma das coisas mais importantes, e eu já vi Dev de primeira linha ser demitido invés do puxa saco, porque o puxa saco sabia se mostrar mais...
+
+5 - Aprenda a falar - aquele Dev calado e introvertido, que não sabe explicar o que faz, mas que sabe codar muito bem.... Então pessoal, infelizmente esse daí é um dos primeiros na reta. Faça um fonoaudiologista, faça teatro para se soltar... Esse Dev se dava muito bem em 2010, mas em 2027 ele tem vida curta.</description>
+      <content:encoded><![CDATA[<p>Bom dia Todos, aqui nesse sub vemos muitas lamentações, e eu sinto muito por isso, cada layoff dói em todos nós da comunidade, mas eu gostaria de citar algumas atitudes que diminuem drasticamente a chance de ser dispensado e não, não tem nada de impossível na lista:</p>
+<p>1 - Aprenda sobre como a empresa ganha dinheiro. Você deve entender o fluxo completo da empresa, entenda a regra de negócio dela, procure saber, pesquise, pergunte as pessoas. Ser um desenvolvedor que entende de negócio te leva a outro nível, você não vira somente um entregado de card, mas um questionador valioso.</p>
+<p>2 - Estude System Design - sim, eu sei que esse papo é chato, de novo isso né? Mas entender da arquitetura de sistemas e como eles são construídos torna você muito mais difícil de ser substituído por qualquer IA.</p>
+<p>3 - Mostre o que você entrega, a propaganda é a alma do negócio.  Tem muita gente que entrega, mas que não divulga tudo que fez para gerência, e para eles você é apenas custo na folha de pagamento sem retorno. Aprenda a montar ppt, aprenda a postar no teams para a gerência tudo o que vocês fizeram, seja entrega de Sprint, entrega trimestral, tudo..... Essa é uma das coisas mais importantes, e eu já vi Dev de primeira linha ser demitido invés do puxa saco, porque o puxa saco sabia se mostrar mais...</p>
+<p>5 - Aprenda a falar - aquele Dev calado e introvertido, que não sabe explicar o que faz, mas que sabe codar muito bem.... Então pessoal, infelizmente esse daí é um dos primeiros na reta. Faça um fonoaudiologista, faça teatro para se soltar... Esse Dev se dava muito bem em 2010, mas em 2027 ele tem vida curta.</p>
+<p><a href="https://www.reddit.com/r/brdev/comments/1ytnzme/dicas_de_como_não_ser_layoffado_por_um/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Recomendações de LLM para uso pessoal? Não aguento mais Anthropic e Open AI</title>
+      <link>https://www.reddit.com/r/brdev/comments/1yuv6g7/recomendações_de_llm_para_uso_pessoal_não_aguento/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/brdev/comments/1yuv6g7/recomendações_de_llm_para_uso_pessoal_não_aguento/</guid>
+      <comments>https://www.reddit.com/r/brdev/comments/1yuv6g7/recomendações_de_llm_para_uso_pessoal_não_aguento/</comments>
+      <pubDate>Sun, 27 Dec 2026 15:36:08 +0000</pubDate>
+      <dc:creator>u/Puzzleheaded_Ball141</dc:creator>
+      <category>Ferramentas</category>
+      <description>Todo dia é um PR assustador
+
+Anthropic atualiza Constituição do Claude dando personalidade, tom e especificando para não matar humanos
+
+Anthropic atualiza Constituição do Claude dando personalidade, tom e especificando para não matar humanos
+
+Sam Altman fala que todo humano deveria ganhar 3 ximbibilhoes de tokens como Renda Básica Universal
+
+Sam Altman fala que todo humano deveria ganhar 3 ximbibilhoes de tokens como Renda Básica Universal
+
+Etc etc etc
+
+Etc etc etc
+
+Alguém está testando outra LLM boa que não seja de gente arrombada?</description>
+      <content:encoded><![CDATA[<p>Todo dia é um PR assustador</p>
+<p>Anthropic atualiza Constituição do Claude dando personalidade, tom e especificando para não matar humanos</p>
+<p>Anthropic atualiza Constituição do Claude dando personalidade, tom e especificando para não matar humanos</p>
+<p>Sam Altman fala que todo humano deveria ganhar 3 ximbibilhoes de tokens como Renda Básica Universal</p>
+<p>Sam Altman fala que todo humano deveria ganhar 3 ximbibilhoes de tokens como Renda Básica Universal</p>
+<p>Etc etc etc</p>
+<p>Etc etc etc</p>
+<p>Alguém está testando outra LLM boa que não seja de gente arrombada?</p>
+<p><a href="https://www.reddit.com/r/brdev/comments/1yuv6g7/recomendações_de_llm_para_uso_pessoal_não_aguento/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tem um Data Engineer aqui na empresa que virou literalmente um AI wrapper</title>
+      <link>https://www.reddit.com/r/brdev/comments/1ywsqd2/tem_um_data_engineer_aqui_na_empresa_que_virou/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/brdev/comments/1ywsqd2/tem_um_data_engineer_aqui_na_empresa_que_virou/</guid>
+      <comments>https://www.reddit.com/r/brdev/comments/1ywsqd2/tem_um_data_engineer_aqui_na_empresa_que_virou/</comments>
+      <pubDate>Tue, 29 Dec 2026 22:06:19 +0000</pubDate>
+      <dc:creator>u/CadeOCarimbo</dc:creator>
+      <category>Carreira</category>
+      <description>Eu não sou negacionista de IA. Tudo o que faço hj em dia é com IA, mas pelo menos eu tenho ciência do que eu entrego com IA (mesmo não lendo o código) e sei responder por todas as entregas. Na verdade me sinto sim muito mais produtivo com IA.
+
+Mas tem um cara aqui que eu realmente não sei qual é a diferença de falar com ele ou com o Claude. Todas, repito, todas as mensagens enviadas por ele são ctrl C do Claude. Ele responde mensagens no Slack de forma desnecessariamente longa, em um tom zero humano, faz perguntas que alguém como ele já deveria ser capaz de responder por conta própria, etc. O cara terceirizou não somente o processo cognitivo dele como a comunicação com outras pessoas.
+
+Eu não entendo como tem gente que faz isso sem parar pra pensar que ele tá na prática colocando o cargo dele como inútil. Se tudo o que eu falo com ele é respondido por uma IA, então não seria melhor eu ter os acessos dele e eu mesmo falar com o Claude, economizando com head count?</description>
+      <content:encoded><![CDATA[<p>Eu não sou negacionista de IA. Tudo o que faço hj em dia é com IA, mas pelo menos eu tenho ciência do que eu entrego com IA (mesmo não lendo o código) e sei responder por todas as entregas. Na verdade me sinto sim muito mais produtivo com IA.</p>
+<p>Mas tem um cara aqui que eu realmente não sei qual é a diferença de falar com ele ou com o Claude. Todas, repito, todas as mensagens enviadas por ele são ctrl C do Claude. Ele responde mensagens no Slack de forma desnecessariamente longa, em um tom zero humano, faz perguntas que alguém como ele já deveria ser capaz de responder por conta própria, etc. O cara terceirizou não somente o processo cognitivo dele como a comunicação com outras pessoas.</p>
+<p>Eu não entendo como tem gente que faz isso sem parar pra pensar que ele tá na prática colocando o cargo dele como inútil. Se tudo o que eu falo com ele é respondido por uma IA, então não seria melhor eu ter os acessos dele e eu mesmo falar com o Claude, economizando com head count?</p>
+<p><a href="https://www.reddit.com/r/brdev/comments/1ywsqd2/tem_um_data_engineer_aqui_na_empresa_que_virou/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>CAGED de novembro: TI fechou vaga e as contratações de dev caíram 27% em relação a novembro do ano passado</title>
+      <link>https://www.reddit.com/r/brdev/comments/1yxfsmu/caged_de_novembro_ti_fechou_vaga_e_as/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/brdev/comments/1yxfsmu/caged_de_novembro_ti_fechou_vaga_e_as/</guid>
+      <comments>https://www.reddit.com/r/brdev/comments/1yxfsmu/caged_de_novembro_ti_fechou_vaga_e_as/</comments>
+      <pubDate>Wed, 30 Dec 2026 17:21:04 +0000</pubDate>
+      <dc:creator>u/waitingOctober</dc:creator>
+      <category>Carreira</category>
+      <description>Saiu hoje o CAGED de novembro e fui olhar os microdados para ver como ficou a nossa área. O resultado geral já está nas notícias: o Brasil fechou 12.751 vagas com carteira, o primeiro saldo negativo de 2026 e o pior novembro da série do Novo CAGED, que começa em 2020. Em novembro de 2025 o saldo tinha sido positivo em quase 86 mil.
+
+Para TI, separei 22 ocupações técnicas da CBO, deixando gerentes de fora, e juntei em quatro grupos: desenvolvimento, dados, infraestrutura e segurança, e suporte. Somando tudo, novembro de 2025 teve 20.268 admissões e saldo de +3.085. Em novembro de 2026 foram 16.247 admissões e saldo de −371. A contratação caiu 20% e os desligamentos ficaram quase no mesmo nível, o que levou o saldo para o negativo.
+
+Quem mais sentiu foi desenvolvimento. As admissões caíram 27%, de 9.850 para 7.181, e o saldo foi de +1.781 para −378. Só "analista de desenvolvimento de sistemas", que é onde a maior parte dos devs CLT está registrada, contratou 1.364 pessoas a menos que em novembro do ano passado. Programador de sistemas foi pior ainda: as admissões caíram 38%. Suporte e infraestrutura caíram menos, e helpdesk ficou praticamente igual. Dados é pouca gente no CAGED porque o código de cientista de dados é recente (de 2023) e a maioria das empresas ainda registra o pessoal de dados como analista de sistemas, então não dá para ler muita coisa ali.
+
+Os setores onde muita gente daqui trabalha também foram mal. Informação e comunicação fechou 1.656 vagas e o setor financeiro (bancos, seguradoras, fintechs) fechou 2.192, contra um saldo positivo de mil vagas em novembro do ano passado. O que segurou o número geral foi o comércio, com 56 mil vagas, quase tudo contratação de fim de ano com salário na casa dos 2 mil reais.
+
+Duas ressalvas. A primeira é que o CAGED não tem ajuste sazonal, então o certo é comparar com o mesmo mês de anos anteriores, e foi o que fiz. Novembro costuma ser positivo justamente por causa do comércio, por isso o saldo negativo chama atenção. A segunda é que só entra emprego CLT. PJ, contractor para empresa de fora e freela não aparecem aqui, e na nossa área isso é uma fatia grande do mercado. Pode ser que parte da queda seja gente sendo contratada como PJ em vez de CLT, mas o CAGED não deixa ver isso.
+
+Não dá para tirar conclusão de um mês só, mas o ano foi desacelerando e novembro confirmou isso.</description>
+      <content:encoded><![CDATA[<p>Saiu hoje o CAGED de novembro e fui olhar os microdados para ver como ficou a nossa área. O resultado geral já está nas notícias: o Brasil fechou 12.751 vagas com carteira, o primeiro saldo negativo de 2026 e o pior novembro da série do Novo CAGED, que começa em 2020. Em novembro de 2025 o saldo tinha sido positivo em quase 86 mil.</p>
+<p>Para TI, separei 22 ocupações técnicas da CBO, deixando gerentes de fora, e juntei em quatro grupos: desenvolvimento, dados, infraestrutura e segurança, e suporte. Somando tudo, novembro de 2025 teve 20.268 admissões e saldo de +3.085. Em novembro de 2026 foram 16.247 admissões e saldo de −371. A contratação caiu 20% e os desligamentos ficaram quase no mesmo nível, o que levou o saldo para o negativo.</p>
+<p>Quem mais sentiu foi desenvolvimento. As admissões caíram 27%, de 9.850 para 7.181, e o saldo foi de +1.781 para −378. Só &quot;analista de desenvolvimento de sistemas&quot;, que é onde a maior parte dos devs CLT está registrada, contratou 1.364 pessoas a menos que em novembro do ano passado. Programador de sistemas foi pior ainda: as admissões caíram 38%. Suporte e infraestrutura caíram menos, e helpdesk ficou praticamente igual. Dados é pouca gente no CAGED porque o código de cientista de dados é recente (de 2023) e a maioria das empresas ainda registra o pessoal de dados como analista de sistemas, então não dá para ler muita coisa ali.</p>
+<p>Os setores onde muita gente daqui trabalha também foram mal. Informação e comunicação fechou 1.656 vagas e o setor financeiro (bancos, seguradoras, fintechs) fechou 2.192, contra um saldo positivo de mil vagas em novembro do ano passado. O que segurou o número geral foi o comércio, com 56 mil vagas, quase tudo contratação de fim de ano com salário na casa dos 2 mil reais.</p>
+<p>Duas ressalvas. A primeira é que o CAGED não tem ajuste sazonal, então o certo é comparar com o mesmo mês de anos anteriores, e foi o que fiz. Novembro costuma ser positivo justamente por causa do comércio, por isso o saldo negativo chama atenção. A segunda é que só entra emprego CLT. PJ, contractor para empresa de fora e freela não aparecem aqui, e na nossa área isso é uma fatia grande do mercado. Pode ser que parte da queda seja gente sendo contratada como PJ em vez de CLT, mas o CAGED não deixa ver isso.</p>
+<p>Não dá para tirar conclusão de um mês só, mas o ano foi desacelerando e novembro confirmou isso.</p>
+<p><a href="https://www.reddit.com/r/brdev/comments/1yxfsmu/caged_de_novembro_ti_fechou_vaga_e_as/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Não tem mais como escapar do DevOps</title>
+      <link>https://www.reddit.com/r/brdev/comments/1yutad1/não_tem_mais_como_escapar_do_devops/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/brdev/comments/1yutad1/não_tem_mais_como_escapar_do_devops/</guid>
+      <comments>https://www.reddit.com/r/brdev/comments/1yutad1/não_tem_mais_como_escapar_do_devops/</comments>
+      <pubDate>Sun, 27 Dec 2026 14:10:17 +0000</pubDate>
+      <dc:creator>u/bluz1n</dc:creator>
+      <category>Minha opinião</category>
+      <description>Tenho sentido isso ultimamente. Com alguns anos de trabalho, cada vez mais vejo devs "pedreiros de código" sendo carregados nos layoffs. E conversando com alguns colegas da área, como gestores e diretores, vi que existe uma preferência por desenvolvedores que saibam se virar no DevOps. Desde pensar a regra de negócio até implementar a arquitetura.
+
+Em uma dessas conversas, um diretor de TI da área de banking disse que querem mais "Engenheiros de Software" e menos devs agora, já que a IA faz melhor essa parte de desenvolver, então o conhecimento teórico e geral se mostra mais necessário. Acho que DevOps se encaixa nisso porque envolve também a parte de custos e atenção geral com fatores externos ao código.
+
+Enfim, acho que agora não tem mais como escapar dessa área, nem que seja só com um pouco de conhecimento de CI/CD e Docker</description>
+      <content:encoded><![CDATA[<p>Tenho sentido isso ultimamente. Com alguns anos de trabalho, cada vez mais vejo devs &quot;pedreiros de código&quot; sendo carregados nos layoffs. E conversando com alguns colegas da área, como gestores e diretores, vi que existe uma preferência por desenvolvedores que saibam se virar no DevOps. Desde pensar a regra de negócio até implementar a arquitetura.</p>
+<p>Em uma dessas conversas, um diretor de TI da área de banking disse que querem mais &quot;Engenheiros de Software&quot; e menos devs agora, já que a IA faz melhor essa parte de desenvolver, então o conhecimento teórico e geral se mostra mais necessário. Acho que DevOps se encaixa nisso porque envolve também a parte de custos e atenção geral com fatores externos ao código.</p>
+<p>Enfim, acho que agora não tem mais como escapar dessa área, nem que seja só com um pouco de conhecimento de CI/CD e Docker</p>
+<p><a href="https://www.reddit.com/r/brdev/comments/1yutad1/não_tem_mais_como_escapar_do_devops/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dica para desempregados</title>
+      <link>https://www.reddit.com/r/brdev/comments/1yvrpfn/dica_para_desempregados/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/brdev/comments/1yvrpfn/dica_para_desempregados/</guid>
+      <comments>https://www.reddit.com/r/brdev/comments/1yvrpfn/dica_para_desempregados/</comments>
+      <pubDate>Mon, 28 Dec 2026 17:38:43 +0000</pubDate>
+      <dc:creator>u/SUZVRT</dc:creator>
+      <category>Anúncio de Vagas</category>
+      <description>Tenho visto muita gente desesperada com layoffs etc. Pra quem não tem o ego nas alturas e precisa trabalhar, o Exército Brasileiro constantemente abre processos seletivos para Oficiais, Sargentos e Cabos temporários, a depender do seu nível de educação. Quem não serviu anteriormente, pode ficar por até 8 anos. Eu já participei no processo de STT e passei com zero experiência.
+
+A 1ª RM (Rio de Janeiro) está com processo aberto pra Oficial Superior Temporário, que eu sinceramente desconhecia, pra pós-graduados e +10 anos de XP: https://ssmr.1rm.eb.mil.br/index.php/processos-seletivos/ost-oficial-superior-temporario/ost-2026-27</description>
+      <content:encoded><![CDATA[<p>Tenho visto muita gente desesperada com layoffs etc. Pra quem não tem o ego nas alturas e precisa trabalhar, o Exército Brasileiro constantemente abre processos seletivos para Oficiais, Sargentos e Cabos temporários, a depender do seu nível de educação. Quem não serviu anteriormente, pode ficar por até 8 anos. Eu já participei no processo de STT e passei com zero experiência.</p>
+<p>A 1ª RM (Rio de Janeiro) está com processo aberto pra Oficial Superior Temporário, que eu sinceramente desconhecia, pra pós-graduados e +10 anos de XP: https://ssmr.1rm.eb.mil.br/index.php/processos-seletivos/ost-oficial-superior-temporario/ost-2026-27</p>
+<p><a href="https://www.reddit.com/r/brdev/comments/1yvrpfn/dica_para_desempregados/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

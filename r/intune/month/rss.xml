@@ -1,0 +1,639 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/Intune: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/Intune/top/?t=month</link>
+    <description>The highest-scoring posts on r/Intune over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/Intune</category>
+    <lastBuildDate>Sat, 02 Jan 2027 06:20:06 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/intune/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Update: the admin escape rooms from a few weeks back got played over 50,000 times, so they're now a full game</title>
+      <link>https://www.reddit.com/r/Intune/comments/1ydkiol/update_the_admin_escape_rooms_from_a_few_weeks/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Intune/comments/1ydkiol/update_the_admin_escape_rooms_from_a_few_weeks/</guid>
+      <comments>https://www.reddit.com/r/Intune/comments/1ydkiol/update_the_admin_escape_rooms_from_a_few_weeks/</comments>
+      <pubDate>Sat, 05 Dec 2026 15:31:45 +0000</pubDate>
+      <dc:creator>u/AzureBlog</dc:creator>
+      <category>General Chat</category>
+      <description>A while ago I shared some escape rooms I made where you fix a broken Microsoft 365 tenant against the clock. They've now been played over 50,000 times, which I never expected. Thank you to everyone who played, left feedback, or told me a level was too easy (you know who you are).
+
+So they've grown up into a proper game: Admin Escape.
+
+50 levels across five floors of a company tower, Service Desk up to Incident Command
+
+50 levels across five floors of a company tower, Service Desk up to Incident Command
+
+Boss rooms at the top of each floor that change halfway through
+
+Boss rooms at the top of each floor that change halfway through
+
+Par times, three stars and 31 trophies, plus a hardcore mode with no hints
+
+Par times, three stars and 31 trophies, plus a hardcore mode with no hints
+
+A daily incident with a twist, and a Night Shift mode once you've escaped the tower
+
+A daily incident with a twist, and a Night Shift mode once you've escaped the tower
+
+Original music and sound
+
+Original music and sound
+
+Every room still ends with a debrief linking to Microsoft Learn
+
+Every room still ends with a debrief linking to Microsoft Learn
+
+Plenty of Intune in there: Autopilot devices that won't enrol, laptops stuck on the ESP Apps screen, an update ring that hit six hundred devices instead of twenty, a compliance change that cut off every iPhone's email, and someone with Intune admin rights factory resetting laptops in batches.
+
+Still free, no sign-in, no ads, no tracking. It runs in the browser now, and a Windows version is on Microsft Store.
+
+Happy to drop the link in the comments. If you've got an Intune incident that should be a level, I'd love to hear it.</description>
+      <content:encoded><![CDATA[<p>A while ago I shared some escape rooms I made where you fix a broken Microsoft 365 tenant against the clock. They&#x27;ve now been played over 50,000 times, which I never expected. Thank you to everyone who played, left feedback, or told me a level was too easy (you know who you are).</p>
+<p>So they&#x27;ve grown up into a proper game: Admin Escape.</p>
+<p>50 levels across five floors of a company tower, Service Desk up to Incident Command</p>
+<p>50 levels across five floors of a company tower, Service Desk up to Incident Command</p>
+<p>Boss rooms at the top of each floor that change halfway through</p>
+<p>Boss rooms at the top of each floor that change halfway through</p>
+<p>Par times, three stars and 31 trophies, plus a hardcore mode with no hints</p>
+<p>Par times, three stars and 31 trophies, plus a hardcore mode with no hints</p>
+<p>A daily incident with a twist, and a Night Shift mode once you&#x27;ve escaped the tower</p>
+<p>A daily incident with a twist, and a Night Shift mode once you&#x27;ve escaped the tower</p>
+<p>Original music and sound</p>
+<p>Original music and sound</p>
+<p>Every room still ends with a debrief linking to Microsoft Learn</p>
+<p>Every room still ends with a debrief linking to Microsoft Learn</p>
+<p>Plenty of Intune in there: Autopilot devices that won&#x27;t enrol, laptops stuck on the ESP Apps screen, an update ring that hit six hundred devices instead of twenty, a compliance change that cut off every iPhone&#x27;s email, and someone with Intune admin rights factory resetting laptops in batches.</p>
+<p>Still free, no sign-in, no ads, no tracking. It runs in the browser now, and a Windows version is on Microsft Store.</p>
+<p>Happy to drop the link in the comments. If you&#x27;ve got an Intune incident that should be a level, I&#x27;d love to hear it.</p>
+<p><a href="https://www.reddit.com/r/Intune/comments/1ydkiol/update_the_admin_escape_rooms_from_a_few_weeks/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Intune checks before everyone disappears for Christmas!</title>
+      <link>https://www.reddit.com/r/Intune/comments/1yoty0y/intune_checks_before_everyone_disappears_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Intune/comments/1yoty0y/intune_checks_before_everyone_disappears_for/</guid>
+      <comments>https://www.reddit.com/r/Intune/comments/1yoty0y/intune_checks_before_everyone_disappears_for/</comments>
+      <pubDate>Sat, 19 Dec 2026 18:12:46 +0000</pubDate>
+      <dc:creator>u/AzureBlog</dc:creator>
+      <category>General Chat</category>
+      <description>Last post of the year for me here, thank you all for the great work you have been doing. Most of us are in change freeze now and half the team is already off, so I put together the Intune things I go through every year before the break. Nearly all of it is just checking, not changing, so it fits inside a freeze.
+
+Apple
+
+Check the MDM push cert expiry date. If it lapses, your Apple devices stop talking to Intune. Renew it with the same Apple ID that created it, which is always fun to track down.
+
+Check the MDM push cert expiry date. If it lapses, your Apple devices stop talking to Intune. Renew it with the same Apple ID that created it, which is always fun to track down.
+
+Check your ABM enrolment tokens and VPP tokens. Both expire yearly and are easy to forget.
+
+Check your ABM enrolment tokens and VPP tokens. Both expire yearly and are easy to forget.
+
+Connectors
+
+Tenant admin &gt; Connectors and tokens. Make sure everything shows healthy before you leave, not after.
+
+Tenant admin &gt; Connectors and tokens. Make sure everything shows healthy before you leave, not after.
+
+Windows updates
+
+Know what your update rings will actually do over the break. Most people keep quality updates going but hold back feature updates.
+
+Know what your update rings will actually do over the break. Most people keep quality updates going but hold back feature updates.
+
+If you're on Autopatch or staged rings, check nothing is due to move to a wider ring while you're away.
+
+If you're on Autopatch or staged rings, check nothing is due to move to a wider ring while you're away.
+
+Maintenance windows for Windows updates are GA now, and they're a gentler option than pausing. You need 24H2 with the Feb 2026 update or later though.
+
+Maintenance windows for Windows updates are GA now, and they're a gentler option than pausing. You need 24H2 with the Feb 2026 update or later though.
+
+January starters
+
+Get Autopilot or device prep profiles, enrolment restrictions and required apps sorted now, so day one back isn't spent fixing builds for new starters.
+
+Get Autopilot or device prep profiles, enrolment restrictions and required apps sorted now, so day one back isn't spent fixing builds for new starters.
+
+General
+
+Send Service Health alerts to at least one address outside M365. If Exchange is down, so are your alerts.
+
+Send Service Health alerts to at least one address outside M365. If Exchange is down, so are your alerts.
+
+Write the on-call rota and escalation contacts down somewhere that doesn't depend on Teams.
+
+Write the on-call rota and escalation contacts down somewhere that doesn't depend on Teams.
+
+If a check turns up something that needs fixing, raise it as an emergency change rather than quietly fixing it.
+
+The full version covers Entra as well (break-glass, PIM, access reviews, expiring secrets) and has a copy and paste checklist: The Full Checklist
+
+Happy Holidays!</description>
+      <content:encoded><![CDATA[<p>Last post of the year for me here, thank you all for the great work you have been doing. Most of us are in change freeze now and half the team is already off, so I put together the Intune things I go through every year before the break. Nearly all of it is just checking, not changing, so it fits inside a freeze.</p>
+<p>Apple</p>
+<p>Check the MDM push cert expiry date. If it lapses, your Apple devices stop talking to Intune. Renew it with the same Apple ID that created it, which is always fun to track down.</p>
+<p>Check the MDM push cert expiry date. If it lapses, your Apple devices stop talking to Intune. Renew it with the same Apple ID that created it, which is always fun to track down.</p>
+<p>Check your ABM enrolment tokens and VPP tokens. Both expire yearly and are easy to forget.</p>
+<p>Check your ABM enrolment tokens and VPP tokens. Both expire yearly and are easy to forget.</p>
+<p>Connectors</p>
+<p>Tenant admin &gt; Connectors and tokens. Make sure everything shows healthy before you leave, not after.</p>
+<p>Tenant admin &gt; Connectors and tokens. Make sure everything shows healthy before you leave, not after.</p>
+<p>Windows updates</p>
+<p>Know what your update rings will actually do over the break. Most people keep quality updates going but hold back feature updates.</p>
+<p>Know what your update rings will actually do over the break. Most people keep quality updates going but hold back feature updates.</p>
+<p>If you&#x27;re on Autopatch or staged rings, check nothing is due to move to a wider ring while you&#x27;re away.</p>
+<p>If you&#x27;re on Autopatch or staged rings, check nothing is due to move to a wider ring while you&#x27;re away.</p>
+<p>Maintenance windows for Windows updates are GA now, and they&#x27;re a gentler option than pausing. You need 24H2 with the Feb 2026 update or later though.</p>
+<p>Maintenance windows for Windows updates are GA now, and they&#x27;re a gentler option than pausing. You need 24H2 with the Feb 2026 update or later though.</p>
+<p>January starters</p>
+<p>Get Autopilot or device prep profiles, enrolment restrictions and required apps sorted now, so day one back isn&#x27;t spent fixing builds for new starters.</p>
+<p>Get Autopilot or device prep profiles, enrolment restrictions and required apps sorted now, so day one back isn&#x27;t spent fixing builds for new starters.</p>
+<p>General</p>
+<p>Send Service Health alerts to at least one address outside M365. If Exchange is down, so are your alerts.</p>
+<p>Send Service Health alerts to at least one address outside M365. If Exchange is down, so are your alerts.</p>
+<p>Write the on-call rota and escalation contacts down somewhere that doesn&#x27;t depend on Teams.</p>
+<p>Write the on-call rota and escalation contacts down somewhere that doesn&#x27;t depend on Teams.</p>
+<p>If a check turns up something that needs fixing, raise it as an emergency change rather than quietly fixing it.</p>
+<p>The full version covers Entra as well (break-glass, PIM, access reviews, expiring secrets) and has a copy and paste checklist: The Full Checklist</p>
+<p>Happy Holidays!</p>
+<p><a href="https://www.reddit.com/r/Intune/comments/1yoty0y/intune_checks_before_everyone_disappears_for/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Windows Servers in Intune? That was never going to happen… right?</title>
+      <link>https://www.reddit.com/r/Intune/comments/1yclauf/windows_servers_in_intune_that_was_never_going_to/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Intune/comments/1yclauf/windows_servers_in_intune_that_was_never_going_to/</guid>
+      <comments>https://www.reddit.com/r/Intune/comments/1yclauf/windows_servers_in_intune_that_was_never_going_to/</comments>
+      <pubDate>Fri, 04 Dec 2026 10:52:02 +0000</pubDate>
+      <dc:creator>u/Rudyooms</dc:creator>
+      <category>Blog Post</category>
+      <description>Well… here we are.
+
+The funny thing is that Windows Server already knew how to enroll in Intune years ago...The enrollment capabilities were already there. Intune simply didn't allow it.And now, Microsoft is opening the door
+
+In my latest blog, I explain what changed, how Intune recognizes a Windows Server during enrollment, and what happens when that server starts receiving apps and policies.
+
+But perhaps the biggest question isn't how to enroll a Windows Server into Intune. Just because we can, should we? Especially when that Wipe button is only a few clicks away…
+
+Read the full ebook :) here: Windows Server in Intune: How It Works and the Risks  ..
+
+I would also love to hear people thoughts about this.. :)</description>
+      <content:encoded><![CDATA[<p>Well… here we are.</p>
+<p>The funny thing is that Windows Server already knew how to enroll in Intune years ago...The enrollment capabilities were already there. Intune simply didn&#x27;t allow it.And now, Microsoft is opening the door</p>
+<p>In my latest blog, I explain what changed, how Intune recognizes a Windows Server during enrollment, and what happens when that server starts receiving apps and policies.</p>
+<p>But perhaps the biggest question isn&#x27;t how to enroll a Windows Server into Intune. Just because we can, should we? Especially when that Wipe button is only a few clicks away…</p>
+<p>Read the full ebook :) here: Windows Server in Intune: How It Works and the Risks  ..</p>
+<p>I would also love to hear people thoughts about this.. :)</p>
+<p><a href="https://www.reddit.com/r/Intune/comments/1yclauf/windows_servers_in_intune_that_was_never_going_to/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Got the Microsoft MVP award, thank you r/Intune</title>
+      <link>https://www.reddit.com/r/Intune/comments/1yyjeaf/got_the_microsoft_mvp_award_thank_you_rintune/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Intune/comments/1yyjeaf/got_the_microsoft_mvp_award_thank_you_rintune/</guid>
+      <comments>https://www.reddit.com/r/Intune/comments/1yyjeaf/got_the_microsoft_mvp_award_thank_you_rintune/</comments>
+      <pubDate>Fri, 01 Jan 2027 01:51:42 +0000</pubDate>
+      <dc:creator>u/AzureBlog</dc:creator>
+      <category>General Chat</category>
+      <description>Happy new year all!
+
+Some of you will know me from posting in here way too much. Got an email at 00:01 on new years day saying I've been accepted as a Microsoft MVP (Identity &amp; Access). Still sinking in tbh, my first reaction was just "Holy!!"
+
+Honestly a lot of it is down to this sub. You lot read azureblog.co.uk, played the escape rooms, told me when stuff was broken and gave me feedback that made everything better. So thank you, really.
+
+If anyone here is thinking about going for it, please do. I only started blogging just over a year ago and I'm just a normal IT guy from London. You need an MVP or someone at Microsoft to nominate you, and for me that was someone I knew through LinkedIn. Then you fill in what you've done for the community over the last year and wait. I sent mine in late November and tried to forget about it.
+
+Its not a cert and nobody pays you, its basically for helping people. But if you're already in here answering questions you're halfway there.
+
+Only real tip I've got is write down everything you do as you go, with links and numbers.
+
+Happy to help anyone who wants to go for it, just ask below or message me.
+
+And what's annoying you most in Intune right now? Would love to pick some of the most upvoted topics to assist with!
+
+Enjoy the new year celebrations!
+
+My Microsoft MVP Profile Page</description>
+      <content:encoded><![CDATA[<p>Happy new year all!</p>
+<p>Some of you will know me from posting in here way too much. Got an email at 00:01 on new years day saying I&#x27;ve been accepted as a Microsoft MVP (Identity &amp; Access). Still sinking in tbh, my first reaction was just &quot;Holy!!&quot;</p>
+<p>Honestly a lot of it is down to this sub. You lot read azureblog.co.uk, played the escape rooms, told me when stuff was broken and gave me feedback that made everything better. So thank you, really.</p>
+<p>If anyone here is thinking about going for it, please do. I only started blogging just over a year ago and I&#x27;m just a normal IT guy from London. You need an MVP or someone at Microsoft to nominate you, and for me that was someone I knew through LinkedIn. Then you fill in what you&#x27;ve done for the community over the last year and wait. I sent mine in late November and tried to forget about it.</p>
+<p>Its not a cert and nobody pays you, its basically for helping people. But if you&#x27;re already in here answering questions you&#x27;re halfway there.</p>
+<p>Only real tip I&#x27;ve got is write down everything you do as you go, with links and numbers.</p>
+<p>Happy to help anyone who wants to go for it, just ask below or message me.</p>
+<p>And what&#x27;s annoying you most in Intune right now? Would love to pick some of the most upvoted topics to assist with!</p>
+<p>Enjoy the new year celebrations!</p>
+<p>My Microsoft MVP Profile Page</p>
+<p><a href="https://www.reddit.com/r/Intune/comments/1yyjeaf/got_the_microsoft_mvp_award_thank_you_rintune/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>New Community Tool - IntuneTroubleshooter</title>
+      <link>https://www.reddit.com/r/Intune/comments/1yqynvl/new_community_tool_intunetroubleshooter/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Intune/comments/1yqynvl/new_community_tool_intunetroubleshooter/</guid>
+      <comments>https://www.reddit.com/r/Intune/comments/1yqynvl/new_community_tool_intunetroubleshooter/</comments>
+      <pubDate>Tue, 22 Dec 2026 12:02:38 +0000</pubDate>
+      <dc:creator>u/Maurice-Daly</dc:creator>
+      <category>Reporting</category>
+      <description>Anyone who's chased a failed Win32 app through the IME logs, the event logs and the registry knows how this goes. The information is all there, just spread over a dozen files that each write the same error differently.
+
+So I wrote a free community PowerShell module to do the digging and help admins visualise the issues at hand. It's called Intune Troubleshooter, and it's on the PowerShell Gallery now;
+
+Install-Module IntuneTroubleshooter
+
+# On the problem device, as admin
+New-IntuneDiagnosticPackage
+
+# Or against a Collect diagnostics ZIP you downloaded from Intune
+Invoke-IntuneTroubleshooter -Path .\DiagLogs.zip -ReportPath .\report.html
+
+You get an HTML report with:
+
+what failed, the likely cause and what to try, with the log lines behind it so you can check its working
+
+what failed, the likely cause and what to try, with the log lines behind it so you can check its working
+
+failures linked together where the evidence supports it (e.g. MSI already running &gt; app fails with 1618 &gt; ESP times out)
+
+failures linked together where the evidence supports it (e.g. MSI already running &gt; app fails with 1618 &gt; ESP times out)
+
+a timeline
+
+a timeline
+
+every app it found in the logs, with attempts and the step where it stopped
+
+every app it found in the logs, with attempts and the step where it stopped
+
+the settings applied to the device, a bit like RSoP
+
+the settings applied to the device, a bit like RSoP
+
+a test of the Microsoft endpoints Intune and Autopilot need (when you run it on the device)
+
+a test of the Microsoft endpoints Intune and Autopilot need (when you run it on the device)
+
+I have a bunch more items to add to the module, but for now, V1.0.0 is there for testing and feedback.
+
+PS Gallery link - https://www.powershellgallery.com/packages/IntuneTroubleshooter/1.0.0
+
+Website link - https://www.intunetroubleshooter.com/
+
+Happy holidays to everyone here, and all the best for 2027!</description>
+      <content:encoded><![CDATA[<p>Anyone who&#x27;s chased a failed Win32 app through the IME logs, the event logs and the registry knows how this goes. The information is all there, just spread over a dozen files that each write the same error differently.</p>
+<p>So I wrote a free community PowerShell module to do the digging and help admins visualise the issues at hand. It&#x27;s called Intune Troubleshooter, and it&#x27;s on the PowerShell Gallery now;</p>
+<p>Install-Module IntuneTroubleshooter</p>
+<p># On the problem device, as admin
+New-IntuneDiagnosticPackage</p>
+<p># Or against a Collect diagnostics ZIP you downloaded from Intune
+Invoke-IntuneTroubleshooter -Path .\DiagLogs.zip -ReportPath .\report.html</p>
+<p>You get an HTML report with:</p>
+<p>what failed, the likely cause and what to try, with the log lines behind it so you can check its working</p>
+<p>what failed, the likely cause and what to try, with the log lines behind it so you can check its working</p>
+<p>failures linked together where the evidence supports it (e.g. MSI already running &gt; app fails with 1618 &gt; ESP times out)</p>
+<p>failures linked together where the evidence supports it (e.g. MSI already running &gt; app fails with 1618 &gt; ESP times out)</p>
+<p>a timeline</p>
+<p>a timeline</p>
+<p>every app it found in the logs, with attempts and the step where it stopped</p>
+<p>every app it found in the logs, with attempts and the step where it stopped</p>
+<p>the settings applied to the device, a bit like RSoP</p>
+<p>the settings applied to the device, a bit like RSoP</p>
+<p>a test of the Microsoft endpoints Intune and Autopilot need (when you run it on the device)</p>
+<p>a test of the Microsoft endpoints Intune and Autopilot need (when you run it on the device)</p>
+<p>I have a bunch more items to add to the module, but for now, V1.0.0 is there for testing and feedback.</p>
+<p>PS Gallery link - https://www.powershellgallery.com/packages/IntuneTroubleshooter/1.0.0</p>
+<p>Website link - https://www.intunetroubleshooter.com/</p>
+<p>Happy holidays to everyone here, and all the best for 2027!</p>
+<p><a href="https://www.reddit.com/r/Intune/comments/1yqynvl/new_community_tool_intunetroubleshooter/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Device Compliance in Intune Now Extends to Installed Applications</title>
+      <link>https://www.reddit.com/r/Intune/comments/1yq5icz/device_compliance_in_intune_now_extends_to/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Intune/comments/1yq5icz/device_compliance_in_intune_now_extends_to/</guid>
+      <comments>https://www.reddit.com/r/Intune/comments/1yq5icz/device_compliance_in_intune_now_extends_to/</comments>
+      <pubDate>Mon, 21 Dec 2026 12:17:49 +0000</pubDate>
+      <dc:creator>u/CaffeineOverload__03</dc:creator>
+      <category>Blog Post</category>
+      <description>A Windows device can meet all standard compliance requirements and still have unauthorized remote access tools or unapproved local AI agents installed.
+
+Until now, admins could use custom compliance scripts to mark such devices as noncompliant based on installed software.
+
+Microsoft now introduces Software Compliance Policies in Intune (Public Preview) to simplify this process.
+
+With this policy, admins can:
+
+Detect restricted applications and flag affected Windows devices as Non-compliant.
+
+Detect restricted applications and flag affected Windows devices as Non-compliant.
+
+Set a grace period to give users time to remove restricted applications.
+
+Set a grace period to give users time to remove restricted applications.
+
+Send notifications to designated recipients when violations are detected.
+
+Send notifications to designated recipients when violations are detected.
+
+Combine it with CA policies to block non-compliant devices from accessing organizational resources.
+
+Combine it with CA policies to block non-compliant devices from accessing organizational resources.
+
+See how to configure Software Compliance Policies in Microsoft Intune here: https://blog.admindroid.com/software-compliance-policy-in-microsoft-intune/</description>
+      <content:encoded><![CDATA[<p>A Windows device can meet all standard compliance requirements and still have unauthorized remote access tools or unapproved local AI agents installed.</p>
+<p>Until now, admins could use custom compliance scripts to mark such devices as noncompliant based on installed software.</p>
+<p>Microsoft now introduces Software Compliance Policies in Intune (Public Preview) to simplify this process.</p>
+<p>With this policy, admins can:</p>
+<p>Detect restricted applications and flag affected Windows devices as Non-compliant.</p>
+<p>Detect restricted applications and flag affected Windows devices as Non-compliant.</p>
+<p>Set a grace period to give users time to remove restricted applications.</p>
+<p>Set a grace period to give users time to remove restricted applications.</p>
+<p>Send notifications to designated recipients when violations are detected.</p>
+<p>Send notifications to designated recipients when violations are detected.</p>
+<p>Combine it with CA policies to block non-compliant devices from accessing organizational resources.</p>
+<p>Combine it with CA policies to block non-compliant devices from accessing organizational resources.</p>
+<p>See how to configure Software Compliance Policies in Microsoft Intune here: https://blog.admindroid.com/software-compliance-policy-in-microsoft-intune/</p>
+<p><a href="https://www.reddit.com/r/Intune/comments/1yq5icz/device_compliance_in_intune_now_extends_to/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Windows 11 five digit build revisions could break Intune compliance</title>
+      <link>https://www.reddit.com/r/Intune/comments/1yejj8q/windows_11_five_digit_build_revisions_could_break/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Intune/comments/1yejj8q/windows_11_five_digit_build_revisions_could_break/</guid>
+      <comments>https://www.reddit.com/r/Intune/comments/1yejj8q/windows_11_five_digit_build_revisions_could_break/</comments>
+      <pubDate>Sun, 06 Dec 2026 20:14:36 +0000</pubDate>
+      <dc:creator>u/Quick_Fact6309</dc:creator>
+      <category>Device Compliance</category>
+      <description>Starting with the December 8 security update, Windows 11 24H2, 25H2, and 26H2 will use five-digit build revisions.
+
+If your Intune compliance policies have a maximum OS version ending in .9999, devices could suddenly become noncompliant and potentially lose access through Conditional Access.
+
+Worth checking:
+
+Intune compliance policies
+
+Intune compliance policies
+
+Enrollment restrictions
+
+Enrollment restrictions
+
+Device filters and dynamic groups
+
+Device filters and dynamic groups
+
+Scripts and third-party tools
+
+Scripts and third-party tools
+
+Intune supports a maximum revision of 65535, so consider using that instead of 9999.
+
+Better to check now than deal with unexpected compliance issues next week.
+
+Message Center: Message ID MC1579665</description>
+      <content:encoded><![CDATA[<p>Starting with the December 8 security update, Windows 11 24H2, 25H2, and 26H2 will use five-digit build revisions.</p>
+<p>If your Intune compliance policies have a maximum OS version ending in .9999, devices could suddenly become noncompliant and potentially lose access through Conditional Access.</p>
+<p>Worth checking:</p>
+<p>Intune compliance policies</p>
+<p>Intune compliance policies</p>
+<p>Enrollment restrictions</p>
+<p>Enrollment restrictions</p>
+<p>Device filters and dynamic groups</p>
+<p>Device filters and dynamic groups</p>
+<p>Scripts and third-party tools</p>
+<p>Scripts and third-party tools</p>
+<p>Intune supports a maximum revision of 65535, so consider using that instead of 9999.</p>
+<p>Better to check now than deal with unexpected compliance issues next week.</p>
+<p>Message Center: Message ID MC1579665</p>
+<p><a href="https://www.reddit.com/r/Intune/comments/1yejj8q/windows_11_five_digit_build_revisions_could_break/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>The admin escape game has now been played 150,000 times, so it's grown to 200 levels, including a whole Devices tower for Intune</title>
+      <link>https://www.reddit.com/r/Intune/comments/1yge238/the_admin_escape_game_has_now_been_played_150000/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Intune/comments/1yge238/the_admin_escape_game_has_now_been_played_150000/</guid>
+      <comments>https://www.reddit.com/r/Intune/comments/1yge238/the_admin_escape_game_has_now_been_played_150000/</comments>
+      <pubDate>Wed, 09 Dec 2026 01:31:48 +0000</pubDate>
+      <dc:creator>u/AzureBlog</dc:creator>
+      <category>General Chat</category>
+      <description>A few days ago I posted that the admin escape rooms had passed 50,000 plays and turned into a full game. It's now up to 150,000. Thank you to everyone who played and sent feedback, especially whoever told me pinning evidence to a case file was a chore. You were right, so that's gone: find the clue and the first lock opens.
+
+The bigger news is it's gone from 50 levels to 200:
+
+Contoso Tower now has ten floors and 100 rooms, from the service desk to the boardroom
+
+Contoso Tower now has ten floors and 100 rooms, from the service desk to the boardroom
+
+Five specialist towers, 20 rooms each: Identity, Devices, Microsoft 365, Azure infrastructure and Azure development
+
+Five specialist towers, 20 rooms each: Identity, Devices, Microsoft 365, Azure infrastructure and Azure development
+
+The specialist towers open after level 1, so you can go straight to the topic you care about
+
+The specialist towers open after level 1, so you can go straight to the topic you care about
+
+35 trophies, boss rooms at the top of every floor, the daily incident and Night Shift are all still there
+
+35 trophies, boss rooms at the top of every floor, the daily incident and Night Shift are all still there
+
+The Devices tower is the Intune one. A few of the rooms:
+
+A compliance policy blocking every new laptop for its first hour, while BitLocker is still encrypting
+
+A compliance policy blocking every new laptop for its first hour, while BitLocker is still encrypting
+
+The Apple MDM push certificate expired, and the renewal has to use the right Apple ID
+
+The Apple MDM push certificate expired, and the renewal has to use the right Apple ID
+
+Windows LAPS "working" for a year but backing up passwords to AD on Entra-joined laptops
+
+Windows LAPS "working" for a year but backing up passwords to AD on Entra-joined laptops
+
+An ASR rule that broke Finance's month-end workbook the day it went to block
+
+An ASR rule that broke Finance's month-end workbook the day it went to block
+
+Feature update policy still pinning 1,800 laptops to 23H2
+
+Feature update policy still pinning 1,800 laptops to 23H2
+
+A remediation that reports "no issues" everywhere because it runs in 32-bit PowerShell
+
+A remediation that reports "no issues" everywhere because it runs in 32-bit PowerShell
+
+Co-management where Intune says "Succeeded" but ConfigMgr still owns device configuration
+
+Co-management where Intune says "Succeeded" but ConfigMgr still owns device configuration
+
+An assignment filter that excluded every laptop instead of the test lab
+
+An assignment filter that excluded every laptop instead of the test lab
+
+An auto-approved driver blue-screening one laptop model
+
+An auto-approved driver blue-screening one laptop model
+
+Six laptops stolen from an office, two of them with BitLocker suspended
+
+Six laptops stolen from an office, two of them with BitLocker suspended
+
+Still free, no sign-in, no ads, no tracking. It runs in the browser, and the Windows version on the Microsoft Store is being updated to 200 levels this week.
+
+Happy to drop the link in the comments. If you've got an Intune incident that should be a level, I'd love to hear it.</description>
+      <content:encoded><![CDATA[<p>A few days ago I posted that the admin escape rooms had passed 50,000 plays and turned into a full game. It&#x27;s now up to 150,000. Thank you to everyone who played and sent feedback, especially whoever told me pinning evidence to a case file was a chore. You were right, so that&#x27;s gone: find the clue and the first lock opens.</p>
+<p>The bigger news is it&#x27;s gone from 50 levels to 200:</p>
+<p>Contoso Tower now has ten floors and 100 rooms, from the service desk to the boardroom</p>
+<p>Contoso Tower now has ten floors and 100 rooms, from the service desk to the boardroom</p>
+<p>Five specialist towers, 20 rooms each: Identity, Devices, Microsoft 365, Azure infrastructure and Azure development</p>
+<p>Five specialist towers, 20 rooms each: Identity, Devices, Microsoft 365, Azure infrastructure and Azure development</p>
+<p>The specialist towers open after level 1, so you can go straight to the topic you care about</p>
+<p>The specialist towers open after level 1, so you can go straight to the topic you care about</p>
+<p>35 trophies, boss rooms at the top of every floor, the daily incident and Night Shift are all still there</p>
+<p>35 trophies, boss rooms at the top of every floor, the daily incident and Night Shift are all still there</p>
+<p>The Devices tower is the Intune one. A few of the rooms:</p>
+<p>A compliance policy blocking every new laptop for its first hour, while BitLocker is still encrypting</p>
+<p>A compliance policy blocking every new laptop for its first hour, while BitLocker is still encrypting</p>
+<p>The Apple MDM push certificate expired, and the renewal has to use the right Apple ID</p>
+<p>The Apple MDM push certificate expired, and the renewal has to use the right Apple ID</p>
+<p>Windows LAPS &quot;working&quot; for a year but backing up passwords to AD on Entra-joined laptops</p>
+<p>Windows LAPS &quot;working&quot; for a year but backing up passwords to AD on Entra-joined laptops</p>
+<p>An ASR rule that broke Finance&#x27;s month-end workbook the day it went to block</p>
+<p>An ASR rule that broke Finance&#x27;s month-end workbook the day it went to block</p>
+<p>Feature update policy still pinning 1,800 laptops to 23H2</p>
+<p>Feature update policy still pinning 1,800 laptops to 23H2</p>
+<p>A remediation that reports &quot;no issues&quot; everywhere because it runs in 32-bit PowerShell</p>
+<p>A remediation that reports &quot;no issues&quot; everywhere because it runs in 32-bit PowerShell</p>
+<p>Co-management where Intune says &quot;Succeeded&quot; but ConfigMgr still owns device configuration</p>
+<p>Co-management where Intune says &quot;Succeeded&quot; but ConfigMgr still owns device configuration</p>
+<p>An assignment filter that excluded every laptop instead of the test lab</p>
+<p>An assignment filter that excluded every laptop instead of the test lab</p>
+<p>An auto-approved driver blue-screening one laptop model</p>
+<p>An auto-approved driver blue-screening one laptop model</p>
+<p>Six laptops stolen from an office, two of them with BitLocker suspended</p>
+<p>Six laptops stolen from an office, two of them with BitLocker suspended</p>
+<p>Still free, no sign-in, no ads, no tracking. It runs in the browser, and the Windows version on the Microsoft Store is being updated to 200 levels this week.</p>
+<p>Happy to drop the link in the comments. If you&#x27;ve got an Intune incident that should be a level, I&#x27;d love to hear it.</p>
+<p><a href="https://www.reddit.com/r/Intune/comments/1yge238/the_admin_escape_game_has_now_been_played_150000/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Quick update for anyone who tried AEV: it's now in the Microsoft Store thanks to you all!</title>
+      <link>https://www.reddit.com/r/Intune/comments/1ycb2f4/quick_update_for_anyone_who_tried_aev_its_now_in/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Intune/comments/1ycb2f4/quick_update_for_anyone_who_tried_aev_its_now_in/</guid>
+      <comments>https://www.reddit.com/r/Intune/comments/1ycb2f4/quick_update_for_anyone_who_tried_aev_its_now_in/</comments>
+      <pubDate>Fri, 04 Dec 2026 01:12:34 +0000</pubDate>
+      <dc:creator>u/AzureBlog</dc:creator>
+      <category>General Chat</category>
+      <description>For anyone who hasn't come across it: AEV (Azure Estate Viewer) is a free, open-source Windows app that shows your whole Microsoft cloud estate on one screen. Microsoft 365, Entra ID, Intune, Azure and Arc servers.
+
+The idea came from a common problem. To answer "how healthy is our tenant?" you normally end up jumping between the Entra portal, Intune, the M365 admin centre, Azure cost management and Defender, then pasting it all into a spreadsheet for whoever asked. AEV does that in about a minute.
+
+How it works:
+
+Sign in with your own admin account (Global Reader is enough for almost everything)
+
+Sign in with your own admin account (Global Reader is enough for almost everything)
+
+It reads your tenant through Microsoft Graph and Azure Resource Manager
+
+It reads your tenant through Microsoft Graph and Azure Resource Manager
+
+You get a health score out of 100, a short "fix first" list with why each item matters and the PowerShell to fix it, plus dashboards and reports
+
+You get a health score out of 100, a short "fix first" list with why each item matters and the PowerShell to fix it, plus dashboards and reports
+
+The important bits for most admins:
+
+Read-only. It never changes anything in your tenant
+
+Read-only. It never changes anything in your tenant
+
+Runs locally on your PC. No AEV cloud service, no telemetry, your data stays on your machine
+
+Runs locally on your PC. No AEV cloud service, no telemetry, your data stays on your machine
+
+There's a built-in demo tenant, so you can see every page without signing in
+
+There's a built-in demo tenant, so you can see every page without signing in
+
+What it checks: MFA and Conditional Access gaps, privileged roles, attack paths, expiring app secrets and certificates (including SAML signing certs), licences nobody uses and what they cost, Intune compliance and stale devices, Azure cost and exposed management ports, Arc servers out of support, and more.
+
+What's new: it's in the Microsoft Store
+
+The most common complaint so far was the SmartScreen "Windows protected your PC" warning on the GitHub download. The Store version fixes that. It's signed by Microsoft, updates itself, and ships with the Graph and Az PowerShell modules inside, so there's nothing to install on first run.
+
+Also new since the last post:
+
+Multi-tenant portfolio view with side-by-side compare and drift from a baseline (thanks to whoever asked for MSP support)
+
+Multi-tenant portfolio view with side-by-side compare and drift from a baseline (thanks to whoever asked for MSP support)
+
+Expiring secrets, certificates and SAML signing certs in one report
+
+Expiring secrets, certificates and SAML signing certs in one report
+
+Remediation tracker: give findings an owner and a due date, or accept a risk with a reason and review date
+
+Remediation tracker: give findings an owner and a due date, or accept a risk with a reason and review date
+
+Conditional Access gap analysis and attack paths
+
+Conditional Access gap analysis and attack paths
+
+Alerts to Teams or Slack
+
+Alerts to Teams or Slack
+
+Fixed three bugs a user reported on GitHub (guest invitations, Copilot usage and mail forwarding checks)
+
+Fixed three bugs a user reported on GitHub (guest invitations, Copilot usage and mail forwarding checks)
+
+Search "AEV" in the Microsoft Store. It's free and open source (MIT). If anyone wants the GitHub or product page link, ask in the comments. Feedback and bug reports very welcome, the last round shaped most of this release.</description>
+      <content:encoded><![CDATA[<p>For anyone who hasn&#x27;t come across it: AEV (Azure Estate Viewer) is a free, open-source Windows app that shows your whole Microsoft cloud estate on one screen. Microsoft 365, Entra ID, Intune, Azure and Arc servers.</p>
+<p>The idea came from a common problem. To answer &quot;how healthy is our tenant?&quot; you normally end up jumping between the Entra portal, Intune, the M365 admin centre, Azure cost management and Defender, then pasting it all into a spreadsheet for whoever asked. AEV does that in about a minute.</p>
+<p>How it works:</p>
+<p>Sign in with your own admin account (Global Reader is enough for almost everything)</p>
+<p>Sign in with your own admin account (Global Reader is enough for almost everything)</p>
+<p>It reads your tenant through Microsoft Graph and Azure Resource Manager</p>
+<p>It reads your tenant through Microsoft Graph and Azure Resource Manager</p>
+<p>You get a health score out of 100, a short &quot;fix first&quot; list with why each item matters and the PowerShell to fix it, plus dashboards and reports</p>
+<p>You get a health score out of 100, a short &quot;fix first&quot; list with why each item matters and the PowerShell to fix it, plus dashboards and reports</p>
+<p>The important bits for most admins:</p>
+<p>Read-only. It never changes anything in your tenant</p>
+<p>Read-only. It never changes anything in your tenant</p>
+<p>Runs locally on your PC. No AEV cloud service, no telemetry, your data stays on your machine</p>
+<p>Runs locally on your PC. No AEV cloud service, no telemetry, your data stays on your machine</p>
+<p>There&#x27;s a built-in demo tenant, so you can see every page without signing in</p>
+<p>There&#x27;s a built-in demo tenant, so you can see every page without signing in</p>
+<p>What it checks: MFA and Conditional Access gaps, privileged roles, attack paths, expiring app secrets and certificates (including SAML signing certs), licences nobody uses and what they cost, Intune compliance and stale devices, Azure cost and exposed management ports, Arc servers out of support, and more.</p>
+<p>What&#x27;s new: it&#x27;s in the Microsoft Store</p>
+<p>The most common complaint so far was the SmartScreen &quot;Windows protected your PC&quot; warning on the GitHub download. The Store version fixes that. It&#x27;s signed by Microsoft, updates itself, and ships with the Graph and Az PowerShell modules inside, so there&#x27;s nothing to install on first run.</p>
+<p>Also new since the last post:</p>
+<p>Multi-tenant portfolio view with side-by-side compare and drift from a baseline (thanks to whoever asked for MSP support)</p>
+<p>Multi-tenant portfolio view with side-by-side compare and drift from a baseline (thanks to whoever asked for MSP support)</p>
+<p>Expiring secrets, certificates and SAML signing certs in one report</p>
+<p>Expiring secrets, certificates and SAML signing certs in one report</p>
+<p>Remediation tracker: give findings an owner and a due date, or accept a risk with a reason and review date</p>
+<p>Remediation tracker: give findings an owner and a due date, or accept a risk with a reason and review date</p>
+<p>Conditional Access gap analysis and attack paths</p>
+<p>Conditional Access gap analysis and attack paths</p>
+<p>Alerts to Teams or Slack</p>
+<p>Alerts to Teams or Slack</p>
+<p>Fixed three bugs a user reported on GitHub (guest invitations, Copilot usage and mail forwarding checks)</p>
+<p>Fixed three bugs a user reported on GitHub (guest invitations, Copilot usage and mail forwarding checks)</p>
+<p>Search &quot;AEV&quot; in the Microsoft Store. It&#x27;s free and open source (MIT). If anyone wants the GitHub or product page link, ask in the comments. Feedback and bug reports very welcome, the last round shaped most of this release.</p>
+<p><a href="https://www.reddit.com/r/Intune/comments/1ycb2f4/quick_update_for_anyone_who_tried_aev_its_now_in/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What’s new in Microsoft Intune – December 2026</title>
+      <link>https://www.reddit.com/r/Intune/comments/1yn3lyq/whats_new_in_microsoft_intune_december_2026/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Intune/comments/1yn3lyq/whats_new_in_microsoft_intune_december_2026/</guid>
+      <comments>https://www.reddit.com/r/Intune/comments/1yn3lyq/whats_new_in_microsoft_intune_december_2026/</comments>
+      <pubDate>Thu, 17 Dec 2026 14:12:33 +0000</pubDate>
+      <dc:creator>u/TimmyIT</dc:creator>
+      <category>Blog Post</category>
+      <description>What’s new in Microsoft Intune – December 2026</description>
+      <content:encoded><![CDATA[<p><a href="https://techcommunity.microsoft.com/blog/microsoftintuneblog/what%E2%80%99s-new-in-microsoft-intune-%E2%80%93-december/4537398">techcommunity.microsoft.com</a></p>
+<p><a href="https://www.reddit.com/r/Intune/comments/1yn3lyq/whats_new_in_microsoft_intune_december_2026/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

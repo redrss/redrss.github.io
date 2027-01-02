@@ -1,0 +1,436 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/sysadmin: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/sysadmin/top/?t=month</link>
+    <description>The highest-scoring posts on r/sysadmin over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/sysadmin</category>
+    <lastBuildDate>Sat, 02 Jan 2027 16:19:31 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/sysadmin/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Going offline after 31 years</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1yxaqhs/going_offline_after_31_years/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/sysadmin/comments/1yxaqhs/going_offline_after_31_years/</guid>
+      <comments>https://www.reddit.com/r/sysadmin/comments/1yxaqhs/going_offline_after_31_years/</comments>
+      <pubDate>Wed, 30 Dec 2026 13:52:58 +0000</pubDate>
+      <dc:creator>u/heybob</dc:creator>
+      <category>Career / Job Related</category>
+      <description>I just turned off the last server in the rack in a datacentrer I lease space in until Dec 31st, 2026. It will be the first time since July 1995 that I won't be hosting some little corner of the internet (I have a /24 class C block).
+
+I started back then with a Windows NT box hosting websites with O'Reilly's webserver software on a dedicated 28k dialup line and ended with a rack of Windows and Linux servers hosting websites, email, backups and custom code for local clients. I built and maintained my own servers (all Asus units) took care the Windows boxes and had a college buddy take care of the LAMP ones.
+
+The decision to close up shop was based on a few things:
+
+I was nearing a hardware refresh for the servers, and that was going to be too expensive and would only make sense if I was to continue for another 5-7 years.
+
+I am getting too old for this sh*t! Enough with the constant worry for mundane things like a hardware failure, but more the AI and state actor attacks and patching cycle.
+
+Most clients are moving to the cloud and don't care where their data is and that there is no one to call when there is a problem. I was 24-hr support for them (although rarely needed).
+
+It's been a blast being part of the golden days of the internet but I don't have the interest in the future of it and I'm ready to hang out on a beach and not have to worry if I have a WiFi signal all the time.
+
+EDIT: Wow! Thx for the kind messages! I'm off to get the servers out of the rack now, so will be busy until after lunch when I can better reply back (Think of the scene from 2001 when Dave is turning off HAL!!)
+
+EDIT#2: Panic inducing moment! I felt a bit of anxiety at this moment: Unplugging the last of the servers. I've spent the last 3 months moving clients to other companies, but worried that I missed some legacy stuff. No calls yet! It's a bittersweet time. All that work over the years come to an end, and no one relying on me for support (other than a few clients I'll keep on for their IT needs). I'm sure in the coming months I'll feel more at ease.
+
+EDIT #3: I'm really blown away by the outpouring of positive comments and well wishes. I think I'm more of a proxy for all the unsung heroes who have been in this game for a long time and who help keep the modern world running. I actually started my computing experience in 1977 with a Commodore Pet (4k of memory and a cassette tape for storing/retrieving programs) in Grade 10, and then creating and teaching computer classes at college night school and a private high school throughout the 80's and 90's. I started building pc's with the first IBM PC clones (I once paid $2000 for 8 1MB sticks of ram so I could run CorelDraw) and remember the glory days of ComDEX (seeing the first showing of Java and VisualBasic). Getting the latest issue of BYTE magazine (and later, BoardWatch) was always a thrill, enjoying the ads as much as the content. I ran a BBS before starting the company officially in 1995 and got my first clients on the internet, switching them to Windows 3.11 and Ethernet (off of Novell and token ring networks and DOS systems). If I was younger, I'd be all over playing with LLM (I don't see them as Artificially Intelligent), but worry about control of our world by a few weird men. I'll never be really out of the game, being mainly self-taught, I'll keep learning, but the stress of it will be gone and the next generation will hopefully help keeps things on track. Cheers!! (I'll spend the next few days answering questions and comments)</description>
+      <content:encoded><![CDATA[<p>I just turned off the last server in the rack in a datacentrer I lease space in until Dec 31st, 2026. It will be the first time since July 1995 that I won&#x27;t be hosting some little corner of the internet (I have a /24 class C block).</p>
+<p>I started back then with a Windows NT box hosting websites with O&#x27;Reilly&#x27;s webserver software on a dedicated 28k dialup line and ended with a rack of Windows and Linux servers hosting websites, email, backups and custom code for local clients. I built and maintained my own servers (all Asus units) took care the Windows boxes and had a college buddy take care of the LAMP ones.</p>
+<p>The decision to close up shop was based on a few things:</p>
+<p>I was nearing a hardware refresh for the servers, and that was going to be too expensive and would only make sense if I was to continue for another 5-7 years.</p>
+<p>I am getting too old for this sh*t! Enough with the constant worry for mundane things like a hardware failure, but more the AI and state actor attacks and patching cycle.</p>
+<p>Most clients are moving to the cloud and don&#x27;t care where their data is and that there is no one to call when there is a problem. I was 24-hr support for them (although rarely needed).</p>
+<p>It&#x27;s been a blast being part of the golden days of the internet but I don&#x27;t have the interest in the future of it and I&#x27;m ready to hang out on a beach and not have to worry if I have a WiFi signal all the time.</p>
+<p>EDIT: Wow! Thx for the kind messages! I&#x27;m off to get the servers out of the rack now, so will be busy until after lunch when I can better reply back (Think of the scene from 2001 when Dave is turning off HAL!!)</p>
+<p>EDIT#2: Panic inducing moment! I felt a bit of anxiety at this moment: Unplugging the last of the servers. I&#x27;ve spent the last 3 months moving clients to other companies, but worried that I missed some legacy stuff. No calls yet! It&#x27;s a bittersweet time. All that work over the years come to an end, and no one relying on me for support (other than a few clients I&#x27;ll keep on for their IT needs). I&#x27;m sure in the coming months I&#x27;ll feel more at ease.</p>
+<p>EDIT #3: I&#x27;m really blown away by the outpouring of positive comments and well wishes. I think I&#x27;m more of a proxy for all the unsung heroes who have been in this game for a long time and who help keep the modern world running. I actually started my computing experience in 1977 with a Commodore Pet (4k of memory and a cassette tape for storing/retrieving programs) in Grade 10, and then creating and teaching computer classes at college night school and a private high school throughout the 80&#x27;s and 90&#x27;s. I started building pc&#x27;s with the first IBM PC clones (I once paid $2000 for 8 1MB sticks of ram so I could run CorelDraw) and remember the glory days of ComDEX (seeing the first showing of Java and VisualBasic). Getting the latest issue of BYTE magazine (and later, BoardWatch) was always a thrill, enjoying the ads as much as the content. I ran a BBS before starting the company officially in 1995 and got my first clients on the internet, switching them to Windows 3.11 and Ethernet (off of Novell and token ring networks and DOS systems). If I was younger, I&#x27;d be all over playing with LLM (I don&#x27;t see them as Artificially Intelligent), but worry about control of our world by a few weird men. I&#x27;ll never be really out of the game, being mainly self-taught, I&#x27;ll keep learning, but the stress of it will be gone and the next generation will hopefully help keeps things on track. Cheers!! (I&#x27;ll spend the next few days answering questions and comments)</p>
+<p><a href="https://www.reddit.com/r/sysadmin/comments/1yxaqhs/going_offline_after_31_years/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Whoever probed the entire internet for IIS vulnerabilities... Thanks!</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1yh860w/whoever_probed_the_entire_internet_for_iis/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/sysadmin/comments/1yh860w/whoever_probed_the_entire_internet_for_iis/</guid>
+      <comments>https://www.reddit.com/r/sysadmin/comments/1yh860w/whoever_probed_the_entire_internet_for_iis/</comments>
+      <pubDate>Thu, 10 Dec 2026 02:53:33 +0000</pubDate>
+      <dc:creator>u/Mountain_Craft4882</dc:creator>
+      <description>Thanks for the heads up, whoever was running whoami.exe /priv and nothing else.</description>
+      <content:encoded><![CDATA[<p>Thanks for the heads up, whoever was running whoami.exe /priv and nothing else.</p>
+<p><a href="https://www.reddit.com/r/sysadmin/comments/1yh860w/whoever_probed_the_entire_internet_for_iis/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Employee Loses Personal Data After Company Remotely Resets His Phone During Exit Meeting</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1yij3fy/employee_loses_personal_data_after_company/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/sysadmin/comments/1yij3fy/employee_loses_personal_data_after_company/</guid>
+      <comments>https://www.reddit.com/r/sysadmin/comments/1yij3fy/employee_loses_personal_data_after_company/</comments>
+      <pubDate>Fri, 11 Dec 2026 18:44:54 +0000</pubDate>
+      <dc:creator>u/RBIConfigAutoMod</dc:creator>
+      <category>General Discussion</category>
+      <description>https://www.techtimes.co.uk/china-court-employer-remotely-reset-personal-phone-1810964
+
+Phone Was Reset During Employment Meeting
+
+The incident happened during a meeting in 2023. The company had described it as a management meeting before informing Zhou that his employment contract was being terminated.
+
+His personally owned phone suddenly went black and restarted. When he switched it back on, the device had been restored to factory settings and its data erased.
+
+Zhou had bought the phone himself but installed company management software as required for his job. He used it to receive work emails and access internal systems, while company rules allowed the remote deletion of work-related data from employees' phones.
+
+However, the company did not notify Zhou before carrying out the operation or give him time to back up his personal information. The lost data included photographs, property information and communication records, which the company later said could not be recovered.
+
+Zhou subsequently sued, seeking compensation for emotional distress, reasonable costs incurred in protecting his rights and an apology.</description>
+      <content:encoded><![CDATA[<p>https://www.techtimes.co.uk/china-court-employer-remotely-reset-personal-phone-1810964</p>
+<p>Phone Was Reset During Employment Meeting</p>
+<p>The incident happened during a meeting in 2023. The company had described it as a management meeting before informing Zhou that his employment contract was being terminated.</p>
+<p>His personally owned phone suddenly went black and restarted. When he switched it back on, the device had been restored to factory settings and its data erased.</p>
+<p>Zhou had bought the phone himself but installed company management software as required for his job. He used it to receive work emails and access internal systems, while company rules allowed the remote deletion of work-related data from employees&#x27; phones.</p>
+<p>However, the company did not notify Zhou before carrying out the operation or give him time to back up his personal information. The lost data included photographs, property information and communication records, which the company later said could not be recovered.</p>
+<p>Zhou subsequently sued, seeking compensation for emotional distress, reasonable costs incurred in protecting his rights and an apology.</p>
+<p><a href="https://www.reddit.com/r/sysadmin/comments/1yij3fy/employee_loses_personal_data_after_company/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Anyone else tired of 3% raises year after year in IT?</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1ygb5sr/anyone_else_tired_of_3_raises_year_after_year_in/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/sysadmin/comments/1ygb5sr/anyone_else_tired_of_3_raises_year_after_year_in/</guid>
+      <comments>https://www.reddit.com/r/sysadmin/comments/1ygb5sr/anyone_else_tired_of_3_raises_year_after_year_in/</comments>
+      <pubDate>Tue, 08 Dec 2026 23:12:11 +0000</pubDate>
+      <dc:creator>u/testsystem27</dc:creator>
+      <category>Rant</category>
+      <description>I know, tough to complain in this economy (especially with tech) but I’m going to. Year after year a 3% raise is pretty much the norm. I say pretty much as departments have found a way to “reward” high performers. Is there a special higher-performer pool of money? Of course not! That would actually make sense. Instead the 3% raise budget is lowered to say 2.7% if a department chooses to and all of those .03% amounts taken from everyone else is given out to the higher performers. Congrats you got 3.2% for busting your butt all year! Has anyone else seen this practice?
+
+This is at a major corporation here in Ohio. Oh, let’s not forget that departments with millions left in budgets have to spend it by the end of the year. Can you give that money to employees in terms of higher raises or bonuses? No! Don’t ever say that. Buy millions in new servers and software licenses instead.
+
+Meanwhile the CEO continues to get his millions and sends out the usual “thank you for all your hard work this year” end-of-the-year email. Might as well throw us a pizza party with slices cut in half like back in elementary school.</description>
+      <content:encoded><![CDATA[<p>I know, tough to complain in this economy (especially with tech) but I’m going to. Year after year a 3% raise is pretty much the norm. I say pretty much as departments have found a way to “reward” high performers. Is there a special higher-performer pool of money? Of course not! That would actually make sense. Instead the 3% raise budget is lowered to say 2.7% if a department chooses to and all of those .03% amounts taken from everyone else is given out to the higher performers. Congrats you got 3.2% for busting your butt all year! Has anyone else seen this practice?</p>
+<p>This is at a major corporation here in Ohio. Oh, let’s not forget that departments with millions left in budgets have to spend it by the end of the year. Can you give that money to employees in terms of higher raises or bonuses? No! Don’t ever say that. Buy millions in new servers and software licenses instead.</p>
+<p>Meanwhile the CEO continues to get his millions and sends out the usual “thank you for all your hard work this year” end-of-the-year email. Might as well throw us a pizza party with slices cut in half like back in elementary school.</p>
+<p><a href="https://www.reddit.com/r/sysadmin/comments/1ygb5sr/anyone_else_tired_of_3_raises_year_after_year_in/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dec 23rd: don't DO anything that will cause work lol</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1yrw0mh/dec_23rd_dont_do_anything_that_will_cause_work_lol/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/sysadmin/comments/1yrw0mh/dec_23rd_dont_do_anything_that_will_cause_work_lol/</guid>
+      <comments>https://www.reddit.com/r/sysadmin/comments/1yrw0mh/dec_23rd_dont_do_anything_that_will_cause_work_lol/</comments>
+      <pubDate>Wed, 23 Dec 2026 15:27:23 +0000</pubDate>
+      <dc:creator>u/roger_27</dc:creator>
+      <description>I'm a director of IT and I don't want any of my guys to do anything big today. Just handle whatever fires come about and relax until the day is over. No upgrades, no changes, no installs. Just hang out 😂</description>
+      <content:encoded><![CDATA[<p>I&#x27;m a director of IT and I don&#x27;t want any of my guys to do anything big today. Just handle whatever fires come about and relax until the day is over. No upgrades, no changes, no installs. Just hang out 😂</p>
+<p><a href="https://www.reddit.com/r/sysadmin/comments/1yrw0mh/dec_23rd_dont_do_anything_that_will_cause_work_lol/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>AI burnout</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1ypfyoy/ai_burnout/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/sysadmin/comments/1ypfyoy/ai_burnout/</guid>
+      <comments>https://www.reddit.com/r/sysadmin/comments/1ypfyoy/ai_burnout/</comments>
+      <pubDate>Sun, 20 Dec 2026 14:26:35 +0000</pubDate>
+      <dc:creator>u/saltyschnauzer27</dc:creator>
+      <category>Rant</category>
+      <description>I’ve been in IT for about 10 years now. I’ve become accustomed to the random new hire who thinks they are a tech wizard because they can run a release/register IP command in cmd lol.
+
+But now, it’s gotten out of hand with AI. Don’t get me wrong, I use AI daily and find it very helpful, but I do not walk in engineers office claiming they need to make a new product work in engineering today bc Claude told me.
+
+We’ve got people sending us AI slop code asking us to implement it to the org immediately, consultants coming in claiming we do not know what we are doing bc we don’t have enterprise Claude for the whole company, users telling us we need to migrate to another ERP system bc they watched a webinar on cloud computing and SAP, users asking us why we run an on prem server for a critical production sensitive system, the list goes on.
+
+Everyone thinks they are an IT expert now with AI. These people would not last one day in IT.
+
+You can implement your little AI app vibe coded for your team of 2 people, but theres a difference when you try to implement it for 1,000 users in an organization.
+
+If someone comes to me that is not an IT person who does not understand the fundamentals of networking and system administration asking me to implement something, and they are not an exec that I’m required to make happy, I’m just going to laugh in their face…</description>
+      <content:encoded><![CDATA[<p>I’ve been in IT for about 10 years now. I’ve become accustomed to the random new hire who thinks they are a tech wizard because they can run a release/register IP command in cmd lol.</p>
+<p>But now, it’s gotten out of hand with AI. Don’t get me wrong, I use AI daily and find it very helpful, but I do not walk in engineers office claiming they need to make a new product work in engineering today bc Claude told me.</p>
+<p>We’ve got people sending us AI slop code asking us to implement it to the org immediately, consultants coming in claiming we do not know what we are doing bc we don’t have enterprise Claude for the whole company, users telling us we need to migrate to another ERP system bc they watched a webinar on cloud computing and SAP, users asking us why we run an on prem server for a critical production sensitive system, the list goes on.</p>
+<p>Everyone thinks they are an IT expert now with AI. These people would not last one day in IT.</p>
+<p>You can implement your little AI app vibe coded for your team of 2 people, but theres a difference when you try to implement it for 1,000 users in an organization.</p>
+<p>If someone comes to me that is not an IT person who does not understand the fundamentals of networking and system administration asking me to implement something, and they are not an exec that I’m required to make happy, I’m just going to laugh in their face…</p>
+<p><a href="https://www.reddit.com/r/sysadmin/comments/1ypfyoy/ai_burnout/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>An MSP rebranded and forgot to renew a domain in 80 clients' DNS. I registered it.</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1ycx80d/an_msp_rebranded_and_forgot_to_renew_a_domain_in/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/sysadmin/comments/1ycx80d/an_msp_rebranded_and_forgot_to_renew_a_domain_in/</guid>
+      <comments>https://www.reddit.com/r/sysadmin/comments/1ycx80d/an_msp_rebranded_and_forgot_to_renew_a_domain_in/</comments>
+      <pubDate>Fri, 04 Dec 2026 19:36:06 +0000</pubDate>
+      <dc:creator>u/PlasmaJam</dc:creator>
+      <description>I run an email deliverability and security consultancy, and part of what we do is scanning domains for dangling DNS records.
+
+In October we were scanning Dutch domains and found one with an unregistered domain in its DMARC rua. We registered 101mail[.]nl on October 19. Enabling MX for the domain pushed 300+ emails to my inbox the same day.
+
+Those were DMARC reports that exposed the security telemetry of the music festival Into the Madness, the monumental estate Landgoed Baest, a natural burial ground on the Baest estate, Geef Boeren Toekomst (a national campaign supporting Dutch farmers), Cultuurcentrum Deurne (a cultural centre with theatre, film and music), a village council, a hotel, manufacturers and dozens of others.
+
+It turned out the domain belonged to a Dutch IT provider, Spits (formerly 101Media). They set up DMARC for their clients and pointed the reports to their own domain. After the rebrand, 101mail[.]nl expired around April 2025 and nobody renewed it. So while all their clients assumed someone was monitoring their security, the domain was available for registration and nobody was watching.
+
+Those DMARC reports exposed sending IPs, volumes, which platforms each company sends through, auth statuses, forwarding domains and recipient domains. We fully mapped the email infrastructure of Spits clients, including how often they communicate with their vendors, partners and contractors, which day they send most of their mail, and what their general sending patterns look like. That's enough to understand where most of their data is hosted, perform a highly targeted social engineering attack, take over critical accounts, and target the organizations they've been in contact with.
+
+We tried to reach the Spits founder &amp; CEO but never heard back. Then we realized all their team email addresses are listed on the website, so we sent one email to all of them sharing our find. That finally seems to have worked, because by November 23, 67 of the 80 client domains pointed to a new rua address. However, it's on another Spits domain, which may well go unmonitored again.
+
+We never heard back from Spits or from any of their employees, and nobody ever reached out to get the domain back. So we'll keep it live until the end of the 1-year registration and won't renew it.
+
+So while DMARC exists to protect organizations from spoofing, leaving an expired domain in the rua tag exposes them to an even bigger risk. Compared to this, having no DMARC at all is the better option.</description>
+      <content:encoded><![CDATA[<p>I run an email deliverability and security consultancy, and part of what we do is scanning domains for dangling DNS records.</p>
+<p>In October we were scanning Dutch domains and found one with an unregistered domain in its DMARC rua. We registered 101mail[.]nl on October 19. Enabling MX for the domain pushed 300+ emails to my inbox the same day.</p>
+<p>Those were DMARC reports that exposed the security telemetry of the music festival Into the Madness, the monumental estate Landgoed Baest, a natural burial ground on the Baest estate, Geef Boeren Toekomst (a national campaign supporting Dutch farmers), Cultuurcentrum Deurne (a cultural centre with theatre, film and music), a village council, a hotel, manufacturers and dozens of others.</p>
+<p>It turned out the domain belonged to a Dutch IT provider, Spits (formerly 101Media). They set up DMARC for their clients and pointed the reports to their own domain. After the rebrand, 101mail[.]nl expired around April 2025 and nobody renewed it. So while all their clients assumed someone was monitoring their security, the domain was available for registration and nobody was watching.</p>
+<p>Those DMARC reports exposed sending IPs, volumes, which platforms each company sends through, auth statuses, forwarding domains and recipient domains. We fully mapped the email infrastructure of Spits clients, including how often they communicate with their vendors, partners and contractors, which day they send most of their mail, and what their general sending patterns look like. That&#x27;s enough to understand where most of their data is hosted, perform a highly targeted social engineering attack, take over critical accounts, and target the organizations they&#x27;ve been in contact with.</p>
+<p>We tried to reach the Spits founder &amp; CEO but never heard back. Then we realized all their team email addresses are listed on the website, so we sent one email to all of them sharing our find. That finally seems to have worked, because by November 23, 67 of the 80 client domains pointed to a new rua address. However, it&#x27;s on another Spits domain, which may well go unmonitored again.</p>
+<p>We never heard back from Spits or from any of their employees, and nobody ever reached out to get the domain back. So we&#x27;ll keep it live until the end of the 1-year registration and won&#x27;t renew it.</p>
+<p>So while DMARC exists to protect organizations from spoofing, leaving an expired domain in the rua tag exposes them to an even bigger risk. Compared to this, having no DMARC at all is the better option.</p>
+<p><a href="https://www.reddit.com/r/sysadmin/comments/1ycx80d/an_msp_rebranded_and_forgot_to_renew_a_domain_in/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>“We didn’t want recurring costs”</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1you6c0/we_didnt_want_recurring_costs/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/sysadmin/comments/1you6c0/we_didnt_want_recurring_costs/</guid>
+      <comments>https://www.reddit.com/r/sysadmin/comments/1you6c0/we_didnt_want_recurring_costs/</comments>
+      <pubDate>Sat, 19 Dec 2026 18:23:10 +0000</pubDate>
+      <dc:creator>u/Virtual_Low83</dc:creator>
+      <category>Rant</category>
+      <description>I woke up to find someone had purchased a new building access system (in violation of policy that requires us to be consulted, prior). Management is very averse to recurring costs so they’re putting the new system on… a laptop. SQL Server and everything. Oh, and no wired networking. Wi-Fi. Congratulations! Instead of regular and consistent recurring costs, we have this dumpster fire that’s going to end up costing more than a legitimate solution ever would.
+
+Oh, and it’ll be entirely my fault when it goes south, of course.</description>
+      <content:encoded><![CDATA[<p>I woke up to find someone had purchased a new building access system (in violation of policy that requires us to be consulted, prior). Management is very averse to recurring costs so they’re putting the new system on… a laptop. SQL Server and everything. Oh, and no wired networking. Wi-Fi. Congratulations! Instead of regular and consistent recurring costs, we have this dumpster fire that’s going to end up costing more than a legitimate solution ever would.</p>
+<p>Oh, and it’ll be entirely my fault when it goes south, of course.</p>
+<p><a href="https://www.reddit.com/r/sysadmin/comments/1you6c0/we_didnt_want_recurring_costs/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Microsoft extends Classic Outlook support to 2035 and postpone forced upgrade</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1ym6x4b/microsoft_extends_classic_outlook_support_to_2035/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/sysadmin/comments/1ym6x4b/microsoft_extends_classic_outlook_support_to_2035/</guid>
+      <comments>https://www.reddit.com/r/sysadmin/comments/1ym6x4b/microsoft_extends_classic_outlook_support_to_2035/</comments>
+      <pubDate>Wed, 16 Dec 2026 10:58:33 +0000</pubDate>
+      <dc:creator>u/w3ll_w3ll_w3ll</dc:creator>
+      <category>General Discussion</category>
+      <description>This is message ID MC1594989
+
+Summary
+
+Support for classic Outlook for Windows is extended from 2029 to at least 2035, aligning with Exchange Server on-premises. Starting January 2027, a new button will allow running new Outlook alongside classic Outlook. Migration remains admin-controlled with no automatic switch planned in March 2027.
+
+What and why
+
+We are extending the support timeline for classic Outlook for Windows from 2029 to at least 2035, aligning with the extended support timeline for Exchange Server on-premises. Organizations can plan their transition to new Outlook around their business needs and readiness. Both Outlook desktop apps will remain fully supported as we continue to deliver Copilot capabilities, visual improvements, and a more consistent experience across both apps.
+
+We continue to see strong adoption of new Outlook, including significant growth among enterprise customers. To provide more options for organizations to support gradual adoption with less disruption, we are introducing a button in classic Outlook that launches new Outlook. Unlike the toggle, the button keeps classic Outlook running, so users can explore new capabilities and become familiar with the experience while retaining immediate access to their existing workflows.
+
+The current new Outlook toggle will also remain an available option.
+
+Rollout schedule
+
+General Availability (Worldwide): Rollout of the new launch button capability will begin in January 2027 and is expected to complete in January 2027. Public blogs and documentation will be updated beginning in early January 2027, as described below.
+
+General Availability (Worldwide): Rollout of the new launch button capability will begin in January 2027 and is expected to complete in January 2027. Public blogs and documentation will be updated beginning in early January 2027, as described below.
+
+Impact on your organization
+
+Who is affected
+
+Organizations using classic Outlook for Windows.
+
+Organizations using classic Outlook for Windows.
+
+Administrators managing the transition from classic Outlook to new Outlook.
+
+Administrators managing the transition from classic Outlook to new Outlook.
+
+Users who need access to both Outlook clients during the transition.
+
+Users who need access to both Outlook clients during the transition.
+
+Platforms and services
+
+Classic Outlook for Windows
+
+Classic Outlook for Windows
+
+New Outlook for Windows
+
+New Outlook for Windows
+
+What will happen
+
+Beginning in early January 2027, we will update the public blogs and documentation that currently reference support for classic Outlook until at least 2029.
+
+Beginning in early January 2027, we will update the public blogs and documentation that currently reference support for classic Outlook until at least 2029.
+
+Classic Outlook for Windows will remain supported until at least 2035.
+
+Classic Outlook for Windows will remain supported until at least 2035.
+
+Both new and classic Outlook will remain fully supported options.
+
+Both new and classic Outlook will remain fully supported options.
+
+Beginning in January 2027, administrators can configure classic Outlook to replace the existing toggle with a button that launches new Outlook without closing classic Outlook. This update will not change existing settings or configurations without administrator action.
+
+Beginning in January 2027, administrators can configure classic Outlook to replace the existing toggle with a button that launches new Outlook without closing classic Outlook. This update will not change existing settings or configurations without administrator action.
+
+Users will be able to run both Outlook clients side by side, retaining access to classic Outlook workflows as needed.
+
+Users will be able to run both Outlook clients side by side, retaining access to classic Outlook workflows as needed.
+
+Administrators will continue to control when their organizations transition from classic Outlook to new Outlook. To give organizations more flexibility around migration timelines, we are no longer planning to automatically switch customers to new Outlook in March 2027 (previously communicated as the opt-out phase of migration in MC949965). We encourage administrators to use the available migration options on a timeline that supports their organization’s needs and readiness.
+
+Administrators will continue to control when their organizations transition from classic Outlook to new Outlook. To give organizations more flexibility around migration timelines, we are no longer planning to automatically switch customers to new Outlook in March 2027 (previously communicated as the opt-out phase of migration in MC949965). We encourage administrators to use the available migration options on a timeline that supports their organization’s needs and readiness.
+
+Action required and recommendations
+
+No administrator action is required for the support timeline extension. Administrator configuration is required to replace the existing toggle with the new button. We recommend that you:
+
+Review your organization's migration plans and update internal guidance that references the previous 2029 support timeline.
+
+Review your organization's migration plans and update internal guidance that references the previous 2029 support timeline.
+
+Use our feature comparison and migration planning guidance below to assess which Outlook experience best meets the needs of different user groups, including required features, add-ins, integrations, and business-critical workflows. Use a pilot to identify where users can benefit from new Outlook now and where continued access to classic Outlook is needed.
+
+Use our feature comparison and migration planning guidance below to assess which Outlook experience best meets the needs of different user groups, including required features, add-ins, integrations, and business-critical workflows. Use a pilot to identify where users can benefit from new Outlook now and where continued access to classic Outlook is needed.
+
+Choose the migration options and timing that suit your organization's needs and readiness.
+
+Choose the migration options and timing that suit your organization's needs and readiness.
+
+Consider using the admin-controlled migration policy to make new Outlook the default experience for existing users while allowing them to opt out.
+
+Consider using the admin-controlled migration policy to make new Outlook the default experience for existing users while allowing them to opt out.
+
+Review deployment options for starting new users in new Outlook while retaining access to classic Outlook where needed.
+
+Review deployment options for starting new users in new Outlook while retaining access to classic Outlook where needed.
+
+Review the configuration instructions for the new button when available if you want users to launch new Outlook without closing classic Outlook.
+
+Review the configuration instructions for the new button when available if you want users to launch new Outlook without closing classic Outlook.
+
+Learn more
+
+Deployment overview for the new Outlook for Windows | Microsoft Learn
+
+Deployment overview for the new Outlook for Windows | Microsoft Learn
+
+Enable or disable access to Outlook for Windows | Microsoft Learn
+
+Enable or disable access to Outlook for Windows | Microsoft Learn
+
+Migrate from classic Outlook to new Outlook | Microsoft Learn
+
+Migrate from classic Outlook to new Outlook | Microsoft Learn
+
+New and classic Outlook for Windows feature comparison | Microsoft Support
+
+New and classic Outlook for Windows feature comparison | Microsoft Support
+
+Policy for Admin-Controlled Migration to new Outlook for Windows | Microsoft Learn
+
+Policy for Admin-Controlled Migration to new Outlook for Windows | Microsoft Learn
+
+Run new Outlook and classic Outlook side-by-side | Microsoft Support
+
+Run new Outlook and classic Outlook side-by-side | Microsoft Support
+
+Stages of migration to new Outlook for Windows | Microsoft Learn
+
+Stages of migration to new Outlook for Windows | Microsoft Learn
+
+Start new users in new Outlook | Microsoft Learn
+
+Start new users in new Outlook | Microsoft Learn
+
+Compliance considerations
+
+No compliance considerations identified. Review as appropriate for your organization.</description>
+      <content:encoded><![CDATA[<p>This is message ID MC1594989</p>
+<p>Summary</p>
+<p>Support for classic Outlook for Windows is extended from 2029 to at least 2035, aligning with Exchange Server on-premises. Starting January 2027, a new button will allow running new Outlook alongside classic Outlook. Migration remains admin-controlled with no automatic switch planned in March 2027.</p>
+<p>What and why</p>
+<p>We are extending the support timeline for classic Outlook for Windows from 2029 to at least 2035, aligning with the extended support timeline for Exchange Server on-premises. Organizations can plan their transition to new Outlook around their business needs and readiness. Both Outlook desktop apps will remain fully supported as we continue to deliver Copilot capabilities, visual improvements, and a more consistent experience across both apps.</p>
+<p>We continue to see strong adoption of new Outlook, including significant growth among enterprise customers. To provide more options for organizations to support gradual adoption with less disruption, we are introducing a button in classic Outlook that launches new Outlook. Unlike the toggle, the button keeps classic Outlook running, so users can explore new capabilities and become familiar with the experience while retaining immediate access to their existing workflows.</p>
+<p>The current new Outlook toggle will also remain an available option.</p>
+<p>Rollout schedule</p>
+<p>General Availability (Worldwide): Rollout of the new launch button capability will begin in January 2027 and is expected to complete in January 2027. Public blogs and documentation will be updated beginning in early January 2027, as described below.</p>
+<p>General Availability (Worldwide): Rollout of the new launch button capability will begin in January 2027 and is expected to complete in January 2027. Public blogs and documentation will be updated beginning in early January 2027, as described below.</p>
+<p>Impact on your organization</p>
+<p>Who is affected</p>
+<p>Organizations using classic Outlook for Windows.</p>
+<p>Organizations using classic Outlook for Windows.</p>
+<p>Administrators managing the transition from classic Outlook to new Outlook.</p>
+<p>Administrators managing the transition from classic Outlook to new Outlook.</p>
+<p>Users who need access to both Outlook clients during the transition.</p>
+<p>Users who need access to both Outlook clients during the transition.</p>
+<p>Platforms and services</p>
+<p>Classic Outlook for Windows</p>
+<p>Classic Outlook for Windows</p>
+<p>New Outlook for Windows</p>
+<p>New Outlook for Windows</p>
+<p>What will happen</p>
+<p>Beginning in early January 2027, we will update the public blogs and documentation that currently reference support for classic Outlook until at least 2029.</p>
+<p>Beginning in early January 2027, we will update the public blogs and documentation that currently reference support for classic Outlook until at least 2029.</p>
+<p>Classic Outlook for Windows will remain supported until at least 2035.</p>
+<p>Classic Outlook for Windows will remain supported until at least 2035.</p>
+<p>Both new and classic Outlook will remain fully supported options.</p>
+<p>Both new and classic Outlook will remain fully supported options.</p>
+<p>Beginning in January 2027, administrators can configure classic Outlook to replace the existing toggle with a button that launches new Outlook without closing classic Outlook. This update will not change existing settings or configurations without administrator action.</p>
+<p>Beginning in January 2027, administrators can configure classic Outlook to replace the existing toggle with a button that launches new Outlook without closing classic Outlook. This update will not change existing settings or configurations without administrator action.</p>
+<p>Users will be able to run both Outlook clients side by side, retaining access to classic Outlook workflows as needed.</p>
+<p>Users will be able to run both Outlook clients side by side, retaining access to classic Outlook workflows as needed.</p>
+<p>Administrators will continue to control when their organizations transition from classic Outlook to new Outlook. To give organizations more flexibility around migration timelines, we are no longer planning to automatically switch customers to new Outlook in March 2027 (previously communicated as the opt-out phase of migration in MC949965). We encourage administrators to use the available migration options on a timeline that supports their organization’s needs and readiness.</p>
+<p>Administrators will continue to control when their organizations transition from classic Outlook to new Outlook. To give organizations more flexibility around migration timelines, we are no longer planning to automatically switch customers to new Outlook in March 2027 (previously communicated as the opt-out phase of migration in MC949965). We encourage administrators to use the available migration options on a timeline that supports their organization’s needs and readiness.</p>
+<p>Action required and recommendations</p>
+<p>No administrator action is required for the support timeline extension. Administrator configuration is required to replace the existing toggle with the new button. We recommend that you:</p>
+<p>Review your organization&#x27;s migration plans and update internal guidance that references the previous 2029 support timeline.</p>
+<p>Review your organization&#x27;s migration plans and update internal guidance that references the previous 2029 support timeline.</p>
+<p>Use our feature comparison and migration planning guidance below to assess which Outlook experience best meets the needs of different user groups, including required features, add-ins, integrations, and business-critical workflows. Use a pilot to identify where users can benefit from new Outlook now and where continued access to classic Outlook is needed.</p>
+<p>Use our feature comparison and migration planning guidance below to assess which Outlook experience best meets the needs of different user groups, including required features, add-ins, integrations, and business-critical workflows. Use a pilot to identify where users can benefit from new Outlook now and where continued access to classic Outlook is needed.</p>
+<p>Choose the migration options and timing that suit your organization&#x27;s needs and readiness.</p>
+<p>Choose the migration options and timing that suit your organization&#x27;s needs and readiness.</p>
+<p>Consider using the admin-controlled migration policy to make new Outlook the default experience for existing users while allowing them to opt out.</p>
+<p>Consider using the admin-controlled migration policy to make new Outlook the default experience for existing users while allowing them to opt out.</p>
+<p>Review deployment options for starting new users in new Outlook while retaining access to classic Outlook where needed.</p>
+<p>Review deployment options for starting new users in new Outlook while retaining access to classic Outlook where needed.</p>
+<p>Review the configuration instructions for the new button when available if you want users to launch new Outlook without closing classic Outlook.</p>
+<p>Review the configuration instructions for the new button when available if you want users to launch new Outlook without closing classic Outlook.</p>
+<p>Learn more</p>
+<p>Deployment overview for the new Outlook for Windows | Microsoft Learn</p>
+<p>Deployment overview for the new Outlook for Windows | Microsoft Learn</p>
+<p>Enable or disable access to Outlook for Windows | Microsoft Learn</p>
+<p>Enable or disable access to Outlook for Windows | Microsoft Learn</p>
+<p>Migrate from classic Outlook to new Outlook | Microsoft Learn</p>
+<p>Migrate from classic Outlook to new Outlook | Microsoft Learn</p>
+<p>New and classic Outlook for Windows feature comparison | Microsoft Support</p>
+<p>New and classic Outlook for Windows feature comparison | Microsoft Support</p>
+<p>Policy for Admin-Controlled Migration to new Outlook for Windows | Microsoft Learn</p>
+<p>Policy for Admin-Controlled Migration to new Outlook for Windows | Microsoft Learn</p>
+<p>Run new Outlook and classic Outlook side-by-side | Microsoft Support</p>
+<p>Run new Outlook and classic Outlook side-by-side | Microsoft Support</p>
+<p>Stages of migration to new Outlook for Windows | Microsoft Learn</p>
+<p>Stages of migration to new Outlook for Windows | Microsoft Learn</p>
+<p>Start new users in new Outlook | Microsoft Learn</p>
+<p>Start new users in new Outlook | Microsoft Learn</p>
+<p>Compliance considerations</p>
+<p>No compliance considerations identified. Review as appropriate for your organization.</p>
+<p><a href="https://www.reddit.com/r/sysadmin/comments/1ym6x4b/microsoft_extends_classic_outlook_support_to_2035/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I work for A.I. now</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1yikrpa/i_work_for_ai_now/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/sysadmin/comments/1yikrpa/i_work_for_ai_now/</guid>
+      <comments>https://www.reddit.com/r/sysadmin/comments/1yikrpa/i_work_for_ai_now/</comments>
+      <pubDate>Fri, 11 Dec 2026 19:55:18 +0000</pubDate>
+      <dc:creator>u/Careful_Relative7560</dc:creator>
+      <description>It finally happened. Our IT director is a big fan of AI. He works hybrid office/remote, but lately he has used a lot of reasons to be remote. We haven't seen him in bout a month. No big deal, we continue to function normally.
+
+I sent him an email that server 2022 got it's last security update last night. I expected a response like, "okay, good to know," or the like.
+
+What I got was a two paragraph AI explanation, as if I would think that came from his knowledge base.
+
+I guess it doesn't matter in the whole scheme of things, but I just feel like my performance reviews and future finacial position are going to be decided by a computer. This is just the beginning.</description>
+      <content:encoded><![CDATA[<p>It finally happened. Our IT director is a big fan of AI. He works hybrid office/remote, but lately he has used a lot of reasons to be remote. We haven&#x27;t seen him in bout a month. No big deal, we continue to function normally.</p>
+<p>I sent him an email that server 2022 got it&#x27;s last security update last night. I expected a response like, &quot;okay, good to know,&quot; or the like.</p>
+<p>What I got was a two paragraph AI explanation, as if I would think that came from his knowledge base.</p>
+<p>I guess it doesn&#x27;t matter in the whole scheme of things, but I just feel like my performance reviews and future finacial position are going to be decided by a computer. This is just the beginning.</p>
+<p><a href="https://www.reddit.com/r/sysadmin/comments/1yikrpa/i_work_for_ai_now/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

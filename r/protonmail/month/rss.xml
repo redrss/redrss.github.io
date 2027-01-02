@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/ProtonMail: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/ProtonMail/top/?t=month</link>
+    <description>The highest-scoring posts on r/ProtonMail over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/ProtonMail</category>
+    <lastBuildDate>Sat, 02 Jan 2027 13:00:55 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/protonmail/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>CEO of Proton confirms Proton is not going to comply with the Canadian Government</title>
+      <link>https://www.reddit.com/r/ProtonMail/comments/1yo2qjn/ceo_of_proton_confirms_proton_is_not_going_to/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ProtonMail/comments/1yo2qjn/ceo_of_proton_confirms_proton_is_not_going_to/</guid>
+      <comments>https://www.reddit.com/r/ProtonMail/comments/1yo2qjn/ceo_of_proton_confirms_proton_is_not_going_to/</comments>
+      <pubDate>Fri, 18 Dec 2026 18:32:03 +0000</pubDate>
+      <dc:creator>u/[deleted]</dc:creator>
+      <description>CEO of Proton confirms Proton is not going to comply with the Canadian Government</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/36y8qt3b3d8i1.png" alt="CEO of Proton confirms Proton is not going to comply with the Canadian Government"></p>
+<p><a href="https://www.reddit.com/r/ProtonMail/comments/1yo2qjn/ceo_of_proton_confirms_proton_is_not_going_to/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/36y8qt3b3d8i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/36y8qt3b3d8i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/36y8qt3b3d8i1.png"/>
+    </item>
+    <item>
+      <title>Instead of improving their half-backed products, Proton will again release a new product: Proton Spaces</title>
+      <link>https://www.reddit.com/r/ProtonMail/comments/1yc78bo/instead_of_improving_their_halfbacked_products/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ProtonMail/comments/1yc78bo/instead_of_improving_their_halfbacked_products/</guid>
+      <comments>https://www.reddit.com/r/ProtonMail/comments/1yc78bo/instead_of_improving_their_halfbacked_products/</comments>
+      <pubDate>Thu, 03 Dec 2026 22:21:18 +0000</pubDate>
+      <dc:creator>u/Ferrolox</dc:creator>
+      <category>Discussion</category>
+      <description>Instead of improving their half-backed products, Proton will again release a new product: Proton Spaces</description>
+      <content:encoded><![CDATA[<p><a href="https://www.reddit.com/r/ProtonPublic/comments/1ya1rj9/protons_future_app_proton_spaces/?share_id=mNAmVZeMZWbiiWDxgkwZA&amp;utm_medium=ios_app&amp;utm_name=iossmf&amp;utm_source=share&amp;utm_term=1">reddit.com</a></p>
+<p><a href="https://www.reddit.com/r/ProtonMail/comments/1yc78bo/instead_of_improving_their_halfbacked_products/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Post-quantum protection in Proton Mail will reach every account by the end of December</title>
+      <link>https://www.reddit.com/r/ProtonMail/comments/1ycmbhw/postquantum_protection_in_proton_mail_will_reach/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ProtonMail/comments/1ycmbhw/postquantum_protection_in_proton_mail_will_reach/</guid>
+      <comments>https://www.reddit.com/r/ProtonMail/comments/1ycmbhw/postquantum_protection_in_proton_mail_will_reach/</comments>
+      <pubDate>Fri, 04 Dec 2026 11:54:49 +0000</pubDate>
+      <dc:creator>u/Proton_Team</dc:creator>
+      <category>Announcement</category>
+      <description>Hi everyone,
+
+We're continuing the rollout of post-quantum protection in Proton Mail, and every account will have the option by the end of December. It's available on all plans, including Free.
+
+How to enable it for your account
+
+Open your account settings
+
+Open your account settings
+
+Go to Encryption and keys
+
+Go to Encryption and keys
+
+Select Enable post-quantum protection
+
+Select Enable post-quantum protection
+
+Confirm with your password. Proton Mail will then generate your new keys.
+
+Confirm with your password. Proton Mail will then generate your new keys.
+
+You can also go straight there: https://account.proton.me/mail/encryption-keys
+
+What it does
+
+Once it's enabled, new encrypted emails are protected with post-quantum keys. Under the hood we're adding OpenPGP v6, the newer framework that supports modern algorithms.
+
+We're also working to re-encrypt your existing emails.
+
+If you don't see the option yet
+
+There's nothing you need to do. It'll show up in your Mail settings as the rollout reaches your account. In the meantime, make sure your apps and OS are fully up to date.
+
+More on how it works: https://proton.me/blog/introducing-post-quantum-encryption
+
+Let us know if you have any questions and as always...
+
+Stay safe,
+
+Proton Team</description>
+      <content:encoded><![CDATA[<p>Hi everyone,</p>
+<p>We&#x27;re continuing the rollout of post-quantum protection in Proton Mail, and every account will have the option by the end of December. It&#x27;s available on all plans, including Free.</p>
+<p>How to enable it for your account</p>
+<p>Open your account settings</p>
+<p>Open your account settings</p>
+<p>Go to Encryption and keys</p>
+<p>Go to Encryption and keys</p>
+<p>Select Enable post-quantum protection</p>
+<p>Select Enable post-quantum protection</p>
+<p>Confirm with your password. Proton Mail will then generate your new keys.</p>
+<p>Confirm with your password. Proton Mail will then generate your new keys.</p>
+<p>You can also go straight there: https://account.proton.me/mail/encryption-keys</p>
+<p>What it does</p>
+<p>Once it&#x27;s enabled, new encrypted emails are protected with post-quantum keys. Under the hood we&#x27;re adding OpenPGP v6, the newer framework that supports modern algorithms.</p>
+<p>We&#x27;re also working to re-encrypt your existing emails.</p>
+<p>If you don&#x27;t see the option yet</p>
+<p>There&#x27;s nothing you need to do. It&#x27;ll show up in your Mail settings as the rollout reaches your account. In the meantime, make sure your apps and OS are fully up to date.</p>
+<p>More on how it works: https://proton.me/blog/introducing-post-quantum-encryption</p>
+<p>Let us know if you have any questions and as always...</p>
+<p>Stay safe,</p>
+<p>Proton Team</p>
+<p><a href="https://www.reddit.com/r/ProtonMail/comments/1ycmbhw/postquantum_protection_in_proton_mail_will_reach/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Introducing Proton Translate: a private translator for text, images and documents</title>
+      <link>https://www.reddit.com/r/ProtonMail/comments/1yq8oar/introducing_proton_translate_a_private_translator/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ProtonMail/comments/1yq8oar/introducing_proton_translate_a_private_translator/</guid>
+      <comments>https://www.reddit.com/r/ProtonMail/comments/1yq8oar/introducing_proton_translate_a_private_translator/</comments>
+      <pubDate>Mon, 21 Dec 2026 14:49:28 +0000</pubDate>
+      <dc:creator>u/Proton_Team</dc:creator>
+      <category>Announcement</category>
+      <description>Hi everyone,
+
+Today we're launching Proton Translate, a private translator powered by Lumo. It's free, and you don't need a Proton account to try it.
+
+Fun fact about this tool: we built it for ourselves first. Our teams speak more than a dozen languages and much of our work is too sensitive for conventional translation services, so we made our own, and now we're opening it up.
+
+It translates text, photos, PDFs, Word documents and PowerPoint presentations across 75 languages, and your browser encrypts what you submit before it leaves your device. We don't keep server-side logs of your requests.
+
+It's web only for now. If there's enough interest we may build mobile apps, so tell us!
+
+Try it at translate.proton.me
+
+Check the blog post for more details on how the encryption works, the character limits and the new API: https://proton.me/blog/proton-translate
+
+Stay safe,Proton Team</description>
+      <content:encoded><![CDATA[<p>Hi everyone,</p>
+<p>Today we&#x27;re launching Proton Translate, a private translator powered by Lumo. It&#x27;s free, and you don&#x27;t need a Proton account to try it.</p>
+<p>Fun fact about this tool: we built it for ourselves first. Our teams speak more than a dozen languages and much of our work is too sensitive for conventional translation services, so we made our own, and now we&#x27;re opening it up.</p>
+<p>It translates text, photos, PDFs, Word documents and PowerPoint presentations across 75 languages, and your browser encrypts what you submit before it leaves your device. We don&#x27;t keep server-side logs of your requests.</p>
+<p>It&#x27;s web only for now. If there&#x27;s enough interest we may build mobile apps, so tell us!</p>
+<p>Try it at translate.proton.me</p>
+<p>Check the blog post for more details on how the encryption works, the character limits and the new API: https://proton.me/blog/proton-translate</p>
+<p>Stay safe,Proton Team</p>
+<p><a href="https://www.reddit.com/r/ProtonMail/comments/1yq8oar/introducing_proton_translate_a_private_translator/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Proton comments on encryption news</title>
+      <link>https://www.reddit.com/r/ProtonMail/comments/1ybzzgl/proton_comments_on_encryption_news/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ProtonMail/comments/1ybzzgl/proton_comments_on_encryption_news/</guid>
+      <comments>https://www.reddit.com/r/ProtonMail/comments/1ybzzgl/proton_comments_on_encryption_news/</comments>
+      <pubDate>Thu, 03 Dec 2026 17:31:10 +0000</pubDate>
+      <dc:creator>u/landofthestoic</dc:creator>
+      <category>Discussion</category>
+      <description>Proton comments on encryption news</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/ok6tj9muqd5i1.jpeg" alt="Proton comments on encryption news"></p>
+<p><a href="https://www.reddit.com/r/ProtonMail/comments/1ybzzgl/proton_comments_on_encryption_news/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/ok6tj9muqd5i1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/ok6tj9muqd5i1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/ok6tj9muqd5i1.jpeg"/>
+    </item>
+    <item>
+      <title>Proton Translate is finally here. Would you replace Google Translate if Proton released native iOS and Android apps?</title>
+      <link>https://www.reddit.com/r/ProtonMail/comments/1yqcuh3/proton_translate_is_finally_here_would_you/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ProtonMail/comments/1yqcuh3/proton_translate_is_finally_here_would_you/</guid>
+      <comments>https://www.reddit.com/r/ProtonMail/comments/1yqcuh3/proton_translate_is_finally_here_would_you/</comments>
+      <pubDate>Mon, 21 Dec 2026 17:39:12 +0000</pubDate>
+      <dc:creator>u/RationalGhost_73</dc:creator>
+      <description>Proton Translate is finally here. Would you replace Google Translate if Proton released native iOS and Android apps?</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/1iwhf3vo8y8i1.png" alt="Proton Translate is finally here. Would you replace Google Translate if Proton released native iOS and Android apps?"></p>
+<p><a href="https://www.reddit.com/r/ProtonMail/comments/1yqcuh3/proton_translate_is_finally_here_would_you/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/1iwhf3vo8y8i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/1iwhf3vo8y8i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/1iwhf3vo8y8i1.png"/>
+    </item>
+    <item>
+      <title>Update your apps: Post-quantum protection in Proton Mail is now out for everyone.</title>
+      <link>https://www.reddit.com/r/ProtonMail/comments/1yl1wb8/update_your_apps_postquantum_protection_in_proton/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ProtonMail/comments/1yl1wb8/update_your_apps_postquantum_protection_in_proton/</guid>
+      <comments>https://www.reddit.com/r/ProtonMail/comments/1yl1wb8/update_your_apps_postquantum_protection_in_proton/</comments>
+      <pubDate>Mon, 14 Dec 2026 23:52:01 +0000</pubDate>
+      <dc:creator>u/Proton_Team</dc:creator>
+      <category>Announcement</category>
+      <description>Hi everyone,
+
+We've now finalized the rollout of post-quantum protection for every Proton Mail user, so the option should be available to everyone, on all plans including Free.
+
+Update your Proton Mail apps on every device where you use Proton Mail, so they're all compatible with your new keys.
+
+Then enable it by following this guide: https://proton.me/support/mail-post-quantum-protection
+
+It isn't switched on automatically, so you do need to do this.
+
+If you have any questions, let us know and we'll answer them as soon as possible.
+
+Stay safe,
+
+Proton Team</description>
+      <content:encoded><![CDATA[<p>Hi everyone,</p>
+<p>We&#x27;ve now finalized the rollout of post-quantum protection for every Proton Mail user, so the option should be available to everyone, on all plans including Free.</p>
+<p>Update your Proton Mail apps on every device where you use Proton Mail, so they&#x27;re all compatible with your new keys.</p>
+<p>Then enable it by following this guide: https://proton.me/support/mail-post-quantum-protection</p>
+<p>It isn&#x27;t switched on automatically, so you do need to do this.</p>
+<p>If you have any questions, let us know and we&#x27;ll answer them as soon as possible.</p>
+<p>Stay safe,</p>
+<p>Proton Team</p>
+<p><a href="https://www.reddit.com/r/ProtonMail/comments/1yl1wb8/update_your_apps_postquantum_protection_in_proton/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Is privacy gone?</title>
+      <link>https://www.reddit.com/r/ProtonMail/comments/1ydiq2v/is_privacy_gone/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ProtonMail/comments/1ydiq2v/is_privacy_gone/</guid>
+      <comments>https://www.reddit.com/r/ProtonMail/comments/1ydiq2v/is_privacy_gone/</comments>
+      <pubDate>Sat, 05 Dec 2026 14:13:06 +0000</pubDate>
+      <dc:creator>u/roccorobotini</dc:creator>
+      <description>Hi @Proton, is this correct?
+
+Swiss tech companies must now hand over emails and chats directly to EU law enforcement authorities – without the knowledge of those affected.
+
+https://www.beobachter.ch/gesellschaft/abhorsichere-schweizer-chats-fliessen-kunftig-direkt-in-die-eu-986817</description>
+      <content:encoded><![CDATA[<p>Hi @Proton, is this correct?</p>
+<p>Swiss tech companies must now hand over emails and chats directly to EU law enforcement authorities – without the knowledge of those affected.</p>
+<p>https://www.beobachter.ch/gesellschaft/abhorsichere-schweizer-chats-fliessen-kunftig-direkt-in-die-eu-986817</p>
+<p><a href="https://www.reddit.com/r/ProtonMail/comments/1ydiq2v/is_privacy_gone/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Someone tried to phish me</title>
+      <link>https://www.reddit.com/r/ProtonMail/comments/1ydl8dp/someone_tried_to_phish_me/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ProtonMail/comments/1ydl8dp/someone_tried_to_phish_me/</guid>
+      <comments>https://www.reddit.com/r/ProtonMail/comments/1ydl8dp/someone_tried_to_phish_me/</comments>
+      <pubDate>Sat, 05 Dec 2026 16:03:26 +0000</pubDate>
+      <dc:creator>u/Pronto_Roboto234</dc:creator>
+      <category>Discussion</category>
+      <description>Someone tried to phish me</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/someone-tried-to-phish-me-v0-u4igw4n0lr5i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=07f493622b2461147e3c1f10edae70e5abc14dc3" alt="Someone tried to phish me"></p>
+<p><a href="https://www.reddit.com/r/ProtonMail/comments/1ydl8dp/someone_tried_to_phish_me/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/someone-tried-to-phish-me-v0-u4igw4n0lr5i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=07f493622b2461147e3c1f10edae70e5abc14dc3" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/someone-tried-to-phish-me-v0-u4igw4n0lr5i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=07f493622b2461147e3c1f10edae70e5abc14dc3" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/someone-tried-to-phish-me-v0-u4igw4n0lr5i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=07f493622b2461147e3c1f10edae70e5abc14dc3"/>
+    </item>
+    <item>
+      <title>No more alias emails</title>
+      <link>https://www.reddit.com/r/ProtonMail/comments/1yo1a03/no_more_alias_emails/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ProtonMail/comments/1yo1a03/no_more_alias_emails/</guid>
+      <comments>https://www.reddit.com/r/ProtonMail/comments/1yo1a03/no_more_alias_emails/</comments>
+      <pubDate>Fri, 18 Dec 2026 17:31:55 +0000</pubDate>
+      <dc:creator>u/Free-Tour-419</dc:creator>
+      <category>Web Help</category>
+      <description>I’m seeing major websites no longer accepting alias emails. Both apple and proton pass alias are rejected.
+
+One major website I go to only accepts common email providers.
+
+“Create AccountPlease use an email address from a common provider (gmail, yahoo, edu, etc.), and we're good to go!”
+
+Seems like a big shift across web</description>
+      <content:encoded><![CDATA[<p>I’m seeing major websites no longer accepting alias emails. Both apple and proton pass alias are rejected.</p>
+<p>One major website I go to only accepts common email providers.</p>
+<p>“Create AccountPlease use an email address from a common provider (gmail, yahoo, edu, etc.), and we&#x27;re good to go!”</p>
+<p>Seems like a big shift across web</p>
+<p><a href="https://www.reddit.com/r/ProtonMail/comments/1yo1a03/no_more_alias_emails/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

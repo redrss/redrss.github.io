@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/gatech: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/gatech/top/?t=week</link>
+    <description>The highest-scoring posts on r/gatech over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/gatech</category>
+    <lastBuildDate>Fri, 01 Jan 2027 20:08:12 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/gatech/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Found this at Goodwill Perimeter. This is just sad.</title>
+      <link>https://www.reddit.com/r/gatech/comments/1yyhw6m/found_this_at_goodwill_perimeter_this_is_just_sad/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gatech/comments/1yyhw6m/found_this_at_goodwill_perimeter_this_is_just_sad/</guid>
+      <comments>https://www.reddit.com/r/gatech/comments/1yyhw6m/found_this_at_goodwill_perimeter_this_is_just_sad/</comments>
+      <pubDate>Fri, 01 Jan 2027 00:23:14 +0000</pubDate>
+      <dc:creator>u/muglife22</dc:creator>
+      <category>Discussion</category>
+      <description>Found this at Goodwill Perimeter. This is just sad.</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/fyol4a8wlzai1.jpeg" alt="Found this at Goodwill Perimeter. This is just sad."></p>
+<p><a href="https://www.reddit.com/r/gatech/comments/1yyhw6m/found_this_at_goodwill_perimeter_this_is_just_sad/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/fyol4a8wlzai1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/fyol4a8wlzai1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/fyol4a8wlzai1.jpeg"/>
+    </item>
+    <item>
+      <title>How does GT currently handle software development courses?</title>
+      <link>https://www.reddit.com/r/gatech/comments/1ywbigb/how_does_gt_currently_handle_software_development/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gatech/comments/1ywbigb/how_does_gt_currently_handle_software_development/</guid>
+      <comments>https://www.reddit.com/r/gatech/comments/1ywbigb/how_does_gt_currently_handle_software_development/</comments>
+      <pubDate>Tue, 29 Dec 2026 09:09:28 +0000</pubDate>
+      <dc:creator>u/Over_Introduction157</dc:creator>
+      <category>Rant</category>
+      <description>I recently heard about an interesting approach being experimented with at a university in China. The course is structured roughly as follows:
+
+Students are assigned a semester-long database development project, with requirements released in stages. The project is deliberately complex enough that it can't be completed with a single prompt.
+
+Students are assigned a semester-long database development project, with requirements released in stages. The project is deliberately complex enough that it can't be completed with a single prompt.
+
+Students are allowed to use AI coding tools throughout development, but they must maintain a detailed Git commit history, code comments, and technical documentation.
+
+Students are allowed to use AI coding tools throughout development, but they must maintain a detailed Git commit history, code comments, and technical documentation.
+
+For the final exam, an AI agent reviews each student's submitted project and conducts a personalized, multi-round technical interview.
+
+For the final exam, an AI agent reviews each student's submitted project and conducts a personalized, multi-round technical interview.
+
+Students can consult their own source code and documentation during the exam, but they cannot use an AI assistant. They are expected to reference specific parts of their code and documentation to justify their answers.
+
+Students can consult their own source code and documentation during the exam, but they cannot use an AI assistant. They are expected to reference specific parts of their code and documentation to justify their answers.
+
+The final grade is based on both the quality of the project and how well the student answers the agent's questions.
+
+The final grade is based on both the quality of the project and how well the student answers the agent's questions.
+
+Obviously, this approach still has its issues. For example, students with access to better AI models might have an unfair advantage in terms of how complex and polished their projects are. But at the end of the day, everyone still needs to understand what they've built. Even if students use their own AI agents to run mock interviews beforehand, it's pretty hard to predict exactly what the examiner will ask, especially with multiple rounds of follow-up questions. And the process of preparing for the exam would itself help them develop a much deeper understanding of the projects they've built with AI in the loop.
+
+I'm curious how GT is handling these courses nowadays.</description>
+      <content:encoded><![CDATA[<p>I recently heard about an interesting approach being experimented with at a university in China. The course is structured roughly as follows:</p>
+<p>Students are assigned a semester-long database development project, with requirements released in stages. The project is deliberately complex enough that it can&#x27;t be completed with a single prompt.</p>
+<p>Students are assigned a semester-long database development project, with requirements released in stages. The project is deliberately complex enough that it can&#x27;t be completed with a single prompt.</p>
+<p>Students are allowed to use AI coding tools throughout development, but they must maintain a detailed Git commit history, code comments, and technical documentation.</p>
+<p>Students are allowed to use AI coding tools throughout development, but they must maintain a detailed Git commit history, code comments, and technical documentation.</p>
+<p>For the final exam, an AI agent reviews each student&#x27;s submitted project and conducts a personalized, multi-round technical interview.</p>
+<p>For the final exam, an AI agent reviews each student&#x27;s submitted project and conducts a personalized, multi-round technical interview.</p>
+<p>Students can consult their own source code and documentation during the exam, but they cannot use an AI assistant. They are expected to reference specific parts of their code and documentation to justify their answers.</p>
+<p>Students can consult their own source code and documentation during the exam, but they cannot use an AI assistant. They are expected to reference specific parts of their code and documentation to justify their answers.</p>
+<p>The final grade is based on both the quality of the project and how well the student answers the agent&#x27;s questions.</p>
+<p>The final grade is based on both the quality of the project and how well the student answers the agent&#x27;s questions.</p>
+<p>Obviously, this approach still has its issues. For example, students with access to better AI models might have an unfair advantage in terms of how complex and polished their projects are. But at the end of the day, everyone still needs to understand what they&#x27;ve built. Even if students use their own AI agents to run mock interviews beforehand, it&#x27;s pretty hard to predict exactly what the examiner will ask, especially with multiple rounds of follow-up questions. And the process of preparing for the exam would itself help them develop a much deeper understanding of the projects they&#x27;ve built with AI in the loop.</p>
+<p>I&#x27;m curious how GT is handling these courses nowadays.</p>
+<p><a href="https://www.reddit.com/r/gatech/comments/1ywbigb/how_does_gt_currently_handle_software_development/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>student insurance for f1 students</title>
+      <link>https://www.reddit.com/r/gatech/comments/1ywnjvy/student_insurance_for_f1_students/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gatech/comments/1ywnjvy/student_insurance_for_f1_students/</guid>
+      <comments>https://www.reddit.com/r/gatech/comments/1ywnjvy/student_insurance_for_f1_students/</comments>
+      <pubDate>Tue, 29 Dec 2026 18:37:15 +0000</pubDate>
+      <dc:creator>u/Ordinary-Focus6774</dc:creator>
+      <category>Question</category>
+      <description>ik that health insurance is mandatory for f1 students and i recently came across Dianins Essential 500 (i think theyre the official partners of the india club at tech). has anyone looked at or are currently using the Dianins student insurance? looking for feedback on whether its worth switching to coz i dont really go to stamps (so insurance is a waste anyways) and it saves abt $800/sem which is solid.
+
+here is the link to dianins plan for tech: https://www.dianins.com/en/student/georgia-institute-of-technology</description>
+      <content:encoded><![CDATA[<p>ik that health insurance is mandatory for f1 students and i recently came across Dianins Essential 500 (i think theyre the official partners of the india club at tech). has anyone looked at or are currently using the Dianins student insurance? looking for feedback on whether its worth switching to coz i dont really go to stamps (so insurance is a waste anyways) and it saves abt $800/sem which is solid.</p>
+<p>here is the link to dianins plan for tech: https://www.dianins.com/en/student/georgia-institute-of-technology</p>
+<p><a href="https://www.reddit.com/r/gatech/comments/1ywnjvy/student_insurance_for_f1_students/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Woodruff north room sizes pls help</title>
+      <link>https://www.reddit.com/r/gatech/comments/1ywaz5y/woodruff_north_room_sizes_pls_help/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gatech/comments/1ywaz5y/woodruff_north_room_sizes_pls_help/</guid>
+      <comments>https://www.reddit.com/r/gatech/comments/1ywaz5y/woodruff_north_room_sizes_pls_help/</comments>
+      <pubDate>Tue, 29 Dec 2026 08:36:45 +0000</pubDate>
+      <dc:creator>u/strongpokeboy11</dc:creator>
+      <category>Question</category>
+      <description>Hello I am moving into woodruff north and was trying to find things online about the room sizes cuz it looked like the rooms may be different sizes depending on which floor you live on. Is this true cuz I’m really not tryna have a small room😭</description>
+      <content:encoded><![CDATA[<p>Hello I am moving into woodruff north and was trying to find things online about the room sizes cuz it looked like the rooms may be different sizes depending on which floor you live on. Is this true cuz I’m really not tryna have a small room😭</p>
+<p><a href="https://www.reddit.com/r/gatech/comments/1ywaz5y/woodruff_north_room_sizes_pls_help/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

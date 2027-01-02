@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/django: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/django/top/?t=week</link>
+    <description>The highest-scoring posts on r/django over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/django</category>
+    <lastBuildDate>Sat, 02 Jan 2027 09:37:13 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/django/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>I open-sourced django-sastry — a zero-config Django admin alternative with interactive visual ER diagrams &amp; multi-tenant CRUD</title>
+      <link>https://www.reddit.com/r/django/comments/1yu3vdv/i_opensourced_djangosastry_a_zeroconfig_django/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/django/comments/1yu3vdv/i_opensourced_djangosastry_a_zeroconfig_django/</guid>
+      <comments>https://www.reddit.com/r/django/comments/1yu3vdv/i_opensourced_djangosastry_a_zeroconfig_django/</comments>
+      <pubDate>Sat, 26 Dec 2026 16:12:45 +0000</pubDate>
+      <dc:creator>u/Technical-Sand-6139</dc:creator>
+      <description>I open-sourced django-sastry — a zero-config Django admin alternative with interactive visual ER diagrams &amp; multi-tenant CRUD</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/vyvhzwxshx9i1.png" alt="I open-sourced django-sastry — a zero-config Django admin alternative with interactive visual ER diagrams &amp; multi-tenant CRUD"></p>
+<p><a href="https://www.reddit.com/r/django/comments/1yu3vdv/i_opensourced_djangosastry_a_zeroconfig_django/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/vyvhzwxshx9i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/vyvhzwxshx9i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/vyvhzwxshx9i1.png"/>
+    </item>
+    <item>
+      <title>Tell HN: Everyone is building something and no one is using anything</title>
+      <link>https://www.reddit.com/r/django/comments/1yxneis/tell_hn_everyone_is_building_something_and_no_one/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/django/comments/1yxneis/tell_hn_everyone_is_building_something_and_no_one/</guid>
+      <comments>https://www.reddit.com/r/django/comments/1yxneis/tell_hn_everyone_is_building_something_and_no_one/</comments>
+      <pubDate>Wed, 30 Dec 2026 22:32:32 +0000</pubDate>
+      <dc:creator>u/zadiq</dc:creator>
+      <description>Tell HN: Everyone is building something and no one is using anything</description>
+      <content:encoded><![CDATA[<p><a href="https://news.ycombinator.com/item?id=51061881">news.ycombinator.com</a></p>
+<p><a href="https://www.reddit.com/r/django/comments/1yxneis/tell_hn_everyone_is_building_something_and_no_one/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>where do you keep business logic in django once views and models start getting messy?</title>
+      <link>https://www.reddit.com/r/django/comments/1yvwhnj/where_do_you_keep_business_logic_in_django_once/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/django/comments/1yvwhnj/where_do_you_keep_business_logic_in_django_once/</guid>
+      <comments>https://www.reddit.com/r/django/comments/1yvwhnj/where_do_you_keep_business_logic_in_django_once/</comments>
+      <pubDate>Mon, 28 Dec 2026 20:49:13 +0000</pubDate>
+      <dc:creator>u/quiet_stacktrace</dc:creator>
+      <description>lately our views and models have both been picking up logic that doesn't really belong in either, and it's getting hard to find where things actually happen. do you stick with fat models and custom managers, pull stuff out into a services.py layer, or do something else entirely? curious where the line starts to feel cleanest once a project grows past a few apps.</description>
+      <content:encoded><![CDATA[<p>lately our views and models have both been picking up logic that doesn&#x27;t really belong in either, and it&#x27;s getting hard to find where things actually happen. do you stick with fat models and custom managers, pull stuff out into a services.py layer, or do something else entirely? curious where the line starts to feel cleanest once a project grows past a few apps.</p>
+<p><a href="https://www.reddit.com/r/django/comments/1yvwhnj/where_do_you_keep_business_logic_in_django_once/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Wagtail Images: ImageBlock and Renditions</title>
+      <link>https://www.reddit.com/r/django/comments/1yv8cb2/wagtail_images_imageblock_and_renditions/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/django/comments/1yv8cb2/wagtail_images_imageblock_and_renditions/</guid>
+      <comments>https://www.reddit.com/r/django/comments/1yv8cb2/wagtail_images_imageblock_and_renditions/</comments>
+      <pubDate>Mon, 28 Dec 2026 01:08:44 +0000</pubDate>
+      <dc:creator>u/Lokrea</dc:creator>
+      <description>Wagtail Images: ImageBlock and Renditions</description>
+      <content:encoded><![CDATA[<p><a href="https://www.youtube.com/watch?v=hy2uS9og10I">youtube.com</a></p>
+<p><a href="https://www.reddit.com/r/django/comments/1yv8cb2/wagtail_images_imageblock_and_renditions/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>The import inside save() that dodges a circular import: making "models don't import services" a pytest test</title>
+      <link>https://www.reddit.com/r/django/comments/1ytxft1/the_import_inside_save_that_dodges_a_circular/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/django/comments/1ytxft1/the_import_inside_save_that_dodges_a_circular/</guid>
+      <comments>https://www.reddit.com/r/django/comments/1ytxft1/the_import_inside_save_that_dodges_a_circular/</comments>
+      <pubDate>Sat, 26 Dec 2026 10:20:49 +0000</pubDate>
+      <dc:creator>u/127001-sweet-127001</dc:creator>
+      <description>A lot of Django projects with a services and selectors layer (the HackSoft styleguide way) have some version of this rule: models are the bottom, services and selectors build on them, and models never import services.
+
+And then there's this, which is very easy to end up with:
+
+# shop/orders/models.py
+from django.db import models
+
+
+class Order(models.Model):
+    def save(self, *args, **kwargs):
+        # imported here to dodge the circular import
+        from shop.orders.services import recalculate_total
+        recalculate_total(self)
+        super().save(*args, **kwargs)
+
+The function-level import makes the circular import error go away. The circular dependency is still there, it's just hidden from you and from most tools.
+
+ArchUnitPython (I maintain it) reads imports with ast, including the ones inside functions, so you can pin the rule down as a test:
+
+from archunitpython import project_files, assert_passes
+
+
+def test_models_do_not_import_services():
+    rule = (
+        project_files(".")
+        .with_name("models.py")
+        .should_not()
+        .depend_on_files()
+        .with_name("services.py")
+        .because("models are the bottom layer; services and selectors build on them")
+    )
+    assert_passes(rule)
+
+When it fails:
+
+Found 1 architecture violation(s):
+
+Rule: files with name 'models.py' should not depend on files with name 'services.py'
+Because: models are the bottom layer; services and selectors build on them
+
+  1. File dependency violation
+     shop/orders/models.py:7:9 -&gt; shop/orders/services.py   from shop.orders.services import recalculate_total
+
+Line and column point at the import inside save(), and the last part is the import as written. The fix is usually moving that logic out of save() and into the service that creates or updates the order.
+
+It runs with pytest and needs no Django settings, since it never imports your code. Source: https://github.com/LukasNiessen/ArchUnitPython</description>
+      <content:encoded><![CDATA[<p>A lot of Django projects with a services and selectors layer (the HackSoft styleguide way) have some version of this rule: models are the bottom, services and selectors build on them, and models never import services.</p>
+<p>And then there&#x27;s this, which is very easy to end up with:</p>
+<p># shop/orders/models.py
+from django.db import models</p>
+<p>class Order(models.Model):
+    def save(self, *args, **kwargs):
+        # imported here to dodge the circular import
+        from shop.orders.services import recalculate_total
+        recalculate_total(self)
+        super().save(*args, **kwargs)</p>
+<p>The function-level import makes the circular import error go away. The circular dependency is still there, it&#x27;s just hidden from you and from most tools.</p>
+<p>ArchUnitPython (I maintain it) reads imports with ast, including the ones inside functions, so you can pin the rule down as a test:</p>
+<p>from archunitpython import project_files, assert_passes</p>
+<p>def test_models_do_not_import_services():
+    rule = (
+        project_files(&quot;.&quot;)
+        .with_name(&quot;models.py&quot;)
+        .should_not()
+        .depend_on_files()
+        .with_name(&quot;services.py&quot;)
+        .because(&quot;models are the bottom layer; services and selectors build on them&quot;)
+    )
+    assert_passes(rule)</p>
+<p>When it fails:</p>
+<p>Found 1 architecture violation(s):</p>
+<p>Rule: files with name &#x27;models.py&#x27; should not depend on files with name &#x27;services.py&#x27;
+Because: models are the bottom layer; services and selectors build on them</p>
+<p>1. File dependency violation
+     shop/orders/models.py:7:9 -&gt; shop/orders/services.py   from shop.orders.services import recalculate_total</p>
+<p>Line and column point at the import inside save(), and the last part is the import as written. The fix is usually moving that logic out of save() and into the service that creates or updates the order.</p>
+<p>It runs with pytest and needs no Django settings, since it never imports your code. Source: https://github.com/LukasNiessen/ArchUnitPython</p>
+<p><a href="https://www.reddit.com/r/django/comments/1ytxft1/the_import_inside_save_that_dodges_a_circular/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Django murder mystery 🕵️</title>
+      <link>https://www.reddit.com/r/django/comments/1yvfmuf/django_murder_mystery/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/django/comments/1yvfmuf/django_murder_mystery/</guid>
+      <comments>https://www.reddit.com/r/django/comments/1yvfmuf/django_murder_mystery/</comments>
+      <pubDate>Mon, 28 Dec 2026 07:37:51 +0000</pubDate>
+      <dc:creator>u/SimplifexIndia</dc:creator>
+      <description>Hey all 👋 I made a small free browser game for Django folks and would love some feedback before I share it more widely.
+
+Each case is a slow Django page. You read the query log, accuse one of six suspects (Nora Plus-One, The Count, Heavy Harry…), then type the actual ORM fix: `select_related`, `prefetch_related`, `annotate`, `F()` and so on.
+
+- 15 cases, from a classic N+1 up to nested prefetches
+
+- No sign-up, runs in the browser
+
+- Your code is checked by a small simulator, so it accepts real answers, not just one exact string
+
+→ https://mystery.simplifex.co.in
+
+I'd really like to know:
+
+Did it accept a correct fix it should have? Or refuse one it shouldn't?
+
+Did it accept a correct fix it should have? Or refuse one it shouldn't?
+
+Which case was too easy or too confusing?
+
+Which case was too easy or too confusing?
+
+It's built around the stuff in my book *Mastering Django ORM*, but the game is just for fun. Thanks for playing! 🙏</description>
+      <content:encoded><![CDATA[<p>Hey all 👋 I made a small free browser game for Django folks and would love some feedback before I share it more widely.</p>
+<p>Each case is a slow Django page. You read the query log, accuse one of six suspects (Nora Plus-One, The Count, Heavy Harry…), then type the actual ORM fix: `select_related`, `prefetch_related`, `annotate`, `F()` and so on.</p>
+<p>- 15 cases, from a classic N+1 up to nested prefetches</p>
+<p>- No sign-up, runs in the browser</p>
+<p>- Your code is checked by a small simulator, so it accepts real answers, not just one exact string</p>
+<p>→ https://mystery.simplifex.co.in</p>
+<p>I&#x27;d really like to know:</p>
+<p>Did it accept a correct fix it should have? Or refuse one it shouldn&#x27;t?</p>
+<p>Did it accept a correct fix it should have? Or refuse one it shouldn&#x27;t?</p>
+<p>Which case was too easy or too confusing?</p>
+<p>Which case was too easy or too confusing?</p>
+<p>It&#x27;s built around the stuff in my book *Mastering Django ORM*, but the game is just for fun. Thanks for playing! 🙏</p>
+<p><a href="https://www.reddit.com/r/django/comments/1yvfmuf/django_murder_mystery/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Responsive Images in Wagtail: srcset, Focal Points, WebP and AVIF</title>
+      <link>https://www.reddit.com/r/django/comments/1ywnyge/responsive_images_in_wagtail_srcset_focal_points/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/django/comments/1ywnyge/responsive_images_in_wagtail_srcset_focal_points/</guid>
+      <comments>https://www.reddit.com/r/django/comments/1ywnyge/responsive_images_in_wagtail_srcset_focal_points/</comments>
+      <pubDate>Tue, 29 Dec 2026 18:53:17 +0000</pubDate>
+      <dc:creator>u/Lokrea</dc:creator>
+      <description>Responsive Images in Wagtail: srcset, Focal Points, WebP and AVIF</description>
+      <content:encoded><![CDATA[<p><a href="https://www.youtube.com/watch?v=cBJe-fvAh24">youtube.com</a></p>
+<p><a href="https://www.reddit.com/r/django/comments/1ywnyge/responsive_images_in_wagtail_srcset_focal_points/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Testing an app with websockets - looking for advice</title>
+      <link>https://www.reddit.com/r/django/comments/1yuwm4f/testing_an_app_with_websockets_looking_for_advice/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/django/comments/1yuwm4f/testing_an_app_with_websockets_looking_for_advice/</guid>
+      <comments>https://www.reddit.com/r/django/comments/1yuwm4f/testing_an_app_with_websockets_looking_for_advice/</comments>
+      <pubDate>Sun, 27 Dec 2026 16:38:16 +0000</pubDate>
+      <dc:creator>u/Prize_Shine3415</dc:creator>
+      <description>Pretty much as the title says.  I'm an amateur programmer developing an app that utilizes websockets.  I can imagine up to twenty people in a room at a time.  I'm at a point where I'm testing it and it's not obvious to me how I would do this on my computer by myself.  Does anyone have any thoughts regarding this?  Has anyone been in a similar situation?
+
+I'm not expecting this to generate money and am avoiding hiring people but I'm thinking if I want testing to go well I may have to do this.
+
+Edit:  Should have mentioned this, but what I need to test is both the backend and the react front end to make sure that they are working well together.  The react side is the more complicated piece.</description>
+      <content:encoded><![CDATA[<p>Pretty much as the title says.  I&#x27;m an amateur programmer developing an app that utilizes websockets.  I can imagine up to twenty people in a room at a time.  I&#x27;m at a point where I&#x27;m testing it and it&#x27;s not obvious to me how I would do this on my computer by myself.  Does anyone have any thoughts regarding this?  Has anyone been in a similar situation?</p>
+<p>I&#x27;m not expecting this to generate money and am avoiding hiring people but I&#x27;m thinking if I want testing to go well I may have to do this.</p>
+<p>Edit:  Should have mentioned this, but what I need to test is both the backend and the react front end to make sure that they are working well together.  The react side is the more complicated piece.</p>
+<p><a href="https://www.reddit.com/r/django/comments/1yuwm4f/testing_an_app_with_websockets_looking_for_advice/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>django-blox: declare list, detail, create, edit and delete screens as small classes, no templates (MIT)</title>
+      <link>https://www.reddit.com/r/django/comments/1yx5jkc/djangoblox_declare_list_detail_create_edit_and/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/django/comments/1yx5jkc/djangoblox_declare_list_detail_create_edit_and/</guid>
+      <comments>https://www.reddit.com/r/django/comments/1yx5jkc/djangoblox_declare_list_detail_create_edit_and/</comments>
+      <pubDate>Wed, 30 Dec 2026 08:58:22 +0000</pubDate>
+      <dc:creator>u/Fair_Task_668</dc:creator>
+      <description>Hi all,  an open source package for building the everyday screens of a business app in Django.
+
+In small business apps, every model needs much the same screens: a list with search and filters, a detail page, forms and a delete page. With Blox, each one is a small class:
+
+class OrderList(BloxAccess, BloxSearch, BloxFilters, BloxListView):
+
+model = Order
+
+allow_groups = ["Office", "Sales"]
+
+columns = ["id", "customer", "status", "total"]
+
+search_fields = ["customer__name"]
+
+filters = ["status", "customer__city"]
+
+scope_rules = {"Office": "all", "Sales": "created"}
+
+That gives you a table on desktop and cards on a phone. Office sees every order, Sales sees only the ones they created.
+
+It also has:
+
+- Inline rows, such as the items on an order
+
+- Type-to-search dropdowns
+
+- CSV/Excel import and export
+
+- Field permissions and change history
+
+- Optional rich text field and installable PWA with push
+
+Why not the Django admin? The admin is great for trusted staff. Blox is for the screens your actual users work in, and it runs alongside the admin.
+
+Where it stands: it's in beta (0.9.x), first released in December 2026. It needs Python 3.12+ and Django 5.2+.
+
+GitHub: https://github.com/TOSweb/django-blox
+
+PyPI: https://pypi.org/project/django-blox/
+
+If you build internal tools or business apps in Django, I'd love for you to try it. Which screen or feature would you want to see next?</description>
+      <content:encoded><![CDATA[<p>Hi all,  an open source package for building the everyday screens of a business app in Django.</p>
+<p>In small business apps, every model needs much the same screens: a list with search and filters, a detail page, forms and a delete page. With Blox, each one is a small class:</p>
+<p>class OrderList(BloxAccess, BloxSearch, BloxFilters, BloxListView):</p>
+<p>model = Order</p>
+<p>allow_groups = [&quot;Office&quot;, &quot;Sales&quot;]</p>
+<p>columns = [&quot;id&quot;, &quot;customer&quot;, &quot;status&quot;, &quot;total&quot;]</p>
+<p>search_fields = [&quot;customer__name&quot;]</p>
+<p>filters = [&quot;status&quot;, &quot;customer__city&quot;]</p>
+<p>scope_rules = {&quot;Office&quot;: &quot;all&quot;, &quot;Sales&quot;: &quot;created&quot;}</p>
+<p>That gives you a table on desktop and cards on a phone. Office sees every order, Sales sees only the ones they created.</p>
+<p>It also has:</p>
+<p>- Inline rows, such as the items on an order</p>
+<p>- Type-to-search dropdowns</p>
+<p>- CSV/Excel import and export</p>
+<p>- Field permissions and change history</p>
+<p>- Optional rich text field and installable PWA with push</p>
+<p>Why not the Django admin? The admin is great for trusted staff. Blox is for the screens your actual users work in, and it runs alongside the admin.</p>
+<p>Where it stands: it&#x27;s in beta (0.9.x), first released in December 2026. It needs Python 3.12+ and Django 5.2+.</p>
+<p>GitHub: https://github.com/TOSweb/django-blox</p>
+<p>PyPI: https://pypi.org/project/django-blox/</p>
+<p>If you build internal tools or business apps in Django, I&#x27;d love for you to try it. Which screen or feature would you want to see next?</p>
+<p><a href="https://www.reddit.com/r/django/comments/1yx5jkc/djangoblox_declare_list_detail_create_edit_and/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I built a VS Code extension that follows Django ORM lookups across relationships</title>
+      <link>https://www.reddit.com/r/django/comments/1yy5p48/i_built_a_vs_code_extension_that_follows_django/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/django/comments/1yy5p48/i_built_a_vs_code_extension_that_follows_django/</guid>
+      <comments>https://www.reddit.com/r/django/comments/1yy5p48/i_built_a_vs_code_extension_that_follows_django/</comments>
+      <pubDate>Thu, 31 Dec 2026 14:47:40 +0000</pubDate>
+      <dc:creator>u/Suspicious-Set9967</dc:creator>
+      <description>I wanted VS Code to tell me what comes after author__profile__ without having to open three model files. So I built Django ORM Intellisense, an open-source VS Code extension (MIT).
+
+Here’s a case where I wanted different suggestions depending on the method:
+
+Product.objects.filter(author__profile__timezone__icontains="Asia")
+Product.objects.select_related("author__profile").values("author__profile__timezone")
+
+Say timezone is a CharField on Profile. I want it suggested in values(), and I want to see lookups like icontains after it in filter(). But it shouldn’t show up in select_related(), which only follows single-valued relationships.
+
+The tricky part is that the lookups available on a field can depend on what your project registers at runtime. The extension combines static indexing with Django’s model and lookup registries. It also supports hover, go-to-definition, and optional diagnostics for invalid paths.
+
+One thing to know before trying it: the extension runs django.setup() in your project’s Python environment, so your app startup code runs too. Only use it with projects you trust. You’ll need VS Code 1.90+ and Python 3.10+ with Django and your project dependencies installed.
+
+VS Code Marketplace · GitHub
+
+I’m especially interested in cases where Django accepts a query but the extension flags it or suggests the wrong fields. If you hit one, could you share a minimal model definition, the queryset, and your Django version? A made-up example that reproduces the issue is perfect.</description>
+      <content:encoded><![CDATA[<p>I wanted VS Code to tell me what comes after author__profile__ without having to open three model files. So I built Django ORM Intellisense, an open-source VS Code extension (MIT).</p>
+<p>Here’s a case where I wanted different suggestions depending on the method:</p>
+<p>Product.objects.filter(author__profile__timezone__icontains=&quot;Asia&quot;)
+Product.objects.select_related(&quot;author__profile&quot;).values(&quot;author__profile__timezone&quot;)</p>
+<p>Say timezone is a CharField on Profile. I want it suggested in values(), and I want to see lookups like icontains after it in filter(). But it shouldn’t show up in select_related(), which only follows single-valued relationships.</p>
+<p>The tricky part is that the lookups available on a field can depend on what your project registers at runtime. The extension combines static indexing with Django’s model and lookup registries. It also supports hover, go-to-definition, and optional diagnostics for invalid paths.</p>
+<p>One thing to know before trying it: the extension runs django.setup() in your project’s Python environment, so your app startup code runs too. Only use it with projects you trust. You’ll need VS Code 1.90+ and Python 3.10+ with Django and your project dependencies installed.</p>
+<p>VS Code Marketplace · GitHub</p>
+<p>I’m especially interested in cases where Django accepts a query but the extension flags it or suggests the wrong fields. If you hit one, could you share a minimal model definition, the queryset, and your Django version? A made-up example that reproduces the issue is perfect.</p>
+<p><a href="https://www.reddit.com/r/django/comments/1yy5p48/i_built_a_vs_code_extension_that_follows_django/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

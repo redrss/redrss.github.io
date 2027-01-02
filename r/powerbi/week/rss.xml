@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/PowerBI: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/PowerBI/top/?t=week</link>
+    <description>The highest-scoring posts on r/PowerBI over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/PowerBI</category>
+    <lastBuildDate>Fri, 01 Jan 2027 23:24:22 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/powerbi/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>8 Power BI and Fabric features worth learning for 2027, and when you'd use each one</title>
+      <link>https://www.reddit.com/r/PowerBI/comments/1yvj1c8/8_power_bi_and_fabric_features_worth_learning_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerBI/comments/1yvj1c8/8_power_bi_and_fabric_features_worth_learning_for/</guid>
+      <comments>https://www.reddit.com/r/PowerBI/comments/1yvj1c8/8_power_bi_and_fabric_features_worth_learning_for/</comments>
+      <pubDate>Mon, 28 Dec 2026 11:06:26 +0000</pubDate>
+      <dc:creator>u/PowerBIBro</dc:creator>
+      <category>Community Share</category>
+      <description>8 Power BI and Fabric features worth learning for 2027, and when you'd use each one</description>
+      <content:encoded><![CDATA[<p><a href="https://youtu.be/0ot_bZ-i2Sg">youtu.be</a></p>
+<p><a href="https://www.reddit.com/r/PowerBI/comments/1yvj1c8/8_power_bi_and_fabric_features_worth_learning_for/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Passed PL 300</title>
+      <link>https://www.reddit.com/r/PowerBI/comments/1ywuwgl/passed_pl_300/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerBI/comments/1ywuwgl/passed_pl_300/</guid>
+      <comments>https://www.reddit.com/r/PowerBI/comments/1ywuwgl/passed_pl_300/</comments>
+      <pubDate>Tue, 29 Dec 2026 23:42:57 +0000</pubDate>
+      <dc:creator>u/Mysterious-Reporter4</dc:creator>
+      <category>Certification</category>
+      <description>I passed the Microsoft Power BI Data Analyst Associate (PL-300) exam in December 2026, and here's what worked
+
+This post is written in good faith. I'm sharing where to start, what I did, and what I wish I had known from the beginning. I had my first attempt in November 2026 and passed this exam on my second attempt in December 2026.
+
+Know the exam structure. My exam duration was around 1h40. The passing score is 700/1000 (70%). One thing that confused me during my first attempt was the exam structure and its timing. I would recommend getting familiar with the exam environment beforehand so you know what to expect. The time continues running throughout the exam, so managing it properly is important. There are 3 SETS OF QUESTIONS in the TOTAL duration of the exam. The time doesn't stop. One set was composed of 5 CASE STUDY questions, with a review screen where you can go back and change answers. The case study can appear either first or last in the exam. The second part was 56 questions with a review screen with a second set of multiple-choice in which answers can be changed later in the review screen, and a third set of same scenario-based questions "Does this meet the goal? Yes or No", in which answers cannot be changed later in the review screen.
+
+Know the exam structure. My exam duration was around 1h40. The passing score is 700/1000 (70%). One thing that confused me during my first attempt was the exam structure and its timing. I would recommend getting familiar with the exam environment beforehand so you know what to expect. The time continues running throughout the exam, so managing it properly is important. There are 3 SETS OF QUESTIONS in the TOTAL duration of the exam. The time doesn't stop. One set was composed of 5 CASE STUDY questions, with a review screen where you can go back and change answers. The case study can appear either first or last in the exam. The second part was 56 questions with a review screen with a second set of multiple-choice in which answers can be changed later in the review screen, and a third set of same scenario-based questions "Does this meet the goal? Yes or No", in which answers cannot be changed later in the review screen.
+
+⁠I made sure to answer all the questions I could first because there was no penalty for wrong answers and avoided spending too much time on one particular question. I flagged the ones I wasn't sure about so I could revisit them later. Microsoft Learn is available during the exam through the icon on the left-hand side. I used it to verify some information before submitting my answers.
+
+⁠I made sure to answer all the questions I could first because there was no penalty for wrong answers and avoided spending too much time on one particular question. I flagged the ones I wasn't sure about so I could revisit them later. Microsoft Learn is available during the exam through the icon on the left-hand side. I used it to verify some information before submitting my answers.
+
+⁠I used a combination of study resources. I used an mock exams platform (not possible to post the name) and AI. For my first attempt, I spent too much time reading different discussions online. For my second attempt, I focused on the mock exams and checking the right answers with ChatGPT and Claude, using Microsoft Learn as the reference source. The mock exams platform (that I cannot name here) gives the most voted answer which is not necessarily the right answer, so I wouldn't spend any time checking these discussions (I did in my first try and it was a big mistake!) and would use AI straight away. Sometimes the two AI tools gave me 2 different answers, hence why it's better to use 2 or more AI tools for the same question. I saved a lot of time this way. Since I didn't have much time, I started with practicing questions first and then worked backwards, understanding the concepts, reasoning and logic as I went along.
+
+⁠I used a combination of study resources. I used an mock exams platform (not possible to post the name) and AI. For my first attempt, I spent too much time reading different discussions online. For my second attempt, I focused on the mock exams and checking the right answers with ChatGPT and Claude, using Microsoft Learn as the reference source. The mock exams platform (that I cannot name here) gives the most voted answer which is not necessarily the right answer, so I wouldn't spend any time checking these discussions (I did in my first try and it was a big mistake!) and would use AI straight away. Sometimes the two AI tools gave me 2 different answers, hence why it's better to use 2 or more AI tools for the same question. I saved a lot of time this way. Since I didn't have much time, I started with practicing questions first and then worked backwards, understanding the concepts, reasoning and logic as I went along.
+
+⁠I noted down ONLY the correct answers. I noted down the correct answers rather than rewriting the wrong ones or why the wrong are wrong. I would read why the wrong ones are wrong, specially if it was a question I got wrong, but only wrote down the right answer, to revise later.
+
+⁠I noted down ONLY the correct answers. I noted down the correct answers rather than rewriting the wrong ones or why the wrong are wrong. I would read why the wrong ones are wrong, specially if it was a question I got wrong, but only wrote down the right answer, to revise later.
+
+⁠I read what a question was asking FIRST and then looked at the relevant information. I read the ask (last part of the question) FIRST and the answer options FIRST and only afterwards I would read the full question. This bottom-up approach saved me a lot of time.
+
+⁠I read what a question was asking FIRST and then looked at the relevant information. I read the ask (last part of the question) FIRST and the answer options FIRST and only afterwards I would read the full question. This bottom-up approach saved me a lot of time.
+
+⁠It's better to take the exam at a testing center and not online. My first attempt was online and it was quite stressful. I had to move around many things in my room, retake the same pictures several times, and the proctor interrupted my exam to tell me to move my head further away. I also had to install a software and run a test before the exam. For my second attempt, I chose a testing center and all of this stress was gone. I just had to go there and do it.
+
+⁠It's better to take the exam at a testing center and not online. My first attempt was online and it was quite stressful. I had to move around many things in my room, retake the same pictures several times, and the proctor interrupted my exam to tell me to move my head further away. I also had to install a software and run a test before the exam. For my second attempt, I chose a testing center and all of this stress was gone. I just had to go there and do it.
+
+⁠When taking notes of the questions and right answers, I tried to group them by keywords or topic (for example data modelling questions, permissions questions, storage mode questions, RLS questions, DAX questions, etc.). I tried to identify patterns and understand how the examiner is thinking
+
+⁠When taking notes of the questions and right answers, I tried to group them by keywords or topic (for example data modelling questions, permissions questions, storage mode questions, RLS questions, DAX questions, etc.). I tried to identify patterns and understand how the examiner is thinking
+
+⁠I found someone to listen to me while I would read aloud the notes and why the answer was right. It's always good to have a buddy to help you retain the information better and understand the logic. If you don't have a buddy look for one, this is what I did.
+
+⁠I found someone to listen to me while I would read aloud the notes and why the answer was right. It's always good to have a buddy to help you retain the information better and understand the logic. If you don't have a buddy look for one, this is what I did.
+
+⁠I used Microsoft Learn during my exam. As mentioned in point 2, this was very useful, but be mindful of the time. This was particularly useful for DAX questions, I would type a keyword in the search bar to check quickly if I could find the answer for the DAX expression I was looking for. I changed some of my answers during the exam based on what I found in MS Learn and I believe this helped me to gain some extra points during my exam!
+
+⁠I used Microsoft Learn during my exam. As mentioned in point 2, this was very useful, but be mindful of the time. This was particularly useful for DAX questions, I would type a keyword in the search bar to check quickly if I could find the answer for the DAX expression I was looking for. I changed some of my answers during the exam based on what I found in MS Learn and I believe this helped me to gain some extra points during my exam!
+
+Those are my key tips on what to focus on and where to start. If I had more time, I'd probably practise with GoDeploy labs, working directly in Power BI, reading the Microsoft Learn documentation and checking YouTube videos. I also used the free Microsoft assessment to practise of about 60 questions but this on it's own will not be enough to pass this exam.
+
+You CAN do it!</description>
+      <content:encoded><![CDATA[<p>I passed the Microsoft Power BI Data Analyst Associate (PL-300) exam in December 2026, and here&#x27;s what worked</p>
+<p>This post is written in good faith. I&#x27;m sharing where to start, what I did, and what I wish I had known from the beginning. I had my first attempt in November 2026 and passed this exam on my second attempt in December 2026.</p>
+<p>Know the exam structure. My exam duration was around 1h40. The passing score is 700/1000 (70%). One thing that confused me during my first attempt was the exam structure and its timing. I would recommend getting familiar with the exam environment beforehand so you know what to expect. The time continues running throughout the exam, so managing it properly is important. There are 3 SETS OF QUESTIONS in the TOTAL duration of the exam. The time doesn&#x27;t stop. One set was composed of 5 CASE STUDY questions, with a review screen where you can go back and change answers. The case study can appear either first or last in the exam. The second part was 56 questions with a review screen with a second set of multiple-choice in which answers can be changed later in the review screen, and a third set of same scenario-based questions &quot;Does this meet the goal? Yes or No&quot;, in which answers cannot be changed later in the review screen.</p>
+<p>Know the exam structure. My exam duration was around 1h40. The passing score is 700/1000 (70%). One thing that confused me during my first attempt was the exam structure and its timing. I would recommend getting familiar with the exam environment beforehand so you know what to expect. The time continues running throughout the exam, so managing it properly is important. There are 3 SETS OF QUESTIONS in the TOTAL duration of the exam. The time doesn&#x27;t stop. One set was composed of 5 CASE STUDY questions, with a review screen where you can go back and change answers. The case study can appear either first or last in the exam. The second part was 56 questions with a review screen with a second set of multiple-choice in which answers can be changed later in the review screen, and a third set of same scenario-based questions &quot;Does this meet the goal? Yes or No&quot;, in which answers cannot be changed later in the review screen.</p>
+<p>⁠I made sure to answer all the questions I could first because there was no penalty for wrong answers and avoided spending too much time on one particular question. I flagged the ones I wasn&#x27;t sure about so I could revisit them later. Microsoft Learn is available during the exam through the icon on the left-hand side. I used it to verify some information before submitting my answers.</p>
+<p>⁠I made sure to answer all the questions I could first because there was no penalty for wrong answers and avoided spending too much time on one particular question. I flagged the ones I wasn&#x27;t sure about so I could revisit them later. Microsoft Learn is available during the exam through the icon on the left-hand side. I used it to verify some information before submitting my answers.</p>
+<p>⁠I used a combination of study resources. I used an mock exams platform (not possible to post the name) and AI. For my first attempt, I spent too much time reading different discussions online. For my second attempt, I focused on the mock exams and checking the right answers with ChatGPT and Claude, using Microsoft Learn as the reference source. The mock exams platform (that I cannot name here) gives the most voted answer which is not necessarily the right answer, so I wouldn&#x27;t spend any time checking these discussions (I did in my first try and it was a big mistake!) and would use AI straight away. Sometimes the two AI tools gave me 2 different answers, hence why it&#x27;s better to use 2 or more AI tools for the same question. I saved a lot of time this way. Since I didn&#x27;t have much time, I started with practicing questions first and then worked backwards, understanding the concepts, reasoning and logic as I went along.</p>
+<p>⁠I used a combination of study resources. I used an mock exams platform (not possible to post the name) and AI. For my first attempt, I spent too much time reading different discussions online. For my second attempt, I focused on the mock exams and checking the right answers with ChatGPT and Claude, using Microsoft Learn as the reference source. The mock exams platform (that I cannot name here) gives the most voted answer which is not necessarily the right answer, so I wouldn&#x27;t spend any time checking these discussions (I did in my first try and it was a big mistake!) and would use AI straight away. Sometimes the two AI tools gave me 2 different answers, hence why it&#x27;s better to use 2 or more AI tools for the same question. I saved a lot of time this way. Since I didn&#x27;t have much time, I started with practicing questions first and then worked backwards, understanding the concepts, reasoning and logic as I went along.</p>
+<p>⁠I noted down ONLY the correct answers. I noted down the correct answers rather than rewriting the wrong ones or why the wrong are wrong. I would read why the wrong ones are wrong, specially if it was a question I got wrong, but only wrote down the right answer, to revise later.</p>
+<p>⁠I noted down ONLY the correct answers. I noted down the correct answers rather than rewriting the wrong ones or why the wrong are wrong. I would read why the wrong ones are wrong, specially if it was a question I got wrong, but only wrote down the right answer, to revise later.</p>
+<p>⁠I read what a question was asking FIRST and then looked at the relevant information. I read the ask (last part of the question) FIRST and the answer options FIRST and only afterwards I would read the full question. This bottom-up approach saved me a lot of time.</p>
+<p>⁠I read what a question was asking FIRST and then looked at the relevant information. I read the ask (last part of the question) FIRST and the answer options FIRST and only afterwards I would read the full question. This bottom-up approach saved me a lot of time.</p>
+<p>⁠It&#x27;s better to take the exam at a testing center and not online. My first attempt was online and it was quite stressful. I had to move around many things in my room, retake the same pictures several times, and the proctor interrupted my exam to tell me to move my head further away. I also had to install a software and run a test before the exam. For my second attempt, I chose a testing center and all of this stress was gone. I just had to go there and do it.</p>
+<p>⁠It&#x27;s better to take the exam at a testing center and not online. My first attempt was online and it was quite stressful. I had to move around many things in my room, retake the same pictures several times, and the proctor interrupted my exam to tell me to move my head further away. I also had to install a software and run a test before the exam. For my second attempt, I chose a testing center and all of this stress was gone. I just had to go there and do it.</p>
+<p>⁠When taking notes of the questions and right answers, I tried to group them by keywords or topic (for example data modelling questions, permissions questions, storage mode questions, RLS questions, DAX questions, etc.). I tried to identify patterns and understand how the examiner is thinking</p>
+<p>⁠When taking notes of the questions and right answers, I tried to group them by keywords or topic (for example data modelling questions, permissions questions, storage mode questions, RLS questions, DAX questions, etc.). I tried to identify patterns and understand how the examiner is thinking</p>
+<p>⁠I found someone to listen to me while I would read aloud the notes and why the answer was right. It&#x27;s always good to have a buddy to help you retain the information better and understand the logic. If you don&#x27;t have a buddy look for one, this is what I did.</p>
+<p>⁠I found someone to listen to me while I would read aloud the notes and why the answer was right. It&#x27;s always good to have a buddy to help you retain the information better and understand the logic. If you don&#x27;t have a buddy look for one, this is what I did.</p>
+<p>⁠I used Microsoft Learn during my exam. As mentioned in point 2, this was very useful, but be mindful of the time. This was particularly useful for DAX questions, I would type a keyword in the search bar to check quickly if I could find the answer for the DAX expression I was looking for. I changed some of my answers during the exam based on what I found in MS Learn and I believe this helped me to gain some extra points during my exam!</p>
+<p>⁠I used Microsoft Learn during my exam. As mentioned in point 2, this was very useful, but be mindful of the time. This was particularly useful for DAX questions, I would type a keyword in the search bar to check quickly if I could find the answer for the DAX expression I was looking for. I changed some of my answers during the exam based on what I found in MS Learn and I believe this helped me to gain some extra points during my exam!</p>
+<p>Those are my key tips on what to focus on and where to start. If I had more time, I&#x27;d probably practise with GoDeploy labs, working directly in Power BI, reading the Microsoft Learn documentation and checking YouTube videos. I also used the free Microsoft assessment to practise of about 60 questions but this on it&#x27;s own will not be enough to pass this exam.</p>
+<p>You CAN do it!</p>
+<p><a href="https://www.reddit.com/r/PowerBI/comments/1ywuwgl/passed_pl_300/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>free, open-source tool that documents and checks all your Power BI workspaces. Feedback on v1.3?</title>
+      <link>https://www.reddit.com/r/PowerBI/comments/1yxevsi/free_opensource_tool_that_documents_and_checks/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerBI/comments/1yxevsi/free_opensource_tool_that_documents_and_checks/</guid>
+      <comments>https://www.reddit.com/r/PowerBI/comments/1yxevsi/free_opensource_tool_that_documents_and_checks/</comments>
+      <pubDate>Wed, 30 Dec 2026 16:45:00 +0000</pubDate>
+      <dc:creator>u/Timely-Let-5337</dc:creator>
+      <category>Community Share</category>
+      <description>free, open-source tool that documents and checks all your Power BI workspaces. Feedback on v1.3?</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/free-open-source-tool-that-documents-and-checks-all-your-v0-eWZtc3Jkb3A2cWFpMQR1mB2dfAFz_65zI3RE937M1wD-eEy8jlBYIRkz_2RS.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=862a3ff556457a07867c8a2addce80ffc12081fd" alt="free, open-source tool that documents and checks all your Power BI workspaces. Feedback on v1.3?"></p>
+<p><a href="https://www.reddit.com/r/PowerBI/comments/1yxevsi/free_opensource_tool_that_documents_and_checks/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/free-open-source-tool-that-documents-and-checks-all-your-v0-eWZtc3Jkb3A2cWFpMQR1mB2dfAFz_65zI3RE937M1wD-eEy8jlBYIRkz_2RS.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=862a3ff556457a07867c8a2addce80ffc12081fd" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/free-open-source-tool-that-documents-and-checks-all-your-v0-eWZtc3Jkb3A2cWFpMQR1mB2dfAFz_65zI3RE937M1wD-eEy8jlBYIRkz_2RS.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=862a3ff556457a07867c8a2addce80ffc12081fd" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/free-open-source-tool-that-documents-and-checks-all-your-v0-eWZtc3Jkb3A2cWFpMQR1mB2dfAFz_65zI3RE937M1wD-eEy8jlBYIRkz_2RS.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=862a3ff556457a07867c8a2addce80ffc12081fd"/>
+    </item>
+    <item>
+      <title>How are you actually using AI in your daily Power BI work?</title>
+      <link>https://www.reddit.com/r/PowerBI/comments/1yw14p8/how_are_you_actually_using_ai_in_your_daily_power/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerBI/comments/1yw14p8/how_are_you_actually_using_ai_in_your_daily_power/</guid>
+      <comments>https://www.reddit.com/r/PowerBI/comments/1yw14p8/how_are_you_actually_using_ai_in_your_daily_power/</comments>
+      <pubDate>Tue, 29 Dec 2026 00:05:09 +0000</pubDate>
+      <dc:creator>u/Open-Neighborhood493</dc:creator>
+      <category>Discussion</category>
+      <description>I'm curious how you're using AI day to day workin with Power BI:
+
+Which tools are you using? (Copilot, Claude, ChatGPT, MCP servers, something else?)
+
+What do they do well: DAX, Power Query, modeling, report design?
+
+Where do they still fail or waste your time?
+
+Any tips for a beginner are welcome too. Thanks</description>
+      <content:encoded><![CDATA[<p>I&#x27;m curious how you&#x27;re using AI day to day workin with Power BI:</p>
+<p>Which tools are you using? (Copilot, Claude, ChatGPT, MCP servers, something else?)</p>
+<p>What do they do well: DAX, Power Query, modeling, report design?</p>
+<p>Where do they still fail or waste your time?</p>
+<p>Any tips for a beginner are welcome too. Thanks</p>
+<p><a href="https://www.reddit.com/r/PowerBI/comments/1yw14p8/how_are_you_actually_using_ai_in_your_daily_power/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Which one looks better?? Opus 5.5 vs 5.6</title>
+      <link>https://www.reddit.com/r/PowerBI/comments/1yvxet9/which_one_looks_better_opus_55_vs_56/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerBI/comments/1yvxet9/which_one_looks_better_opus_55_vs_56/</guid>
+      <comments>https://www.reddit.com/r/PowerBI/comments/1yvxet9/which_one_looks_better_opus_55_vs_56/</comments>
+      <pubDate>Mon, 28 Dec 2026 21:26:40 +0000</pubDate>
+      <dc:creator>u/Jaapuchkeaa</dc:creator>
+      <category>Discussion</category>
+      <description>Which of these dashboards looks better, made using Single prompt, Same spec, two different results.
+
+A few differences I noticed straight away:
+
+1- It understands Alignment better, like stretching table columns to the end2- Better creativity, like differences in charts3-KPI card still looks better on Opus 5.54- Understands vertical and horizontal scrolls better5- Reduce reset filter size, remove unnecessary additions</description>
+      <content:encoded><![CDATA[<p>Which of these dashboards looks better, made using Single prompt, Same spec, two different results.</p>
+<p>A few differences I noticed straight away:</p>
+<p>1- It understands Alignment better, like stretching table columns to the end2- Better creativity, like differences in charts3-KPI card still looks better on Opus 5.54- Understands vertical and horizontal scrolls better5- Reduce reset filter size, remove unnecessary additions</p>
+<p><a href="https://www.reddit.com/r/PowerBI/comments/1yvxet9/which_one_looks_better_opus_55_vs_56/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I built an AI skill to review and document Power BI models. Would anyone like to try it and tell me what’s wrong with it?</title>
+      <link>https://www.reddit.com/r/PowerBI/comments/1yxj0xj/i_built_an_ai_skill_to_review_and_document_power/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerBI/comments/1yxj0xj/i_built_an_ai_skill_to_review_and_document_power/</guid>
+      <comments>https://www.reddit.com/r/PowerBI/comments/1yxj0xj/i_built_an_ai_skill_to_review_and_document_power/</comments>
+      <pubDate>Wed, 30 Dec 2026 19:27:29 +0000</pubDate>
+      <dc:creator>u/tanbirj</dc:creator>
+      <category>Feedback</category>
+      <description>I recently inherited a Power BI model and had very little idea how it had been put together, which numbers I could trust, or what I might break if I started changing things. Optimising it was some way down the list.I started building an AI skill to help me understand and document the model. Somewhere along the way, it also became a fun learning exercise in building AI skills using Claude and ChatGPT.I’ve now put it on GitHub and would appreciate some feedback from people who work with Power BI.What does it do?
+
+Documents the model, relationships, Power Query logic, DAX measures and dependencies.
+
+Documents the model, relationships, Power Query logic, DAX measures and dependencies.
+
+Identifies potential modelling, performance and calculation issues.
+
+Identifies potential modelling, performance and calculation issues.
+
+Identifies duplicated measures, potentially unused objects and opportunities to simplify the model.
+
+Identifies duplicated measures, potentially unused objects and opportunities to simplify the model.
+
+Reviews report design, navigation and usability.
+
+Reviews report design, navigation and usability.
+
+Assesses what might break if you change or remove something.
+
+Assesses what might break if you change or remove something.
+
+Looks at whether the model actually meets the information needs of the business, what additional reporting could be built from existing data, and what would require new data sources.
+
+Looks at whether the model actually meets the information needs of the business, what additional reporting could be built from existing data, and what would require new data sources.
+
+Produces a prioritised set of recommendations.
+
+Produces a prioritised set of recommendations.
+
+Why use this when we already have Microsoft’s Power BI MCP server and other Power BI skills?The MCP server is useful for interacting with a model and making changes. I wanted something that would help me stand back and critically assess the whole thing before making those changes.I’ve tried to do a few things differently:
+
+Repeatable analysis: Python scripts perform the extraction and structural checks, rather than leaving everything to the AI’s interpretation.
+
+Repeatable analysis: Python scripts perform the extraction and structural checks, rather than leaving everything to the AI’s interpretation.
+
+Evidence: The review distinguishes between what has been observed, what has been inferred and what still needs testing. A potential performance improvement should remain a hypothesis until somebody measures it.
+
+Evidence: The review distinguishes between what has been observed, what has been inferred and what still needs testing. A potential performance improvement should remain a hypothesis until somebody measures it.
+
+Business context: A technically sound Power BI model can still be fairly useless if it doesn’t answer the questions the business needs answered.
+
+Business context: A technically sound Power BI model can still be fairly useless if it doesn’t answer the questions the business needs answered.
+
+Read-only by design: It works with sanitised model definitions and optional diagnostic extracts. No live connection or tenant credentials are required.
+
+Read-only by design: It works with sanitised model definitions and optional diagnostic extracts. No live connection or tenant credentials are required.
+
+It is designed to work with both Claude and ChatGPT.What I’d really like to know:
+
+Does it actually work on your models?
+
+Does it actually work on your models?
+
+Is the output useful, or does it tell you things you already know?
+
+Is the output useful, or does it tell you things you already know?
+
+Does it identify genuine problems? Equally, what does it get wrong?
+
+Does it identify genuine problems? Equally, what does it get wrong?
+
+How does it compare with what you get from the MCP server or other Power BI tools?
+
+How does it compare with what you get from the MCP server or other Power BI tools?
+
+What would make it genuinely useful in your day-to-day work?
+
+What would make it genuinely useful in your day-to-day work?
+
+It’s still early days. The regression tests use synthetic models, and I’m sure there are plenty of real-world Power BI constructs that will break something.It’s free and open source. Use it, abuse it, fork it, improve it. My only ask is that you share what you learn so we can develop it into something genuinely useful for the Power BI community.GitHub: https://github.com/tanbir-j/power-bi-model-reviewerPlease use synthetic or appropriately sanitised models when testing, and don’t share client data or credentials.</description>
+      <content:encoded><![CDATA[<p>I recently inherited a Power BI model and had very little idea how it had been put together, which numbers I could trust, or what I might break if I started changing things. Optimising it was some way down the list.I started building an AI skill to help me understand and document the model. Somewhere along the way, it also became a fun learning exercise in building AI skills using Claude and ChatGPT.I’ve now put it on GitHub and would appreciate some feedback from people who work with Power BI.What does it do?</p>
+<p>Documents the model, relationships, Power Query logic, DAX measures and dependencies.</p>
+<p>Documents the model, relationships, Power Query logic, DAX measures and dependencies.</p>
+<p>Identifies potential modelling, performance and calculation issues.</p>
+<p>Identifies potential modelling, performance and calculation issues.</p>
+<p>Identifies duplicated measures, potentially unused objects and opportunities to simplify the model.</p>
+<p>Identifies duplicated measures, potentially unused objects and opportunities to simplify the model.</p>
+<p>Reviews report design, navigation and usability.</p>
+<p>Reviews report design, navigation and usability.</p>
+<p>Assesses what might break if you change or remove something.</p>
+<p>Assesses what might break if you change or remove something.</p>
+<p>Looks at whether the model actually meets the information needs of the business, what additional reporting could be built from existing data, and what would require new data sources.</p>
+<p>Looks at whether the model actually meets the information needs of the business, what additional reporting could be built from existing data, and what would require new data sources.</p>
+<p>Produces a prioritised set of recommendations.</p>
+<p>Produces a prioritised set of recommendations.</p>
+<p>Why use this when we already have Microsoft’s Power BI MCP server and other Power BI skills?The MCP server is useful for interacting with a model and making changes. I wanted something that would help me stand back and critically assess the whole thing before making those changes.I’ve tried to do a few things differently:</p>
+<p>Repeatable analysis: Python scripts perform the extraction and structural checks, rather than leaving everything to the AI’s interpretation.</p>
+<p>Repeatable analysis: Python scripts perform the extraction and structural checks, rather than leaving everything to the AI’s interpretation.</p>
+<p>Evidence: The review distinguishes between what has been observed, what has been inferred and what still needs testing. A potential performance improvement should remain a hypothesis until somebody measures it.</p>
+<p>Evidence: The review distinguishes between what has been observed, what has been inferred and what still needs testing. A potential performance improvement should remain a hypothesis until somebody measures it.</p>
+<p>Business context: A technically sound Power BI model can still be fairly useless if it doesn’t answer the questions the business needs answered.</p>
+<p>Business context: A technically sound Power BI model can still be fairly useless if it doesn’t answer the questions the business needs answered.</p>
+<p>Read-only by design: It works with sanitised model definitions and optional diagnostic extracts. No live connection or tenant credentials are required.</p>
+<p>Read-only by design: It works with sanitised model definitions and optional diagnostic extracts. No live connection or tenant credentials are required.</p>
+<p>It is designed to work with both Claude and ChatGPT.What I’d really like to know:</p>
+<p>Does it actually work on your models?</p>
+<p>Does it actually work on your models?</p>
+<p>Is the output useful, or does it tell you things you already know?</p>
+<p>Is the output useful, or does it tell you things you already know?</p>
+<p>Does it identify genuine problems? Equally, what does it get wrong?</p>
+<p>Does it identify genuine problems? Equally, what does it get wrong?</p>
+<p>How does it compare with what you get from the MCP server or other Power BI tools?</p>
+<p>How does it compare with what you get from the MCP server or other Power BI tools?</p>
+<p>What would make it genuinely useful in your day-to-day work?</p>
+<p>What would make it genuinely useful in your day-to-day work?</p>
+<p>It’s still early days. The regression tests use synthetic models, and I’m sure there are plenty of real-world Power BI constructs that will break something.It’s free and open source. Use it, abuse it, fork it, improve it. My only ask is that you share what you learn so we can develop it into something genuinely useful for the Power BI community.GitHub: https://github.com/tanbir-j/power-bi-model-reviewerPlease use synthetic or appropriately sanitised models when testing, and don’t share client data or credentials.</p>
+<p><a href="https://www.reddit.com/r/PowerBI/comments/1yxj0xj/i_built_an_ai_skill_to_review_and_document_power/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Using Edge Bundling to visualize a semantic model</title>
+      <link>https://www.reddit.com/r/PowerBI/comments/1yvxfz1/using_edge_bundling_to_visualize_a_semantic_model/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerBI/comments/1yvxfz1/using_edge_bundling_to_visualize_a_semantic_model/</guid>
+      <comments>https://www.reddit.com/r/PowerBI/comments/1yvxfz1/using_edge_bundling_to_visualize_a_semantic_model/</comments>
+      <pubDate>Mon, 28 Dec 2026 21:28:02 +0000</pubDate>
+      <dc:creator>u/tommartens68</dc:creator>
+      <category>Community Share</category>
+      <description>Here you will find an article that decribes how to create a data visualization of a semantic model: https://minceddata.net/Microsoft+Fabric/Microsoft+Fabric+-+Power+BI/Power+BI+-+Data+Modeling/The+DAX+Files+-+the+truth+is+in+there</description>
+      <content:encoded><![CDATA[<p>Here you will find an article that decribes how to create a data visualization of a semantic model: https://minceddata.net/Microsoft+Fabric/Microsoft+Fabric+-+Power+BI/Power+BI+-+Data+Modeling/The+DAX+Files+-+the+truth+is+in+there</p>
+<p><a href="https://www.reddit.com/r/PowerBI/comments/1yvxfz1/using_edge_bundling_to_visualize_a_semantic_model/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>HTML Visual Training</title>
+      <link>https://www.reddit.com/r/PowerBI/comments/1yyyi7p/html_visual_training/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerBI/comments/1yyyi7p/html_visual_training/</guid>
+      <comments>https://www.reddit.com/r/PowerBI/comments/1yyyi7p/html_visual_training/</comments>
+      <pubDate>Fri, 01 Jan 2027 16:40:41 +0000</pubDate>
+      <dc:creator>u/LeyZaa</dc:creator>
+      <category>Discussion</category>
+      <description>Hello everyone, and Happy New Year!
+
+It seems like HTML-based visuals and dashboards are becoming increasingly popular.
+
+When I first came across them about a year ago, they were mostly used as simple visual enhancements to complement other elements of an existing dashboard. However, looking at LinkedIn nowadays, it seems that everyone is talking about HTML dashboards and the possibilities they offer.
+
+I'd love to get more familiar with these capabilities, understand what can be achieved with them, and learn how to create them myself.
+
+Are there any recommended courses, tutorials, or other learning resources that you would suggest to get started and dive deeper into this topic?
+
+Thanks in advance for your recommendations!</description>
+      <content:encoded><![CDATA[<p>Hello everyone, and Happy New Year!</p>
+<p>It seems like HTML-based visuals and dashboards are becoming increasingly popular.</p>
+<p>When I first came across them about a year ago, they were mostly used as simple visual enhancements to complement other elements of an existing dashboard. However, looking at LinkedIn nowadays, it seems that everyone is talking about HTML dashboards and the possibilities they offer.</p>
+<p>I&#x27;d love to get more familiar with these capabilities, understand what can be achieved with them, and learn how to create them myself.</p>
+<p>Are there any recommended courses, tutorials, or other learning resources that you would suggest to get started and dive deeper into this topic?</p>
+<p>Thanks in advance for your recommendations!</p>
+<p><a href="https://www.reddit.com/r/PowerBI/comments/1yyyi7p/html_visual_training/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Power BI to Copilot studio agent creation</title>
+      <link>https://www.reddit.com/r/PowerBI/comments/1yx3lb1/power_bi_to_copilot_studio_agent_creation/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerBI/comments/1yx3lb1/power_bi_to_copilot_studio_agent_creation/</guid>
+      <comments>https://www.reddit.com/r/PowerBI/comments/1yx3lb1/power_bi_to_copilot_studio_agent_creation/</comments>
+      <pubDate>Wed, 30 Dec 2026 06:57:04 +0000</pubDate>
+      <dc:creator>u/roohnair</dc:creator>
+      <category>Discussion</category>
+      <description>I recently got an opportunity on my team to explore building Copilot Studio agents on top of our Power BI semantic models.
+
+It’s a low-code tool, and so far I’ve been able to deploy 2 agents for our team's requirements. Leadership is very positive about the results.
+
+The interesting shift for me is that core Power BI work isn't actually going away—the semantic model work and some DAX are still very much needed. The main difference is no more front-end dashboard building; instead, the semantic model feeds directly into Copilot Studio to power the agent.
+
+For those already in this space or seeing similar shifts: is this the right career path to double down on? Or is it better to stay closer to traditional BI/data engineering?
+
+Anyone else in similar crossroad.</description>
+      <content:encoded><![CDATA[<p>I recently got an opportunity on my team to explore building Copilot Studio agents on top of our Power BI semantic models.</p>
+<p>It’s a low-code tool, and so far I’ve been able to deploy 2 agents for our team&#x27;s requirements. Leadership is very positive about the results.</p>
+<p>The interesting shift for me is that core Power BI work isn&#x27;t actually going away—the semantic model work and some DAX are still very much needed. The main difference is no more front-end dashboard building; instead, the semantic model feeds directly into Copilot Studio to power the agent.</p>
+<p>For those already in this space or seeing similar shifts: is this the right career path to double down on? Or is it better to stay closer to traditional BI/data engineering?</p>
+<p>Anyone else in similar crossroad.</p>
+<p><a href="https://www.reddit.com/r/PowerBI/comments/1yx3lb1/power_bi_to_copilot_studio_agent_creation/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>January 2027 | Job Opportunities</title>
+      <link>https://www.reddit.com/r/PowerBI/comments/1yyv2cm/january_2027_job_opportunities/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerBI/comments/1yyv2cm/january_2027_job_opportunities/</guid>
+      <comments>https://www.reddit.com/r/PowerBI/comments/1yyv2cm/january_2027_job_opportunities/</comments>
+      <pubDate>Fri, 01 Jan 2027 14:03:06 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <category>Discussion</category>
+      <description>Welcome to the monthly job thread!
+
+Posting a job or opportunity? Include:
+
+Role title and description
+
+Role title and description
+
+Location or remote/hybrid status
+
+Location or remote/hybrid status
+
+Company or client context
+
+Company or client context
+
+Direct application link
+
+Direct application link
+
+Looking for work? Share your skills, experience level, and what you're looking for.
+
+Rules:
+
+One top-level comment per opportunity
+
+One top-level comment per opportunity
+
+No "DM me" or link-free posts — include a direct, verifiable link
+
+No "DM me" or link-free posts — include a direct, verifiable link
+
+Scam or misleading comments will be removed and may result in a ban
+
+Scam or misleading comments will be removed and may result in a ban</description>
+      <content:encoded><![CDATA[<p>Welcome to the monthly job thread!</p>
+<p>Posting a job or opportunity? Include:</p>
+<p>Role title and description</p>
+<p>Role title and description</p>
+<p>Location or remote/hybrid status</p>
+<p>Location or remote/hybrid status</p>
+<p>Company or client context</p>
+<p>Company or client context</p>
+<p>Direct application link</p>
+<p>Direct application link</p>
+<p>Looking for work? Share your skills, experience level, and what you&#x27;re looking for.</p>
+<p>Rules:</p>
+<p>One top-level comment per opportunity</p>
+<p>One top-level comment per opportunity</p>
+<p>No &quot;DM me&quot; or link-free posts — include a direct, verifiable link</p>
+<p>No &quot;DM me&quot; or link-free posts — include a direct, verifiable link</p>
+<p>Scam or misleading comments will be removed and may result in a ban</p>
+<p>Scam or misleading comments will be removed and may result in a ban</p>
+<p><a href="https://www.reddit.com/r/PowerBI/comments/1yyv2cm/january_2027_job_opportunities/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

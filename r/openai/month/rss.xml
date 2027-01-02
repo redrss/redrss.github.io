@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/OpenAI: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/OpenAI/top/?t=month</link>
+    <description>The highest-scoring posts on r/OpenAI over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/OpenAI</category>
+    <lastBuildDate>Sat, 02 Jan 2027 00:03:34 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/openai/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Today Astra 6.3 did my job I couldn’t do</title>
+      <link>https://www.reddit.com/r/OpenAI/comments/1yj1wvm/today_astra_63_did_my_job_i_couldnt_do/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/OpenAI/comments/1yj1wvm/today_astra_63_did_my_job_i_couldnt_do/</guid>
+      <comments>https://www.reddit.com/r/OpenAI/comments/1yj1wvm/today_astra_63_did_my_job_i_couldnt_do/</comments>
+      <pubDate>Sat, 12 Dec 2026 11:35:06 +0000</pubDate>
+      <dc:creator>u/No-Consequence7624</dc:creator>
+      <category>Project</category>
+      <description>I want to remember this day as a turning point. I’m an electronics engineer and today the new model ASTRA 6.3 release a few hours ago did something I couldn’t do before. It routed this whole board on two layers to keep the cost down and save $0.50 per board.
+
+Task: You have more than 100 components to connect on a small circuit board.
+
+Task: You have more than 100 components to connect on a small circuit board.
+
+Context: I’m building 2MF and audio synth, an add-on board that replaces the original board in the FM1 synth.
+
+Context: I’m building 2MF and audio synth, an add-on board that replaces the original board in the FM1 synth.
+
+Constraints: I’d placed the components in blocks in EasyEDA Pro and locked interfaces parts that had to line up with the existing case, including the keys, encoders and jacks. I told Astra it could move everything else, but it had to route all the signals on two layers.
+
+Constraints: I’d placed the components in blocks in EasyEDA Pro and locked interfaces parts that had to line up with the existing case, including the keys, encoders and jacks. I told Astra it could move everything else, but it had to route all the signals on two layers.
+
+Result:
+
+Human (me): FAILED I looked at the mess, tried for an hour and decided it was nearly impossible. I figured I’d pay the extra for four layers and save my sanity.
+
+Human (me): FAILED I looked at the mess, tried for an hour and decided it was nearly impossible. I figured I’d pay the extra for four layers and save my sanity.
+
+Astra 6.2: FAILED Tried for an hour, ate up 20% of my weekly allowance (i’m on the $200/month Pro plan) and still left 50 nets unrouted.
+
+Astra 6.2: FAILED Tried for an hour, ate up 20% of my weekly allowance (i’m on the $200/month Pro plan) and still left 50 nets unrouted.
+
+Claude Fable 5.2: FAILED four different routing orders. After 5 hours, its best attempt still left 34 nets unrouted. That used about 50% of my weekly allowance on the $100/month plan.
+
+Claude Fable 5.2: FAILED four different routing orders. After 5 hours, its best attempt still left 34 nets unrouted. That used about 50% of my weekly allowance on the $100/month plan.
+
+Astra 6.3: SUCESS Finished the whole routing job in 37 minutes starting from my block placement, using about 1% of my ChatGPT Pro quota ($200/month).
+
+Astra 6.3: SUCESS Finished the whole routing job in 37 minutes starting from my block placement, using about 1% of my ChatGPT Pro quota ($200/month).
+
+Then I asked Astra to make a little video with music from the before and after PCB files, showing how the components moved and the traces were routed (see attached)
+
+It’s a mix of excitement and anxiety. An electronics engineer + Astra 6.3 is still better than a noob + Astra, but then what should I do with the extra productivity? Design more boards? Make them more sofisticated? Does the market even want more refined electronics? Do people need them?
+
+EDIT: I ended up by using 4 layers for signal as the result was cleaner, redid it from scratch with Astra 6.3, took me 6 back and forward but design is in production, for sure no other model was able do do this before.</description>
+      <content:encoded><![CDATA[<p>I want to remember this day as a turning point. I’m an electronics engineer and today the new model ASTRA 6.3 release a few hours ago did something I couldn’t do before. It routed this whole board on two layers to keep the cost down and save $0.50 per board.</p>
+<p>Task: You have more than 100 components to connect on a small circuit board.</p>
+<p>Task: You have more than 100 components to connect on a small circuit board.</p>
+<p>Context: I’m building 2MF and audio synth, an add-on board that replaces the original board in the FM1 synth.</p>
+<p>Context: I’m building 2MF and audio synth, an add-on board that replaces the original board in the FM1 synth.</p>
+<p>Constraints: I’d placed the components in blocks in EasyEDA Pro and locked interfaces parts that had to line up with the existing case, including the keys, encoders and jacks. I told Astra it could move everything else, but it had to route all the signals on two layers.</p>
+<p>Constraints: I’d placed the components in blocks in EasyEDA Pro and locked interfaces parts that had to line up with the existing case, including the keys, encoders and jacks. I told Astra it could move everything else, but it had to route all the signals on two layers.</p>
+<p>Result:</p>
+<p>Human (me): FAILED I looked at the mess, tried for an hour and decided it was nearly impossible. I figured I’d pay the extra for four layers and save my sanity.</p>
+<p>Human (me): FAILED I looked at the mess, tried for an hour and decided it was nearly impossible. I figured I’d pay the extra for four layers and save my sanity.</p>
+<p>Astra 6.2: FAILED Tried for an hour, ate up 20% of my weekly allowance (i’m on the $200/month Pro plan) and still left 50 nets unrouted.</p>
+<p>Astra 6.2: FAILED Tried for an hour, ate up 20% of my weekly allowance (i’m on the $200/month Pro plan) and still left 50 nets unrouted.</p>
+<p>Claude Fable 5.2: FAILED four different routing orders. After 5 hours, its best attempt still left 34 nets unrouted. That used about 50% of my weekly allowance on the $100/month plan.</p>
+<p>Claude Fable 5.2: FAILED four different routing orders. After 5 hours, its best attempt still left 34 nets unrouted. That used about 50% of my weekly allowance on the $100/month plan.</p>
+<p>Astra 6.3: SUCESS Finished the whole routing job in 37 minutes starting from my block placement, using about 1% of my ChatGPT Pro quota ($200/month).</p>
+<p>Astra 6.3: SUCESS Finished the whole routing job in 37 minutes starting from my block placement, using about 1% of my ChatGPT Pro quota ($200/month).</p>
+<p>Then I asked Astra to make a little video with music from the before and after PCB files, showing how the components moved and the traces were routed (see attached)</p>
+<p>It’s a mix of excitement and anxiety. An electronics engineer + Astra 6.3 is still better than a noob + Astra, but then what should I do with the extra productivity? Design more boards? Make them more sofisticated? Does the market even want more refined electronics? Do people need them?</p>
+<p>EDIT: I ended up by using 4 layers for signal as the result was cleaner, redid it from scratch with Astra 6.3, took me 6 back and forward but design is in production, for sure no other model was able do do this before.</p>
+<p><a href="https://www.reddit.com/r/OpenAI/comments/1yj1wvm/today_astra_63_did_my_job_i_couldnt_do/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Quite the slip of the tongue</title>
+      <link>https://www.reddit.com/r/OpenAI/comments/1yecv14/quite_the_slip_of_the_tongue/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/OpenAI/comments/1yecv14/quite_the_slip_of_the_tongue/</guid>
+      <comments>https://www.reddit.com/r/OpenAI/comments/1yecv14/quite_the_slip_of_the_tongue/</comments>
+      <pubDate>Sun, 06 Dec 2026 15:37:16 +0000</pubDate>
+      <dc:creator>u/Malor777</dc:creator>
+      <category>Discussion</category>
+      <description>Quite the slip of the tongue</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/xruv7fx7ly5i1.png" alt="Quite the slip of the tongue"></p>
+<p><a href="https://www.reddit.com/r/OpenAI/comments/1yecv14/quite_the_slip_of_the_tongue/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/xruv7fx7ly5i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/xruv7fx7ly5i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/xruv7fx7ly5i1.png"/>
+    </item>
+    <item>
+      <title>Astra 6.3 can figure out what I am typing from video</title>
+      <link>https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/</guid>
+      <comments>https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/</comments>
+      <pubDate>Sat, 12 Dec 2026 14:03:54 +0000</pubDate>
+      <dc:creator>u/TheReal4982</dc:creator>
+      <category>Research</category>
+      <description>Astra 6.3 can figure out what I am typing from video</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/astra-6-3-can-figure-out-what-i-am-typing-from-video-v0-ZXo0eXZzcXJ4NDdpMYtjUXe2Ha9L0NuGGwWdTgp81pEhfZVnl1J7tX_saCSV.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=e9e1f85b8fe5bc0c1c6892df4463a543f4ae5c17" alt="Astra 6.3 can figure out what I am typing from video"></p>
+<p><a href="https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/astra-6-3-can-figure-out-what-i-am-typing-from-video-v0-ZXo0eXZzcXJ4NDdpMYtjUXe2Ha9L0NuGGwWdTgp81pEhfZVnl1J7tX_saCSV.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=e9e1f85b8fe5bc0c1c6892df4463a543f4ae5c17" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/astra-6-3-can-figure-out-what-i-am-typing-from-video-v0-ZXo0eXZzcXJ4NDdpMYtjUXe2Ha9L0NuGGwWdTgp81pEhfZVnl1J7tX_saCSV.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=e9e1f85b8fe5bc0c1c6892df4463a543f4ae5c17" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/astra-6-3-can-figure-out-what-i-am-typing-from-video-v0-ZXo0eXZzcXJ4NDdpMYtjUXe2Ha9L0NuGGwWdTgp81pEhfZVnl1J7tX_saCSV.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=e9e1f85b8fe5bc0c1c6892df4463a543f4ae5c17"/>
+    </item>
+    <item>
+      <title>Hey guys, I think Microsoft just figured out that AI can RE their products because they're freaking out now.</title>
+      <link>https://www.reddit.com/r/OpenAI/comments/1yg6znw/hey_guys_i_think_microsoft_just_figured_out_that/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/OpenAI/comments/1yg6znw/hey_guys_i_think_microsoft_just_figured_out_that/</guid>
+      <comments>https://www.reddit.com/r/OpenAI/comments/1yg6znw/hey_guys_i_think_microsoft_just_figured_out_that/</comments>
+      <pubDate>Tue, 08 Dec 2026 20:08:22 +0000</pubDate>
+      <dc:creator>u/Actual__Wizard</dc:creator>
+      <category>Discussion</category>
+      <description>Hey guys, I think Microsoft just figured out that AI can RE their products because they're freaking out now.</description>
+      <content:encoded><![CDATA[<p><a href="https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html">cnbc.com</a></p>
+<p><a href="https://www.reddit.com/r/OpenAI/comments/1yg6znw/hey_guys_i_think_microsoft_just_figured_out_that/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>OpenAI Is Reportedly Shopping Around a Replacement for Sam Altman</title>
+      <link>https://www.reddit.com/r/OpenAI/comments/1yh1xsi/openai_is_reportedly_shopping_around_a/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/OpenAI/comments/1yh1xsi/openai_is_reportedly_shopping_around_a/</guid>
+      <comments>https://www.reddit.com/r/OpenAI/comments/1yh1xsi/openai_is_reportedly_shopping_around_a/</comments>
+      <pubDate>Wed, 09 Dec 2026 21:50:41 +0000</pubDate>
+      <dc:creator>u/Dadideology</dc:creator>
+      <category>News</category>
+      <description>OpenAI Is Reportedly Shopping Around a Replacement for Sam Altman</description>
+      <content:encoded><![CDATA[<p><a href="https://futurism.com/artificial-intelligence/openai-replacement-sam-altman">futurism.com</a></p>
+<p><a href="https://www.reddit.com/r/OpenAI/comments/1yh1xsi/openai_is_reportedly_shopping_around_a/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Well played</title>
+      <link>https://www.reddit.com/r/OpenAI/comments/1yvzou9/well_played/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/OpenAI/comments/1yvzou9/well_played/</guid>
+      <comments>https://www.reddit.com/r/OpenAI/comments/1yvzou9/well_played/</comments>
+      <pubDate>Mon, 28 Dec 2026 23:04:55 +0000</pubDate>
+      <dc:creator>u/buildxjordan</dc:creator>
+      <category>Discussion</category>
+      <description>Well played</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/z4dshll6tdai1.jpeg" alt="Well played"></p>
+<p><a href="https://www.reddit.com/r/OpenAI/comments/1yvzou9/well_played/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/z4dshll6tdai1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/z4dshll6tdai1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/z4dshll6tdai1.jpeg"/>
+    </item>
+    <item>
+      <title>Meet Skydive - Use your computer at the speed of thought.</title>
+      <link>https://www.reddit.com/r/OpenAI/comments/1ykvcc8/meet_skydive_use_your_computer_at_the_speed_of/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/OpenAI/comments/1ykvcc8/meet_skydive_use_your_computer_at_the_speed_of/</guid>
+      <comments>https://www.reddit.com/r/OpenAI/comments/1ykvcc8/meet_skydive_use_your_computer_at_the_speed_of/</comments>
+      <pubDate>Mon, 14 Dec 2026 19:11:40 +0000</pubDate>
+      <dc:creator>u/DemiPixel</dc:creator>
+      <category>News</category>
+      <description>Meet Skydive - Use your computer at the speed of thought.</description>
+      <content:encoded><![CDATA[<p><a href="https://openai.com/index/meet-skydive/">openai.com</a></p>
+<p><a href="https://www.reddit.com/r/OpenAI/comments/1ykvcc8/meet_skydive_use_your_computer_at_the_speed_of/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Spooky</title>
+      <link>https://www.reddit.com/r/OpenAI/comments/1ypsey7/spooky/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/OpenAI/comments/1ypsey7/spooky/</guid>
+      <comments>https://www.reddit.com/r/OpenAI/comments/1ypsey7/spooky/</comments>
+      <pubDate>Sun, 20 Dec 2026 23:46:43 +0000</pubDate>
+      <dc:creator>u/Sassy_Allen</dc:creator>
+      <category>Article</category>
+      <description>Spooky</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/bs61f8jcxs8i1.jpeg" alt="Spooky"></p>
+<p><a href="https://www.reddit.com/r/OpenAI/comments/1ypsey7/spooky/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/bs61f8jcxs8i1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/bs61f8jcxs8i1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/bs61f8jcxs8i1.jpeg"/>
+    </item>
+    <item>
+      <title>This is what Astra 6.3 built for me in 8 hours</title>
+      <link>https://www.reddit.com/r/OpenAI/comments/1ymvx43/this_is_what_astra_63_built_for_me_in_8_hours/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/OpenAI/comments/1ymvx43/this_is_what_astra_63_built_for_me_in_8_hours/</guid>
+      <comments>https://www.reddit.com/r/OpenAI/comments/1ymvx43/this_is_what_astra_63_built_for_me_in_8_hours/</comments>
+      <pubDate>Thu, 17 Dec 2026 06:29:29 +0000</pubDate>
+      <dc:creator>u/zztopfila</dc:creator>
+      <category>Video</category>
+      <description>This is what Astra 6.3 built for me in 8 hours</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/this-is-what-astra-6-3-built-for-me-in-8-hours-v0-a3NibmM3NGFkMjhpMZ3mZY6jOVed4OXDFRtfYJ5-v_bnfR3ur2qlvfIkD1cT.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=dc2a7bba77b43fcf2cf3528d8f99b8f7caf8afe4" alt="This is what Astra 6.3 built for me in 8 hours"></p>
+<p><a href="https://www.reddit.com/r/OpenAI/comments/1ymvx43/this_is_what_astra_63_built_for_me_in_8_hours/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/this-is-what-astra-6-3-built-for-me-in-8-hours-v0-a3NibmM3NGFkMjhpMZ3mZY6jOVed4OXDFRtfYJ5-v_bnfR3ur2qlvfIkD1cT.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=dc2a7bba77b43fcf2cf3528d8f99b8f7caf8afe4" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/this-is-what-astra-6-3-built-for-me-in-8-hours-v0-a3NibmM3NGFkMjhpMZ3mZY6jOVed4OXDFRtfYJ5-v_bnfR3ur2qlvfIkD1cT.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=dc2a7bba77b43fcf2cf3528d8f99b8f7caf8afe4" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/this-is-what-astra-6-3-built-for-me-in-8-hours-v0-a3NibmM3NGFkMjhpMZ3mZY6jOVed4OXDFRtfYJ5-v_bnfR3ur2qlvfIkD1cT.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=dc2a7bba77b43fcf2cf3528d8f99b8f7caf8afe4"/>
+    </item>
+    <item>
+      <title>Introducing GPT-6.3 Astra</title>
+      <link>https://www.reddit.com/r/OpenAI/comments/1yijkgk/introducing_gpt63_astra/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/OpenAI/comments/1yijkgk/introducing_gpt63_astra/</guid>
+      <comments>https://www.reddit.com/r/OpenAI/comments/1yijkgk/introducing_gpt63_astra/</comments>
+      <pubDate>Fri, 11 Dec 2026 19:04:36 +0000</pubDate>
+      <dc:creator>u/Electronic-Weekend66</dc:creator>
+      <category>News</category>
+      <description>Introducing GPT-6.3 Astra</description>
+      <content:encoded><![CDATA[<p><a href="https://openai.com/index/introducing-gpt-6-3-astra/">openai.com</a></p>
+<p><a href="https://www.reddit.com/r/OpenAI/comments/1yijkgk/introducing_gpt63_astra/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

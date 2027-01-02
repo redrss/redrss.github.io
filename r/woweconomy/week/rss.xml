@@ -1,0 +1,413 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/woweconomy: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/woweconomy/top/?t=week</link>
+    <description>The highest-scoring posts on r/woweconomy over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/woweconomy</category>
+    <lastBuildDate>Sat, 02 Jan 2027 19:01:39 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/woweconomy/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AH is no longer Last-In, First-Out. Kind of...</title>
+      <link>https://www.reddit.com/r/woweconomy/comments/1yuxwvh/ah_is_no_longer_lastin_firstout_kind_of/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/woweconomy/comments/1yuxwvh/ah_is_no_longer_lastin_firstout_kind_of/</guid>
+      <comments>https://www.reddit.com/r/woweconomy/comments/1yuxwvh/ah_is_no_longer_lastin_firstout_kind_of/</comments>
+      <pubDate>Sun, 27 Dec 2026 17:32:29 +0000</pubDate>
+      <dc:creator>u/forteddyt</dc:creator>
+      <category>Forever</category>
+      <description>tl;dr: Commodities, weapons, and armor (+ others, it's nuanced) still have LIFO behavior. But as of 12/14, certain items (recipes, bags, enchanting rods, toys, ...) are no longer LIFO. The AH instead awards the sale randomly among the 8 newest listings at that price.
+
+Yes yes, kind of click-bait-y title. Anywho:
+
+So I (+ Opus 5.6 agent) was doing some AH analysis and came across something interesting. Previously, I had assumed that all items on the AH followed LIFO behavior - that is: the item listed most recently (within any given price group) is what gets purchased first. And historically, that assumption seems to have held true. However, as of 12/14 (specifically between 21:30 - 23:30 UTC) that seems to have changed.
+
+Now, it seems that 'non-commodity items that are shown as one row with a count and bought one at a time' have differing behavior than simple LIFO. Instead, the latest 8 listings for an item in a price grouping have an equally random chance of being sold when a buyer purchases.
+
+Let's start by clarifying what 'non-commodity items that are shown as one row with a count and bought one at a time' means. First off and most importantly, it EXcludes commodities (ie 'Dreamfoil', 'Light Leather', etc. Those items HAVE NOT CHANGED). It INcludes items that are 'stacked' into price groupings. It's probably easiest to determine this via a UI example: https://imgur.com/a/5vCZ3fK . non-exhaustive list:
+
+Recipes
+
+Recipes
+
+Containers
+
+Containers
+
+Comprehension Scrolls (NOT 'Scroll of Intellect', 'Scroll of ...')
+
+Comprehension Scrolls (NOT 'Scroll of Intellect', 'Scroll of ...')
+
+Some Devices (World Enlarger, Pet Bombling, ...), but NOT other Devices (Crude Scope, Advanced Target Dummy, ...)
+
+Some Devices (World Enlarger, Pet Bombling, ...), but NOT other Devices (Crude Scope, Advanced Target Dummy, ...)
+
+And plenty others. Too many to list here
+
+And plenty others. Too many to list here
+
+For items that fall in the above, they now follow a new "1-in-8" rule. The rule is: if there are &gt;=8 listings for an item in any particular price group, then each of the 8 most recently listed items have an equal chance (1/8th) to be sold to a buyer of that price group. If there are &lt;8 items listed, then there is a 1 in X (where X is the number of items in that price group) chance to be sold to a buyer of that price group.
+
+For example, let's take Small Leather Ammo Pouch:
+
+Buyout Price	|Available	|Most Recent Listings (this column doesn't exist in-game, it's just to exemplify behavior)1s 99c	|36	|CharA: 1x, CharB: 1x, CharC: 1x, ...2s 00c	|4	|CharA: 1x, CharB: 1x, CharC: 1x, CharD: 1x2s 01c	|100	|CharA: 10x, CharB: 90x	If a buyer purchased an item in the 1s 99c price group:
+
+CharA would have a 1/8th chance of being awarded the sale
+
+CharA would have a 1/8th chance of being awarded the sale
+
+CharB would have a 1/8th chance of being awarded the sale
+
+CharB would have a 1/8th chance of being awarded the sale
+
+CharC would have a 1/8th chance of being awarded the sale
+
+CharC would have a 1/8th chance of being awarded the sale
+
+etc
+
+etc
+
+If a buyer purchased an item in the 2s 00c price group:
+
+CharA would have a 1/4th chance of being awarded the sale
+
+CharA would have a 1/4th chance of being awarded the sale
+
+CharB would have a 1/4th chance of being awarded the sale
+
+CharB would have a 1/4th chance of being awarded the sale
+
+CharC would have a 1/4th chance of being awarded the sale
+
+CharC would have a 1/4th chance of being awarded the sale
+
+CharD would have a 1/4th chance of being awarded the sale
+
+CharD would have a 1/4th chance of being awarded the sale
+
+If a buyer purchased an item in the 2s 01c price group:
+
+CharA would be awarded the sale (the 8 most recent listings are all theirs)
+
+CharA would be awarded the sale (the 8 most recent listings are all theirs)
+
+Beyond just data observation, I was able to test and reproduce this behavior. I used a slow-moving item with &gt;8 listings in a cheap price category. With an item that meets these criteria (for my US PvP ruleset I used 'Recipe: Redridge Goulash'), the test I did was as follows:
+
+Have a friend. Sit them at the AH
+
+Have a friend. Sit them at the AH
+
+List your item (again, making sure there are &gt;=8 listing in your selected price group)
+
+List your item (again, making sure there are &gt;=8 listing in your selected price group)
+
+Spam-refresh the listing, to ensure someone doesn't list after you / under you.
+
+Spam-refresh the listing, to ensure someone doesn't list after you / under you.
+
+Have your friend buy an item from your selected price group
+
+Have your friend buy an item from your selected price group
+
+Evaluate if your item was awarded the sale
+
+Evaluate if your item was awarded the sale
+
+I ran the above steps 10 times, and only 2 of those times was I awarded the sale. At no point did I notice a listing be posted after or under mine.
+
+As knowledge of this spreads, undercut wars may become more prevalent, particularly for highly focused items. But potentially for un-changed items too, since which items the "1-in-8" rule applies to is kind of ambiguous. You could argue this kind of already occurred in LIFO (cancelling and relisting at the current price), but a change like this forces item value to decrease.
+
+Perhaps this is some pilot for a market-wide change in the future...? Not too sure how I'd feel if this was universally applied to all items.
+
+Also shout out to u/cosmic_jive84 for their somewhat-coincidentally-timed writeup on potential LIFO flaws ( https://www.reddit.com/r/wowforever/comments/1y9mt8j/lifo_is_a_fundamentally_flawed_ah_mechanic/ ). I wonder if Blizzard read it 👀?
+
+Caveats: I've tried looking around for other posts about this but have been unsuccessful, nor was I able to find any mention of it in patch notes. I'm also not sure if this is new knowledge or not. I also only play on the PvP US ruleset, so I'm not sure about other rulesets' AH behavior.
+
+Ok, thanks for reading, bye!</description>
+      <content:encoded><![CDATA[<p>tl;dr: Commodities, weapons, and armor (+ others, it&#x27;s nuanced) still have LIFO behavior. But as of 12/14, certain items (recipes, bags, enchanting rods, toys, ...) are no longer LIFO. The AH instead awards the sale randomly among the 8 newest listings at that price.</p>
+<p>Yes yes, kind of click-bait-y title. Anywho:</p>
+<p>So I (+ Opus 5.6 agent) was doing some AH analysis and came across something interesting. Previously, I had assumed that all items on the AH followed LIFO behavior - that is: the item listed most recently (within any given price group) is what gets purchased first. And historically, that assumption seems to have held true. However, as of 12/14 (specifically between 21:30 - 23:30 UTC) that seems to have changed.</p>
+<p>Now, it seems that &#x27;non-commodity items that are shown as one row with a count and bought one at a time&#x27; have differing behavior than simple LIFO. Instead, the latest 8 listings for an item in a price grouping have an equally random chance of being sold when a buyer purchases.</p>
+<p>Let&#x27;s start by clarifying what &#x27;non-commodity items that are shown as one row with a count and bought one at a time&#x27; means. First off and most importantly, it EXcludes commodities (ie &#x27;Dreamfoil&#x27;, &#x27;Light Leather&#x27;, etc. Those items HAVE NOT CHANGED). It INcludes items that are &#x27;stacked&#x27; into price groupings. It&#x27;s probably easiest to determine this via a UI example: https://imgur.com/a/5vCZ3fK . non-exhaustive list:</p>
+<p>Recipes</p>
+<p>Recipes</p>
+<p>Containers</p>
+<p>Containers</p>
+<p>Comprehension Scrolls (NOT &#x27;Scroll of Intellect&#x27;, &#x27;Scroll of ...&#x27;)</p>
+<p>Comprehension Scrolls (NOT &#x27;Scroll of Intellect&#x27;, &#x27;Scroll of ...&#x27;)</p>
+<p>Some Devices (World Enlarger, Pet Bombling, ...), but NOT other Devices (Crude Scope, Advanced Target Dummy, ...)</p>
+<p>Some Devices (World Enlarger, Pet Bombling, ...), but NOT other Devices (Crude Scope, Advanced Target Dummy, ...)</p>
+<p>And plenty others. Too many to list here</p>
+<p>And plenty others. Too many to list here</p>
+<p>For items that fall in the above, they now follow a new &quot;1-in-8&quot; rule. The rule is: if there are &gt;=8 listings for an item in any particular price group, then each of the 8 most recently listed items have an equal chance (1/8th) to be sold to a buyer of that price group. If there are &lt;8 items listed, then there is a 1 in X (where X is the number of items in that price group) chance to be sold to a buyer of that price group.</p>
+<p>For example, let&#x27;s take Small Leather Ammo Pouch:</p>
+<p>Buyout Price	|Available	|Most Recent Listings (this column doesn&#x27;t exist in-game, it&#x27;s just to exemplify behavior)1s 99c	|36	|CharA: 1x, CharB: 1x, CharC: 1x, ...2s 00c	|4	|CharA: 1x, CharB: 1x, CharC: 1x, CharD: 1x2s 01c	|100	|CharA: 10x, CharB: 90x	If a buyer purchased an item in the 1s 99c price group:</p>
+<p>CharA would have a 1/8th chance of being awarded the sale</p>
+<p>CharA would have a 1/8th chance of being awarded the sale</p>
+<p>CharB would have a 1/8th chance of being awarded the sale</p>
+<p>CharB would have a 1/8th chance of being awarded the sale</p>
+<p>CharC would have a 1/8th chance of being awarded the sale</p>
+<p>CharC would have a 1/8th chance of being awarded the sale</p>
+<p>etc</p>
+<p>etc</p>
+<p>If a buyer purchased an item in the 2s 00c price group:</p>
+<p>CharA would have a 1/4th chance of being awarded the sale</p>
+<p>CharA would have a 1/4th chance of being awarded the sale</p>
+<p>CharB would have a 1/4th chance of being awarded the sale</p>
+<p>CharB would have a 1/4th chance of being awarded the sale</p>
+<p>CharC would have a 1/4th chance of being awarded the sale</p>
+<p>CharC would have a 1/4th chance of being awarded the sale</p>
+<p>CharD would have a 1/4th chance of being awarded the sale</p>
+<p>CharD would have a 1/4th chance of being awarded the sale</p>
+<p>If a buyer purchased an item in the 2s 01c price group:</p>
+<p>CharA would be awarded the sale (the 8 most recent listings are all theirs)</p>
+<p>CharA would be awarded the sale (the 8 most recent listings are all theirs)</p>
+<p>Beyond just data observation, I was able to test and reproduce this behavior. I used a slow-moving item with &gt;8 listings in a cheap price category. With an item that meets these criteria (for my US PvP ruleset I used &#x27;Recipe: Redridge Goulash&#x27;), the test I did was as follows:</p>
+<p>Have a friend. Sit them at the AH</p>
+<p>Have a friend. Sit them at the AH</p>
+<p>List your item (again, making sure there are &gt;=8 listing in your selected price group)</p>
+<p>List your item (again, making sure there are &gt;=8 listing in your selected price group)</p>
+<p>Spam-refresh the listing, to ensure someone doesn&#x27;t list after you / under you.</p>
+<p>Spam-refresh the listing, to ensure someone doesn&#x27;t list after you / under you.</p>
+<p>Have your friend buy an item from your selected price group</p>
+<p>Have your friend buy an item from your selected price group</p>
+<p>Evaluate if your item was awarded the sale</p>
+<p>Evaluate if your item was awarded the sale</p>
+<p>I ran the above steps 10 times, and only 2 of those times was I awarded the sale. At no point did I notice a listing be posted after or under mine.</p>
+<p>As knowledge of this spreads, undercut wars may become more prevalent, particularly for highly focused items. But potentially for un-changed items too, since which items the &quot;1-in-8&quot; rule applies to is kind of ambiguous. You could argue this kind of already occurred in LIFO (cancelling and relisting at the current price), but a change like this forces item value to decrease.</p>
+<p>Perhaps this is some pilot for a market-wide change in the future...? Not too sure how I&#x27;d feel if this was universally applied to all items.</p>
+<p>Also shout out to u/cosmic_jive84 for their somewhat-coincidentally-timed writeup on potential LIFO flaws ( https://www.reddit.com/r/wowforever/comments/1y9mt8j/lifo_is_a_fundamentally_flawed_ah_mechanic/ ). I wonder if Blizzard read it 👀?</p>
+<p>Caveats: I&#x27;ve tried looking around for other posts about this but have been unsuccessful, nor was I able to find any mention of it in patch notes. I&#x27;m also not sure if this is new knowledge or not. I also only play on the PvP US ruleset, so I&#x27;m not sure about other rulesets&#x27; AH behavior.</p>
+<p>Ok, thanks for reading, bye!</p>
+<p><a href="https://www.reddit.com/r/woweconomy/comments/1yuxwvh/ah_is_no_longer_lastin_firstout_kind_of/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Am I the only one that finds the TSM interface for AH confusing ?</title>
+      <link>https://www.reddit.com/r/woweconomy/comments/1yvkzx4/am_i_the_only_one_that_finds_the_tsm_interface/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/woweconomy/comments/1yvkzx4/am_i_the_only_one_that_finds_the_tsm_interface/</guid>
+      <comments>https://www.reddit.com/r/woweconomy/comments/1yvkzx4/am_i_the_only_one_that_finds_the_tsm_interface/</comments>
+      <pubDate>Mon, 28 Dec 2026 12:56:26 +0000</pubDate>
+      <dc:creator>u/-LetsTryAgain-</dc:creator>
+      <category>Forever</category>
+      <description>I also didn’t love Auctionator
+
+What’s a clean and intuitive add on for AH to see price history
+
+TSM is nice for seeing which crafts are worth doing , so I’ll keep it for that</description>
+      <content:encoded><![CDATA[<p>I also didn’t love Auctionator</p>
+<p>What’s a clean and intuitive add on for AH to see price history</p>
+<p>TSM is nice for seeing which crafts are worth doing , so I’ll keep it for that</p>
+<p><a href="https://www.reddit.com/r/woweconomy/comments/1yvkzx4/am_i_the_only_one_that_finds_the_tsm_interface/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Teebu's Blazing Longsword</title>
+      <link>https://www.reddit.com/r/woweconomy/comments/1yxtkqv/teebus_blazing_longsword/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/woweconomy/comments/1yxtkqv/teebus_blazing_longsword/</guid>
+      <comments>https://www.reddit.com/r/woweconomy/comments/1yxtkqv/teebus_blazing_longsword/</comments>
+      <pubDate>Thu, 31 Dec 2026 03:19:04 +0000</pubDate>
+      <dc:creator>u/Is_This_eHarmony</dc:creator>
+      <category>Forever</category>
+      <description>Is there a market for this, if so what is it? Seems like I see the same one listed every day somewhere between 5-10k, very rarely more than one listed in any given ruleset. Are people just not to this level yet or what's the deal?
+
+Edit: Proud to announce that I was able to sell a Teebu's this afternoon... It was listed for 6k minimum bid, 10k buyout, it sold for 6,300g even so that implies there were multiple bidders. &lt;3</description>
+      <content:encoded><![CDATA[<p>Is there a market for this, if so what is it? Seems like I see the same one listed every day somewhere between 5-10k, very rarely more than one listed in any given ruleset. Are people just not to this level yet or what&#x27;s the deal?</p>
+<p>Edit: Proud to announce that I was able to sell a Teebu&#x27;s this afternoon... It was listed for 6k minimum bid, 10k buyout, it sold for 6,300g even so that implies there were multiple bidders. &lt;3</p>
+<p><a href="https://www.reddit.com/r/woweconomy/comments/1yxtkqv/teebus_blazing_longsword/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Which WoW: Forever gold addons do you actually use? I put 52 of them in one list</title>
+      <link>https://www.reddit.com/r/woweconomy/comments/1yv2viv/which_wow_forever_gold_addons_do_you_actually_use/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/woweconomy/comments/1yv2viv/which_wow_forever_gold_addons_do_you_actually_use/</guid>
+      <comments>https://www.reddit.com/r/woweconomy/comments/1yv2viv/which_wow_forever_gold_addons_do_you_actually_use/</comments>
+      <pubDate>Sun, 27 Dec 2026 21:02:11 +0000</pubDate>
+      <dc:creator>u/Zloyvoin88</dc:creator>
+      <category>Forever</category>
+      <description>There are so many new gold addons for Forever that I couldn't tell them apart anymore. Many do nearly the same thing-  vendor flips, crafting profit, gold per hour
+
+I made a free list where you can filter by use and compare up to three side by side:
+
+https://zloy88.github.io/wow-forever-gold-addons/
+
+I built it with AI help. The features come from the authors descriptions, so I can't say which addons are really good. That's what I'd like to know from you:
+
+Which one do you use every day?
+
+Which one do you use every day?
+
+Which one did you uninstall, and why?
+
+Which one did you uninstall, and why?</description>
+      <content:encoded><![CDATA[<p>There are so many new gold addons for Forever that I couldn&#x27;t tell them apart anymore. Many do nearly the same thing-  vendor flips, crafting profit, gold per hour</p>
+<p>I made a free list where you can filter by use and compare up to three side by side:</p>
+<p>https://zloy88.github.io/wow-forever-gold-addons/</p>
+<p>I built it with AI help. The features come from the authors descriptions, so I can&#x27;t say which addons are really good. That&#x27;s what I&#x27;d like to know from you:</p>
+<p>Which one do you use every day?</p>
+<p>Which one do you use every day?</p>
+<p>Which one did you uninstall, and why?</p>
+<p>Which one did you uninstall, and why?</p>
+<p><a href="https://www.reddit.com/r/woweconomy/comments/1yv2viv/which_wow_forever_gold_addons_do_you_actually_use/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I farmed herbs for 1 hour in Hyjal and 1 hour in EPL. Hyjal won, 68g vs 55g</title>
+      <link>https://www.reddit.com/r/woweconomy/comments/1yvrdcz/i_farmed_herbs_for_1_hour_in_hyjal_and_1_hour_in/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/woweconomy/comments/1yvrdcz/i_farmed_herbs_for_1_hour_in_hyjal_and_1_hour_in/</guid>
+      <comments>https://www.reddit.com/r/woweconomy/comments/1yvrdcz/i_farmed_herbs_for_1_hour_in_hyjal_and_1_hour_in/</comments>
+      <pubDate>Mon, 28 Dec 2026 17:25:24 +0000</pubDate>
+      <dc:creator>u/Etelf</dc:creator>
+      <category>Forever</category>
+      <description>I wanted to know which zone actually pays more, so I did one hour in each and counted every herb.
+
+**Mount Hyjal: 68g 92s**
+
+* 5 Black Lotus: 30g 22s
+
+* 8 Demonsage: 17g
+
+* 29 Dreamfoil: 10g 76s
+
+* 169 Mountain Silversage: 7g 94s
+
+* 4 Death Lotus: 2g 43s
+
+* 8 Stranglevine: 55s
+
+**Eastern Plaguelands: 55g 88s**
+
+* 4 Black Lotus: 21g 11s
+
+* 50 Dreamfoil: 19g 61s
+
+* 86 Plaguebloom: 7g 73s
+
+* 47 Arthas' Tears: 3g 65s
+
+* 38 Sungrass: 1g 99s
+
+* 31 Mountain Silversage: 1g 24s
+
+* The rest: about 54s
+
+Black Lotus is a big part of both. Without it, it's about 38g vs 34g, so a lot closer than it looks.
+
+Prices are from my realm's AH while I was recording. It's only one hour per zone, so luck matters.
+
+I just started a YouTube channel, so if you want to see the full runs: https://youtu.be/zKaaKyDuAv0
+
+Where are you farming herbs right now?</description>
+      <content:encoded><![CDATA[<p>I wanted to know which zone actually pays more, so I did one hour in each and counted every herb.</p>
+<p>**Mount Hyjal: 68g 92s**</p>
+<p>* 5 Black Lotus: 30g 22s</p>
+<p>* 8 Demonsage: 17g</p>
+<p>* 29 Dreamfoil: 10g 76s</p>
+<p>* 169 Mountain Silversage: 7g 94s</p>
+<p>* 4 Death Lotus: 2g 43s</p>
+<p>* 8 Stranglevine: 55s</p>
+<p>**Eastern Plaguelands: 55g 88s**</p>
+<p>* 4 Black Lotus: 21g 11s</p>
+<p>* 50 Dreamfoil: 19g 61s</p>
+<p>* 86 Plaguebloom: 7g 73s</p>
+<p>* 47 Arthas&#x27; Tears: 3g 65s</p>
+<p>* 38 Sungrass: 1g 99s</p>
+<p>* 31 Mountain Silversage: 1g 24s</p>
+<p>* The rest: about 54s</p>
+<p>Black Lotus is a big part of both. Without it, it&#x27;s about 38g vs 34g, so a lot closer than it looks.</p>
+<p>Prices are from my realm&#x27;s AH while I was recording. It&#x27;s only one hour per zone, so luck matters.</p>
+<p>I just started a YouTube channel, so if you want to see the full runs: https://youtu.be/zKaaKyDuAv0</p>
+<p>Where are you farming herbs right now?</p>
+<p><a href="https://www.reddit.com/r/woweconomy/comments/1yvrdcz/i_farmed_herbs_for_1_hour_in_hyjal_and_1_hour_in/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Farm suggestions for Herb/Skin</title>
+      <link>https://www.reddit.com/r/woweconomy/comments/1yucaaz/farm_suggestions_for_herbskin/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/woweconomy/comments/1yucaaz/farm_suggestions_for_herbskin/</guid>
+      <comments>https://www.reddit.com/r/woweconomy/comments/1yucaaz/farm_suggestions_for_herbskin/</comments>
+      <pubDate>Sat, 26 Dec 2026 22:28:13 +0000</pubDate>
+      <dc:creator>u/Powatokaa</dc:creator>
+      <category>Forever</category>
+      <description>I’m looking for a farm that I can take advantage of both professions herb and skinning
+
+What are you’re top farms and why ?
+
+Any suggestion is appreciated</description>
+      <content:encoded><![CDATA[<p>I’m looking for a farm that I can take advantage of both professions herb and skinning</p>
+<p>What are you’re top farms and why ?</p>
+<p>Any suggestion is appreciated</p>
+<p><a href="https://www.reddit.com/r/woweconomy/comments/1yucaaz/farm_suggestions_for_herbskin/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Upcoming event investment</title>
+      <link>https://www.reddit.com/r/woweconomy/comments/1yxqeak/upcoming_event_investment/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/woweconomy/comments/1yxqeak/upcoming_event_investment/</guid>
+      <comments>https://www.reddit.com/r/woweconomy/comments/1yxqeak/upcoming_event_investment/</comments>
+      <pubDate>Thu, 31 Dec 2026 00:44:00 +0000</pubDate>
+      <dc:creator>u/Firm_Ad9188</dc:creator>
+      <category>Forever</category>
+      <description>Well the lunar event will be here around 2-3 Februar any strategy’s to invest early on considering blizzard is lazy and won’t add or change any recepies/requirements? I haven’t played wow in decades so I’m not really sure if rough blaring powder or rune cloth will spike..</description>
+      <content:encoded><![CDATA[<p>Well the lunar event will be here around 2-3 Februar any strategy’s to invest early on considering blizzard is lazy and won’t add or change any recepies/requirements? I haven’t played wow in decades so I’m not really sure if rough blaring powder or rune cloth will spike..</p>
+<p><a href="https://www.reddit.com/r/woweconomy/comments/1yxqeak/upcoming_event_investment/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>do y'all vendor or AH dungeon greens</title>
+      <link>https://www.reddit.com/r/woweconomy/comments/1yuxj4o/do_yall_vendor_or_ah_dungeon_greens/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/woweconomy/comments/1yuxj4o/do_yall_vendor_or_ah_dungeon_greens/</guid>
+      <comments>https://www.reddit.com/r/woweconomy/comments/1yuxj4o/do_yall_vendor_or_ah_dungeon_greens/</comments>
+      <pubDate>Sun, 27 Dec 2026 17:16:15 +0000</pubDate>
+      <dc:creator>u/WallaceLongshanks</dc:creator>
+      <category>Forever</category>
+      <description>It seems like disenchanting arbitrage is kinda dead unless you are REALLY actively sniping shit. Unless it's a very desirable green affix are yall throwin them on the AH and hoping they sell? Eating the deposit sucks and it feels like it's probably about net even to just vendor.</description>
+      <content:encoded><![CDATA[<p>It seems like disenchanting arbitrage is kinda dead unless you are REALLY actively sniping shit. Unless it&#x27;s a very desirable green affix are yall throwin them on the AH and hoping they sell? Eating the deposit sucks and it feels like it&#x27;s probably about net even to just vendor.</p>
+<p><a href="https://www.reddit.com/r/woweconomy/comments/1yuxj4o/do_yall_vendor_or_ah_dungeon_greens/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Has Midnights quality change made patch cycle investing more difficult?</title>
+      <link>https://www.reddit.com/r/woweconomy/comments/1yzisly/has_midnights_quality_change_made_patch_cycle/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/woweconomy/comments/1yzisly/has_midnights_quality_change_made_patch_cycle/</guid>
+      <comments>https://www.reddit.com/r/woweconomy/comments/1yzisly/has_midnights_quality_change_made_patch_cycle/</comments>
+      <pubDate>Sat, 02 Jan 2027 09:09:25 +0000</pubDate>
+      <dc:creator>u/cohenaj1941</dc:creator>
+      <category>Retail</category>
+      <description>With 12.2 not too far away Im going over the numbers for 12.1 vs 10.1 to 11.2 of previous expansions to see what did well and could potentially be good for investing.  Overall 12.1 didnt really have some of the crazy price spikes we have seen in previous expansions and I think its the new quality system causing it.
+
+Data source for reference
+
+In the past when we had 3 qualities, usually Q1 was garbage, Q2 was used in limited amounts for concentration crafting and Q3 was the only way to mass produce Q3 consumables for most professions.
+
+Now looking at the data with the new 2 quality system, a good portion of items that actually saw gains when the raid released were Q1.  Many Q2 materials actually dropped in price after the raid released.  The market revenues of current content commodities Q1/Q2 are also much closer in size to each other in daily gold earned, while Q3 used to be massive in value compared to Q2.
+
+This was blizzards goal in Midnight, to make the lower quality materials more useful and balance the market.  However it was this instability that lead to that lead to crazy price spikes and decent gold making opportunities durring new raids releases.
+
+Share your own thoughts? Are you buying up materials for 12.2 or sitting this one out?</description>
+      <content:encoded><![CDATA[<p>With 12.2 not too far away Im going over the numbers for 12.1 vs 10.1 to 11.2 of previous expansions to see what did well and could potentially be good for investing.  Overall 12.1 didnt really have some of the crazy price spikes we have seen in previous expansions and I think its the new quality system causing it.</p>
+<p>Data source for reference</p>
+<p>In the past when we had 3 qualities, usually Q1 was garbage, Q2 was used in limited amounts for concentration crafting and Q3 was the only way to mass produce Q3 consumables for most professions.</p>
+<p>Now looking at the data with the new 2 quality system, a good portion of items that actually saw gains when the raid released were Q1.  Many Q2 materials actually dropped in price after the raid released.  The market revenues of current content commodities Q1/Q2 are also much closer in size to each other in daily gold earned, while Q3 used to be massive in value compared to Q2.</p>
+<p>This was blizzards goal in Midnight, to make the lower quality materials more useful and balance the market.  However it was this instability that lead to that lead to crazy price spikes and decent gold making opportunities durring new raids releases.</p>
+<p>Share your own thoughts? Are you buying up materials for 12.2 or sitting this one out?</p>
+<p><a href="https://www.reddit.com/r/woweconomy/comments/1yzisly/has_midnights_quality_change_made_patch_cycle/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Is the auction house based on the layer, the ruleset or all players in the region.</title>
+      <link>https://www.reddit.com/r/woweconomy/comments/1yuy8zj/is_the_auction_house_based_on_the_layer_the/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/woweconomy/comments/1yuy8zj/is_the_auction_house_based_on_the_layer_the/</guid>
+      <comments>https://www.reddit.com/r/woweconomy/comments/1yuy8zj/is_the_auction_house_based_on_the_layer_the/</comments>
+      <pubDate>Sun, 27 Dec 2026 17:46:47 +0000</pubDate>
+      <dc:creator>u/Btc_Hawker</dc:creator>
+      <category>Forever</category>
+      <description>I play on the "English 44" layer of PVP ruleset in the EU region.
+
+Is the auction house serving listings from all layers in my ruleset or just my layer? All rulesets or just PVP? I assume it has to be EU only?
+
+Thanks in advance.</description>
+      <content:encoded><![CDATA[<p>I play on the &quot;English 44&quot; layer of PVP ruleset in the EU region.</p>
+<p>Is the auction house serving listings from all layers in my ruleset or just my layer? All rulesets or just PVP? I assume it has to be EU only?</p>
+<p>Thanks in advance.</p>
+<p><a href="https://www.reddit.com/r/woweconomy/comments/1yuy8zj/is_the_auction_house_based_on_the_layer_the/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/trackers: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/trackers/top/?t=month</link>
+    <description>The highest-scoring posts on r/trackers over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/trackers</category>
+    <lastBuildDate>Sat, 02 Jan 2027 03:25:10 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/trackers/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Security incident at MyAnonMouse</title>
+      <link>https://www.reddit.com/r/trackers/comments/1yit0o5/security_incident_at_myanonmouse/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/trackers/comments/1yit0o5/security_incident_at_myanonmouse/</guid>
+      <comments>https://www.reddit.com/r/trackers/comments/1yit0o5/security_incident_at_myanonmouse/</comments>
+      <pubDate>Sat, 12 Dec 2026 02:25:30 +0000</pubDate>
+      <dc:creator>u/ScorchedWonderer</dc:creator>
+      <category>General Question</category>
+      <description>On the 9th of December 2026, our Devs interrupted a SQL injection attack on MaM, which appeared to be AI generated &amp; executed and they gained access to some information on MaM before the attack was blocked.We have already taken action to protect the site from future attacks. We will not be providing specific information about the attack, our mitigation, or defenses.
+
+We will say up front, that we believe your username, email address, password and passkey are secure. This information was not accessed.However, a portion of User ID's and historical IP data may have been accessed. We cannot provide a list of impacted ID's. However, we immediately moved to hide user ID's on site, so that you aren't linked. As a result, we are offering a once off, username change to members who joined before the 10th of December 2026. You can request a once off username change here for the next 6 months. Username changes will be reviewed before they are approved, and will not be immediately visible.
+
+Outside of the above, the only other information was accessed:A count of the number of users - which we already make available on our Home Page to membersSome metadata for torrents - that is already publicly visible to users. Uploader information was not available and was notaccessed.Our Devs are continuing remediation work, and this will continue for an extended period. Parts of the site may be interrupted/ unavailable during this work - we thank you for your patience during this time.
+
+NOTE: I AM NOT STAFF JUST PASSING THE MESSAGE</description>
+      <content:encoded><![CDATA[<p>On the 9th of December 2026, our Devs interrupted a SQL injection attack on MaM, which appeared to be AI generated &amp; executed and they gained access to some information on MaM before the attack was blocked.We have already taken action to protect the site from future attacks. We will not be providing specific information about the attack, our mitigation, or defenses.</p>
+<p>We will say up front, that we believe your username, email address, password and passkey are secure. This information was not accessed.However, a portion of User ID&#x27;s and historical IP data may have been accessed. We cannot provide a list of impacted ID&#x27;s. However, we immediately moved to hide user ID&#x27;s on site, so that you aren&#x27;t linked. As a result, we are offering a once off, username change to members who joined before the 10th of December 2026. You can request a once off username change here for the next 6 months. Username changes will be reviewed before they are approved, and will not be immediately visible.</p>
+<p>Outside of the above, the only other information was accessed:A count of the number of users - which we already make available on our Home Page to membersSome metadata for torrents - that is already publicly visible to users. Uploader information was not available and was notaccessed.Our Devs are continuing remediation work, and this will continue for an extended period. Parts of the site may be interrupted/ unavailable during this work - we thank you for your patience during this time.</p>
+<p>NOTE: I AM NOT STAFF JUST PASSING THE MESSAGE</p>
+<p><a href="https://www.reddit.com/r/trackers/comments/1yit0o5/security_incident_at_myanonmouse/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>MaM is more important now than ever...</title>
+      <link>https://www.reddit.com/r/trackers/comments/1ymmodi/mam_is_more_important_now_than_ever/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/trackers/comments/1ymmodi/mam_is_more_important_now_than_ever/</guid>
+      <comments>https://www.reddit.com/r/trackers/comments/1ymmodi/mam_is_more_important_now_than_ever/</comments>
+      <pubDate>Wed, 16 Dec 2026 22:35:04 +0000</pubDate>
+      <dc:creator>u/calmingrun</dc:creator>
+      <category>General Discussion</category>
+      <description>Title Edit: RIP anna's</description>
+      <content:encoded><![CDATA[<p>Title Edit: RIP anna&#x27;s</p>
+<p><a href="https://www.reddit.com/r/trackers/comments/1ymmodi/mam_is_more_important_now_than_ever/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Almost 2 years of development: Arcadia v1.0 is released!</title>
+      <link>https://www.reddit.com/r/trackers/comments/1yot0r6/almost_2_years_of_development_arcadia_v10_is/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/trackers/comments/1yot0r6/almost_2_years_of_development_arcadia_v10_is/</guid>
+      <comments>https://www.reddit.com/r/trackers/comments/1yot0r6/almost_2_years_of_development_arcadia_v10_is/</comments>
+      <pubDate>Sat, 19 Dec 2026 17:32:20 +0000</pubDate>
+      <dc:creator>u/AntonioKarot</dc:creator>
+      <category>Announcement!</category>
+      <description>TLDR: Arcadia is a torrent site and tracker platform that anyone can host. It got its first official release, lots of changes and improvements since its last progress report. Two sites have been using it for 1 year. A demo is available.
+
+Github repo
+
+Github repo
+
+Demo
+
+Demo
+
+Discord server / Matrix Bridge
+
+Discord server / Matrix Bridge
+
+The backstory
+
+I started developing Arcadia back in February of 2025, after putting this project back multiple times.
+
+The goal was to get better at Rust (the programming language) and build a platform that picks the good aspects of the existing ones (mainly Gazelle and Unit3d), leaves the not-so-good ones, and add more greatness to it. I wanted a single place that can handle any content type (movies, tv shows, books, music, software, etc.) with as much detail as possible, thus allowing for highly curated and organized libraries.
+
+The project started with me alone, then some people jumped in, helping me getting started with strong foundations. A few stuck to my mind: diceypotato, shahoob, ppoliani and bees, thank you again guys! Then life goes on, people come and go, but I stayed, knowing that this project has a big potential.
+
+A lot of feedback was given by the people following the project (thanks again yall!) which greatly helped steering the efforts where they were needed and polishing the rough edges. That doesn't mean Arcadia is perfect, far from it. I am well aware that other software went through more years of development and battle testing. However, I believe that the tools we have in our modern days help progress faster, with even more safety, which will hopefully bring Arcadia where people want it.
+
+Arcadia is far from done, feature requests (and bug reports) are welcome, but I believe it has reached a stable enough and feature-rich enough state to deserve its first release.
+
+If you tried Arcadia in the past, give it a go again. Lots of things were improved, both for the end user and for the hoster. Special mention for wasserrutschentester for his clever ideas and help in the recent weeks.
+
+I'm incredibly proud of having gotten this far, and really hope that people will pick it up and host great places on the internet.
+
+Now go, try it out, join the discord server, play with it, ask me questions, and have fun!
+
+Some technical bits
+
+Of course, LLMs became more reliable along the way, and I tried to make a good use of them. However, I learned programming 7 years ago, it's my daily job, and a lot of care is given to the code that lands; both with my eyeballs and lots of deterministic tools/linters/tests.
+
+Arcadia uses strict and strongly-typed languages (Rust and Typescript), which sweeps away a big amount of potential bugs and issues before any user interacts with it. (almost) All sql queries are checked at compile-time and the REST API is fully typed. This buys us some peace of mind as development goes.
+
+This is my Christmas present to you all, enjoy!
+
+Testimonies:
+
+Its crazy it really makes me want to join every torrent site that uses it
+
+Its crazy it really makes me want to join every torrent site that uses it
+
+Look smooth as fuck. Expected since it was great even then
+
+Look smooth as fuck. Expected since it was great even then
+
+Incroyable
+
+Incroyable
+
+This should be used to fill the voids we have in the torrent realm, like, a well-organized book site?
+
+This should be used to fill the voids we have in the torrent realm, like, a well-organized book site?</description>
+      <content:encoded><![CDATA[<p>TLDR: Arcadia is a torrent site and tracker platform that anyone can host. It got its first official release, lots of changes and improvements since its last progress report. Two sites have been using it for 1 year. A demo is available.</p>
+<p>Github repo</p>
+<p>Github repo</p>
+<p>Demo</p>
+<p>Demo</p>
+<p>Discord server / Matrix Bridge</p>
+<p>Discord server / Matrix Bridge</p>
+<p>The backstory</p>
+<p>I started developing Arcadia back in February of 2025, after putting this project back multiple times.</p>
+<p>The goal was to get better at Rust (the programming language) and build a platform that picks the good aspects of the existing ones (mainly Gazelle and Unit3d), leaves the not-so-good ones, and add more greatness to it. I wanted a single place that can handle any content type (movies, tv shows, books, music, software, etc.) with as much detail as possible, thus allowing for highly curated and organized libraries.</p>
+<p>The project started with me alone, then some people jumped in, helping me getting started with strong foundations. A few stuck to my mind: diceypotato, shahoob, ppoliani and bees, thank you again guys! Then life goes on, people come and go, but I stayed, knowing that this project has a big potential.</p>
+<p>A lot of feedback was given by the people following the project (thanks again yall!) which greatly helped steering the efforts where they were needed and polishing the rough edges. That doesn&#x27;t mean Arcadia is perfect, far from it. I am well aware that other software went through more years of development and battle testing. However, I believe that the tools we have in our modern days help progress faster, with even more safety, which will hopefully bring Arcadia where people want it.</p>
+<p>Arcadia is far from done, feature requests (and bug reports) are welcome, but I believe it has reached a stable enough and feature-rich enough state to deserve its first release.</p>
+<p>If you tried Arcadia in the past, give it a go again. Lots of things were improved, both for the end user and for the hoster. Special mention for wasserrutschentester for his clever ideas and help in the recent weeks.</p>
+<p>I&#x27;m incredibly proud of having gotten this far, and really hope that people will pick it up and host great places on the internet.</p>
+<p>Now go, try it out, join the discord server, play with it, ask me questions, and have fun!</p>
+<p>Some technical bits</p>
+<p>Of course, LLMs became more reliable along the way, and I tried to make a good use of them. However, I learned programming 7 years ago, it&#x27;s my daily job, and a lot of care is given to the code that lands; both with my eyeballs and lots of deterministic tools/linters/tests.</p>
+<p>Arcadia uses strict and strongly-typed languages (Rust and Typescript), which sweeps away a big amount of potential bugs and issues before any user interacts with it. (almost) All sql queries are checked at compile-time and the REST API is fully typed. This buys us some peace of mind as development goes.</p>
+<p>This is my Christmas present to you all, enjoy!</p>
+<p>Testimonies:</p>
+<p>Its crazy it really makes me want to join every torrent site that uses it</p>
+<p>Its crazy it really makes me want to join every torrent site that uses it</p>
+<p>Look smooth as fuck. Expected since it was great even then</p>
+<p>Look smooth as fuck. Expected since it was great even then</p>
+<p>Incroyable</p>
+<p>Incroyable</p>
+<p>This should be used to fill the voids we have in the torrent realm, like, a well-organized book site?</p>
+<p>This should be used to fill the voids we have in the torrent realm, like, a well-organized book site?</p>
+<p><a href="https://www.reddit.com/r/trackers/comments/1yot0r6/almost_2_years_of_development_arcadia_v10_is/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>If you received an unsolicited invite to TVTorrents.me, be careful. It's just RevolutionTT again</title>
+      <link>https://www.reddit.com/r/trackers/comments/1yfx6l5/if_you_received_an_unsolicited_invite_to/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/trackers/comments/1yfx6l5/if_you_received_an_unsolicited_invite_to/</guid>
+      <comments>https://www.reddit.com/r/trackers/comments/1yfx6l5/if_you_received_an_unsolicited_invite_to/</comments>
+      <pubDate>Tue, 08 Dec 2026 13:21:51 +0000</pubDate>
+      <dc:creator>u/elsewen</dc:creator>
+      <category>General</category>
+      <description>Just got a spam email inviting me to this cool new tracker, TVTorrents.me:
+
+A new private tracker joins the torrent community
+    
+      TVTorrents.me is back, in memory of the beast TVTorrents that went offline January 5, 2015.
+    
+      TV only. Ratio-based. Free signup with an instant account, and new episodes uploaded within minutes of release.
+
+A new private tracker joins the torrent community
+
+TVTorrents.me is back, in memory of the beast TVTorrents that went offline January 5, 2015.
+
+TV only. Ratio-based. Free signup with an instant account, and new episodes uploaded within minutes of release.
+
+Only problem, it was sent to an email address that I used exclusively on what formerly was RevolutionTT and nowhere else.
+
+So, it's the same people who took over RTT. They say it's free, but you can most likely expect the same brand of e-begging and paywalling.</description>
+      <content:encoded><![CDATA[<p>Just got a spam email inviting me to this cool new tracker, TVTorrents.me:</p>
+<p>A new private tracker joins the torrent community
+    
+      TVTorrents.me is back, in memory of the beast TVTorrents that went offline January 5, 2015.
+    
+      TV only. Ratio-based. Free signup with an instant account, and new episodes uploaded within minutes of release.</p>
+<p>A new private tracker joins the torrent community</p>
+<p>TVTorrents.me is back, in memory of the beast TVTorrents that went offline January 5, 2015.</p>
+<p>TV only. Ratio-based. Free signup with an instant account, and new episodes uploaded within minutes of release.</p>
+<p>Only problem, it was sent to an email address that I used exclusively on what formerly was RevolutionTT and nowhere else.</p>
+<p>So, it&#x27;s the same people who took over RTT. They say it&#x27;s free, but you can most likely expect the same brand of e-begging and paywalling.</p>
+<p><a href="https://www.reddit.com/r/trackers/comments/1yfx6l5/if_you_received_an_unsolicited_invite_to/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Donation update for PTP and BTN</title>
+      <link>https://www.reddit.com/r/trackers/comments/1ycs7ej/donation_update_for_ptp_and_btn/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/trackers/comments/1ycs7ej/donation_update_for_ptp_and_btn/</guid>
+      <comments>https://www.reddit.com/r/trackers/comments/1ycs7ej/donation_update_for_ptp_and_btn/</comments>
+      <pubDate>Fri, 04 Dec 2026 16:17:19 +0000</pubDate>
+      <dc:creator>u/Spinmoon</dc:creator>
+      <category>General Discussion</category>
+      <description>PTP has reached about a third of its donation goal in each of the past three months. BTN was also well short of its goal when I checked near the end of November.
+
+It’s easy to forget that these sites have server bills every month. If you use them regularly and have a little to spare, consider chipping in through the tracker’s donation page.</description>
+      <content:encoded><![CDATA[<p>PTP has reached about a third of its donation goal in each of the past three months. BTN was also well short of its goal when I checked near the end of November.</p>
+<p>It’s easy to forget that these sites have server bills every month. If you use them regularly and have a little to spare, consider chipping in through the tracker’s donation page.</p>
+<p><a href="https://www.reddit.com/r/trackers/comments/1ycs7ej/donation_update_for_ptp_and_btn/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>debasement of BHD</title>
+      <link>https://www.reddit.com/r/trackers/comments/1ybku2z/debasement_of_bhd/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/trackers/comments/1ybku2z/debasement_of_bhd/</guid>
+      <comments>https://www.reddit.com/r/trackers/comments/1ybku2z/debasement_of_bhd/</comments>
+      <pubDate>Thu, 03 Dec 2026 04:36:54 +0000</pubDate>
+      <dc:creator>u/folkov</dc:creator>
+      <description>last month management complained, that they don't have funds to run tracker.... Community donated enough for next 6 months...
+
+Yesterday management told, that they will not waste their time for stupid things like "advent calendars" Reason: too much work!
+
+One of the Best trackers, but something went wrong upstairs.</description>
+      <content:encoded><![CDATA[<p>last month management complained, that they don&#x27;t have funds to run tracker.... Community donated enough for next 6 months...</p>
+<p>Yesterday management told, that they will not waste their time for stupid things like &quot;advent calendars&quot; Reason: too much work!</p>
+<p>One of the Best trackers, but something went wrong upstairs.</p>
+<p><a href="https://www.reddit.com/r/trackers/comments/1ybku2z/debasement_of_bhd/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Reached Elite TM on Red just days before my 10th anniversary on the site</title>
+      <link>https://www.reddit.com/r/trackers/comments/1yhwh0y/reached_elite_tm_on_red_just_days_before_my_10th/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/trackers/comments/1yhwh0y/reached_elite_tm_on_red_just_days_before_my_10th/</guid>
+      <comments>https://www.reddit.com/r/trackers/comments/1yhwh0y/reached_elite_tm_on_red_just_days_before_my_10th/</comments>
+      <pubDate>Thu, 10 Dec 2026 23:17:12 +0000</pubDate>
+      <dc:creator>u/Feral_Witchchild</dc:creator>
+      <category>RED Discussion</category>
+      <description>Feels good man. Just don't have anyone to celebrate this with. My stats...https://imglink.cc/cdn/ABhFNYcY2z.png
+
+No I can't invite you.</description>
+      <content:encoded><![CDATA[<p>Feels good man. Just don&#x27;t have anyone to celebrate this with. My stats...https://imglink.cc/cdn/ABhFNYcY2z.png</p>
+<p>No I can&#x27;t invite you.</p>
+<p><a href="https://www.reddit.com/r/trackers/comments/1yhwh0y/reached_elite_tm_on_red_just_days_before_my_10th/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>HostingByDesign Pwned Again</title>
+      <link>https://www.reddit.com/r/trackers/comments/1ys66l1/hostingbydesign_pwned_again/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/trackers/comments/1ys66l1/hostingbydesign_pwned_again/</guid>
+      <comments>https://www.reddit.com/r/trackers/comments/1ys66l1/hostingbydesign_pwned_again/</comments>
+      <pubDate>Wed, 23 Dec 2026 22:40:58 +0000</pubDate>
+      <dc:creator>u/aethermar</dc:creator>
+      <description>TLDR: The HBD-generated root passwords and keys were compromised. If you took basic security measures and deleted/changed the root password and disabled root logon it doesn't sound like you're affected. Hashed client passwords were leaked and they recommend you change those. Sounds like some really unlucky dudes may have had their payment info stolen
+
+Email from HBD:
+
+On 21 and 22 December 2026, an attacker copied data from our customer database, including server passwords. Please change the root or administrator password of this server today:
+
+Server:
+IP address:
+Product:
+
+Did you change the password yourself after we delivered the server? Then we do not have the new one, unless you sent it to us in a ticket. Did you reinstall the server through our panel since 15 December? Then the new password was possibly copied too, so change it again.
+
+What you need to do
+
+Change the root or administrator password. Use a new password that you do not use anywhere else.
+Check who can log in. On Linux, look at /root/.ssh/authorized_keys and at the same file of other users. Remove every key that you do not recognise, also keys from us.
+Check for logins that you do not recognise since 21 December, for example with the command: last -i
+Change the password everywhere else where you used it.
+Replace passwords and keys that you sent us in a ticket.
+Change the password of your client area and turn on two-factor authentication: https://my.hostingby.design/
+
+Did you find something suspicious? Then reinstall the server from a clean image and restore only your data. An attacker with root access can hide well.
+
+We cannot do this for you. Your server is unmanaged, so we do not log in to it without your permission. If you need help, open a ticket.
+
+What data was copied
+
+The hostname, IP address and username of your server, and the password that we stored for it. This is normally the password from delivery.
+Your name, address, email address and phone number
+Your invoices, support tickets and the emails that we sent you
+The password of your client area, in a protected (hashed) form
+
+Did you pay by card? Most card details are kept by the payment provider. If your card number was in the data, we will contact you separately.
+
+Be careful with messages in our name
+
+The attacker can use your data to send convincing emails. We never ask for your password by email, phone or chat. If you are not sure about a link, do not click it. Go to our website yourself.
+
+Questions? Open a ticket in the client area. Please do not reply to this email, because nobody reads this address. For questions about your personal data, contact support@hostingby.design
+
+We are sorry that this happened and that we have to ask this of you just before the holidays.
+
+Kind regards, The hostingby.design team</description>
+      <content:encoded><![CDATA[<p>TLDR: The HBD-generated root passwords and keys were compromised. If you took basic security measures and deleted/changed the root password and disabled root logon it doesn&#x27;t sound like you&#x27;re affected. Hashed client passwords were leaked and they recommend you change those. Sounds like some really unlucky dudes may have had their payment info stolen</p>
+<p>Email from HBD:</p>
+<p>On 21 and 22 December 2026, an attacker copied data from our customer database, including server passwords. Please change the root or administrator password of this server today:</p>
+<p>Server:
+IP address:
+Product:</p>
+<p>Did you change the password yourself after we delivered the server? Then we do not have the new one, unless you sent it to us in a ticket. Did you reinstall the server through our panel since 15 December? Then the new password was possibly copied too, so change it again.</p>
+<p>What you need to do</p>
+<p>Change the root or administrator password. Use a new password that you do not use anywhere else.
+Check who can log in. On Linux, look at /root/.ssh/authorized_keys and at the same file of other users. Remove every key that you do not recognise, also keys from us.
+Check for logins that you do not recognise since 21 December, for example with the command: last -i
+Change the password everywhere else where you used it.
+Replace passwords and keys that you sent us in a ticket.
+Change the password of your client area and turn on two-factor authentication: https://my.hostingby.design/</p>
+<p>Did you find something suspicious? Then reinstall the server from a clean image and restore only your data. An attacker with root access can hide well.</p>
+<p>We cannot do this for you. Your server is unmanaged, so we do not log in to it without your permission. If you need help, open a ticket.</p>
+<p>What data was copied</p>
+<p>The hostname, IP address and username of your server, and the password that we stored for it. This is normally the password from delivery.
+Your name, address, email address and phone number
+Your invoices, support tickets and the emails that we sent you
+The password of your client area, in a protected (hashed) form</p>
+<p>Did you pay by card? Most card details are kept by the payment provider. If your card number was in the data, we will contact you separately.</p>
+<p>Be careful with messages in our name</p>
+<p>The attacker can use your data to send convincing emails. We never ask for your password by email, phone or chat. If you are not sure about a link, do not click it. Go to our website yourself.</p>
+<p>Questions? Open a ticket in the client area. Please do not reply to this email, because nobody reads this address. For questions about your personal data, contact support@hostingby.design</p>
+<p>We are sorry that this happened and that we have to ask this of you just before the holidays.</p>
+<p>Kind regards, The hostingby.design team</p>
+<p><a href="https://www.reddit.com/r/trackers/comments/1ys66l1/hostingbydesign_pwned_again/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Freeleech Tokens on RED</title>
+      <link>https://www.reddit.com/r/trackers/comments/1ycxmm5/freeleech_tokens_on_red/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/trackers/comments/1ycxmm5/freeleech_tokens_on_red/</guid>
+      <comments>https://www.reddit.com/r/trackers/comments/1ycxmm5/freeleech_tokens_on_red/</comments>
+      <pubDate>Fri, 04 Dec 2026 19:52:57 +0000</pubDate>
+      <dc:creator>u/CakekaC</dc:creator>
+      <description>Just a heads up, RED is giving out freeleech tokens for their 10 year celebration.</description>
+      <content:encoded><![CDATA[<p>Just a heads up, RED is giving out freeleech tokens for their 10 year celebration.</p>
+<p><a href="https://www.reddit.com/r/trackers/comments/1ycxmm5/freeleech_tokens_on_red/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Which trackers do you consider high tier, and what sets them apart?</title>
+      <link>https://www.reddit.com/r/trackers/comments/1yxmtp0/which_trackers_do_you_consider_high_tier_and_what/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/trackers/comments/1yxmtp0/which_trackers_do_you_consider_high_tier_and_what/</guid>
+      <comments>https://www.reddit.com/r/trackers/comments/1yxmtp0/which_trackers_do_you_consider_high_tier_and_what/</comments>
+      <pubDate>Wed, 30 Dec 2026 22:07:25 +0000</pubDate>
+      <dc:creator>u/Hani7007</dc:creator>
+      <description>I'm fairly new to private trackers and mostly use TorrentLeech and MAM so far.
+
+Which trackers would you call high tier, and what actually makes them better than something like TorrentLeech in everyday use? Is it mostly quality and retention, or is there more to it?
+
+Not asking for invites, just curious.</description>
+      <content:encoded><![CDATA[<p>I&#x27;m fairly new to private trackers and mostly use TorrentLeech and MAM so far.</p>
+<p>Which trackers would you call high tier, and what actually makes them better than something like TorrentLeech in everyday use? Is it mostly quality and retention, or is there more to it?</p>
+<p>Not asking for invites, just curious.</p>
+<p><a href="https://www.reddit.com/r/trackers/comments/1yxmtp0/which_trackers_do_you_consider_high_tier_and_what/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

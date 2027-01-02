@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/smallbusiness: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/smallbusiness/top/?t=month</link>
+    <description>The highest-scoring posts on r/smallbusiness over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/smallbusiness</category>
+    <lastBuildDate>Sat, 02 Jan 2027 06:00:43 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/smallbusiness/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Our small business (12 employees, $3 million annual) just had a horrifying realization about what we're being charged for merchant services.</title>
+      <link>https://www.reddit.com/r/smallbusiness/comments/1yhi2pq/our_small_business_12_employees_3_million_annual/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/smallbusiness/comments/1yhi2pq/our_small_business_12_employees_3_million_annual/</guid>
+      <comments>https://www.reddit.com/r/smallbusiness/comments/1yhi2pq/our_small_business_12_employees_3_million_annual/</comments>
+      <pubDate>Thu, 10 Dec 2026 12:56:37 +0000</pubDate>
+      <dc:creator>u/eracer1111</dc:creator>
+      <description>I'll try to keep this brief, but there's a lot going on.
+
+Last week my boss asked me to find out who debited our checking acoount $12,865 in October.It was our merchant services payment processor.
+
+We didn't freak out about it since we do a fair amount of large CC payments.  But I decided to dig into it further and now we are freaking out.  Why?
+
+We took in $77,000 that month, and if you do the math (based on our naive belief that we were getting charged 2.5% for Visa/MC, and 3.5% for Amex) it should have been around $2,600 in transaction fees - not $12,865.  There are other fees, of course, so that October debit would be closer to $3,000.  Still a LONG way from $12,865...
+
+I called our payment processor, and they told me a couple of disturbing things:
+
+We are charged 13% per transaction.  Imagine my shock.
+
+We are charged 13% per transaction.  Imagine my shock.
+
+Rate increases have been communicated on our monthly statements, and were accepted when we signed the contract.
+
+Rate increases have been communicated on our monthly statements, and were accepted when we signed the contract.
+
+I'm in the middle of gathering data about what we've been charged every month over the last 4 years.  I've seen the rate increase notifications mentioned on the monthly statements.  Apparently neither our bookkeeper nor our accountant ever noticed those.  They also never correlated our monthly fees with revenue.  The bookkeeper showed me a report she does every month that shows what we paid, but not as a percentage of revenue.  So no one ever noticed the huge transaction fee percentage.
+
+Other fees I've learned we've been paying:
+
+- $499 "Annual Infrastructure Upgrade Fee."  What??
+
+- $599 "Annual System Enhancement Fee". What??
+
+- $99 Monthly "PCI Non-compliance Fee."  This one is on me.  I was tasked with the PCI compliance survey, and did not fill it out.  At the time our terminal was on a dedicated phone line, but shortly thereafter the company sent us a networked terminal.  I failed to understand that PCI compliance was now a reality, and it never dawned on me that we'd be fined for non-compliance.  Again, neither the bookkeeper nor accountant asked me to investigate that fine listed on every monthly statement.
+
+We all remained unaware of so many things.
+
+Our salespeople are charged 4% for accepting a credit card, and they've been passing that cost on to their clients.  So the company has been losing 9% profit every month we've been charged 13%.The salespeople won't be backcharged for previous transactions, but going forward we need to make some changes, because this is (obviously) unsustainable.  It's either that, or stop taking credit cards.  We can't do that, because we do a lot of government sales, and many of them require the use P-card (credit card) payment.
+
+We could demand Net 30 ACH payments, but that carries with it a set of risks for both parties.
+
+So what can be done?
+
+Find a new payment processing firm.  What we are being charged is all legal, and we failed to notice it happening.  It's theft, IMO, but it's legal theft.
+
+Find a new payment processing firm.  What we are being charged is all legal, and we failed to notice it happening.  It's theft, IMO, but it's legal theft.
+
+Do whatever is necessary to ensure PCI compliance.  That's on me.
+
+Do whatever is necessary to ensure PCI compliance.  That's on me.
+
+Recognize that we failed as a team to focus on our merchant services monthly statements.
+
+Recognize that we failed as a team to focus on our merchant services monthly statements.
+
+Take this as a cautionary warning.  Know what you are actually being charged by your payment processor every single month.  Don't assume anything.
+
+EDIT: Here's some actual data:</description>
+      <content:encoded><![CDATA[<p>I&#x27;ll try to keep this brief, but there&#x27;s a lot going on.</p>
+<p>Last week my boss asked me to find out who debited our checking acoount $12,865 in October.It was our merchant services payment processor.</p>
+<p>We didn&#x27;t freak out about it since we do a fair amount of large CC payments.  But I decided to dig into it further and now we are freaking out.  Why?</p>
+<p>We took in $77,000 that month, and if you do the math (based on our naive belief that we were getting charged 2.5% for Visa/MC, and 3.5% for Amex) it should have been around $2,600 in transaction fees - not $12,865.  There are other fees, of course, so that October debit would be closer to $3,000.  Still a LONG way from $12,865...</p>
+<p>I called our payment processor, and they told me a couple of disturbing things:</p>
+<p>We are charged 13% per transaction.  Imagine my shock.</p>
+<p>We are charged 13% per transaction.  Imagine my shock.</p>
+<p>Rate increases have been communicated on our monthly statements, and were accepted when we signed the contract.</p>
+<p>Rate increases have been communicated on our monthly statements, and were accepted when we signed the contract.</p>
+<p>I&#x27;m in the middle of gathering data about what we&#x27;ve been charged every month over the last 4 years.  I&#x27;ve seen the rate increase notifications mentioned on the monthly statements.  Apparently neither our bookkeeper nor our accountant ever noticed those.  They also never correlated our monthly fees with revenue.  The bookkeeper showed me a report she does every month that shows what we paid, but not as a percentage of revenue.  So no one ever noticed the huge transaction fee percentage.</p>
+<p>Other fees I&#x27;ve learned we&#x27;ve been paying:</p>
+<p>- $499 &quot;Annual Infrastructure Upgrade Fee.&quot;  What??</p>
+<p>- $599 &quot;Annual System Enhancement Fee&quot;. What??</p>
+<p>- $99 Monthly &quot;PCI Non-compliance Fee.&quot;  This one is on me.  I was tasked with the PCI compliance survey, and did not fill it out.  At the time our terminal was on a dedicated phone line, but shortly thereafter the company sent us a networked terminal.  I failed to understand that PCI compliance was now a reality, and it never dawned on me that we&#x27;d be fined for non-compliance.  Again, neither the bookkeeper nor accountant asked me to investigate that fine listed on every monthly statement.</p>
+<p>We all remained unaware of so many things.</p>
+<p>Our salespeople are charged 4% for accepting a credit card, and they&#x27;ve been passing that cost on to their clients.  So the company has been losing 9% profit every month we&#x27;ve been charged 13%.The salespeople won&#x27;t be backcharged for previous transactions, but going forward we need to make some changes, because this is (obviously) unsustainable.  It&#x27;s either that, or stop taking credit cards.  We can&#x27;t do that, because we do a lot of government sales, and many of them require the use P-card (credit card) payment.</p>
+<p>We could demand Net 30 ACH payments, but that carries with it a set of risks for both parties.</p>
+<p>So what can be done?</p>
+<p>Find a new payment processing firm.  What we are being charged is all legal, and we failed to notice it happening.  It&#x27;s theft, IMO, but it&#x27;s legal theft.</p>
+<p>Find a new payment processing firm.  What we are being charged is all legal, and we failed to notice it happening.  It&#x27;s theft, IMO, but it&#x27;s legal theft.</p>
+<p>Do whatever is necessary to ensure PCI compliance.  That&#x27;s on me.</p>
+<p>Do whatever is necessary to ensure PCI compliance.  That&#x27;s on me.</p>
+<p>Recognize that we failed as a team to focus on our merchant services monthly statements.</p>
+<p>Recognize that we failed as a team to focus on our merchant services monthly statements.</p>
+<p>Take this as a cautionary warning.  Know what you are actually being charged by your payment processor every single month.  Don&#x27;t assume anything.</p>
+<p>EDIT: Here&#x27;s some actual data:</p>
+<p><a href="https://www.reddit.com/r/smallbusiness/comments/1yhi2pq/our_small_business_12_employees_3_million_annual/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>if your website has no prices at all, i just assume it's expensive and close the tab</title>
+      <link>https://www.reddit.com/r/smallbusiness/comments/1ygpb2v/if_your_website_has_no_prices_at_all_i_just/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/smallbusiness/comments/1ygpb2v/if_your_website_has_no_prices_at_all_i_just/</guid>
+      <comments>https://www.reddit.com/r/smallbusiness/comments/1ygpb2v/if_your_website_has_no_prices_at_all_i_just/</comments>
+      <pubDate>Wed, 09 Dec 2026 12:51:23 +0000</pubDate>
+      <dc:creator>u/tiatriesthings</dc:creator>
+      <description>i get that every job is different, but even a "starting at" number or a rough range would keep me on the page. when there's nothing i assume the worst and go to the next one. owners, is there a reason you don't post prices, or is it more that you don't want to get locked in.</description>
+      <content:encoded><![CDATA[<p>i get that every job is different, but even a &quot;starting at&quot; number or a rough range would keep me on the page. when there&#x27;s nothing i assume the worst and go to the next one. owners, is there a reason you don&#x27;t post prices, or is it more that you don&#x27;t want to get locked in.</p>
+<p><a href="https://www.reddit.com/r/smallbusiness/comments/1ygpb2v/if_your_website_has_no_prices_at_all_i_just/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I'm on the ground in Shenzhen around the manufacturing scene. Here are 4 ways US small businesses keep getting burned on Alibaba.</title>
+      <link>https://www.reddit.com/r/smallbusiness/comments/1yyvdyt/im_on_the_ground_in_shenzhen_around_the/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/smallbusiness/comments/1yyvdyt/im_on_the_ground_in_shenzhen_around_the/</guid>
+      <comments>https://www.reddit.com/r/smallbusiness/comments/1yyvdyt/im_on_the_ground_in_shenzhen_around_the/</comments>
+      <pubDate>Fri, 01 Jan 2027 14:18:57 +0000</pubDate>
+      <dc:creator>u/Infamous-Passage220</dc:creator>
+      <description>My partner is based in the US and I spend my time on the ground in Shenzhen around the local manufacturing and hardware ecosystem. Watching how small US businesses try to source directly from China, I keep seeing the exact same four mistakes eat up people's margins—usually right after they wire their first deposit.
+    
+      Figured I'd share a quick reality check from this side of the Pacific:
+    
+      1. Assuming an Alibaba "Gold Supplier" is an actual factory A huge chunk of profiles with factory photos are 3-person trading offices marking up quotes by 15–30%. Two fast ways to check: ask for their Chinese business license and look at the registered address (if it's "Room 1408, Building B" in a downtown office tower, it's not a factory), and ask for an unscheduled 2-minute live video call walking from the office onto the production floor. Real factories don't flinch at this; middlemen always have an excuse.
+    
+      2. The "Golden Sample" bait-and-switch Your pre-production sample looks great because a senior tech hand-built it or they outsourced it to a better shop. Then mass production arrives with cheaper plastic, sloppy tolerances, or thin packaging. Never wire the final 70% balance based on factory-sent photos. Keep a physical "golden sample" and pay $200–$300 for an independent pre-shipment inspection against that exact spec before the goods leave the factory floor.
+    
+      3. Paying for custom molds you don't legally own If you pay $3k–$10k for injection molds or custom tooling, don't assume you can take them with you if the relationship goes south. Unless your contract explicitly states mold ownership, requires them to stamp your company name/serial on the steel, and spells out return terms in Chinese and English, factories will often refuse to release the mold—or hit you with a "storage/maintenance fee" to hold it hostage.
+    
+      4. Chasing the biggest factory on a small order If your first run is 300–1,000 units ($5k–$25k), pitching a massive tier-1 factory usually backfires. Even if they accept your deposit, you are bottom-priority filler work—your timeline will slip first, or they'll quietly subcontract your batch to a worse workshop down the street. Match your order size to a smaller, hungrier factory where a $15k order actually matters to the owner.
+    
+      Not selling anything here—just figured this might save someone an expensive headache.
+    
+      If you're currently trying to source a product, stuck on an Alibaba quote that feels off, or wondering whether a custom idea can realistically be made at a low MOQ, drop the product type, rough quantity, and specs/quote in the comments. Happy to give you a blunt sanity check based on what things actually cost out here.
+
+My partner is based in the US and I spend my time on the ground in Shenzhen around the local manufacturing and hardware ecosystem. Watching how small US businesses try to source directly from China, I keep seeing the exact same four mistakes eat up people's margins—usually right after they wire their first deposit.
+
+Figured I'd share a quick reality check from this side of the Pacific:
+
+1. Assuming an Alibaba "Gold Supplier" is an actual factory A huge chunk of profiles with factory photos are 3-person trading offices marking up quotes by 15–30%. Two fast ways to check: ask for their Chinese business license and look at the registered address (if it's "Room 1408, Building B" in a downtown office tower, it's not a factory), and ask for an unscheduled 2-minute live video call walking from the office onto the production floor. Real factories don't flinch at this; middlemen always have an excuse.
+
+2. The "Golden Sample" bait-and-switch Your pre-production sample looks great because a senior tech hand-built it or they outsourced it to a better shop. Then mass production arrives with cheaper plastic, sloppy tolerances, or thin packaging. Never wire the final 70% balance based on factory-sent photos. Keep a physical "golden sample" and pay $200–$300 for an independent pre-shipment inspection against that exact spec before the goods leave the factory floor.
+
+3. Paying for custom molds you don't legally own If you pay $3k–$10k for injection molds or custom tooling, don't assume you can take them with you if the relationship goes south. Unless your contract explicitly states mold ownership, requires them to stamp your company name/serial on the steel, and spells out return terms in Chinese and English, factories will often refuse to release the mold—or hit you with a "storage/maintenance fee" to hold it hostage.
+
+4. Chasing the biggest factory on a small order If your first run is 300–1,000 units ($5k–$25k), pitching a massive tier-1 factory usually backfires. Even if they accept your deposit, you are bottom-priority filler work—your timeline will slip first, or they'll quietly subcontract your batch to a worse workshop down the street. Match your order size to a smaller, hungrier factory where a $15k order actually matters to the owner.
+
+Not selling anything here—just figured this might save someone an expensive headache.
+
+If you're currently trying to source a product, stuck on an Alibaba quote that feels off, or wondering whether a custom idea can realistically be made at a low MOQ, drop the product type, rough quantity, and specs/quote in the comments. Happy to give you a blunt sanity check based on what things actually cost out here.</description>
+      <content:encoded><![CDATA[<p>My partner is based in the US and I spend my time on the ground in Shenzhen around the local manufacturing and hardware ecosystem. Watching how small US businesses try to source directly from China, I keep seeing the exact same four mistakes eat up people&#x27;s margins—usually right after they wire their first deposit.
+    
+      Figured I&#x27;d share a quick reality check from this side of the Pacific:
+    
+      1. Assuming an Alibaba &quot;Gold Supplier&quot; is an actual factory A huge chunk of profiles with factory photos are 3-person trading offices marking up quotes by 15–30%. Two fast ways to check: ask for their Chinese business license and look at the registered address (if it&#x27;s &quot;Room 1408, Building B&quot; in a downtown office tower, it&#x27;s not a factory), and ask for an unscheduled 2-minute live video call walking from the office onto the production floor. Real factories don&#x27;t flinch at this; middlemen always have an excuse.
+    
+      2. The &quot;Golden Sample&quot; bait-and-switch Your pre-production sample looks great because a senior tech hand-built it or they outsourced it to a better shop. Then mass production arrives with cheaper plastic, sloppy tolerances, or thin packaging. Never wire the final 70% balance based on factory-sent photos. Keep a physical &quot;golden sample&quot; and pay $200–$300 for an independent pre-shipment inspection against that exact spec before the goods leave the factory floor.
+    
+      3. Paying for custom molds you don&#x27;t legally own If you pay $3k–$10k for injection molds or custom tooling, don&#x27;t assume you can take them with you if the relationship goes south. Unless your contract explicitly states mold ownership, requires them to stamp your company name/serial on the steel, and spells out return terms in Chinese and English, factories will often refuse to release the mold—or hit you with a &quot;storage/maintenance fee&quot; to hold it hostage.
+    
+      4. Chasing the biggest factory on a small order If your first run is 300–1,000 units ($5k–$25k), pitching a massive tier-1 factory usually backfires. Even if they accept your deposit, you are bottom-priority filler work—your timeline will slip first, or they&#x27;ll quietly subcontract your batch to a worse workshop down the street. Match your order size to a smaller, hungrier factory where a $15k order actually matters to the owner.
+    
+      Not selling anything here—just figured this might save someone an expensive headache.
+    
+      If you&#x27;re currently trying to source a product, stuck on an Alibaba quote that feels off, or wondering whether a custom idea can realistically be made at a low MOQ, drop the product type, rough quantity, and specs/quote in the comments. Happy to give you a blunt sanity check based on what things actually cost out here.</p>
+<p>My partner is based in the US and I spend my time on the ground in Shenzhen around the local manufacturing and hardware ecosystem. Watching how small US businesses try to source directly from China, I keep seeing the exact same four mistakes eat up people&#x27;s margins—usually right after they wire their first deposit.</p>
+<p>Figured I&#x27;d share a quick reality check from this side of the Pacific:</p>
+<p>1. Assuming an Alibaba &quot;Gold Supplier&quot; is an actual factory A huge chunk of profiles with factory photos are 3-person trading offices marking up quotes by 15–30%. Two fast ways to check: ask for their Chinese business license and look at the registered address (if it&#x27;s &quot;Room 1408, Building B&quot; in a downtown office tower, it&#x27;s not a factory), and ask for an unscheduled 2-minute live video call walking from the office onto the production floor. Real factories don&#x27;t flinch at this; middlemen always have an excuse.</p>
+<p>2. The &quot;Golden Sample&quot; bait-and-switch Your pre-production sample looks great because a senior tech hand-built it or they outsourced it to a better shop. Then mass production arrives with cheaper plastic, sloppy tolerances, or thin packaging. Never wire the final 70% balance based on factory-sent photos. Keep a physical &quot;golden sample&quot; and pay $200–$300 for an independent pre-shipment inspection against that exact spec before the goods leave the factory floor.</p>
+<p>3. Paying for custom molds you don&#x27;t legally own If you pay $3k–$10k for injection molds or custom tooling, don&#x27;t assume you can take them with you if the relationship goes south. Unless your contract explicitly states mold ownership, requires them to stamp your company name/serial on the steel, and spells out return terms in Chinese and English, factories will often refuse to release the mold—or hit you with a &quot;storage/maintenance fee&quot; to hold it hostage.</p>
+<p>4. Chasing the biggest factory on a small order If your first run is 300–1,000 units ($5k–$25k), pitching a massive tier-1 factory usually backfires. Even if they accept your deposit, you are bottom-priority filler work—your timeline will slip first, or they&#x27;ll quietly subcontract your batch to a worse workshop down the street. Match your order size to a smaller, hungrier factory where a $15k order actually matters to the owner.</p>
+<p>Not selling anything here—just figured this might save someone an expensive headache.</p>
+<p>If you&#x27;re currently trying to source a product, stuck on an Alibaba quote that feels off, or wondering whether a custom idea can realistically be made at a low MOQ, drop the product type, rough quantity, and specs/quote in the comments. Happy to give you a blunt sanity check based on what things actually cost out here.</p>
+<p><a href="https://www.reddit.com/r/smallbusiness/comments/1yyvdyt/im_on_the_ground_in_shenzhen_around_the/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>First year in HVAC</title>
+      <link>https://www.reddit.com/r/smallbusiness/comments/1yrg5ms/first_year_in_hvac/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/smallbusiness/comments/1yrg5ms/first_year_in_hvac/</guid>
+      <comments>https://www.reddit.com/r/smallbusiness/comments/1yrg5ms/first_year_in_hvac/</comments>
+      <pubDate>Wed, 23 Dec 2026 00:47:16 +0000</pubDate>
+      <dc:creator>u/Antique-Stuff6778</dc:creator>
+      <description>Went out on my own in December. Numbers year to date$360,000 revenue with a $98,000 bottom line. I had over saved on taxes and thought i was going to owe like $44,000 turns out account said I’m only going to owe about $27,000Cash flow- $55,000 and taxes paid.I started this business with $3000 to my name and a pickup with a magnet sticker.I now rock a 2008 Chevy express! January is off to a great start already have 3 installs lined up with about 32,000 of expected revenue!
+
+With majority of this years revenue starting in march I’m super excited to see what 27 holds!
+
+All the veterans out there how am I doing!! Currently still solo with part time helper!!</description>
+      <content:encoded><![CDATA[<p>Went out on my own in December. Numbers year to date$360,000 revenue with a $98,000 bottom line. I had over saved on taxes and thought i was going to owe like $44,000 turns out account said I’m only going to owe about $27,000Cash flow- $55,000 and taxes paid.I started this business with $3000 to my name and a pickup with a magnet sticker.I now rock a 2008 Chevy express! January is off to a great start already have 3 installs lined up with about 32,000 of expected revenue!</p>
+<p>With majority of this years revenue starting in march I’m super excited to see what 27 holds!</p>
+<p>All the veterans out there how am I doing!! Currently still solo with part time helper!!</p>
+<p><a href="https://www.reddit.com/r/smallbusiness/comments/1yrg5ms/first_year_in_hvac/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I work less than 8 hours a month in my business. I am doing good financially. I feel empty.</title>
+      <link>https://www.reddit.com/r/smallbusiness/comments/1yg5vm2/i_work_less_than_8_hours_a_month_in_my_business_i/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/smallbusiness/comments/1yg5vm2/i_work_less_than_8_hours_a_month_in_my_business_i/</guid>
+      <comments>https://www.reddit.com/r/smallbusiness/comments/1yg5vm2/i_work_less_than_8_hours_a_month_in_my_business_i/</comments>
+      <pubDate>Tue, 08 Dec 2026 19:22:08 +0000</pubDate>
+      <dc:creator>u/Long-Initial4839</dc:creator>
+      <description>What the title says. I (28M) bought a business a couple of years ago for dirt cheap because the owners wanted to retire quickly. It is a franchise, one of the biggest, most renowned of my country. I worked hard the first couple of months then hired a good manager, a nice team and sat back. I have a great, friendly relation with my employees. The manager is really great. There is not much for me to do on a day to day basis so I try to stop by for a coffee with my team every couple of days in order to be seen, be present. Money is not exhorbitant but it is good and, most importantly, consistent.
+
+So that is it? I feel empty. I feel like I don't add nothing of value. Not to my business nor to the world. I don't make enough money to retire comfortably. I don't even know if I would like to. I want to feel useful and make more money but this relaxed, semi-retired lifestyle has made me slow. I used to have lots of ideas and projects but nowadays nothing comes to mind when I think about starting other business or something. I don't make enough money to dedicate to investing only.
+
+I spend most of my days playing games, hanging out with my friends (most of whom are also small business owners with too much free time) and my girlfriend and watching the sunset in my parents farmhouse backyard.
+
+What would be your advice? Do you have any books for me? Any recomendations? Anything? Am I a spoiled hippie who should look for real problems?</description>
+      <content:encoded><![CDATA[<p>What the title says. I (28M) bought a business a couple of years ago for dirt cheap because the owners wanted to retire quickly. It is a franchise, one of the biggest, most renowned of my country. I worked hard the first couple of months then hired a good manager, a nice team and sat back. I have a great, friendly relation with my employees. The manager is really great. There is not much for me to do on a day to day basis so I try to stop by for a coffee with my team every couple of days in order to be seen, be present. Money is not exhorbitant but it is good and, most importantly, consistent.</p>
+<p>So that is it? I feel empty. I feel like I don&#x27;t add nothing of value. Not to my business nor to the world. I don&#x27;t make enough money to retire comfortably. I don&#x27;t even know if I would like to. I want to feel useful and make more money but this relaxed, semi-retired lifestyle has made me slow. I used to have lots of ideas and projects but nowadays nothing comes to mind when I think about starting other business or something. I don&#x27;t make enough money to dedicate to investing only.</p>
+<p>I spend most of my days playing games, hanging out with my friends (most of whom are also small business owners with too much free time) and my girlfriend and watching the sunset in my parents farmhouse backyard.</p>
+<p>What would be your advice? Do you have any books for me? Any recomendations? Anything? Am I a spoiled hippie who should look for real problems?</p>
+<p><a href="https://www.reddit.com/r/smallbusiness/comments/1yg5vm2/i_work_less_than_8_hours_a_month_in_my_business_i/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Can we stop romanticizing scaling to a multimillion dollar business?</title>
+      <link>https://www.reddit.com/r/smallbusiness/comments/1yigbz7/can_we_stop_romanticizing_scaling_to_a/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/smallbusiness/comments/1yigbz7/can_we_stop_romanticizing_scaling_to_a/</guid>
+      <comments>https://www.reddit.com/r/smallbusiness/comments/1yigbz7/can_we_stop_romanticizing_scaling_to_a/</comments>
+      <pubDate>Fri, 11 Dec 2026 16:54:16 +0000</pubDate>
+      <dc:creator>u/FaceFirm4659</dc:creator>
+      <description>Can we stop romanticizing scaling?Some of the happiest and most profitable years of owning my landscaping business were when I had one truck, one crew, and minimal overhead.
+
+I could keep my guys booked out for weeks, sometimes even months, with very little marketing. It was the same three guys on every jobsite, so they worked incredibly efficiently. Quality control was easy, jobs consistently stayed profitable, and I wasn’t constantly putting out fires.We were doing $30–40k/month in revenue and netting $10–15k/month with ONE crew.
+
+If I wanted to take a vacation, I could rearrange the schedule, sub a few jobs out to friends, and come back knowing my business would still be there doing just fine.To me, that’s real freedom.
+
+But somewhere along the way, I convinced myself that I needed more trucks, more employees, more revenue, and a bigger operation. Instead of appreciating what I had built, I became obsessed with what it could become.I think social media plays a massive role in this. We’re constantly being sold this dream that scaling a home service business into a multimillion-dollar operation is the ultimate path to wealth and freedom.
+
+Meanwhile, a lot of these influencers are flexing revenue numbers without ever discussing net profit, debt, overhead, or the stress that comes with managing a large organization. And nine times out of ten, there’s a course or paid community waiting for you at the end of their sales pitch.
+
+We’ve created a culture where being content with a small, profitable business that provides a comfortable life somehow means you’re lazy or lack ambition.But what’s so wrong with making $120–180k a year running a relatively simple business? If you’re financially disciplined, minimize debt, live below your means, and invest consistently, becoming a millionaire over the course of a decade is entirely possible without ever building a massive company.
+
+Of course, there’s nothing wrong with scaling. Delegation is important, and there’s absolutely more earning potential with a larger operation. Some people genuinely enjoy building organizations and managing teams.But I think more business owners need to ask themselves why they want to scale.
+
+Is it because you genuinely enjoy growing a business, or because you’ve been conditioned to believe that whatever you have is never enough?Are you building a better life for yourself, or are you chasing a constantly moving revenue goalpost at the expense of your happiness?
+
+I think a lot of entrepreneurs, myself included, end up resenting businesses they once loved because they forced them to become something they never needed to be.Not every small business needs to become a big business. Sometimes, the smartest thing you can do is recognize when you have enough.
+
+Growth should serve your life, not consume it.</description>
+      <content:encoded><![CDATA[<p>Can we stop romanticizing scaling?Some of the happiest and most profitable years of owning my landscaping business were when I had one truck, one crew, and minimal overhead.</p>
+<p>I could keep my guys booked out for weeks, sometimes even months, with very little marketing. It was the same three guys on every jobsite, so they worked incredibly efficiently. Quality control was easy, jobs consistently stayed profitable, and I wasn’t constantly putting out fires.We were doing $30–40k/month in revenue and netting $10–15k/month with ONE crew.</p>
+<p>If I wanted to take a vacation, I could rearrange the schedule, sub a few jobs out to friends, and come back knowing my business would still be there doing just fine.To me, that’s real freedom.</p>
+<p>But somewhere along the way, I convinced myself that I needed more trucks, more employees, more revenue, and a bigger operation. Instead of appreciating what I had built, I became obsessed with what it could become.I think social media plays a massive role in this. We’re constantly being sold this dream that scaling a home service business into a multimillion-dollar operation is the ultimate path to wealth and freedom.</p>
+<p>Meanwhile, a lot of these influencers are flexing revenue numbers without ever discussing net profit, debt, overhead, or the stress that comes with managing a large organization. And nine times out of ten, there’s a course or paid community waiting for you at the end of their sales pitch.</p>
+<p>We’ve created a culture where being content with a small, profitable business that provides a comfortable life somehow means you’re lazy or lack ambition.But what’s so wrong with making $120–180k a year running a relatively simple business? If you’re financially disciplined, minimize debt, live below your means, and invest consistently, becoming a millionaire over the course of a decade is entirely possible without ever building a massive company.</p>
+<p>Of course, there’s nothing wrong with scaling. Delegation is important, and there’s absolutely more earning potential with a larger operation. Some people genuinely enjoy building organizations and managing teams.But I think more business owners need to ask themselves why they want to scale.</p>
+<p>Is it because you genuinely enjoy growing a business, or because you’ve been conditioned to believe that whatever you have is never enough?Are you building a better life for yourself, or are you chasing a constantly moving revenue goalpost at the expense of your happiness?</p>
+<p>I think a lot of entrepreneurs, myself included, end up resenting businesses they once loved because they forced them to become something they never needed to be.Not every small business needs to become a big business. Sometimes, the smartest thing you can do is recognize when you have enough.</p>
+<p>Growth should serve your life, not consume it.</p>
+<p><a href="https://www.reddit.com/r/smallbusiness/comments/1yigbz7/can_we_stop_romanticizing_scaling_to_a/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How do I tell my friend I do not want her working for me?</title>
+      <link>https://www.reddit.com/r/smallbusiness/comments/1ypf9yu/how_do_i_tell_my_friend_i_do_not_want_her_working/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/smallbusiness/comments/1ypf9yu/how_do_i_tell_my_friend_i_do_not_want_her_working/</guid>
+      <comments>https://www.reddit.com/r/smallbusiness/comments/1ypf9yu/how_do_i_tell_my_friend_i_do_not_want_her_working/</comments>
+      <pubDate>Sun, 20 Dec 2026 13:53:50 +0000</pubDate>
+      <dc:creator>u/TrendVoice</dc:creator>
+      <description>My friend is out of a job and she asked once to come help my little business that I run out of my 650 sq ft apartment. I pay $18/hr to everyone. The problem is productivity is low when she’s here. She is obsessed with my dog and won’t stop looking at her/trying to get her attention, we have to talk and catch up while working because it feels weird sitting in the apartment with a friend in silence and she is just not as fast as the other ladies who help me out - because to them I  am ultimately their employer.
+
+She’s asked for more work, I don’t want to work with her. I don’t want to chat while working. I don’t know how to navigate.</description>
+      <content:encoded><![CDATA[<p>My friend is out of a job and she asked once to come help my little business that I run out of my 650 sq ft apartment. I pay $18/hr to everyone. The problem is productivity is low when she’s here. She is obsessed with my dog and won’t stop looking at her/trying to get her attention, we have to talk and catch up while working because it feels weird sitting in the apartment with a friend in silence and she is just not as fast as the other ladies who help me out - because to them I  am ultimately their employer.</p>
+<p>She’s asked for more work, I don’t want to work with her. I don’t want to chat while working. I don’t know how to navigate.</p>
+<p><a href="https://www.reddit.com/r/smallbusiness/comments/1ypf9yu/how_do_i_tell_my_friend_i_do_not_want_her_working/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ran a plumbing company for 16 years, got to about 30 trucks. Writing down what I'd tell someone going from 1 truck to 2... tear it apart</title>
+      <link>https://www.reddit.com/r/smallbusiness/comments/1yeeunb/ran_a_plumbing_company_for_16_years_got_to_about/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/smallbusiness/comments/1yeeunb/ran_a_plumbing_company_for_16_years_got_to_about/</guid>
+      <comments>https://www.reddit.com/r/smallbusiness/comments/1yeeunb/ran_a_plumbing_company_for_16_years_got_to_about/</comments>
+      <pubDate>Sun, 06 Dec 2026 17:00:23 +0000</pubDate>
+      <dc:creator>u/Smooth-Bobcat6283</dc:creator>
+      <description>I'm putting together a guide on growing a shop one truck at a time and I'd rather get roasted here before it goes out. Heres the outline. Tell me what's wrong, what's missing, what you'd fight me on.
+
+The hardest truck is the second one. Solo, you ARE the system. Your first hire is never going to be as accountable as you - thats not a knock on him, its just reality. So you need a system that holds your standard when you're not standing there. Checklists, written pricing, "we don't sweat copper, we use ProPress" type rules.
+
+The hardest truck is the second one. Solo, you ARE the system. Your first hire is never going to be as accountable as you - thats not a knock on him, its just reality. So you need a system that holds your standard when you're not standing there. Checklists, written pricing, "we don't sweat copper, we use ProPress" type rules.
+
+Leadership. A company is its people and its customers. I wasn't good at leading people so I hired people who were. Employees are only happy when they feel like they're getting better. If it's not you doing that, it needs to be someone else.
+
+Leadership. A company is its people and its customers. I wasn't good at leading people so I hired people who were. Employees are only happy when they feel like they're getting better. If it's not you doing that, it needs to be someone else.
+
+Spell out pay before the first check. Is drive time paid? After hours? Time and a half after 40? This is where people blow up - when what they expected doesn't match what they got paid.
+
+Spell out pay before the first check. Is drive time paid? After hours? Time and a half after 40? This is where people blow up - when what they expected doesn't match what they got paid.
+
+Know your costs, then you can compete on price. Cheap can be a great strategy (property managers) but only if you know your real cost per job AND your overhead. Know every day how close you are to breakeven.
+
+Know your costs, then you can compete on price. Cheap can be a great strategy (property managers) but only if you know your real cost per job AND your overhead. Know every day how close you are to breakeven.
+
+Plug the leaks. Techs driving around shopping for parts instead of working. Guys milking the clock. Paperwork eating everyone's evenings. All there at 1 truck, they just get bigger every truck you add.
+
+Plug the leaks. Techs driving around shopping for parts instead of working. Guys milking the clock. Paperwork eating everyone's evenings. All there at 1 truck, they just get bigger every truck you add.
+
+Receivables can be a profit center. Write your late fees and lien terms on the estimate and invoice where they sign. Check your states rules.
+
+Receivables can be a profit center. Write your late fees and lien terms on the estimate and invoice where they sign. Check your states rules.
+
+Recurring work grows the business. Service agreements, property managers who call you every time.
+
+Recurring work grows the business. Service agreements, property managers who call you every time.
+
+Finance equipment. Once what you're paying in rental equals a loan payment, finance it. Leverage isn't a dirty word in a business this capital heavy.
+
+Finance equipment. Once what you're paying in rental equals a loan payment, finance it. Leverage isn't a dirty word in a business this capital heavy.
+
+What did I miss? And which one do you think is flat out wrong?</description>
+      <content:encoded><![CDATA[<p>I&#x27;m putting together a guide on growing a shop one truck at a time and I&#x27;d rather get roasted here before it goes out. Heres the outline. Tell me what&#x27;s wrong, what&#x27;s missing, what you&#x27;d fight me on.</p>
+<p>The hardest truck is the second one. Solo, you ARE the system. Your first hire is never going to be as accountable as you - thats not a knock on him, its just reality. So you need a system that holds your standard when you&#x27;re not standing there. Checklists, written pricing, &quot;we don&#x27;t sweat copper, we use ProPress&quot; type rules.</p>
+<p>The hardest truck is the second one. Solo, you ARE the system. Your first hire is never going to be as accountable as you - thats not a knock on him, its just reality. So you need a system that holds your standard when you&#x27;re not standing there. Checklists, written pricing, &quot;we don&#x27;t sweat copper, we use ProPress&quot; type rules.</p>
+<p>Leadership. A company is its people and its customers. I wasn&#x27;t good at leading people so I hired people who were. Employees are only happy when they feel like they&#x27;re getting better. If it&#x27;s not you doing that, it needs to be someone else.</p>
+<p>Leadership. A company is its people and its customers. I wasn&#x27;t good at leading people so I hired people who were. Employees are only happy when they feel like they&#x27;re getting better. If it&#x27;s not you doing that, it needs to be someone else.</p>
+<p>Spell out pay before the first check. Is drive time paid? After hours? Time and a half after 40? This is where people blow up - when what they expected doesn&#x27;t match what they got paid.</p>
+<p>Spell out pay before the first check. Is drive time paid? After hours? Time and a half after 40? This is where people blow up - when what they expected doesn&#x27;t match what they got paid.</p>
+<p>Know your costs, then you can compete on price. Cheap can be a great strategy (property managers) but only if you know your real cost per job AND your overhead. Know every day how close you are to breakeven.</p>
+<p>Know your costs, then you can compete on price. Cheap can be a great strategy (property managers) but only if you know your real cost per job AND your overhead. Know every day how close you are to breakeven.</p>
+<p>Plug the leaks. Techs driving around shopping for parts instead of working. Guys milking the clock. Paperwork eating everyone&#x27;s evenings. All there at 1 truck, they just get bigger every truck you add.</p>
+<p>Plug the leaks. Techs driving around shopping for parts instead of working. Guys milking the clock. Paperwork eating everyone&#x27;s evenings. All there at 1 truck, they just get bigger every truck you add.</p>
+<p>Receivables can be a profit center. Write your late fees and lien terms on the estimate and invoice where they sign. Check your states rules.</p>
+<p>Receivables can be a profit center. Write your late fees and lien terms on the estimate and invoice where they sign. Check your states rules.</p>
+<p>Recurring work grows the business. Service agreements, property managers who call you every time.</p>
+<p>Recurring work grows the business. Service agreements, property managers who call you every time.</p>
+<p>Finance equipment. Once what you&#x27;re paying in rental equals a loan payment, finance it. Leverage isn&#x27;t a dirty word in a business this capital heavy.</p>
+<p>Finance equipment. Once what you&#x27;re paying in rental equals a loan payment, finance it. Leverage isn&#x27;t a dirty word in a business this capital heavy.</p>
+<p>What did I miss? And which one do you think is flat out wrong?</p>
+<p><a href="https://www.reddit.com/r/smallbusiness/comments/1yeeunb/ran_a_plumbing_company_for_16_years_got_to_about/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I think funeral homes are one of the most underrated businesses you can own</title>
+      <link>https://www.reddit.com/r/smallbusiness/comments/1ykwqwc/i_think_funeral_homes_are_one_of_the_most/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/smallbusiness/comments/1ykwqwc/i_think_funeral_homes_are_one_of_the_most/</guid>
+      <comments>https://www.reddit.com/r/smallbusiness/comments/1ykwqwc/i_think_funeral_homes_are_one_of_the_most/</comments>
+      <pubDate>Mon, 14 Dec 2026 20:06:51 +0000</pubDate>
+      <dc:creator>u/BobbyBizScout</dc:creator>
+      <description>My step-father-in-law owns one, and for him each funeral runs $6k to $10k. The casket alone carries a 2-5x markup. You buy it wholesale for about $900-$1,200 and sell it for $2,500-$5,000.
+
+Demand doesn't move with the economy, for obvious reasons which is also why they last so long. Family-owned funeral homes average over 20 years in operation, and plenty get handed down across generations. So they rarely come up for sale. And when they do, they're almost always sold off market.
+
+Great business. Might have to look into one at some point. Anyone here own one or looked at buying one? What am I missing?</description>
+      <content:encoded><![CDATA[<p>My step-father-in-law owns one, and for him each funeral runs $6k to $10k. The casket alone carries a 2-5x markup. You buy it wholesale for about $900-$1,200 and sell it for $2,500-$5,000.</p>
+<p>Demand doesn&#x27;t move with the economy, for obvious reasons which is also why they last so long. Family-owned funeral homes average over 20 years in operation, and plenty get handed down across generations. So they rarely come up for sale. And when they do, they&#x27;re almost always sold off market.</p>
+<p>Great business. Might have to look into one at some point. Anyone here own one or looked at buying one? What am I missing?</p>
+<p><a href="https://www.reddit.com/r/smallbusiness/comments/1ykwqwc/i_think_funeral_homes_are_one_of_the_most/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Most people in this sub haven't actually run a successful business</title>
+      <link>https://www.reddit.com/r/smallbusiness/comments/1yt0ix4/most_people_in_this_sub_havent_actually_run_a/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/smallbusiness/comments/1yt0ix4/most_people_in_this_sub_havent_actually_run_a/</guid>
+      <comments>https://www.reddit.com/r/smallbusiness/comments/1yt0ix4/most_people_in_this_sub_havent_actually_run_a/</comments>
+      <pubDate>Fri, 25 Dec 2026 01:56:24 +0000</pubDate>
+      <dc:creator>u/Independent-Return40</dc:creator>
+      <description>Most of the people who lurk on this sub reddit don't have any experience running any business in any industry.
+
+They are mostly people who are looking to start a business by quitting their day jobs.
+
+This is encouraging in that people are interested in starting a business, but sad that most of the advice is useless.
+
+Take for instance one post on someone who wanted to know how much money you can make buying an auto rickshaw and renting it out to a driver. The best answers are estimates. Not actual numbers based on today's market.
+
+This is not helpful to anybody looking to start a similar business.
+
+Rant over.</description>
+      <content:encoded><![CDATA[<p>Most of the people who lurk on this sub reddit don&#x27;t have any experience running any business in any industry.</p>
+<p>They are mostly people who are looking to start a business by quitting their day jobs.</p>
+<p>This is encouraging in that people are interested in starting a business, but sad that most of the advice is useless.</p>
+<p>Take for instance one post on someone who wanted to know how much money you can make buying an auto rickshaw and renting it out to a driver. The best answers are estimates. Not actual numbers based on today&#x27;s market.</p>
+<p>This is not helpful to anybody looking to start a similar business.</p>
+<p>Rant over.</p>
+<p><a href="https://www.reddit.com/r/smallbusiness/comments/1yt0ix4/most_people_in_this_sub_havent_actually_run_a/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

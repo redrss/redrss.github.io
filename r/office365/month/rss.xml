@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/Office365: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/Office365/top/?t=month</link>
+    <description>The highest-scoring posts on r/Office365 over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/Office365</category>
+    <lastBuildDate>Sat, 02 Jan 2027 13:33:17 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/office365/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Microsoft's Post Incident Report for the 12 Nov Exchange Online outage (EX1550543), explained</title>
+      <link>https://www.reddit.com/r/Office365/comments/1ynimfi/microsofts_post_incident_report_for_the_12_nov/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Office365/comments/1ynimfi/microsofts_post_incident_report_for_the_12_nov/</guid>
+      <comments>https://www.reddit.com/r/Office365/comments/1ynimfi/microsofts_post_incident_report_for_the_12_nov/</comments>
+      <pubDate>Fri, 18 Dec 2026 00:55:59 +0000</pubDate>
+      <dc:creator>u/Kriz_D</dc:creator>
+      <description>When Microsoft's Post Incident Report for the 12 November outage came out I wanted to actually understand what happened, so we went through it line by line and made a short video on it (just under 8 min).
+
+What the report says, in short:
+
+The cause was an update Microsoft enabled on its network gateway servers back in July. It ran for more than three months without a problem.
+
+The cause was an update Microsoft enabled on its network gateway servers back in July. It ran for more than three months without a problem.
+
+Under heavy load, work inside an internal Windows process competed for a lock until the server ran out of CPU and memory and stopped responding. It only hit the newer servers with more cores, and the load tests ran on older hardware, so testing didn't catch it.
+
+Under heavy load, work inside an internal Windows process competed for a lock until the server ran out of CPU and memory and stopped responding. It only hit the newer servers with more cores, and the load tests ran on older hardware, so testing didn't catch it.
+
+Three ordinary things lined up on the day. Nearly 14% of gateway capacity was out for routine maintenance. At 01:07 UTC a routing problem in US East moved all of Teams' traffic onto the gateway Exchange Online uses. Then the US workday peak hit, and broad failures started in North America around 16:00 UTC.
+
+Three ordinary things lined up on the day. Nearly 14% of gateway capacity was out for routine maintenance. At 01:07 UTC a routing problem in US East moved all of Teams' traffic onto the gateway Exchange Online uses. Then the US workday peak hit, and broad failures started in North America around 16:00 UTC.
+
+Failover did what it's built to do and moved traffic to healthy servers, which had the same defect. At the worst point more than 80% of servers in North America were unresponsive, and within about two hours every region was affected. Microsoft calls it a cascading failure.
+
+Failover did what it's built to do and moved traffic to healthy servers, which had the same defect. At the worst point more than 80% of servers in North America were unresponsive, and within about two hours every region was affected. Microsoft calls it a cascading failure.
+
+Recovery was slow because servers that came back were swamped by clients waiting to reconnect, and because the change was months old the usual rollback couldn't quickly undo it. Every server needed five steps to fix.
+
+Recovery was slow because servers that came back were swamped by clients waiting to reconnect, and because the change was months old the usual rollback couldn't quickly undo it. Every server needed five steps to fix.
+
+No enterprise mail was permanently lost. They stretched the delivery retry window from 24 to 48 hours.
+
+No enterprise mail was permanently lost. They stretched the delivery retry window from 24 to 48 hours.
+
+From Microsoft opening the incident to customers no longer seeing impact was 23 hours and 50 minutes (our maths from the report's times).
+
+Full disclosure, it's our channel (Pulseee, we're an automation and integration company) and the narration is AI voiced, but every fact in it comes from the report. If you're an admin you can get the report from Service health in the admin centre, under EX1550543.
+
+https://www.youtube.com/watch?v=hVRCynVEh1o
+
+Has anyone changed anything on their side since, like mail continuity or how you get alerted?</description>
+      <content:encoded><![CDATA[<p>When Microsoft&#x27;s Post Incident Report for the 12 November outage came out I wanted to actually understand what happened, so we went through it line by line and made a short video on it (just under 8 min).</p>
+<p>What the report says, in short:</p>
+<p>The cause was an update Microsoft enabled on its network gateway servers back in July. It ran for more than three months without a problem.</p>
+<p>The cause was an update Microsoft enabled on its network gateway servers back in July. It ran for more than three months without a problem.</p>
+<p>Under heavy load, work inside an internal Windows process competed for a lock until the server ran out of CPU and memory and stopped responding. It only hit the newer servers with more cores, and the load tests ran on older hardware, so testing didn&#x27;t catch it.</p>
+<p>Under heavy load, work inside an internal Windows process competed for a lock until the server ran out of CPU and memory and stopped responding. It only hit the newer servers with more cores, and the load tests ran on older hardware, so testing didn&#x27;t catch it.</p>
+<p>Three ordinary things lined up on the day. Nearly 14% of gateway capacity was out for routine maintenance. At 01:07 UTC a routing problem in US East moved all of Teams&#x27; traffic onto the gateway Exchange Online uses. Then the US workday peak hit, and broad failures started in North America around 16:00 UTC.</p>
+<p>Three ordinary things lined up on the day. Nearly 14% of gateway capacity was out for routine maintenance. At 01:07 UTC a routing problem in US East moved all of Teams&#x27; traffic onto the gateway Exchange Online uses. Then the US workday peak hit, and broad failures started in North America around 16:00 UTC.</p>
+<p>Failover did what it&#x27;s built to do and moved traffic to healthy servers, which had the same defect. At the worst point more than 80% of servers in North America were unresponsive, and within about two hours every region was affected. Microsoft calls it a cascading failure.</p>
+<p>Failover did what it&#x27;s built to do and moved traffic to healthy servers, which had the same defect. At the worst point more than 80% of servers in North America were unresponsive, and within about two hours every region was affected. Microsoft calls it a cascading failure.</p>
+<p>Recovery was slow because servers that came back were swamped by clients waiting to reconnect, and because the change was months old the usual rollback couldn&#x27;t quickly undo it. Every server needed five steps to fix.</p>
+<p>Recovery was slow because servers that came back were swamped by clients waiting to reconnect, and because the change was months old the usual rollback couldn&#x27;t quickly undo it. Every server needed five steps to fix.</p>
+<p>No enterprise mail was permanently lost. They stretched the delivery retry window from 24 to 48 hours.</p>
+<p>No enterprise mail was permanently lost. They stretched the delivery retry window from 24 to 48 hours.</p>
+<p>From Microsoft opening the incident to customers no longer seeing impact was 23 hours and 50 minutes (our maths from the report&#x27;s times).</p>
+<p>Full disclosure, it&#x27;s our channel (Pulseee, we&#x27;re an automation and integration company) and the narration is AI voiced, but every fact in it comes from the report. If you&#x27;re an admin you can get the report from Service health in the admin centre, under EX1550543.</p>
+<p>https://www.youtube.com/watch?v=hVRCynVEh1o</p>
+<p>Has anyone changed anything on their side since, like mail continuity or how you get alerted?</p>
+<p><a href="https://www.reddit.com/r/Office365/comments/1ynimfi/microsofts_post_incident_report_for_the_12_nov/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Fake IT support call on Teams preceded 22,820 SharePoint download events in 88 minutes</title>
+      <link>https://www.reddit.com/r/Office365/comments/1yq9u5m/fake_it_support_call_on_teams_preceded_22820/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Office365/comments/1yq9u5m/fake_it_support_call_on_teams_preceded_22820/</guid>
+      <comments>https://www.reddit.com/r/Office365/comments/1yq9u5m/fake_it_support_call_on_teams_preceded_22820/</comments>
+      <pubDate>Mon, 21 Dec 2026 15:38:10 +0000</pubDate>
+      <dc:creator>u/kantorcodes1</dc:creator>
+      <description>Fake IT support call on Teams preceded 22,820 SharePoint download events in 88 minutes</description>
+      <content:encoded><![CDATA[<p><a href="https://hol.org/blog/teams-vishing-sharepoint-mass-download">hol.org</a></p>
+<p><a href="https://www.reddit.com/r/Office365/comments/1yq9u5m/fake_it_support_call_on_teams_preceded_22820/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Did you hear? Teams has a new URL. Isn't that great?</title>
+      <link>https://www.reddit.com/r/Office365/comments/1ycvj8q/did_you_hear_teams_has_a_new_url_isnt_that_great/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Office365/comments/1ycvj8q/did_you_hear_teams_has_a_new_url_isnt_that_great/</guid>
+      <comments>https://www.reddit.com/r/Office365/comments/1ycvj8q/did_you_hear_teams_has_a_new_url_isnt_that_great/</comments>
+      <pubDate>Fri, 04 Dec 2026 18:28:15 +0000</pubDate>
+      <dc:creator>u/cosmokenney</dc:creator>
+      <description>It's been two years. Please make it stop!</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/did-you-hear-teams-has-a-new-url-isnt-that-great-v0-mk7jqyaw4l5i1.png?auto=webp&amp;s=67a678456509aeb5f3d77aece83738006a357bb0" alt="Did you hear? Teams has a new URL. Isn&#x27;t that great?"></p>
+<p>It&#x27;s been two years. Please make it stop!</p>
+<p><a href="https://www.reddit.com/r/Office365/comments/1ycvj8q/did_you_hear_teams_has_a_new_url_isnt_that_great/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/did-you-hear-teams-has-a-new-url-isnt-that-great-v0-mk7jqyaw4l5i1.png?auto=webp&amp;s=67a678456509aeb5f3d77aece83738006a357bb0" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/did-you-hear-teams-has-a-new-url-isnt-that-great-v0-mk7jqyaw4l5i1.png?auto=webp&amp;s=67a678456509aeb5f3d77aece83738006a357bb0" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/did-you-hear-teams-has-a-new-url-isnt-that-great-v0-mk7jqyaw4l5i1.png?auto=webp&amp;s=67a678456509aeb5f3d77aece83738006a357bb0"/>
+    </item>
+    <item>
+      <title>CEO wants us to just use Teams for phones. 220 users, 40 desk phones, 3 reception desks and a warehouse paging system. Where do I even start?</title>
+      <link>https://www.reddit.com/r/Office365/comments/1yezsd5/ceo_wants_us_to_just_use_teams_for_phones_220/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Office365/comments/1yezsd5/ceo_wants_us_to_just_use_teams_for_phones_220/</guid>
+      <comments>https://www.reddit.com/r/Office365/comments/1yezsd5/ceo_wants_us_to_just_use_teams_for_phones_220/</comments>
+      <pubDate>Mon, 07 Dec 2026 10:19:58 +0000</pubDate>
+      <dc:creator>u/SpideyyWebzz</dc:creator>
+      <description>We're fully on M365 E3 so I get why leadership thinks this is a checkbox. I've been reading for two days and it's a lot less of a checkbox than they think.
+
+Stuff that has to keep working: 3 reception desks that transfer all day, a warehouse with overhead paging and a couple of door intercoms, 2 call queues for customer service, and about 40 people who refuse to give up their desk phones.
+
+From what I can tell the options are Microsoft calling plans for everyone, Operator Connect through a carrier, or direct routing with an SBC or a PBX in the middle. Every vendor blog says their option is obviously right. If you've done this at a similar size, what did you pick? Did Teams desk phones and reception transfers actually work well, or did you keep a PBX for the edge cases? What did it end up costing per user once the dust settled?</description>
+      <content:encoded><![CDATA[<p>We&#x27;re fully on M365 E3 so I get why leadership thinks this is a checkbox. I&#x27;ve been reading for two days and it&#x27;s a lot less of a checkbox than they think.</p>
+<p>Stuff that has to keep working: 3 reception desks that transfer all day, a warehouse with overhead paging and a couple of door intercoms, 2 call queues for customer service, and about 40 people who refuse to give up their desk phones.</p>
+<p>From what I can tell the options are Microsoft calling plans for everyone, Operator Connect through a carrier, or direct routing with an SBC or a PBX in the middle. Every vendor blog says their option is obviously right. If you&#x27;ve done this at a similar size, what did you pick? Did Teams desk phones and reception transfers actually work well, or did you keep a PBX for the edge cases? What did it end up costing per user once the dust settled?</p>
+<p><a href="https://www.reddit.com/r/Office365/comments/1yezsd5/ceo_wants_us_to_just_use_teams_for_phones_220/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[FIX] Microsoft 365 Office Diag is undefined / script error solution</title>
+      <link>https://www.reddit.com/r/Office365/comments/1yj3uou/fix_microsoft_365_office_diag_is_undefined_script/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Office365/comments/1yj3uou/fix_microsoft_365_office_diag_is_undefined_script/</guid>
+      <comments>https://www.reddit.com/r/Office365/comments/1yj3uou/fix_microsoft_365_office_diag_is_undefined_script/</comments>
+      <pubDate>Sat, 12 Dec 2026 13:28:18 +0000</pubDate>
+      <dc:creator>u/imKazzy</dc:creator>
+      <description>[FIX] Microsoft 365 Office Diag is undefined / script error solution</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/os3d8aa8r47i1.png" alt="[FIX] Microsoft 365 Office Diag is undefined / script error solution"></p>
+<p><a href="https://www.reddit.com/r/Office365/comments/1yj3uou/fix_microsoft_365_office_diag_is_undefined_script/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/os3d8aa8r47i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/os3d8aa8r47i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/os3d8aa8r47i1.png"/>
+    </item>
+    <item>
+      <title>Hidden inbox rules don't show in Outlook or OWA. Here's the PowerShell to find them across every mailbox</title>
+      <link>https://www.reddit.com/r/Office365/comments/1yg8gm6/hidden_inbox_rules_dont_show_in_outlook_or_owa/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Office365/comments/1yg8gm6/hidden_inbox_rules_dont_show_in_outlook_or_owa/</guid>
+      <comments>https://www.reddit.com/r/Office365/comments/1yg8gm6/hidden_inbox_rules_dont_show_in_outlook_or_owa/</comments>
+      <pubDate>Tue, 08 Dec 2026 21:12:08 +0000</pubDate>
+      <dc:creator>u/Key_Article_1791</dc:creator>
+      <description>Last month I took over a client tenant and found inbox forwarding rules that nobody had noticed. Nothing on the dashboard flagged them, and you'd only spot them by opening each mailbox's rules one at a time.
+
+Older or malformed rules, created via MAPI by an attacker with a stolen session, may not show up in Outlook or in a plain Get-InboxRule. Adding -IncludeHidden catches those, and it also lists system rules. (See the edit below: newer behaviour may differ.)
+
+This is what I run on every tenant I inherit (Exchange Online PowerShell, read-only):
+
+$Mailboxes = Get-EXOMailbox -ResultSize Unlimited -Properties ForwardingSmtpAddress,ForwardingAddress
+
+
+# 1. Mailbox-level forwarding
+$Mailboxes | ? { $_.ForwardingSmtpAddress -or $_.ForwardingAddress } |
+  select UserPrincipalName,ForwardingSmtpAddress,ForwardingAddress,DeliverToMailboxAndForward
+
+
+# 2. Inbox rules, including hidden ones
+$Mailboxes | % {
+  Get-InboxRule -Mailbox $_.UserPrincipalName -IncludeHidden -EA SilentlyContinue |
+  ? { $_.ForwardTo -or $_.ForwardAsAttachmentTo -or $_.RedirectTo -or $_.DeleteMessage -or
+      $_.MoveToFolder -match 'RSS|Archive|Conversation History|Junk|Deleted' -or
+      $_.SubjectOrBodyContainsWords -match 'invoice|payment|bank|wire|iban|password' -or
+      $_.Name -match '^[\.\s\W]{0,3}$' } |
+  select MailboxOwnerId,Name,Enabled,ForwardTo,RedirectTo,MoveToFolder,DeleteMessage,SubjectOrBodyContainsWords
+}
+
+
+# 3. Transport rules that copy or redirect (the outbound spam policy doesn't block these)
+Get-TransportRule | ? { $_.RedirectMessageTo -or $_.BlindCopyTo -or $_.CopyTo -or $_.AddToRecipients } |
+  select Name,State,Priority,RedirectMessageTo,BlindCopyTo,CopyTo
+
+What to look for:
+
+Rules named ., .. or a single space. Attackers favour these names because they look like nothing in a list.
+
+Rules named ., .. or a single space. Attackers favour these names because they look like nothing in a list.
+
+Rules that move mail with "invoice", "payment" or "bank" into RSS Feeds or Conversation History. Nobody ever opens those folders.
+
+Rules that move mail with "invoice", "payment" or "bank" into RSS Feeds or Conversation History. Nobody ever opens those folders.
+
+Forwarding to a consumer address (gmail, outlook.com) from a finance mailbox.
+
+Forwarding to a consumer address (gmail, outlook.com) from a finance mailbox.
+
+If you find one, treat it as an incident before you start any hardening: revoke sessions, reset the password, check sign-in logs and app consents for that user, and check the unified audit log for who created the rule and from which IP.
+
+Happy to answer questions on any of it.</description>
+      <content:encoded><![CDATA[<p>Last month I took over a client tenant and found inbox forwarding rules that nobody had noticed. Nothing on the dashboard flagged them, and you&#x27;d only spot them by opening each mailbox&#x27;s rules one at a time.</p>
+<p>Older or malformed rules, created via MAPI by an attacker with a stolen session, may not show up in Outlook or in a plain Get-InboxRule. Adding -IncludeHidden catches those, and it also lists system rules. (See the edit below: newer behaviour may differ.)</p>
+<p>This is what I run on every tenant I inherit (Exchange Online PowerShell, read-only):</p>
+<p>$Mailboxes = Get-EXOMailbox -ResultSize Unlimited -Properties ForwardingSmtpAddress,ForwardingAddress</p>
+<p># 1. Mailbox-level forwarding
+$Mailboxes | ? { $_.ForwardingSmtpAddress -or $_.ForwardingAddress } |
+  select UserPrincipalName,ForwardingSmtpAddress,ForwardingAddress,DeliverToMailboxAndForward</p>
+<p># 2. Inbox rules, including hidden ones
+$Mailboxes | % {
+  Get-InboxRule -Mailbox $_.UserPrincipalName -IncludeHidden -EA SilentlyContinue |
+  ? { $_.ForwardTo -or $_.ForwardAsAttachmentTo -or $_.RedirectTo -or $_.DeleteMessage -or
+      $_.MoveToFolder -match &#x27;RSS|Archive|Conversation History|Junk|Deleted&#x27; -or
+      $_.SubjectOrBodyContainsWords -match &#x27;invoice|payment|bank|wire|iban|password&#x27; -or
+      $_.Name -match &#x27;^[\.\s\W]{0,3}$&#x27; } |
+  select MailboxOwnerId,Name,Enabled,ForwardTo,RedirectTo,MoveToFolder,DeleteMessage,SubjectOrBodyContainsWords
+}</p>
+<p># 3. Transport rules that copy or redirect (the outbound spam policy doesn&#x27;t block these)
+Get-TransportRule | ? { $_.RedirectMessageTo -or $_.BlindCopyTo -or $_.CopyTo -or $_.AddToRecipients } |
+  select Name,State,Priority,RedirectMessageTo,BlindCopyTo,CopyTo</p>
+<p>What to look for:</p>
+<p>Rules named ., .. or a single space. Attackers favour these names because they look like nothing in a list.</p>
+<p>Rules named ., .. or a single space. Attackers favour these names because they look like nothing in a list.</p>
+<p>Rules that move mail with &quot;invoice&quot;, &quot;payment&quot; or &quot;bank&quot; into RSS Feeds or Conversation History. Nobody ever opens those folders.</p>
+<p>Rules that move mail with &quot;invoice&quot;, &quot;payment&quot; or &quot;bank&quot; into RSS Feeds or Conversation History. Nobody ever opens those folders.</p>
+<p>Forwarding to a consumer address (gmail, outlook.com) from a finance mailbox.</p>
+<p>Forwarding to a consumer address (gmail, outlook.com) from a finance mailbox.</p>
+<p>If you find one, treat it as an incident before you start any hardening: revoke sessions, reset the password, check sign-in logs and app consents for that user, and check the unified audit log for who created the rule and from which IP.</p>
+<p>Happy to answer questions on any of it.</p>
+<p><a href="https://www.reddit.com/r/Office365/comments/1yg8gm6/hidden_inbox_rules_dont_show_in_outlook_or_owa/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Office Sign-in &amp; Activation Issues since December 14, 2026</title>
+      <link>https://www.reddit.com/r/Office365/comments/1yki2eq/office_signin_activation_issues_since_december_14/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Office365/comments/1yki2eq/office_signin_activation_issues_since_december_14/</guid>
+      <comments>https://www.reddit.com/r/Office365/comments/1yki2eq/office_signin_activation_issues_since_december_14/</comments>
+      <pubDate>Mon, 14 Dec 2026 08:35:01 +0000</pubDate>
+      <dc:creator>u/Ok-Stretch-7850</dc:creator>
+      <description>Hi everyone,
+
+Since this morning (December 14, 2026), we've been experiencing increasing issues with Microsoft 365 Apps sign-in and activation across our organization.
+
+Symptoms we're seeing:
+
+Users are repeatedly prompted to sign in to Office applications.
+
+Users are repeatedly prompted to sign in to Office applications.
+
+Some Office applications randomly lose their activation status.
+
+Some Office applications randomly lose their activation status.
+
+The issue only affects certain devices and users.
+
+The issue only affects certain devices and users.
+
+In some cases, users are unable to use Office applications properly.
+
+In some cases, users are unable to use Office applications properly.
+
+There is already a Service Health advisory in the Microsoft 365 Admin Center regarding repeated sign-in prompts. However, the described symptoms don't fully match what we're experiencing.
+
+There also seem to be reports of Office activation issues, but I haven't been able to find much information about those yet.
+
+Possible connection to previous outages?
+
+I'm wondering whether these issues could be related to the Azure outages on December 12–13 or the partial outage affecting the login provider on Friday, December 11.
+
+I haven't found any official confirmation of a connection, but the timing seems suspicious.
+
+Workaround we've tried so far:
+
+Completely clearing the local Identity Cache under %LOCALAPPDATA% and signing back into Office has resolved the issue on some affected devices.
+
+However, with the number of devices we're managing, this isn't really a practical solution to deploy across our entire fleet.
+
+A few questions:
+
+Is anyone else experiencing similar issues since this morning?
+
+Is anyone else experiencing similar issues since this morning?
+
+Are you also seeing Office activation problems, or just repeated sign-in prompts?
+
+Are you also seeing Office activation problems, or just repeated sign-in prompts?
+
+Could this be related to the Azure or authentication outages from the past few days?
+
+Could this be related to the Azure or authentication outages from the past few days?
+
+Has anyone found a reliable workaround that can be deployed centrally, preferably through Intune?
+
+Has anyone found a reliable workaround that can be deployed centrally, preferably through Intune?
+
+Are there any additional Service Health advisories or incident IDs related to this?
+
+Are there any additional Service Health advisories or incident IDs related to this?
+
+If we can't find any further information, I'll probably open a Microsoft support ticket shortly.
+
+Thanks in advance for any insights!</description>
+      <content:encoded><![CDATA[<p>Hi everyone,</p>
+<p>Since this morning (December 14, 2026), we&#x27;ve been experiencing increasing issues with Microsoft 365 Apps sign-in and activation across our organization.</p>
+<p>Symptoms we&#x27;re seeing:</p>
+<p>Users are repeatedly prompted to sign in to Office applications.</p>
+<p>Users are repeatedly prompted to sign in to Office applications.</p>
+<p>Some Office applications randomly lose their activation status.</p>
+<p>Some Office applications randomly lose their activation status.</p>
+<p>The issue only affects certain devices and users.</p>
+<p>The issue only affects certain devices and users.</p>
+<p>In some cases, users are unable to use Office applications properly.</p>
+<p>In some cases, users are unable to use Office applications properly.</p>
+<p>There is already a Service Health advisory in the Microsoft 365 Admin Center regarding repeated sign-in prompts. However, the described symptoms don&#x27;t fully match what we&#x27;re experiencing.</p>
+<p>There also seem to be reports of Office activation issues, but I haven&#x27;t been able to find much information about those yet.</p>
+<p>Possible connection to previous outages?</p>
+<p>I&#x27;m wondering whether these issues could be related to the Azure outages on December 12–13 or the partial outage affecting the login provider on Friday, December 11.</p>
+<p>I haven&#x27;t found any official confirmation of a connection, but the timing seems suspicious.</p>
+<p>Workaround we&#x27;ve tried so far:</p>
+<p>Completely clearing the local Identity Cache under %LOCALAPPDATA% and signing back into Office has resolved the issue on some affected devices.</p>
+<p>However, with the number of devices we&#x27;re managing, this isn&#x27;t really a practical solution to deploy across our entire fleet.</p>
+<p>A few questions:</p>
+<p>Is anyone else experiencing similar issues since this morning?</p>
+<p>Is anyone else experiencing similar issues since this morning?</p>
+<p>Are you also seeing Office activation problems, or just repeated sign-in prompts?</p>
+<p>Are you also seeing Office activation problems, or just repeated sign-in prompts?</p>
+<p>Could this be related to the Azure or authentication outages from the past few days?</p>
+<p>Could this be related to the Azure or authentication outages from the past few days?</p>
+<p>Has anyone found a reliable workaround that can be deployed centrally, preferably through Intune?</p>
+<p>Has anyone found a reliable workaround that can be deployed centrally, preferably through Intune?</p>
+<p>Are there any additional Service Health advisories or incident IDs related to this?</p>
+<p>Are there any additional Service Health advisories or incident IDs related to this?</p>
+<p>If we can&#x27;t find any further information, I&#x27;ll probably open a Microsoft support ticket shortly.</p>
+<p>Thanks in advance for any insights!</p>
+<p><a href="https://www.reddit.com/r/Office365/comments/1yki2eq/office_signin_activation_issues_since_december_14/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Microsoft 365 office “script error”</title>
+      <link>https://www.reddit.com/r/Office365/comments/1yj2aja/microsoft_365_office_script_error/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Office365/comments/1yj2aja/microsoft_365_office_script_error/</guid>
+      <comments>https://www.reddit.com/r/Office365/comments/1yj2aja/microsoft_365_office_script_error/</comments>
+      <pubDate>Sat, 12 Dec 2026 11:59:37 +0000</pubDate>
+      <dc:creator>u/shivaloogna</dc:creator>
+      <description>Microsoft 365 office “script error”</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/nm6r0ytvb47i1.jpeg" alt="Microsoft 365 office “script error”"></p>
+<p><a href="https://www.reddit.com/r/Office365/comments/1yj2aja/microsoft_365_office_script_error/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/nm6r0ytvb47i1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/nm6r0ytvb47i1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/nm6r0ytvb47i1.jpeg"/>
+    </item>
+    <item>
+      <title>Is Microsoft 365 Still Experiencing Outages? Anyone Else Facing Issues Today?</title>
+      <link>https://www.reddit.com/r/Office365/comments/1ykmyuq/is_microsoft_365_still_experiencing_outages/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Office365/comments/1ykmyuq/is_microsoft_365_still_experiencing_outages/</guid>
+      <comments>https://www.reddit.com/r/Office365/comments/1ykmyuq/is_microsoft_365_still_experiencing_outages/</comments>
+      <pubDate>Mon, 14 Dec 2026 13:30:08 +0000</pubDate>
+      <dc:creator>u/Necessary-Flatworm80</dc:creator>
+      <description>Is Microsoft 365 Still Experiencing Outages? Anyone Else Facing Issues Today?</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/w0ibza2v1j7i1.png" alt="Is Microsoft 365 Still Experiencing Outages? Anyone Else Facing Issues Today?"></p>
+<p><a href="https://www.reddit.com/r/Office365/comments/1ykmyuq/is_microsoft_365_still_experiencing_outages/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/w0ibza2v1j7i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/w0ibza2v1j7i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/w0ibza2v1j7i1.png"/>
+    </item>
+    <item>
+      <title>PSA: basic auth for SMTP AUTH goes off by default at the end of this month. If you moved a copier to OAuth, leave SMTP AUTH on for its mailbox</title>
+      <link>https://www.reddit.com/r/Office365/comments/1ygra9i/psa_basic_auth_for_smtp_auth_goes_off_by_default/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Office365/comments/1ygra9i/psa_basic_auth_for_smtp_auth_goes_off_by_default/</guid>
+      <comments>https://www.reddit.com/r/Office365/comments/1ygra9i/psa_basic_auth_for_smtp_auth_goes_off_by_default/</comments>
+      <pubDate>Wed, 09 Dec 2026 14:26:32 +0000</pubDate>
+      <dc:creator>u/ldaug</dc:creator>
+      <description>Edit Dec 21: Microsoft moved this to late January 2027, see my comment.
+
+Heads up for anyone still chasing scanners and apps before Microsoft turns off basic auth for SMTP AUTH. Microsoft says end of December 2026 for existing tenants. It hasn't given a day.
+
+The thing I keep seeing trip people up: SMTP AUTH is the protocol, not the sign-in method. OAuth sign-ins use it too. So if you moved a copier to OAuth and it still sends through smtp.office365.com, its mailbox still needs SMTP AUTH turned on. Turn it off there and you just broke the thing you fixed. Only switch it off for mailboxes you moved to a connector, direct send or Graph.
+
+To see where a mailbox stands:
+
+Get-CASMailbox scanner@contoso.com | Format-List SmtpClientAuthenticationDisabled
+
+False means on for that mailbox. Blank means it follows the org setting:
+
+Get-TransportConfig | Format-List SmtpClientAuthenticationDisabled
+
+To find what's still sending, use the SMTP AUTH clients report in the Exchange admin center (Reports &gt; Mail flow). It has an Authentication Protocol column showing Basic Auth or Modern Auth, so you can see which senders still use basic. It defaults to the last 7 days.
+
+If something breaks after the switch you can turn basic auth back on for now. Microsoft says it will announce the final removal date in the second half of 2027, so that only buys time.
+
+What else are people running into with this?</description>
+      <content:encoded><![CDATA[<p>Edit Dec 21: Microsoft moved this to late January 2027, see my comment.</p>
+<p>Heads up for anyone still chasing scanners and apps before Microsoft turns off basic auth for SMTP AUTH. Microsoft says end of December 2026 for existing tenants. It hasn&#x27;t given a day.</p>
+<p>The thing I keep seeing trip people up: SMTP AUTH is the protocol, not the sign-in method. OAuth sign-ins use it too. So if you moved a copier to OAuth and it still sends through smtp.office365.com, its mailbox still needs SMTP AUTH turned on. Turn it off there and you just broke the thing you fixed. Only switch it off for mailboxes you moved to a connector, direct send or Graph.</p>
+<p>To see where a mailbox stands:</p>
+<p>Get-CASMailbox scanner@contoso.com | Format-List SmtpClientAuthenticationDisabled</p>
+<p>False means on for that mailbox. Blank means it follows the org setting:</p>
+<p>Get-TransportConfig | Format-List SmtpClientAuthenticationDisabled</p>
+<p>To find what&#x27;s still sending, use the SMTP AUTH clients report in the Exchange admin center (Reports &gt; Mail flow). It has an Authentication Protocol column showing Basic Auth or Modern Auth, so you can see which senders still use basic. It defaults to the last 7 days.</p>
+<p>If something breaks after the switch you can turn basic auth back on for now. Microsoft says it will announce the final removal date in the second half of 2027, so that only buys time.</p>
+<p>What else are people running into with this?</p>
+<p><a href="https://www.reddit.com/r/Office365/comments/1ygra9i/psa_basic_auth_for_smtp_auth_goes_off_by_default/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

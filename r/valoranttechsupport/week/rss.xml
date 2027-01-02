@@ -1,0 +1,1109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/ValorantTechSupport: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/ValorantTechSupport/top/?t=week</link>
+    <description>The highest-scoring posts on r/ValorantTechSupport over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/ValorantTechSupport</category>
+    <lastBuildDate>Sat, 02 Jan 2027 01:23:01 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/valoranttechsupport/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Valorant server desync/clock drift caused by Vanguard on AM5/Asus mobos, Ryzen 7 9800x3d chips.</title>
+      <link>https://www.reddit.com/r/ValorantTechSupport/comments/1yyrxh3/valorant_server_desyncclock_drift_caused_by/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ValorantTechSupport/comments/1yyrxh3/valorant_server_desyncclock_drift_caused_by/</guid>
+      <comments>https://www.reddit.com/r/ValorantTechSupport/comments/1yyrxh3/valorant_server_desyncclock_drift_caused_by/</comments>
+      <pubDate>Fri, 01 Jan 2027 10:58:41 +0000</pubDate>
+      <dc:creator>u/DistantMemoryS4</dc:creator>
+      <category>Technical Discussion</category>
+      <description>Vanguard causes CPU game time stalls on round start, game start and whenever loading new agents in the range on AM5 boards and Ryzen 7 9800x3d chips.
+
+Vanguard is holding up the cpu because it pings the fTPM on 9800x3d chips which can cause hardware failures. This was proven to be true several months ago with no fix. The errors do not show up anymore in event viewer but the stalls continue and this causes clients to drift 200+ ms out of sync with the server.
+
+Symptoms include: headshots not registering, players moving extremely fast on your screen, being killed by people who don’t stop running on your screen, inputs being dropped by the server because it thinks you’re dead, dying behind walls. All of this is replicable and has been reproduced on a direct fiber connection to a riot edge router in Atlanta. The connection has 7ms stable ping, under 1ms rtt jitter, and an a+ buffer bloat score.
+
+The replay system shows an artificial ms discrepancy in the players ping throughout the match. The replay system shows double the latency of the players actual latency throughout the match as well as constant ping fluctuations irrespective of the player have under 1ms rtt jitter and no buffer bloat.
+
+This is caused by a vanguard conflict silently holding back packet receive rate and then bursting delayed player positions on the server timeline. This causes players to move abruptly fast while shooting and running with perfect accuracy. This also causes movement errors on the affected players client and causes accurate headshots while running, it also causes delayed kills and shots upwards of 100ms after the release of the fire button (left click) or any key it’s bound to.
+
+Frame rate capped or uncapped makes no difference.Anti-lag makes no difference.VSYNC makes no difference.Under-clock or overclock makes no difference.VPNs make no difference.
+
+A VPN was tested on an intentional 15ms route to a 7ms server. The VPN was turned off mid game. This caused a failed reconnection due to Vanguard snapshotting the players route. The player had to uninstall vanguard and clean local app data mid game, reinstall vanguard and restart their pc. Once reentering the game the player experienced zero server desync for the rest of the match on a new VPN route with 7ms.
+
+Further testing ensued. When switching routes before round three vanguard allowed successful reconnection however the desync continued.
+
+Restarting client with vanguard precheck enabled forces a vanguard restart. Upon entering the game the players desync vanished for exactly 60 seconds before returning for the rest of the game.
+
+This has been replicated across all game modes. Vanguard is causing client side clock drift from server timeline.
+
+Valorant isn’t the only game affected. This has been replicated in TFT and in League of Legends. The unknown vanguard conflict mirrors packet loss however there is no packet loss across any device owned by the player. The packets are being held back by Vanguard or Vanguard is stalling PCIE lanes or motherboard Ethernet controllers due to unknown conflicts.</description>
+      <content:encoded><![CDATA[<p>Vanguard causes CPU game time stalls on round start, game start and whenever loading new agents in the range on AM5 boards and Ryzen 7 9800x3d chips.</p>
+<p>Vanguard is holding up the cpu because it pings the fTPM on 9800x3d chips which can cause hardware failures. This was proven to be true several months ago with no fix. The errors do not show up anymore in event viewer but the stalls continue and this causes clients to drift 200+ ms out of sync with the server.</p>
+<p>Symptoms include: headshots not registering, players moving extremely fast on your screen, being killed by people who don’t stop running on your screen, inputs being dropped by the server because it thinks you’re dead, dying behind walls. All of this is replicable and has been reproduced on a direct fiber connection to a riot edge router in Atlanta. The connection has 7ms stable ping, under 1ms rtt jitter, and an a+ buffer bloat score.</p>
+<p>The replay system shows an artificial ms discrepancy in the players ping throughout the match. The replay system shows double the latency of the players actual latency throughout the match as well as constant ping fluctuations irrespective of the player have under 1ms rtt jitter and no buffer bloat.</p>
+<p>This is caused by a vanguard conflict silently holding back packet receive rate and then bursting delayed player positions on the server timeline. This causes players to move abruptly fast while shooting and running with perfect accuracy. This also causes movement errors on the affected players client and causes accurate headshots while running, it also causes delayed kills and shots upwards of 100ms after the release of the fire button (left click) or any key it’s bound to.</p>
+<p>Frame rate capped or uncapped makes no difference.Anti-lag makes no difference.VSYNC makes no difference.Under-clock or overclock makes no difference.VPNs make no difference.</p>
+<p>A VPN was tested on an intentional 15ms route to a 7ms server. The VPN was turned off mid game. This caused a failed reconnection due to Vanguard snapshotting the players route. The player had to uninstall vanguard and clean local app data mid game, reinstall vanguard and restart their pc. Once reentering the game the player experienced zero server desync for the rest of the match on a new VPN route with 7ms.</p>
+<p>Further testing ensued. When switching routes before round three vanguard allowed successful reconnection however the desync continued.</p>
+<p>Restarting client with vanguard precheck enabled forces a vanguard restart. Upon entering the game the players desync vanished for exactly 60 seconds before returning for the rest of the game.</p>
+<p>This has been replicated across all game modes. Vanguard is causing client side clock drift from server timeline.</p>
+<p>Valorant isn’t the only game affected. This has been replicated in TFT and in League of Legends. The unknown vanguard conflict mirrors packet loss however there is no packet loss across any device owned by the player. The packets are being held back by Vanguard or Vanguard is stalling PCIE lanes or motherboard Ethernet controllers due to unknown conflicts.</p>
+<p><a href="https://www.reddit.com/r/ValorantTechSupport/comments/1yyrxh3/valorant_server_desyncclock_drift_caused_by/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>AMD Ryzen / Win11 26H2 users: anyone else getting system-wide stutters from Riot Vanguard vgk.sys 1.19.4 (even with VALORANT closed)?</title>
+      <link>https://www.reddit.com/r/ValorantTechSupport/comments/1yvx51m/amd_ryzen_win11_26h2_users_anyone_else_getting/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ValorantTechSupport/comments/1yvx51m/amd_ryzen_win11_26h2_users_anyone_else_getting/</guid>
+      <comments>https://www.reddit.com/r/ValorantTechSupport/comments/1yvx51m/amd_ryzen_win11_26h2_users_anyone_else_getting/</comments>
+      <pubDate>Mon, 28 Dec 2026 21:15:25 +0000</pubDate>
+      <dc:creator>u/MobileOrnery831</dc:creator>
+      <category>Technical Solution</category>
+      <description>most posts I've seen about vgk.sys high CPU / stutters are on Intel systems, so posting my full diagnostic breakdown in case other AMD laptop users are hitting this too.
+
+Laptop: ASUS TUF Gaming A16 FA607NUQ (BIOS FA607NUQ.300)
+
+Laptop: ASUS TUF Gaming A16 FA607NUQ (BIOS FA607NUQ.300)
+
+CPU / iGPU: AMD Ryzen 7 170 (8C/16T, Zen 3+ / Rembrandt) + Radeon 680M
+
+CPU / iGPU: AMD Ryzen 7 170 (8C/16T, Zen 3+ / Rembrandt) + Radeon 680M
+
+dGPU: RTX 4050 Laptop GPU
+
+dGPU: RTX 4050 Laptop GPU
+
+RAM: 16 GB DDR5-4800
+
+RAM: 16 GB DDR5-4800
+
+OS: Windows 11 26H2 (10.0.26300.10253), VBS / Memory Integrity (HVCI) ON
+
+OS: Windows 11 26H2 (10.0.26300.10253), VBS / Memory Integrity (HVCI) ON
+
+Vanguard: vgk.sys version 1.19.4-11+20261215.121922 (updated Dec 15, 2026 — right when the stuttering started)
+
+Vanguard: vgk.sys version 1.19.4-11+20261215.121922 (updated Dec 15, 2026 — right when the stuttering started)
+
+Intermittent UI stutters/freezes scrolling Chrome/YouTube and using Windows Settings
+
+Intermittent UI stutters/freezes scrolling Chrome/YouTube and using Windows Settings
+
+Worse on battery (~2.64–2.68 GHz clocks), still happened plugged in (~3.20 GHz)
+
+Worse on battery (~2.64–2.68 GHz clocks), still happened plugged in (~3.20 GHz)
+
+Happens with VALORANT closed, vgc stopped, and NO Riot Vanguard icon in the system tray
+
+Happens with VALORANT closed, vgc stopped, and NO Riot Vanguard icon in the system tray
+
+Clean install of ASUS OEM AMD driver (32.0.21036.4001) AND official AMD Adrenalin driver
+
+Clean install of ASUS OEM AMD driver (32.0.21036.4001) AND official AMD Adrenalin driver
+
+Disabling MPO (reverted), HAGS already off, VRR already off
+
+Disabling MPO (reverted), HAGS already off, VRR already off
+
+Eco mode (dGPU off) vs. Standard/Optimus mode (stuttered in both)
+
+Eco mode (dGPU off) vs. Standard/Optimus mode (stuttered in both)
+
+Disabling Realtek 8852BE Wi-Fi adapter
+
+Disabling Realtek 8852BE Wi-Fi adapter
+
+60 Hz vs. 144 Hz
+
+60 Hz vs. 144 Hz
+
+Unplugging wireless mouse receiver
+
+Unplugging wireless mouse receiver
+
+Enabling CPU Boost (G-Helper)
+
+Enabling CPU Boost (G-Helper)
+
+(Note for other AMD laptop owners: setting EnableUlps = 0 caused Modern Standby BSODs 0x116 / 0x19C for me, so I put EnableUlps = 1 back.)
+
+(Note for other AMD laptop owners: setting EnableUlps = 0 caused Modern Standby BSODs 0x116 / 0x19C for me, so I put EnableUlps = 1 back.)
+
+Task Manager &amp; LatencyMon missed it
+
+Task Manager &amp; LatencyMon missed it
+
+vgk.sys is a SYSTEM_START kernel driver, so it runs from boot even when vgtray.exe / vgc aren't running — and its CPU time gets lumped under System (PID 4) in Task Manager.
+
+vgk.sys is a SYSTEM_START kernel driver, so it runs from boot even when vgtray.exe / vgc aren't running — and its CPU time gets lumped under System (PID 4) in Task Manager.
+
+LatencyMon missed it because vgk.sys was burning Regular CPU Usage, NOT DPC/ISR time — so LatencyMon only pointed at tcpip.sys, dxgkrnl.sys, and ndis.sys.
+
+LatencyMon missed it because vgk.sys was burning Regular CPU Usage, NOT DPC/ISR time — so LatencyMon only pointed at tcpip.sys, dxgkrnl.sys, and ndis.sys.
+
+Using CPU Usage (Sampled) grouped by Process -&gt; Module:
+
+Trace 1 (Dec 27, ~24.5 s, completely stock registry):
+    
+        
+      
+      System (4) was #1 overall at 11,647.5 ms
+    
+    
+      
+      vgk.sys: 7,833.3 ms (67.3% of System, ~32% of one CPU core nonstop)
+    
+    
+      
+      ntoskrnl.exe: 2,178.9 ms (18.7%)
+    
+    
+      
+      nvlddmkm.sys: 1,020.3 ms (8.8%)
+    
+    
+      
+      amdkmdag.sys: 180.0 ms (1.5%)
+    
+    
+      
+      dxgkrnl.sys: 12.0 ms (0.1%)
+
+Trace 1 (Dec 27, ~24.5 s, completely stock registry):
+
+System (4) was #1 overall at 11,647.5 ms
+
+System (4) was #1 overall at 11,647.5 ms
+
+vgk.sys: 7,833.3 ms (67.3% of System, ~32% of one CPU core nonstop)
+
+vgk.sys: 7,833.3 ms (67.3% of System, ~32% of one CPU core nonstop)
+
+ntoskrnl.exe: 2,178.9 ms (18.7%)
+
+ntoskrnl.exe: 2,178.9 ms (18.7%)
+
+nvlddmkm.sys: 1,020.3 ms (8.8%)
+
+nvlddmkm.sys: 1,020.3 ms (8.8%)
+
+amdkmdag.sys: 180.0 ms (1.5%)
+
+amdkmdag.sys: 180.0 ms (1.5%)
+
+dxgkrnl.sys: 12.0 ms (0.1%)
+
+dxgkrnl.sys: 12.0 ms (0.1%)
+
+Trace 2 (Dec 28, ~9.3 min capture, AC power, PSR off / ULPS on):
+    
+        
+      
+      Over the whole trace, System (4) was #1 at 241.06 s (higher than Chrome's GPU process at 187.23 s)
+    
+    
+      
+      In the 7-second lag window right before stopping:
+    
+        
+      
+      System (4): 3,427.6 ms
+    
+    
+      
+      vgk.sys: 2,561.7 ms (74.7% of System, ~36.6% of one CPU core nonstop)
+    
+    
+      
+      ntoskrnl.exe: 640.0 ms (18.7%)
+    
+    
+      
+      amdkmdag.sys: 98.0 ms (2.9%)
+    
+    
+      
+      dxgkrnl.sys: 5.0 ms (0.1%)
+    
+    
+      
+    
+      
+      (Note: Chrome's GPU process also hit a 1.37 s max Ready delay alongside dxgkrnl.sys DPC/ISR spikes in that same window.)
+
+Trace 2 (Dec 28, ~9.3 min capture, AC power, PSR off / ULPS on):
+
+Over the whole trace, System (4) was #1 at 241.06 s (higher than Chrome's GPU process at 187.23 s)
+
+Over the whole trace, System (4) was #1 at 241.06 s (higher than Chrome's GPU process at 187.23 s)
+
+In the 7-second lag window right before stopping:
+    
+        
+      
+      System (4): 3,427.6 ms
+    
+    
+      
+      vgk.sys: 2,561.7 ms (74.7% of System, ~36.6% of one CPU core nonstop)
+    
+    
+      
+      ntoskrnl.exe: 640.0 ms (18.7%)
+    
+    
+      
+      amdkmdag.sys: 98.0 ms (2.9%)
+    
+    
+      
+      dxgkrnl.sys: 5.0 ms (0.1%)
+
+In the 7-second lag window right before stopping:
+
+System (4): 3,427.6 ms
+
+System (4): 3,427.6 ms
+
+vgk.sys: 2,561.7 ms (74.7% of System, ~36.6% of one CPU core nonstop)
+
+vgk.sys: 2,561.7 ms (74.7% of System, ~36.6% of one CPU core nonstop)
+
+ntoskrnl.exe: 640.0 ms (18.7%)
+
+ntoskrnl.exe: 640.0 ms (18.7%)
+
+amdkmdag.sys: 98.0 ms (2.9%)
+
+amdkmdag.sys: 98.0 ms (2.9%)
+
+dxgkrnl.sys: 5.0 ms (0.1%)
+
+dxgkrnl.sys: 5.0 ms (0.1%)
+
+(Note: Chrome's GPU process also hit a 1.37 s max Ready delay alongside dxgkrnl.sys DPC/ISR spikes in that same window.)
+
+(Note: Chrome's GPU process also hit a 1.37 s max Ready delay alongside dxgkrnl.sys DPC/ISR spikes in that same window.)
+
+Since there was no tray icon, I ran this in Terminal (Admin) to unload vgk.sys for the session (without uninstalling VALORANT):
+
+powershellsc.exe stop vgk
+
+It printed STATE: 1 STOPPED, and the stuttering stopped immediately . so yeah have anyone having the same problem?? i just spend 7 hours trying to figure out  what is up with laptop because it been stuttering for the past 2 weeks</description>
+      <content:encoded><![CDATA[<p>most posts I&#x27;ve seen about vgk.sys high CPU / stutters are on Intel systems, so posting my full diagnostic breakdown in case other AMD laptop users are hitting this too.</p>
+<p>Laptop: ASUS TUF Gaming A16 FA607NUQ (BIOS FA607NUQ.300)</p>
+<p>Laptop: ASUS TUF Gaming A16 FA607NUQ (BIOS FA607NUQ.300)</p>
+<p>CPU / iGPU: AMD Ryzen 7 170 (8C/16T, Zen 3+ / Rembrandt) + Radeon 680M</p>
+<p>CPU / iGPU: AMD Ryzen 7 170 (8C/16T, Zen 3+ / Rembrandt) + Radeon 680M</p>
+<p>dGPU: RTX 4050 Laptop GPU</p>
+<p>dGPU: RTX 4050 Laptop GPU</p>
+<p>RAM: 16 GB DDR5-4800</p>
+<p>RAM: 16 GB DDR5-4800</p>
+<p>OS: Windows 11 26H2 (10.0.26300.10253), VBS / Memory Integrity (HVCI) ON</p>
+<p>OS: Windows 11 26H2 (10.0.26300.10253), VBS / Memory Integrity (HVCI) ON</p>
+<p>Vanguard: vgk.sys version 1.19.4-11+20261215.121922 (updated Dec 15, 2026 — right when the stuttering started)</p>
+<p>Vanguard: vgk.sys version 1.19.4-11+20261215.121922 (updated Dec 15, 2026 — right when the stuttering started)</p>
+<p>Intermittent UI stutters/freezes scrolling Chrome/YouTube and using Windows Settings</p>
+<p>Intermittent UI stutters/freezes scrolling Chrome/YouTube and using Windows Settings</p>
+<p>Worse on battery (~2.64–2.68 GHz clocks), still happened plugged in (~3.20 GHz)</p>
+<p>Worse on battery (~2.64–2.68 GHz clocks), still happened plugged in (~3.20 GHz)</p>
+<p>Happens with VALORANT closed, vgc stopped, and NO Riot Vanguard icon in the system tray</p>
+<p>Happens with VALORANT closed, vgc stopped, and NO Riot Vanguard icon in the system tray</p>
+<p>Clean install of ASUS OEM AMD driver (32.0.21036.4001) AND official AMD Adrenalin driver</p>
+<p>Clean install of ASUS OEM AMD driver (32.0.21036.4001) AND official AMD Adrenalin driver</p>
+<p>Disabling MPO (reverted), HAGS already off, VRR already off</p>
+<p>Disabling MPO (reverted), HAGS already off, VRR already off</p>
+<p>Eco mode (dGPU off) vs. Standard/Optimus mode (stuttered in both)</p>
+<p>Eco mode (dGPU off) vs. Standard/Optimus mode (stuttered in both)</p>
+<p>Disabling Realtek 8852BE Wi-Fi adapter</p>
+<p>Disabling Realtek 8852BE Wi-Fi adapter</p>
+<p>60 Hz vs. 144 Hz</p>
+<p>60 Hz vs. 144 Hz</p>
+<p>Unplugging wireless mouse receiver</p>
+<p>Unplugging wireless mouse receiver</p>
+<p>Enabling CPU Boost (G-Helper)</p>
+<p>Enabling CPU Boost (G-Helper)</p>
+<p>(Note for other AMD laptop owners: setting EnableUlps = 0 caused Modern Standby BSODs 0x116 / 0x19C for me, so I put EnableUlps = 1 back.)</p>
+<p>(Note for other AMD laptop owners: setting EnableUlps = 0 caused Modern Standby BSODs 0x116 / 0x19C for me, so I put EnableUlps = 1 back.)</p>
+<p>Task Manager &amp; LatencyMon missed it</p>
+<p>Task Manager &amp; LatencyMon missed it</p>
+<p>vgk.sys is a SYSTEM_START kernel driver, so it runs from boot even when vgtray.exe / vgc aren&#x27;t running — and its CPU time gets lumped under System (PID 4) in Task Manager.</p>
+<p>vgk.sys is a SYSTEM_START kernel driver, so it runs from boot even when vgtray.exe / vgc aren&#x27;t running — and its CPU time gets lumped under System (PID 4) in Task Manager.</p>
+<p>LatencyMon missed it because vgk.sys was burning Regular CPU Usage, NOT DPC/ISR time — so LatencyMon only pointed at tcpip.sys, dxgkrnl.sys, and ndis.sys.</p>
+<p>LatencyMon missed it because vgk.sys was burning Regular CPU Usage, NOT DPC/ISR time — so LatencyMon only pointed at tcpip.sys, dxgkrnl.sys, and ndis.sys.</p>
+<p>Using CPU Usage (Sampled) grouped by Process -&gt; Module:</p>
+<p>Trace 1 (Dec 27, ~24.5 s, completely stock registry):
+    
+        
+      
+      System (4) was #1 overall at 11,647.5 ms
+    
+    
+      
+      vgk.sys: 7,833.3 ms (67.3% of System, ~32% of one CPU core nonstop)
+    
+    
+      
+      ntoskrnl.exe: 2,178.9 ms (18.7%)
+    
+    
+      
+      nvlddmkm.sys: 1,020.3 ms (8.8%)
+    
+    
+      
+      amdkmdag.sys: 180.0 ms (1.5%)
+    
+    
+      
+      dxgkrnl.sys: 12.0 ms (0.1%)</p>
+<p>Trace 1 (Dec 27, ~24.5 s, completely stock registry):</p>
+<p>System (4) was #1 overall at 11,647.5 ms</p>
+<p>System (4) was #1 overall at 11,647.5 ms</p>
+<p>vgk.sys: 7,833.3 ms (67.3% of System, ~32% of one CPU core nonstop)</p>
+<p>vgk.sys: 7,833.3 ms (67.3% of System, ~32% of one CPU core nonstop)</p>
+<p>ntoskrnl.exe: 2,178.9 ms (18.7%)</p>
+<p>ntoskrnl.exe: 2,178.9 ms (18.7%)</p>
+<p>nvlddmkm.sys: 1,020.3 ms (8.8%)</p>
+<p>nvlddmkm.sys: 1,020.3 ms (8.8%)</p>
+<p>amdkmdag.sys: 180.0 ms (1.5%)</p>
+<p>amdkmdag.sys: 180.0 ms (1.5%)</p>
+<p>dxgkrnl.sys: 12.0 ms (0.1%)</p>
+<p>dxgkrnl.sys: 12.0 ms (0.1%)</p>
+<p>Trace 2 (Dec 28, ~9.3 min capture, AC power, PSR off / ULPS on):
+    
+        
+      
+      Over the whole trace, System (4) was #1 at 241.06 s (higher than Chrome&#x27;s GPU process at 187.23 s)
+    
+    
+      
+      In the 7-second lag window right before stopping:
+    
+        
+      
+      System (4): 3,427.6 ms
+    
+    
+      
+      vgk.sys: 2,561.7 ms (74.7% of System, ~36.6% of one CPU core nonstop)
+    
+    
+      
+      ntoskrnl.exe: 640.0 ms (18.7%)
+    
+    
+      
+      amdkmdag.sys: 98.0 ms (2.9%)
+    
+    
+      
+      dxgkrnl.sys: 5.0 ms (0.1%)
+    
+    
+      
+    
+      
+      (Note: Chrome&#x27;s GPU process also hit a 1.37 s max Ready delay alongside dxgkrnl.sys DPC/ISR spikes in that same window.)</p>
+<p>Trace 2 (Dec 28, ~9.3 min capture, AC power, PSR off / ULPS on):</p>
+<p>Over the whole trace, System (4) was #1 at 241.06 s (higher than Chrome&#x27;s GPU process at 187.23 s)</p>
+<p>Over the whole trace, System (4) was #1 at 241.06 s (higher than Chrome&#x27;s GPU process at 187.23 s)</p>
+<p>In the 7-second lag window right before stopping:
+    
+        
+      
+      System (4): 3,427.6 ms
+    
+    
+      
+      vgk.sys: 2,561.7 ms (74.7% of System, ~36.6% of one CPU core nonstop)
+    
+    
+      
+      ntoskrnl.exe: 640.0 ms (18.7%)
+    
+    
+      
+      amdkmdag.sys: 98.0 ms (2.9%)
+    
+    
+      
+      dxgkrnl.sys: 5.0 ms (0.1%)</p>
+<p>In the 7-second lag window right before stopping:</p>
+<p>System (4): 3,427.6 ms</p>
+<p>System (4): 3,427.6 ms</p>
+<p>vgk.sys: 2,561.7 ms (74.7% of System, ~36.6% of one CPU core nonstop)</p>
+<p>vgk.sys: 2,561.7 ms (74.7% of System, ~36.6% of one CPU core nonstop)</p>
+<p>ntoskrnl.exe: 640.0 ms (18.7%)</p>
+<p>ntoskrnl.exe: 640.0 ms (18.7%)</p>
+<p>amdkmdag.sys: 98.0 ms (2.9%)</p>
+<p>amdkmdag.sys: 98.0 ms (2.9%)</p>
+<p>dxgkrnl.sys: 5.0 ms (0.1%)</p>
+<p>dxgkrnl.sys: 5.0 ms (0.1%)</p>
+<p>(Note: Chrome&#x27;s GPU process also hit a 1.37 s max Ready delay alongside dxgkrnl.sys DPC/ISR spikes in that same window.)</p>
+<p>(Note: Chrome&#x27;s GPU process also hit a 1.37 s max Ready delay alongside dxgkrnl.sys DPC/ISR spikes in that same window.)</p>
+<p>Since there was no tray icon, I ran this in Terminal (Admin) to unload vgk.sys for the session (without uninstalling VALORANT):</p>
+<p>powershellsc.exe stop vgk</p>
+<p>It printed STATE: 1 STOPPED, and the stuttering stopped immediately . so yeah have anyone having the same problem?? i just spend 7 hours trying to figure out  what is up with laptop because it been stuttering for the past 2 weeks</p>
+<p><a href="https://www.reddit.com/r/ValorantTechSupport/comments/1yvx51m/amd_ryzen_win11_26h2_users_anyone_else_getting/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Anyone else getting stutters during fights?</title>
+      <link>https://www.reddit.com/r/ValorantTechSupport/comments/1yynm87/anyone_else_getting_stutters_during_fights/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ValorantTechSupport/comments/1yynm87/anyone_else_getting_stutters_during_fights/</guid>
+      <comments>https://www.reddit.com/r/ValorantTechSupport/comments/1yynm87/anyone_else_getting_stutters_during_fights/</comments>
+      <pubDate>Fri, 01 Jan 2027 06:12:23 +0000</pubDate>
+      <dc:creator>u/tomlinc3</dc:creator>
+      <category>Technical Support Request</category>
+      <description>I seem to get weird stutters sometimes when an enemy appears on my screen. My text chat is also delayed by a second, which may or may not be related to the stuttering.
+
+No issues whatsoever when I play CS2 so no idea why it only happens in Val. Anyone else getting stutters only in Valorant?</description>
+      <content:encoded><![CDATA[<p>I seem to get weird stutters sometimes when an enemy appears on my screen. My text chat is also delayed by a second, which may or may not be related to the stuttering.</p>
+<p>No issues whatsoever when I play CS2 so no idea why it only happens in Val. Anyone else getting stutters only in Valorant?</p>
+<p><a href="https://www.reddit.com/r/ValorantTechSupport/comments/1yynm87/anyone_else_getting_stutters_during_fights/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Valorant freezes for ~0.2s on an exact 2.2 second cycle at 800+ FPS (9800X3D / RX 7800 XT), CS2 is fine</title>
+      <link>https://www.reddit.com/r/ValorantTechSupport/comments/1yuas4r/valorant_freezes_for_02s_on_an_exact_22_second/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ValorantTechSupport/comments/1yuas4r/valorant_freezes_for_02s_on_an_exact_22_second/</guid>
+      <comments>https://www.reddit.com/r/ValorantTechSupport/comments/1yuas4r/valorant_freezes_for_02s_on_an_exact_22_second/</comments>
+      <pubDate>Sat, 26 Dec 2026 21:17:35 +0000</pubDate>
+      <dc:creator>u/brivn188</dc:creator>
+      <category>Technical Support Request</category>
+      <description>Hi, I came back to Valorant after about 2 months and the game now freezes for a split second, over and over. It ran perfectly before on the same PC. FPS shows 800-900, and CS2 has no issues at all.
+
+What I found in ShooterGame.log
+
+- Each logged freeze is about 0.20 to 0.22 seconds ("Local Framerate Threshold critically exceeded! Current: 4.7")- 25 of them were logged today- The time between freezes is always a multiple of about 2.215 seconds (2.2, 4.4, 6.7, 11.1, 13.3, 20.0, 24.3...), in every session- It happens in the Range too, not only in online matches, so it doesn't look like network lag
+
+It looks like something runs every ~2 seconds and blocks the game while it does.
+
+pecs
+
+- CPU: Ryzen 7 9800X3D- GPU: Gigabyte RX 7800 XT (AMD Install Manager says Adrenalin is up to date)- RAM: 32GB DDR5 6000 CL30- Motherboard: Gigabyte B850 AORUS Elite WiFi7 ICE- SSD: Kingston NV3 1TB- Monitor: Dell G2524H, 1080p 280Hz- Mouse: Logitech G Pro X Superlight- Keyboard: Wooting (new, I got it after I last played Valorant)- Headset: HyperX Cloud III Wireless- OS: Windows 11 26H2 (26300.10253)- Valorant patch: 13.11
+
+What I tried, no change
+
+- Repair in the Riot Client (says no repair is needed)- Reinstalling Riot Vanguard- Changing the in-game video settings (all quality settings are on Low, VSync off, fullscreen)- Closing background apps
+
+Has anyone seen freezes on a fixed timer like this, or knows what in Valorant or Vanguard runs every ~2 seconds? I can post the full log if it helps. Thanks!</description>
+      <content:encoded><![CDATA[<p>Hi, I came back to Valorant after about 2 months and the game now freezes for a split second, over and over. It ran perfectly before on the same PC. FPS shows 800-900, and CS2 has no issues at all.</p>
+<p>What I found in ShooterGame.log</p>
+<p>- Each logged freeze is about 0.20 to 0.22 seconds (&quot;Local Framerate Threshold critically exceeded! Current: 4.7&quot;)- 25 of them were logged today- The time between freezes is always a multiple of about 2.215 seconds (2.2, 4.4, 6.7, 11.1, 13.3, 20.0, 24.3...), in every session- It happens in the Range too, not only in online matches, so it doesn&#x27;t look like network lag</p>
+<p>It looks like something runs every ~2 seconds and blocks the game while it does.</p>
+<p>pecs</p>
+<p>- CPU: Ryzen 7 9800X3D- GPU: Gigabyte RX 7800 XT (AMD Install Manager says Adrenalin is up to date)- RAM: 32GB DDR5 6000 CL30- Motherboard: Gigabyte B850 AORUS Elite WiFi7 ICE- SSD: Kingston NV3 1TB- Monitor: Dell G2524H, 1080p 280Hz- Mouse: Logitech G Pro X Superlight- Keyboard: Wooting (new, I got it after I last played Valorant)- Headset: HyperX Cloud III Wireless- OS: Windows 11 26H2 (26300.10253)- Valorant patch: 13.11</p>
+<p>What I tried, no change</p>
+<p>- Repair in the Riot Client (says no repair is needed)- Reinstalling Riot Vanguard- Changing the in-game video settings (all quality settings are on Low, VSync off, fullscreen)- Closing background apps</p>
+<p>Has anyone seen freezes on a fixed timer like this, or knows what in Valorant or Vanguard runs every ~2 seconds? I can post the full log if it helps. Thanks!</p>
+<p><a href="https://www.reddit.com/r/ValorantTechSupport/comments/1yuas4r/valorant_freezes_for_02s_on_an_exact_22_second/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Trying to get into the game, weird FPS drops that aren't FPS drops + can't focus on anything while turning</title>
+      <link>https://www.reddit.com/r/ValorantTechSupport/comments/1yxmp1i/trying_to_get_into_the_game_weird_fps_drops_that/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ValorantTechSupport/comments/1yxmp1i/trying_to_get_into_the_game_weird_fps_drops_that/</guid>
+      <comments>https://www.reddit.com/r/ValorantTechSupport/comments/1yxmp1i/trying_to_get_into_the_game_weird_fps_drops_that/</comments>
+      <pubDate>Wed, 30 Dec 2026 22:01:53 +0000</pubDate>
+      <dc:creator>u/Heroshrine</dc:creator>
+      <category>Technical Support Request</category>
+      <description>Not sure how to describe it, but I'm having two issues.
+
+The first is I'm having weird hitches that aren't FPS drops? It displays like 600+ fps all the time even when im having these weird hitches that feel like a sudden FPS drop but apparently aren't.
+
+The second is whenever I look around its like I can't focus on anything, it hurts my eyes actually. I don't have this issue on any other game with their default settings.
+
+Not sure if there's anything I can do? The graphics settings seem limited.</description>
+      <content:encoded><![CDATA[<p>Not sure how to describe it, but I&#x27;m having two issues.</p>
+<p>The first is I&#x27;m having weird hitches that aren&#x27;t FPS drops? It displays like 600+ fps all the time even when im having these weird hitches that feel like a sudden FPS drop but apparently aren&#x27;t.</p>
+<p>The second is whenever I look around its like I can&#x27;t focus on anything, it hurts my eyes actually. I don&#x27;t have this issue on any other game with their default settings.</p>
+<p>Not sure if there&#x27;s anything I can do? The graphics settings seem limited.</p>
+<p><a href="https://www.reddit.com/r/ValorantTechSupport/comments/1yxmp1i/trying_to_get_into_the_game_weird_fps_drops_that/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>AMD Ryzen / Win11 26H2 users: anyone else getting system-wide stutters from Riot Vanguard vgk.sys 1.19.4 (even with VALORANT closed)?</title>
+      <link>https://www.reddit.com/r/ValorantTechSupport/comments/1yvx85b/amd_ryzen_win11_26h2_users_anyone_else_getting/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ValorantTechSupport/comments/1yvx85b/amd_ryzen_win11_26h2_users_anyone_else_getting/</guid>
+      <comments>https://www.reddit.com/r/ValorantTechSupport/comments/1yvx85b/amd_ryzen_win11_26h2_users_anyone_else_getting/</comments>
+      <pubDate>Mon, 28 Dec 2026 21:18:57 +0000</pubDate>
+      <dc:creator>u/MobileOrnery831</dc:creator>
+      <category>Technical Solution</category>
+      <description>most posts I've seen about vgk.sys high CPU / stutters are on Intel systems, so posting my full diagnostic breakdown in case other AMD laptop users are hitting this too.
+
+Laptop: ASUS TUF Gaming A16 FA607NUQ (BIOS FA607NUQ.300)
+
+Laptop: ASUS TUF Gaming A16 FA607NUQ (BIOS FA607NUQ.300)
+
+CPU / iGPU: AMD Ryzen 7 170 (8C/16T, Zen 3+ / Rembrandt) + Radeon 680M
+
+CPU / iGPU: AMD Ryzen 7 170 (8C/16T, Zen 3+ / Rembrandt) + Radeon 680M
+
+dGPU: RTX 4050 Laptop GPU
+
+dGPU: RTX 4050 Laptop GPU
+
+RAM: 16 GB DDR5-4800
+
+RAM: 16 GB DDR5-4800
+
+OS: Windows 11 26H2 (10.0.26300.10253), VBS / Memory Integrity (HVCI) ON
+
+OS: Windows 11 26H2 (10.0.26300.10253), VBS / Memory Integrity (HVCI) ON
+
+Vanguard: vgk.sys version 1.19.4-11+20261215.121922 (updated Dec 15, 2026 — right when the stuttering started)
+
+Vanguard: vgk.sys version 1.19.4-11+20261215.121922 (updated Dec 15, 2026 — right when the stuttering started)
+
+Intermittent UI stutters/freezes scrolling Chrome/YouTube and using Windows Settings
+
+Intermittent UI stutters/freezes scrolling Chrome/YouTube and using Windows Settings
+
+Worse on battery (~2.64–2.68 GHz clocks), still happened plugged in (~3.20 GHz)
+
+Worse on battery (~2.64–2.68 GHz clocks), still happened plugged in (~3.20 GHz)
+
+Happens with VALORANT closed, vgc stopped, and NO Riot Vanguard icon in the system tray
+
+Happens with VALORANT closed, vgc stopped, and NO Riot Vanguard icon in the system tray
+
+Clean install of ASUS OEM AMD driver (32.0.21036.4001) AND official AMD Adrenalin driver
+
+Clean install of ASUS OEM AMD driver (32.0.21036.4001) AND official AMD Adrenalin driver
+
+Disabling MPO (reverted), HAGS already off, VRR already off
+
+Disabling MPO (reverted), HAGS already off, VRR already off
+
+Eco mode (dGPU off) vs. Standard/Optimus mode (stuttered in both)
+
+Eco mode (dGPU off) vs. Standard/Optimus mode (stuttered in both)
+
+Disabling Realtek 8852BE Wi-Fi adapter
+
+Disabling Realtek 8852BE Wi-Fi adapter
+
+60 Hz vs. 144 Hz
+
+60 Hz vs. 144 Hz
+
+Unplugging wireless mouse receiver
+
+Unplugging wireless mouse receiver
+
+Enabling CPU Boost (G-Helper)
+
+Enabling CPU Boost (G-Helper)
+
+(Note for other AMD laptop owners: setting EnableUlps = 0 caused Modern Standby BSODs 0x116 / 0x19C for me, so I put EnableUlps = 1 back.)
+
+(Note for other AMD laptop owners: setting EnableUlps = 0 caused Modern Standby BSODs 0x116 / 0x19C for me, so I put EnableUlps = 1 back.)
+
+Task Manager &amp; LatencyMon missed it
+
+Task Manager &amp; LatencyMon missed it
+
+vgk.sys is a SYSTEM_START kernel driver, so it runs from boot even when vgtray.exe / vgc aren't running — and its CPU time gets lumped under System (PID 4) in Task Manager.
+
+vgk.sys is a SYSTEM_START kernel driver, so it runs from boot even when vgtray.exe / vgc aren't running — and its CPU time gets lumped under System (PID 4) in Task Manager.
+
+LatencyMon missed it because vgk.sys was burning Regular CPU Usage, NOT DPC/ISR time — so LatencyMon only pointed at tcpip.sys, dxgkrnl.sys, and ndis.sys.
+
+LatencyMon missed it because vgk.sys was burning Regular CPU Usage, NOT DPC/ISR time — so LatencyMon only pointed at tcpip.sys, dxgkrnl.sys, and ndis.sys.
+
+Using CPU Usage (Sampled) grouped by Process -&gt; Module:
+
+Trace 1 (Dec 27, ~24.5 s, completely stock registry):
+    
+        
+      
+      System (4) was #1 overall at 11,647.5 ms
+    
+    
+      
+      vgk.sys: 7,833.3 ms (67.3% of System, ~32% of one CPU core nonstop)
+    
+    
+      
+      ntoskrnl.exe: 2,178.9 ms (18.7%)
+    
+    
+      
+      nvlddmkm.sys: 1,020.3 ms (8.8%)
+    
+    
+      
+      amdkmdag.sys: 180.0 ms (1.5%)
+    
+    
+      
+      dxgkrnl.sys: 12.0 ms (0.1%)
+
+Trace 1 (Dec 27, ~24.5 s, completely stock registry):
+
+System (4) was #1 overall at 11,647.5 ms
+
+System (4) was #1 overall at 11,647.5 ms
+
+vgk.sys: 7,833.3 ms (67.3% of System, ~32% of one CPU core nonstop)
+
+vgk.sys: 7,833.3 ms (67.3% of System, ~32% of one CPU core nonstop)
+
+ntoskrnl.exe: 2,178.9 ms (18.7%)
+
+ntoskrnl.exe: 2,178.9 ms (18.7%)
+
+nvlddmkm.sys: 1,020.3 ms (8.8%)
+
+nvlddmkm.sys: 1,020.3 ms (8.8%)
+
+amdkmdag.sys: 180.0 ms (1.5%)
+
+amdkmdag.sys: 180.0 ms (1.5%)
+
+dxgkrnl.sys: 12.0 ms (0.1%)
+
+dxgkrnl.sys: 12.0 ms (0.1%)
+
+Trace 2 (Dec 28, ~9.3 min capture, AC power, PSR off / ULPS on):
+    
+        
+      
+      Over the whole trace, System (4) was #1 at 241.06 s (higher than Chrome's GPU process at 187.23 s)
+    
+    
+      
+      In the 7-second lag window right before stopping:
+    
+        
+      
+      System (4): 3,427.6 ms
+    
+    
+      
+      vgk.sys: 2,561.7 ms (74.7% of System, ~36.6% of one CPU core nonstop)
+    
+    
+      
+      ntoskrnl.exe: 640.0 ms (18.7%)
+    
+    
+      
+      amdkmdag.sys: 98.0 ms (2.9%)
+    
+    
+      
+      dxgkrnl.sys: 5.0 ms (0.1%)
+    
+    
+      
+    
+      
+      (Note: Chrome's GPU process also hit a 1.37 s max Ready delay alongside dxgkrnl.sys DPC/ISR spikes in that same window.)
+
+Trace 2 (Dec 28, ~9.3 min capture, AC power, PSR off / ULPS on):
+
+Over the whole trace, System (4) was #1 at 241.06 s (higher than Chrome's GPU process at 187.23 s)
+
+Over the whole trace, System (4) was #1 at 241.06 s (higher than Chrome's GPU process at 187.23 s)
+
+In the 7-second lag window right before stopping:
+    
+        
+      
+      System (4): 3,427.6 ms
+    
+    
+      
+      vgk.sys: 2,561.7 ms (74.7% of System, ~36.6% of one CPU core nonstop)
+    
+    
+      
+      ntoskrnl.exe: 640.0 ms (18.7%)
+    
+    
+      
+      amdkmdag.sys: 98.0 ms (2.9%)
+    
+    
+      
+      dxgkrnl.sys: 5.0 ms (0.1%)
+
+In the 7-second lag window right before stopping:
+
+System (4): 3,427.6 ms
+
+System (4): 3,427.6 ms
+
+vgk.sys: 2,561.7 ms (74.7% of System, ~36.6% of one CPU core nonstop)
+
+vgk.sys: 2,561.7 ms (74.7% of System, ~36.6% of one CPU core nonstop)
+
+ntoskrnl.exe: 640.0 ms (18.7%)
+
+ntoskrnl.exe: 640.0 ms (18.7%)
+
+amdkmdag.sys: 98.0 ms (2.9%)
+
+amdkmdag.sys: 98.0 ms (2.9%)
+
+dxgkrnl.sys: 5.0 ms (0.1%)
+
+dxgkrnl.sys: 5.0 ms (0.1%)
+
+(Note: Chrome's GPU process also hit a 1.37 s max Ready delay alongside dxgkrnl.sys DPC/ISR spikes in that same window.)
+
+(Note: Chrome's GPU process also hit a 1.37 s max Ready delay alongside dxgkrnl.sys DPC/ISR spikes in that same window.)
+
+Since there was no tray icon, I ran this in Terminal (Admin) to unload vgk.sys for the session (without uninstalling VALORANT):
+
+powershellsc.exe stop vgk
+
+It printed STATE: 1 STOPPED, and the stuttering stopped immediately . so yeah have anyone having the same problem?? i just spend 7 hours trying to figure out  what is up with laptop because it been stuttering for the past 2 weeks</description>
+      <content:encoded><![CDATA[<p>most posts I&#x27;ve seen about vgk.sys high CPU / stutters are on Intel systems, so posting my full diagnostic breakdown in case other AMD laptop users are hitting this too.</p>
+<p>Laptop: ASUS TUF Gaming A16 FA607NUQ (BIOS FA607NUQ.300)</p>
+<p>Laptop: ASUS TUF Gaming A16 FA607NUQ (BIOS FA607NUQ.300)</p>
+<p>CPU / iGPU: AMD Ryzen 7 170 (8C/16T, Zen 3+ / Rembrandt) + Radeon 680M</p>
+<p>CPU / iGPU: AMD Ryzen 7 170 (8C/16T, Zen 3+ / Rembrandt) + Radeon 680M</p>
+<p>dGPU: RTX 4050 Laptop GPU</p>
+<p>dGPU: RTX 4050 Laptop GPU</p>
+<p>RAM: 16 GB DDR5-4800</p>
+<p>RAM: 16 GB DDR5-4800</p>
+<p>OS: Windows 11 26H2 (10.0.26300.10253), VBS / Memory Integrity (HVCI) ON</p>
+<p>OS: Windows 11 26H2 (10.0.26300.10253), VBS / Memory Integrity (HVCI) ON</p>
+<p>Vanguard: vgk.sys version 1.19.4-11+20261215.121922 (updated Dec 15, 2026 — right when the stuttering started)</p>
+<p>Vanguard: vgk.sys version 1.19.4-11+20261215.121922 (updated Dec 15, 2026 — right when the stuttering started)</p>
+<p>Intermittent UI stutters/freezes scrolling Chrome/YouTube and using Windows Settings</p>
+<p>Intermittent UI stutters/freezes scrolling Chrome/YouTube and using Windows Settings</p>
+<p>Worse on battery (~2.64–2.68 GHz clocks), still happened plugged in (~3.20 GHz)</p>
+<p>Worse on battery (~2.64–2.68 GHz clocks), still happened plugged in (~3.20 GHz)</p>
+<p>Happens with VALORANT closed, vgc stopped, and NO Riot Vanguard icon in the system tray</p>
+<p>Happens with VALORANT closed, vgc stopped, and NO Riot Vanguard icon in the system tray</p>
+<p>Clean install of ASUS OEM AMD driver (32.0.21036.4001) AND official AMD Adrenalin driver</p>
+<p>Clean install of ASUS OEM AMD driver (32.0.21036.4001) AND official AMD Adrenalin driver</p>
+<p>Disabling MPO (reverted), HAGS already off, VRR already off</p>
+<p>Disabling MPO (reverted), HAGS already off, VRR already off</p>
+<p>Eco mode (dGPU off) vs. Standard/Optimus mode (stuttered in both)</p>
+<p>Eco mode (dGPU off) vs. Standard/Optimus mode (stuttered in both)</p>
+<p>Disabling Realtek 8852BE Wi-Fi adapter</p>
+<p>Disabling Realtek 8852BE Wi-Fi adapter</p>
+<p>60 Hz vs. 144 Hz</p>
+<p>60 Hz vs. 144 Hz</p>
+<p>Unplugging wireless mouse receiver</p>
+<p>Unplugging wireless mouse receiver</p>
+<p>Enabling CPU Boost (G-Helper)</p>
+<p>Enabling CPU Boost (G-Helper)</p>
+<p>(Note for other AMD laptop owners: setting EnableUlps = 0 caused Modern Standby BSODs 0x116 / 0x19C for me, so I put EnableUlps = 1 back.)</p>
+<p>(Note for other AMD laptop owners: setting EnableUlps = 0 caused Modern Standby BSODs 0x116 / 0x19C for me, so I put EnableUlps = 1 back.)</p>
+<p>Task Manager &amp; LatencyMon missed it</p>
+<p>Task Manager &amp; LatencyMon missed it</p>
+<p>vgk.sys is a SYSTEM_START kernel driver, so it runs from boot even when vgtray.exe / vgc aren&#x27;t running — and its CPU time gets lumped under System (PID 4) in Task Manager.</p>
+<p>vgk.sys is a SYSTEM_START kernel driver, so it runs from boot even when vgtray.exe / vgc aren&#x27;t running — and its CPU time gets lumped under System (PID 4) in Task Manager.</p>
+<p>LatencyMon missed it because vgk.sys was burning Regular CPU Usage, NOT DPC/ISR time — so LatencyMon only pointed at tcpip.sys, dxgkrnl.sys, and ndis.sys.</p>
+<p>LatencyMon missed it because vgk.sys was burning Regular CPU Usage, NOT DPC/ISR time — so LatencyMon only pointed at tcpip.sys, dxgkrnl.sys, and ndis.sys.</p>
+<p>Using CPU Usage (Sampled) grouped by Process -&gt; Module:</p>
+<p>Trace 1 (Dec 27, ~24.5 s, completely stock registry):
+    
+        
+      
+      System (4) was #1 overall at 11,647.5 ms
+    
+    
+      
+      vgk.sys: 7,833.3 ms (67.3% of System, ~32% of one CPU core nonstop)
+    
+    
+      
+      ntoskrnl.exe: 2,178.9 ms (18.7%)
+    
+    
+      
+      nvlddmkm.sys: 1,020.3 ms (8.8%)
+    
+    
+      
+      amdkmdag.sys: 180.0 ms (1.5%)
+    
+    
+      
+      dxgkrnl.sys: 12.0 ms (0.1%)</p>
+<p>Trace 1 (Dec 27, ~24.5 s, completely stock registry):</p>
+<p>System (4) was #1 overall at 11,647.5 ms</p>
+<p>System (4) was #1 overall at 11,647.5 ms</p>
+<p>vgk.sys: 7,833.3 ms (67.3% of System, ~32% of one CPU core nonstop)</p>
+<p>vgk.sys: 7,833.3 ms (67.3% of System, ~32% of one CPU core nonstop)</p>
+<p>ntoskrnl.exe: 2,178.9 ms (18.7%)</p>
+<p>ntoskrnl.exe: 2,178.9 ms (18.7%)</p>
+<p>nvlddmkm.sys: 1,020.3 ms (8.8%)</p>
+<p>nvlddmkm.sys: 1,020.3 ms (8.8%)</p>
+<p>amdkmdag.sys: 180.0 ms (1.5%)</p>
+<p>amdkmdag.sys: 180.0 ms (1.5%)</p>
+<p>dxgkrnl.sys: 12.0 ms (0.1%)</p>
+<p>dxgkrnl.sys: 12.0 ms (0.1%)</p>
+<p>Trace 2 (Dec 28, ~9.3 min capture, AC power, PSR off / ULPS on):
+    
+        
+      
+      Over the whole trace, System (4) was #1 at 241.06 s (higher than Chrome&#x27;s GPU process at 187.23 s)
+    
+    
+      
+      In the 7-second lag window right before stopping:
+    
+        
+      
+      System (4): 3,427.6 ms
+    
+    
+      
+      vgk.sys: 2,561.7 ms (74.7% of System, ~36.6% of one CPU core nonstop)
+    
+    
+      
+      ntoskrnl.exe: 640.0 ms (18.7%)
+    
+    
+      
+      amdkmdag.sys: 98.0 ms (2.9%)
+    
+    
+      
+      dxgkrnl.sys: 5.0 ms (0.1%)
+    
+    
+      
+    
+      
+      (Note: Chrome&#x27;s GPU process also hit a 1.37 s max Ready delay alongside dxgkrnl.sys DPC/ISR spikes in that same window.)</p>
+<p>Trace 2 (Dec 28, ~9.3 min capture, AC power, PSR off / ULPS on):</p>
+<p>Over the whole trace, System (4) was #1 at 241.06 s (higher than Chrome&#x27;s GPU process at 187.23 s)</p>
+<p>Over the whole trace, System (4) was #1 at 241.06 s (higher than Chrome&#x27;s GPU process at 187.23 s)</p>
+<p>In the 7-second lag window right before stopping:
+    
+        
+      
+      System (4): 3,427.6 ms
+    
+    
+      
+      vgk.sys: 2,561.7 ms (74.7% of System, ~36.6% of one CPU core nonstop)
+    
+    
+      
+      ntoskrnl.exe: 640.0 ms (18.7%)
+    
+    
+      
+      amdkmdag.sys: 98.0 ms (2.9%)
+    
+    
+      
+      dxgkrnl.sys: 5.0 ms (0.1%)</p>
+<p>In the 7-second lag window right before stopping:</p>
+<p>System (4): 3,427.6 ms</p>
+<p>System (4): 3,427.6 ms</p>
+<p>vgk.sys: 2,561.7 ms (74.7% of System, ~36.6% of one CPU core nonstop)</p>
+<p>vgk.sys: 2,561.7 ms (74.7% of System, ~36.6% of one CPU core nonstop)</p>
+<p>ntoskrnl.exe: 640.0 ms (18.7%)</p>
+<p>ntoskrnl.exe: 640.0 ms (18.7%)</p>
+<p>amdkmdag.sys: 98.0 ms (2.9%)</p>
+<p>amdkmdag.sys: 98.0 ms (2.9%)</p>
+<p>dxgkrnl.sys: 5.0 ms (0.1%)</p>
+<p>dxgkrnl.sys: 5.0 ms (0.1%)</p>
+<p>(Note: Chrome&#x27;s GPU process also hit a 1.37 s max Ready delay alongside dxgkrnl.sys DPC/ISR spikes in that same window.)</p>
+<p>(Note: Chrome&#x27;s GPU process also hit a 1.37 s max Ready delay alongside dxgkrnl.sys DPC/ISR spikes in that same window.)</p>
+<p>Since there was no tray icon, I ran this in Terminal (Admin) to unload vgk.sys for the session (without uninstalling VALORANT):</p>
+<p>powershellsc.exe stop vgk</p>
+<p>It printed STATE: 1 STOPPED, and the stuttering stopped immediately . so yeah have anyone having the same problem?? i just spend 7 hours trying to figure out  what is up with laptop because it been stuttering for the past 2 weeks</p>
+<p><a href="https://www.reddit.com/r/ValorantTechSupport/comments/1yvx85b/amd_ryzen_win11_26h2_users_anyone_else_getting/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Valorant freezes non stop</title>
+      <link>https://www.reddit.com/r/ValorantTechSupport/comments/1yz6qg9/valorant_freezes_non_stop/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ValorantTechSupport/comments/1yz6qg9/valorant_freezes_non_stop/</guid>
+      <comments>https://www.reddit.com/r/ValorantTechSupport/comments/1yz6qg9/valorant_freezes_non_stop/</comments>
+      <pubDate>Fri, 01 Jan 2027 22:30:21 +0000</pubDate>
+      <dc:creator>u/Busy-Abbreviations-</dc:creator>
+      <category>Technical Support Request</category>
+      <description>Any idea why Valorant freezes my whole PC, and only a restart fixes it (only happens in Valorant)
+
+I have RTX 5080, 9800X3D
+
+The game launches fine. About 1–2 minutes into the practice range, it starts freezing for ~5 seconds, then unfreezes and everything speeds up to catch up, then freezes again about 2 seconds later, over and over.
+
+Closing Valorant doesn't fix it. And my whole PC keeps freezing until I restart.
+
+Only Valorant does this. Arc Raiders, CoD, CS, R6 Siege, PoE 2, and League (which also uses Vanguard) all run fine. So it's not a performance problem.
+
+I've tried updating drivers, reinstalling the game, and bunch of other things, I'm clueless wth is happening..</description>
+      <content:encoded><![CDATA[<p>Any idea why Valorant freezes my whole PC, and only a restart fixes it (only happens in Valorant)</p>
+<p>I have RTX 5080, 9800X3D</p>
+<p>The game launches fine. About 1–2 minutes into the practice range, it starts freezing for ~5 seconds, then unfreezes and everything speeds up to catch up, then freezes again about 2 seconds later, over and over.</p>
+<p>Closing Valorant doesn&#x27;t fix it. And my whole PC keeps freezing until I restart.</p>
+<p>Only Valorant does this. Arc Raiders, CoD, CS, R6 Siege, PoE 2, and League (which also uses Vanguard) all run fine. So it&#x27;s not a performance problem.</p>
+<p>I&#x27;ve tried updating drivers, reinstalling the game, and bunch of other things, I&#x27;m clueless wth is happening..</p>
+<p><a href="https://www.reddit.com/r/ValorantTechSupport/comments/1yz6qg9/valorant_freezes_non_stop/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Valorant with new setup</title>
+      <link>https://www.reddit.com/r/ValorantTechSupport/comments/1yz3i0h/valorant_with_new_setup/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ValorantTechSupport/comments/1yz3i0h/valorant_with_new_setup/</guid>
+      <comments>https://www.reddit.com/r/ValorantTechSupport/comments/1yz3i0h/valorant_with_new_setup/</comments>
+      <pubDate>Fri, 01 Jan 2027 20:08:25 +0000</pubDate>
+      <dc:creator>u/EasyWaltz2444</dc:creator>
+      <category>Technical Support Request</category>
+      <description>I just moved to a new motherboard CPU and ram setup and now my game stops for half a second every couple of seconds, I've reinstalled my gpu drivers, i've redownloaded val i've redownloaded vanguard. ATP I'm thinking of wiping everything on the ssd and seeing if that works. I would prefer not to do that if anyone can think of a possible solution. I've noticed this happens more when people are on screen (in like deathmatches and swiftplays) but it still happens when no one is onscreen. I'm happy to provide screenshots if y'all think that'll help.No error code cause it's not a crash or anything, but it is a valorant exclusive (haven't checked the other riot games but I've played other games since then and tht hasn't affected anything)Current specs is a:CPU: Ryzen 7 7700X 8-core processorRAM: 16 gigs ddr5SSD: 2tb NVMe
+
+GPU: NVIDIA GeForce RTX 4060 8gb vram
+
+I've tried disabling background apps, restarting pc,  disabling startup apps, redownloading val + vanguard.</description>
+      <content:encoded><![CDATA[<p>I just moved to a new motherboard CPU and ram setup and now my game stops for half a second every couple of seconds, I&#x27;ve reinstalled my gpu drivers, i&#x27;ve redownloaded val i&#x27;ve redownloaded vanguard. ATP I&#x27;m thinking of wiping everything on the ssd and seeing if that works. I would prefer not to do that if anyone can think of a possible solution. I&#x27;ve noticed this happens more when people are on screen (in like deathmatches and swiftplays) but it still happens when no one is onscreen. I&#x27;m happy to provide screenshots if y&#x27;all think that&#x27;ll help.No error code cause it&#x27;s not a crash or anything, but it is a valorant exclusive (haven&#x27;t checked the other riot games but I&#x27;ve played other games since then and tht hasn&#x27;t affected anything)Current specs is a:CPU: Ryzen 7 7700X 8-core processorRAM: 16 gigs ddr5SSD: 2tb NVMe</p>
+<p>GPU: NVIDIA GeForce RTX 4060 8gb vram</p>
+<p>I&#x27;ve tried disabling background apps, restarting pc,  disabling startup apps, redownloading val + vanguard.</p>
+<p><a href="https://www.reddit.com/r/ValorantTechSupport/comments/1yz3i0h/valorant_with_new_setup/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[VAN: STATUS_SB_POLICY After Ascendant] - All 2023 Secure Boot certs &amp; Vanguard Pre-Check pass, Riot Tier 2 says firmware pre-boot conflict</title>
+      <link>https://www.reddit.com/r/ValorantTechSupport/comments/1yyzuin/van_status_sb_policy_after_ascendant_all_2023/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ValorantTechSupport/comments/1yyzuin/van_status_sb_policy_after_ascendant_all_2023/</guid>
+      <comments>https://www.reddit.com/r/ValorantTechSupport/comments/1yyzuin/van_status_sb_policy_after_ascendant_all_2023/</comments>
+      <pubDate>Fri, 01 Jan 2027 17:36:38 +0000</pubDate>
+      <dc:creator>u/brayn0323</dc:creator>
+      <category>Technical Support Request</category>
+      <description>Looking to see if any other users, or ASUS ROG NUC 16 (NUC16JNK) owners, are running into VAN: STATUS_SB_POLICY ("The secure boot policy on this device could not be verified")—or if anyone has found a BIOS/UEFI workaround after Riot rolled out Secure Boot checks for Ascendant+.
+
+System Info
+
+Device: ASUS ROG NUC 16 (NUC16JNK / BaseBoard NUC16JNB9XX9)
+
+Device: ASUS ROG NUC 16 (NUC16JNK / BaseBoard NUC16JNB9XX9)
+
+GPU: RTX 5080 Laptop GPU
+
+GPU: RTX 5080 Laptop GPU
+
+OS: Windows 11
+
+OS: Windows 11
+
+BIOS Tested: JNARLR79.0024 (latest, released 2026/10/22) and JNARLR79.0023
+
+BIOS Tested: JNARLR79.0024 (latest, released 2026/10/22) and JNARLR79.0023
+
+Error: VAN: STATUS_SB_POLICY
+
+Error: VAN: STATUS_SB_POLICY
+
+Verified Configuration
+
+UEFI / CSM: BIOS Mode is UEFI, CSM is Disabled, Fast Boot is Disabled
+
+UEFI / CSM: BIOS Mode is UEFI, CSM is Disabled, Fast Boot is Disabled
+
+Secure Boot &amp; Keys: Confirm-SecureBootUEFI returns True, SetupMode returns 0 (User/Active Mode)
+
+Secure Boot &amp; Keys: Confirm-SecureBootUEFI returns True, SetupMode returns 0 (User/Active Mode)
+
+2023 Certificates: UEFICA2023Status is Updated (WindowsUEFICA2023Capable: 2), and Windows Event ID 1808 confirms all five 2023 certificates (Windows UEFI CA 2023, Option ROM CA 2023, 3P UEFI CA 2023, KEK 2023, Boot Manager 2023) are installed at High Confidence
+
+2023 Certificates: UEFICA2023Status is Updated (WindowsUEFICA2023Capable: 2), and Windows Event ID 1808 confirms all five 2023 certificates (Windows UEFI CA 2023, Option ROM CA 2023, 3P UEFI CA 2023, KEK 2023, Boot Manager 2023) are installed at High Confidence
+
+TPM &amp; Security: Intel PTT / TPM 2.0 is Present, Ready, Enabled, and Activated; VBS, HVCI, and IOMMU are all enabled
+
+TPM &amp; Security: Intel PTT / TPM 2.0 is Present, Ready, Enabled, and Activated; VBS, HVCI, and IOMMU are all enabled
+
+Vanguard Pre-Check (v1.19.4.11): Passes with all green checkmarks
+
+Vanguard Pre-Check (v1.19.4.11): Passes with all green checkmarks
+
+What I Have Already Tried
+
+Full BIOS Reset to Setup Mode + Restore Factory Keys
+
+Full BIOS Reset to Setup Mode + Restore Factory Keys
+
+Flashing/downgrading between BIOS versions from ASUS
+
+Flashing/downgrading between BIOS versions from ASUS
+
+Verifying Fast Boot is Disabled in BIOS
+
+Verifying Fast Boot is Disabled in BIOS
+
+Clean reinstalls of Vanguard and VALORANT
+
+Clean reinstalls of Vanguard and VALORANT
+
+Support Status
+
+Riot Tier 2 Support: Reviewed my kernel/system logs and confirmed my BIOS, Windows config, and 2023 Secure Boot certificates are valid, but said something at the ROG NUC 16 firmware level is still triggering a pre-boot vulnerability check that conflicts with Vanguard. They marked the ticket solved and told me to contact ASUS.
+
+Riot Tier 2 Support: Reviewed my kernel/system logs and confirmed my BIOS, Windows config, and 2023 Secure Boot certificates are valid, but said something at the ROG NUC 16 firmware level is still triggering a pre-boot vulnerability check that conflicts with Vanguard. They marked the ticket solved and told me to contact ASUS.
+
+ASUS Support: Confirmed all BIOS settings are valid and escalated my case to Level 2 / BIOS Engineering (waiting 1–2 business days for an email reply).
+
+ASUS Support: Confirmed all BIOS settings are valid and escalated my case to Level 2 / BIOS Engineering (waiting 1–2 business days for an email reply).
+
+Tl;dr: I hope Riot can help provide a fix with the upcoming new Season T.T</description>
+      <content:encoded><![CDATA[<p>Looking to see if any other users, or ASUS ROG NUC 16 (NUC16JNK) owners, are running into VAN: STATUS_SB_POLICY (&quot;The secure boot policy on this device could not be verified&quot;)—or if anyone has found a BIOS/UEFI workaround after Riot rolled out Secure Boot checks for Ascendant+.</p>
+<p>System Info</p>
+<p>Device: ASUS ROG NUC 16 (NUC16JNK / BaseBoard NUC16JNB9XX9)</p>
+<p>Device: ASUS ROG NUC 16 (NUC16JNK / BaseBoard NUC16JNB9XX9)</p>
+<p>GPU: RTX 5080 Laptop GPU</p>
+<p>GPU: RTX 5080 Laptop GPU</p>
+<p>OS: Windows 11</p>
+<p>OS: Windows 11</p>
+<p>BIOS Tested: JNARLR79.0024 (latest, released 2026/10/22) and JNARLR79.0023</p>
+<p>BIOS Tested: JNARLR79.0024 (latest, released 2026/10/22) and JNARLR79.0023</p>
+<p>Error: VAN: STATUS_SB_POLICY</p>
+<p>Error: VAN: STATUS_SB_POLICY</p>
+<p>Verified Configuration</p>
+<p>UEFI / CSM: BIOS Mode is UEFI, CSM is Disabled, Fast Boot is Disabled</p>
+<p>UEFI / CSM: BIOS Mode is UEFI, CSM is Disabled, Fast Boot is Disabled</p>
+<p>Secure Boot &amp; Keys: Confirm-SecureBootUEFI returns True, SetupMode returns 0 (User/Active Mode)</p>
+<p>Secure Boot &amp; Keys: Confirm-SecureBootUEFI returns True, SetupMode returns 0 (User/Active Mode)</p>
+<p>2023 Certificates: UEFICA2023Status is Updated (WindowsUEFICA2023Capable: 2), and Windows Event ID 1808 confirms all five 2023 certificates (Windows UEFI CA 2023, Option ROM CA 2023, 3P UEFI CA 2023, KEK 2023, Boot Manager 2023) are installed at High Confidence</p>
+<p>2023 Certificates: UEFICA2023Status is Updated (WindowsUEFICA2023Capable: 2), and Windows Event ID 1808 confirms all five 2023 certificates (Windows UEFI CA 2023, Option ROM CA 2023, 3P UEFI CA 2023, KEK 2023, Boot Manager 2023) are installed at High Confidence</p>
+<p>TPM &amp; Security: Intel PTT / TPM 2.0 is Present, Ready, Enabled, and Activated; VBS, HVCI, and IOMMU are all enabled</p>
+<p>TPM &amp; Security: Intel PTT / TPM 2.0 is Present, Ready, Enabled, and Activated; VBS, HVCI, and IOMMU are all enabled</p>
+<p>Vanguard Pre-Check (v1.19.4.11): Passes with all green checkmarks</p>
+<p>Vanguard Pre-Check (v1.19.4.11): Passes with all green checkmarks</p>
+<p>What I Have Already Tried</p>
+<p>Full BIOS Reset to Setup Mode + Restore Factory Keys</p>
+<p>Full BIOS Reset to Setup Mode + Restore Factory Keys</p>
+<p>Flashing/downgrading between BIOS versions from ASUS</p>
+<p>Flashing/downgrading between BIOS versions from ASUS</p>
+<p>Verifying Fast Boot is Disabled in BIOS</p>
+<p>Verifying Fast Boot is Disabled in BIOS</p>
+<p>Clean reinstalls of Vanguard and VALORANT</p>
+<p>Clean reinstalls of Vanguard and VALORANT</p>
+<p>Support Status</p>
+<p>Riot Tier 2 Support: Reviewed my kernel/system logs and confirmed my BIOS, Windows config, and 2023 Secure Boot certificates are valid, but said something at the ROG NUC 16 firmware level is still triggering a pre-boot vulnerability check that conflicts with Vanguard. They marked the ticket solved and told me to contact ASUS.</p>
+<p>Riot Tier 2 Support: Reviewed my kernel/system logs and confirmed my BIOS, Windows config, and 2023 Secure Boot certificates are valid, but said something at the ROG NUC 16 firmware level is still triggering a pre-boot vulnerability check that conflicts with Vanguard. They marked the ticket solved and told me to contact ASUS.</p>
+<p>ASUS Support: Confirmed all BIOS settings are valid and escalated my case to Level 2 / BIOS Engineering (waiting 1–2 business days for an email reply).</p>
+<p>ASUS Support: Confirmed all BIOS settings are valid and escalated my case to Level 2 / BIOS Engineering (waiting 1–2 business days for an email reply).</p>
+<p>Tl;dr: I hope Riot can help provide a fix with the upcoming new Season T.T</p>
+<p><a href="https://www.reddit.com/r/ValorantTechSupport/comments/1yyzuin/van_status_sb_policy_after_ascendant_all_2023/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Can you see the stutter when I see the enemy in this clip?</title>
+      <link>https://www.reddit.com/r/ValorantTechSupport/comments/1yyssrf/can_you_see_the_stutter_when_i_see_the_enemy_in/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ValorantTechSupport/comments/1yyssrf/can_you_see_the_stutter_when_i_see_the_enemy_in/</guid>
+      <comments>https://www.reddit.com/r/ValorantTechSupport/comments/1yyssrf/can_you_see_the_stutter_when_i_see_the_enemy_in/</comments>
+      <pubDate>Fri, 01 Jan 2027 11:54:43 +0000</pubDate>
+      <dc:creator>u/tomlinc3</dc:creator>
+      <category>Technical Support Request</category>
+      <description>https://youtu.be/iodLqk2TBYA
+
+In this clip I get a stutter once the enemy appears. My mouse freezes and I can't micro adjust to the enemy. Do you also see the stutter in this death? I've been getting this frequently even with good Internet.
+
+I watched it again and at around 7-8s, there's a slight hitch right before Yoru appears on my screen.</description>
+      <content:encoded><![CDATA[<p>https://youtu.be/iodLqk2TBYA</p>
+<p>In this clip I get a stutter once the enemy appears. My mouse freezes and I can&#x27;t micro adjust to the enemy. Do you also see the stutter in this death? I&#x27;ve been getting this frequently even with good Internet.</p>
+<p>I watched it again and at around 7-8s, there&#x27;s a slight hitch right before Yoru appears on my screen.</p>
+<p><a href="https://www.reddit.com/r/ValorantTechSupport/comments/1yyssrf/can_you_see_the_stutter_when_i_see_the_enemy_in/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

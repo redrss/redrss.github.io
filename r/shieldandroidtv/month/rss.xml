@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/ShieldAndroidTV: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/ShieldAndroidTV/top/?t=month</link>
+    <description>The highest-scoring posts on r/ShieldAndroidTV over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/ShieldAndroidTV</category>
+    <lastBuildDate>Sat, 02 Jan 2027 18:28:48 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/shieldandroidtv/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Shield 2 Mentioned on YouTube Github Repo</title>
+      <link>https://www.reddit.com/r/ShieldAndroidTV/comments/1yl2pru/shield_2_mentioned_on_youtube_github_repo/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ShieldAndroidTV/comments/1yl2pru/shield_2_mentioned_on_youtube_github_repo/</guid>
+      <comments>https://www.reddit.com/r/ShieldAndroidTV/comments/1yl2pru/shield_2_mentioned_on_youtube_github_repo/</comments>
+      <pubDate>Tue, 15 Dec 2026 00:26:39 +0000</pubDate>
+      <dc:creator>u/Round_Sorbet_1879</dc:creator>
+      <description>Saw this while searching for a shield repo on github: https://github.com/youtube/cobalt/pull/13739
+
+Shield 2 confirmed? 👀</description>
+      <content:encoded><![CDATA[<p>Saw this while searching for a shield repo on github: https://github.com/youtube/cobalt/pull/13739</p>
+<p>Shield 2 confirmed? 👀</p>
+<p><a href="https://www.reddit.com/r/ShieldAndroidTV/comments/1yl2pru/shield_2_mentioned_on_youtube_github_repo/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>ATV ( Shield ) Optimizer mobile release</title>
+      <link>https://www.reddit.com/r/ShieldAndroidTV/comments/1ylitnk/atv_shield_optimizer_mobile_release/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ShieldAndroidTV/comments/1ylitnk/atv_shield_optimizer_mobile_release/</guid>
+      <comments>https://www.reddit.com/r/ShieldAndroidTV/comments/1ylitnk/atv_shield_optimizer_mobile_release/</comments>
+      <pubDate>Tue, 15 Dec 2026 15:20:34 +0000</pubDate>
+      <dc:creator>u/RollinWithSaget</dc:creator>
+      <description>ATV ( Shield ) Optimizer mobile release</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/atv-shield-optimizer-mobile-release-v0-vst0rmoepq7i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=dadc2086e34b2816162cc4a2d9aa95f33a40618f" alt="ATV ( Shield ) Optimizer mobile release"></p>
+<p><a href="https://www.reddit.com/r/ShieldAndroidTV/comments/1ylitnk/atv_shield_optimizer_mobile_release/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/atv-shield-optimizer-mobile-release-v0-vst0rmoepq7i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=dadc2086e34b2816162cc4a2d9aa95f33a40618f" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/atv-shield-optimizer-mobile-release-v0-vst0rmoepq7i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=dadc2086e34b2816162cc4a2d9aa95f33a40618f" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/atv-shield-optimizer-mobile-release-v0-vst0rmoepq7i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=dadc2086e34b2816162cc4a2d9aa95f33a40618f"/>
+    </item>
+    <item>
+      <title>Say goodbye to all of your sync issues for good!</title>
+      <link>https://www.reddit.com/r/ShieldAndroidTV/comments/1yt9l14/say_goodbye_to_all_of_your_sync_issues_for_good/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ShieldAndroidTV/comments/1yt9l14/say_goodbye_to_all_of_your_sync_issues_for_good/</guid>
+      <comments>https://www.reddit.com/r/ShieldAndroidTV/comments/1yt9l14/say_goodbye_to_all_of_your_sync_issues_for_good/</comments>
+      <pubDate>Fri, 25 Dec 2026 12:09:35 +0000</pubDate>
+      <dc:creator>u/ShockTheCasbah</dc:creator>
+      <description>the 2019 shield is the best streaming box ever made and also has the AV sync settings of a 2009 blu-ray player
+
+it'll hand my soundbar lossless atmos without blinking. it'll upscale 1080p like witchcraft. but switch from a plex movie to a 5.1 channel on live tv and suddenly the local news anchor is a godzilla movie. there is one slider. it applies to everything. every audio format decodes at a different speed in the soundbar, so the slider is wrong for whatever you're not currently watching. and every reboot it reads back the right number while quietly not applying it. love that for us
+
+i got tired of doing the bouncing ball every night so i wrote an app
+
+it watches what format the shield is actually sending and sets the sync to whatever you saved for that format. dolby digital stereo and 5.1 get separate values because broadcast tv flips between them constantly. hold the netflix button (or whatever button you pick) mid-show and a little box pops up saying what's playing. nudge it until the lips line up, hit ok, done forever. a normal tap on the button still opens netflix
+
+no pc needed. downloader code 2661108, press set up, press allow, that's it
+
+free, open source: https://github.com/amalashock/auto-av-sync
+
+only tested on my setup (2019 pro, lg g5, samsung q990f), so if it does something weird on yours tell me. and if you own a 2025 lg: it won't do DTS at all, LG pulled it again. that one's on them
+
+if it fixes your lip sync and you're feeling generous: ko-fi
+
+EDIT: v1.0 Downloader install was blocked by Play Protect due to accessibility (Button mapping). v1.1 Downloader removes the custom button hold for fast downloading (Button Mapper is Play Protect approved and is compatible). The full apk with custom button hold requires a PC and adb connection. Full tutorial in README.</description>
+      <content:encoded><![CDATA[<p>the 2019 shield is the best streaming box ever made and also has the AV sync settings of a 2009 blu-ray player</p>
+<p>it&#x27;ll hand my soundbar lossless atmos without blinking. it&#x27;ll upscale 1080p like witchcraft. but switch from a plex movie to a 5.1 channel on live tv and suddenly the local news anchor is a godzilla movie. there is one slider. it applies to everything. every audio format decodes at a different speed in the soundbar, so the slider is wrong for whatever you&#x27;re not currently watching. and every reboot it reads back the right number while quietly not applying it. love that for us</p>
+<p>i got tired of doing the bouncing ball every night so i wrote an app</p>
+<p>it watches what format the shield is actually sending and sets the sync to whatever you saved for that format. dolby digital stereo and 5.1 get separate values because broadcast tv flips between them constantly. hold the netflix button (or whatever button you pick) mid-show and a little box pops up saying what&#x27;s playing. nudge it until the lips line up, hit ok, done forever. a normal tap on the button still opens netflix</p>
+<p>no pc needed. downloader code 2661108, press set up, press allow, that&#x27;s it</p>
+<p>free, open source: https://github.com/amalashock/auto-av-sync</p>
+<p>only tested on my setup (2019 pro, lg g5, samsung q990f), so if it does something weird on yours tell me. and if you own a 2025 lg: it won&#x27;t do DTS at all, LG pulled it again. that one&#x27;s on them</p>
+<p>if it fixes your lip sync and you&#x27;re feeling generous: ko-fi</p>
+<p>EDIT: v1.0 Downloader install was blocked by Play Protect due to accessibility (Button mapping). v1.1 Downloader removes the custom button hold for fast downloading (Button Mapper is Play Protect approved and is compatible). The full apk with custom button hold requires a PC and adb connection. Full tutorial in README.</p>
+<p><a href="https://www.reddit.com/r/ShieldAndroidTV/comments/1yt9l14/say_goodbye_to_all_of_your_sync_issues_for_good/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>If your Shield died today, what are you replacing it with?</title>
+      <link>https://www.reddit.com/r/ShieldAndroidTV/comments/1yyps6a/if_your_shield_died_today_what_are_you_replacing/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ShieldAndroidTV/comments/1yyps6a/if_your_shield_died_today_what_are_you_replacing/</guid>
+      <comments>https://www.reddit.com/r/ShieldAndroidTV/comments/1yyps6a/if_your_shield_died_today_what_are_you_replacing/</comments>
+      <pubDate>Fri, 01 Jan 2027 08:34:17 +0000</pubDate>
+      <dc:creator>u/beatfreakman</dc:creator>
+      <description>Happy New Year everyone.
+
+I love my Shield TV Pro, I use it everyday and, pound for pound, is possibly the greatest bit of tech I've purchased.
+
+I've got a local media library with over 6k movies and an kodi build which is perfect for me.
+
+I had this thought the other day, if my Shield TV Pro died, I'd struggle to know what to replace it with.</description>
+      <content:encoded><![CDATA[<p>Happy New Year everyone.</p>
+<p>I love my Shield TV Pro, I use it everyday and, pound for pound, is possibly the greatest bit of tech I&#x27;ve purchased.</p>
+<p>I&#x27;ve got a local media library with over 6k movies and an kodi build which is perfect for me.</p>
+<p>I had this thought the other day, if my Shield TV Pro died, I&#x27;d struggle to know what to replace it with.</p>
+<p><a href="https://www.reddit.com/r/ShieldAndroidTV/comments/1yyps6a/if_your_shield_died_today_what_are_you_replacing/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>HDR on Youtube</title>
+      <link>https://www.reddit.com/r/ShieldAndroidTV/comments/1yohpni/hdr_on_youtube/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ShieldAndroidTV/comments/1yohpni/hdr_on_youtube/</guid>
+      <comments>https://www.reddit.com/r/ShieldAndroidTV/comments/1yohpni/hdr_on_youtube/</comments>
+      <pubDate>Sat, 19 Dec 2026 07:07:15 +0000</pubDate>
+      <dc:creator>u/kiwi_colt</dc:creator>
+      <description>I've always hated how my 2019 Shield can't dor HDR on youtube. YouTube only sends HDR as 10-bit VP9 or AV1, and the Tegra X1+ can't decode either in hardware, so the official app quietly falls back to SDR.
+
+So I got Claude to build HDRTube, a free, open-source YouTube player for the Shield that decodes the HDR streams on the CPU and outputs proper HDR10. Your TV switches into HDR mode just like it does for Netflix or Plex.
+
+How it works (short version)
+
+It fetches the same HDR streams YouTube sends to devices that support HDR.
+
+It fetches the same HDR streams YouTube sends to devices that support HDR.
+
+It decodes them on the Shield's four CPU cores using FFmpeg's VP9 decoder (dav1d for AV1), run as a 64-bit process even though the Shield's Android is 32-bit.
+
+It decodes them on the Shield's four CPU cores using FFmpeg's VP9 decoder (dav1d for AV1), run as a 64-bit process even though the Shield's Android is 32-bit.
+
+I profiled the decoder on the Shield and found it spent most of its time waiting on memory. A small prefetch patch made it about 18% faster with identical output: my test clip went from 85 to 100 fps, and 60 is needed.
+
+I profiled the decoder on the Shield and found it spent most of its time waiting on memory. A small prefetch patch made it about 18% faster with identical output: my test clip went from 85 to 100 fps, and 60 is needed.
+
+Frames go straight to the display hardware as 10-bit HDR10 with the video's HDR metadata.
+
+Frames go straight to the display hardware as 10-bit HDR10 with the video's HDR metadata.
+
+If the CPU briefly falls behind, playback slows by up to 9% for a few seconds (pitch-corrected) instead of dropping frames. If it really can't keep up, it drops to 720p and steps back up later.
+
+If the CPU briefly falls behind, playback slows by up to 9% for a few seconds (pitch-corrected) instead of dropping frames. If it really can't keep up, it drops to 720p and steps back up later.
+
+Limitations (please read)
+
+1080p is the ceiling. 4K HDR in software isn't possible on this CPU, and 1440p is nearly twice the work of 1080p. In demanding scenes at 1080p60 the cores are already about three-quarters busy.
+
+1080p is the ceiling. 4K HDR in software isn't possible on this CPU, and 1440p is nearly twice the work of 1080p. In demanding scenes at 1080p60 the cores are already about three-quarters busy.
+
+HDR10 only. HLG is converted, and YouTube doesn't use Dolby Vision anyway.
+
+HDR10 only. HLG is converted, and YouTube doesn't use Dolby Vision anyway.
+
+Tested on a Shield TV Pro 2019. The 2019 tube has the same chip. The 2015/2017 models have a slower version of the chip and will probably drop to 720p more often.
+
+Tested on a Shield TV Pro 2019. The 2019 tube has the same chip. The 2015/2017 models have a slower version of the chip and will probably drop to 720p more often.
+
+It's a player, not a full YouTube replacement: no comments, no personalised recommendations.
+
+It's a player, not a full YouTube replacement: no comments, no personalised recommendations.
+
+YouTube changes things regularly, so expect the occasional update.
+
+YouTube changes things regularly, so expect the occasional update.
+
+Subscriptions without signing in
+
+There's no Google login. Open "Add subscriptions" on the TV and scan the QR code with your phone. From there you can upload your Google Takeout export (subscriptions and playlists, including Watch Later), a NewPipe or FreeTube export, or just paste channel links. Everything stays on the TV, and the subscriptions feed hides Shorts.
+
+Install
+
+Settings → Device Preferences → Display &amp; Sound → Advanced display settings → turn on Match content dynamic range
+
+Settings → Device Preferences → Display &amp; Sound → Advanced display settings → turn on Match content dynamic range
+
+Install Downloader from the Play Store
+
+Install Downloader from the Play Store
+
+Enter this link: https://github.com/kiwicolt/hdrtube/releases/latest/download/HDRTube.apk
+
+Enter this link: https://github.com/kiwicolt/hdrtube/releases/latest/download/HDRTube.apk
+
+Source code and full details: https://github.com/kiwicolt/hdrtube
+
+Free and GPLv3, no ads or tracking added by me, and not affiliated with Google, YouTube or NVIDIA.
+
+Apologies if this type of solution already exists somewhere else.</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve always hated how my 2019 Shield can&#x27;t dor HDR on youtube. YouTube only sends HDR as 10-bit VP9 or AV1, and the Tegra X1+ can&#x27;t decode either in hardware, so the official app quietly falls back to SDR.</p>
+<p>So I got Claude to build HDRTube, a free, open-source YouTube player for the Shield that decodes the HDR streams on the CPU and outputs proper HDR10. Your TV switches into HDR mode just like it does for Netflix or Plex.</p>
+<p>How it works (short version)</p>
+<p>It fetches the same HDR streams YouTube sends to devices that support HDR.</p>
+<p>It fetches the same HDR streams YouTube sends to devices that support HDR.</p>
+<p>It decodes them on the Shield&#x27;s four CPU cores using FFmpeg&#x27;s VP9 decoder (dav1d for AV1), run as a 64-bit process even though the Shield&#x27;s Android is 32-bit.</p>
+<p>It decodes them on the Shield&#x27;s four CPU cores using FFmpeg&#x27;s VP9 decoder (dav1d for AV1), run as a 64-bit process even though the Shield&#x27;s Android is 32-bit.</p>
+<p>I profiled the decoder on the Shield and found it spent most of its time waiting on memory. A small prefetch patch made it about 18% faster with identical output: my test clip went from 85 to 100 fps, and 60 is needed.</p>
+<p>I profiled the decoder on the Shield and found it spent most of its time waiting on memory. A small prefetch patch made it about 18% faster with identical output: my test clip went from 85 to 100 fps, and 60 is needed.</p>
+<p>Frames go straight to the display hardware as 10-bit HDR10 with the video&#x27;s HDR metadata.</p>
+<p>Frames go straight to the display hardware as 10-bit HDR10 with the video&#x27;s HDR metadata.</p>
+<p>If the CPU briefly falls behind, playback slows by up to 9% for a few seconds (pitch-corrected) instead of dropping frames. If it really can&#x27;t keep up, it drops to 720p and steps back up later.</p>
+<p>If the CPU briefly falls behind, playback slows by up to 9% for a few seconds (pitch-corrected) instead of dropping frames. If it really can&#x27;t keep up, it drops to 720p and steps back up later.</p>
+<p>Limitations (please read)</p>
+<p>1080p is the ceiling. 4K HDR in software isn&#x27;t possible on this CPU, and 1440p is nearly twice the work of 1080p. In demanding scenes at 1080p60 the cores are already about three-quarters busy.</p>
+<p>1080p is the ceiling. 4K HDR in software isn&#x27;t possible on this CPU, and 1440p is nearly twice the work of 1080p. In demanding scenes at 1080p60 the cores are already about three-quarters busy.</p>
+<p>HDR10 only. HLG is converted, and YouTube doesn&#x27;t use Dolby Vision anyway.</p>
+<p>HDR10 only. HLG is converted, and YouTube doesn&#x27;t use Dolby Vision anyway.</p>
+<p>Tested on a Shield TV Pro 2019. The 2019 tube has the same chip. The 2015/2017 models have a slower version of the chip and will probably drop to 720p more often.</p>
+<p>Tested on a Shield TV Pro 2019. The 2019 tube has the same chip. The 2015/2017 models have a slower version of the chip and will probably drop to 720p more often.</p>
+<p>It&#x27;s a player, not a full YouTube replacement: no comments, no personalised recommendations.</p>
+<p>It&#x27;s a player, not a full YouTube replacement: no comments, no personalised recommendations.</p>
+<p>YouTube changes things regularly, so expect the occasional update.</p>
+<p>YouTube changes things regularly, so expect the occasional update.</p>
+<p>Subscriptions without signing in</p>
+<p>There&#x27;s no Google login. Open &quot;Add subscriptions&quot; on the TV and scan the QR code with your phone. From there you can upload your Google Takeout export (subscriptions and playlists, including Watch Later), a NewPipe or FreeTube export, or just paste channel links. Everything stays on the TV, and the subscriptions feed hides Shorts.</p>
+<p>Install</p>
+<p>Settings → Device Preferences → Display &amp; Sound → Advanced display settings → turn on Match content dynamic range</p>
+<p>Settings → Device Preferences → Display &amp; Sound → Advanced display settings → turn on Match content dynamic range</p>
+<p>Install Downloader from the Play Store</p>
+<p>Install Downloader from the Play Store</p>
+<p>Enter this link: https://github.com/kiwicolt/hdrtube/releases/latest/download/HDRTube.apk</p>
+<p>Enter this link: https://github.com/kiwicolt/hdrtube/releases/latest/download/HDRTube.apk</p>
+<p>Source code and full details: https://github.com/kiwicolt/hdrtube</p>
+<p>Free and GPLv3, no ads or tracking added by me, and not affiliated with Google, YouTube or NVIDIA.</p>
+<p>Apologies if this type of solution already exists somewhere else.</p>
+<p><a href="https://www.reddit.com/r/ShieldAndroidTV/comments/1yohpni/hdr_on_youtube/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I made a Kodi fork with Vulkan-based 4K upscaling for the SHIELD TV</title>
+      <link>https://www.reddit.com/r/ShieldAndroidTV/comments/1ywawkh/i_made_a_kodi_fork_with_vulkanbased_4k_upscaling/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ShieldAndroidTV/comments/1ywawkh/i_made_a_kodi_fork_with_vulkanbased_4k_upscaling/</guid>
+      <comments>https://www.reddit.com/r/ShieldAndroidTV/comments/1ywawkh/i_made_a_kodi_fork_with_vulkanbased_4k_upscaling/</comments>
+      <pubDate>Tue, 29 Dec 2026 08:32:15 +0000</pubDate>
+      <dc:creator>u/bb-qq</dc:creator>
+      <description>Hey everyone,
+
+I've been tinkering with Kodi to get a little more out of my SHIELD TV, and I ended up making my own fork called Kodi Tegra.
+
+I originally built it for my own use, but I figured I might as well share it here in case anyone else finds it useful.
+
+Some of the things I've worked on:
+
+Real-time 4K upscaling for 720p and 1080p content using Vulkan, with separate processing for anime and live-action
+
+Real-time 4K upscaling for 720p and 1080p content using Vulkan, with separate processing for anime and live-action
+
+10-bit video output to help reduce banding in dark scenes
+
+10-bit video output to help reduce banding in dark scenes
+
+Optimized software decoding for AV1, VP9, and H.264 4:2:2
+
+Optimized software decoding for AV1, VP9, and H.264 4:2:2
+
+A few SHIELD-specific fixes, including reducing audio pops during refresh rate changes
+
+A few SHIELD-specific fixes, including reducing audio pops during refresh rate changes
+
+The upscaling also works on the older 2015 and 2017 models that don't have NVIDIA's built-in AI Upscaling.
+
+It's based on Kodi 22 (Piers) and runs on 64-bit SHIELD models (2015, 2017, and 2019 Pro). Unfortunately, the 2019 tube isn't supported.
+
+You can install it alongside the official Kodi app, so you can try it without touching your existing setup.
+
+Interactive upscaling comparisons
+
+Interactive upscaling comparisons
+
+GitHub – Downloads, installation instructions, benchmarks, and source code
+
+GitHub – Downloads, installation instructions, benchmarks, and source code
+
+This is just a personal project I work on in my spare time. I can't promise I'll implement any particular suggestion, but I'm always happy to hear good ideas.
+
+If you give it a try, I'd love to hear how it works on your setup!</description>
+      <content:encoded><![CDATA[<p>Hey everyone,</p>
+<p>I&#x27;ve been tinkering with Kodi to get a little more out of my SHIELD TV, and I ended up making my own fork called Kodi Tegra.</p>
+<p>I originally built it for my own use, but I figured I might as well share it here in case anyone else finds it useful.</p>
+<p>Some of the things I&#x27;ve worked on:</p>
+<p>Real-time 4K upscaling for 720p and 1080p content using Vulkan, with separate processing for anime and live-action</p>
+<p>Real-time 4K upscaling for 720p and 1080p content using Vulkan, with separate processing for anime and live-action</p>
+<p>10-bit video output to help reduce banding in dark scenes</p>
+<p>10-bit video output to help reduce banding in dark scenes</p>
+<p>Optimized software decoding for AV1, VP9, and H.264 4:2:2</p>
+<p>Optimized software decoding for AV1, VP9, and H.264 4:2:2</p>
+<p>A few SHIELD-specific fixes, including reducing audio pops during refresh rate changes</p>
+<p>A few SHIELD-specific fixes, including reducing audio pops during refresh rate changes</p>
+<p>The upscaling also works on the older 2015 and 2017 models that don&#x27;t have NVIDIA&#x27;s built-in AI Upscaling.</p>
+<p>It&#x27;s based on Kodi 22 (Piers) and runs on 64-bit SHIELD models (2015, 2017, and 2019 Pro). Unfortunately, the 2019 tube isn&#x27;t supported.</p>
+<p>You can install it alongside the official Kodi app, so you can try it without touching your existing setup.</p>
+<p>Interactive upscaling comparisons</p>
+<p>Interactive upscaling comparisons</p>
+<p>GitHub – Downloads, installation instructions, benchmarks, and source code</p>
+<p>GitHub – Downloads, installation instructions, benchmarks, and source code</p>
+<p>This is just a personal project I work on in my spare time. I can&#x27;t promise I&#x27;ll implement any particular suggestion, but I&#x27;m always happy to hear good ideas.</p>
+<p>If you give it a try, I&#x27;d love to hear how it works on your setup!</p>
+<p><a href="https://www.reddit.com/r/ShieldAndroidTV/comments/1ywawkh/i_made_a_kodi_fork_with_vulkanbased_4k_upscaling/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Faro: free AirPlay receiver for Android TV. Anyone want to try it on a Shield?</title>
+      <link>https://www.reddit.com/r/ShieldAndroidTV/comments/1yr0xjn/faro_free_airplay_receiver_for_android_tv_anyone/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ShieldAndroidTV/comments/1yr0xjn/faro_free_airplay_receiver_for_android_tv_anyone/</guid>
+      <comments>https://www.reddit.com/r/ShieldAndroidTV/comments/1yr0xjn/faro_free_airplay_receiver_for_android_tv_anyone/</comments>
+      <pubDate>Tue, 22 Dec 2026 13:58:10 +0000</pubDate>
+      <dc:creator>u/BGON14</dc:creator>
+      <description>Faro: free AirPlay receiver for Android TV. Anyone want to try it on a Shield?</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/faro-free-airplay-receiver-for-android-tv-anyone-want-to-v0-qwacz6t2a49i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=e5b69f4dd7625f888a7b88cf6614c97b6f3f0523" alt="Faro: free AirPlay receiver for Android TV. Anyone want to try it on a Shield?"></p>
+<p><a href="https://www.reddit.com/r/ShieldAndroidTV/comments/1yr0xjn/faro_free_airplay_receiver_for_android_tv_anyone/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/faro-free-airplay-receiver-for-android-tv-anyone-want-to-v0-qwacz6t2a49i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=e5b69f4dd7625f888a7b88cf6614c97b6f3f0523" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/faro-free-airplay-receiver-for-android-tv-anyone-want-to-v0-qwacz6t2a49i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=e5b69f4dd7625f888a7b88cf6614c97b6f3f0523" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/faro-free-airplay-receiver-for-android-tv-anyone-want-to-v0-qwacz6t2a49i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=e5b69f4dd7625f888a7b88cf6614c97b6f3f0523"/>
+    </item>
+    <item>
+      <title>Longtime Shield TV Pro user bought a Google TV Streamer review</title>
+      <link>https://www.reddit.com/r/ShieldAndroidTV/comments/1yyk1nz/longtime_shield_tv_pro_user_bought_a_google_tv/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ShieldAndroidTV/comments/1yyk1nz/longtime_shield_tv_pro_user_bought_a_google_tv/</guid>
+      <comments>https://www.reddit.com/r/ShieldAndroidTV/comments/1yyk1nz/longtime_shield_tv_pro_user_bought_a_google_tv/</comments>
+      <pubDate>Fri, 01 Jan 2027 02:30:58 +0000</pubDate>
+      <dc:creator>u/PalebloodSky</dc:creator>
+      <description>The power supply died on my 9 year old Shield TV Pro (my 2017 model, my 2019 model still works great), and due to price increases figured I'd try this Google TV Streamer. I will start by saying, as a 'power' user, this is one of the worst electronic devices I have ever used and here are reasons:
+
+Horrible setup. It didn't see the remote, cursed at it and reboot it until I saw the tiny button in the back which I held until the remote showed up. Then my Google Home app didn't see it on the network either, so had to slowly type in my gmail info with the remote. Why would this not be on screen to tell you to push the button on the back? Is Google stupid?
+
+Horrible setup. It didn't see the remote, cursed at it and reboot it until I saw the tiny button in the back which I held until the remote showed up. Then my Google Home app didn't see it on the network either, so had to slowly type in my gmail info with the remote. Why would this not be on screen to tell you to push the button on the back? Is Google stupid?
+
+White electronics? It's ugly af. All my other electronics are black. I could see putting this next to a PS5 if I had one since that is white, but nothing else is white I know of, everything is black. And no I don't want that other weird color either it's not in stock anywhere anyway. FFS Google just make a black one.
+
+White electronics? It's ugly af. All my other electronics are black. I could see putting this next to a PS5 if I had one since that is white, but nothing else is white I know of, everything is black. And no I don't want that other weird color either it's not in stock anywhere anyway. FFS Google just make a black one.
+
+Slow CPU. *Very* noticeably slower than a 9 year older Shield TV Pro which benchmarks 1.5x faster CPU and 7x faster GPU. This is a joke for anything but streaming.
+
+Slow CPU. *Very* noticeably slower than a 9 year older Shield TV Pro which benchmarks 1.5x faster CPU and 7x faster GPU. This is a joke for anything but streaming.
+
+Cluttered UI. This thing should be free, hell Google should pay you to use it for this many ads. The entire UI is completely covered in ads everywhere as you scroll down the home page.
+
+Cluttered UI. This thing should be free, hell Google should pay you to use it for this many ads. The entire UI is completely covered in ads everywhere as you scroll down the home page.
+
+Worst of all, this thing actually runs an old, 32-bit version of Android 14 (yes 3 year old OS at the time of writing). This means you cannot install Arm64-v8a apps, they have to be Arm-v7a, which are slower and support less features. How is this even possible in 2026. In comparison iOS and Shield have been fully 64-bit for TEN years. Shield TV Pro is only Android 11 but 64-bit. Common sideloaded apps like Downloader, VLC, Kodi, RetroArch, SmartTube, X-plore, etc. all run better with their 64-bit versions. This is a nightmare for sideloaders. Do not buy.
+
+Worst of all, this thing actually runs an old, 32-bit version of Android 14 (yes 3 year old OS at the time of writing). This means you cannot install Arm64-v8a apps, they have to be Arm-v7a, which are slower and support less features. How is this even possible in 2026. In comparison iOS and Shield have been fully 64-bit for TEN years. Shield TV Pro is only Android 11 but 64-bit. Common sideloaded apps like Downloader, VLC, Kodi, RetroArch, SmartTube, X-plore, etc. all run better with their 64-bit versions. This is a nightmare for sideloaders. Do not buy.
+
+No audio passthrough, of course get a Shield TV Pro if you want that.
+
+No audio passthrough, of course get a Shield TV Pro if you want that.
+
+No USB 3.0 ports. Shield TV Pro has 2, ok I see you can add them with a USB-C PD hub with power passthrough so there is that option for another $20 and more clutter. So much for having a USB drive plugged in.
+
+No USB 3.0 ports. Shield TV Pro has 2, ok I see you can add them with a USB-C PD hub with power passthrough so there is that option for another $20 and more clutter. So much for having a USB drive plugged in.
+
+The remote feels like a hollow piece of junk and it does *not* light up. None of the buttons light up.
+
+The remote feels like a hollow piece of junk and it does *not* light up. None of the buttons light up.
+
+I felt getting another Shield TV Pro was too pricey considering it went from $150 to $300 during this AI Slop era, but I would gladly pay $500 not to ever have to use this garbage Streamer again. My only hope is that someone at Google sees this review, fires everyone involved in making it, then makes a good one someday. I will be wiping it and returning it this weekend. Google, please make one that is black, has a competitive CPU, and 64-bit Android.
+
+Hoping to RMA the power supply, but if they don't I'll buy another Shield TV Pro, which remains an amazing product.</description>
+      <content:encoded><![CDATA[<p>The power supply died on my 9 year old Shield TV Pro (my 2017 model, my 2019 model still works great), and due to price increases figured I&#x27;d try this Google TV Streamer. I will start by saying, as a &#x27;power&#x27; user, this is one of the worst electronic devices I have ever used and here are reasons:</p>
+<p>Horrible setup. It didn&#x27;t see the remote, cursed at it and reboot it until I saw the tiny button in the back which I held until the remote showed up. Then my Google Home app didn&#x27;t see it on the network either, so had to slowly type in my gmail info with the remote. Why would this not be on screen to tell you to push the button on the back? Is Google stupid?</p>
+<p>Horrible setup. It didn&#x27;t see the remote, cursed at it and reboot it until I saw the tiny button in the back which I held until the remote showed up. Then my Google Home app didn&#x27;t see it on the network either, so had to slowly type in my gmail info with the remote. Why would this not be on screen to tell you to push the button on the back? Is Google stupid?</p>
+<p>White electronics? It&#x27;s ugly af. All my other electronics are black. I could see putting this next to a PS5 if I had one since that is white, but nothing else is white I know of, everything is black. And no I don&#x27;t want that other weird color either it&#x27;s not in stock anywhere anyway. FFS Google just make a black one.</p>
+<p>White electronics? It&#x27;s ugly af. All my other electronics are black. I could see putting this next to a PS5 if I had one since that is white, but nothing else is white I know of, everything is black. And no I don&#x27;t want that other weird color either it&#x27;s not in stock anywhere anyway. FFS Google just make a black one.</p>
+<p>Slow CPU. *Very* noticeably slower than a 9 year older Shield TV Pro which benchmarks 1.5x faster CPU and 7x faster GPU. This is a joke for anything but streaming.</p>
+<p>Slow CPU. *Very* noticeably slower than a 9 year older Shield TV Pro which benchmarks 1.5x faster CPU and 7x faster GPU. This is a joke for anything but streaming.</p>
+<p>Cluttered UI. This thing should be free, hell Google should pay you to use it for this many ads. The entire UI is completely covered in ads everywhere as you scroll down the home page.</p>
+<p>Cluttered UI. This thing should be free, hell Google should pay you to use it for this many ads. The entire UI is completely covered in ads everywhere as you scroll down the home page.</p>
+<p>Worst of all, this thing actually runs an old, 32-bit version of Android 14 (yes 3 year old OS at the time of writing). This means you cannot install Arm64-v8a apps, they have to be Arm-v7a, which are slower and support less features. How is this even possible in 2026. In comparison iOS and Shield have been fully 64-bit for TEN years. Shield TV Pro is only Android 11 but 64-bit. Common sideloaded apps like Downloader, VLC, Kodi, RetroArch, SmartTube, X-plore, etc. all run better with their 64-bit versions. This is a nightmare for sideloaders. Do not buy.</p>
+<p>Worst of all, this thing actually runs an old, 32-bit version of Android 14 (yes 3 year old OS at the time of writing). This means you cannot install Arm64-v8a apps, they have to be Arm-v7a, which are slower and support less features. How is this even possible in 2026. In comparison iOS and Shield have been fully 64-bit for TEN years. Shield TV Pro is only Android 11 but 64-bit. Common sideloaded apps like Downloader, VLC, Kodi, RetroArch, SmartTube, X-plore, etc. all run better with their 64-bit versions. This is a nightmare for sideloaders. Do not buy.</p>
+<p>No audio passthrough, of course get a Shield TV Pro if you want that.</p>
+<p>No audio passthrough, of course get a Shield TV Pro if you want that.</p>
+<p>No USB 3.0 ports. Shield TV Pro has 2, ok I see you can add them with a USB-C PD hub with power passthrough so there is that option for another $20 and more clutter. So much for having a USB drive plugged in.</p>
+<p>No USB 3.0 ports. Shield TV Pro has 2, ok I see you can add them with a USB-C PD hub with power passthrough so there is that option for another $20 and more clutter. So much for having a USB drive plugged in.</p>
+<p>The remote feels like a hollow piece of junk and it does *not* light up. None of the buttons light up.</p>
+<p>The remote feels like a hollow piece of junk and it does *not* light up. None of the buttons light up.</p>
+<p>I felt getting another Shield TV Pro was too pricey considering it went from $150 to $300 during this AI Slop era, but I would gladly pay $500 not to ever have to use this garbage Streamer again. My only hope is that someone at Google sees this review, fires everyone involved in making it, then makes a good one someday. I will be wiping it and returning it this weekend. Google, please make one that is black, has a competitive CPU, and 64-bit Android.</p>
+<p>Hoping to RMA the power supply, but if they don&#x27;t I&#x27;ll buy another Shield TV Pro, which remains an amazing product.</p>
+<p><a href="https://www.reddit.com/r/ShieldAndroidTV/comments/1yyk1nz/longtime_shield_tv_pro_user_bought_a_google_tv/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Retro Emulation on the Shield. I have tried LaunchBox, Daijishō, Beacon Game Launcher, Cannoli just RetroArch, PlayRetro, and handful of other launchers. I ALWAYS end up back with ES-DS (EmulationStation). What do YOU use?</title>
+      <link>https://www.reddit.com/r/ShieldAndroidTV/comments/1ywhg91/retro_emulation_on_the_shield_i_have_tried/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ShieldAndroidTV/comments/1ywhg91/retro_emulation_on_the_shield_i_have_tried/</guid>
+      <comments>https://www.reddit.com/r/ShieldAndroidTV/comments/1ywhg91/retro_emulation_on_the_shield_i_have_tried/</comments>
+      <pubDate>Tue, 29 Dec 2026 14:32:41 +0000</pubDate>
+      <dc:creator>u/KillerQ97</dc:creator>
+      <description>Retro Emulation on the Shield. I have tried LaunchBox, Daijishō, Beacon Game Launcher, Cannoli just RetroArch, PlayRetro, and handful of other launchers. I ALWAYS end up back with ES-DS (EmulationStation). What do YOU use?</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/retro-emulation-on-the-shield-i-have-tried-launchbox-v0-ljshzsgpeiai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=b29b5caa85d873ee52592a92438668a64823b6da" alt="Retro Emulation on the Shield. I have tried LaunchBox, Daijishō, Beacon Game Launcher, Cannoli just RetroArch, PlayRetro, and handful of other launchers. I ALWAYS end up back with ES-DS (EmulationStation). What do YOU use?"></p>
+<p><a href="https://www.reddit.com/r/ShieldAndroidTV/comments/1ywhg91/retro_emulation_on_the_shield_i_have_tried/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/retro-emulation-on-the-shield-i-have-tried-launchbox-v0-ljshzsgpeiai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=b29b5caa85d873ee52592a92438668a64823b6da" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/retro-emulation-on-the-shield-i-have-tried-launchbox-v0-ljshzsgpeiai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=b29b5caa85d873ee52592a92438668a64823b6da" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/retro-emulation-on-the-shield-i-have-tried-launchbox-v0-ljshzsgpeiai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=b29b5caa85d873ee52592a92438668a64823b6da"/>
+    </item>
+    <item>
+      <title>My kitchen setup! Nvidia shield pro + Dragonfly cobalt &amp; Adam Audio D3V</title>
+      <link>https://www.reddit.com/r/ShieldAndroidTV/comments/1yktxwu/my_kitchen_setup_nvidia_shield_pro_dragonfly/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ShieldAndroidTV/comments/1yktxwu/my_kitchen_setup_nvidia_shield_pro_dragonfly/</guid>
+      <comments>https://www.reddit.com/r/ShieldAndroidTV/comments/1yktxwu/my_kitchen_setup_nvidia_shield_pro_dragonfly/</comments>
+      <pubDate>Mon, 14 Dec 2026 18:15:24 +0000</pubDate>
+      <dc:creator>u/Andryx_photography</dc:creator>
+      <description>My kitchen setup! Nvidia shield pro + Dragonfly cobalt &amp; Adam Audio D3V</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/my-kitchen-setup-nvidia-shield-pro-dragonfly-cobalt-adam-v0-y03791npgk7i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=b25697e448ee1d14d3a4d4380a43bd6c601f8eeb" alt="My kitchen setup! Nvidia shield pro + Dragonfly cobalt &amp; Adam Audio D3V"></p>
+<p><a href="https://www.reddit.com/r/ShieldAndroidTV/comments/1yktxwu/my_kitchen_setup_nvidia_shield_pro_dragonfly/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/my-kitchen-setup-nvidia-shield-pro-dragonfly-cobalt-adam-v0-y03791npgk7i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=b25697e448ee1d14d3a4d4380a43bd6c601f8eeb" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/my-kitchen-setup-nvidia-shield-pro-dragonfly-cobalt-adam-v0-y03791npgk7i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=b25697e448ee1d14d3a4d4380a43bd6c601f8eeb" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/my-kitchen-setup-nvidia-shield-pro-dragonfly-cobalt-adam-v0-y03791npgk7i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=b25697e448ee1d14d3a4d4380a43bd6c601f8eeb"/>
+    </item>
+  </channel>
+</rss>

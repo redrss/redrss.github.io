@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/msp: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/msp/top/?t=month</link>
+    <description>The highest-scoring posts on r/msp over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/msp</category>
+    <lastBuildDate>Sat, 02 Jan 2027 00:57:38 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/msp/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Client canceling because they can manage thier IT with AI, LOL</title>
+      <link>https://www.reddit.com/r/msp/comments/1yuu5s1/client_canceling_because_they_can_manage_thier_it/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/msp/comments/1yuu5s1/client_canceling_because_they_can_manage_thier_it/</guid>
+      <comments>https://www.reddit.com/r/msp/comments/1yuu5s1/client_canceling_because_they_can_manage_thier_it/</comments>
+      <pubDate>Sun, 27 Dec 2026 14:51:08 +0000</pubDate>
+      <dc:creator>u/Luna_Tech915</dc:creator>
+      <description>A client of mine has given me notice that they will be using ai to manage thier IT. I showed them all the security tools they will need along with adding backups and monitoring everything.  So far they have postponed leaving us 3 times. They probably want us to lower our rates but we are not budging. They vibe coded a crm so I think they are on that trip that ai will do everything for them. Good luck with that! It's a 30 user network by the way.</description>
+      <content:encoded><![CDATA[<p>A client of mine has given me notice that they will be using ai to manage thier IT. I showed them all the security tools they will need along with adding backups and monitoring everything.  So far they have postponed leaving us 3 times. They probably want us to lower our rates but we are not budging. They vibe coded a crm so I think they are on that trip that ai will do everything for them. Good luck with that! It&#x27;s a 30 user network by the way.</p>
+<p><a href="https://www.reddit.com/r/msp/comments/1yuu5s1/client_canceling_because_they_can_manage_thier_it/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>IIS (ASP.NET) 9.8 CVE - Unauthenticated RCE, includes RD Gateway - Active exploitation</title>
+      <link>https://www.reddit.com/r/msp/comments/1ygo7ee/iis_aspnet_98_cve_unauthenticated_rce_includes_rd/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/msp/comments/1ygo7ee/iis_aspnet_98_cve_unauthenticated_rce_includes_rd/</guid>
+      <comments>https://www.reddit.com/r/msp/comments/1ygo7ee/iis_aspnet_98_cve_unauthenticated_rce_includes_rd/</comments>
+      <pubDate>Wed, 09 Dec 2026 11:49:57 +0000</pubDate>
+      <dc:creator>u/Meeeepmeeeeepp</dc:creator>
+      <description>Not sure how this hasn't made it to MSP yet but if any of your clients run IIS, RD Gateway or Exchange anywhere get onto this ASAP.
+
+CVE-2026-142748 - Un-auth ASP.NET CVE - All Windows versions 2012-2025 impacted.
+
+Proof of concept: https://www.slcyber.io/research/nemesiis-writeup
+
+Microsoft info: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748
+
+Active Exploitation: Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure
+
+Latest .NET update (2026-12 update) will resolve.
+
+It was absolute childs play to make a working RCE, Daybreak Blue made me one from the PoC in 3 minutes so assume attackers are already exploiting this at scale.
+
+Quick check to see if you have ASP.NET with IIS:
+
+powershell -c "Get-WindowsFeature *ASP*,Web-Net-Ext* | Format-Table DisplayName,Name,InstallState"
+
+If anything there shows InstallState "Installed" you're probably vulnerable. Cut off any direct internet access to iis till you've patched.
+
+RD Gateway itself isn't vulnerable, but RDWeb is, and hte default deployment for IIS a lot of the time includes ASP.NET already so there is a high chance you're impacted. This doesn't require any ASP.NET apps, just having it installed makes you vulnerable.
+
+Exchange server is also obviously very vulnerable here
+
+I cannot stress how simple this RCE is. Patch now or you're going to have a bad day tomorrow</description>
+      <content:encoded><![CDATA[<p>Not sure how this hasn&#x27;t made it to MSP yet but if any of your clients run IIS, RD Gateway or Exchange anywhere get onto this ASAP.</p>
+<p>CVE-2026-142748 - Un-auth ASP.NET CVE - All Windows versions 2012-2025 impacted.</p>
+<p>Proof of concept: https://www.slcyber.io/research/nemesiis-writeup</p>
+<p>Microsoft info: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748</p>
+<p>Active Exploitation: Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure</p>
+<p>Latest .NET update (2026-12 update) will resolve.</p>
+<p>It was absolute childs play to make a working RCE, Daybreak Blue made me one from the PoC in 3 minutes so assume attackers are already exploiting this at scale.</p>
+<p>Quick check to see if you have ASP.NET with IIS:</p>
+<p>powershell -c &quot;Get-WindowsFeature *ASP*,Web-Net-Ext* | Format-Table DisplayName,Name,InstallState&quot;</p>
+<p>If anything there shows InstallState &quot;Installed&quot; you&#x27;re probably vulnerable. Cut off any direct internet access to iis till you&#x27;ve patched.</p>
+<p>RD Gateway itself isn&#x27;t vulnerable, but RDWeb is, and hte default deployment for IIS a lot of the time includes ASP.NET already so there is a high chance you&#x27;re impacted. This doesn&#x27;t require any ASP.NET apps, just having it installed makes you vulnerable.</p>
+<p>Exchange server is also obviously very vulnerable here</p>
+<p>I cannot stress how simple this RCE is. Patch now or you&#x27;re going to have a bad day tomorrow</p>
+<p><a href="https://www.reddit.com/r/msp/comments/1ygo7ee/iis_aspnet_98_cve_unauthenticated_rce_includes_rd/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>CVE-2026-105519 - Not NemesIIS</title>
+      <link>https://www.reddit.com/r/msp/comments/1yhsidm/cve2026105519_not_nemesiis/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/msp/comments/1yhsidm/cve2026105519_not_nemesiis/</guid>
+      <comments>https://www.reddit.com/r/msp/comments/1yhsidm/cve2026105519_not_nemesiis/</comments>
+      <pubDate>Thu, 10 Dec 2026 20:19:01 +0000</pubDate>
+      <dc:creator>u/axnfell9000</dc:creator>
+      <description>And… again.
+
+“Microsoft has released an out-of-band security update for Internet Information Services (IIS) on supported versions of Windows and Windows Server. Microsoft rates this vulnerability Critical, and we are aware of active exploitation”
+
+https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519</description>
+      <content:encoded><![CDATA[<p>And… again.</p>
+<p>“Microsoft has released an out-of-band security update for Internet Information Services (IIS) on supported versions of Windows and Windows Server. Microsoft rates this vulnerability Critical, and we are aware of active exploitation”</p>
+<p>https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519</p>
+<p><a href="https://www.reddit.com/r/msp/comments/1yhsidm/cve2026105519_not_nemesiis/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Raise your rates. I waited too long.</title>
+      <link>https://www.reddit.com/r/msp/comments/1yvmvj4/raise_your_rates_i_waited_too_long/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/msp/comments/1yvmvj4/raise_your_rates_i_waited_too_long/</guid>
+      <comments>https://www.reddit.com/r/msp/comments/1yvmvj4/raise_your_rates_i_waited_too_long/</comments>
+      <pubDate>Mon, 28 Dec 2026 14:23:49 +0000</pubDate>
+      <dc:creator>u/Agitated-Whole2328</dc:creator>
+      <description>I have been pretty  careless with money for too long.  Clients with no increase in 6 years as my own costs go up.  I asked one client for an increase of $1900/month after sweating for 5 years over it.  He chuckled and said "That's it???" done.  Later that day he took a private jet to visit his brother in another city and I realized I asked for too little.  I thought about all the money I lost all these years as I sent out increases to every client.  Did anyone ever wish me a merry christmas? did anyone ever thank me for keeping my rates unchanged for so many years when I emailed them explaining there were no changes for 6 years? No.  Just silence.  I know they will pay but I should have made these increases every year, even a little.   I am near retirement at this point but I know many are younger than me.  Your clients are charging their clients more, don't give money away, do the same.</description>
+      <content:encoded><![CDATA[<p>I have been pretty  careless with money for too long.  Clients with no increase in 6 years as my own costs go up.  I asked one client for an increase of $1900/month after sweating for 5 years over it.  He chuckled and said &quot;That&#x27;s it???&quot; done.  Later that day he took a private jet to visit his brother in another city and I realized I asked for too little.  I thought about all the money I lost all these years as I sent out increases to every client.  Did anyone ever wish me a merry christmas? did anyone ever thank me for keeping my rates unchanged for so many years when I emailed them explaining there were no changes for 6 years? No.  Just silence.  I know they will pay but I should have made these increases every year, even a little.   I am near retirement at this point but I know many are younger than me.  Your clients are charging their clients more, don&#x27;t give money away, do the same.</p>
+<p><a href="https://www.reddit.com/r/msp/comments/1yvmvj4/raise_your_rates_i_waited_too_long/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Scripts to check/patch NemesIIS + IIS2Bleed and rotate IIS machine keys</title>
+      <link>https://www.reddit.com/r/msp/comments/1yhrqmc/scripts_to_checkpatch_nemesiis_iis2bleed_and/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/msp/comments/1yhrqmc/scripts_to_checkpatch_nemesiis_iis2bleed_and/</guid>
+      <comments>https://www.reddit.com/r/msp/comments/1yhrqmc/scripts_to_checkpatch_nemesiis_iis2bleed_and/</comments>
+      <pubDate>Thu, 10 Dec 2026 19:47:29 +0000</pubDate>
+      <dc:creator>u/teamyamaha91</dc:creator>
+      <description>We put these together while patching our clients' IIS servers for NemesIIS (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705), figured they might save someone else a few hours.
+
+https://github.com/axoncs/IIS2heal
+
+They check both CVEs, install the right KBs straight from the Microsoft Update Catalog (hash-checked), ask before restarting, then show what's in web.config and ask before rotating machine keys. Works from a console or as a Datto RMM component.
+
+Heads up: patching doesn't clean a box that was already hit. If your EDR caught w3wp spawning cmd/whoami, restore from a known-good backup first.
+
+MIT licensed. Read it before you run it, issues and PRs welcome.
+
+Edit: now also covers CVE-2026-105519 (IIS access bypass, exploited in the wild). It installs Microsoft's Dec 10 out-of-band update, which includes the IIS2Bleed fix as well.</description>
+      <content:encoded><![CDATA[<p>We put these together while patching our clients&#x27; IIS servers for NemesIIS (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705), figured they might save someone else a few hours.</p>
+<p>https://github.com/axoncs/IIS2heal</p>
+<p>They check both CVEs, install the right KBs straight from the Microsoft Update Catalog (hash-checked), ask before restarting, then show what&#x27;s in web.config and ask before rotating machine keys. Works from a console or as a Datto RMM component.</p>
+<p>Heads up: patching doesn&#x27;t clean a box that was already hit. If your EDR caught w3wp spawning cmd/whoami, restore from a known-good backup first.</p>
+<p>MIT licensed. Read it before you run it, issues and PRs welcome.</p>
+<p>Edit: now also covers CVE-2026-105519 (IIS access bypass, exploited in the wild). It installs Microsoft&#x27;s Dec 10 out-of-band update, which includes the IIS2Bleed fix as well.</p>
+<p><a href="https://www.reddit.com/r/msp/comments/1yhrqmc/scripts_to_checkpatch_nemesiis_iis2bleed_and/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>My MSP finally hit $1M annual revenue</title>
+      <link>https://www.reddit.com/r/msp/comments/1yge5at/my_msp_finally_hit_1m_annual_revenue/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/msp/comments/1yge5at/my_msp_finally_hit_1m_annual_revenue/</guid>
+      <comments>https://www.reddit.com/r/msp/comments/1yge5at/my_msp_finally_hit_1m_annual_revenue/</comments>
+      <pubDate>Wed, 09 Dec 2026 01:36:33 +0000</pubDate>
+      <dc:creator>u/No-Professional-868</dc:creator>
+      <description>It took 6 years from my first Managed Services sale to get here (a one person nonprofit client).  What should the next target be for revenue? What do we need to think about to grow past $1M?  For those who will be curious, our revenue was 80% recurring revenue (50% managed services; 30% software) and the rest was hardware and projects.  I am still the Lead Technologist and do a lot of the Operational stuff.  We have an Account Manager and two Technical staff ( 1 service and 1 project) and we outsource our Help Desk.  Our vertical is small nonprofits in Indiana without IT internal staff though we do have some For Profit clients as well as clients outside of Indiana.
+
+Thank you in advance for your feedback.</description>
+      <content:encoded><![CDATA[<p>It took 6 years from my first Managed Services sale to get here (a one person nonprofit client).  What should the next target be for revenue? What do we need to think about to grow past $1M?  For those who will be curious, our revenue was 80% recurring revenue (50% managed services; 30% software) and the rest was hardware and projects.  I am still the Lead Technologist and do a lot of the Operational stuff.  We have an Account Manager and two Technical staff ( 1 service and 1 project) and we outsource our Help Desk.  Our vertical is small nonprofits in Indiana without IT internal staff though we do have some For Profit clients as well as clients outside of Indiana.</p>
+<p>Thank you in advance for your feedback.</p>
+<p><a href="https://www.reddit.com/r/msp/comments/1yge5at/my_msp_finally_hit_1m_annual_revenue/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>MSPbots Data Breach and call to action about disable your API keys to MSPbots if you are a client</title>
+      <link>https://www.reddit.com/r/msp/comments/1ytelpz/mspbots_data_breach_and_call_to_action_about/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/msp/comments/1ytelpz/mspbots_data_breach_and_call_to_action_about/</guid>
+      <comments>https://www.reddit.com/r/msp/comments/1ytelpz/mspbots_data_breach_and_call_to_action_about/</comments>
+      <pubDate>Fri, 25 Dec 2026 16:49:00 +0000</pubDate>
+      <dc:creator>u/mboywang</dc:creator>
+      <description>Hi r/msp,
+
+This is Daniel Wang, CEO of MSPbots.
+
+We identified a security breach last night and are actively investigating it with our security team and our cyber insurance incident response team.
+
+We have sent email notifications to our customers. I’m posting here as well to make sure we reach anyone who may have missed the email.
+
+If you currently have or previously established any integration with MSPbots, please take the following actions immediately.
+
+Revoke all API keys, access tokens, and application permissions associated with MSPbots directly within each connected platform.
+
+Revoke all API keys, access tokens, and application permissions associated with MSPbots directly within each connected platform.
+
+Disable any dedicated integration accounts, webhooks, and callbacks associated with MSPbots.
+
+Disable any dedicated integration accounts, webhooks, and callbacks associated with MSPbots.
+
+Check all connected systems, including your PSA, RMM, IT Glue, Hudu, Microsoft 365, and any other integrations.
+
+Check all connected systems, including your PSA, RMM, IT Glue, Hudu, Microsoft 365, and any other integrations.
+
+Preserve your audit logs and review them for suspicious activity, including unauthorized access, data exports, configuration changes, and newly created accounts.
+
+Preserve your audit logs and review them for suspicious activity, including unauthorized access, data exports, configuration changes, and newly created accounts.
+
+Review your own environment and any downstream client environments accessible through those connections.
+
+Review your own environment and any downstream client environments accessible through those connections.
+
+Keep integrations disabled until we confirm it is safe to reconnect.
+
+Keep integrations disabled until we confirm it is safe to reconnect.
+
+We are still investigating the full scope of this incident. We will share additional information and provide updates as soon as we can verify the facts.
+
+Please do not share credentials, sensitive logs, or client information publicly in this thread.
+
+I sincerely apologize for the disruption, especially during the Christmas holiday. I understand how much additional work and concern this creates for you and your teams.
+
+We take this extremely seriously. Protecting your business and your clients is our highest priority.
+
+Daniel WangCEO, MSPbots</description>
+      <content:encoded><![CDATA[<p>Hi r/msp,</p>
+<p>This is Daniel Wang, CEO of MSPbots.</p>
+<p>We identified a security breach last night and are actively investigating it with our security team and our cyber insurance incident response team.</p>
+<p>We have sent email notifications to our customers. I’m posting here as well to make sure we reach anyone who may have missed the email.</p>
+<p>If you currently have or previously established any integration with MSPbots, please take the following actions immediately.</p>
+<p>Revoke all API keys, access tokens, and application permissions associated with MSPbots directly within each connected platform.</p>
+<p>Revoke all API keys, access tokens, and application permissions associated with MSPbots directly within each connected platform.</p>
+<p>Disable any dedicated integration accounts, webhooks, and callbacks associated with MSPbots.</p>
+<p>Disable any dedicated integration accounts, webhooks, and callbacks associated with MSPbots.</p>
+<p>Check all connected systems, including your PSA, RMM, IT Glue, Hudu, Microsoft 365, and any other integrations.</p>
+<p>Check all connected systems, including your PSA, RMM, IT Glue, Hudu, Microsoft 365, and any other integrations.</p>
+<p>Preserve your audit logs and review them for suspicious activity, including unauthorized access, data exports, configuration changes, and newly created accounts.</p>
+<p>Preserve your audit logs and review them for suspicious activity, including unauthorized access, data exports, configuration changes, and newly created accounts.</p>
+<p>Review your own environment and any downstream client environments accessible through those connections.</p>
+<p>Review your own environment and any downstream client environments accessible through those connections.</p>
+<p>Keep integrations disabled until we confirm it is safe to reconnect.</p>
+<p>Keep integrations disabled until we confirm it is safe to reconnect.</p>
+<p>We are still investigating the full scope of this incident. We will share additional information and provide updates as soon as we can verify the facts.</p>
+<p>Please do not share credentials, sensitive logs, or client information publicly in this thread.</p>
+<p>I sincerely apologize for the disruption, especially during the Christmas holiday. I understand how much additional work and concern this creates for you and your teams.</p>
+<p>We take this extremely seriously. Protecting your business and your clients is our highest priority.</p>
+<p>Daniel WangCEO, MSPbots</p>
+<p><a href="https://www.reddit.com/r/msp/comments/1ytelpz/mspbots_data_breach_and_call_to_action_about/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>PSA: HaloPSA/ITSM: public exploit, no login needed. If you self-host, take it off the internet now</title>
+      <link>https://www.reddit.com/r/msp/comments/1yv2wpp/psa_halopsaitsm_public_exploit_no_login_needed_if/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/msp/comments/1yv2wpp/psa_halopsaitsm_public_exploit_no_login_needed_if/</guid>
+      <comments>https://www.reddit.com/r/msp/comments/1yv2wpp/psa_halopsaitsm_public_exploit_no_login_needed_if/</comments>
+      <pubDate>Sun, 27 Dec 2026 21:03:43 +0000</pubDate>
+      <dc:creator>u/brokerceej</dc:creator>
+      <category>PSA</category>
+      <description>A researcher published a full exploit chain for HaloPSA today with working code. It needs no login, claims SYSTEM on the server, creates a temporary admin API key and resets an admin password. It targets version 2.250.112, but don't assume other versions are safe. I haven't tested it.
+
+https://x.com/seankbales/status/2137287156288967116
+
+https://www.linkedin.com/posts/seanbales_halopsa-appsec-rce-ugcPost-7543052364040159232-yJyK/
+
+If you self-host: take it off the internet right now, VPN only. Yes, this breaks your client portal and probably some integrations. Do it anyway. Snapshot the server and copy your IIS logs before you reboot or clean anything up, because the exploit deletes its own files when it's done.
+
+If Halo hosts yours: I don't know if hosted instances are affected, and I haven't seen anything public from Halo as of 4 PM ET. Open a ticket and watch https://status.haloservicesolutions.com
+
+Either way: check your API applications for anything you didn't create, and make sure every admin can still log in. If a password suddenly stopped working, treat it as a compromise. If everything looks fine, that doesn't prove you're clean.
+
+I'll update this when Halo puts out guidance.
+
+Edit: Per u/halotim hosted clients are protected by WAF rules and on-premise customers should take their instances down until further notice.</description>
+      <content:encoded><![CDATA[<p>A researcher published a full exploit chain for HaloPSA today with working code. It needs no login, claims SYSTEM on the server, creates a temporary admin API key and resets an admin password. It targets version 2.250.112, but don&#x27;t assume other versions are safe. I haven&#x27;t tested it.</p>
+<p>https://x.com/seankbales/status/2137287156288967116</p>
+<p>https://www.linkedin.com/posts/seanbales_halopsa-appsec-rce-ugcPost-7543052364040159232-yJyK/</p>
+<p>If you self-host: take it off the internet right now, VPN only. Yes, this breaks your client portal and probably some integrations. Do it anyway. Snapshot the server and copy your IIS logs before you reboot or clean anything up, because the exploit deletes its own files when it&#x27;s done.</p>
+<p>If Halo hosts yours: I don&#x27;t know if hosted instances are affected, and I haven&#x27;t seen anything public from Halo as of 4 PM ET. Open a ticket and watch https://status.haloservicesolutions.com</p>
+<p>Either way: check your API applications for anything you didn&#x27;t create, and make sure every admin can still log in. If a password suddenly stopped working, treat it as a compromise. If everything looks fine, that doesn&#x27;t prove you&#x27;re clean.</p>
+<p>I&#x27;ll update this when Halo puts out guidance.</p>
+<p>Edit: Per u/halotim hosted clients are protected by WAF rules and on-premise customers should take their instances down until further notice.</p>
+<p><a href="https://www.reddit.com/r/msp/comments/1yv2wpp/psa_halopsaitsm_public_exploit_no_login_needed_if/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>PSA: Foxit SSO / directory sync compromise</title>
+      <link>https://www.reddit.com/r/msp/comments/1yy8a9h/psa_foxit_sso_directory_sync_compromise/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/msp/comments/1yy8a9h/psa_foxit_sso_directory_sync_compromise/</guid>
+      <comments>https://www.reddit.com/r/msp/comments/1yy8a9h/psa_foxit_sso_directory_sync_compromise/</comments>
+      <pubDate>Thu, 31 Dec 2026 16:40:45 +0000</pubDate>
+      <dc:creator>u/RichFromHuntress</dc:creator>
+      <description>UPDATE 18:50 UTC: Huntress has disabled Foxit applications globally and sent incident reports to all partners with tenants that had observable (P1+) sign-in activity from the malicious IP. Huntress last saw any activity at 07:34:48 UTC. Huntress is investigating additional activity from 149.88.98[.]x but has thus far not seen any post-auth activity across the fleet.
+
+UPDATE 17:50 UTC: Foxit has confirmed a security incident and is investigating:
+
+Our internal security team is aware of the incident and is currently investigating. A detailed report will be provided once the investigation is complete.In the meantime, we recommend pausing the sync until the old key is revoked, reviewing the application’s remaining credentials and permissions, and checking Microsoft Entra audit and Microsoft Graph activity logs for any data access, new credentials, or permission changes. Please ensure the relevant logs are exported before their retention period expires.
+
+Credit to this post for the tipper: https://www.reddit.com/r/sysadmin/comments/1yy5ddw/foxit_pdf_sso_aad_integration_enterprise_app/?mweb_loid=t2_fi2wu&amp;rdt=38824
+
+Rich from Huntress here. We are observing mass malicious sign-ins to FoxIT PDF SSO applications across our fleet. We've seen more than 100 attempts with 75 successful logins 400 attempts with 237 successful logins thus far.
+
+What we saw
+
+On Dec 31, from 07:18 to 07:34 UTC, one address (149.88.98[.]71, user agent python-requests/2.34.2) signed in with client secrets to Foxit apps in 100 different tenants. That is 591 sign-ins in 16 minutes.
+
+On Dec 31, from 07:18 to 07:34 UTC, one address (149.88.98[.]71, user agent python-requests/2.34.2) signed in with client secrets to Foxit apps in 100 different tenants. That is 591 sign-ins in 16 minutes.
+
+It ran in two passes. First, one Microsoft Graph token request per tenant to test each secret (07:18 to 07:26 UTC). Then, where the secret worked, token requests for Azure Resource Manager, Key Vault, Storage, Cognitive Services, Machine Learning and Exchange Online (07:27 to 07:34 UTC).
+
+It ran in two passes. First, one Microsoft Graph token request per tenant to test each secret (07:18 to 07:26 UTC). Then, where the secret worked, token requests for Azure Resource Manager, Key Vault, Storage, Cognitive Services, Machine Learning and Exchange Online (07:27 to 07:34 UTC).
+
+The address is a Windscribe VPN exit on Datacamp (AS212238) in Toronto. It also shows up as a residential proxy callback node.
+
+The address is a Windscribe VPN exit on Datacamp (AS212238) in Toronto. It also shows up as a residential proxy callback node.
+
+What we think (not confirmed)
+
+The secrets were taken from somewhere other than the customer tenants. One source held working secrets for 100 unrelated tenants and used them in one run. The only places these secrets live are the customer's tenant and wherever the customer pasted them during Foxit setup. Foxit has not confirmed anything to us, so treat this as our read of the data.
+
+The secrets were taken from somewhere other than the customer tenants. One source held working secrets for 100 unrelated tenants and used them in one run. The only places these secrets live are the customer's tenant and wherever the customer pasted them during Foxit setup. Foxit has not confirmed anything to us, so treat this as our read of the data.
+
+The stolen set looks old or partial. More than a quarter of the secrets were already dead, and most of the Foxit apps we see syncing every day were not touched.
+
+The stolen set looks old or partial. More than a quarter of the secrets were already dead, and most of the Foxit apps we see syncing every day were not touched.
+
+What we do not know yet
+
+What the tokens were used for. Sign-in logs show a token was issued, not what was done with it. Most of these apps only hold directory read permissions, so the likely exposure is your user and group list. An app with more than that is a bigger problem.
+
+What the tokens were used for. Sign-in logs show a token was issued, not what was done with it. Most of these apps only hold directory read permissions, so the likely exposure is your user and group list. An app with more than that is a bigger problem.
+
+What to check in your tenant
+
+Entra admin center, Sign-in logs, Service principal sign-ins. Filter on IP address 149.88.98.71. Do not filter on the app name alone, since you may have named your Foxit app something else.
+
+Entra admin center, Sign-in logs, Service principal sign-ins. Filter on IP address 149.88.98.71. Do not filter on the app name alone, since you may have named your Foxit app something else.
+
+If you see a success, the secret is burned. Delete it (do not just disable the app), and do not create a new one until Foxit tells you it is safe. If you only see failures, still remove any Foxit secret you no longer use.
+
+If you see a success, the secret is burned. Delete it (do not just disable the app), and do not create a new one until Foxit tells you it is safe. If you only see failures, still remove any Foxit secret you no longer use.
+
+Look at what the app can do. Check its API permissions and admin consent, any Entra directory roles, and any Azure role assignments on subscriptions, resource groups or Key Vaults. A directory read app can dump users and groups. An app with an Azure role or mail permissions needs a real investigation.
+
+Look at what the app can do. Check its API permissions and admin consent, any Entra directory roles, and any Azure role assignments on subscriptions, resource groups or Key Vaults. A directory read app can dump users and groups. An app with an Azure role or mail permissions needs a real investigation.
+
+See what it did. If you send Microsoft Graph activity logs to Log Analytics, query them for the app ID in that window. Check the Entra audit log for anything initiated by the service principal, and the Azure Activity Log if the app holds any Azure role.
+
+See what it did. If you send Microsoft Graph activity logs to Log Analytics, query them for the app ID in that window. Check the Entra audit log for anything initiated by the service principal, and the Azure Activity Log if the app holds any Azure role.
+
+For reference, the Foxit apps we see normally sign in from 52.6.134.71, 35.183.242.200, 52.65.244.216 and 3.64.29.211. A Foxit app signing in from anywhere else deserves a look.
+
+For reference, the Foxit apps we see normally sign in from 52.6.134.71, 35.183.242.200, 52.65.244.216 and 3.64.29.211. A Foxit app signing in from anywhere else deserves a look.
+
+Indicators
+
+149.88.98[.]71
+
+149.88.98[.]71
+
+User agent: python-requests/2.34.2
+
+User agent: python-requests/2.34.2
+
+Window: 2026-12-31 07:18 to 07:34 UTC
+
+Window: 2026-12-31 07:18 to 07:34 UTC
+
+Client secret sign-ins to a Foxit SSO or sync app, with token requests for Microsoft Graph, Azure Resource Manager, Azure Key Vault, Azure Storage, Cognitive Services, Machine Learning Services and Exchange Online
+
+Client secret sign-ins to a Foxit SSO or sync app, with token requests for Microsoft Graph, Azure Resource Manager, Azure Key Vault, Azure Storage, Cognitive Services, Machine Learning Services and Exchange Online
+
+If you are a Huntress partner and one of your tenants was hit, we disabled affected apps and sent you an incident report.We will update this post as we learn more. If you saw this address in a tenant we do not protect, or against an app that is not Foxit, please share what it requested. That helps everyone size this. Happy New Year!
+
+EDIT: Updated counts and numbers as additional reporting goes out.</description>
+      <content:encoded><![CDATA[<p>UPDATE 18:50 UTC: Huntress has disabled Foxit applications globally and sent incident reports to all partners with tenants that had observable (P1+) sign-in activity from the malicious IP. Huntress last saw any activity at 07:34:48 UTC. Huntress is investigating additional activity from 149.88.98[.]x but has thus far not seen any post-auth activity across the fleet.</p>
+<p>UPDATE 17:50 UTC: Foxit has confirmed a security incident and is investigating:</p>
+<p>Our internal security team is aware of the incident and is currently investigating. A detailed report will be provided once the investigation is complete.In the meantime, we recommend pausing the sync until the old key is revoked, reviewing the application’s remaining credentials and permissions, and checking Microsoft Entra audit and Microsoft Graph activity logs for any data access, new credentials, or permission changes. Please ensure the relevant logs are exported before their retention period expires.</p>
+<p>Credit to this post for the tipper: https://www.reddit.com/r/sysadmin/comments/1yy5ddw/foxit_pdf_sso_aad_integration_enterprise_app/?mweb_loid=t2_fi2wu&amp;rdt=38824</p>
+<p>Rich from Huntress here. We are observing mass malicious sign-ins to FoxIT PDF SSO applications across our fleet. We&#x27;ve seen more than 100 attempts with 75 successful logins 400 attempts with 237 successful logins thus far.</p>
+<p>What we saw</p>
+<p>On Dec 31, from 07:18 to 07:34 UTC, one address (149.88.98[.]71, user agent python-requests/2.34.2) signed in with client secrets to Foxit apps in 100 different tenants. That is 591 sign-ins in 16 minutes.</p>
+<p>On Dec 31, from 07:18 to 07:34 UTC, one address (149.88.98[.]71, user agent python-requests/2.34.2) signed in with client secrets to Foxit apps in 100 different tenants. That is 591 sign-ins in 16 minutes.</p>
+<p>It ran in two passes. First, one Microsoft Graph token request per tenant to test each secret (07:18 to 07:26 UTC). Then, where the secret worked, token requests for Azure Resource Manager, Key Vault, Storage, Cognitive Services, Machine Learning and Exchange Online (07:27 to 07:34 UTC).</p>
+<p>It ran in two passes. First, one Microsoft Graph token request per tenant to test each secret (07:18 to 07:26 UTC). Then, where the secret worked, token requests for Azure Resource Manager, Key Vault, Storage, Cognitive Services, Machine Learning and Exchange Online (07:27 to 07:34 UTC).</p>
+<p>The address is a Windscribe VPN exit on Datacamp (AS212238) in Toronto. It also shows up as a residential proxy callback node.</p>
+<p>The address is a Windscribe VPN exit on Datacamp (AS212238) in Toronto. It also shows up as a residential proxy callback node.</p>
+<p>What we think (not confirmed)</p>
+<p>The secrets were taken from somewhere other than the customer tenants. One source held working secrets for 100 unrelated tenants and used them in one run. The only places these secrets live are the customer&#x27;s tenant and wherever the customer pasted them during Foxit setup. Foxit has not confirmed anything to us, so treat this as our read of the data.</p>
+<p>The secrets were taken from somewhere other than the customer tenants. One source held working secrets for 100 unrelated tenants and used them in one run. The only places these secrets live are the customer&#x27;s tenant and wherever the customer pasted them during Foxit setup. Foxit has not confirmed anything to us, so treat this as our read of the data.</p>
+<p>The stolen set looks old or partial. More than a quarter of the secrets were already dead, and most of the Foxit apps we see syncing every day were not touched.</p>
+<p>The stolen set looks old or partial. More than a quarter of the secrets were already dead, and most of the Foxit apps we see syncing every day were not touched.</p>
+<p>What we do not know yet</p>
+<p>What the tokens were used for. Sign-in logs show a token was issued, not what was done with it. Most of these apps only hold directory read permissions, so the likely exposure is your user and group list. An app with more than that is a bigger problem.</p>
+<p>What the tokens were used for. Sign-in logs show a token was issued, not what was done with it. Most of these apps only hold directory read permissions, so the likely exposure is your user and group list. An app with more than that is a bigger problem.</p>
+<p>What to check in your tenant</p>
+<p>Entra admin center, Sign-in logs, Service principal sign-ins. Filter on IP address 149.88.98.71. Do not filter on the app name alone, since you may have named your Foxit app something else.</p>
+<p>Entra admin center, Sign-in logs, Service principal sign-ins. Filter on IP address 149.88.98.71. Do not filter on the app name alone, since you may have named your Foxit app something else.</p>
+<p>If you see a success, the secret is burned. Delete it (do not just disable the app), and do not create a new one until Foxit tells you it is safe. If you only see failures, still remove any Foxit secret you no longer use.</p>
+<p>If you see a success, the secret is burned. Delete it (do not just disable the app), and do not create a new one until Foxit tells you it is safe. If you only see failures, still remove any Foxit secret you no longer use.</p>
+<p>Look at what the app can do. Check its API permissions and admin consent, any Entra directory roles, and any Azure role assignments on subscriptions, resource groups or Key Vaults. A directory read app can dump users and groups. An app with an Azure role or mail permissions needs a real investigation.</p>
+<p>Look at what the app can do. Check its API permissions and admin consent, any Entra directory roles, and any Azure role assignments on subscriptions, resource groups or Key Vaults. A directory read app can dump users and groups. An app with an Azure role or mail permissions needs a real investigation.</p>
+<p>See what it did. If you send Microsoft Graph activity logs to Log Analytics, query them for the app ID in that window. Check the Entra audit log for anything initiated by the service principal, and the Azure Activity Log if the app holds any Azure role.</p>
+<p>See what it did. If you send Microsoft Graph activity logs to Log Analytics, query them for the app ID in that window. Check the Entra audit log for anything initiated by the service principal, and the Azure Activity Log if the app holds any Azure role.</p>
+<p>For reference, the Foxit apps we see normally sign in from 52.6.134.71, 35.183.242.200, 52.65.244.216 and 3.64.29.211. A Foxit app signing in from anywhere else deserves a look.</p>
+<p>For reference, the Foxit apps we see normally sign in from 52.6.134.71, 35.183.242.200, 52.65.244.216 and 3.64.29.211. A Foxit app signing in from anywhere else deserves a look.</p>
+<p>Indicators</p>
+<p>149.88.98[.]71</p>
+<p>149.88.98[.]71</p>
+<p>User agent: python-requests/2.34.2</p>
+<p>User agent: python-requests/2.34.2</p>
+<p>Window: 2026-12-31 07:18 to 07:34 UTC</p>
+<p>Window: 2026-12-31 07:18 to 07:34 UTC</p>
+<p>Client secret sign-ins to a Foxit SSO or sync app, with token requests for Microsoft Graph, Azure Resource Manager, Azure Key Vault, Azure Storage, Cognitive Services, Machine Learning Services and Exchange Online</p>
+<p>Client secret sign-ins to a Foxit SSO or sync app, with token requests for Microsoft Graph, Azure Resource Manager, Azure Key Vault, Azure Storage, Cognitive Services, Machine Learning Services and Exchange Online</p>
+<p>If you are a Huntress partner and one of your tenants was hit, we disabled affected apps and sent you an incident report.We will update this post as we learn more. If you saw this address in a tenant we do not protect, or against an app that is not Foxit, please share what it requested. That helps everyone size this. Happy New Year!</p>
+<p>EDIT: Updated counts and numbers as additional reporting goes out.</p>
+<p><a href="https://www.reddit.com/r/msp/comments/1yy8a9h/psa_foxit_sso_directory_sync_compromise/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Could we get a megathread on Vendor Breaches?</title>
+      <link>https://www.reddit.com/r/msp/comments/1ywktft/could_we_get_a_megathread_on_vendor_breaches/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/msp/comments/1ywktft/could_we_get_a_megathread_on_vendor_breaches/</guid>
+      <comments>https://www.reddit.com/r/msp/comments/1ywktft/could_we_get_a_megathread_on_vendor_breaches/</comments>
+      <pubDate>Tue, 29 Dec 2026 16:50:03 +0000</pubDate>
+      <dc:creator>u/BisonThunderclap</dc:creator>
+      <description>Like this list is starting to get long.</description>
+      <content:encoded><![CDATA[<p>Like this list is starting to get long.</p>
+<p><a href="https://www.reddit.com/r/msp/comments/1ywktft/could_we_get_a_megathread_on_vendor_breaches/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

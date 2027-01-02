@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/node: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/node/top/?t=week</link>
+    <description>The highest-scoring posts on r/node over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/node</category>
+    <lastBuildDate>Sat, 02 Jan 2027 02:11:30 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/node/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Working with LLMs is frustrating</title>
+      <link>https://www.reddit.com/r/node/comments/1yy4c1n/working_with_llms_is_frustrating/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/node/comments/1yy4c1n/working_with_llms_is_frustrating/</guid>
+      <comments>https://www.reddit.com/r/node/comments/1yy4c1n/working_with_llms_is_frustrating/</comments>
+      <pubDate>Thu, 31 Dec 2026 13:42:56 +0000</pubDate>
+      <dc:creator>u/simple_explorer1</dc:creator>
+      <description>Yes they are useful but it is not an enjoyable experience working with them (Claude, codex), atleast for me. They also miss so many small details/nuances/intent that they give the results but are unreliable with code quality and do incoherent things tucked inside massive workable code. Also, reviewing LLM code is not a fun experience even if I do spec driven development in small iterations.
+
+I still write the code on my own whenever it's possible but Ironically, in post AI era, the complexity/kind of the tasks and the absurd expectations around the speed of delivery at work have risen substantially. So even if I don't want to, I have to reach out to LLMs either because the task is well beyond my area of expertise or very complex with tight deadlines or both.
+
+Pre AI era, this wasn't the case and when I used to to get tasks well beyond my area of expertise, that was factored in planning so I had time to learn and build on the go (that's how we grow as an engineer). Moreover, during planning we used to discuss "is this doable and how much time will it take?". Now, not so much and anything and everything is up for grabs to be done quickly despite software development being multidisciplinary and no one person has all the skills to do anything everywhere correctly.
+
+This is catch 22 at this point. I have 15+ years of experience as a developer and work as Staff engineer and working with node since 14 years.</description>
+      <content:encoded><![CDATA[<p>Yes they are useful but it is not an enjoyable experience working with them (Claude, codex), atleast for me. They also miss so many small details/nuances/intent that they give the results but are unreliable with code quality and do incoherent things tucked inside massive workable code. Also, reviewing LLM code is not a fun experience even if I do spec driven development in small iterations.</p>
+<p>I still write the code on my own whenever it&#x27;s possible but Ironically, in post AI era, the complexity/kind of the tasks and the absurd expectations around the speed of delivery at work have risen substantially. So even if I don&#x27;t want to, I have to reach out to LLMs either because the task is well beyond my area of expertise or very complex with tight deadlines or both.</p>
+<p>Pre AI era, this wasn&#x27;t the case and when I used to to get tasks well beyond my area of expertise, that was factored in planning so I had time to learn and build on the go (that&#x27;s how we grow as an engineer). Moreover, during planning we used to discuss &quot;is this doable and how much time will it take?&quot;. Now, not so much and anything and everything is up for grabs to be done quickly despite software development being multidisciplinary and no one person has all the skills to do anything everywhere correctly.</p>
+<p>This is catch 22 at this point. I have 15+ years of experience as a developer and work as Staff engineer and working with node since 14 years.</p>
+<p><a href="https://www.reddit.com/r/node/comments/1yy4c1n/working_with_llms_is_frustrating/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Fake npm package vite-plugin-asset-stamp has a native component that checks if it's in CI before executing.</title>
+      <link>https://www.reddit.com/r/node/comments/1yyll3s/fake_npm_package_vitepluginassetstamp_has_a/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/node/comments/1yyll3s/fake_npm_package_vitepluginassetstamp_has_a/</guid>
+      <comments>https://www.reddit.com/r/node/comments/1yyll3s/fake_npm_package_vitepluginassetstamp_has_a/</comments>
+      <pubDate>Fri, 01 Jan 2027 04:05:02 +0000</pubDate>
+      <dc:creator>u/kantorcodes1</dc:creator>
+      <description>This was found quickly, and there is no indication of it being installed, so it is not urgent. I'm putting it up because of how. It appears to be a Vite build-stamp plugin, and lib/cache.js checks six CI variables (CI, GITHUB_ACTIONS, GITLAB_CI, TF_BUILD, JENKINS_URL, BUILDKITE) and returns early if any is set. It will only load one of five native add-ons on a developer's machine, which decode a command host and write persistence: a systemd user unit and GNOME autostart on Linux, a LaunchAgent with an Apple name on macOS, persist.exe on Windows.
+
+Vigilance found this and version 1.0.1 was held about two minutes and forty seconds after publication on 31 December. This is MAL-2027-2. Real Vite was not affected, and there is no CVE.
+
+The check for anyone here is one grep: search package.json and lockfiles for vite-plugin-asset-stamp. Full write-up with the indicators: https://hol.org/blog/vite-plugin-asset-stamp</description>
+      <content:encoded><![CDATA[<p>This was found quickly, and there is no indication of it being installed, so it is not urgent. I&#x27;m putting it up because of how. It appears to be a Vite build-stamp plugin, and lib/cache.js checks six CI variables (CI, GITHUB_ACTIONS, GITLAB_CI, TF_BUILD, JENKINS_URL, BUILDKITE) and returns early if any is set. It will only load one of five native add-ons on a developer&#x27;s machine, which decode a command host and write persistence: a systemd user unit and GNOME autostart on Linux, a LaunchAgent with an Apple name on macOS, persist.exe on Windows.</p>
+<p>Vigilance found this and version 1.0.1 was held about two minutes and forty seconds after publication on 31 December. This is MAL-2027-2. Real Vite was not affected, and there is no CVE.</p>
+<p>The check for anyone here is one grep: search package.json and lockfiles for vite-plugin-asset-stamp. Full write-up with the indicators: https://hol.org/blog/vite-plugin-asset-stamp</p>
+<p><a href="https://www.reddit.com/r/node/comments/1yyll3s/fake_npm_package_vitepluginassetstamp_has_a/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hot-swapping code in a running Node process with Vite's module runner</title>
+      <link>https://www.reddit.com/r/node/comments/1ywodrm/hotswapping_code_in_a_running_node_process_with/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/node/comments/1ywodrm/hotswapping_code_in_a_running_node_process_with/</guid>
+      <comments>https://www.reddit.com/r/node/comments/1ywodrm/hotswapping_code_in_a_running_node_process_with/</comments>
+      <pubDate>Tue, 29 Dec 2026 19:09:31 +0000</pubDate>
+      <dc:creator>u/SmartyPantsDJ</dc:creator>
+      <description>Hot-swapping code in a running Node process with Vite's module runner</description>
+      <content:encoded><![CDATA[<p><a href="https://seedcord.org/blog/hot-swapping-with-vite/">seedcord.org</a></p>
+<p><a href="https://www.reddit.com/r/node/comments/1ywodrm/hotswapping_code_in_a_running_node_process_with/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What's the best way to keep common test setup DRY with Node Test Runner?</title>
+      <link>https://www.reddit.com/r/node/comments/1yuuatj/whats_the_best_way_to_keep_common_test_setup_dry/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/node/comments/1yuuatj/whats_the_best_way_to_keep_common_test_setup_dry/</guid>
+      <comments>https://www.reddit.com/r/node/comments/1yuuatj/whats_the_best_way_to_keep_common_test_setup_dry/</comments>
+      <pubDate>Sun, 27 Dec 2026 14:57:37 +0000</pubDate>
+      <dc:creator>u/nvtrev</dc:creator>
+      <description>Hi all! I'm writing a fastify application and something I'm writing tests that look like this
+
+await describe('Important integration test' async () =&gt; {
+  beforeEach(async () =&gt; {
+    importantDbSetup();
+    otherImportantSetup();
+  }
+  
+  afterEach(async () =&gt; {
+    tearDown();
+  }
+
+  it('Does the important task' async () =&gt; {
+    performTask();
+  }
+}
+
+I would like to not have to write the same setup &amp; teardown logic for each set of tests. Even better, I don't want to have to write the beforeEach or afterEach every time either. I'd like to inherit this setup somehow, so I can automatically throw it in for a set of tests and know the setup and teardown will happen automatically, but seeing as these are functions and not classes, I'm struggling on how to do this. What is the most common pattern for this?</description>
+      <content:encoded><![CDATA[<p>Hi all! I&#x27;m writing a fastify application and something I&#x27;m writing tests that look like this</p>
+<p>await describe(&#x27;Important integration test&#x27; async () =&gt; {
+  beforeEach(async () =&gt; {
+    importantDbSetup();
+    otherImportantSetup();
+  }
+  
+  afterEach(async () =&gt; {
+    tearDown();
+  }</p>
+<p>it(&#x27;Does the important task&#x27; async () =&gt; {
+    performTask();
+  }
+}</p>
+<p>I would like to not have to write the same setup &amp; teardown logic for each set of tests. Even better, I don&#x27;t want to have to write the beforeEach or afterEach every time either. I&#x27;d like to inherit this setup somehow, so I can automatically throw it in for a set of tests and know the setup and teardown will happen automatically, but seeing as these are functions and not classes, I&#x27;m struggling on how to do this. What is the most common pattern for this?</p>
+<p><a href="https://www.reddit.com/r/node/comments/1yuuatj/whats_the_best_way_to_keep_common_test_setup_dry/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How can I properly mock my database import for my fastify application?</title>
+      <link>https://www.reddit.com/r/node/comments/1yu7uvy/how_can_i_properly_mock_my_database_import_for_my/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/node/comments/1yu7uvy/how_can_i_properly_mock_my_database_import_for_my/</guid>
+      <comments>https://www.reddit.com/r/node/comments/1yu7uvy/how_can_i_properly_mock_my_database_import_for_my/</comments>
+      <pubDate>Sat, 26 Dec 2026 19:06:14 +0000</pubDate>
+      <dc:creator>u/nvtrev</dc:creator>
+      <description>I have a fastify application I'm trying to write integration tests for. I'm using docker compose with  it's own test postgres server and everything. I have a server.ts (the main entrypoint to my app) that has a database connection declaration like so
+
+...
+
+db = drizzle(...)
+
+fastify = Fastify(...)
+
+...
+
+I'm attempting to write integration tests, and for each test, I want to use an isolated postgres schema so that the tests don't interfere with each other. I have the logic to create and destroy the isolated schemas, I have all the docker environment stuff working, the only problem is, when I do an integration test, the API endpoints import from the db declaration in the server.ts file as described above. I need to replace that db with the "test DBs" I'm creating for each test. To me, it seems the simple solution for this is to mock or patch the db instance before each test, and cleanup afterwards. I'm using node test runner and honestly figuring out how to mock a declaration like this is not intuitive for me, so I wonder if I'm barking up the wrong tree.
+
+Does anybody have experience with this sort of thing? How can I achieve this?
+
+Thank you for reading this and for your help. This is a big learning experience for me!
+
+If it's helpful, I do have a public (handwritten) PR up where I'm trying to achieve this.</description>
+      <content:encoded><![CDATA[<p>I have a fastify application I&#x27;m trying to write integration tests for. I&#x27;m using docker compose with  it&#x27;s own test postgres server and everything. I have a server.ts (the main entrypoint to my app) that has a database connection declaration like so</p>
+<p>...</p>
+<p>db = drizzle(...)</p>
+<p>fastify = Fastify(...)</p>
+<p>...</p>
+<p>I&#x27;m attempting to write integration tests, and for each test, I want to use an isolated postgres schema so that the tests don&#x27;t interfere with each other. I have the logic to create and destroy the isolated schemas, I have all the docker environment stuff working, the only problem is, when I do an integration test, the API endpoints import from the db declaration in the server.ts file as described above. I need to replace that db with the &quot;test DBs&quot; I&#x27;m creating for each test. To me, it seems the simple solution for this is to mock or patch the db instance before each test, and cleanup afterwards. I&#x27;m using node test runner and honestly figuring out how to mock a declaration like this is not intuitive for me, so I wonder if I&#x27;m barking up the wrong tree.</p>
+<p>Does anybody have experience with this sort of thing? How can I achieve this?</p>
+<p>Thank you for reading this and for your help. This is a big learning experience for me!</p>
+<p>If it&#x27;s helpful, I do have a public (handwritten) PR up where I&#x27;m trying to achieve this.</p>
+<p><a href="https://www.reddit.com/r/node/comments/1yu7uvy/how_can_i_properly_mock_my_database_import_for_my/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>It was possible for node-forge to take a certificate with cA set to FALSE, and still have the signature be valid</title>
+      <link>https://www.reddit.com/r/node/comments/1yvyx9y/it_was_possible_for_nodeforge_to_take_a/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/node/comments/1yvyx9y/it_was_possible_for_nodeforge_to_take_a/</guid>
+      <comments>https://www.reddit.com/r/node/comments/1yvyx9y/it_was_possible_for_nodeforge_to_take_a/</comments>
+      <pubDate>Mon, 28 Dec 2026 22:31:23 +0000</pubDate>
+      <dc:creator>u/kantorcodes1</dc:creator>
+      <description>It was possible for node-forge to take a certificate with cA set to FALSE, and still have the signature be valid</description>
+      <content:encoded><![CDATA[<p><a href="https://hol.org/blog/node-forge-161164-certificate-parsing">hol.org</a></p>
+<p><a href="https://www.reddit.com/r/node/comments/1yvyx9y/it_was_possible_for_nodeforge_to_take_a/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Most dependable ZIP library for processing untrusted source code archives?</title>
+      <link>https://www.reddit.com/r/node/comments/1ywu64h/most_dependable_zip_library_for_processing/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/node/comments/1ywu64h/most_dependable_zip_library_for_processing/</guid>
+      <comments>https://www.reddit.com/r/node/comments/1ywu64h/most_dependable_zip_library_for_processing/</comments>
+      <pubDate>Tue, 29 Dec 2026 23:09:59 +0000</pubDate>
+      <dc:creator>u/opers13</dc:creator>
+      <description>I've been working on a source code security and application readiness scanner, and one thing that's turned out to be more complicated than I originally expected is reliably processing ZIP files.
+
+We're using JavaScript in the browser and Node.js on the backend. For privacy reasons, we open customer ZIP files in the browser, while GitHub repository archives are processed on the server.
+
+I'm not looking for the fastest library or something that supports every possible ZIP format. I'd rather use a dependable, actively maintained project and avoid writing and maintaining a bunch of custom archive security code ourselves.</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve been working on a source code security and application readiness scanner, and one thing that&#x27;s turned out to be more complicated than I originally expected is reliably processing ZIP files.</p>
+<p>We&#x27;re using JavaScript in the browser and Node.js on the backend. For privacy reasons, we open customer ZIP files in the browser, while GitHub repository archives are processed on the server.</p>
+<p>I&#x27;m not looking for the fastest library or something that supports every possible ZIP format. I&#x27;d rather use a dependable, actively maintained project and avoid writing and maintaining a bunch of custom archive security code ourselves.</p>
+<p><a href="https://www.reddit.com/r/node/comments/1ywu64h/most_dependable_zip_library_for_processing/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Maybe faster unit tests for node?</title>
+      <link>https://www.reddit.com/r/node/comments/1yu6gyp/maybe_faster_unit_tests_for_node/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/node/comments/1yu6gyp/maybe_faster_unit_tests_for_node/</guid>
+      <comments>https://www.reddit.com/r/node/comments/1yu6gyp/maybe_faster_unit_tests_for_node/</comments>
+      <pubDate>Sat, 26 Dec 2026 18:06:04 +0000</pubDate>
+      <dc:creator>u/No_Bodybuilder_2110</dc:creator>
+      <description>Maybe faster unit tests for node?</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/maybe-faster-unit-tests-for-node-v0-HgdFimuPEXZIRIyAIvKTCndL6s-HYww80hzmmaN11u0.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=8cdd233d7690112fa8ff1ad5be8f70fb4995953a" alt="Maybe faster unit tests for node?"></p>
+<p><a href="https://www.reddit.com/r/node/comments/1yu6gyp/maybe_faster_unit_tests_for_node/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/maybe-faster-unit-tests-for-node-v0-HgdFimuPEXZIRIyAIvKTCndL6s-HYww80hzmmaN11u0.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=8cdd233d7690112fa8ff1ad5be8f70fb4995953a" length="0" type="image/png"/>
+      <media:content url="https://external-preview.redd.it/maybe-faster-unit-tests-for-node-v0-HgdFimuPEXZIRIyAIvKTCndL6s-HYww80hzmmaN11u0.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=8cdd233d7690112fa8ff1ad5be8f70fb4995953a" medium="image" type="image/png"/>
+      <media:thumbnail url="https://external-preview.redd.it/maybe-faster-unit-tests-for-node-v0-HgdFimuPEXZIRIyAIvKTCndL6s-HYww80hzmmaN11u0.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=8cdd233d7690112fa8ff1ad5be8f70fb4995953a"/>
+    </item>
+    <item>
+      <title>Assertloom – An open-source CLI that generates, runs, and self-repairs Jest tests for JavaScript and TypeScript</title>
+      <link>https://www.reddit.com/r/node/comments/1yyb321/assertloom_an_opensource_cli_that_generates_runs/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/node/comments/1yyb321/assertloom_an_opensource_cli_that_generates_runs/</guid>
+      <comments>https://www.reddit.com/r/node/comments/1yyb321/assertloom_an_opensource_cli_that_generates_runs/</comments>
+      <pubDate>Thu, 31 Dec 2026 18:43:58 +0000</pubDate>
+      <dc:creator>u/Many-Presentation-22</dc:creator>
+      <description>I built Assertloom because writing unit tests for existing JS/TS code is tedious, and LLM-generated tests often don't even run. Assertloom automates entire loop: Analyzes source using Babel AST, Generates Jest tests, Runs them in isolation, Automatically repairs failing tests up to 3 rounds. I just released v0.3.0, adds class support and opt-in tracing. Install npm i -g assertloom GitHub https://github.com/Ish0212/Assertloom MIT licensed contributions welcome good first issues. I'd love hear how it performs real-world codebases especially where it breaks.</description>
+      <content:encoded><![CDATA[<p>I built Assertloom because writing unit tests for existing JS/TS code is tedious, and LLM-generated tests often don&#x27;t even run. Assertloom automates entire loop: Analyzes source using Babel AST, Generates Jest tests, Runs them in isolation, Automatically repairs failing tests up to 3 rounds. I just released v0.3.0, adds class support and opt-in tracing. Install npm i -g assertloom GitHub https://github.com/Ish0212/Assertloom MIT licensed contributions welcome good first issues. I&#x27;d love hear how it performs real-world codebases especially where it breaks.</p>
+<p><a href="https://www.reddit.com/r/node/comments/1yyb321/assertloom_an_opensource_cli_that_generates_runs/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Which configuration package do you use?</title>
+      <link>https://www.reddit.com/r/node/comments/1yug6vw/which_configuration_package_do_you_use/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/node/comments/1yug6vw/which_configuration_package_do_you_use/</guid>
+      <comments>https://www.reddit.com/r/node/comments/1yug6vw/which_configuration_package_do_you_use/</comments>
+      <pubDate>Sun, 27 Dec 2026 01:38:55 +0000</pubDate>
+      <dc:creator>u/random-guy157</dc:creator>
+      <description>Comment if you use other choices.
+
+Wow!  This result has a surprise result:  Zero votes on the rc package (so far).  It has tens of millions of weekly downloads.  It is an abandoned package, though.  Is fully automated CI driving the high download counts?  Interesting.</description>
+      <content:encoded><![CDATA[<p>Comment if you use other choices.</p>
+<p>Wow!  This result has a surprise result:  Zero votes on the rc package (so far).  It has tens of millions of weekly downloads.  It is an abandoned package, though.  Is fully automated CI driving the high download counts?  Interesting.</p>
+<p><a href="https://www.reddit.com/r/node/comments/1yug6vw/which_configuration_package_do_you_use/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

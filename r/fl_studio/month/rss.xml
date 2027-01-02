@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/FL_Studio: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/FL_Studio/top/?t=month</link>
+    <description>The highest-scoring posts on r/FL_Studio over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/FL_Studio</category>
+    <lastBuildDate>Fri, 01 Jan 2027 20:54:42 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/fl_studio/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>3x Osc my beloved</title>
+      <link>https://www.reddit.com/r/FL_Studio/comments/1yck2th/3x_osc_my_beloved/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/FL_Studio/comments/1yck2th/3x_osc_my_beloved/</guid>
+      <comments>https://www.reddit.com/r/FL_Studio/comments/1yck2th/3x_osc_my_beloved/</comments>
+      <pubDate>Fri, 04 Dec 2026 09:33:01 +0000</pubDate>
+      <dc:creator>u/InnocentGrimReaper</dc:creator>
+      <category>Discussion</category>
+      <description>3x Osc my beloved</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/dcix77cdii5i1.png" alt="3x Osc my beloved"></p>
+<p><a href="https://www.reddit.com/r/FL_Studio/comments/1yck2th/3x_osc_my_beloved/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/dcix77cdii5i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/dcix77cdii5i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/dcix77cdii5i1.png"/>
+    </item>
+    <item>
+      <title>Vibe coded plugins are not safe</title>
+      <link>https://www.reddit.com/r/FL_Studio/comments/1yusqfa/vibe_coded_plugins_are_not_safe/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/FL_Studio/comments/1yusqfa/vibe_coded_plugins_are_not_safe/</guid>
+      <comments>https://www.reddit.com/r/FL_Studio/comments/1yusqfa/vibe_coded_plugins_are_not_safe/</comments>
+      <pubDate>Sun, 27 Dec 2026 13:43:51 +0000</pubDate>
+      <dc:creator>u/OrpheoMusic</dc:creator>
+      <category>Discussion</category>
+      <description>LET ME YELL IT FROM THE ROOF TOPS
+
+DO NOT DOWNLOAD SOFTWARE FROM RANDOS
+
+Every time you use a random vibe coded plugin, or make one, there is a literal pull on the gambling machine that your plugin explodes into white noise, garbage noise, or just blasts whatever you were listening to at 1 million db
+
+​One bad filter coefficient or unguarded feedback loop is all it takes. If an AI puts a filter pole at 1.01 instead of 0.99 at a 48,000 Hz sample rate, a silent -60 dBFS noise floor hits 0 dBFS in 694 samples. That is under 15 milliseconds. In 200 milliseconds it hits the ceiling of 32-bit float (+770 dBFS). Human reaction time to even register the sound is around 250 milliseconds, and it takes another half second to rip your headphones off. By the time your hands move, the blast is already inside your ears.
+
+​"Mr pianist programmer I thought digital 0 clips everything above it"
+
+​It doesn't stop the computer from pushing every piece of sound up into that point. And as a Live sound guy for 10 years, I can tell you that's not fun to hear 100db clipped at 0db.
+
+​Look at the actual power math. Every 3 dB doubles electrical power, and every 10 dB is 10x the power. A normal mix sitting at -20 dBFS RMS that gets slammed flat against 0 dBFS jumps by +20 dB instantly. That is 100 times the power hitting your monitor tweeters and eardrums with zero warning. If you solo a quiet vocal or synth track sitting at -40 dBFS RMS and turn your headphones up to monitor it at a normal 80 dB SPL, a 0 dBFS blast is a +40 dB jump. That is 10,000 times the power, slamming your ears straight to 120 dB SPL. 120 dB is the threshold of physical pain. Blown drivers, permanent hearing loss, and lifelong tinnitus do not take minutes at that level. They happen in a fraction of a second.
+
+​Realtime audio is not actively available for AI data sets to be trained off of in the public because everything belongs to waves, to plugin alliance, to native, etc.
+
+​If that programmer is not checking carefully to make sure the ai didn't push heap into the process phase of the plugin code (even worse, one of the functions has it and it's not apparent in the process block itself) then it'll grab random memory garbage and push it as audio. Your grandma's recipe for weed brownies? Let's see how that sounds. Sometimes it's fine. Sometimes it's not.
+
+​Valid 32-bit float audio only lives between -1.0 and +1.0. If a broken buffer reads the four plain text letters "weed" out of RAM as a 32-bit float, the raw binary comes out to roughly 1.7 x 10^22.
+
+In audio terms, that is +444 dBFS. Because your DAW runs internally in 32-bit float, pulling your channel fader down to -40 dB still leaves that signal at +404 dBFS. Your faders cannot save you. It hits your interface and pins your converters dead flat at 0 dBFS.
+
+​You only get one pair of ears, and once an acoustic blast wrecks them, they do not heal. Please continue to be careful.
+
+Mods I truly believe a ban on fully admitted vibe coded projects should be inacted. I can answer any questions in dms.</description>
+      <content:encoded><![CDATA[<p>LET ME YELL IT FROM THE ROOF TOPS</p>
+<p>DO NOT DOWNLOAD SOFTWARE FROM RANDOS</p>
+<p>Every time you use a random vibe coded plugin, or make one, there is a literal pull on the gambling machine that your plugin explodes into white noise, garbage noise, or just blasts whatever you were listening to at 1 million db</p>
+<p>​One bad filter coefficient or unguarded feedback loop is all it takes. If an AI puts a filter pole at 1.01 instead of 0.99 at a 48,000 Hz sample rate, a silent -60 dBFS noise floor hits 0 dBFS in 694 samples. That is under 15 milliseconds. In 200 milliseconds it hits the ceiling of 32-bit float (+770 dBFS). Human reaction time to even register the sound is around 250 milliseconds, and it takes another half second to rip your headphones off. By the time your hands move, the blast is already inside your ears.</p>
+<p>​&quot;Mr pianist programmer I thought digital 0 clips everything above it&quot;</p>
+<p>​It doesn&#x27;t stop the computer from pushing every piece of sound up into that point. And as a Live sound guy for 10 years, I can tell you that&#x27;s not fun to hear 100db clipped at 0db.</p>
+<p>​Look at the actual power math. Every 3 dB doubles electrical power, and every 10 dB is 10x the power. A normal mix sitting at -20 dBFS RMS that gets slammed flat against 0 dBFS jumps by +20 dB instantly. That is 100 times the power hitting your monitor tweeters and eardrums with zero warning. If you solo a quiet vocal or synth track sitting at -40 dBFS RMS and turn your headphones up to monitor it at a normal 80 dB SPL, a 0 dBFS blast is a +40 dB jump. That is 10,000 times the power, slamming your ears straight to 120 dB SPL. 120 dB is the threshold of physical pain. Blown drivers, permanent hearing loss, and lifelong tinnitus do not take minutes at that level. They happen in a fraction of a second.</p>
+<p>​Realtime audio is not actively available for AI data sets to be trained off of in the public because everything belongs to waves, to plugin alliance, to native, etc.</p>
+<p>​If that programmer is not checking carefully to make sure the ai didn&#x27;t push heap into the process phase of the plugin code (even worse, one of the functions has it and it&#x27;s not apparent in the process block itself) then it&#x27;ll grab random memory garbage and push it as audio. Your grandma&#x27;s recipe for weed brownies? Let&#x27;s see how that sounds. Sometimes it&#x27;s fine. Sometimes it&#x27;s not.</p>
+<p>​Valid 32-bit float audio only lives between -1.0 and +1.0. If a broken buffer reads the four plain text letters &quot;weed&quot; out of RAM as a 32-bit float, the raw binary comes out to roughly 1.7 x 10^22.</p>
+<p>In audio terms, that is +444 dBFS. Because your DAW runs internally in 32-bit float, pulling your channel fader down to -40 dB still leaves that signal at +404 dBFS. Your faders cannot save you. It hits your interface and pins your converters dead flat at 0 dBFS.</p>
+<p>​You only get one pair of ears, and once an acoustic blast wrecks them, they do not heal. Please continue to be careful.</p>
+<p>Mods I truly believe a ban on fully admitted vibe coded projects should be inacted. I can answer any questions in dms.</p>
+<p><a href="https://www.reddit.com/r/FL_Studio/comments/1yusqfa/vibe_coded_plugins_are_not_safe/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Aquatic DnB I made. Is it listenable?</title>
+      <link>https://www.reddit.com/r/FL_Studio/comments/1ydlspp/aquatic_dnb_i_made_is_it_listenable/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/FL_Studio/comments/1ydlspp/aquatic_dnb_i_made_is_it_listenable/</guid>
+      <comments>https://www.reddit.com/r/FL_Studio/comments/1ydlspp/aquatic_dnb_i_made_is_it_listenable/</comments>
+      <pubDate>Sat, 05 Dec 2026 16:27:39 +0000</pubDate>
+      <dc:creator>u/Expensive_Branch3991</dc:creator>
+      <category>Feedback Friday</category>
+      <description>Aquatic DnB I made. Is it listenable?</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/aquatic-dnb-i-made-is-it-listenable-v0-ZW80ZjA2djhwcjVpMW5IgH7EpFl3xezvbBLcPAyISH0WwXAORzEYaxf6QATq.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=c592e6d36a39492c6ab784f8e6aa195f5efa2d2b" alt="Aquatic DnB I made. Is it listenable?"></p>
+<p><a href="https://www.reddit.com/r/FL_Studio/comments/1ydlspp/aquatic_dnb_i_made_is_it_listenable/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/aquatic-dnb-i-made-is-it-listenable-v0-ZW80ZjA2djhwcjVpMW5IgH7EpFl3xezvbBLcPAyISH0WwXAORzEYaxf6QATq.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=c592e6d36a39492c6ab784f8e6aa195f5efa2d2b" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/aquatic-dnb-i-made-is-it-listenable-v0-ZW80ZjA2djhwcjVpMW5IgH7EpFl3xezvbBLcPAyISH0WwXAORzEYaxf6QATq.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=c592e6d36a39492c6ab784f8e6aa195f5efa2d2b" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/aquatic-dnb-i-made-is-it-listenable-v0-ZW80ZjA2djhwcjVpMW5IgH7EpFl3xezvbBLcPAyISH0WwXAORzEYaxf6QATq.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=c592e6d36a39492c6ab784f8e6aa195f5efa2d2b"/>
+    </item>
+    <item>
+      <title>How about FL in bed? 😴🎹</title>
+      <link>https://www.reddit.com/r/FL_Studio/comments/1ypquql/how_about_fl_in_bed/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/FL_Studio/comments/1ypquql/how_about_fl_in_bed/</guid>
+      <comments>https://www.reddit.com/r/FL_Studio/comments/1ypquql/how_about_fl_in_bed/</comments>
+      <pubDate>Sun, 20 Dec 2026 22:29:10 +0000</pubDate>
+      <dc:creator>u/RetroMasta33</dc:creator>
+      <category>Discussion</category>
+      <description>How about FL in bed? 😴🎹</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/how-about-fl-in-bed-v0-N2RxbzFjN2lqczhpMaILkjAGQF-l-LkkQQPWX121-zMY9of8Lu1gB5bKztzZ.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=2ea8933705b7ba6fa7dd3f8902c47b5444b062fc" alt="How about FL in bed? 😴🎹"></p>
+<p><a href="https://www.reddit.com/r/FL_Studio/comments/1ypquql/how_about_fl_in_bed/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/how-about-fl-in-bed-v0-N2RxbzFjN2lqczhpMaILkjAGQF-l-LkkQQPWX121-zMY9of8Lu1gB5bKztzZ.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=2ea8933705b7ba6fa7dd3f8902c47b5444b062fc" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/how-about-fl-in-bed-v0-N2RxbzFjN2lqczhpMaILkjAGQF-l-LkkQQPWX121-zMY9of8Lu1gB5bKztzZ.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=2ea8933705b7ba6fa7dd3f8902c47b5444b062fc" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/how-about-fl-in-bed-v0-N2RxbzFjN2lqczhpMaILkjAGQF-l-LkkQQPWX121-zMY9of8Lu1gB5bKztzZ.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=2ea8933705b7ba6fa7dd3f8902c47b5444b062fc"/>
+    </item>
+    <item>
+      <title>been producing for 10 years and my music still sounds like this</title>
+      <link>https://www.reddit.com/r/FL_Studio/comments/1yl3dkz/been_producing_for_10_years_and_my_music_still/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/FL_Studio/comments/1yl3dkz/been_producing_for_10_years_and_my_music_still/</guid>
+      <comments>https://www.reddit.com/r/FL_Studio/comments/1yl3dkz/been_producing_for_10_years_and_my_music_still/</comments>
+      <pubDate>Tue, 15 Dec 2026 00:58:23 +0000</pubDate>
+      <dc:creator>u/imokwo</dc:creator>
+      <category>Tunesday Tuesday</category>
+      <description>been producing for 10 years and my music still sounds like this</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/been-producing-for-10-years-and-my-music-still-sounds-like-v0-aWRvaGR6emtnbTdpMbxFOroLs2EN5LTU7uLlmWQwn-zJQDRm_yAJCmHL8Ror.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=4f53f85f4ac65b9cce9538f8c56af5197078ed53" alt="been producing for 10 years and my music still sounds like this"></p>
+<p><a href="https://www.reddit.com/r/FL_Studio/comments/1yl3dkz/been_producing_for_10_years_and_my_music_still/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/been-producing-for-10-years-and-my-music-still-sounds-like-v0-aWRvaGR6emtnbTdpMbxFOroLs2EN5LTU7uLlmWQwn-zJQDRm_yAJCmHL8Ror.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=4f53f85f4ac65b9cce9538f8c56af5197078ed53" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/been-producing-for-10-years-and-my-music-still-sounds-like-v0-aWRvaGR6emtnbTdpMbxFOroLs2EN5LTU7uLlmWQwn-zJQDRm_yAJCmHL8Ror.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=4f53f85f4ac65b9cce9538f8c56af5197078ed53" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/been-producing-for-10-years-and-my-music-still-sounds-like-v0-aWRvaGR6emtnbTdpMbxFOroLs2EN5LTU7uLlmWQwn-zJQDRm_yAJCmHL8Ror.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=4f53f85f4ac65b9cce9538f8c56af5197078ed53"/>
+    </item>
+    <item>
+      <title>Look what I found</title>
+      <link>https://www.reddit.com/r/FL_Studio/comments/1yvo1z1/look_what_i_found/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/FL_Studio/comments/1yvo1z1/look_what_i_found/</guid>
+      <comments>https://www.reddit.com/r/FL_Studio/comments/1yvo1z1/look_what_i_found/</comments>
+      <pubDate>Mon, 28 Dec 2026 15:13:58 +0000</pubDate>
+      <dc:creator>u/Much_Season_7514</dc:creator>
+      <category>Plugins</category>
+      <description>Look what I found</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/look-what-i-found-v0-b291MjJuODBoYmFpMdA7i2jZJ5pffQ98fesh32H3fjt8A-ZI1crIu-JpvSIR.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=19b74ecc9df309ece6f2505ca07e3401aa014992" alt="Look what I found"></p>
+<p><a href="https://www.reddit.com/r/FL_Studio/comments/1yvo1z1/look_what_i_found/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/look-what-i-found-v0-b291MjJuODBoYmFpMdA7i2jZJ5pffQ98fesh32H3fjt8A-ZI1crIu-JpvSIR.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=19b74ecc9df309ece6f2505ca07e3401aa014992" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/look-what-i-found-v0-b291MjJuODBoYmFpMdA7i2jZJ5pffQ98fesh32H3fjt8A-ZI1crIu-JpvSIR.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=19b74ecc9df309ece6f2505ca07e3401aa014992" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/look-what-i-found-v0-b291MjJuODBoYmFpMdA7i2jZJ5pffQ98fesh32H3fjt8A-ZI1crIu-JpvSIR.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=19b74ecc9df309ece6f2505ca07e3401aa014992"/>
+    </item>
+    <item>
+      <title>Why Doesn't FL Studio Have Multiplayer?</title>
+      <link>https://www.reddit.com/r/FL_Studio/comments/1yevm0r/why_doesnt_fl_studio_have_multiplayer/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/FL_Studio/comments/1yevm0r/why_doesnt_fl_studio_have_multiplayer/</guid>
+      <comments>https://www.reddit.com/r/FL_Studio/comments/1yevm0r/why_doesnt_fl_studio_have_multiplayer/</comments>
+      <pubDate>Mon, 07 Dec 2026 05:59:27 +0000</pubDate>
+      <dc:creator>u/Daytryan</dc:creator>
+      <category>Discussion</category>
+      <description>Why Doesn't FL Studio Have Multiplayer?</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/g9gzk204s26i1.png" alt="Why Doesn&#x27;t FL Studio Have Multiplayer?"></p>
+<p><a href="https://www.reddit.com/r/FL_Studio/comments/1yevm0r/why_doesnt_fl_studio_have_multiplayer/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/g9gzk204s26i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/g9gzk204s26i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/g9gzk204s26i1.png"/>
+    </item>
+    <item>
+      <title>dis shi killing me bruh😭</title>
+      <link>https://www.reddit.com/r/FL_Studio/comments/1ympij3/dis_shi_killing_me_bruh/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/FL_Studio/comments/1ympij3/dis_shi_killing_me_bruh/</guid>
+      <comments>https://www.reddit.com/r/FL_Studio/comments/1ympij3/dis_shi_killing_me_bruh/</comments>
+      <pubDate>Thu, 17 Dec 2026 00:44:54 +0000</pubDate>
+      <dc:creator>u/Reasonable-Winner158</dc:creator>
+      <category>Discussion</category>
+      <description>dis shi killing me bruh😭</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/ujzu72p2o08i1.jpeg" alt="dis shi killing me bruh😭"></p>
+<p><a href="https://www.reddit.com/r/FL_Studio/comments/1ympij3/dis_shi_killing_me_bruh/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/ujzu72p2o08i1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/ujzu72p2o08i1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/ujzu72p2o08i1.jpeg"/>
+    </item>
+    <item>
+      <title>15 years of producing and I made something I can't put a genre label on. Thoughts?</title>
+      <link>https://www.reddit.com/r/FL_Studio/comments/1ycl9ie/15_years_of_producing_and_i_made_something_i_cant/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/FL_Studio/comments/1ycl9ie/15_years_of_producing_and_i_made_something_i_cant/</guid>
+      <comments>https://www.reddit.com/r/FL_Studio/comments/1ycl9ie/15_years_of_producing_and_i_made_something_i_cant/</comments>
+      <pubDate>Fri, 04 Dec 2026 10:49:37 +0000</pubDate>
+      <dc:creator>u/Still-Bar5512</dc:creator>
+      <category>Feedback Friday</category>
+      <description>15 years of producing and I made something I can't put a genre label on. Thoughts?</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/15-years-of-producing-and-i-made-something-i-cant-put-a-v0-amhoZWdubHJ1aTVpMcmPs3bmChaDybiYRTDoUhciNFYTVRPY0MxWaR_mnXzB.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=109e8843ddca3cbacb1dcdeb3800a92cc953dbae" alt="15 years of producing and I made something I can&#x27;t put a genre label on. Thoughts?"></p>
+<p><a href="https://www.reddit.com/r/FL_Studio/comments/1ycl9ie/15_years_of_producing_and_i_made_something_i_cant/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/15-years-of-producing-and-i-made-something-i-cant-put-a-v0-amhoZWdubHJ1aTVpMcmPs3bmChaDybiYRTDoUhciNFYTVRPY0MxWaR_mnXzB.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=109e8843ddca3cbacb1dcdeb3800a92cc953dbae" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/15-years-of-producing-and-i-made-something-i-cant-put-a-v0-amhoZWdubHJ1aTVpMcmPs3bmChaDybiYRTDoUhciNFYTVRPY0MxWaR_mnXzB.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=109e8843ddca3cbacb1dcdeb3800a92cc953dbae" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/15-years-of-producing-and-i-made-something-i-cant-put-a-v0-amhoZWdubHJ1aTVpMcmPs3bmChaDybiYRTDoUhciNFYTVRPY0MxWaR_mnXzB.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=109e8843ddca3cbacb1dcdeb3800a92cc953dbae"/>
+    </item>
+    <item>
+      <title>third option theory</title>
+      <link>https://www.reddit.com/r/FL_Studio/comments/1yiv1qs/third_option_theory/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/FL_Studio/comments/1yiv1qs/third_option_theory/</guid>
+      <comments>https://www.reddit.com/r/FL_Studio/comments/1yiv1qs/third_option_theory/</comments>
+      <pubDate>Sat, 12 Dec 2026 04:17:54 +0000</pubDate>
+      <dc:creator>u/DraneIn</dc:creator>
+      <category>Discussion</category>
+      <description>third option theory</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/i9yi3n3j127i1.jpeg" alt="third option theory"></p>
+<p><a href="https://www.reddit.com/r/FL_Studio/comments/1yiv1qs/third_option_theory/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/i9yi3n3j127i1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/i9yi3n3j127i1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/i9yi3n3j127i1.jpeg"/>
+    </item>
+  </channel>
+</rss>

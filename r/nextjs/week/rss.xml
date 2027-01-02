@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/nextjs: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/nextjs/top/?t=week</link>
+    <description>The highest-scoring posts on r/nextjs over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/nextjs</category>
+    <lastBuildDate>Sat, 02 Jan 2027 00:57:55 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/nextjs/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Next.js silently skips data cache for fetches over 2MB. Meta crawler turned that into a ~$1,200 bill</title>
+      <link>https://www.reddit.com/r/nextjs/comments/1yvdrwk/nextjs_silently_skips_data_cache_for_fetches_over/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nextjs/comments/1yvdrwk/nextjs_silently_skips_data_cache_for_fetches_over/</guid>
+      <comments>https://www.reddit.com/r/nextjs/comments/1yvdrwk/nextjs_silently_skips_data_cache_for_fetches_over/</comments>
+      <pubDate>Mon, 28 Dec 2026 05:50:03 +0000</pubDate>
+      <dc:creator>u/Phantai</dc:creator>
+      <description>Lesson learned the expensive way, on Next.js 14.2.
+
+My page fetched a ~3 MB JSON list from Supabase with `next: { revalidate: 60 }`. I assumed it was cached. It wasn't: the incremental cache has a 2 MB per-entry limit (measured on the serialized entry, and bodies are stored base64, so the raw limit is closer to 1.5 MB). Over the limit, production just skips caching without an error.
+
+So every page render was a fresh 3 MB database read plus egress. Normally that's fine with few users. Then Meta's AI crawler (which ignored my robots.txt; separate story) hit that one page 120 times every 5 minutes for weeks.
+
+Fix:- select only the columns the page needs (3.1 MB → 2.4 MB)- an in-process memo with a 60-second TTL in front of the query- Supabase requests for that query dropped from ~1,500 per 5 minutes to under 15; render time from 3.2 s to ~0.6 s
+
+Check yours: look for fetches with revalidate whose JSON is over ~1.5 MB. The source is in next/dist/server/lib/incremental-cache/index.js.
+
+Write-up of the crawler side:
+
+https://github.com/JimmyJimmyJimmy-svg/meta-externalagent-receipts</description>
+      <content:encoded><![CDATA[<p>Lesson learned the expensive way, on Next.js 14.2.</p>
+<p>My page fetched a ~3 MB JSON list from Supabase with `next: { revalidate: 60 }`. I assumed it was cached. It wasn&#x27;t: the incremental cache has a 2 MB per-entry limit (measured on the serialized entry, and bodies are stored base64, so the raw limit is closer to 1.5 MB). Over the limit, production just skips caching without an error.</p>
+<p>So every page render was a fresh 3 MB database read plus egress. Normally that&#x27;s fine with few users. Then Meta&#x27;s AI crawler (which ignored my robots.txt; separate story) hit that one page 120 times every 5 minutes for weeks.</p>
+<p>Fix:- select only the columns the page needs (3.1 MB → 2.4 MB)- an in-process memo with a 60-second TTL in front of the query- Supabase requests for that query dropped from ~1,500 per 5 minutes to under 15; render time from 3.2 s to ~0.6 s</p>
+<p>Check yours: look for fetches with revalidate whose JSON is over ~1.5 MB. The source is in next/dist/server/lib/incremental-cache/index.js.</p>
+<p>Write-up of the crawler side:</p>
+<p>https://github.com/JimmyJimmyJimmy-svg/meta-externalagent-receipts</p>
+<p><a href="https://www.reddit.com/r/nextjs/comments/1yvdrwk/nextjs_silently_skips_data_cache_for_fetches_over/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What was the hardest part of getting Stripe subscriptions working properly in your app?</title>
+      <link>https://www.reddit.com/r/nextjs/comments/1yupmte/what_was_the_hardest_part_of_getting_stripe/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nextjs/comments/1yupmte/what_was_the_hardest_part_of_getting_stripe/</guid>
+      <comments>https://www.reddit.com/r/nextjs/comments/1yupmte/what_was_the_hardest_part_of_getting_stripe/</comments>
+      <pubDate>Sun, 27 Dec 2026 10:45:06 +0000</pubDate>
+      <dc:creator>u/FutureTonight3425</dc:creator>
+      <description>Getting a checkout page working seems fairly straightforward. I’m curious about everything that happens afterwards: keeping access in sync, handling failed payments, cancellations, duplicate webhooks, and so on.
+
+If you’ve shipped a subscription app:
+
+What part took longer than you expected?
+
+What part took longer than you expected?
+
+Did you build the billing logic yourself, use a starter kit, or use another service?
+
+Did you build the billing logic yourself, use a starter kit, or use another service?
+
+Have you had any billing bugs after launch? What happened?
+
+Have you had any billing bugs after launch? What happened?
+
+Also curious whether this became something you rarely touched again, or something you still have to maintain.
+
+Would be useful to hear your stack alongside your experience.</description>
+      <content:encoded><![CDATA[<p>Getting a checkout page working seems fairly straightforward. I’m curious about everything that happens afterwards: keeping access in sync, handling failed payments, cancellations, duplicate webhooks, and so on.</p>
+<p>If you’ve shipped a subscription app:</p>
+<p>What part took longer than you expected?</p>
+<p>What part took longer than you expected?</p>
+<p>Did you build the billing logic yourself, use a starter kit, or use another service?</p>
+<p>Did you build the billing logic yourself, use a starter kit, or use another service?</p>
+<p>Have you had any billing bugs after launch? What happened?</p>
+<p>Have you had any billing bugs after launch? What happened?</p>
+<p>Also curious whether this became something you rarely touched again, or something you still have to maintain.</p>
+<p>Would be useful to hear your stack alongside your experience.</p>
+<p><a href="https://www.reddit.com/r/nextjs/comments/1yupmte/what_was_the_hardest_part_of_getting_stripe/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Running a full Next.js 16 App Router app (typer.codes) on Cloudflare Workers + D1 + Durable Objects via vinext — lessons learned</title>
+      <link>https://www.reddit.com/r/nextjs/comments/1ywoc9m/running_a_full_nextjs_16_app_router_app/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nextjs/comments/1ywoc9m/running_a_full_nextjs_16_app_router_app/</guid>
+      <comments>https://www.reddit.com/r/nextjs/comments/1ywoc9m/running_a_full_nextjs_16_app_router_app/</comments>
+      <pubDate>Tue, 29 Dec 2026 19:07:52 +0000</pubDate>
+      <dc:creator>u/klepacek</dc:creator>
+      <description>Hey r/nextjs! I built typer.codes (https://typer.codes | repo: https://github.com/klepacek/typercodes), an open-source typing test for developers across 40 languages, running Next.js 16 App Router on Cloudflare Workers via @vinext/cloudflare.
+
+A few gotchas I ran into deploying Next.js to Workers that might help others here:
+
+Stale chunk 404s after deploys: Safari/Chromium users with open tabs hit 404 on old hashed chunks when assets changed. Routing /_next/static/* through run_worker_first to return 404 with Cache-Control: no-store plus a tiny single-retry recovery script eliminated post-deploy crashes.
+
+Stale chunk 404s after deploys: Safari/Chromium users with open tabs hit 404 on old hashed chunks when assets changed. Routing /_next/static/* through run_worker_first to return 404 with Cache-Control: no-store plus a tiny single-retry recovery script eliminated post-deploy crashes.
+
+Isolate-local caches vs D1: Caching site settings or published partner themes in module globals caused cross-isolate drift in production; keeping the TTL cache local-SQLite-only and reading D1 directly fixed it cleanly.
+
+Isolate-local caches vs D1: Caching site settings or published partner themes in module globals caused cross-isolate drift in production; keeping the TTL cache local-SQLite-only and reading D1 directly fixed it cleanly.
+
+Real-time state: Moving 1v1 multiplayer races from D1 polling to a SQLite-backed Durable Object (RaceRoomDO) with hibernatable WebSockets kept latency low and D1 writes minimal.
+
+Real-time state: Moving 1v1 multiplayer races from D1 polling to a SQLite-backed Durable Object (RaceRoomDO) with hibernatable WebSockets kept latency low and D1 writes minimal.
+
+Happy to share any config details from wrangler.jsonc / worker/index.ts, and would love feedback if you try the site!</description>
+      <content:encoded><![CDATA[<p>Hey r/nextjs! I built typer.codes (https://typer.codes | repo: https://github.com/klepacek/typercodes), an open-source typing test for developers across 40 languages, running Next.js 16 App Router on Cloudflare Workers via @vinext/cloudflare.</p>
+<p>A few gotchas I ran into deploying Next.js to Workers that might help others here:</p>
+<p>Stale chunk 404s after deploys: Safari/Chromium users with open tabs hit 404 on old hashed chunks when assets changed. Routing /_next/static/* through run_worker_first to return 404 with Cache-Control: no-store plus a tiny single-retry recovery script eliminated post-deploy crashes.</p>
+<p>Stale chunk 404s after deploys: Safari/Chromium users with open tabs hit 404 on old hashed chunks when assets changed. Routing /_next/static/* through run_worker_first to return 404 with Cache-Control: no-store plus a tiny single-retry recovery script eliminated post-deploy crashes.</p>
+<p>Isolate-local caches vs D1: Caching site settings or published partner themes in module globals caused cross-isolate drift in production; keeping the TTL cache local-SQLite-only and reading D1 directly fixed it cleanly.</p>
+<p>Isolate-local caches vs D1: Caching site settings or published partner themes in module globals caused cross-isolate drift in production; keeping the TTL cache local-SQLite-only and reading D1 directly fixed it cleanly.</p>
+<p>Real-time state: Moving 1v1 multiplayer races from D1 polling to a SQLite-backed Durable Object (RaceRoomDO) with hibernatable WebSockets kept latency low and D1 writes minimal.</p>
+<p>Real-time state: Moving 1v1 multiplayer races from D1 polling to a SQLite-backed Durable Object (RaceRoomDO) with hibernatable WebSockets kept latency low and D1 writes minimal.</p>
+<p>Happy to share any config details from wrangler.jsonc / worker/index.ts, and would love feedback if you try the site!</p>
+<p><a href="https://www.reddit.com/r/nextjs/comments/1ywoc9m/running_a_full_nextjs_16_app_router_app/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Open source llm's for nextjs projects</title>
+      <link>https://www.reddit.com/r/nextjs/comments/1yuoz66/open_source_llms_for_nextjs_projects/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nextjs/comments/1yuoz66/open_source_llms_for_nextjs_projects/</guid>
+      <comments>https://www.reddit.com/r/nextjs/comments/1yuoz66/open_source_llms_for_nextjs_projects/</comments>
+      <pubDate>Sun, 27 Dec 2026 10:04:14 +0000</pubDate>
+      <dc:creator>u/alarming_wrong</dc:creator>
+      <description>Is anyone using a local llm rather than Claude etc for their projects? If so, how does it compare?</description>
+      <content:encoded><![CDATA[<p>Is anyone using a local llm rather than Claude etc for their projects? If so, how does it compare?</p>
+<p><a href="https://www.reddit.com/r/nextjs/comments/1yuoz66/open_source_llms_for_nextjs_projects/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Where do you send transactional emails from in a next.js app, is it through server actions, API routes or a queue?</title>
+      <link>https://www.reddit.com/r/nextjs/comments/1ywczm3/where_do_you_send_transactional_emails_from_in_a/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nextjs/comments/1ywczm3/where_do_you_send_transactional_emails_from_in_a/</guid>
+      <comments>https://www.reddit.com/r/nextjs/comments/1ywczm3/where_do_you_send_transactional_emails_from_in_a/</comments>
+      <pubDate>Tue, 29 Dec 2026 10:41:21 +0000</pubDate>
+      <dc:creator>u/dmags6</dc:creator>
+      <description>I call the email API directly inside a server action after signup, it works but it feels fragile. If the provider is slow signup hangs and if it fails, the user never gets the email. Should I move this to a queue or is that overkill from a small app.
+
+Provider-wise  I'm on resend free tier  and might move to agentisend or postmark later, but I want the architecture right first. Any help on what I should on this will be appreciated. Thanks.</description>
+      <content:encoded><![CDATA[<p>I call the email API directly inside a server action after signup, it works but it feels fragile. If the provider is slow signup hangs and if it fails, the user never gets the email. Should I move this to a queue or is that overkill from a small app.</p>
+<p>Provider-wise  I&#x27;m on resend free tier  and might move to agentisend or postmark later, but I want the architecture right first. Any help on what I should on this will be appreciated. Thanks.</p>
+<p><a href="https://www.reddit.com/r/nextjs/comments/1ywczm3/where_do_you_send_transactional_emails_from_in_a/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Vitron 3.0 is out: build Electron desktop apps with Next.js</title>
+      <link>https://www.reddit.com/r/nextjs/comments/1ywawdd/vitron_30_is_out_build_electron_desktop_apps_with/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nextjs/comments/1ywawdd/vitron_30_is_out_build_electron_desktop_apps_with/</guid>
+      <comments>https://www.reddit.com/r/nextjs/comments/1ywawdd/vitron_30_is_out_build_electron_desktop_apps_with/</comments>
+      <pubDate>Tue, 29 Dec 2026 08:31:53 +0000</pubDate>
+      <dc:creator>u/Pakashi-kun</dc:creator>
+      <description>Vitron 3.0 is out: build Electron desktop apps with Next.js</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/xed1idebmgai1.gif" alt="Vitron 3.0 is out: build Electron desktop apps with Next.js"></p>
+<p><a href="https://www.reddit.com/r/nextjs/comments/1ywawdd/vitron_30_is_out_build_electron_desktop_apps_with/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/xed1idebmgai1.gif" length="0" type="image/gif"/>
+      <media:content url="https://i.redd.it/xed1idebmgai1.gif" medium="image" type="image/gif"/>
+      <media:thumbnail url="https://i.redd.it/xed1idebmgai1.gif"/>
+    </item>
+    <item>
+      <title>Stop Rebuilding Forms: Scalable React Forms for Vite and Next.js</title>
+      <link>https://www.reddit.com/r/nextjs/comments/1yuve46/stop_rebuilding_forms_scalable_react_forms_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nextjs/comments/1yuve46/stop_rebuilding_forms_scalable_react_forms_for/</guid>
+      <comments>https://www.reddit.com/r/nextjs/comments/1yuve46/stop_rebuilding_forms_scalable_react_forms_for/</comments>
+      <pubDate>Sun, 27 Dec 2026 15:45:42 +0000</pubDate>
+      <dc:creator>u/kaithotz</dc:creator>
+      <description>Stop Rebuilding Forms: Scalable React Forms for Vite and Next.js</description>
+      <content:encoded><![CDATA[<p><a href="https://www.reddit.com/r/nextjs/comments/1yuve46/stop_rebuilding_forms_scalable_react_forms_for/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Still on webpack with Next.js 16? What is stopping you from moving to Turbopack?</title>
+      <link>https://www.reddit.com/r/nextjs/comments/1ywd294/still_on_webpack_with_nextjs_16_what_is_stopping/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nextjs/comments/1ywd294/still_on_webpack_with_nextjs_16_what_is_stopping/</guid>
+      <comments>https://www.reddit.com/r/nextjs/comments/1ywd294/still_on_webpack_with_nextjs_16_what_is_stopping/</comments>
+      <pubDate>Tue, 29 Dec 2026 10:45:45 +0000</pubDate>
+      <dc:creator>u/Hefty-Length-6017</dc:creator>
+      <description>Next.js 17 is planned for early 2027 and will remove webpack, so Turbopack will be the only bundler.
+
+The Next.js team says 90.4% of Next.js 16 production builds already use Turbopack. About 9% of dev sessions still run on webpack, and more than half of those have no custom webpack config.
+
+The main points from the announcement:
+
+- No custom config: upgrading to 16.5 and removing --webpack is usually enough- Custom loaders: Turbopack already supports most webpack loaders- Not ready: Next.js 16 gets critical bug fixes and security updates through late 2028
+
+Announcement: https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack
+
+[ADD 1-2 SENTENCES: are you on Turbopack or webpack, and what was difficult?]
+
+If you're still on webpack, what is blocking you: a plugin, a loader, or just time? And if you've already moved, what broke?</description>
+      <content:encoded><![CDATA[<p>Next.js 17 is planned for early 2027 and will remove webpack, so Turbopack will be the only bundler.</p>
+<p>The Next.js team says 90.4% of Next.js 16 production builds already use Turbopack. About 9% of dev sessions still run on webpack, and more than half of those have no custom webpack config.</p>
+<p>The main points from the announcement:</p>
+<p>- No custom config: upgrading to 16.5 and removing --webpack is usually enough- Custom loaders: Turbopack already supports most webpack loaders- Not ready: Next.js 16 gets critical bug fixes and security updates through late 2028</p>
+<p>Announcement: https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack</p>
+<p>[ADD 1-2 SENTENCES: are you on Turbopack or webpack, and what was difficult?]</p>
+<p>If you&#x27;re still on webpack, what is blocking you: a plugin, a loader, or just time? And if you&#x27;ve already moved, what broke?</p>
+<p><a href="https://www.reddit.com/r/nextjs/comments/1ywd294/still_on_webpack_with_nextjs_16_what_is_stopping/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Stop Rebuilding Forms — Part 2: From Reusable Forms to Production-Ready Workflows</title>
+      <link>https://www.reddit.com/r/nextjs/comments/1yyyg4r/stop_rebuilding_forms_part_2_from_reusable_forms/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nextjs/comments/1yyyg4r/stop_rebuilding_forms_part_2_from_reusable_forms/</guid>
+      <comments>https://www.reddit.com/r/nextjs/comments/1yyyg4r/stop_rebuilding_forms_part_2_from_reusable_forms/</comments>
+      <pubDate>Fri, 01 Jan 2027 16:38:11 +0000</pubDate>
+      <dc:creator>u/kaithotz</dc:creator>
+      <description>Following the discussions and constructive feedback on Part 1, I've published the second article in my series on scalable React form architecture using React Hook Form, Zod and TypeScript.
+
+While Part 1 focused on establishing a reusable foundation for Vite and Next.js applications, Part 2 explores how that architecture can support more complex, real-world workflows without turning the generic form container into an overly complicated abstraction.
+
+The article covers:
+
+Debounced submit-on-change using lodash-es.
+
+Debounced submit-on-change using lodash-es.
+
+Reactive filter forms for local and remote datasets.
+
+Reactive filter forms for local and remote datasets.
+
+URL-driven filtering and pagination.
+
+URL-driven filtering and pagination.
+
+Server-state management with TanStack Query.
+
+Server-state management with TanStack Query.
+
+Multi-step forms using React Context and useReducer.
+
+Multi-step forms using React Context and useReducer.
+
+Dynamic fields, conditional validation and field arrays.
+
+Dynamic fields, conditional validation and field arrays.
+
+Create and edit forms with different business requirements.
+
+Create and edit forms with different business requirements.
+
+Idempotency keys and safe submission retries.
+
+Idempotency keys and safe submission retries.
+
+Typed server errors and concurrency conflicts.
+
+Typed server errors and concurrency conflicts.
+
+Form drafts and testing strategies.
+
+Form drafts and testing strategies.
+
+The central architectural principle remains the same:
+
+The form container owns form mechanics.
+
+The form container owns form mechanics.
+
+The feature owns application-specific orchestration.
+
+The feature owns application-specific orchestration.
+
+The backend owns authorisation and data integrity.
+
+The backend owns authorisation and data integrity.
+
+The article includes TypeScript examples, architecture diagrams and implementation patterns applicable to both Vite and Next.js.
+
+Read Part 2:
+
+Medium
+
+Medium
+
+Hashnode
+
+Hashnode
+
+Stay tuned for Part 3, where I'll explore reliable server-side mutations, idempotency records, transactional writes, authorisation and concurrency enforcement in detail.
+
+I'd be interested to hear how others approach these challenges in large-scale React applications. In particular, where do you draw the line between reusable form infrastructure and feature-specific orchestration?</description>
+      <content:encoded><![CDATA[<p>Following the discussions and constructive feedback on Part 1, I&#x27;ve published the second article in my series on scalable React form architecture using React Hook Form, Zod and TypeScript.</p>
+<p>While Part 1 focused on establishing a reusable foundation for Vite and Next.js applications, Part 2 explores how that architecture can support more complex, real-world workflows without turning the generic form container into an overly complicated abstraction.</p>
+<p>The article covers:</p>
+<p>Debounced submit-on-change using lodash-es.</p>
+<p>Debounced submit-on-change using lodash-es.</p>
+<p>Reactive filter forms for local and remote datasets.</p>
+<p>Reactive filter forms for local and remote datasets.</p>
+<p>URL-driven filtering and pagination.</p>
+<p>URL-driven filtering and pagination.</p>
+<p>Server-state management with TanStack Query.</p>
+<p>Server-state management with TanStack Query.</p>
+<p>Multi-step forms using React Context and useReducer.</p>
+<p>Multi-step forms using React Context and useReducer.</p>
+<p>Dynamic fields, conditional validation and field arrays.</p>
+<p>Dynamic fields, conditional validation and field arrays.</p>
+<p>Create and edit forms with different business requirements.</p>
+<p>Create and edit forms with different business requirements.</p>
+<p>Idempotency keys and safe submission retries.</p>
+<p>Idempotency keys and safe submission retries.</p>
+<p>Typed server errors and concurrency conflicts.</p>
+<p>Typed server errors and concurrency conflicts.</p>
+<p>Form drafts and testing strategies.</p>
+<p>Form drafts and testing strategies.</p>
+<p>The central architectural principle remains the same:</p>
+<p>The form container owns form mechanics.</p>
+<p>The form container owns form mechanics.</p>
+<p>The feature owns application-specific orchestration.</p>
+<p>The feature owns application-specific orchestration.</p>
+<p>The backend owns authorisation and data integrity.</p>
+<p>The backend owns authorisation and data integrity.</p>
+<p>The article includes TypeScript examples, architecture diagrams and implementation patterns applicable to both Vite and Next.js.</p>
+<p>Read Part 2:</p>
+<p>Medium</p>
+<p>Medium</p>
+<p>Hashnode</p>
+<p>Hashnode</p>
+<p>Stay tuned for Part 3, where I&#x27;ll explore reliable server-side mutations, idempotency records, transactional writes, authorisation and concurrency enforcement in detail.</p>
+<p>I&#x27;d be interested to hear how others approach these challenges in large-scale React applications. In particular, where do you draw the line between reusable form infrastructure and feature-specific orchestration?</p>
+<p><a href="https://www.reddit.com/r/nextjs/comments/1yyyg4r/stop_rebuilding_forms_part_2_from_reusable_forms/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Weekly Showoff Thread! Share what you've created with Next.js or for the community in this thread only!</title>
+      <link>https://www.reddit.com/r/nextjs/comments/1yz0fpp/weekly_showoff_thread_share_what_youve_created/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nextjs/comments/1yz0fpp/weekly_showoff_thread_share_what_youve_created/</guid>
+      <comments>https://www.reddit.com/r/nextjs/comments/1yz0fpp/weekly_showoff_thread_share_what_youve_created/</comments>
+      <pubDate>Fri, 01 Jan 2027 18:01:02 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <category>Weekly Showoff</category>
+      <description>Whether you've completed a small side project, launched a major application or built something else for the community. Share it here with us.</description>
+      <content:encoded><![CDATA[<p>Whether you&#x27;ve completed a small side project, launched a major application or built something else for the community. Share it here with us.</p>
+<p><a href="https://www.reddit.com/r/nextjs/comments/1yz0fpp/weekly_showoff_thread_share_what_youve_created/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/msp: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/msp/top/?t=week</link>
+    <description>The highest-scoring posts on r/msp over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/msp</category>
+    <lastBuildDate>Sat, 02 Jan 2027 15:30:08 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/msp/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Client canceling because they can manage thier IT with AI, LOL</title>
+      <link>https://www.reddit.com/r/msp/comments/1yuu5s1/client_canceling_because_they_can_manage_thier_it/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/msp/comments/1yuu5s1/client_canceling_because_they_can_manage_thier_it/</guid>
+      <comments>https://www.reddit.com/r/msp/comments/1yuu5s1/client_canceling_because_they_can_manage_thier_it/</comments>
+      <pubDate>Sun, 27 Dec 2026 14:51:08 +0000</pubDate>
+      <dc:creator>u/Luna_Tech915</dc:creator>
+      <description>A client of mine has given me notice that they will be using ai to manage thier IT. I showed them all the security tools they will need along with adding backups and monitoring everything.  So far they have postponed leaving us 3 times. They probably want us to lower our rates but we are not budging. They vibe coded a crm so I think they are on that trip that ai will do everything for them. Good luck with that! It's a 30 user network by the way.</description>
+      <content:encoded><![CDATA[<p>A client of mine has given me notice that they will be using ai to manage thier IT. I showed them all the security tools they will need along with adding backups and monitoring everything.  So far they have postponed leaving us 3 times. They probably want us to lower our rates but we are not budging. They vibe coded a crm so I think they are on that trip that ai will do everything for them. Good luck with that! It&#x27;s a 30 user network by the way.</p>
+<p><a href="https://www.reddit.com/r/msp/comments/1yuu5s1/client_canceling_because_they_can_manage_thier_it/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Raise your rates. I waited too long.</title>
+      <link>https://www.reddit.com/r/msp/comments/1yvmvj4/raise_your_rates_i_waited_too_long/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/msp/comments/1yvmvj4/raise_your_rates_i_waited_too_long/</guid>
+      <comments>https://www.reddit.com/r/msp/comments/1yvmvj4/raise_your_rates_i_waited_too_long/</comments>
+      <pubDate>Mon, 28 Dec 2026 14:23:49 +0000</pubDate>
+      <dc:creator>u/Agitated-Whole2328</dc:creator>
+      <description>I have been pretty  careless with money for too long.  Clients with no increase in 6 years as my own costs go up.  I asked one client for an increase of $1900/month after sweating for 5 years over it.  He chuckled and said "That's it???" done.  Later that day he took a private jet to visit his brother in another city and I realized I asked for too little.  I thought about all the money I lost all these years as I sent out increases to every client.  Did anyone ever wish me a merry christmas? did anyone ever thank me for keeping my rates unchanged for so many years when I emailed them explaining there were no changes for 6 years? No.  Just silence.  I know they will pay but I should have made these increases every year, even a little.   I am near retirement at this point but I know many are younger than me.  Your clients are charging their clients more, don't give money away, do the same.</description>
+      <content:encoded><![CDATA[<p>I have been pretty  careless with money for too long.  Clients with no increase in 6 years as my own costs go up.  I asked one client for an increase of $1900/month after sweating for 5 years over it.  He chuckled and said &quot;That&#x27;s it???&quot; done.  Later that day he took a private jet to visit his brother in another city and I realized I asked for too little.  I thought about all the money I lost all these years as I sent out increases to every client.  Did anyone ever wish me a merry christmas? did anyone ever thank me for keeping my rates unchanged for so many years when I emailed them explaining there were no changes for 6 years? No.  Just silence.  I know they will pay but I should have made these increases every year, even a little.   I am near retirement at this point but I know many are younger than me.  Your clients are charging their clients more, don&#x27;t give money away, do the same.</p>
+<p><a href="https://www.reddit.com/r/msp/comments/1yvmvj4/raise_your_rates_i_waited_too_long/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>PSA: HaloPSA/ITSM: public exploit, no login needed. If you self-host, take it off the internet now</title>
+      <link>https://www.reddit.com/r/msp/comments/1yv2wpp/psa_halopsaitsm_public_exploit_no_login_needed_if/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/msp/comments/1yv2wpp/psa_halopsaitsm_public_exploit_no_login_needed_if/</guid>
+      <comments>https://www.reddit.com/r/msp/comments/1yv2wpp/psa_halopsaitsm_public_exploit_no_login_needed_if/</comments>
+      <pubDate>Sun, 27 Dec 2026 21:03:43 +0000</pubDate>
+      <dc:creator>u/brokerceej</dc:creator>
+      <category>PSA</category>
+      <description>A researcher published a full exploit chain for HaloPSA today with working code. It needs no login, claims SYSTEM on the server, creates a temporary admin API key and resets an admin password. It targets version 2.250.112, but don't assume other versions are safe. I haven't tested it.
+
+https://x.com/seankbales/status/2137287156288967116
+
+https://www.linkedin.com/posts/seanbales_halopsa-appsec-rce-ugcPost-7543052364040159232-yJyK/
+
+If you self-host: take it off the internet right now, VPN only. Yes, this breaks your client portal and probably some integrations. Do it anyway. Snapshot the server and copy your IIS logs before you reboot or clean anything up, because the exploit deletes its own files when it's done.
+
+If Halo hosts yours: I don't know if hosted instances are affected, and I haven't seen anything public from Halo as of 4 PM ET. Open a ticket and watch https://status.haloservicesolutions.com
+
+Either way: check your API applications for anything you didn't create, and make sure every admin can still log in. If a password suddenly stopped working, treat it as a compromise. If everything looks fine, that doesn't prove you're clean.
+
+I'll update this when Halo puts out guidance.
+
+Edit: Per u/halotim hosted clients are protected by WAF rules and on-premise customers should take their instances down until further notice.</description>
+      <content:encoded><![CDATA[<p>A researcher published a full exploit chain for HaloPSA today with working code. It needs no login, claims SYSTEM on the server, creates a temporary admin API key and resets an admin password. It targets version 2.250.112, but don&#x27;t assume other versions are safe. I haven&#x27;t tested it.</p>
+<p>https://x.com/seankbales/status/2137287156288967116</p>
+<p>https://www.linkedin.com/posts/seanbales_halopsa-appsec-rce-ugcPost-7543052364040159232-yJyK/</p>
+<p>If you self-host: take it off the internet right now, VPN only. Yes, this breaks your client portal and probably some integrations. Do it anyway. Snapshot the server and copy your IIS logs before you reboot or clean anything up, because the exploit deletes its own files when it&#x27;s done.</p>
+<p>If Halo hosts yours: I don&#x27;t know if hosted instances are affected, and I haven&#x27;t seen anything public from Halo as of 4 PM ET. Open a ticket and watch https://status.haloservicesolutions.com</p>
+<p>Either way: check your API applications for anything you didn&#x27;t create, and make sure every admin can still log in. If a password suddenly stopped working, treat it as a compromise. If everything looks fine, that doesn&#x27;t prove you&#x27;re clean.</p>
+<p>I&#x27;ll update this when Halo puts out guidance.</p>
+<p>Edit: Per u/halotim hosted clients are protected by WAF rules and on-premise customers should take their instances down until further notice.</p>
+<p><a href="https://www.reddit.com/r/msp/comments/1yv2wpp/psa_halopsaitsm_public_exploit_no_login_needed_if/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>PSA: Foxit SSO / directory sync compromise</title>
+      <link>https://www.reddit.com/r/msp/comments/1yy8a9h/psa_foxit_sso_directory_sync_compromise/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/msp/comments/1yy8a9h/psa_foxit_sso_directory_sync_compromise/</guid>
+      <comments>https://www.reddit.com/r/msp/comments/1yy8a9h/psa_foxit_sso_directory_sync_compromise/</comments>
+      <pubDate>Thu, 31 Dec 2026 16:40:45 +0000</pubDate>
+      <dc:creator>u/RichFromHuntress</dc:creator>
+      <description>UPDATE 18:50 UTC: Huntress has disabled Foxit applications globally and sent incident reports to all partners with tenants that had observable (P1+) sign-in activity from the malicious IP. Huntress last saw any activity at 07:34:48 UTC. Huntress is investigating additional activity from 149.88.98[.]x but has thus far not seen any post-auth activity across the fleet.
+
+UPDATE 17:50 UTC: Foxit has confirmed a security incident and is investigating:
+
+Our internal security team is aware of the incident and is currently investigating. A detailed report will be provided once the investigation is complete.In the meantime, we recommend pausing the sync until the old key is revoked, reviewing the application’s remaining credentials and permissions, and checking Microsoft Entra audit and Microsoft Graph activity logs for any data access, new credentials, or permission changes. Please ensure the relevant logs are exported before their retention period expires.
+
+Credit to this post for the tipper: https://www.reddit.com/r/sysadmin/comments/1yy5ddw/foxit_pdf_sso_aad_integration_enterprise_app/?mweb_loid=t2_fi2wu&amp;rdt=38824
+
+Rich from Huntress here. We are observing mass malicious sign-ins to FoxIT PDF SSO applications across our fleet. We've seen more than 100 attempts with 75 successful logins 400 attempts with 237 successful logins thus far.
+
+What we saw
+
+On Dec 31, from 07:18 to 07:34 UTC, one address (149.88.98[.]71, user agent python-requests/2.34.2) signed in with client secrets to Foxit apps in 100 different tenants. That is 591 sign-ins in 16 minutes.
+
+On Dec 31, from 07:18 to 07:34 UTC, one address (149.88.98[.]71, user agent python-requests/2.34.2) signed in with client secrets to Foxit apps in 100 different tenants. That is 591 sign-ins in 16 minutes.
+
+It ran in two passes. First, one Microsoft Graph token request per tenant to test each secret (07:18 to 07:26 UTC). Then, where the secret worked, token requests for Azure Resource Manager, Key Vault, Storage, Cognitive Services, Machine Learning and Exchange Online (07:27 to 07:34 UTC).
+
+It ran in two passes. First, one Microsoft Graph token request per tenant to test each secret (07:18 to 07:26 UTC). Then, where the secret worked, token requests for Azure Resource Manager, Key Vault, Storage, Cognitive Services, Machine Learning and Exchange Online (07:27 to 07:34 UTC).
+
+The address is a Windscribe VPN exit on Datacamp (AS212238) in Toronto. It also shows up as a residential proxy callback node.
+
+The address is a Windscribe VPN exit on Datacamp (AS212238) in Toronto. It also shows up as a residential proxy callback node.
+
+What we think (not confirmed)
+
+The secrets were taken from somewhere other than the customer tenants. One source held working secrets for 100 unrelated tenants and used them in one run. The only places these secrets live are the customer's tenant and wherever the customer pasted them during Foxit setup. Foxit has not confirmed anything to us, so treat this as our read of the data.
+
+The secrets were taken from somewhere other than the customer tenants. One source held working secrets for 100 unrelated tenants and used them in one run. The only places these secrets live are the customer's tenant and wherever the customer pasted them during Foxit setup. Foxit has not confirmed anything to us, so treat this as our read of the data.
+
+The stolen set looks old or partial. More than a quarter of the secrets were already dead, and most of the Foxit apps we see syncing every day were not touched.
+
+The stolen set looks old or partial. More than a quarter of the secrets were already dead, and most of the Foxit apps we see syncing every day were not touched.
+
+What we do not know yet
+
+What the tokens were used for. Sign-in logs show a token was issued, not what was done with it. Most of these apps only hold directory read permissions, so the likely exposure is your user and group list. An app with more than that is a bigger problem.
+
+What the tokens were used for. Sign-in logs show a token was issued, not what was done with it. Most of these apps only hold directory read permissions, so the likely exposure is your user and group list. An app with more than that is a bigger problem.
+
+What to check in your tenant
+
+Entra admin center, Sign-in logs, Service principal sign-ins. Filter on IP address 149.88.98.71. Do not filter on the app name alone, since you may have named your Foxit app something else.
+
+Entra admin center, Sign-in logs, Service principal sign-ins. Filter on IP address 149.88.98.71. Do not filter on the app name alone, since you may have named your Foxit app something else.
+
+If you see a success, the secret is burned. Delete it (do not just disable the app), and do not create a new one until Foxit tells you it is safe. If you only see failures, still remove any Foxit secret you no longer use.
+
+If you see a success, the secret is burned. Delete it (do not just disable the app), and do not create a new one until Foxit tells you it is safe. If you only see failures, still remove any Foxit secret you no longer use.
+
+Look at what the app can do. Check its API permissions and admin consent, any Entra directory roles, and any Azure role assignments on subscriptions, resource groups or Key Vaults. A directory read app can dump users and groups. An app with an Azure role or mail permissions needs a real investigation.
+
+Look at what the app can do. Check its API permissions and admin consent, any Entra directory roles, and any Azure role assignments on subscriptions, resource groups or Key Vaults. A directory read app can dump users and groups. An app with an Azure role or mail permissions needs a real investigation.
+
+See what it did. If you send Microsoft Graph activity logs to Log Analytics, query them for the app ID in that window. Check the Entra audit log for anything initiated by the service principal, and the Azure Activity Log if the app holds any Azure role.
+
+See what it did. If you send Microsoft Graph activity logs to Log Analytics, query them for the app ID in that window. Check the Entra audit log for anything initiated by the service principal, and the Azure Activity Log if the app holds any Azure role.
+
+For reference, the Foxit apps we see normally sign in from 52.6.134.71, 35.183.242.200, 52.65.244.216 and 3.64.29.211. A Foxit app signing in from anywhere else deserves a look.
+
+For reference, the Foxit apps we see normally sign in from 52.6.134.71, 35.183.242.200, 52.65.244.216 and 3.64.29.211. A Foxit app signing in from anywhere else deserves a look.
+
+Indicators
+
+149.88.98[.]71
+
+149.88.98[.]71
+
+User agent: python-requests/2.34.2
+
+User agent: python-requests/2.34.2
+
+Window: 2026-12-31 07:18 to 07:34 UTC
+
+Window: 2026-12-31 07:18 to 07:34 UTC
+
+Client secret sign-ins to a Foxit SSO or sync app, with token requests for Microsoft Graph, Azure Resource Manager, Azure Key Vault, Azure Storage, Cognitive Services, Machine Learning Services and Exchange Online
+
+Client secret sign-ins to a Foxit SSO or sync app, with token requests for Microsoft Graph, Azure Resource Manager, Azure Key Vault, Azure Storage, Cognitive Services, Machine Learning Services and Exchange Online
+
+If you are a Huntress partner and one of your tenants was hit, we disabled affected apps and sent you an incident report.We will update this post as we learn more. If you saw this address in a tenant we do not protect, or against an app that is not Foxit, please share what it requested. That helps everyone size this. Happy New Year!
+
+EDIT: Updated counts and numbers as additional reporting goes out.</description>
+      <content:encoded><![CDATA[<p>UPDATE 18:50 UTC: Huntress has disabled Foxit applications globally and sent incident reports to all partners with tenants that had observable (P1+) sign-in activity from the malicious IP. Huntress last saw any activity at 07:34:48 UTC. Huntress is investigating additional activity from 149.88.98[.]x but has thus far not seen any post-auth activity across the fleet.</p>
+<p>UPDATE 17:50 UTC: Foxit has confirmed a security incident and is investigating:</p>
+<p>Our internal security team is aware of the incident and is currently investigating. A detailed report will be provided once the investigation is complete.In the meantime, we recommend pausing the sync until the old key is revoked, reviewing the application’s remaining credentials and permissions, and checking Microsoft Entra audit and Microsoft Graph activity logs for any data access, new credentials, or permission changes. Please ensure the relevant logs are exported before their retention period expires.</p>
+<p>Credit to this post for the tipper: https://www.reddit.com/r/sysadmin/comments/1yy5ddw/foxit_pdf_sso_aad_integration_enterprise_app/?mweb_loid=t2_fi2wu&amp;rdt=38824</p>
+<p>Rich from Huntress here. We are observing mass malicious sign-ins to FoxIT PDF SSO applications across our fleet. We&#x27;ve seen more than 100 attempts with 75 successful logins 400 attempts with 237 successful logins thus far.</p>
+<p>What we saw</p>
+<p>On Dec 31, from 07:18 to 07:34 UTC, one address (149.88.98[.]71, user agent python-requests/2.34.2) signed in with client secrets to Foxit apps in 100 different tenants. That is 591 sign-ins in 16 minutes.</p>
+<p>On Dec 31, from 07:18 to 07:34 UTC, one address (149.88.98[.]71, user agent python-requests/2.34.2) signed in with client secrets to Foxit apps in 100 different tenants. That is 591 sign-ins in 16 minutes.</p>
+<p>It ran in two passes. First, one Microsoft Graph token request per tenant to test each secret (07:18 to 07:26 UTC). Then, where the secret worked, token requests for Azure Resource Manager, Key Vault, Storage, Cognitive Services, Machine Learning and Exchange Online (07:27 to 07:34 UTC).</p>
+<p>It ran in two passes. First, one Microsoft Graph token request per tenant to test each secret (07:18 to 07:26 UTC). Then, where the secret worked, token requests for Azure Resource Manager, Key Vault, Storage, Cognitive Services, Machine Learning and Exchange Online (07:27 to 07:34 UTC).</p>
+<p>The address is a Windscribe VPN exit on Datacamp (AS212238) in Toronto. It also shows up as a residential proxy callback node.</p>
+<p>The address is a Windscribe VPN exit on Datacamp (AS212238) in Toronto. It also shows up as a residential proxy callback node.</p>
+<p>What we think (not confirmed)</p>
+<p>The secrets were taken from somewhere other than the customer tenants. One source held working secrets for 100 unrelated tenants and used them in one run. The only places these secrets live are the customer&#x27;s tenant and wherever the customer pasted them during Foxit setup. Foxit has not confirmed anything to us, so treat this as our read of the data.</p>
+<p>The secrets were taken from somewhere other than the customer tenants. One source held working secrets for 100 unrelated tenants and used them in one run. The only places these secrets live are the customer&#x27;s tenant and wherever the customer pasted them during Foxit setup. Foxit has not confirmed anything to us, so treat this as our read of the data.</p>
+<p>The stolen set looks old or partial. More than a quarter of the secrets were already dead, and most of the Foxit apps we see syncing every day were not touched.</p>
+<p>The stolen set looks old or partial. More than a quarter of the secrets were already dead, and most of the Foxit apps we see syncing every day were not touched.</p>
+<p>What we do not know yet</p>
+<p>What the tokens were used for. Sign-in logs show a token was issued, not what was done with it. Most of these apps only hold directory read permissions, so the likely exposure is your user and group list. An app with more than that is a bigger problem.</p>
+<p>What the tokens were used for. Sign-in logs show a token was issued, not what was done with it. Most of these apps only hold directory read permissions, so the likely exposure is your user and group list. An app with more than that is a bigger problem.</p>
+<p>What to check in your tenant</p>
+<p>Entra admin center, Sign-in logs, Service principal sign-ins. Filter on IP address 149.88.98.71. Do not filter on the app name alone, since you may have named your Foxit app something else.</p>
+<p>Entra admin center, Sign-in logs, Service principal sign-ins. Filter on IP address 149.88.98.71. Do not filter on the app name alone, since you may have named your Foxit app something else.</p>
+<p>If you see a success, the secret is burned. Delete it (do not just disable the app), and do not create a new one until Foxit tells you it is safe. If you only see failures, still remove any Foxit secret you no longer use.</p>
+<p>If you see a success, the secret is burned. Delete it (do not just disable the app), and do not create a new one until Foxit tells you it is safe. If you only see failures, still remove any Foxit secret you no longer use.</p>
+<p>Look at what the app can do. Check its API permissions and admin consent, any Entra directory roles, and any Azure role assignments on subscriptions, resource groups or Key Vaults. A directory read app can dump users and groups. An app with an Azure role or mail permissions needs a real investigation.</p>
+<p>Look at what the app can do. Check its API permissions and admin consent, any Entra directory roles, and any Azure role assignments on subscriptions, resource groups or Key Vaults. A directory read app can dump users and groups. An app with an Azure role or mail permissions needs a real investigation.</p>
+<p>See what it did. If you send Microsoft Graph activity logs to Log Analytics, query them for the app ID in that window. Check the Entra audit log for anything initiated by the service principal, and the Azure Activity Log if the app holds any Azure role.</p>
+<p>See what it did. If you send Microsoft Graph activity logs to Log Analytics, query them for the app ID in that window. Check the Entra audit log for anything initiated by the service principal, and the Azure Activity Log if the app holds any Azure role.</p>
+<p>For reference, the Foxit apps we see normally sign in from 52.6.134.71, 35.183.242.200, 52.65.244.216 and 3.64.29.211. A Foxit app signing in from anywhere else deserves a look.</p>
+<p>For reference, the Foxit apps we see normally sign in from 52.6.134.71, 35.183.242.200, 52.65.244.216 and 3.64.29.211. A Foxit app signing in from anywhere else deserves a look.</p>
+<p>Indicators</p>
+<p>149.88.98[.]71</p>
+<p>149.88.98[.]71</p>
+<p>User agent: python-requests/2.34.2</p>
+<p>User agent: python-requests/2.34.2</p>
+<p>Window: 2026-12-31 07:18 to 07:34 UTC</p>
+<p>Window: 2026-12-31 07:18 to 07:34 UTC</p>
+<p>Client secret sign-ins to a Foxit SSO or sync app, with token requests for Microsoft Graph, Azure Resource Manager, Azure Key Vault, Azure Storage, Cognitive Services, Machine Learning Services and Exchange Online</p>
+<p>Client secret sign-ins to a Foxit SSO or sync app, with token requests for Microsoft Graph, Azure Resource Manager, Azure Key Vault, Azure Storage, Cognitive Services, Machine Learning Services and Exchange Online</p>
+<p>If you are a Huntress partner and one of your tenants was hit, we disabled affected apps and sent you an incident report.We will update this post as we learn more. If you saw this address in a tenant we do not protect, or against an app that is not Foxit, please share what it requested. That helps everyone size this. Happy New Year!</p>
+<p>EDIT: Updated counts and numbers as additional reporting goes out.</p>
+<p><a href="https://www.reddit.com/r/msp/comments/1yy8a9h/psa_foxit_sso_directory_sync_compromise/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Could we get a megathread on Vendor Breaches?</title>
+      <link>https://www.reddit.com/r/msp/comments/1ywktft/could_we_get_a_megathread_on_vendor_breaches/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/msp/comments/1ywktft/could_we_get_a_megathread_on_vendor_breaches/</guid>
+      <comments>https://www.reddit.com/r/msp/comments/1ywktft/could_we_get_a_megathread_on_vendor_breaches/</comments>
+      <pubDate>Tue, 29 Dec 2026 16:50:03 +0000</pubDate>
+      <dc:creator>u/BisonThunderclap</dc:creator>
+      <description>Like this list is starting to get long.</description>
+      <content:encoded><![CDATA[<p>Like this list is starting to get long.</p>
+<p><a href="https://www.reddit.com/r/msp/comments/1ywktft/could_we_get_a_megathread_on_vendor_breaches/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Rewst Security Incident</title>
+      <link>https://www.reddit.com/r/msp/comments/1yu8nzl/rewst_security_incident/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/msp/comments/1yu8nzl/rewst_security_incident/</guid>
+      <comments>https://www.reddit.com/r/msp/comments/1yu8nzl/rewst_security_incident/</comments>
+      <pubDate>Sat, 26 Dec 2026 19:42:18 +0000</pubDate>
+      <dc:creator>u/Potential_Scratch981</dc:creator>
+      <category>Security</category>
+      <description>Anyone who is using Rewst Classic should check the Discord for ongoing information. Rewst leadership has instructed all users to rotate their secrets. Formal disclosure is pending.
+
+This does not seem to be affecting Rewst AI.</description>
+      <content:encoded><![CDATA[<p>Anyone who is using Rewst Classic should check the Discord for ongoing information. Rewst leadership has instructed all users to rotate their secrets. Formal disclosure is pending.</p>
+<p>This does not seem to be affecting Rewst AI.</p>
+<p><a href="https://www.reddit.com/r/msp/comments/1yu8nzl/rewst_security_incident/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Zoho Security Incident</title>
+      <link>https://www.reddit.com/r/msp/comments/1yxn73g/zoho_security_incident/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/msp/comments/1yxn73g/zoho_security_incident/</guid>
+      <comments>https://www.reddit.com/r/msp/comments/1yxn73g/zoho_security_incident/</comments>
+      <pubDate>Wed, 30 Dec 2026 22:23:33 +0000</pubDate>
+      <dc:creator>u/k3net</dc:creator>
+      <description>Another one 🫤
+
+Two Zoho employees fell victim to a social engineering attack, resulting in the compromise of their work accounts. One of those accounts was used to copy information from the system where we keep our customer records. We have completely shut off that access.
+
+Source: https://blog.zoho.com/general/security-notice.html</description>
+      <content:encoded><![CDATA[<p>Another one 🫤</p>
+<p>Two Zoho employees fell victim to a social engineering attack, resulting in the compromise of their work accounts. One of those accounts was used to copy information from the system where we keep our customer records. We have completely shut off that access.</p>
+<p>Source: https://blog.zoho.com/general/security-notice.html</p>
+<p><a href="https://www.reddit.com/r/msp/comments/1yxn73g/zoho_security_incident/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Auvik Security Incident</title>
+      <link>https://www.reddit.com/r/msp/comments/1yws7sv/auvik_security_incident/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/msp/comments/1yws7sv/auvik_security_incident/</guid>
+      <comments>https://www.reddit.com/r/msp/comments/1yws7sv/auvik_security_incident/</comments>
+      <pubDate>Tue, 29 Dec 2026 21:44:09 +0000</pubDate>
+      <dc:creator>u/lsausreddit</dc:creator>
+      <description>It appears Auvik is having a security incident.
+
+https://status.auvik.com/incidents/8b09162lcdh9</description>
+      <content:encoded><![CDATA[<p>It appears Auvik is having a security incident.</p>
+<p>https://status.auvik.com/incidents/8b09162lcdh9</p>
+<p><a href="https://www.reddit.com/r/msp/comments/1yws7sv/auvik_security_incident/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Zapier Security Incident</title>
+      <link>https://www.reddit.com/r/msp/comments/1yyhihs/zapier_security_incident/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/msp/comments/1yyhihs/zapier_security_incident/</guid>
+      <comments>https://www.reddit.com/r/msp/comments/1yyhihs/zapier_security_incident/</comments>
+      <pubDate>Fri, 01 Jan 2027 00:03:16 +0000</pubDate>
+      <dc:creator>u/lsausreddit</dc:creator>
+      <description>Here we go again gents:
+
+https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool</description>
+      <content:encoded><![CDATA[<p>Here we go again gents:</p>
+<p>https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool</p>
+<p><a href="https://www.reddit.com/r/msp/comments/1yyhihs/zapier_security_incident/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dell Prices</title>
+      <link>https://www.reddit.com/r/msp/comments/1yy5ylf/dell_prices/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/msp/comments/1yy5ylf/dell_prices/</guid>
+      <comments>https://www.reddit.com/r/msp/comments/1yy5ylf/dell_prices/</comments>
+      <pubDate>Thu, 31 Dec 2026 14:59:58 +0000</pubDate>
+      <dc:creator>u/Vel-Crow</dc:creator>
+      <description>Dell prices have gotten absolutely unreal.
+
+Built a device with our premier account and to go from 16GB to 32GB of RAM is nearly $1200.00 bringing the full cost over $2000.00. An on Amazon, I can get the build I want with 32GB for $1400.00 - that, for the whole device, is just over the cost of the RAM upgrade my  not-so-premier  partnership gave.
+
+We really want to stay Dell, but are wondering if we are doing distribution wrong - as I would like to get pricing that lets me profit like these Amazon resellers.
+
+For those of you reselling dell - are you getting pricing better than myself? The device I found on Amazon is $1399.00, but Dell is offering us $2400.00......
+
+All I can think is the reseller is shady, and the products are scam on Amazon.
+
+Amazon link for reference
+
+https://www.amazon.com/Dell-16-Latitude-Anti-Glare-Thunderbolt/dp/B0H1CWNS3C/ref=sr_1_3?crid=196RFF56SR2S3&amp;dib=eyJ2IjoiMSJ9.GX4NEutW0oks3V5FfA5C9U-bqUohEurn5E5YAQo0EGlmW27ulunYXjUwLWnxFD8rDUIv61UYuSwPeiCHOrh8UoEwvg--vkltXhYLBbyBT7U0P1xD4ECOhHoskCgUesdYDGEbWOUQGDXXlL1JoIBHFGrSH3GusiDAnaaY4l2peOjA8gm4IK8DDxp9oGmm1pGnJQu8YqwlKxjZAxNbjX5oTrD0LJLmtlvLgd8MQ6lZCQM.yLuSWOY8876uY1vEa34NMPqaig04wa3honaXee7CKxA&amp;dib_tag=se&amp;keywords=dell%2BProp%2B16%2Blaptop%2Bwith%2B32GB%2BMemory&amp;qid=1798728334&amp;sprefix=dell%2Bprop%2B16%2Blaptop%2Bwith%2B32gb%2Bmemory%2Caps%2C196&amp;sr=8-3&amp;th=1</description>
+      <content:encoded><![CDATA[<p>Dell prices have gotten absolutely unreal.</p>
+<p>Built a device with our premier account and to go from 16GB to 32GB of RAM is nearly $1200.00 bringing the full cost over $2000.00. An on Amazon, I can get the build I want with 32GB for $1400.00 - that, for the whole device, is just over the cost of the RAM upgrade my  not-so-premier  partnership gave.</p>
+<p>We really want to stay Dell, but are wondering if we are doing distribution wrong - as I would like to get pricing that lets me profit like these Amazon resellers.</p>
+<p>For those of you reselling dell - are you getting pricing better than myself? The device I found on Amazon is $1399.00, but Dell is offering us $2400.00......</p>
+<p>All I can think is the reseller is shady, and the products are scam on Amazon.</p>
+<p>Amazon link for reference</p>
+<p>https://www.amazon.com/Dell-16-Latitude-Anti-Glare-Thunderbolt/dp/B0H1CWNS3C/ref=sr_1_3?crid=196RFF56SR2S3&amp;dib=eyJ2IjoiMSJ9.GX4NEutW0oks3V5FfA5C9U-bqUohEurn5E5YAQo0EGlmW27ulunYXjUwLWnxFD8rDUIv61UYuSwPeiCHOrh8UoEwvg--vkltXhYLBbyBT7U0P1xD4ECOhHoskCgUesdYDGEbWOUQGDXXlL1JoIBHFGrSH3GusiDAnaaY4l2peOjA8gm4IK8DDxp9oGmm1pGnJQu8YqwlKxjZAxNbjX5oTrD0LJLmtlvLgd8MQ6lZCQM.yLuSWOY8876uY1vEa34NMPqaig04wa3honaXee7CKxA&amp;dib_tag=se&amp;keywords=dell%2BProp%2B16%2Blaptop%2Bwith%2B32GB%2BMemory&amp;qid=1798728334&amp;sprefix=dell%2Bprop%2B16%2Blaptop%2Bwith%2B32gb%2Bmemory%2Caps%2C196&amp;sr=8-3&amp;th=1</p>
+<p><a href="https://www.reddit.com/r/msp/comments/1yy5ylf/dell_prices/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

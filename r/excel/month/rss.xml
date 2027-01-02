@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/excel: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/excel/top/?t=month</link>
+    <description>The highest-scoring posts on r/excel over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/excel</category>
+    <lastBuildDate>Sat, 02 Jan 2027 09:39:20 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/excel/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>I made Monopoly in Excel</title>
+      <link>https://www.reddit.com/r/excel/comments/1yp9x71/i_made_monopoly_in_excel/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/excel/comments/1yp9x71/i_made_monopoly_in_excel/</guid>
+      <comments>https://www.reddit.com/r/excel/comments/1yp9x71/i_made_monopoly_in_excel/</comments>
+      <pubDate>Sun, 20 Dec 2026 08:20:24 +0000</pubDate>
+      <dc:creator>u/MaySun24</dc:creator>
+      <category>Show and Tell</category>
+      <description>I got bored during my winter break and randomly thought about monopoly and wondered if i could make it in excel. So after about a week I finished making it. I'd love any feedback and to see if anyone actually plays it. It's fully functional and mostly automated.
+
+Here is the download link. Open in excel not google sheets and you may need to enable macros.
+
+EDIT: You will have to download the custom fonts from the drive folder, One of them is the monopoly font used in the board game, and one replaces the numbers 1-5 with house symbols used on the board.</description>
+      <content:encoded><![CDATA[<p>I got bored during my winter break and randomly thought about monopoly and wondered if i could make it in excel. So after about a week I finished making it. I&#x27;d love any feedback and to see if anyone actually plays it. It&#x27;s fully functional and mostly automated.</p>
+<p>Here is the download link. Open in excel not google sheets and you may need to enable macros.</p>
+<p>EDIT: You will have to download the custom fonts from the drive folder, One of them is the monopoly font used in the board game, and one replaces the numbers 1-5 with house symbols used on the board.</p>
+<p><a href="https://www.reddit.com/r/excel/comments/1yp9x71/i_made_monopoly_in_excel/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Learning Power Query is one of the best investments you can make if you use Excel regularly. The satisfaction of replacing an hour of manual work with a single refresh never gets old.</title>
+      <link>https://www.reddit.com/r/excel/comments/1yvohs7/learning_power_query_is_one_of_the_best/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/excel/comments/1yvohs7/learning_power_query_is_one_of_the_best/</guid>
+      <comments>https://www.reddit.com/r/excel/comments/1yvohs7/learning_power_query_is_one_of_the_best/</comments>
+      <pubDate>Mon, 28 Dec 2026 15:31:45 +0000</pubDate>
+      <dc:creator>u/ContributionHeavy488</dc:creator>
+      <category>Discussion</category>
+      <description>Learning Power Query is one of the best investments you can make if you use Excel regularly. The satisfaction of replacing an hour of manual work with a single refresh never gets old.</description>
+      <content:encoded><![CDATA[<p>Learning Power Query is one of the best investments you can make if you use Excel regularly. The satisfaction of replacing an hour of manual work with a single refresh never gets old.</p>
+<p><a href="https://www.reddit.com/r/excel/comments/1yvohs7/learning_power_query_is_one_of_the_best/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cautionary tale from an experiment in using AI to build a simple spreadsheet</title>
+      <link>https://www.reddit.com/r/excel/comments/1ys2w2o/cautionary_tale_from_an_experiment_in_using_ai_to/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/excel/comments/1ys2w2o/cautionary_tale_from_an_experiment_in_using_ai_to/</guid>
+      <comments>https://www.reddit.com/r/excel/comments/1ys2w2o/cautionary_tale_from_an_experiment_in_using_ai_to/</comments>
+      <pubDate>Wed, 23 Dec 2026 20:10:45 +0000</pubDate>
+      <dc:creator>u/SolverMax</dc:creator>
+      <category>Discussion</category>
+      <description>I often see people say something like "just use AI to make the spreadsheet, because it can do anything you can, but faster and better". The &gt;90% reduction in traffic on r/reddit over the last 2 or 3 years suggests that many people follow that advice.
+
+To test that advice, I recently asked each of the Copilot, ChatGPT, and Claude AIs to build a spreadsheet for a relatively simple task. My prompt included a detailed description of the situation and what I wanted. This experiment was conducted for a client, so I can't show the details, but I don't think that matters as the results align with my general experience in using AI. For this experiment I used current free versions of the AIs, though my experience with paid versions is similar.
+
+Each of the AIs provided a response that confidently said they understood the task and they all generated spreadsheets that were nicely formatted and had good structure.
+
+However, upon closer inspection:
+
+Copilot's spreadsheet contained #VALUE! errors because it messed up some references. The errors cascaded through the spreadsheet, so they were easy to see.
+
+Copilot's spreadsheet contained #VALUE! errors because it messed up some references. The errors cascaded through the spreadsheet, so they were easy to see.
+
+ChatGPT's result was subtly wrong because of a logic error. Most concerning was that the result was almost correct, so it looked plausible.
+
+ChatGPT's result was subtly wrong because of a logic error. Most concerning was that the result was almost correct, so it looked plausible.
+
+Claude provide a detailed description of how to do the analysis and presented correct results as text. But the spreadsheet it built had multiple errors and the results didn't match the description it provided. Claude's analysis was the most comprehensive and convincing, but the spreadsheet was still wrong.
+
+Claude provide a detailed description of how to do the analysis and presented correct results as text. But the spreadsheet it built had multiple errors and the results didn't match the description it provided. Claude's analysis was the most comprehensive and convincing, but the spreadsheet was still wrong.
+
+All of the spreadsheets had hard-coded headings and label cells, which would be wrong when input cells change.
+
+Things got worse when I asked the AIs for fixes. All the AIs made changes I didn't ask for, including rearranging things I was happy with and introducing new errors. Some of the formulae were unnecessarily complex and they tended to get more complex as I asked for additional changes and corrections. None of the AIs were consistently accurate or complete when I asked what changes they made to the spreadsheet.
+
+It took multiple rounds of prompts before I got correct results. I knew when to stop only because I thoroughly tested the spreadsheets (which few people do, especially when the spreadsheet is nicely presented) and I knew the correct answer (which isn't usually the case). Without a clear end point, it would be difficult to know when to accept the AIs' output.
+
+In conclusion, AI can be a useful assistant. I use AI a lot. But many people place way too much faith in AI to do their spreadsheet work for them. AI can make a good looking spreadsheet. Though we tend to be too trusting of appearances, especially given the highly confident tone of AI output. Be aware that AIs make a lot of mistakes and often use poor practices. So, sure, use AI. But do not trust it. Instead, view AI output with skepticism and a great deal of caution.</description>
+      <content:encoded><![CDATA[<p>I often see people say something like &quot;just use AI to make the spreadsheet, because it can do anything you can, but faster and better&quot;. The &gt;90% reduction in traffic on r/reddit over the last 2 or 3 years suggests that many people follow that advice.</p>
+<p>To test that advice, I recently asked each of the Copilot, ChatGPT, and Claude AIs to build a spreadsheet for a relatively simple task. My prompt included a detailed description of the situation and what I wanted. This experiment was conducted for a client, so I can&#x27;t show the details, but I don&#x27;t think that matters as the results align with my general experience in using AI. For this experiment I used current free versions of the AIs, though my experience with paid versions is similar.</p>
+<p>Each of the AIs provided a response that confidently said they understood the task and they all generated spreadsheets that were nicely formatted and had good structure.</p>
+<p>However, upon closer inspection:</p>
+<p>Copilot&#x27;s spreadsheet contained #VALUE! errors because it messed up some references. The errors cascaded through the spreadsheet, so they were easy to see.</p>
+<p>Copilot&#x27;s spreadsheet contained #VALUE! errors because it messed up some references. The errors cascaded through the spreadsheet, so they were easy to see.</p>
+<p>ChatGPT&#x27;s result was subtly wrong because of a logic error. Most concerning was that the result was almost correct, so it looked plausible.</p>
+<p>ChatGPT&#x27;s result was subtly wrong because of a logic error. Most concerning was that the result was almost correct, so it looked plausible.</p>
+<p>Claude provide a detailed description of how to do the analysis and presented correct results as text. But the spreadsheet it built had multiple errors and the results didn&#x27;t match the description it provided. Claude&#x27;s analysis was the most comprehensive and convincing, but the spreadsheet was still wrong.</p>
+<p>Claude provide a detailed description of how to do the analysis and presented correct results as text. But the spreadsheet it built had multiple errors and the results didn&#x27;t match the description it provided. Claude&#x27;s analysis was the most comprehensive and convincing, but the spreadsheet was still wrong.</p>
+<p>All of the spreadsheets had hard-coded headings and label cells, which would be wrong when input cells change.</p>
+<p>Things got worse when I asked the AIs for fixes. All the AIs made changes I didn&#x27;t ask for, including rearranging things I was happy with and introducing new errors. Some of the formulae were unnecessarily complex and they tended to get more complex as I asked for additional changes and corrections. None of the AIs were consistently accurate or complete when I asked what changes they made to the spreadsheet.</p>
+<p>It took multiple rounds of prompts before I got correct results. I knew when to stop only because I thoroughly tested the spreadsheets (which few people do, especially when the spreadsheet is nicely presented) and I knew the correct answer (which isn&#x27;t usually the case). Without a clear end point, it would be difficult to know when to accept the AIs&#x27; output.</p>
+<p>In conclusion, AI can be a useful assistant. I use AI a lot. But many people place way too much faith in AI to do their spreadsheet work for them. AI can make a good looking spreadsheet. Though we tend to be too trusting of appearances, especially given the highly confident tone of AI output. Be aware that AIs make a lot of mistakes and often use poor practices. So, sure, use AI. But do not trust it. Instead, view AI output with skepticism and a great deal of caution.</p>
+<p><a href="https://www.reddit.com/r/excel/comments/1ys2w2o/cautionary_tale_from_an_experiment_in_using_ai_to/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Team wants me to port my projects to Claude..</title>
+      <link>https://www.reddit.com/r/excel/comments/1ymm7u5/team_wants_me_to_port_my_projects_to_claude/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/excel/comments/1ymm7u5/team_wants_me_to_port_my_projects_to_claude/</guid>
+      <comments>https://www.reddit.com/r/excel/comments/1ymm7u5/team_wants_me_to_port_my_projects_to_claude/</comments>
+      <pubDate>Wed, 16 Dec 2026 22:14:31 +0000</pubDate>
+      <dc:creator>u/BobThe_Body_Builder</dc:creator>
+      <category>Discussion</category>
+      <description>Not sure if this is the appropriate place, let me know and I will move it.
+
+But I could use some advice.
+
+I'm the excel guy at our company, I'm strong in pivot tables, filter and groupby functions reporting, and power query. I've turned complicated data into easy to follow reports with buttons for filtering, etc... people at my company don't know how to do what I do in excel.
+
+That was until Claude came about, and they have the AI create their reports, dashboards, daily trackers, etc for them. Anyways, they want me to replicate my complicated excel reports onto Claude so that it can be easily updated by anyone, especially if I'm on vacation.
+
+That's understandable. But im shooting myself in the foot if i do this.
+
+The way to keep your job is to keep your strengths/abilities to yourself, but the company literally wants me to unload my strengths/abilities onto Claude LOL.
+
+The boss told me he plans to boost my salary by a whopping 10k come January (i have my doubts but we will see in a few weeks, this company is not very conventional), with further increases in the coming years. He's already told me some of the future projects he wants me to work on (excel related).
+
+But again, he wants me to build out the foundation, and then feed it to Claude to Automate the data handling/updating. I'm not dumb to assume the number of projects are infinite. I can see my the value of my role diminishing with every completed project ported onto claude.
+
+Edit: and it got me wondering, what if hes just making the false promises becuase he knows once i finish the projects needed, he'd just let me go. I may be paranoid lol
+
+Edit2: forgot to mention, today i ported one of my projects. The team will be handling that project moving forward
+
+I could use some advice.</description>
+      <content:encoded><![CDATA[<p>Not sure if this is the appropriate place, let me know and I will move it.</p>
+<p>But I could use some advice.</p>
+<p>I&#x27;m the excel guy at our company, I&#x27;m strong in pivot tables, filter and groupby functions reporting, and power query. I&#x27;ve turned complicated data into easy to follow reports with buttons for filtering, etc... people at my company don&#x27;t know how to do what I do in excel.</p>
+<p>That was until Claude came about, and they have the AI create their reports, dashboards, daily trackers, etc for them. Anyways, they want me to replicate my complicated excel reports onto Claude so that it can be easily updated by anyone, especially if I&#x27;m on vacation.</p>
+<p>That&#x27;s understandable. But im shooting myself in the foot if i do this.</p>
+<p>The way to keep your job is to keep your strengths/abilities to yourself, but the company literally wants me to unload my strengths/abilities onto Claude LOL.</p>
+<p>The boss told me he plans to boost my salary by a whopping 10k come January (i have my doubts but we will see in a few weeks, this company is not very conventional), with further increases in the coming years. He&#x27;s already told me some of the future projects he wants me to work on (excel related).</p>
+<p>But again, he wants me to build out the foundation, and then feed it to Claude to Automate the data handling/updating. I&#x27;m not dumb to assume the number of projects are infinite. I can see my the value of my role diminishing with every completed project ported onto claude.</p>
+<p>Edit: and it got me wondering, what if hes just making the false promises becuase he knows once i finish the projects needed, he&#x27;d just let me go. I may be paranoid lol</p>
+<p>Edit2: forgot to mention, today i ported one of my projects. The team will be handling that project moving forward</p>
+<p>I could use some advice.</p>
+<p><a href="https://www.reddit.com/r/excel/comments/1ymm7u5/team_wants_me_to_port_my_projects_to_claude/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Where do you draw the line between beginner, intermediate, and advanced Excel?</title>
+      <link>https://www.reddit.com/r/excel/comments/1yipj5p/where_do_you_draw_the_line_between_beginner/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/excel/comments/1yipj5p/where_do_you_draw_the_line_between_beginner/</guid>
+      <comments>https://www.reddit.com/r/excel/comments/1yipj5p/where_do_you_draw_the_line_between_beginner/</comments>
+      <pubDate>Fri, 11 Dec 2026 23:28:38 +0000</pubDate>
+      <dc:creator>u/Helpful_Theory_4743</dc:creator>
+      <category>Discussion</category>
+      <description>I'm curious where people here would draw the line between beginner, intermediate, and advanced in Excel.
+
+The way I see it right now: beginner is basic formulas, SUM, IF, maybe a first lookup. Intermediate is where SUMIFS, PivotTables and text and date functions come in. Advanced is things like FILTER, INDEX with XMATCH, dashboards. But I keep going back and forth. Is VLOOKUP beginner or intermediate? And I have no idea where to put Power Query and VBA, or whether AI has changed any of this.
+
+I'm asking because I'm putting together practice material for beginners. Not looking for course recommendations, just how you'd split it.</description>
+      <content:encoded><![CDATA[<p>I&#x27;m curious where people here would draw the line between beginner, intermediate, and advanced in Excel.</p>
+<p>The way I see it right now: beginner is basic formulas, SUM, IF, maybe a first lookup. Intermediate is where SUMIFS, PivotTables and text and date functions come in. Advanced is things like FILTER, INDEX with XMATCH, dashboards. But I keep going back and forth. Is VLOOKUP beginner or intermediate? And I have no idea where to put Power Query and VBA, or whether AI has changed any of this.</p>
+<p>I&#x27;m asking because I&#x27;m putting together practice material for beginners. Not looking for course recommendations, just how you&#x27;d split it.</p>
+<p><a href="https://www.reddit.com/r/excel/comments/1yipj5p/where_do_you_draw_the_line_between_beginner/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What have you needed to UNLEARN this year ?</title>
+      <link>https://www.reddit.com/r/excel/comments/1yeyekg/what_have_you_needed_to_unlearn_this_year/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/excel/comments/1yeyekg/what_have_you_needed_to_unlearn_this_year/</guid>
+      <comments>https://www.reddit.com/r/excel/comments/1yeyekg/what_have_you_needed_to_unlearn_this_year/</comments>
+      <pubDate>Mon, 07 Dec 2026 08:51:15 +0000</pubDate>
+      <dc:creator>u/MiddleAgeWeirdoMeep</dc:creator>
+      <category>Discussion</category>
+      <description>I’ve been the somewhat reluctant Excel expert at my company for the last 15 years but I’ve realized in recent months that most of my knowledge isobsolete.
+
+One of my “don’ts” for a long time have been splitting data across many sheets. But I realize non of that matters post-llms. We don’t even have to spend time washing data anymore.</description>
+      <content:encoded><![CDATA[<p>I’ve been the somewhat reluctant Excel expert at my company for the last 15 years but I’ve realized in recent months that most of my knowledge isobsolete.</p>
+<p>One of my “don’ts” for a long time have been splitting data across many sheets. But I realize non of that matters post-llms. We don’t even have to spend time washing data anymore.</p>
+<p><a href="https://www.reddit.com/r/excel/comments/1yeyekg/what_have_you_needed_to_unlearn_this_year/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Excel 365 New Functions</title>
+      <link>https://www.reddit.com/r/excel/comments/1yd6alb/excel_365_new_functions/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/excel/comments/1yd6alb/excel_365_new_functions/</guid>
+      <comments>https://www.reddit.com/r/excel/comments/1yd6alb/excel_365_new_functions/</comments>
+      <pubDate>Sat, 05 Dec 2026 02:24:07 +0000</pubDate>
+      <dc:creator>u/Jolly-Hunter-6097</dc:creator>
+      <category>Discussion</category>
+      <description>Microsoft has released two new Excel functions. They are ENTITY for the creation of Data Types and FORMATNUMBER which enables the attachment of a preferred number format to the number itself instead of to its cell.They apply to:Excel for Microsoft 365, Excel for Microsoft 365 for Mac and Excel for the web</description>
+      <content:encoded><![CDATA[<p>Microsoft has released two new Excel functions. They are ENTITY for the creation of Data Types and FORMATNUMBER which enables the attachment of a preferred number format to the number itself instead of to its cell.They apply to:Excel for Microsoft 365, Excel for Microsoft 365 for Mac and Excel for the web</p>
+<p><a href="https://www.reddit.com/r/excel/comments/1yd6alb/excel_365_new_functions/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What are your favorite tasks to do with Power Query?</title>
+      <link>https://www.reddit.com/r/excel/comments/1yl0gwt/what_are_your_favorite_tasks_to_do_with_power/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/excel/comments/1yl0gwt/what_are_your_favorite_tasks_to_do_with_power/</guid>
+      <comments>https://www.reddit.com/r/excel/comments/1yl0gwt/what_are_your_favorite_tasks_to_do_with_power/</comments>
+      <pubDate>Mon, 14 Dec 2026 22:46:28 +0000</pubDate>
+      <dc:creator>u/Pimp_Master_Flex</dc:creator>
+      <category>Discussion</category>
+      <description>I’m getting more involved with Power Query and I’m interested to see how others use it.
+
+For me, I started pulling selected columns of data from SharePoint Lists into an excel sheet. I now have updated information without having to continually export lists to spreadsheets and copy/pasting.
+
+I’ve also been messing around with adding monthly reports to a folder and using Power Query to put them in a specific format and refresh the data as I drop new reports into the folder.
+
+What sort of things do you like to use Power Query for?</description>
+      <content:encoded><![CDATA[<p>I’m getting more involved with Power Query and I’m interested to see how others use it.</p>
+<p>For me, I started pulling selected columns of data from SharePoint Lists into an excel sheet. I now have updated information without having to continually export lists to spreadsheets and copy/pasting.</p>
+<p>I’ve also been messing around with adding monthly reports to a folder and using Power Query to put them in a specific format and refresh the data as I drop new reports into the folder.</p>
+<p>What sort of things do you like to use Power Query for?</p>
+<p><a href="https://www.reddit.com/r/excel/comments/1yl0gwt/what_are_your_favorite_tasks_to_do_with_power/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hope they keep developing Excel.</title>
+      <link>https://www.reddit.com/r/excel/comments/1yenlad/hope_they_keep_developing_excel/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/excel/comments/1yenlad/hope_they_keep_developing_excel/</guid>
+      <comments>https://www.reddit.com/r/excel/comments/1yenlad/hope_they_keep_developing_excel/</comments>
+      <pubDate>Sun, 06 Dec 2026 23:13:19 +0000</pubDate>
+      <dc:creator>u/tidder78</dc:creator>
+      <category>Discussion</category>
+      <description>I hope in order to push AI MSFT does not take resources away from Excel maintenance and development of new features and formulas.</description>
+      <content:encoded><![CDATA[<p>I hope in order to push AI MSFT does not take resources away from Excel maintenance and development of new features and formulas.</p>
+<p><a href="https://www.reddit.com/r/excel/comments/1yenlad/hope_they_keep_developing_excel/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>You can turn off Excel stripping leading zeros when opening CSVs</title>
+      <link>https://www.reddit.com/r/excel/comments/1yyrifk/you_can_turn_off_excel_stripping_leading_zeros/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/excel/comments/1yyrifk/you_can_turn_off_excel_stripping_leading_zeros/</guid>
+      <comments>https://www.reddit.com/r/excel/comments/1yyrifk/you_can_turn_off_excel_stripping_leading_zeros/</comments>
+      <pubDate>Fri, 01 Jan 2027 10:30:59 +0000</pubDate>
+      <dc:creator>u/Born-Scheme6399</dc:creator>
+      <category>Pro Tip</category>
+      <description>I've been doing the Data &gt; From Text/CSV workaround for years so Excel wouldn't wipe leading zeros off zip codes and IDs or truncate 15+ digit numbers into scientific notation.
+
+Just noticed newer Excel actually has checkboxes for this now under File &gt; Options &gt; Data &gt; Automatic Data Conversion. You can turn off the leading-zero removal, 15-digit truncation, and even have it warn you before auto-converting when you open a CSV.
+
+Figured I'd mention it in case anyone else missed when they added this.</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve been doing the Data &gt; From Text/CSV workaround for years so Excel wouldn&#x27;t wipe leading zeros off zip codes and IDs or truncate 15+ digit numbers into scientific notation.</p>
+<p>Just noticed newer Excel actually has checkboxes for this now under File &gt; Options &gt; Data &gt; Automatic Data Conversion. You can turn off the leading-zero removal, 15-digit truncation, and even have it warn you before auto-converting when you open a CSV.</p>
+<p>Figured I&#x27;d mention it in case anyone else missed when they added this.</p>
+<p><a href="https://www.reddit.com/r/excel/comments/1yyrifk/you_can_turn_off_excel_stripping_leading_zeros/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

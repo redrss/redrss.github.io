@@ -1,0 +1,679 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/truenas: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/truenas/top/?t=month</link>
+    <description>The highest-scoring posts on r/truenas over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/truenas</category>
+    <lastBuildDate>Sat, 02 Jan 2027 01:40:33 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/truenas/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Why?! My poor heart.</title>
+      <link>https://www.reddit.com/r/truenas/comments/1ydlaak/why_my_poor_heart/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/truenas/comments/1ydlaak/why_my_poor_heart/</guid>
+      <comments>https://www.reddit.com/r/truenas/comments/1ydlaak/why_my_poor_heart/</comments>
+      <pubDate>Sat, 05 Dec 2026 16:05:40 +0000</pubDate>
+      <dc:creator>u/Zylais</dc:creator>
+      <category>Hardware</category>
+      <description>Why?! My poor heart.</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/k5y37c5flr5i1.jpeg" alt="Why?! My poor heart."></p>
+<p><a href="https://www.reddit.com/r/truenas/comments/1ydlaak/why_my_poor_heart/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/k5y37c5flr5i1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/k5y37c5flr5i1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/k5y37c5flr5i1.jpeg"/>
+    </item>
+    <item>
+      <title>TrueNAS 27.0 - Now Available!</title>
+      <link>https://www.reddit.com/r/truenas/comments/1yg2eub/truenas_270_now_available/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/truenas/comments/1yg2eub/truenas_270_now_available/</guid>
+      <comments>https://www.reddit.com/r/truenas/comments/1yg2eub/truenas_270_now_available/</comments>
+      <pubDate>Tue, 08 Dec 2026 17:04:56 +0000</pubDate>
+      <dc:creator>u/kmoore134</dc:creator>
+      <description>The TrueNAS team is pleased to release TrueNAS 27.0!
+
+New Features:
+
+Annual Release Cadence - TrueNAS 27 introduces an annual release cadence with simplified version numbering, such as 27.0, replacing fish-themed code names.
+
+Annual Release Cadence - TrueNAS 27 introduces an annual release cadence with simplified version numbering, such as 27.0, replacing fish-themed code names.
+
+WebShare with TrueSearch - Browser-based file access with search by file name or file type. TrueSearch also powers Spotlight search on SMB shares.
+
+WebShare with TrueSearch - Browser-based file access with search by file name or file type. TrueSearch also powers Spotlight search on SMB shares.
+
+TrueNAS Object Storage (Early Access) - Native S3-API object storage where each bucket is a ZFS dataset, managed from the web interface. Versioning and Object Lock require a TrueNAS Connect Plus license or a TrueNAS Enterprise system.
+
+TrueNAS Object Storage (Early Access) - Native S3-API object storage where each bucket is a ZFS dataset, managed from the web interface. Versioning and Object Lock require a TrueNAS Connect Plus license or a TrueNAS Enterprise system.
+
+Containers - Fully supported, with GPU passthrough. TrueNAS Enterprise systems with High Availability (HA) also get container failover between controllers (static IP required). Containers migrate automatically when updating from 25.10. See Containers and Virtual Machines.
+
+Containers - Fully supported, with GPU passthrough. TrueNAS Enterprise systems with High Availability (HA) also get container failover between controllers (static IP required). Containers migrate automatically when updating from 25.10. See Containers and Virtual Machines.
+
+SMB - Spotlight search for macOS clients. TrueNAS Enterprise HA systems also get stateful failover.
+
+SMB - Spotlight search for macOS clients. TrueNAS Enterprise HA systems also get stateful failover.
+
+Fusion Pools and Storage Tiering (Enterprise) - TrueNAS Enterprise systems can move data between the flash and HDD tiers of a fusion pool without disrupting clients.
+
+Fusion Pools and Storage Tiering (Enterprise) - TrueNAS Enterprise systems can move data between the flash and HDD tiers of a fusion pool without disrupting clients.
+
+Storage - Dedicated spares on dRAID pools and spare activation for special and dedup vdevs.
+
+Storage - Dedicated spares on dRAID pools and spare activation for special and dedup vdevs.
+
+Networking and Fibre Channel - Configurable Forward Error Correction (FEC) mode on network interfaces, and Fibre Channel Multi-Path I/O (Enterprise).
+
+Networking and Fibre Channel - Configurable Forward Error Correction (FEC) mode on network interfaces, and Fibre Channel Multi-Path I/O (Enterprise).
+
+API Authentication - SCRAM-SHA-512 mutual authentication for API keys through auth.login_ex. See API Changes.
+
+API Authentication - SCRAM-SHA-512 mutual authentication for API keys through auth.login_ex. See API Changes.
+
+MCP Server for WebShare (Early Access) - A Model Context Protocol (MCP) server that lets AI tools like ChatGPT and Claude search, browse, and read the files a user already has rights to on TrueNAS, so AI tools can answer questions from your own data. It runs on your TrueNAS system after an administrator turns it on in the WebShare service settings and chooses which groups can use it. The Data MCP arrives as Early Access in 27.0 and matures in later releases.
+
+MCP Server for WebShare (Early Access) - A Model Context Protocol (MCP) server that lets AI tools like ChatGPT and Claude search, browse, and read the files a user already has rights to on TrueNAS, so AI tools can answer questions from your own data. It runs on your TrueNAS system after an administrator turns it on in the WebShare service settings and chooses which groups can use it. The Data MCP arrives as Early Access in 27.0 and matures in later releases.
+
+Performance and Stability:
+
+OpenZFS 2.4 - Hybrid pool support, physical block rewriting, default user, group, and project quotas, and scrubs limited to a set time window. See OpenZFS Feature Flags.
+
+OpenZFS 2.4 - Hybrid pool support, physical block rewriting, default user, group, and project quotas, and scrubs limited to a set time window. See OpenZFS Feature Flags.
+
+Linux Kernel 6.18 - See Software Component Versions.
+
+Linux Kernel 6.18 - See Software Component Versions.
+
+Samba 4.24 - See the Samba 4.24.4 Release Notes.
+
+Samba 4.24 - See the Samba 4.24.4 Release Notes.
+
+NVIDIA Driver - The 580 Long Term Support branch, supported through August 2028.
+
+NVIDIA Driver - The 580 Long Term Support branch, supported through August 2028.
+
+SMB - Faster directory listings for macOS clients, faster dataset creation with the SMB, multiprotocol, and apps presets, and SMB3 unix extensions on multi-protocol shares.
+
+SMB - Faster directory listings for macOS clients, faster dataset creation with the SMB, multiprotocol, and apps presets, and SMB3 unix extensions on multi-protocol shares.
+
+High Availability (Enterprise) - Faster failover, better resilience to brief interconnect interruptions, and a fix for a VRRP IPv6 issue that could let both HA controllers become MASTER.
+
+High Availability (Enterprise) - Faster failover, better resilience to brief interconnect interruptions, and a fix for a VRRP IPv6 issue that could let both HA controllers become MASTER.
+
+iSCSI and Fibre Channel - Fixed several target driver crashes. Fibre Channel is available on TrueNAS Enterprise systems.
+
+iSCSI and Fibre Channel - Fixed several target driver crashes. Fibre Channel is available on TrueNAS Enterprise systems.
+
+Reliability fixes - Resolved an NFS kernel panic during client reconnects and a web interface outage after upgrade on systems with many RSA-4096 certificates.
+
+Reliability fixes - Resolved an NFS kernel panic during client reconnects and a web interface outage after upgrade on systems with many RSA-4096 certificates.
+
+UI/UX Improvements:
+
+Clearer pool state indicators, including resilvering and the reason a pool is degraded, on the Storage Dashboard.
+
+Clearer pool state indicators, including resilvering and the reason a pool is degraded, on the Storage Dashboard.
+
+Touch and mobile usability improvements.
+
+Touch and mobile usability improvements.
+
+Option to deregister a system from TrueNAS Connect.
+
+Option to deregister a system from TrueNAS Connect.
+
+Breaking Changes Requiring Action (updating from 25.10):
+
+Systems updating from TrueNAS 25.10 must review several changes before upgrading, including the REST API removal, the two-factor authentication interval change, and legacy virtual machines that are not migrated. See Preparing to Upgrade for details and the related tabs in the Upgrading TrueNAS section.
+
+See the 27 Major Features and Full Changelog for more information.
+
+Notable changes since 27-RC.1:
+
+Fixes NVMe over TCP rejecting large transfers (NAS-144298). The NVMe-oF TCP target reported no maximum transfer size, so initiators sent single I/O requests of up to 32 MiB, and the target rejected them with failed to map data errors. The target now reports a transfer size limit that it accepts.
+
+Fixes NVMe over TCP rejecting large transfers (NAS-144298). The NVMe-oF TCP target reported no maximum transfer size, so initiators sent single I/O requests of up to 32 MiB, and the target rejected them with failed to map data errors. The target now reports a transfer size limit that it accepts.
+
+Fixes new logins failing with PAM_SESSION_ERR after a few hours of uptime (NAS-144252). After an upgrade from 25.10, web and SSH logins started failing with Login with credentials failed: [PAM_SESSION_ERR]: pam_open_session() failed while existing sessions kept working. The fix stops a session key leak and reduces the size of the session payload.
+
+Fixes new logins failing with PAM_SESSION_ERR after a few hours of uptime (NAS-144252). After an upgrade from 25.10, web and SSH logins started failing with Login with credentials failed: [PAM_SESSION_ERR]: pam_open_session() failed while existing sessions kept working. The fix stops a session key leak and reduces the size of the session payload.
+
+Fixes SSH public key validation for local users (NAS-143402). A new local user with SSH Access enabled, an Ed25519 public key, and Allow SSH Login with Password disabled could not authenticate with the key. TrueNAS now validates user SSH public keys the same way OpenSSH does.
+
+Fixes SSH public key validation for local users (NAS-143402). A new local user with SSH Access enabled, an Ed25519 public key, and Allow SSH Login with Password disabled could not authenticate with the key. TrueNAS now validates user SSH public keys the same way OpenSSH does.
+
+Fixes Time Machine share datasets being created on the boot pool (NAS-145377). With auto_dataset_creation enabled, a Time Machine share whose dataset was briefly unmounted, for example during a replication run, created new datasets on the boot pool. TrueNAS now passes the share dataset when it creates the per-user datasets.
+
+Fixes Time Machine share datasets being created on the boot pool (NAS-145377). With auto_dataset_creation enabled, a Time Machine share whose dataset was briefly unmounted, for example during a replication run, created new datasets on the boot pool. TrueNAS now passes the share dataset when it creates the per-user datasets.
+
+Fixes a spare added to an existing pool being too small to replace a data disk (NAS-145149). A spare added to an existing pool received a smaller partition than the existing disks, so a replacement could fail with device is too small. A new spare now matches the size of the existing pool disks.
+
+Fixes a spare added to an existing pool being too small to replace a data disk (NAS-145149). A spare added to an existing pool received a smaller partition than the existing disks, so a replacement could fail with device is too small. A new spare now matches the size of the existing pool disks.
+
+Fixes TrueNAS Connect certificates not renewing when the certificate authority cannot find the certificate (NAS-145003). The daily renewal check treated any lookup failure as renewal not needed. When TrueNAS Connect moved an account between certificate authorities, the certificate was skipped every day until it expired. TrueNAS now renews the certificate when the lookup fails.
+
+Fixes TrueNAS Connect certificates not renewing when the certificate authority cannot find the certificate (NAS-145003). The daily renewal check treated any lookup failure as renewal not needed. When TrueNAS Connect moved an account between certificate authorities, the certificate was skipped every day until it expired. TrueNAS now renews the certificate when the lookup fails.
+
+Adds SMTP server certificate validation to outbound email (NAS-145252, NAS-145274). Authenticated SMTP connections did not verify the server TLS certificate, so credentials could be sent to an impostor server. The mail settings now include a Validate Certificate option for SSL and TLS connections. Turn it off only if your mail server uses a certificate that TrueNAS cannot verify.
+
+Adds SMTP server certificate validation to outbound email (NAS-145252, NAS-145274). Authenticated SMTP connections did not verify the server TLS certificate, so credentials could be sent to an impostor server. The mail settings now include a Validate Certificate option for SSL and TLS connections. Turn it off only if your mail server uses a certificate that TrueNAS cannot verify.
+
+Fixes a kernel crash in ZFS while reading dataset and snapshot properties (NAS-144724). A NULL pointer dereference in ZFS caused a kernel panic and an unexpected reboot while inspecting datasets and snapshots. ZFS no longer refills a plain ARC buffer when it authenticates the buffer, which prevents the crash.
+
+Fixes a kernel crash in ZFS while reading dataset and snapshot properties (NAS-144724). A NULL pointer dereference in ZFS caused a kernel panic and an unexpected reboot while inspecting datasets and snapshots. ZFS no longer refills a plain ARC buffer when it authenticates the buffer, which prevents the crash.
+
+Fixes critical license alerts on systems with a TrueNAS Connect license (NAS-144046). Licenses from TrueNAS Connect are bound to a hardware fingerprint, not to a serial number or chassis model. The license check now skips the serial and chassis comparisons for these licenses, so the System serial does not match license and TrueNAS is running on unsupported hardware alerts no longer appear.
+
+Fixes critical license alerts on systems with a TrueNAS Connect license (NAS-144046). Licenses from TrueNAS Connect are bound to a hardware fingerprint, not to a serial number or chassis model. The license check now skips the serial and chassis comparisons for these licenses, so the System serial does not match license and TrueNAS is running on unsupported hardware alerts no longer appear.
+
+Adds a video model choice for virtual machines (NAS-144426). Every VM with a display device used a QXL video adapter and users could not change it. The VM display settings now let you select the video model, such as VirtIO or VGA.
+
+Adds a video model choice for virtual machines (NAS-144426). Every VM with a display device used a QXL video adapter and users could not change it. The VM display settings now let you select the video model, such as VirtIO or VGA.
+
+Adds a memory limit for containers (NAS-145073, NAS-145022). The container create and edit forms and the container details now include a memory limit in MiB, with a minimum of 20 MiB. An empty value means no limit.
+
+Adds a memory limit for containers (NAS-145073, NAS-145022). The container create and edit forms and the container details now include a memory limit in MiB, with a minimum of 20 MiB. An empty value means no limit.
+
+Adds a badge for apps that need action (NAS-140733). Apps that need your attention now show a badge, and the badge points you to the Notes card that explains the required action.
+
+Adds a badge for apps that need action (NAS-140733). Apps that need your attention now show a badge, and the badge points you to the Notes card that explains the required action.
+
+Improves hardware disk encryption (SED) details in the UI (NAS-144117, NAS-144134, NAS-144115). Advanced Settings now shows the saved global SED password so you can confirm it saved correctly. The VDEVs Hardware Disk Encryption card shows the SED capability and status of each disk, and the global SED settings checkbox on pool import uses the primary color.
+
+Improves hardware disk encryption (SED) details in the UI (NAS-144117, NAS-144134, NAS-144115). Advanced Settings now shows the saved global SED password so you can confirm it saved correctly. The VDEVs Hardware Disk Encryption card shows the SED capability and status of each disk, and the global SED settings checkbox on pool import uses the primary color.
+
+Keeps the Folder field disabled in the Cloud Sync Task Wizard until you select a bucket (NAS-145050). Browsing folders for an S3 credential before choosing a bucket sent an invalid request and showed [EINVAL] cloud_sync.attributes.bucket: Field required. The field now stays disabled until a bucket is selected.
+
+Keeps the Folder field disabled in the Cloud Sync Task Wizard until you select a bucket (NAS-145050). Browsing folders for an S3 credential before choosing a bucket sent an invalid request and showed [EINVAL] cloud_sync.attributes.bucket: Field required. The field now stays disabled until a bucket is selected.
+
+Fixes Backblaze B2 backup jobs failing with invalid authentication token errors (NAS-144662). After an upgrade to 27-RC.1, a B2 key that worked in rclone from the shell failed verification in the web interface. TrueNAS no longer includes leading or trailing whitespace in values it writes to the rclone configuration.
+
+Fixes Backblaze B2 backup jobs failing with invalid authentication token errors (NAS-144662). After an upgrade to 27-RC.1, a B2 key that worked in rclone from the shell failed verification in the web interface. TrueNAS no longer includes leading or trailing whitespace in values it writes to the rclone configuration.
+
+Fixes editing a Cloud Backup task that uses a zvol path with Take Snapshot enabled (NAS-144176). Saving changes failed with an EZFS_INVALIDNAME error because of a leading slash in the dataset name. These tasks can now be edited.
+
+Fixes editing a Cloud Backup task that uses a zvol path with Take Snapshot enabled (NAS-144176). Saving changes failed with an EZFS_INVALIDNAME error because of a leading slash in the dataset name. These tasks can now be edited.
+
+Fixes several Rsync task issues (NAS-143382, NAS-144174, NAS-143926). Rsync tasks failed with rsync command returned 12 - STREAMIO after an upgrade to 25.10.7, Additional Parameters were split when you reopened the edit screen, and saving a task for a remote host that uses a non-standard SSH port failed with Host key not found in SSH Connection Settings. All three are fixed.
+
+Fixes several Rsync task issues (NAS-143382, NAS-144174, NAS-143926). Rsync tasks failed with rsync command returned 12 - STREAMIO after an upgrade to 25.10.7, Additional Parameters were split when you reopened the edit screen, and saving a task for a remote host that uses a non-standard SSH port failed with Host key not found in SSH Connection Settings. All three are fixed.
+
+Fixes a race condition when starting several one-time replications at once (NAS-143644). Two replication.run_onetime jobs submitted at nearly the same time could lose a scheduler signal and leave one accepted job running indefinitely. The jobs now start and finish correctly.
+
+Fixes a race condition when starting several one-time replications at once (NAS-143644). Two replication.run_onetime jobs submitted at nearly the same time could lose a scheduler signal and leave one accepted job running indefinitely. The jobs now start and finish correctly.
+
+Fixes a resilver that showed an impossible progress value (NAS-141532). A resilver after a cleared drive fault stalled at 0% and then reported 14,729,248.44%. The scan now counts skipped blocks as examined, based on an upstream OpenZFS fix, so progress displays correctly.
+
+Fixes a resilver that showed an impossible progress value (NAS-141532). A resilver after a cleared drive fault stalled at 0% and then reported 14,729,248.44%. The scan now counts skipped blocks as examined, based on an upstream OpenZFS fix, so progress displays correctly.
+
+Fixes a healthy pool disappearing from the pool list (NAS-143028). A pool with an error log entry that could not be resolved was treated as missing, so pool.query dropped the healthy pool. TrueNAS now keeps the pool in the list.
+
+Fixes a healthy pool disappearing from the pool list (NAS-143028). A pool with an error log entry that could not be resolved was treated as missing, so pool.query dropped the healthy pool. TrueNAS now keeps the pool in the list.
+
+Fixes creating a zvol with refreservation=auto failing with out of space (NAS-144060). zfs create -V 1G -o refreservation=auto failed because the auto value was not resolved when the zvol was created. The command now succeeds.
+
+Fixes creating a zvol with refreservation=auto failing with out of space (NAS-144060). zfs create -V 1G -o refreservation=auto failed because the auto value was not resolved when the zvol was created. The command now succeeds.
+
+Fixes pool.dataset.create with create_ancestors not mounting the parent datasets it creates (NAS-144152). Creating a zvol through the WebSocket API with create_ancestors: true did not leave usable parent datasets, unlike the earlier REST API behavior. TrueNAS now mounts ancestor datasets after it creates them.
+
+Fixes pool.dataset.create with create_ancestors not mounting the parent datasets it creates (NAS-144152). Creating a zvol through the WebSocket API with create_ancestors: true did not leave usable parent datasets, unlike the earlier REST API behavior. TrueNAS now mounts ancestor datasets after it creates them.
+
+Blocks exporting VM disks that do not use 512-byte sectors to VHDX, VDI, or VMDK (NAS-143506). These formats assume a 512-byte sector size, so an export of a disk with a different sector size produced a wrong image. TrueNAS now refuses these exports with an error.
+
+Blocks exporting VM disks that do not use 512-byte sectors to VHDX, VDI, or VMDK (NAS-143506). These formats assume a 512-byte sector size, so an export of a disk with a different sector size produced a wrong image. TrueNAS now refuses these exports with an error.
+
+Fixes NFSv4 ACL group permissions not applying for NFS exports that use Mapall User (NAS-144075). A group granted read access in an NFSv4 ACL could not read files through an export with Mapall User set. The group permissions now apply.
+
+Fixes NFSv4 ACL group permissions not applying for NFS exports that use Mapall User (NAS-144075). A group granted read access in an NFSv4 ACL could not read files through an export with Mapall User set. The group permissions now apply.
+
+Fixes SNMP trap alerts failing for text with non-Latin-1 characters (NAS-142976). A raise trap for an alert such as Update Available could fail, and the error handling then stopped the whole alert sending job, so receivers got cancellation traps for alerts they never saw announced. Raise traps are now delivered.
+
+Fixes SNMP trap alerts failing for text with non-Latin-1 characters (NAS-142976). A raise trap for an alert such as Update Available could fail, and the error handling then stopped the whole alert sending job, so receivers got cancellation traps for alerts they never saw announced. Raise traps are now delivered.
+
+Fixes the syslog-ng alert never firing (NAS-144415). The alert checked for the wrong exit code from systemctl, so it never triggered, and its once-a-minute status check filled the journal. The alert now fires when syslog-ng stops, and the journal noise is gone.
+
+Fixes the syslog-ng alert never firing (NAS-144415). The alert checked for the wrong exit code from systemctl, so it never triggered, and its once-a-minute status check filled the journal. The alert now fires when syslog-ng stops, and the journal noise is gone.
+
+Fixes the scrub paused alert failing on a timezone comparison (NAS-144408). The ScrubPaused alert failed repeatedly on systems with a non-UTC time zone because of a mismatch in timezone-aware dates. The alert now works in all time zones.
+
+Fixes the scrub paused alert failing on a timezone comparison (NAS-144408). The ScrubPaused alert failed repeatedly on systems with a non-UTC time zone because of a mismatch in timezone-aware dates. The alert now works in all time zones.
+
+Fixes init and shutdown scripts inheriting the middleware environment (NAS-142566). After an upgrade from 26-BETA.2, the Apps service did not start on boot, and the workaround was to unset and reselect the apps pool. TrueNAS no longer passes the middlewared environment to init and shutdown scripts.
+
+Fixes init and shutdown scripts inheriting the middleware environment (NAS-142566). After an upgrade from 26-BETA.2, the Apps service did not start on boot, and the workaround was to unset and reselect the apps pool. TrueNAS no longer passes the middlewared environment to init and shutdown scripts.
+
+Fixes an orphaned ix-apps mount blocking the Apps pool from being unset (NAS-142807). Deleting an app could leave its dataset mounted, which blocked Unset Pool and restarting the Apps service. TrueNAS now sets canmount=noauto across the whole apps dataset tree.
+
+Fixes an orphaned ix-apps mount blocking the Apps pool from being unset (NAS-142807). Deleting an app could leave its dataset mounted, which blocked Unset Pool and restarting the Apps service. TrueNAS now sets canmount=noauto across the whole apps dataset tree.
+
+Fixes the Apps list selecting a different app on its own (NAS-144889). With several apps running, the list unselected the app you chose and selected the first or second one. Your selection now stays.
+
+Fixes the Apps list selecting a different app on its own (NAS-144889). With several apps running, the list unselected the app you chose and selected the first or second one. Your selection now stays.
+
+Removes the Force-remove iXVolumes option from app deletion (NAS-143052). The force_remove_ix_volumes setting no longer had any effect and is removed from the app.delete API. The delete dialog no longer shows the checkbox. Remove iXVolumes works as before.
+
+Removes the Force-remove iXVolumes option from app deletion (NAS-143052). The force_remove_ix_volumes setting no longer had any effect and is removed from the app.delete API. The delete dialog no longer shows the checkbox. Remove iXVolumes works as before.
+
+Makes container networking explicit (NAS-144922, NAS-144247). Previously a container without a NIC device received a hidden NIC with a new random MAC address on every start, so its DHCP address changed after each restart. A container now needs a NIC device to have a network, and the UI helps you add one.
+
+Makes container networking explicit (NAS-144922, NAS-144247). Previously a container without a NIC device received a hidden NIC with a new random MAC address on every start, so its DHCP address changed after each restart. A container now needs a NIC device to have a network, and the UI helps you add one.
+
+Fixes the VM SPICE console stopping keyboard and mouse input after 60 seconds idle (NAS-143369). nginx closed the inputs and cursor channels of an idle console while the picture kept updating. The console now keeps accepting input.
+
+Fixes the VM SPICE console stopping keyboard and mouse input after 60 seconds idle (NAS-143369). nginx closed the inputs and cursor channels of an idle console while the picture kept updating. The console now keeps accepting input.
+
+Shows Session Timeout on the Access card and links it to Preferences (NAS-144381). The Access Settings dialog had no place to enter the number of seconds. Session Timeout now appears on the Access card with a link to Preferences.
+
+Shows Session Timeout on the Access card and links it to Preferences (NAS-144381). The Access Settings dialog had no place to enter the number of seconds. Session Timeout now appears on the Access card with a link to Preferences.
+
+Improves the TrueNAS Connect alert wording (NAS-144092). The alert said TrueNAS Connect has been disabled from TrueNAS Connect, which was confusing. The message now says that this system was disabled.
+
+Improves the TrueNAS Connect alert wording (NAS-144092). The alert said TrueNAS Connect has been disabled from TrueNAS Connect, which was confusing. The message now says that this system was disabled.
+
+Updates the Web Interface HTTP -&gt; HTTPS Redirect tooltip to state that subdomains are also redirected (NAS-144196). TrueNAS sends the HSTS header with includeSubDomains, so any subdomain also redirects to HTTPS. Do not host HTTP-only devices, such as an IPMI interface, under a TrueNAS subdomain.
+
+Updates the Web Interface HTTP -&gt; HTTPS Redirect tooltip to state that subdomains are also redirected (NAS-144196). TrueNAS sends the HSTS header with includeSubDomains, so any subdomain also redirects to HTTPS. Do not host HTTP-only devices, such as an IPMI interface, under a TrueNAS subdomain.
+
+Adds the missing firmware for Realtek RTL8127A network adapters (NAS-144251). The r8169 driver includes support for the RTL8127A, but the rtl8127a-1.fw firmware file was missing from the system. TrueNAS now pulls firmware packages from Debian trixie-backports, which include the file.
+
+Adds the missing firmware for Realtek RTL8127A network adapters (NAS-144251). The r8169 driver includes support for the RTL8127A, but the rtl8127a-1.fw firmware file was missing from the system. TrueNAS now pulls firmware packages from Debian trixie-backports, which include the file.
+
+Fixes drive temperature reading errors in the drivetemp kernel driver (NAS-142826). The SCSI log sense path mishandled errors and parsing, which could return bad temperature values. Drive temperatures now read correctly.
+
+Fixes drive temperature reading errors in the drivetemp kernel driver (NAS-142826). The SCSI log sense path mishandled errors and parsing, which could return bad temperature values. Drive temperatures now read correctly.
+
+Fixes the Dashboard console being blank in additional web interface sessions (NAS-142893). The console showed messages in the first session and stayed blank in any other session open at the same time. All sessions now show console messages.
+
+Fixes the Dashboard console being blank in additional web interface sessions (NAS-142893). The console showed messages in the first session and stayed blank in any other session open at the same time. All sessions now show console messages.
+
+Fixes the two-factor authentication QR code showing iXsystems instead of TrueNAS (NAS-143511). The QR code listed the issuer as iXsystems, so authenticator apps showed the old logo. The issuer is now TrueNAS.
+
+Fixes the two-factor authentication QR code showing iXsystems instead of TrueNAS (NAS-143511). The QR code listed the issuer as iXsystems, so authenticator apps showed the old logo. The issuer is now TrueNAS.
+
+Fixes container MTU, web shell home directory, and migration reports (NAS-144238, NAS-144864, NAS-143385). The host-side network link now copies the bridge MTU, so jumbo frames work in containers. The container web shell now uses the container user home directory, and only host web shells use the TrueNAS user home directory. TrueNAS now raises an alert when Incus VM-type instances were not migrated.
+
+Fixes container MTU, web shell home directory, and migration reports (NAS-144238, NAS-144864, NAS-143385). The host-side network link now copies the bridge MTU, so jumbo frames work in containers. The container web shell now uses the container user home directory, and only host web shells use the TrueNAS user home directory. TrueNAS now raises an alert when Incus VM-type instances were not migrated.
+
+Updates the HTTP Strict Transport Security (HSTS) header (NAS-144033). The max-age value is now 31536000 seconds (one year), which meets both STIG and OMB requirements, and preload is removed because it is not required by any security standard and is hard to undo. includeSubDomains stays.
+
+Updates the HTTP Strict Transport Security (HSTS) header (NAS-144033). The max-age value is now 31536000 seconds (one year), which meets both STIG and OMB requirements, and preload is removed because it is not required by any security standard and is hard to undo. includeSubDomains stays.
+
+Adds Webshare MCP server options (NAS-142270). webshare.update accepts mcp_enabled, mcp_allowed_groups, and mcp_allow_write. Every MCP group must also be a Webshare login group, and enabling MCP without a group is rejected.
+
+Adds Webshare MCP server options (NAS-142270). webshare.update accepts mcp_enabled, mcp_allowed_groups, and mcp_allow_write. Every MCP group must also be a Webshare login group, and enabling MCP without a group is rejected.
+
+Fixes bridge creation failing silently when a member cannot be added (NAS-143293). A NIC that a VM or container uses directly in MACVLAN mode cannot also be a bridge member. TrueNAS used to log the failure and report success, which could cut the network until the change rolled back. The change now fails with an error and rolls back, the bridge member list no longer offers those NICs, and validation rejects them.
+
+Fixes bridge creation failing silently when a member cannot be added (NAS-143293). A NIC that a VM or container uses directly in MACVLAN mode cannot also be a bridge member. TrueNAS used to log the failure and report success, which could cut the network until the change rolled back. The change now fails with an error and rolls back, the bridge member list no longer offers those NICs, and validation rejects them.
+
+Fixes several web interface display issues (NAS-144241, NAS-142236, NAS-144321). The WebShare login username field turned white and unreadable in dark mode when a password manager filled it, tooltips blocked the storage tier controls, and the Datasets tree was too wide compared with the Details panel.
+
+Fixes several web interface display issues (NAS-144241, NAS-142236, NAS-144321). The WebShare login username field turned white and unreadable in dark mode when a password manager filled it, tooltips blocked the storage tier controls, and the Datasets tree was too wide compared with the Details panel.
+
+Click here to see the full 27 changelog or visit the TrueNAS 27.0.0 Changelog in Jira.</description>
+      <content:encoded><![CDATA[<p>The TrueNAS team is pleased to release TrueNAS 27.0!</p>
+<p>New Features:</p>
+<p>Annual Release Cadence - TrueNAS 27 introduces an annual release cadence with simplified version numbering, such as 27.0, replacing fish-themed code names.</p>
+<p>Annual Release Cadence - TrueNAS 27 introduces an annual release cadence with simplified version numbering, such as 27.0, replacing fish-themed code names.</p>
+<p>WebShare with TrueSearch - Browser-based file access with search by file name or file type. TrueSearch also powers Spotlight search on SMB shares.</p>
+<p>WebShare with TrueSearch - Browser-based file access with search by file name or file type. TrueSearch also powers Spotlight search on SMB shares.</p>
+<p>TrueNAS Object Storage (Early Access) - Native S3-API object storage where each bucket is a ZFS dataset, managed from the web interface. Versioning and Object Lock require a TrueNAS Connect Plus license or a TrueNAS Enterprise system.</p>
+<p>TrueNAS Object Storage (Early Access) - Native S3-API object storage where each bucket is a ZFS dataset, managed from the web interface. Versioning and Object Lock require a TrueNAS Connect Plus license or a TrueNAS Enterprise system.</p>
+<p>Containers - Fully supported, with GPU passthrough. TrueNAS Enterprise systems with High Availability (HA) also get container failover between controllers (static IP required). Containers migrate automatically when updating from 25.10. See Containers and Virtual Machines.</p>
+<p>Containers - Fully supported, with GPU passthrough. TrueNAS Enterprise systems with High Availability (HA) also get container failover between controllers (static IP required). Containers migrate automatically when updating from 25.10. See Containers and Virtual Machines.</p>
+<p>SMB - Spotlight search for macOS clients. TrueNAS Enterprise HA systems also get stateful failover.</p>
+<p>SMB - Spotlight search for macOS clients. TrueNAS Enterprise HA systems also get stateful failover.</p>
+<p>Fusion Pools and Storage Tiering (Enterprise) - TrueNAS Enterprise systems can move data between the flash and HDD tiers of a fusion pool without disrupting clients.</p>
+<p>Fusion Pools and Storage Tiering (Enterprise) - TrueNAS Enterprise systems can move data between the flash and HDD tiers of a fusion pool without disrupting clients.</p>
+<p>Storage - Dedicated spares on dRAID pools and spare activation for special and dedup vdevs.</p>
+<p>Storage - Dedicated spares on dRAID pools and spare activation for special and dedup vdevs.</p>
+<p>Networking and Fibre Channel - Configurable Forward Error Correction (FEC) mode on network interfaces, and Fibre Channel Multi-Path I/O (Enterprise).</p>
+<p>Networking and Fibre Channel - Configurable Forward Error Correction (FEC) mode on network interfaces, and Fibre Channel Multi-Path I/O (Enterprise).</p>
+<p>API Authentication - SCRAM-SHA-512 mutual authentication for API keys through auth.login_ex. See API Changes.</p>
+<p>API Authentication - SCRAM-SHA-512 mutual authentication for API keys through auth.login_ex. See API Changes.</p>
+<p>MCP Server for WebShare (Early Access) - A Model Context Protocol (MCP) server that lets AI tools like ChatGPT and Claude search, browse, and read the files a user already has rights to on TrueNAS, so AI tools can answer questions from your own data. It runs on your TrueNAS system after an administrator turns it on in the WebShare service settings and chooses which groups can use it. The Data MCP arrives as Early Access in 27.0 and matures in later releases.</p>
+<p>MCP Server for WebShare (Early Access) - A Model Context Protocol (MCP) server that lets AI tools like ChatGPT and Claude search, browse, and read the files a user already has rights to on TrueNAS, so AI tools can answer questions from your own data. It runs on your TrueNAS system after an administrator turns it on in the WebShare service settings and chooses which groups can use it. The Data MCP arrives as Early Access in 27.0 and matures in later releases.</p>
+<p>Performance and Stability:</p>
+<p>OpenZFS 2.4 - Hybrid pool support, physical block rewriting, default user, group, and project quotas, and scrubs limited to a set time window. See OpenZFS Feature Flags.</p>
+<p>OpenZFS 2.4 - Hybrid pool support, physical block rewriting, default user, group, and project quotas, and scrubs limited to a set time window. See OpenZFS Feature Flags.</p>
+<p>Linux Kernel 6.18 - See Software Component Versions.</p>
+<p>Linux Kernel 6.18 - See Software Component Versions.</p>
+<p>Samba 4.24 - See the Samba 4.24.4 Release Notes.</p>
+<p>Samba 4.24 - See the Samba 4.24.4 Release Notes.</p>
+<p>NVIDIA Driver - The 580 Long Term Support branch, supported through August 2028.</p>
+<p>NVIDIA Driver - The 580 Long Term Support branch, supported through August 2028.</p>
+<p>SMB - Faster directory listings for macOS clients, faster dataset creation with the SMB, multiprotocol, and apps presets, and SMB3 unix extensions on multi-protocol shares.</p>
+<p>SMB - Faster directory listings for macOS clients, faster dataset creation with the SMB, multiprotocol, and apps presets, and SMB3 unix extensions on multi-protocol shares.</p>
+<p>High Availability (Enterprise) - Faster failover, better resilience to brief interconnect interruptions, and a fix for a VRRP IPv6 issue that could let both HA controllers become MASTER.</p>
+<p>High Availability (Enterprise) - Faster failover, better resilience to brief interconnect interruptions, and a fix for a VRRP IPv6 issue that could let both HA controllers become MASTER.</p>
+<p>iSCSI and Fibre Channel - Fixed several target driver crashes. Fibre Channel is available on TrueNAS Enterprise systems.</p>
+<p>iSCSI and Fibre Channel - Fixed several target driver crashes. Fibre Channel is available on TrueNAS Enterprise systems.</p>
+<p>Reliability fixes - Resolved an NFS kernel panic during client reconnects and a web interface outage after upgrade on systems with many RSA-4096 certificates.</p>
+<p>Reliability fixes - Resolved an NFS kernel panic during client reconnects and a web interface outage after upgrade on systems with many RSA-4096 certificates.</p>
+<p>UI/UX Improvements:</p>
+<p>Clearer pool state indicators, including resilvering and the reason a pool is degraded, on the Storage Dashboard.</p>
+<p>Clearer pool state indicators, including resilvering and the reason a pool is degraded, on the Storage Dashboard.</p>
+<p>Touch and mobile usability improvements.</p>
+<p>Touch and mobile usability improvements.</p>
+<p>Option to deregister a system from TrueNAS Connect.</p>
+<p>Option to deregister a system from TrueNAS Connect.</p>
+<p>Breaking Changes Requiring Action (updating from 25.10):</p>
+<p>Systems updating from TrueNAS 25.10 must review several changes before upgrading, including the REST API removal, the two-factor authentication interval change, and legacy virtual machines that are not migrated. See Preparing to Upgrade for details and the related tabs in the Upgrading TrueNAS section.</p>
+<p>See the 27 Major Features and Full Changelog for more information.</p>
+<p>Notable changes since 27-RC.1:</p>
+<p>Fixes NVMe over TCP rejecting large transfers (NAS-144298). The NVMe-oF TCP target reported no maximum transfer size, so initiators sent single I/O requests of up to 32 MiB, and the target rejected them with failed to map data errors. The target now reports a transfer size limit that it accepts.</p>
+<p>Fixes NVMe over TCP rejecting large transfers (NAS-144298). The NVMe-oF TCP target reported no maximum transfer size, so initiators sent single I/O requests of up to 32 MiB, and the target rejected them with failed to map data errors. The target now reports a transfer size limit that it accepts.</p>
+<p>Fixes new logins failing with PAM_SESSION_ERR after a few hours of uptime (NAS-144252). After an upgrade from 25.10, web and SSH logins started failing with Login with credentials failed: [PAM_SESSION_ERR]: pam_open_session() failed while existing sessions kept working. The fix stops a session key leak and reduces the size of the session payload.</p>
+<p>Fixes new logins failing with PAM_SESSION_ERR after a few hours of uptime (NAS-144252). After an upgrade from 25.10, web and SSH logins started failing with Login with credentials failed: [PAM_SESSION_ERR]: pam_open_session() failed while existing sessions kept working. The fix stops a session key leak and reduces the size of the session payload.</p>
+<p>Fixes SSH public key validation for local users (NAS-143402). A new local user with SSH Access enabled, an Ed25519 public key, and Allow SSH Login with Password disabled could not authenticate with the key. TrueNAS now validates user SSH public keys the same way OpenSSH does.</p>
+<p>Fixes SSH public key validation for local users (NAS-143402). A new local user with SSH Access enabled, an Ed25519 public key, and Allow SSH Login with Password disabled could not authenticate with the key. TrueNAS now validates user SSH public keys the same way OpenSSH does.</p>
+<p>Fixes Time Machine share datasets being created on the boot pool (NAS-145377). With auto_dataset_creation enabled, a Time Machine share whose dataset was briefly unmounted, for example during a replication run, created new datasets on the boot pool. TrueNAS now passes the share dataset when it creates the per-user datasets.</p>
+<p>Fixes Time Machine share datasets being created on the boot pool (NAS-145377). With auto_dataset_creation enabled, a Time Machine share whose dataset was briefly unmounted, for example during a replication run, created new datasets on the boot pool. TrueNAS now passes the share dataset when it creates the per-user datasets.</p>
+<p>Fixes a spare added to an existing pool being too small to replace a data disk (NAS-145149). A spare added to an existing pool received a smaller partition than the existing disks, so a replacement could fail with device is too small. A new spare now matches the size of the existing pool disks.</p>
+<p>Fixes a spare added to an existing pool being too small to replace a data disk (NAS-145149). A spare added to an existing pool received a smaller partition than the existing disks, so a replacement could fail with device is too small. A new spare now matches the size of the existing pool disks.</p>
+<p>Fixes TrueNAS Connect certificates not renewing when the certificate authority cannot find the certificate (NAS-145003). The daily renewal check treated any lookup failure as renewal not needed. When TrueNAS Connect moved an account between certificate authorities, the certificate was skipped every day until it expired. TrueNAS now renews the certificate when the lookup fails.</p>
+<p>Fixes TrueNAS Connect certificates not renewing when the certificate authority cannot find the certificate (NAS-145003). The daily renewal check treated any lookup failure as renewal not needed. When TrueNAS Connect moved an account between certificate authorities, the certificate was skipped every day until it expired. TrueNAS now renews the certificate when the lookup fails.</p>
+<p>Adds SMTP server certificate validation to outbound email (NAS-145252, NAS-145274). Authenticated SMTP connections did not verify the server TLS certificate, so credentials could be sent to an impostor server. The mail settings now include a Validate Certificate option for SSL and TLS connections. Turn it off only if your mail server uses a certificate that TrueNAS cannot verify.</p>
+<p>Adds SMTP server certificate validation to outbound email (NAS-145252, NAS-145274). Authenticated SMTP connections did not verify the server TLS certificate, so credentials could be sent to an impostor server. The mail settings now include a Validate Certificate option for SSL and TLS connections. Turn it off only if your mail server uses a certificate that TrueNAS cannot verify.</p>
+<p>Fixes a kernel crash in ZFS while reading dataset and snapshot properties (NAS-144724). A NULL pointer dereference in ZFS caused a kernel panic and an unexpected reboot while inspecting datasets and snapshots. ZFS no longer refills a plain ARC buffer when it authenticates the buffer, which prevents the crash.</p>
+<p>Fixes a kernel crash in ZFS while reading dataset and snapshot properties (NAS-144724). A NULL pointer dereference in ZFS caused a kernel panic and an unexpected reboot while inspecting datasets and snapshots. ZFS no longer refills a plain ARC buffer when it authenticates the buffer, which prevents the crash.</p>
+<p>Fixes critical license alerts on systems with a TrueNAS Connect license (NAS-144046). Licenses from TrueNAS Connect are bound to a hardware fingerprint, not to a serial number or chassis model. The license check now skips the serial and chassis comparisons for these licenses, so the System serial does not match license and TrueNAS is running on unsupported hardware alerts no longer appear.</p>
+<p>Fixes critical license alerts on systems with a TrueNAS Connect license (NAS-144046). Licenses from TrueNAS Connect are bound to a hardware fingerprint, not to a serial number or chassis model. The license check now skips the serial and chassis comparisons for these licenses, so the System serial does not match license and TrueNAS is running on unsupported hardware alerts no longer appear.</p>
+<p>Adds a video model choice for virtual machines (NAS-144426). Every VM with a display device used a QXL video adapter and users could not change it. The VM display settings now let you select the video model, such as VirtIO or VGA.</p>
+<p>Adds a video model choice for virtual machines (NAS-144426). Every VM with a display device used a QXL video adapter and users could not change it. The VM display settings now let you select the video model, such as VirtIO or VGA.</p>
+<p>Adds a memory limit for containers (NAS-145073, NAS-145022). The container create and edit forms and the container details now include a memory limit in MiB, with a minimum of 20 MiB. An empty value means no limit.</p>
+<p>Adds a memory limit for containers (NAS-145073, NAS-145022). The container create and edit forms and the container details now include a memory limit in MiB, with a minimum of 20 MiB. An empty value means no limit.</p>
+<p>Adds a badge for apps that need action (NAS-140733). Apps that need your attention now show a badge, and the badge points you to the Notes card that explains the required action.</p>
+<p>Adds a badge for apps that need action (NAS-140733). Apps that need your attention now show a badge, and the badge points you to the Notes card that explains the required action.</p>
+<p>Improves hardware disk encryption (SED) details in the UI (NAS-144117, NAS-144134, NAS-144115). Advanced Settings now shows the saved global SED password so you can confirm it saved correctly. The VDEVs Hardware Disk Encryption card shows the SED capability and status of each disk, and the global SED settings checkbox on pool import uses the primary color.</p>
+<p>Improves hardware disk encryption (SED) details in the UI (NAS-144117, NAS-144134, NAS-144115). Advanced Settings now shows the saved global SED password so you can confirm it saved correctly. The VDEVs Hardware Disk Encryption card shows the SED capability and status of each disk, and the global SED settings checkbox on pool import uses the primary color.</p>
+<p>Keeps the Folder field disabled in the Cloud Sync Task Wizard until you select a bucket (NAS-145050). Browsing folders for an S3 credential before choosing a bucket sent an invalid request and showed [EINVAL] cloud_sync.attributes.bucket: Field required. The field now stays disabled until a bucket is selected.</p>
+<p>Keeps the Folder field disabled in the Cloud Sync Task Wizard until you select a bucket (NAS-145050). Browsing folders for an S3 credential before choosing a bucket sent an invalid request and showed [EINVAL] cloud_sync.attributes.bucket: Field required. The field now stays disabled until a bucket is selected.</p>
+<p>Fixes Backblaze B2 backup jobs failing with invalid authentication token errors (NAS-144662). After an upgrade to 27-RC.1, a B2 key that worked in rclone from the shell failed verification in the web interface. TrueNAS no longer includes leading or trailing whitespace in values it writes to the rclone configuration.</p>
+<p>Fixes Backblaze B2 backup jobs failing with invalid authentication token errors (NAS-144662). After an upgrade to 27-RC.1, a B2 key that worked in rclone from the shell failed verification in the web interface. TrueNAS no longer includes leading or trailing whitespace in values it writes to the rclone configuration.</p>
+<p>Fixes editing a Cloud Backup task that uses a zvol path with Take Snapshot enabled (NAS-144176). Saving changes failed with an EZFS_INVALIDNAME error because of a leading slash in the dataset name. These tasks can now be edited.</p>
+<p>Fixes editing a Cloud Backup task that uses a zvol path with Take Snapshot enabled (NAS-144176). Saving changes failed with an EZFS_INVALIDNAME error because of a leading slash in the dataset name. These tasks can now be edited.</p>
+<p>Fixes several Rsync task issues (NAS-143382, NAS-144174, NAS-143926). Rsync tasks failed with rsync command returned 12 - STREAMIO after an upgrade to 25.10.7, Additional Parameters were split when you reopened the edit screen, and saving a task for a remote host that uses a non-standard SSH port failed with Host key not found in SSH Connection Settings. All three are fixed.</p>
+<p>Fixes several Rsync task issues (NAS-143382, NAS-144174, NAS-143926). Rsync tasks failed with rsync command returned 12 - STREAMIO after an upgrade to 25.10.7, Additional Parameters were split when you reopened the edit screen, and saving a task for a remote host that uses a non-standard SSH port failed with Host key not found in SSH Connection Settings. All three are fixed.</p>
+<p>Fixes a race condition when starting several one-time replications at once (NAS-143644). Two replication.run_onetime jobs submitted at nearly the same time could lose a scheduler signal and leave one accepted job running indefinitely. The jobs now start and finish correctly.</p>
+<p>Fixes a race condition when starting several one-time replications at once (NAS-143644). Two replication.run_onetime jobs submitted at nearly the same time could lose a scheduler signal and leave one accepted job running indefinitely. The jobs now start and finish correctly.</p>
+<p>Fixes a resilver that showed an impossible progress value (NAS-141532). A resilver after a cleared drive fault stalled at 0% and then reported 14,729,248.44%. The scan now counts skipped blocks as examined, based on an upstream OpenZFS fix, so progress displays correctly.</p>
+<p>Fixes a resilver that showed an impossible progress value (NAS-141532). A resilver after a cleared drive fault stalled at 0% and then reported 14,729,248.44%. The scan now counts skipped blocks as examined, based on an upstream OpenZFS fix, so progress displays correctly.</p>
+<p>Fixes a healthy pool disappearing from the pool list (NAS-143028). A pool with an error log entry that could not be resolved was treated as missing, so pool.query dropped the healthy pool. TrueNAS now keeps the pool in the list.</p>
+<p>Fixes a healthy pool disappearing from the pool list (NAS-143028). A pool with an error log entry that could not be resolved was treated as missing, so pool.query dropped the healthy pool. TrueNAS now keeps the pool in the list.</p>
+<p>Fixes creating a zvol with refreservation=auto failing with out of space (NAS-144060). zfs create -V 1G -o refreservation=auto failed because the auto value was not resolved when the zvol was created. The command now succeeds.</p>
+<p>Fixes creating a zvol with refreservation=auto failing with out of space (NAS-144060). zfs create -V 1G -o refreservation=auto failed because the auto value was not resolved when the zvol was created. The command now succeeds.</p>
+<p>Fixes pool.dataset.create with create_ancestors not mounting the parent datasets it creates (NAS-144152). Creating a zvol through the WebSocket API with create_ancestors: true did not leave usable parent datasets, unlike the earlier REST API behavior. TrueNAS now mounts ancestor datasets after it creates them.</p>
+<p>Fixes pool.dataset.create with create_ancestors not mounting the parent datasets it creates (NAS-144152). Creating a zvol through the WebSocket API with create_ancestors: true did not leave usable parent datasets, unlike the earlier REST API behavior. TrueNAS now mounts ancestor datasets after it creates them.</p>
+<p>Blocks exporting VM disks that do not use 512-byte sectors to VHDX, VDI, or VMDK (NAS-143506). These formats assume a 512-byte sector size, so an export of a disk with a different sector size produced a wrong image. TrueNAS now refuses these exports with an error.</p>
+<p>Blocks exporting VM disks that do not use 512-byte sectors to VHDX, VDI, or VMDK (NAS-143506). These formats assume a 512-byte sector size, so an export of a disk with a different sector size produced a wrong image. TrueNAS now refuses these exports with an error.</p>
+<p>Fixes NFSv4 ACL group permissions not applying for NFS exports that use Mapall User (NAS-144075). A group granted read access in an NFSv4 ACL could not read files through an export with Mapall User set. The group permissions now apply.</p>
+<p>Fixes NFSv4 ACL group permissions not applying for NFS exports that use Mapall User (NAS-144075). A group granted read access in an NFSv4 ACL could not read files through an export with Mapall User set. The group permissions now apply.</p>
+<p>Fixes SNMP trap alerts failing for text with non-Latin-1 characters (NAS-142976). A raise trap for an alert such as Update Available could fail, and the error handling then stopped the whole alert sending job, so receivers got cancellation traps for alerts they never saw announced. Raise traps are now delivered.</p>
+<p>Fixes SNMP trap alerts failing for text with non-Latin-1 characters (NAS-142976). A raise trap for an alert such as Update Available could fail, and the error handling then stopped the whole alert sending job, so receivers got cancellation traps for alerts they never saw announced. Raise traps are now delivered.</p>
+<p>Fixes the syslog-ng alert never firing (NAS-144415). The alert checked for the wrong exit code from systemctl, so it never triggered, and its once-a-minute status check filled the journal. The alert now fires when syslog-ng stops, and the journal noise is gone.</p>
+<p>Fixes the syslog-ng alert never firing (NAS-144415). The alert checked for the wrong exit code from systemctl, so it never triggered, and its once-a-minute status check filled the journal. The alert now fires when syslog-ng stops, and the journal noise is gone.</p>
+<p>Fixes the scrub paused alert failing on a timezone comparison (NAS-144408). The ScrubPaused alert failed repeatedly on systems with a non-UTC time zone because of a mismatch in timezone-aware dates. The alert now works in all time zones.</p>
+<p>Fixes the scrub paused alert failing on a timezone comparison (NAS-144408). The ScrubPaused alert failed repeatedly on systems with a non-UTC time zone because of a mismatch in timezone-aware dates. The alert now works in all time zones.</p>
+<p>Fixes init and shutdown scripts inheriting the middleware environment (NAS-142566). After an upgrade from 26-BETA.2, the Apps service did not start on boot, and the workaround was to unset and reselect the apps pool. TrueNAS no longer passes the middlewared environment to init and shutdown scripts.</p>
+<p>Fixes init and shutdown scripts inheriting the middleware environment (NAS-142566). After an upgrade from 26-BETA.2, the Apps service did not start on boot, and the workaround was to unset and reselect the apps pool. TrueNAS no longer passes the middlewared environment to init and shutdown scripts.</p>
+<p>Fixes an orphaned ix-apps mount blocking the Apps pool from being unset (NAS-142807). Deleting an app could leave its dataset mounted, which blocked Unset Pool and restarting the Apps service. TrueNAS now sets canmount=noauto across the whole apps dataset tree.</p>
+<p>Fixes an orphaned ix-apps mount blocking the Apps pool from being unset (NAS-142807). Deleting an app could leave its dataset mounted, which blocked Unset Pool and restarting the Apps service. TrueNAS now sets canmount=noauto across the whole apps dataset tree.</p>
+<p>Fixes the Apps list selecting a different app on its own (NAS-144889). With several apps running, the list unselected the app you chose and selected the first or second one. Your selection now stays.</p>
+<p>Fixes the Apps list selecting a different app on its own (NAS-144889). With several apps running, the list unselected the app you chose and selected the first or second one. Your selection now stays.</p>
+<p>Removes the Force-remove iXVolumes option from app deletion (NAS-143052). The force_remove_ix_volumes setting no longer had any effect and is removed from the app.delete API. The delete dialog no longer shows the checkbox. Remove iXVolumes works as before.</p>
+<p>Removes the Force-remove iXVolumes option from app deletion (NAS-143052). The force_remove_ix_volumes setting no longer had any effect and is removed from the app.delete API. The delete dialog no longer shows the checkbox. Remove iXVolumes works as before.</p>
+<p>Makes container networking explicit (NAS-144922, NAS-144247). Previously a container without a NIC device received a hidden NIC with a new random MAC address on every start, so its DHCP address changed after each restart. A container now needs a NIC device to have a network, and the UI helps you add one.</p>
+<p>Makes container networking explicit (NAS-144922, NAS-144247). Previously a container without a NIC device received a hidden NIC with a new random MAC address on every start, so its DHCP address changed after each restart. A container now needs a NIC device to have a network, and the UI helps you add one.</p>
+<p>Fixes the VM SPICE console stopping keyboard and mouse input after 60 seconds idle (NAS-143369). nginx closed the inputs and cursor channels of an idle console while the picture kept updating. The console now keeps accepting input.</p>
+<p>Fixes the VM SPICE console stopping keyboard and mouse input after 60 seconds idle (NAS-143369). nginx closed the inputs and cursor channels of an idle console while the picture kept updating. The console now keeps accepting input.</p>
+<p>Shows Session Timeout on the Access card and links it to Preferences (NAS-144381). The Access Settings dialog had no place to enter the number of seconds. Session Timeout now appears on the Access card with a link to Preferences.</p>
+<p>Shows Session Timeout on the Access card and links it to Preferences (NAS-144381). The Access Settings dialog had no place to enter the number of seconds. Session Timeout now appears on the Access card with a link to Preferences.</p>
+<p>Improves the TrueNAS Connect alert wording (NAS-144092). The alert said TrueNAS Connect has been disabled from TrueNAS Connect, which was confusing. The message now says that this system was disabled.</p>
+<p>Improves the TrueNAS Connect alert wording (NAS-144092). The alert said TrueNAS Connect has been disabled from TrueNAS Connect, which was confusing. The message now says that this system was disabled.</p>
+<p>Updates the Web Interface HTTP -&gt; HTTPS Redirect tooltip to state that subdomains are also redirected (NAS-144196). TrueNAS sends the HSTS header with includeSubDomains, so any subdomain also redirects to HTTPS. Do not host HTTP-only devices, such as an IPMI interface, under a TrueNAS subdomain.</p>
+<p>Updates the Web Interface HTTP -&gt; HTTPS Redirect tooltip to state that subdomains are also redirected (NAS-144196). TrueNAS sends the HSTS header with includeSubDomains, so any subdomain also redirects to HTTPS. Do not host HTTP-only devices, such as an IPMI interface, under a TrueNAS subdomain.</p>
+<p>Adds the missing firmware for Realtek RTL8127A network adapters (NAS-144251). The r8169 driver includes support for the RTL8127A, but the rtl8127a-1.fw firmware file was missing from the system. TrueNAS now pulls firmware packages from Debian trixie-backports, which include the file.</p>
+<p>Adds the missing firmware for Realtek RTL8127A network adapters (NAS-144251). The r8169 driver includes support for the RTL8127A, but the rtl8127a-1.fw firmware file was missing from the system. TrueNAS now pulls firmware packages from Debian trixie-backports, which include the file.</p>
+<p>Fixes drive temperature reading errors in the drivetemp kernel driver (NAS-142826). The SCSI log sense path mishandled errors and parsing, which could return bad temperature values. Drive temperatures now read correctly.</p>
+<p>Fixes drive temperature reading errors in the drivetemp kernel driver (NAS-142826). The SCSI log sense path mishandled errors and parsing, which could return bad temperature values. Drive temperatures now read correctly.</p>
+<p>Fixes the Dashboard console being blank in additional web interface sessions (NAS-142893). The console showed messages in the first session and stayed blank in any other session open at the same time. All sessions now show console messages.</p>
+<p>Fixes the Dashboard console being blank in additional web interface sessions (NAS-142893). The console showed messages in the first session and stayed blank in any other session open at the same time. All sessions now show console messages.</p>
+<p>Fixes the two-factor authentication QR code showing iXsystems instead of TrueNAS (NAS-143511). The QR code listed the issuer as iXsystems, so authenticator apps showed the old logo. The issuer is now TrueNAS.</p>
+<p>Fixes the two-factor authentication QR code showing iXsystems instead of TrueNAS (NAS-143511). The QR code listed the issuer as iXsystems, so authenticator apps showed the old logo. The issuer is now TrueNAS.</p>
+<p>Fixes container MTU, web shell home directory, and migration reports (NAS-144238, NAS-144864, NAS-143385). The host-side network link now copies the bridge MTU, so jumbo frames work in containers. The container web shell now uses the container user home directory, and only host web shells use the TrueNAS user home directory. TrueNAS now raises an alert when Incus VM-type instances were not migrated.</p>
+<p>Fixes container MTU, web shell home directory, and migration reports (NAS-144238, NAS-144864, NAS-143385). The host-side network link now copies the bridge MTU, so jumbo frames work in containers. The container web shell now uses the container user home directory, and only host web shells use the TrueNAS user home directory. TrueNAS now raises an alert when Incus VM-type instances were not migrated.</p>
+<p>Updates the HTTP Strict Transport Security (HSTS) header (NAS-144033). The max-age value is now 31536000 seconds (one year), which meets both STIG and OMB requirements, and preload is removed because it is not required by any security standard and is hard to undo. includeSubDomains stays.</p>
+<p>Updates the HTTP Strict Transport Security (HSTS) header (NAS-144033). The max-age value is now 31536000 seconds (one year), which meets both STIG and OMB requirements, and preload is removed because it is not required by any security standard and is hard to undo. includeSubDomains stays.</p>
+<p>Adds Webshare MCP server options (NAS-142270). webshare.update accepts mcp_enabled, mcp_allowed_groups, and mcp_allow_write. Every MCP group must also be a Webshare login group, and enabling MCP without a group is rejected.</p>
+<p>Adds Webshare MCP server options (NAS-142270). webshare.update accepts mcp_enabled, mcp_allowed_groups, and mcp_allow_write. Every MCP group must also be a Webshare login group, and enabling MCP without a group is rejected.</p>
+<p>Fixes bridge creation failing silently when a member cannot be added (NAS-143293). A NIC that a VM or container uses directly in MACVLAN mode cannot also be a bridge member. TrueNAS used to log the failure and report success, which could cut the network until the change rolled back. The change now fails with an error and rolls back, the bridge member list no longer offers those NICs, and validation rejects them.</p>
+<p>Fixes bridge creation failing silently when a member cannot be added (NAS-143293). A NIC that a VM or container uses directly in MACVLAN mode cannot also be a bridge member. TrueNAS used to log the failure and report success, which could cut the network until the change rolled back. The change now fails with an error and rolls back, the bridge member list no longer offers those NICs, and validation rejects them.</p>
+<p>Fixes several web interface display issues (NAS-144241, NAS-142236, NAS-144321). The WebShare login username field turned white and unreadable in dark mode when a password manager filled it, tooltips blocked the storage tier controls, and the Datasets tree was too wide compared with the Details panel.</p>
+<p>Fixes several web interface display issues (NAS-144241, NAS-142236, NAS-144321). The WebShare login username field turned white and unreadable in dark mode when a password manager filled it, tooltips blocked the storage tier controls, and the Datasets tree was too wide compared with the Details panel.</p>
+<p>Click here to see the full 27 changelog or visit the TrueNAS 27.0.0 Changelog in Jira.</p>
+<p><a href="https://www.reddit.com/r/truenas/comments/1yg2eub/truenas_270_now_available/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>TrueNAS 27 is released</title>
+      <link>https://www.reddit.com/r/truenas/comments/1yg2484/truenas_27_is_released/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/truenas/comments/1yg2484/truenas_27_is_released/</guid>
+      <comments>https://www.reddit.com/r/truenas/comments/1yg2484/truenas_27_is_released/</comments>
+      <pubDate>Tue, 08 Dec 2026 16:53:14 +0000</pubDate>
+      <dc:creator>u/SugarMaendy</dc:creator>
+      <category>Community Edition</category>
+      <description>TrueNAS 27 is released</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/7slakjxk8d6i1.png" alt="TrueNAS 27 is released"></p>
+<p><a href="https://www.reddit.com/r/truenas/comments/1yg2484/truenas_27_is_released/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/7slakjxk8d6i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/7slakjxk8d6i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/7slakjxk8d6i1.png"/>
+    </item>
+    <item>
+      <title>PSA: Don't upgrade to TrueNAS 27 if you use SED disk encryption and are on Community Edition</title>
+      <link>https://www.reddit.com/r/truenas/comments/1yh67pr/psa_dont_upgrade_to_truenas_27_if_you_use_sed/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/truenas/comments/1yh67pr/psa_dont_upgrade_to_truenas_27_if_you_use_sed/</guid>
+      <comments>https://www.reddit.com/r/truenas/comments/1yh67pr/psa_dont_upgrade_to_truenas_27_if_you_use_sed/</comments>
+      <pubDate>Thu, 10 Dec 2026 01:11:05 +0000</pubDate>
+      <dc:creator>u/achelon5</dc:creator>
+      <category>Community Edition</category>
+      <description>Just to warn you, if you have SED disks and use the SED feature and you upgrade to TrueNAS 27 and you are on the Community Edition. Your disks will not unlock anymore at boot.
+
+This isn't well documented, but here is the commit
+
+I appreciate this is a free product, but I don't think this is very nice :( .
+
+EDIT: Most annoyingly of all, the data remains accessible on first [warm] reboot, but the symptom will manifest on next cold boot.</description>
+      <content:encoded><![CDATA[<p>Just to warn you, if you have SED disks and use the SED feature and you upgrade to TrueNAS 27 and you are on the Community Edition. Your disks will not unlock anymore at boot.</p>
+<p>This isn&#x27;t well documented, but here is the commit</p>
+<p>I appreciate this is a free product, but I don&#x27;t think this is very nice :( .</p>
+<p>EDIT: Most annoyingly of all, the data remains accessible on first [warm] reboot, but the symptom will manifest on next cold boot.</p>
+<p><a href="https://www.reddit.com/r/truenas/comments/1yh67pr/psa_dont_upgrade_to_truenas_27_if_you_use_sed/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>TrueNAS 27.0.1 Released</title>
+      <link>https://www.reddit.com/r/truenas/comments/1ylsow2/truenas_2701_released/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/truenas/comments/1ylsow2/truenas_2701_released/</guid>
+      <comments>https://www.reddit.com/r/truenas/comments/1ylsow2/truenas_2701_released/</comments>
+      <pubDate>Tue, 15 Dec 2026 22:03:28 +0000</pubDate>
+      <dc:creator>u/TrueNAS_Team</dc:creator>
+      <category>News and Blogs</category>
+      <description>The TrueNAS team is pleased to release TrueNAS 27.0.1! This is a maintenance release that updates Samba to fix three security vulnerabilities and updates the Linux kernel to 6.18.67. It also fixes a ZFS kernel panic on unmounted encrypted datasets, the SMB service and WebShare failing to start on systems with many TrueSearch indexed datasets, and missing Intel Arc GPU firmware.
+
+Notable changes:
+
+Updates Samba to fix three security vulnerabilities and removes AES-128-GMAC SMB signing (NAS-145757). The update fixes CVE-2026-120972, where a client could reauthenticate an existing SMB session as a different user, CVE-2026-126983, where AES-128-GMAC signing reuses nonces on SMB3 session binds (multichannel), and CVE-2026-120378, where a domain controller could crash winbindd with an invalid domain index in a name lookup. The nonce reuse cannot be fixed without a protocol change, so Samba no longer supports AES-128-GMAC signing. The default SMB3 signing algorithms are now AES-128-CMAC and HMAC-SHA256, and an existing configuration that lists AES-128-GMAC ignores it with a warning.
+
+Updates Samba to fix three security vulnerabilities and removes AES-128-GMAC SMB signing (NAS-145757). The update fixes CVE-2026-120972, where a client could reauthenticate an existing SMB session as a different user, CVE-2026-126983, where AES-128-GMAC signing reuses nonces on SMB3 session binds (multichannel), and CVE-2026-120378, where a domain controller could crash winbindd with an invalid domain index in a name lookup. The nonce reuse cannot be fixed without a protocol change, so Samba no longer supports AES-128-GMAC signing. The default SMB3 signing algorithms are now AES-128-CMAC and HMAC-SHA256, and an existing configuration that lists AES-128-GMAC ignores it with a warning.
+
+Fixes a kernel panic when viewing quotas on unmounted encrypted datasets (NAS-145730). Viewing datasets such as .ix-virt in the web interface could crash the system and cause an immediate reboot. User, group, and project quota queries and settings failed with permission denied on an encrypted dataset that was not mounted, even with its key loaded, and two failing queries at the same time could trigger the panic. ZFS now decrypts the dataset when it holds it for these queries.
+
+Fixes a kernel panic when viewing quotas on unmounted encrypted datasets (NAS-145730). Viewing datasets such as .ix-virt in the web interface could crash the system and cause an immediate reboot. User, group, and project quota queries and settings failed with permission denied on an encrypted dataset that was not mounted, even with its key loaded, and two failing queries at the same time could trigger the panic. ZFS now decrypts the dataset when it holds it for these queries.
+
+Fixes the SMB service and WebShare failing to start on systems with many TrueSearch indexed datasets (NAS-145696). TrueSearch built a startup status message that listed every monitored dataset. Systemd drops messages longer than 4,096 bytes, so with about 170 or more monitored datasets the TrueSearch service never reported that it was ready, and starting the SMB service timed out while it waited. TrueSearch now limits the status message to 1,024 bytes and shows only a count of indexed datasets when there are more than 8 indexing targets.
+
+Fixes the SMB service and WebShare failing to start on systems with many TrueSearch indexed datasets (NAS-145696). TrueSearch built a startup status message that listed every monitored dataset. Systemd drops messages longer than 4,096 bytes, so with about 170 or more monitored datasets the TrueSearch service never reported that it was ready, and starting the SMB service timed out while it waited. TrueSearch now limits the status message to 1,024 bytes and shows only a count of indexed datasets when there are more than 8 indexing targets.
+
+Fixes missing Intel Arc GPU firmware (NAS-145691). Intel Arc GPUs, such as the Arc A380 and Arc Pro B50, could fail to initialize after an upgrade to 27.0.0 because the i915 and xe GPU firmware files were missing, which stopped apps that use the GPU, such as Plex hardware transcoding. TrueNAS now includes the Intel graphics and miscellaneous firmware packages.
+
+Fixes missing Intel Arc GPU firmware (NAS-145691). Intel Arc GPUs, such as the Arc A380 and Arc Pro B50, could fail to initialize after an upgrade to 27.0.0 because the i915 and xe GPU firmware files were missing, which stopped apps that use the GPU, such as Plex hardware transcoding. TrueNAS now includes the Intel graphics and miscellaneous firmware packages.
+
+Click here to see the full TrueNAS 27 changelog in more details.
+
+27.0.1 Documentation : TrueNAS Documentation Hub
+
+Download : https://www.truenas.com/download-truenas-community-edition
+
+Thanks for using TrueNAS! As always we appreciate your feedback!</description>
+      <content:encoded><![CDATA[<p>The TrueNAS team is pleased to release TrueNAS 27.0.1! This is a maintenance release that updates Samba to fix three security vulnerabilities and updates the Linux kernel to 6.18.67. It also fixes a ZFS kernel panic on unmounted encrypted datasets, the SMB service and WebShare failing to start on systems with many TrueSearch indexed datasets, and missing Intel Arc GPU firmware.</p>
+<p>Notable changes:</p>
+<p>Updates Samba to fix three security vulnerabilities and removes AES-128-GMAC SMB signing (NAS-145757). The update fixes CVE-2026-120972, where a client could reauthenticate an existing SMB session as a different user, CVE-2026-126983, where AES-128-GMAC signing reuses nonces on SMB3 session binds (multichannel), and CVE-2026-120378, where a domain controller could crash winbindd with an invalid domain index in a name lookup. The nonce reuse cannot be fixed without a protocol change, so Samba no longer supports AES-128-GMAC signing. The default SMB3 signing algorithms are now AES-128-CMAC and HMAC-SHA256, and an existing configuration that lists AES-128-GMAC ignores it with a warning.</p>
+<p>Updates Samba to fix three security vulnerabilities and removes AES-128-GMAC SMB signing (NAS-145757). The update fixes CVE-2026-120972, where a client could reauthenticate an existing SMB session as a different user, CVE-2026-126983, where AES-128-GMAC signing reuses nonces on SMB3 session binds (multichannel), and CVE-2026-120378, where a domain controller could crash winbindd with an invalid domain index in a name lookup. The nonce reuse cannot be fixed without a protocol change, so Samba no longer supports AES-128-GMAC signing. The default SMB3 signing algorithms are now AES-128-CMAC and HMAC-SHA256, and an existing configuration that lists AES-128-GMAC ignores it with a warning.</p>
+<p>Fixes a kernel panic when viewing quotas on unmounted encrypted datasets (NAS-145730). Viewing datasets such as .ix-virt in the web interface could crash the system and cause an immediate reboot. User, group, and project quota queries and settings failed with permission denied on an encrypted dataset that was not mounted, even with its key loaded, and two failing queries at the same time could trigger the panic. ZFS now decrypts the dataset when it holds it for these queries.</p>
+<p>Fixes a kernel panic when viewing quotas on unmounted encrypted datasets (NAS-145730). Viewing datasets such as .ix-virt in the web interface could crash the system and cause an immediate reboot. User, group, and project quota queries and settings failed with permission denied on an encrypted dataset that was not mounted, even with its key loaded, and two failing queries at the same time could trigger the panic. ZFS now decrypts the dataset when it holds it for these queries.</p>
+<p>Fixes the SMB service and WebShare failing to start on systems with many TrueSearch indexed datasets (NAS-145696). TrueSearch built a startup status message that listed every monitored dataset. Systemd drops messages longer than 4,096 bytes, so with about 170 or more monitored datasets the TrueSearch service never reported that it was ready, and starting the SMB service timed out while it waited. TrueSearch now limits the status message to 1,024 bytes and shows only a count of indexed datasets when there are more than 8 indexing targets.</p>
+<p>Fixes the SMB service and WebShare failing to start on systems with many TrueSearch indexed datasets (NAS-145696). TrueSearch built a startup status message that listed every monitored dataset. Systemd drops messages longer than 4,096 bytes, so with about 170 or more monitored datasets the TrueSearch service never reported that it was ready, and starting the SMB service timed out while it waited. TrueSearch now limits the status message to 1,024 bytes and shows only a count of indexed datasets when there are more than 8 indexing targets.</p>
+<p>Fixes missing Intel Arc GPU firmware (NAS-145691). Intel Arc GPUs, such as the Arc A380 and Arc Pro B50, could fail to initialize after an upgrade to 27.0.0 because the i915 and xe GPU firmware files were missing, which stopped apps that use the GPU, such as Plex hardware transcoding. TrueNAS now includes the Intel graphics and miscellaneous firmware packages.</p>
+<p>Fixes missing Intel Arc GPU firmware (NAS-145691). Intel Arc GPUs, such as the Arc A380 and Arc Pro B50, could fail to initialize after an upgrade to 27.0.0 because the i915 and xe GPU firmware files were missing, which stopped apps that use the GPU, such as Plex hardware transcoding. TrueNAS now includes the Intel graphics and miscellaneous firmware packages.</p>
+<p>Click here to see the full TrueNAS 27 changelog in more details.</p>
+<p>27.0.1 Documentation : TrueNAS Documentation Hub</p>
+<p>Download : https://www.truenas.com/download-truenas-community-edition</p>
+<p>Thanks for using TrueNAS! As always we appreciate your feedback!</p>
+<p><a href="https://www.reddit.com/r/truenas/comments/1ylsow2/truenas_2701_released/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>TrueNAS 25.10.9 Released</title>
+      <link>https://www.reddit.com/r/truenas/comments/1ylr9ns/truenas_25109_released/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/truenas/comments/1ylr9ns/truenas_25109_released/</guid>
+      <comments>https://www.reddit.com/r/truenas/comments/1ylr9ns/truenas_25109_released/</comments>
+      <pubDate>Tue, 15 Dec 2026 21:02:41 +0000</pubDate>
+      <dc:creator>u/TrueNAS_Team</dc:creator>
+      <category>News and Blogs</category>
+      <description>The TrueNAS team is pleased to release TrueNAS 25.10.9!
+
+This maintenance release updates the Linux kernel to v6.12.120, which includes the fix for NFS2ROOT (CVE-2026-99362), and updates Samba to fix three security vulnerabilities. It also fixes a Web Shell file descriptor leak that could stop the web interface from loading.
+
+Notable changes:
+
+Updates the Linux kernel to the latest 6.12 LTS release (v6.12.120) to address upstream CVEs. The update includes the fix for CVE-2026-99362 (NFS2ROOT), a heap overflow in the Linux NFS server that affects NFSv4.1 and NFSv4.2. See the NFS2ROOT impact statement for affected versions and mitigations.
+
+Updates the Linux kernel to the latest 6.12 LTS release (v6.12.120) to address upstream CVEs. The update includes the fix for CVE-2026-99362 (NFS2ROOT), a heap overflow in the Linux NFS server that affects NFSv4.1 and NFSv4.2. See the NFS2ROOT impact statement for affected versions and mitigations.
+
+Updates Samba to fix three security vulnerabilities and removes AES-128-GMAC SMB signing (NAS-145757). The update fixes CVE-2026-120972, where a client could reauthenticate an existing SMB session as a different user, CVE-2026-126983, where AES-128-GMAC signing reuses nonces on SMB3 session binds (multichannel), and CVE-2026-120378, where a domain controller could crash winbindd with an invalid domain index in a name lookup. The nonce reuse cannot be fixed without a protocol change, so Samba no longer supports AES-128-GMAC signing. The default SMB3 signing algorithms are now AES-128-CMAC and HMAC-SHA256, and an existing configuration that lists AES-128-GMAC ignores it with a warning.
+
+Updates Samba to fix three security vulnerabilities and removes AES-128-GMAC SMB signing (NAS-145757). The update fixes CVE-2026-120972, where a client could reauthenticate an existing SMB session as a different user, CVE-2026-126983, where AES-128-GMAC signing reuses nonces on SMB3 session binds (multichannel), and CVE-2026-120378, where a domain controller could crash winbindd with an invalid domain index in a name lookup. The nonce reuse cannot be fixed without a protocol change, so Samba no longer supports AES-128-GMAC signing. The default SMB3 signing algorithms are now AES-128-CMAC and HMAC-SHA256, and an existing configuration that lists AES-128-GMAC ignores it with a warning.
+
+Fixes Web Shell sessions leaking terminal file descriptors (NAS-145376). Each Web Shell session opened a pseudoterminal file descriptor in middlewared and did not close it. This applied to host, app, VM, and instance shells. After many sessions, middlewared reached its open file limit, the web interface stopped at “Connecting to TrueNAS”, and API connections timed out. TrueNAS now closes the descriptor when the session ends.
+
+Fixes Web Shell sessions leaking terminal file descriptors (NAS-145376). Each Web Shell session opened a pseudoterminal file descriptor in middlewared and did not close it. This applied to host, app, VM, and instance shells. After many sessions, middlewared reached its open file limit, the web interface stopped at “Connecting to TrueNAS”, and API connections timed out. TrueNAS now closes the descriptor when the session ends.
+
+See the Release Notes and changelog for more details.
+
+25.10.9 Documentation : TrueNAS Documentation Hub
+
+Download : https://www.truenas.com/download-truenas-community-edition
+
+Thanks for using TrueNAS! As always we appreciate your feedback!</description>
+      <content:encoded><![CDATA[<p>The TrueNAS team is pleased to release TrueNAS 25.10.9!</p>
+<p>This maintenance release updates the Linux kernel to v6.12.120, which includes the fix for NFS2ROOT (CVE-2026-99362), and updates Samba to fix three security vulnerabilities. It also fixes a Web Shell file descriptor leak that could stop the web interface from loading.</p>
+<p>Notable changes:</p>
+<p>Updates the Linux kernel to the latest 6.12 LTS release (v6.12.120) to address upstream CVEs. The update includes the fix for CVE-2026-99362 (NFS2ROOT), a heap overflow in the Linux NFS server that affects NFSv4.1 and NFSv4.2. See the NFS2ROOT impact statement for affected versions and mitigations.</p>
+<p>Updates the Linux kernel to the latest 6.12 LTS release (v6.12.120) to address upstream CVEs. The update includes the fix for CVE-2026-99362 (NFS2ROOT), a heap overflow in the Linux NFS server that affects NFSv4.1 and NFSv4.2. See the NFS2ROOT impact statement for affected versions and mitigations.</p>
+<p>Updates Samba to fix three security vulnerabilities and removes AES-128-GMAC SMB signing (NAS-145757). The update fixes CVE-2026-120972, where a client could reauthenticate an existing SMB session as a different user, CVE-2026-126983, where AES-128-GMAC signing reuses nonces on SMB3 session binds (multichannel), and CVE-2026-120378, where a domain controller could crash winbindd with an invalid domain index in a name lookup. The nonce reuse cannot be fixed without a protocol change, so Samba no longer supports AES-128-GMAC signing. The default SMB3 signing algorithms are now AES-128-CMAC and HMAC-SHA256, and an existing configuration that lists AES-128-GMAC ignores it with a warning.</p>
+<p>Updates Samba to fix three security vulnerabilities and removes AES-128-GMAC SMB signing (NAS-145757). The update fixes CVE-2026-120972, where a client could reauthenticate an existing SMB session as a different user, CVE-2026-126983, where AES-128-GMAC signing reuses nonces on SMB3 session binds (multichannel), and CVE-2026-120378, where a domain controller could crash winbindd with an invalid domain index in a name lookup. The nonce reuse cannot be fixed without a protocol change, so Samba no longer supports AES-128-GMAC signing. The default SMB3 signing algorithms are now AES-128-CMAC and HMAC-SHA256, and an existing configuration that lists AES-128-GMAC ignores it with a warning.</p>
+<p>Fixes Web Shell sessions leaking terminal file descriptors (NAS-145376). Each Web Shell session opened a pseudoterminal file descriptor in middlewared and did not close it. This applied to host, app, VM, and instance shells. After many sessions, middlewared reached its open file limit, the web interface stopped at “Connecting to TrueNAS”, and API connections timed out. TrueNAS now closes the descriptor when the session ends.</p>
+<p>Fixes Web Shell sessions leaking terminal file descriptors (NAS-145376). Each Web Shell session opened a pseudoterminal file descriptor in middlewared and did not close it. This applied to host, app, VM, and instance shells. After many sessions, middlewared reached its open file limit, the web interface stopped at “Connecting to TrueNAS”, and API connections timed out. TrueNAS now closes the descriptor when the session ends.</p>
+<p>See the Release Notes and changelog for more details.</p>
+<p>25.10.9 Documentation : TrueNAS Documentation Hub</p>
+<p>Download : https://www.truenas.com/download-truenas-community-edition</p>
+<p>Thanks for using TrueNAS! As always we appreciate your feedback!</p>
+<p><a href="https://www.reddit.com/r/truenas/comments/1ylr9ns/truenas_25109_released/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Frankenserver - now with 8x 8TB</title>
+      <link>https://www.reddit.com/r/truenas/comments/1yqgfw3/frankenserver_now_with_8x_8tb/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/truenas/comments/1yqgfw3/frankenserver_now_with_8x_8tb/</guid>
+      <comments>https://www.reddit.com/r/truenas/comments/1yqgfw3/frankenserver_now_with_8x_8tb/</comments>
+      <pubDate>Mon, 21 Dec 2026 20:03:00 +0000</pubDate>
+      <dc:creator>u/WarCareful9412</dc:creator>
+      <category>Hardware</category>
+      <description>Frankenserver - now with 8x 8TB</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/frankenserver-now-with-8x-8tb-v0-dbu1cekcoy8i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=2b2d3f8664f9a4ea00941dce72256454efd1cb00" alt="Frankenserver - now with 8x 8TB"></p>
+<p><a href="https://www.reddit.com/r/truenas/comments/1yqgfw3/frankenserver_now_with_8x_8tb/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/frankenserver-now-with-8x-8tb-v0-dbu1cekcoy8i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=2b2d3f8664f9a4ea00941dce72256454efd1cb00" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/frankenserver-now-with-8x-8tb-v0-dbu1cekcoy8i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=2b2d3f8664f9a4ea00941dce72256454efd1cb00" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/frankenserver-now-with-8x-8tb-v0-dbu1cekcoy8i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=2b2d3f8664f9a4ea00941dce72256454efd1cb00"/>
+    </item>
+    <item>
+      <title>Interesting: TN: HexOS App Launch</title>
+      <link>https://www.reddit.com/r/truenas/comments/1ymd73n/interesting_tn_hexos_app_launch/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/truenas/comments/1ymd73n/interesting_tn_hexos_app_launch/</guid>
+      <comments>https://www.reddit.com/r/truenas/comments/1ymd73n/interesting_tn_hexos_app_launch/</comments>
+      <pubDate>Wed, 16 Dec 2026 16:04:35 +0000</pubDate>
+      <dc:creator>u/rhubear</dc:creator>
+      <category>Community Edition</category>
+      <description>Interesting: TN: HexOS App Launch</description>
+      <content:encoded><![CDATA[<p><a href="https://forums.truenas.com/t/hexos-app-launch/69150">forums.truenas.com</a></p>
+<p><a href="https://www.reddit.com/r/truenas/comments/1ymd73n/interesting_tn_hexos_app_launch/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>UGREEN NASync BIOS ships the leaked AMI test Platform Key as its Secure Boot default (PKfail). Check before enabling Secure Boot</title>
+      <link>https://www.reddit.com/r/truenas/comments/1yx7d7o/ugreen_nasync_bios_ships_the_leaked_ami_test/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/truenas/comments/1yx7d7o/ugreen_nasync_bios_ships_the_leaked_ami_test/</guid>
+      <comments>https://www.reddit.com/r/truenas/comments/1yx7d7o/ugreen_nasync_bios_ships_the_leaked_ami_test/</comments>
+      <pubDate>Wed, 30 Dec 2026 10:53:17 +0000</pubDate>
+      <dc:creator>u/aussiesteveau</dc:creator>
+      <category>General</category>
+      <description>With Secure Boot support coming to TrueNAS, a warning for anyone running it on UGREEN NASync hardware.
+
+On my DXP480T Plus (AMI BIOS 5.26, 23 Feb 2024), the firmware's factory default Platform Key is DO NOT TRUST - AMI Test PK, the leaked AMI test key (PKfail, CVE-2024-8105). As shipped it's dormant: the firmware is in Setup Mode (no Platform Key enrolled) with Secure Boot off. But choosing "install / restore default keys" in the BIOS enrolls it, and Secure Boot would then rest on a key whose private half is public. The defaults also hold only Microsoft's 2011 certificates, which expired in 2026, and a years-old dbx. UGREEN doesn't appear to publish BIOS updates.
+
+Check from the TrueNAS shell (no extra tools needed):
+
+sudo grep -ai "DO NOT TRUST" /sys/firmware/efi/efivars/PKDefault-*
+
+Any output means your factory defaults contain the test key.
+
+Check whether you're in Setup Mode:
+
+od -An -tu1 /sys/firmware/efi/efivars/SetupMode-*
+
+A last number of 1 means Setup Mode (no keys enrolled).
+
+If you're affected: don't load the default keys. When you enable Secure Boot, enroll your own Platform Key and KEK while in Setup Mode, then add the vendor or Microsoft certificates your boot chain needs.
+
+Reported to UGREEN on 30 Dec. Support acknowledged it the same day and passed it to their technical team. If you have another NASync model (DXP2800/4800/6800/8800, 480T), please post your model, BIOS version (cat /sys/class/dmi/id/bios_version)</description>
+      <content:encoded><![CDATA[<p>With Secure Boot support coming to TrueNAS, a warning for anyone running it on UGREEN NASync hardware.</p>
+<p>On my DXP480T Plus (AMI BIOS 5.26, 23 Feb 2024), the firmware&#x27;s factory default Platform Key is DO NOT TRUST - AMI Test PK, the leaked AMI test key (PKfail, CVE-2024-8105). As shipped it&#x27;s dormant: the firmware is in Setup Mode (no Platform Key enrolled) with Secure Boot off. But choosing &quot;install / restore default keys&quot; in the BIOS enrolls it, and Secure Boot would then rest on a key whose private half is public. The defaults also hold only Microsoft&#x27;s 2011 certificates, which expired in 2026, and a years-old dbx. UGREEN doesn&#x27;t appear to publish BIOS updates.</p>
+<p>Check from the TrueNAS shell (no extra tools needed):</p>
+<p>sudo grep -ai &quot;DO NOT TRUST&quot; /sys/firmware/efi/efivars/PKDefault-*</p>
+<p>Any output means your factory defaults contain the test key.</p>
+<p>Check whether you&#x27;re in Setup Mode:</p>
+<p>od -An -tu1 /sys/firmware/efi/efivars/SetupMode-*</p>
+<p>A last number of 1 means Setup Mode (no keys enrolled).</p>
+<p>If you&#x27;re affected: don&#x27;t load the default keys. When you enable Secure Boot, enroll your own Platform Key and KEK while in Setup Mode, then add the vendor or Microsoft certificates your boot chain needs.</p>
+<p>Reported to UGREEN on 30 Dec. Support acknowledged it the same day and passed it to their technical team. If you have another NASync model (DXP2800/4800/6800/8800, 480T), please post your model, BIOS version (cat /sys/class/dmi/id/bios_version)</p>
+<p><a href="https://www.reddit.com/r/truenas/comments/1yx7d7o/ugreen_nasync_bios_ships_the_leaked_ami_test/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How to run your own webmail (with WhatsApp/Signal in the same app) on TrueNAS with Rave</title>
+      <link>https://www.reddit.com/r/truenas/comments/1ykujnl/how_to_run_your_own_webmail_with_whatsappsignal/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/truenas/comments/1ykujnl/how_to_run_your_own_webmail_with_whatsappsignal/</guid>
+      <comments>https://www.reddit.com/r/truenas/comments/1ykujnl/how_to_run_your_own_webmail_with_whatsappsignal/</comments>
+      <pubDate>Mon, 14 Dec 2026 18:39:39 +0000</pubDate>
+      <dc:creator>u/mysensors</dc:creator>
+      <category>Community Edition</category>
+      <description>How to run your own webmail (with WhatsApp/Signal in the same app) on TrueNAS with Rave</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/how-to-run-your-own-webmail-with-whatsapp-signal-in-the-v0-gr74mgvokk7i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=2d558b0c32f063473f1ca15c7b5479792c388c18" alt="How to run your own webmail (with WhatsApp/Signal in the same app) on TrueNAS with Rave"></p>
+<p><a href="https://www.reddit.com/r/truenas/comments/1ykujnl/how_to_run_your_own_webmail_with_whatsappsignal/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/how-to-run-your-own-webmail-with-whatsapp-signal-in-the-v0-gr74mgvokk7i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=2d558b0c32f063473f1ca15c7b5479792c388c18" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/how-to-run-your-own-webmail-with-whatsapp-signal-in-the-v0-gr74mgvokk7i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=2d558b0c32f063473f1ca15c7b5479792c388c18" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/how-to-run-your-own-webmail-with-whatsapp-signal-in-the-v0-gr74mgvokk7i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=2d558b0c32f063473f1ca15c7b5479792c388c18"/>
+    </item>
+  </channel>
+</rss>

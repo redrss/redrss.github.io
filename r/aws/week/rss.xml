@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/aws: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/aws/top/?t=week</link>
+    <description>The highest-scoring posts on r/aws over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/aws</category>
+    <lastBuildDate>Sat, 02 Jan 2027 07:28:53 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/aws/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AWS has a new way to hike prices, and GPUs may just be the beginning</title>
+      <link>https://www.reddit.com/r/aws/comments/1ywkccn/aws_has_a_new_way_to_hike_prices_and_gpus_may/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/aws/comments/1ywkccn/aws_has_a_new_way_to_hike_prices_and_gpus_may/</guid>
+      <comments>https://www.reddit.com/r/aws/comments/1ywkccn/aws_has_a_new_way_to_hike_prices_and_gpus_may/</comments>
+      <pubDate>Tue, 29 Dec 2026 16:30:51 +0000</pubDate>
+      <dc:creator>u/Much_Preparation_832</dc:creator>
+      <category>article</category>
+      <description>AWS has a new way to hike prices, and GPUs may just be the beginning</description>
+      <content:encoded><![CDATA[<p><a href="https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535">theregister.com</a></p>
+<p><a href="https://www.reddit.com/r/aws/comments/1ywkccn/aws_has_a_new_way_to_hike_prices_and_gpus_may/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What AWS service did you remove from your architecture, and why?</title>
+      <link>https://www.reddit.com/r/aws/comments/1yvrqio/what_aws_service_did_you_remove_from_your/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/aws/comments/1yvrqio/what_aws_service_did_you_remove_from_your/</guid>
+      <comments>https://www.reddit.com/r/aws/comments/1yvrqio/what_aws_service_did_you_remove_from_your/</comments>
+      <pubDate>Mon, 28 Dec 2026 17:39:56 +0000</pubDate>
+      <dc:creator>u/aviboy2006</dc:creator>
+      <category>discussion</category>
+      <description>We often discuss adding new AWS services to solve problems, but rarely talk about removing them. Have you ever removed an AWS service from your production architecture because you realised it was adding unnecessary complexity, cost or operational overhead?
+
+What made you reconsider your original decision, and how did it impact your application?</description>
+      <content:encoded><![CDATA[<p>We often discuss adding new AWS services to solve problems, but rarely talk about removing them. Have you ever removed an AWS service from your production architecture because you realised it was adding unnecessary complexity, cost or operational overhead?</p>
+<p>What made you reconsider your original decision, and how did it impact your application?</p>
+<p><a href="https://www.reddit.com/r/aws/comments/1yvrqio/what_aws_service_did_you_remove_from_your/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>WAF changes for Feb 1 feel targeted</title>
+      <link>https://www.reddit.com/r/aws/comments/1yxnd6o/waf_changes_for_feb_1_feel_targeted/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/aws/comments/1yxnd6o/waf_changes_for_feb_1_feel_targeted/</guid>
+      <comments>https://www.reddit.com/r/aws/comments/1yxnd6o/waf_changes_for_feb_1_feel_targeted/</comments>
+      <pubDate>Wed, 30 Dec 2026 22:30:49 +0000</pubDate>
+      <dc:creator>u/Imaginary_Belt4976</dc:creator>
+      <category>discussion</category>
+      <description>This change (Feb 1, 2027) came to my attention earlier this week: https://aws.amazon.com/blogs/security/introducing-aws-waf-simplified-pricing/
+
+I don't necessarily disagree with the article, that "Under the previous model, adding a protection often meant adding a charge, so every security decision was also a billing decision."
+
+But... as someone who loves to do personal projects on AWS, this means I'm going from &lt;$10/mo for WAF protection to &gt;$60/mo.
+
+They specifically call out the flat-rate pricing plans (including Free tier) as the intended solution for 'new or smaller' workloads, but I've only been able to adopt this for 1 CF distribution due to how restrictive they are, and they are limited to 1 distribution per.
+
+One of the things that really drew me to AWS back in the day is that it felt reasonable and cool to use the same tech as the big companies out there. But between this and the workmail deprecation nobody asked for, the introduction of spend limits via 'Projects' to NET NEW accounts only, and the ridiculous account restrictions placed on those new accounts... to say nothing of the overzealous automated account action clearly seen in every other post to this subreddit, it really feels like AWS is trying to take things in a direction that is very unfriendly and restrictive toward customers who arent spending 6 figures a month. I guess that's their prerogative, it's just sad to see. Is anyone else feeling this way or is this just inevitable?</description>
+      <content:encoded><![CDATA[<p>This change (Feb 1, 2027) came to my attention earlier this week: https://aws.amazon.com/blogs/security/introducing-aws-waf-simplified-pricing/</p>
+<p>I don&#x27;t necessarily disagree with the article, that &quot;Under the previous model, adding a protection often meant adding a charge, so every security decision was also a billing decision.&quot;</p>
+<p>But... as someone who loves to do personal projects on AWS, this means I&#x27;m going from &lt;$10/mo for WAF protection to &gt;$60/mo.</p>
+<p>They specifically call out the flat-rate pricing plans (including Free tier) as the intended solution for &#x27;new or smaller&#x27; workloads, but I&#x27;ve only been able to adopt this for 1 CF distribution due to how restrictive they are, and they are limited to 1 distribution per.</p>
+<p>One of the things that really drew me to AWS back in the day is that it felt reasonable and cool to use the same tech as the big companies out there. But between this and the workmail deprecation nobody asked for, the introduction of spend limits via &#x27;Projects&#x27; to NET NEW accounts only, and the ridiculous account restrictions placed on those new accounts... to say nothing of the overzealous automated account action clearly seen in every other post to this subreddit, it really feels like AWS is trying to take things in a direction that is very unfriendly and restrictive toward customers who arent spending 6 figures a month. I guess that&#x27;s their prerogative, it&#x27;s just sad to see. Is anyone else feeling this way or is this just inevitable?</p>
+<p><a href="https://www.reddit.com/r/aws/comments/1yxnd6o/waf_changes_for_feb_1_feel_targeted/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What's one AWS service you underestimated before using it?</title>
+      <link>https://www.reddit.com/r/aws/comments/1yw9xwy/whats_one_aws_service_you_underestimated_before/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/aws/comments/1yw9xwy/whats_one_aws_service_you_underestimated_before/</guid>
+      <comments>https://www.reddit.com/r/aws/comments/1yw9xwy/whats_one_aws_service_you_underestimated_before/</comments>
+      <pubDate>Tue, 29 Dec 2026 07:33:22 +0000</pubDate>
+      <dc:creator>u/OutsideAromatic1634</dc:creator>
+      <category>discussion</category>
+      <description>I've noticed that some AWS services seem pretty simple when you're just learning about them, but there's probably a lot more to them once you actually start using them.
+
+For those who work with AWS, was there any service you initially thought was easy or not that important, but later realised was much more useful or complex than expected?
+
+Curious to hear what changed your perspective!</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve noticed that some AWS services seem pretty simple when you&#x27;re just learning about them, but there&#x27;s probably a lot more to them once you actually start using them.</p>
+<p>For those who work with AWS, was there any service you initially thought was easy or not that important, but later realised was much more useful or complex than expected?</p>
+<p>Curious to hear what changed your perspective!</p>
+<p><a href="https://www.reddit.com/r/aws/comments/1yw9xwy/whats_one_aws_service_you_underestimated_before/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Short responses from the RDS Data API for MySQL pay a 40ms penalty</title>
+      <link>https://www.reddit.com/r/aws/comments/1yv7abu/short_responses_from_the_rds_data_api_for_mysql/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/aws/comments/1yv7abu/short_responses_from_the_rds_data_api_for_mysql/</guid>
+      <comments>https://www.reddit.com/r/aws/comments/1yv7abu/short_responses_from_the_rds_data_api_for_mysql/</comments>
+      <pubDate>Mon, 28 Dec 2026 00:18:43 +0000</pubDate>
+      <dc:creator>u/thenickdude</dc:creator>
+      <category>article</category>
+      <description>Short responses from the RDS Data API for MySQL pay a 40ms penalty</description>
+      <content:encoded><![CDATA[<p><a href="https://www.nicksherlock.com/2026/12/short-responses-from-the-rds-data-api-for-mysql-pay-a-40ms-penalty/">nicksherlock.com</a></p>
+<p><a href="https://www.reddit.com/r/aws/comments/1yv7abu/short_responses_from_the_rds_data_api_for_mysql/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Why are you using SNS for event based architecture rather than eventbridge?</title>
+      <link>https://www.reddit.com/r/aws/comments/1ywewey/why_are_you_using_sns_for_event_based/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/aws/comments/1ywewey/why_are_you_using_sns_for_event_based/</guid>
+      <comments>https://www.reddit.com/r/aws/comments/1ywewey/why_are_you_using_sns_for_event_based/</comments>
+      <pubDate>Tue, 29 Dec 2026 12:30:39 +0000</pubDate>
+      <dc:creator>u/rollerblade7</dc:creator>
+      <category>architecture</category>
+      <description>I've been using eventbridge for our systems messaging for about 6 years and find it really powerful - it scales, has a large number of targets and is easy to use. We fire and forget events and collect them in other services using rules on source, resources, details type and even in the message itself. I've come across a sister company deciding to go with SNS/SQS rather and was wondering why they would chose that route over eventbridge. I suspect they asked Claude, but am willing to learn new perspectives</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve been using eventbridge for our systems messaging for about 6 years and find it really powerful - it scales, has a large number of targets and is easy to use. We fire and forget events and collect them in other services using rules on source, resources, details type and even in the message itself. I&#x27;ve come across a sister company deciding to go with SNS/SQS rather and was wondering why they would chose that route over eventbridge. I suspect they asked Claude, but am willing to learn new perspectives</p>
+<p><a href="https://www.reddit.com/r/aws/comments/1ywewey/why_are_you_using_sns_for_event_based/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Impossible to allocate a Mac dedicated host?</title>
+      <link>https://www.reddit.com/r/aws/comments/1ywgx8e/impossible_to_allocate_a_mac_dedicated_host/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/aws/comments/1ywgx8e/impossible_to_allocate_a_mac_dedicated_host/</guid>
+      <comments>https://www.reddit.com/r/aws/comments/1ywgx8e/impossible_to_allocate_a_mac_dedicated_host/</comments>
+      <pubDate>Tue, 29 Dec 2026 14:09:24 +0000</pubDate>
+      <dc:creator>u/Dobz</dc:creator>
+      <category>compute</category>
+      <description>Anyone had any luck allocating a Mac dedicated host on EC2 recently?
+
+I have tried mac2, mac2-m2 and mac-m4 across all AZs in both us-west-2 and us-east-1. All fail with  InsufficientHostCapacity!
+
+I have sufficient quota on my account. Is Amazon just out of free Mac hosts? I haven't been able to find any information anywhere.</description>
+      <content:encoded><![CDATA[<p>Anyone had any luck allocating a Mac dedicated host on EC2 recently?</p>
+<p>I have tried mac2, mac2-m2 and mac-m4 across all AZs in both us-west-2 and us-east-1. All fail with  InsufficientHostCapacity!</p>
+<p>I have sufficient quota on my account. Is Amazon just out of free Mac hosts? I haven&#x27;t been able to find any information anywhere.</p>
+<p><a href="https://www.reddit.com/r/aws/comments/1ywgx8e/impossible_to_allocate_a_mac_dedicated_host/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>AI slop listed on AWS Marketplace</title>
+      <link>https://www.reddit.com/r/aws/comments/1yvnilm/ai_slop_listed_on_aws_marketplace/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/aws/comments/1yvnilm/ai_slop_listed_on_aws_marketplace/</guid>
+      <comments>https://www.reddit.com/r/aws/comments/1yvnilm/ai_slop_listed_on_aws_marketplace/</comments>
+      <pubDate>Mon, 28 Dec 2026 14:52:00 +0000</pubDate>
+      <dc:creator>u/Slight_Ebb_7555</dc:creator>
+      <category>discussion</category>
+      <description>Someone has been flooding the marketplace with hundreds of low-effort AI/ML products (1k+ at the moment), some of which violate the licence of the models they package.
+
+For instance, FinBERT is released under Creative Commons Attribution Non Commercial Share Alike 4.0, but it is listed as a paid commercial product on AWS Marketplace.
+
+The listing even advertises millions of monthly downloads, which likely refers to the original model on Hugging Face, not to the SageMaker model being sold.
+
+No one seems to be stopping them. I'm wondering if AWS staff realise the impact this has on customers.</description>
+      <content:encoded><![CDATA[<p>Someone has been flooding the marketplace with hundreds of low-effort AI/ML products (1k+ at the moment), some of which violate the licence of the models they package.</p>
+<p>For instance, FinBERT is released under Creative Commons Attribution Non Commercial Share Alike 4.0, but it is listed as a paid commercial product on AWS Marketplace.</p>
+<p>The listing even advertises millions of monthly downloads, which likely refers to the original model on Hugging Face, not to the SageMaker model being sold.</p>
+<p>No one seems to be stopping them. I&#x27;m wondering if AWS staff realise the impact this has on customers.</p>
+<p><a href="https://www.reddit.com/r/aws/comments/1yvnilm/ai_slop_listed_on_aws_marketplace/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Any experience with AWS Bedrock fine-tuning ?</title>
+      <link>https://www.reddit.com/r/aws/comments/1yw7em8/any_experience_with_aws_bedrock_finetuning/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/aws/comments/1yw7em8/any_experience_with_aws_bedrock_finetuning/</guid>
+      <comments>https://www.reddit.com/r/aws/comments/1yw7em8/any_experience_with_aws_bedrock_finetuning/</comments>
+      <pubDate>Tue, 29 Dec 2026 05:11:40 +0000</pubDate>
+      <dc:creator>u/arunsivadasan</dc:creator>
+      <category>discussion</category>
+      <description>Has anyone used the AWS Bedrock fine-tuning feature for a pre-trained LLM? What was your experience - use case, effectiveness of the final solution, cost etc?</description>
+      <content:encoded><![CDATA[<p>Has anyone used the AWS Bedrock fine-tuning feature for a pre-trained LLM? What was your experience - use case, effectiveness of the final solution, cost etc?</p>
+<p><a href="https://www.reddit.com/r/aws/comments/1yw7em8/any_experience_with_aws_bedrock_finetuning/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Guidance on AWS AI platform structure: OUs, accounts, migrations, and guardrails?</title>
+      <link>https://www.reddit.com/r/aws/comments/1yy6djf/guidance_on_aws_ai_platform_structure_ous/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/aws/comments/1yy6djf/guidance_on_aws_ai_platform_structure_ous/</guid>
+      <comments>https://www.reddit.com/r/aws/comments/1yy6djf/guidance_on_aws_ai_platform_structure_ous/</comments>
+      <pubDate>Thu, 31 Dec 2026 15:18:04 +0000</pubDate>
+      <dc:creator>u/Extra-Citron-7630</dc:creator>
+      <category>ai/ml</category>
+      <description>Hi everyone,
+
+We are moving to AWS and debating how to structure an AI platform. We know there is no single right answer, so we are looking for official AWS guidance and real-world customer patterns.
+
+Specifically, I would love to hear how your teams handle:
+
+Account/OU boundaries: Dedicated OU, a few accounts, or one account to start?
+
+Account/OU boundaries: Dedicated OU, a few accounts, or one account to start?
+
+Migration: How you moved AI workloads/platforms to AWS and what that architecture looked like.
+
+Migration: How you moved AI workloads/platforms to AWS and what that architecture looked like.
+
+AI-specific guardrails: SCPs, IAM boundaries, network controls, data residency, or model-access policies that differ from standard workloads.
+
+AI-specific guardrails: SCPs, IAM boundaries, network controls, data residency, or model-access policies that differ from standard workloads.
+
+Service placement: Which AI/data/compute services you group together and which accounts they live in (for example, shared model/inference vs. training vs. app accounts).
+
+Service placement: Which AI/data/compute services you group together and which accounts they live in (for example, shared model/inference vs. training vs. app accounts).
+
+Any links, reference architectures, or lessons learned are appreciated.</description>
+      <content:encoded><![CDATA[<p>Hi everyone,</p>
+<p>We are moving to AWS and debating how to structure an AI platform. We know there is no single right answer, so we are looking for official AWS guidance and real-world customer patterns.</p>
+<p>Specifically, I would love to hear how your teams handle:</p>
+<p>Account/OU boundaries: Dedicated OU, a few accounts, or one account to start?</p>
+<p>Account/OU boundaries: Dedicated OU, a few accounts, or one account to start?</p>
+<p>Migration: How you moved AI workloads/platforms to AWS and what that architecture looked like.</p>
+<p>Migration: How you moved AI workloads/platforms to AWS and what that architecture looked like.</p>
+<p>AI-specific guardrails: SCPs, IAM boundaries, network controls, data residency, or model-access policies that differ from standard workloads.</p>
+<p>AI-specific guardrails: SCPs, IAM boundaries, network controls, data residency, or model-access policies that differ from standard workloads.</p>
+<p>Service placement: Which AI/data/compute services you group together and which accounts they live in (for example, shared model/inference vs. training vs. app accounts).</p>
+<p>Service placement: Which AI/data/compute services you group together and which accounts they live in (for example, shared model/inference vs. training vs. app accounts).</p>
+<p>Any links, reference architectures, or lessons learned are appreciated.</p>
+<p><a href="https://www.reddit.com/r/aws/comments/1yy6djf/guidance_on_aws_ai_platform_structure_ous/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

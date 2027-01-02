@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/usenet: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/usenet/top/?t=week</link>
+    <description>The highest-scoring posts on r/usenet over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/usenet</category>
+    <lastBuildDate>Sat, 02 Jan 2027 09:53:16 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/usenet/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Release Notes - SABnzbd 5.2.1</title>
+      <link>https://www.reddit.com/r/usenet/comments/1yx8xyd/release_notes_sabnzbd_521/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/usenet/comments/1yx8xyd/release_notes_sabnzbd_521/</guid>
+      <comments>https://www.reddit.com/r/usenet/comments/1yx8xyd/release_notes_sabnzbd_521/</comments>
+      <pubDate>Wed, 30 Dec 2026 12:23:50 +0000</pubDate>
+      <dc:creator>u/Safihre</dc:creator>
+      <category>News</category>
+      <description>Nested and obfuscated 7zip archives were not unpacked.
+
+Nested and obfuscated 7zip archives were not unpacked.
+
+7zip archives that only differed in extension could be deleted without being unpacked.
+
+7zip archives that only differed in extension could be deleted without being unpacked.
+
+Deleting a .par2 file from the queue could prevent a job from finishing.
+
+Deleting a .par2 file from the queue could prevent a job from finishing.
+
+Deleting files from a job could block Direct Unpack.
+
+Deleting files from a job could block Direct Unpack.
+
+Downloads could stall or fail to load if SABnzbd was not shut down properly.
+
+Downloads could stall or fail to load if SABnzbd was not shut down properly.
+
+Server connections could stall if they were established very quickly.
+
+Server connections could stall if they were established very quickly.
+
+Sorting could change the letter case of unrelated words in titles.
+
+Sorting could change the letter case of unrelated words in titles.
+
+Sort RSS feeds by enabled status.
+
+Sort RSS feeds by enabled status.
+
+Firefox could show outdated values after reloading a Config page.
+
+Firefox could show outdated values after reloading a Config page.
+
+Resolve DNS rebinding vulnerability (GHSA-xjqv-pjjv-q6xg).
+
+Resolve DNS rebinding vulnerability (GHSA-xjqv-pjjv-q6xg).
+
+Windows: Some API-requests from external tools were dropped.
+
+Windows: Some API-requests from external tools were dropped.
+
+Windows: Unable to start if a configured folder was on an unreadable drive.
+
+Windows: Unable to start if a configured folder was on an unreadable drive.
+
+Windows/macOS: Updated Python to 3.15.3.
+
+Windows/macOS: Updated Python to 3.15.3.</description>
+      <content:encoded><![CDATA[<p>Nested and obfuscated 7zip archives were not unpacked.</p>
+<p>Nested and obfuscated 7zip archives were not unpacked.</p>
+<p>7zip archives that only differed in extension could be deleted without being unpacked.</p>
+<p>7zip archives that only differed in extension could be deleted without being unpacked.</p>
+<p>Deleting a .par2 file from the queue could prevent a job from finishing.</p>
+<p>Deleting a .par2 file from the queue could prevent a job from finishing.</p>
+<p>Deleting files from a job could block Direct Unpack.</p>
+<p>Deleting files from a job could block Direct Unpack.</p>
+<p>Downloads could stall or fail to load if SABnzbd was not shut down properly.</p>
+<p>Downloads could stall or fail to load if SABnzbd was not shut down properly.</p>
+<p>Server connections could stall if they were established very quickly.</p>
+<p>Server connections could stall if they were established very quickly.</p>
+<p>Sorting could change the letter case of unrelated words in titles.</p>
+<p>Sorting could change the letter case of unrelated words in titles.</p>
+<p>Sort RSS feeds by enabled status.</p>
+<p>Sort RSS feeds by enabled status.</p>
+<p>Firefox could show outdated values after reloading a Config page.</p>
+<p>Firefox could show outdated values after reloading a Config page.</p>
+<p>Resolve DNS rebinding vulnerability (GHSA-xjqv-pjjv-q6xg).</p>
+<p>Resolve DNS rebinding vulnerability (GHSA-xjqv-pjjv-q6xg).</p>
+<p>Windows: Some API-requests from external tools were dropped.</p>
+<p>Windows: Some API-requests from external tools were dropped.</p>
+<p>Windows: Unable to start if a configured folder was on an unreadable drive.</p>
+<p>Windows: Unable to start if a configured folder was on an unreadable drive.</p>
+<p>Windows/macOS: Updated Python to 3.15.3.</p>
+<p>Windows/macOS: Updated Python to 3.15.3.</p>
+<p><a href="https://www.reddit.com/r/usenet/comments/1yx8xyd/release_notes_sabnzbd_521/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Just A Straight-Up Appreciation Post</title>
+      <link>https://www.reddit.com/r/usenet/comments/1yz0ckf/just_a_straightup_appreciation_post/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/usenet/comments/1yz0ckf/just_a_straightup_appreciation_post/</guid>
+      <comments>https://www.reddit.com/r/usenet/comments/1yz0ckf/just_a_straightup_appreciation_post/</comments>
+      <pubDate>Fri, 01 Jan 2027 17:57:44 +0000</pubDate>
+      <dc:creator>u/BrickPig</dc:creator>
+      <category>Other</category>
+      <description>Hi all. I just wanted to drop a quick note to say how much I appreciate all the information this forum provides. During this year’s Black Friday deals I decided to —finally— try to set up an *arr stack for myself. I’d considered it for ages, but never took the plunge. I’m not exactly confident about my knowledge &amp; abilities when it comes to tech, and generally assume that I won’t be able to accomplish things like this.
+
+However, just by reading here and following the guides and advice, I got everything rolling with pretty minimal fuss &amp; bother. It’s very early days, but so far everything I’ve wanted to find &amp; download has worked flawlessly.
+
+Just wanted to offer my gratitude for the resources everyone has made available here. And happy new year to you all.</description>
+      <content:encoded><![CDATA[<p>Hi all. I just wanted to drop a quick note to say how much I appreciate all the information this forum provides. During this year’s Black Friday deals I decided to —finally— try to set up an *arr stack for myself. I’d considered it for ages, but never took the plunge. I’m not exactly confident about my knowledge &amp; abilities when it comes to tech, and generally assume that I won’t be able to accomplish things like this.</p>
+<p>However, just by reading here and following the guides and advice, I got everything rolling with pretty minimal fuss &amp; bother. It’s very early days, but so far everything I’ve wanted to find &amp; download has worked flawlessly.</p>
+<p>Just wanted to offer my gratitude for the resources everyone has made available here. And happy new year to you all.</p>
+<p><a href="https://www.reddit.com/r/usenet/comments/1yz0ckf/just_a_straightup_appreciation_post/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Nzbking online again</title>
+      <link>https://www.reddit.com/r/usenet/comments/1yu1dxn/nzbking_online_again/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/usenet/comments/1yu1dxn/nzbking_online_again/</guid>
+      <comments>https://www.reddit.com/r/usenet/comments/1yu1dxn/nzbking_online_again/</comments>
+      <pubDate>Sat, 26 Dec 2026 14:15:02 +0000</pubDate>
+      <dc:creator>u/MrGelb</dc:creator>
+      <category>Indexer</category>
+      <description>NzbKing is online again. You have to signup to download nzbs, but at least it's still free. :) I really missed it, so very glad it's returned.</description>
+      <content:encoded><![CDATA[<p>NzbKing is online again. You have to signup to download nzbs, but at least it&#x27;s still free. :) I really missed it, so very glad it&#x27;s returned.</p>
+<p><a href="https://www.reddit.com/r/usenet/comments/1yu1dxn/nzbking_online_again/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Indexer doing 2027 New Year's deal - extra months?</title>
+      <link>https://www.reddit.com/r/usenet/comments/1yyxjo0/indexer_doing_2027_new_years_deal_extra_months/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/usenet/comments/1yyxjo0/indexer_doing_2027_new_years_deal_extra_months/</guid>
+      <comments>https://www.reddit.com/r/usenet/comments/1yyxjo0/indexer_doing_2027_new_years_deal_extra_months/</comments>
+      <pubDate>Fri, 01 Jan 2027 15:59:46 +0000</pubDate>
+      <dc:creator>u/Amerique_du_Nord</dc:creator>
+      <category>Indexer</category>
+      <description>I can't find a recent post, but I think one of the indexers said they don't do Black Friday deals and would probably do a New Year's one with extra months. Any one recall which indexer I'm talking about?
+
+EDIT
+
+I think it was a European indexer, maybe German, but can’t recall which one. It is month to month, not offering lifetime.</description>
+      <content:encoded><![CDATA[<p>I can&#x27;t find a recent post, but I think one of the indexers said they don&#x27;t do Black Friday deals and would probably do a New Year&#x27;s one with extra months. Any one recall which indexer I&#x27;m talking about?</p>
+<p>EDIT</p>
+<p>I think it was a European indexer, maybe German, but can’t recall which one. It is month to month, not offering lifetime.</p>
+<p><a href="https://www.reddit.com/r/usenet/comments/1yyxjo0/indexer_doing_2027_new_years_deal_extra_months/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Looking for way to just read newsgroups, particularly posts in the 90s.</title>
+      <link>https://www.reddit.com/r/usenet/comments/1yz9u2v/looking_for_way_to_just_read_newsgroups/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/usenet/comments/1yz9u2v/looking_for_way_to_just_read_newsgroups/</guid>
+      <comments>https://www.reddit.com/r/usenet/comments/1yz9u2v/looking_for_way_to_just_read_newsgroups/</comments>
+      <pubDate>Sat, 02 Jan 2027 00:51:06 +0000</pubDate>
+      <dc:creator>u/corvid1692</dc:creator>
+      <category>Discussion</category>
+      <description>All the hosts and such I"m looking at seems to be about downloading gigabytes of posts all over usenet, and only seem to have access for 2-3 years worth of posts, I just want to read a particular group and look up old posts. What's the best way to do that?</description>
+      <content:encoded><![CDATA[<p>All the hosts and such I&quot;m looking at seems to be about downloading gigabytes of posts all over usenet, and only seem to have access for 2-3 years worth of posts, I just want to read a particular group and look up old posts. What&#x27;s the best way to do that?</p>
+<p><a href="https://www.reddit.com/r/usenet/comments/1yz9u2v/looking_for_way_to_just_read_newsgroups/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Usenet.pro has been 502 stuck for days. Should I change to Eweka?</title>
+      <link>https://www.reddit.com/r/usenet/comments/1ywd38m/usenetpro_has_been_502_stuck_for_days_should_i/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/usenet/comments/1ywd38m/usenetpro_has_been_502_stuck_for_days_should_i/</guid>
+      <comments>https://www.reddit.com/r/usenet/comments/1ywd38m/usenetpro_has_been_502_stuck_for_days_should_i/</comments>
+      <pubDate>Tue, 29 Dec 2026 10:47:32 +0000</pubDate>
+      <dc:creator>u/Tamashi13</dc:creator>
+      <category>Provider</category>
+      <description>Hey all,
+
+New person to all of this.I've been running my entire set up on my NAS using SABnzbd and Usenet.pro for a few weeks but it's recently been stuck in 502 hell. And I'm not able to contact the provider as their email system on their site gives a 500 server error.
+
+So I'm looking to switch. Would Eweka be a suitable replacement?
+
+Edit: After the helpful info, I went with Newshosting since I'm US located. Thank you all for the help.Also why is everyone comment getting downvoted?</description>
+      <content:encoded><![CDATA[<p>Hey all,</p>
+<p>New person to all of this.I&#x27;ve been running my entire set up on my NAS using SABnzbd and Usenet.pro for a few weeks but it&#x27;s recently been stuck in 502 hell. And I&#x27;m not able to contact the provider as their email system on their site gives a 500 server error.</p>
+<p>So I&#x27;m looking to switch. Would Eweka be a suitable replacement?</p>
+<p>Edit: After the helpful info, I went with Newshosting since I&#x27;m US located. Thank you all for the help.Also why is everyone comment getting downvoted?</p>
+<p><a href="https://www.reddit.com/r/usenet/comments/1ywd38m/usenetpro_has_been_502_stuck_for_days_should_i/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Proton VPN or Privado?</title>
+      <link>https://www.reddit.com/r/usenet/comments/1yvjqly/proton_vpn_or_privado/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/usenet/comments/1yvjqly/proton_vpn_or_privado/</guid>
+      <comments>https://www.reddit.com/r/usenet/comments/1yvjqly/proton_vpn_or_privado/</comments>
+      <pubDate>Mon, 28 Dec 2026 11:48:09 +0000</pubDate>
+      <dc:creator>u/leooon02</dc:creator>
+      <category>Other</category>
+      <description>Hello,
+
+I got a 15-months plan from Eweka for 2.99€ /mo yesterday and also got a 2.49€/mo plan for 24 months from Proton. I'm quite paranoid and was wondering if the included PrivadoVPN that comes with Eweka is as good/safe as Proton, as I could get back those 60€ from Proton. I know that most users dont use any VPN at all for Usenet but I'm rather safe.
+
+Can anyone give me a clear recommendation of what to do?
+
+Thank you so much! :)</description>
+      <content:encoded><![CDATA[<p>Hello,</p>
+<p>I got a 15-months plan from Eweka for 2.99€ /mo yesterday and also got a 2.49€/mo plan for 24 months from Proton. I&#x27;m quite paranoid and was wondering if the included PrivadoVPN that comes with Eweka is as good/safe as Proton, as I could get back those 60€ from Proton. I know that most users dont use any VPN at all for Usenet but I&#x27;m rather safe.</p>
+<p>Can anyone give me a clear recommendation of what to do?</p>
+<p>Thank you so much! :)</p>
+<p><a href="https://www.reddit.com/r/usenet/comments/1yvjqly/proton_vpn_or_privado/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Am I using Indexers Incorrectly?</title>
+      <link>https://www.reddit.com/r/usenet/comments/1yy4s0j/am_i_using_indexers_incorrectly/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/usenet/comments/1yy4s0j/am_i_using_indexers_incorrectly/</guid>
+      <comments>https://www.reddit.com/r/usenet/comments/1yy4s0j/am_i_using_indexers_incorrectly/</comments>
+      <pubDate>Thu, 31 Dec 2026 14:04:16 +0000</pubDate>
+      <dc:creator>u/bosox62</dc:creator>
+      <category>Indexer</category>
+      <description>Over the holidays I was able to sign up for drunkenslug and ninjacentral as Indexers.  I am using both products to locate NZBs.  Not sure why but I thought the Indexers would help with the issue of having to download five different copies of the same video in order to find one that had all it's parts and wasn't password protected or just plain junk.
+
+Am I doing something wrong?</description>
+      <content:encoded><![CDATA[<p>Over the holidays I was able to sign up for drunkenslug and ninjacentral as Indexers.  I am using both products to locate NZBs.  Not sure why but I thought the Indexers would help with the issue of having to download five different copies of the same video in order to find one that had all it&#x27;s parts and wasn&#x27;t password protected or just plain junk.</p>
+<p>Am I doing something wrong?</p>
+<p><a href="https://www.reddit.com/r/usenet/comments/1yy4s0j/am_i_using_indexers_incorrectly/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Abavia Backbone any good as a backup for block?</title>
+      <link>https://www.reddit.com/r/usenet/comments/1yypvsn/abavia_backbone_any_good_as_a_backup_for_block/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/usenet/comments/1yypvsn/abavia_backbone_any_good_as_a_backup_for_block/</guid>
+      <comments>https://www.reddit.com/r/usenet/comments/1yypvsn/abavia_backbone_any_good_as_a_backup_for_block/</comments>
+      <pubDate>Fri, 01 Jan 2027 08:41:10 +0000</pubDate>
+      <dc:creator>u/sheikh91</dc:creator>
+      <category>Provider</category>
+      <description>I have newshosting and looking into fallbacks. Is it worth having. P.S I am in the U.K
+
+Let me know if you have any questions.</description>
+      <content:encoded><![CDATA[<p>I have newshosting and looking into fallbacks. Is it worth having. P.S I am in the U.K</p>
+<p>Let me know if you have any questions.</p>
+<p><a href="https://www.reddit.com/r/usenet/comments/1yypvsn/abavia_backbone_any_good_as_a_backup_for_block/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>ViperNews</title>
+      <link>https://www.reddit.com/r/usenet/comments/1yyy6c3/vipernews/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/usenet/comments/1yyy6c3/vipernews/</guid>
+      <comments>https://www.reddit.com/r/usenet/comments/1yyy6c3/vipernews/</comments>
+      <pubDate>Fri, 01 Jan 2027 16:26:23 +0000</pubDate>
+      <dc:creator>u/Vast_Payment7358</dc:creator>
+      <category>Provider</category>
+      <description>Is Viper News is good provider?</description>
+      <content:encoded><![CDATA[<p>Is Viper News is good provider?</p>
+<p><a href="https://www.reddit.com/r/usenet/comments/1yyy6c3/vipernews/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

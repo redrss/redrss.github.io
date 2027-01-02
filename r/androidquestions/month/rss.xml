@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/AndroidQuestions: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/AndroidQuestions/top/?t=month</link>
+    <description>The highest-scoring posts on r/AndroidQuestions over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/AndroidQuestions</category>
+    <lastBuildDate>Fri, 01 Jan 2027 20:26:54 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/androidquestions/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Why did Smart phones get rid of sd card storage?</title>
+      <link>https://www.reddit.com/r/AndroidQuestions/comments/1ylkrtn/why_did_smart_phones_get_rid_of_sd_card_storage/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AndroidQuestions/comments/1ylkrtn/why_did_smart_phones_get_rid_of_sd_card_storage/</guid>
+      <comments>https://www.reddit.com/r/AndroidQuestions/comments/1ylkrtn/why_did_smart_phones_get_rid_of_sd_card_storage/</comments>
+      <pubDate>Tue, 15 Dec 2026 16:40:43 +0000</pubDate>
+      <dc:creator>u/LowGold4110</dc:creator>
+      <description>Basic question. I simply do not understand the reasoning newer smart device companies have regarding not coming stock made with expandable storage options?
+
+I understand the companies want to sell their larger sized models but they lose out of so much money by removing customization accessories and as customers we lose out on the obvious.
+
+Would someone please explain the reasoning?
+
+After thinking about it for awhile I assume it's to sell more cloud storage but a lot of people I know, don't even use the free 15GB GDrive storage let alone the vatious Clouds. Why would I upload all my personal and private data to servers that are constantly under threat of hacks &amp; other attacks.
+
+If you are like me, please help me advocate to make the next generation smart device models to include optional storage capabilities.
+
+If you really think about it, not including optional storage features forces obsolescence. It's not an illegal practice in the USA and I would like to ask the politicians, why? Other nations have begun to address this and other future facing technologies. If America wants to self promote as a World leading Nation, shouldn't we lead by example?</description>
+      <content:encoded><![CDATA[<p>Basic question. I simply do not understand the reasoning newer smart device companies have regarding not coming stock made with expandable storage options?</p>
+<p>I understand the companies want to sell their larger sized models but they lose out of so much money by removing customization accessories and as customers we lose out on the obvious.</p>
+<p>Would someone please explain the reasoning?</p>
+<p>After thinking about it for awhile I assume it&#x27;s to sell more cloud storage but a lot of people I know, don&#x27;t even use the free 15GB GDrive storage let alone the vatious Clouds. Why would I upload all my personal and private data to servers that are constantly under threat of hacks &amp; other attacks.</p>
+<p>If you are like me, please help me advocate to make the next generation smart device models to include optional storage capabilities.</p>
+<p>If you really think about it, not including optional storage features forces obsolescence. It&#x27;s not an illegal practice in the USA and I would like to ask the politicians, why? Other nations have begun to address this and other future facing technologies. If America wants to self promote as a World leading Nation, shouldn&#x27;t we lead by example?</p>
+<p><a href="https://www.reddit.com/r/AndroidQuestions/comments/1ylkrtn/why_did_smart_phones_get_rid_of_sd_card_storage/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Why do Android apps accumulate so much user data instead of using the cache?</title>
+      <link>https://www.reddit.com/r/AndroidQuestions/comments/1ynt7is/why_do_android_apps_accumulate_so_much_user_data/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AndroidQuestions/comments/1ynt7is/why_do_android_apps_accumulate_so_much_user_data/</guid>
+      <comments>https://www.reddit.com/r/AndroidQuestions/comments/1ynt7is/why_do_android_apps_accumulate_so_much_user_data/</comments>
+      <pubDate>Fri, 18 Dec 2026 11:23:18 +0000</pubDate>
+      <dc:creator>u/behind-UDFj-39546284</dc:creator>
+      <category>Other</category>
+      <description>Hi! This might be a stupid question, but I just can't wrap my head around why so many apps consume storage without ever really freeing it up. I just checked the storage usage statistics for some of my apps:
+
+com.instagram.android 459.0.0.47.68
+
+658 MB app size (?)
+
+658 MB app size (?)
+
+12.96 GB user data (?????)
+
+12.96 GB user data (?????)
+
+296 MB cache
+
+296 MB cache
+
+com.google.android.GoogleCamera 10.3.183.888945295.14
+
+2.97 GB app size (???)
+
+2.97 GB app size (???)
+
+16.96 MB user data (?)
+
+16.96 MB user data (?)
+
+765 kB cache
+
+765 kB cache
+
+com.google.android.apps.nbu.files 1.13615.1043354034.0-release
+
+32.47 MB app size
+
+32.47 MB app size
+
+2.09 GB user data (???) [resolved: the safe folder contents took almost all of this space, so please be aware]
+
+2.09 GB user data (???) [resolved: the safe folder contents took almost all of this space, so please be aware]
+
+143 kB cache
+
+143 kB cache
+
+com.reddit.frontpage 2026.50.0
+
+193 MB app size
+
+193 MB app size
+
+1.04 GB user data (???)
+
+1.04 GB user data (???)
+
+741 kB cache (???)
+
+741 kB cache (???)
+
+And there are plenty of other apps like these.
+
+I consider clearing the cache a perfectly harmless operation. All of that data can be downloaded again or regenerated if needed, especially considering that I'll probably never see most of that content again anyway.
+
+App size is fine. It's not just binary code, but also deliberately stored optimizations of that code (still wondering the size of the Google Camera app though).
+
+But what's the reason behind this massive growth in user data? Is this some kind of alternative to caching, aimed at saving bandwidth, given that users are unlikely to clear an app's user data, say, because that would mean having to log in all over again (which isn't always straightforward and can sometimes take a while)?
+
+What other purpose could this possibly serve?
+
+EDIT. The Instagram app is insane:
+
+$ su
+# cd /data/data/com.instagram.android
+# du --bytes --summarize --human-readable -- * \
+  | sort --key=1,1 --reverse --human-numeric-sort \
+  | head
+12G app_analytics
+119M	files
+114M	lib-compressed
+62M	app_models_data
+59M	databases
+34M	cache
+26M	modules
+15M	app_webview_embedded
+9.5M	app_restricks
+4.7M	app_odin_models_data
+
+This is the 12 GB SQLite3 database: /data/data/com.instagram.android/app_analytics/fflogger/FFLogger.sql
+
+What the? I copied the database to my laptop and simply executed the VACUUM; statement using SQLite3. Now the size of the database dropped down to 2.4GB. But why do I "need" it on my device?</description>
+      <content:encoded><![CDATA[<p>Hi! This might be a stupid question, but I just can&#x27;t wrap my head around why so many apps consume storage without ever really freeing it up. I just checked the storage usage statistics for some of my apps:</p>
+<p>com.instagram.android 459.0.0.47.68</p>
+<p>658 MB app size (?)</p>
+<p>658 MB app size (?)</p>
+<p>12.96 GB user data (?????)</p>
+<p>12.96 GB user data (?????)</p>
+<p>296 MB cache</p>
+<p>296 MB cache</p>
+<p>com.google.android.GoogleCamera 10.3.183.888945295.14</p>
+<p>2.97 GB app size (???)</p>
+<p>2.97 GB app size (???)</p>
+<p>16.96 MB user data (?)</p>
+<p>16.96 MB user data (?)</p>
+<p>765 kB cache</p>
+<p>765 kB cache</p>
+<p>com.google.android.apps.nbu.files 1.13615.1043354034.0-release</p>
+<p>32.47 MB app size</p>
+<p>32.47 MB app size</p>
+<p>2.09 GB user data (???) [resolved: the safe folder contents took almost all of this space, so please be aware]</p>
+<p>2.09 GB user data (???) [resolved: the safe folder contents took almost all of this space, so please be aware]</p>
+<p>143 kB cache</p>
+<p>143 kB cache</p>
+<p>com.reddit.frontpage 2026.50.0</p>
+<p>193 MB app size</p>
+<p>193 MB app size</p>
+<p>1.04 GB user data (???)</p>
+<p>1.04 GB user data (???)</p>
+<p>741 kB cache (???)</p>
+<p>741 kB cache (???)</p>
+<p>And there are plenty of other apps like these.</p>
+<p>I consider clearing the cache a perfectly harmless operation. All of that data can be downloaded again or regenerated if needed, especially considering that I&#x27;ll probably never see most of that content again anyway.</p>
+<p>App size is fine. It&#x27;s not just binary code, but also deliberately stored optimizations of that code (still wondering the size of the Google Camera app though).</p>
+<p>But what&#x27;s the reason behind this massive growth in user data? Is this some kind of alternative to caching, aimed at saving bandwidth, given that users are unlikely to clear an app&#x27;s user data, say, because that would mean having to log in all over again (which isn&#x27;t always straightforward and can sometimes take a while)?</p>
+<p>What other purpose could this possibly serve?</p>
+<p>EDIT. The Instagram app is insane:</p>
+<p>$ su
+# cd /data/data/com.instagram.android
+# du --bytes --summarize --human-readable -- * \
+  | sort --key=1,1 --reverse --human-numeric-sort \
+  | head
+12G app_analytics
+119M	files
+114M	lib-compressed
+62M	app_models_data
+59M	databases
+34M	cache
+26M	modules
+15M	app_webview_embedded
+9.5M	app_restricks
+4.7M	app_odin_models_data</p>
+<p>This is the 12 GB SQLite3 database: /data/data/com.instagram.android/app_analytics/fflogger/FFLogger.sql</p>
+<p>What the? I copied the database to my laptop and simply executed the VACUUM; statement using SQLite3. Now the size of the database dropped down to 2.4GB. But why do I &quot;need&quot; it on my device?</p>
+<p><a href="https://www.reddit.com/r/AndroidQuestions/comments/1ynt7is/why_do_android_apps_accumulate_so_much_user_data/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>My sister died 11 months after her marriage. My Motorola auto-removed the call recordings where she told us what she was going through. Please help me recover them.</title>
+      <link>https://www.reddit.com/r/AndroidQuestions/comments/1ysnu6k/my_sister_died_11_months_after_her_marriage_my/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AndroidQuestions/comments/1ysnu6k/my_sister_died_11_months_after_her_marriage_my/</guid>
+      <comments>https://www.reddit.com/r/AndroidQuestions/comments/1ysnu6k/my_sister_died_11_months_after_her_marriage_my/</comments>
+      <pubDate>Thu, 24 Dec 2026 15:12:17 +0000</pubDate>
+      <dc:creator>u/OkRooster9026</dc:creator>
+      <category>Looking For Suggestions</category>
+      <description>My elder sister was a 29-year-old lecturer. Soon after her marriage last year, her husband's family started harassing her for dowry. She used to call us almost every day and tell us what she was going through, and I recorded some of those calls.
+
+In October, just 11 months after her wedding, she was found dead at her husband's house with injuries on her body. A dowry death case is now in court, and we are a farming family fighting for justice for her.
+
+Those recordings are her own voice. They mean everything to us and may be important evidence. But my phone automatically removed my older call history, and the recordings are gone. I never deleted anything myself.
+
+Phone: Motorola Edge 40 Neo, Android 15, Google Phone app
+
+I'm kindly requesting any help or guidance at all to get these recordings back. I want any recovery done properly so they stay valid as evidence.
+
+Thank you from the bottom of my heart.</description>
+      <content:encoded><![CDATA[<p>My elder sister was a 29-year-old lecturer. Soon after her marriage last year, her husband&#x27;s family started harassing her for dowry. She used to call us almost every day and tell us what she was going through, and I recorded some of those calls.</p>
+<p>In October, just 11 months after her wedding, she was found dead at her husband&#x27;s house with injuries on her body. A dowry death case is now in court, and we are a farming family fighting for justice for her.</p>
+<p>Those recordings are her own voice. They mean everything to us and may be important evidence. But my phone automatically removed my older call history, and the recordings are gone. I never deleted anything myself.</p>
+<p>Phone: Motorola Edge 40 Neo, Android 15, Google Phone app</p>
+<p>I&#x27;m kindly requesting any help or guidance at all to get these recordings back. I want any recovery done properly so they stay valid as evidence.</p>
+<p>Thank you from the bottom of my heart.</p>
+<p><a href="https://www.reddit.com/r/AndroidQuestions/comments/1ysnu6k/my_sister_died_11_months_after_her_marriage_my/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How can someone who is good with code "puppeteer" my phone?</title>
+      <link>https://www.reddit.com/r/AndroidQuestions/comments/1yq1at2/how_can_someone_who_is_good_with_code_puppeteer/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AndroidQuestions/comments/1yq1at2/how_can_someone_who_is_good_with_code_puppeteer/</guid>
+      <comments>https://www.reddit.com/r/AndroidQuestions/comments/1yq1at2/how_can_someone_who_is_good_with_code_puppeteer/</comments>
+      <pubDate>Mon, 21 Dec 2026 07:53:19 +0000</pubDate>
+      <dc:creator>u/1MoreTiredPanda</dc:creator>
+      <category>Looking For Suggestions</category>
+      <description>Okay, here is the rundown...
+
+A couple years ago I befriended a fellow who fancied himself a "hacker". He would show me photos of his other friends' personal photos and info that clearly couldn't/wouldn't be handed to him overtly.
+
+He would always say things along the lines of "yeah bruh, if I have your phone number, I can get into your phone in less than 10 minutes!"
+
+I have noticed the past few weeks, perhaps 2 months, that some of my settings have been changed in my Google account, (privacy settings, two step verification, etc.) And then I changed my password and all hell broke loose! My recovery email was locked out, my passkeys were useless, I had to factory reset my phone to get back into my own phone number!!
+
+So, here is my question....
+
+Is this sort of attack (that creepy ass guy always said it wasn't "hacking") actually possible? If not, what the he'll could be the issue? If so, how can I protect myself in the future?</description>
+      <content:encoded><![CDATA[<p>Okay, here is the rundown...</p>
+<p>A couple years ago I befriended a fellow who fancied himself a &quot;hacker&quot;. He would show me photos of his other friends&#x27; personal photos and info that clearly couldn&#x27;t/wouldn&#x27;t be handed to him overtly.</p>
+<p>He would always say things along the lines of &quot;yeah bruh, if I have your phone number, I can get into your phone in less than 10 minutes!&quot;</p>
+<p>I have noticed the past few weeks, perhaps 2 months, that some of my settings have been changed in my Google account, (privacy settings, two step verification, etc.) And then I changed my password and all hell broke loose! My recovery email was locked out, my passkeys were useless, I had to factory reset my phone to get back into my own phone number!!</p>
+<p>So, here is my question....</p>
+<p>Is this sort of attack (that creepy ass guy always said it wasn&#x27;t &quot;hacking&quot;) actually possible? If not, what the he&#x27;ll could be the issue? If so, how can I protect myself in the future?</p>
+<p><a href="https://www.reddit.com/r/AndroidQuestions/comments/1yq1at2/how_can_someone_who_is_good_with_code_puppeteer/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Switching from iPhone to Android</title>
+      <link>https://www.reddit.com/r/AndroidQuestions/comments/1yq8oak/switching_from_iphone_to_android/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AndroidQuestions/comments/1yq8oak/switching_from_iphone_to_android/</guid>
+      <comments>https://www.reddit.com/r/AndroidQuestions/comments/1yq8oak/switching_from_iphone_to_android/</comments>
+      <pubDate>Mon, 21 Dec 2026 14:49:28 +0000</pubDate>
+      <dc:creator>u/d_warren_1</dc:creator>
+      <category>Looking For Suggestions</category>
+      <description>At present, I rock an iPhone 11. I am wanting to switch to a new/newer android of some kind, but have no frame of reference for what is good.
+
+What should I look for and how should I go about deciding?
+
+Also additional context, this would be for in the US, so I can’t get like a Hauwei or Oppo or anything.</description>
+      <content:encoded><![CDATA[<p>At present, I rock an iPhone 11. I am wanting to switch to a new/newer android of some kind, but have no frame of reference for what is good.</p>
+<p>What should I look for and how should I go about deciding?</p>
+<p>Also additional context, this would be for in the US, so I can’t get like a Hauwei or Oppo or anything.</p>
+<p><a href="https://www.reddit.com/r/AndroidQuestions/comments/1yq8oak/switching_from_iphone_to_android/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I saved my data from a completely black-screen Android phone without USB Debugging or HDMI</title>
+      <link>https://www.reddit.com/r/AndroidQuestions/comments/1ymqx3b/i_saved_my_data_from_a_completely_blackscreen/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AndroidQuestions/comments/1ymqx3b/i_saved_my_data_from_a_completely_blackscreen/</guid>
+      <comments>https://www.reddit.com/r/AndroidQuestions/comments/1ymqx3b/i_saved_my_data_from_a_completely_blackscreen/</comments>
+      <pubDate>Thu, 17 Dec 2026 01:56:31 +0000</pubDate>
+      <dc:creator>u/Worried-Dentist-5925</dc:creator>
+      <description>My phone's screen (CMF Phone 1) went completely black, USB Debugging was never turned on, TalkBack wasn't working, and the phone only has USB 2.0 (so no USB-C to HDMI). Normally everyone says you're stuck unless you pay for a screen replacement, because scrcpy --otg is blind and Windows MTP blocks libusb.
+
+Turns out you can combine USB AOA 2.0 HID (virtual keyboard) and Raw MTP over the same libusb (WinUSB) connection in one Python script:
+
+Send keyboard shortcuts (Meta+I to open Settings, arrows/Enter, and PrintScreen) directly over USB so Windows doesn't intercept them
+
+Send keyboard shortcuts (Meta+I to open Settings, arrows/Enter, and PrintScreen) directly over USB so Windows doesn't intercept them
+
+Pull the brand-new screenshot from Pictures/Screenshots over raw MTP in ~1 second
+
+Pull the brand-new screenshot from Pictures/Screenshots over raw MTP in ~1 second
+
+Use the live screenshots (by hand, or with any vision-capable AI coding agent like Antigravity, Claude Code, Cursor, etc.) to navigate Settings → enable Developer Options → turn on USB Debugging → approve the RSA popup → launch normal scrcpy!
+
+Use the live screenshots (by hand, or with any vision-capable AI coding agent like Antigravity, Claude Code, Cursor, etc.) to navigate Settings → enable Developer Options → turn on USB Debugging → approve the RSA popup → launch normal scrcpy!
+
+Once scrcpy connected, I got full screen mirroring and backed up everything safely.
+
+I cleaned up the script and put the full tutorial + copy-paste AI prompt on GitHub in case anyone else runs into the same nightmare (free, MIT license, zero extra Python packages needed):
+
+https://github.com/khalilgihub/android-black-screen-rescue
+
+Happy to answer any questions if anyone is trying to save their phone too!</description>
+      <content:encoded><![CDATA[<p>My phone&#x27;s screen (CMF Phone 1) went completely black, USB Debugging was never turned on, TalkBack wasn&#x27;t working, and the phone only has USB 2.0 (so no USB-C to HDMI). Normally everyone says you&#x27;re stuck unless you pay for a screen replacement, because scrcpy --otg is blind and Windows MTP blocks libusb.</p>
+<p>Turns out you can combine USB AOA 2.0 HID (virtual keyboard) and Raw MTP over the same libusb (WinUSB) connection in one Python script:</p>
+<p>Send keyboard shortcuts (Meta+I to open Settings, arrows/Enter, and PrintScreen) directly over USB so Windows doesn&#x27;t intercept them</p>
+<p>Send keyboard shortcuts (Meta+I to open Settings, arrows/Enter, and PrintScreen) directly over USB so Windows doesn&#x27;t intercept them</p>
+<p>Pull the brand-new screenshot from Pictures/Screenshots over raw MTP in ~1 second</p>
+<p>Pull the brand-new screenshot from Pictures/Screenshots over raw MTP in ~1 second</p>
+<p>Use the live screenshots (by hand, or with any vision-capable AI coding agent like Antigravity, Claude Code, Cursor, etc.) to navigate Settings → enable Developer Options → turn on USB Debugging → approve the RSA popup → launch normal scrcpy!</p>
+<p>Use the live screenshots (by hand, or with any vision-capable AI coding agent like Antigravity, Claude Code, Cursor, etc.) to navigate Settings → enable Developer Options → turn on USB Debugging → approve the RSA popup → launch normal scrcpy!</p>
+<p>Once scrcpy connected, I got full screen mirroring and backed up everything safely.</p>
+<p>I cleaned up the script and put the full tutorial + copy-paste AI prompt on GitHub in case anyone else runs into the same nightmare (free, MIT license, zero extra Python packages needed):</p>
+<p>https://github.com/khalilgihub/android-black-screen-rescue</p>
+<p>Happy to answer any questions if anyone is trying to save their phone too!</p>
+<p><a href="https://www.reddit.com/r/AndroidQuestions/comments/1ymqx3b/i_saved_my_data_from_a_completely_blackscreen/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Switching from iOS to Android</title>
+      <link>https://www.reddit.com/r/AndroidQuestions/comments/1yvx1zc/switching_from_ios_to_android/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AndroidQuestions/comments/1yvx1zc/switching_from_ios_to_android/</guid>
+      <comments>https://www.reddit.com/r/AndroidQuestions/comments/1yvx1zc/switching_from_ios_to_android/</comments>
+      <pubDate>Mon, 28 Dec 2026 21:11:59 +0000</pubDate>
+      <dc:creator>u/Shoddy-Cap6108</dc:creator>
+      <description>Hi everyone!
+
+I’ve been thinking about switching from my iPhone 16 Pro to Android for quite some time now.I’ve tried the S24 Ultra and Fold6 in previous years, but I always had mixed feelings and eventually went back to my iPhone. Maybe I wasn’t fully committed to making the switch. The S24 Ultra felt too big for me, with its sharp corners, while I was concerned about the Fold6’s inner screen durability.
+
+Years go by, but the desire to give Android another proper try hasn’t gone away.
+
+I don’t really miss anything on iOS, especially since I’m also using an Apple Watch and a MacBook. I guess it’s mostly about experiencing something new.I visited a shop today and checked out several flagships:OPPO Find X10 – absolutely beautiful.Xiaomi 18 Pro – also impressive (although the demo unit had some terrible lag, which I’m pretty sure isn’t representative of the actual experience).Honor Magic 8 Pro – quite interesting.Samsung S26 Ultra – somehow feels like the most affordable option among these.The only thing I think I’d genuinely miss from iOS is the voice assistant integration. I’m talking about being able to say things like: “Hey Google, send a WhatsApp message to X”, “Create a reminder”, “Take a note”, etc. Basically, having Gemini AI handle everyday tasks completely hands-free.For those of you using Android flagships, what would you recommend?
+
+Which phone offers the smoothest overall software experience? And if you’ve switched from iOS to Android, which phone did you choose? Are you happy with the switch?I’m particularly interested in hearing about the overall user experience, not just specs and benchmarks.
+
+Thanks!</description>
+      <content:encoded><![CDATA[<p>Hi everyone!</p>
+<p>I’ve been thinking about switching from my iPhone 16 Pro to Android for quite some time now.I’ve tried the S24 Ultra and Fold6 in previous years, but I always had mixed feelings and eventually went back to my iPhone. Maybe I wasn’t fully committed to making the switch. The S24 Ultra felt too big for me, with its sharp corners, while I was concerned about the Fold6’s inner screen durability.</p>
+<p>Years go by, but the desire to give Android another proper try hasn’t gone away.</p>
+<p>I don’t really miss anything on iOS, especially since I’m also using an Apple Watch and a MacBook. I guess it’s mostly about experiencing something new.I visited a shop today and checked out several flagships:OPPO Find X10 – absolutely beautiful.Xiaomi 18 Pro – also impressive (although the demo unit had some terrible lag, which I’m pretty sure isn’t representative of the actual experience).Honor Magic 8 Pro – quite interesting.Samsung S26 Ultra – somehow feels like the most affordable option among these.The only thing I think I’d genuinely miss from iOS is the voice assistant integration. I’m talking about being able to say things like: “Hey Google, send a WhatsApp message to X”, “Create a reminder”, “Take a note”, etc. Basically, having Gemini AI handle everyday tasks completely hands-free.For those of you using Android flagships, what would you recommend?</p>
+<p>Which phone offers the smoothest overall software experience? And if you’ve switched from iOS to Android, which phone did you choose? Are you happy with the switch?I’m particularly interested in hearing about the overall user experience, not just specs and benchmarks.</p>
+<p>Thanks!</p>
+<p><a href="https://www.reddit.com/r/AndroidQuestions/comments/1yvx1zc/switching_from_ios_to_android/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Galaxy vs Pixel</title>
+      <link>https://www.reddit.com/r/AndroidQuestions/comments/1yneqxu/galaxy_vs_pixel/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AndroidQuestions/comments/1yneqxu/galaxy_vs_pixel/</guid>
+      <comments>https://www.reddit.com/r/AndroidQuestions/comments/1yneqxu/galaxy_vs_pixel/</comments>
+      <pubDate>Thu, 17 Dec 2026 21:54:40 +0000</pubDate>
+      <dc:creator>u/Section_226</dc:creator>
+      <description>Someone please explain the pros and cons of both to me and how they stack up against each other. I’m leaving Apple and I need a direction to go.</description>
+      <content:encoded><![CDATA[<p>Someone please explain the pros and cons of both to me and how they stack up against each other. I’m leaving Apple and I need a direction to go.</p>
+<p><a href="https://www.reddit.com/r/AndroidQuestions/comments/1yneqxu/galaxy_vs_pixel/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How to Block/Disable Obnoxious Play Store Notifications?</title>
+      <link>https://www.reddit.com/r/AndroidQuestions/comments/1yes0k8/how_to_blockdisable_obnoxious_play_store/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AndroidQuestions/comments/1yes0k8/how_to_blockdisable_obnoxious_play_store/</guid>
+      <comments>https://www.reddit.com/r/AndroidQuestions/comments/1yes0k8/how_to_blockdisable_obnoxious_play_store/</comments>
+      <pubDate>Mon, 07 Dec 2026 02:47:41 +0000</pubDate>
+      <dc:creator>u/BlazeFire3701</dc:creator>
+      <category>App Specific Question</category>
+      <description>Every damn day I open the Play Store, I'm greeted to a stupid red dot on the notification bell and 1-4 annoying and useless notifications behind it. There is no obvious way to turn them off, either. One of these is always to free up space by removing unused apps (which I never want to do), one is for any apps with available updates (which it does automatically), and one or more additional ones are for garbage apps I don't want to download or garbage offers/coupons I'm not gonna use. The app+coupon ones give you an option to specify what you want to see less of when you blow them away (such as recommendations or certain categories of apps), but these never decrease the frequency of future notifications in general. Also, I am not talking about home or lock screen notifications from the Play Store, as I already got rid of them a long time ago. I just want to be rid of these bs Play Store in-app notifications altogether, and I'm willing to try most anything to make that happen.</description>
+      <content:encoded><![CDATA[<p>Every damn day I open the Play Store, I&#x27;m greeted to a stupid red dot on the notification bell and 1-4 annoying and useless notifications behind it. There is no obvious way to turn them off, either. One of these is always to free up space by removing unused apps (which I never want to do), one is for any apps with available updates (which it does automatically), and one or more additional ones are for garbage apps I don&#x27;t want to download or garbage offers/coupons I&#x27;m not gonna use. The app+coupon ones give you an option to specify what you want to see less of when you blow them away (such as recommendations or certain categories of apps), but these never decrease the frequency of future notifications in general. Also, I am not talking about home or lock screen notifications from the Play Store, as I already got rid of them a long time ago. I just want to be rid of these bs Play Store in-app notifications altogether, and I&#x27;m willing to try most anything to make that happen.</p>
+<p><a href="https://www.reddit.com/r/AndroidQuestions/comments/1yes0k8/how_to_blockdisable_obnoxious_play_store/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Stop Instagram from overriding my brightness every time a HDR video comes on?</title>
+      <link>https://www.reddit.com/r/AndroidQuestions/comments/1ydqz8h/stop_instagram_from_overriding_my_brightness/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AndroidQuestions/comments/1ydqz8h/stop_instagram_from_overriding_my_brightness/</guid>
+      <comments>https://www.reddit.com/r/AndroidQuestions/comments/1ydqz8h/stop_instagram_from_overriding_my_brightness/</comments>
+      <pubDate>Sat, 05 Dec 2026 20:09:49 +0000</pubDate>
+      <dc:creator>u/musecorn</dc:creator>
+      <description>Instagram keeps increasing my screen brightness on some videos. I looked it up and apparently it does that if the creator uploaded it with HDR. I saw on iPhone you can disable that in settings, does anyone know how to in android? I don't know why an app should be able to override my brightness setting when it feels like, if I have it at a certain brightness it's because I want it there. I don't care how the uploader recorded it it shouldn't make my phone brighter</description>
+      <content:encoded><![CDATA[<p>Instagram keeps increasing my screen brightness on some videos. I looked it up and apparently it does that if the creator uploaded it with HDR. I saw on iPhone you can disable that in settings, does anyone know how to in android? I don&#x27;t know why an app should be able to override my brightness setting when it feels like, if I have it at a certain brightness it&#x27;s because I want it there. I don&#x27;t care how the uploader recorded it it shouldn&#x27;t make my phone brighter</p>
+<p><a href="https://www.reddit.com/r/AndroidQuestions/comments/1ydqz8h/stop_instagram_from_overriding_my_brightness/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

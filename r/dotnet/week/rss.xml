@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/dotnet: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/dotnet/top/?t=week</link>
+    <description>The highest-scoring posts on r/dotnet over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/dotnet</category>
+    <lastBuildDate>Sat, 02 Jan 2027 17:38:10 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/dotnet/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Am I the only one who thinks C# 12 primary constructors on regular classes are a bit overrated?</title>
+      <link>https://www.reddit.com/r/dotnet/comments/1yvefp2/am_i_the_only_one_who_thinks_c_12_primary/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/dotnet/comments/1yvefp2/am_i_the_only_one_who_thinks_c_12_primary/</guid>
+      <comments>https://www.reddit.com/r/dotnet/comments/1yvefp2/am_i_the_only_one_who_thinks_c_12_primary/</comments>
+      <pubDate>Mon, 28 Dec 2026 06:27:08 +0000</pubDate>
+      <dc:creator>u/hirebirhan</dc:creator>
+      <description>They look super clean, and I love them on record types. But in real-world classes, you can accidentally reassign your injected dependencies since captured params aren't readonly. And the moment you add a private readonly field to keep things safe, you're right back to writing the exact boilerplate you were trying to avoid.
+
+Anyone else still sticking with traditional constructors, or have you fully converted?</description>
+      <content:encoded><![CDATA[<p>They look super clean, and I love them on record types. But in real-world classes, you can accidentally reassign your injected dependencies since captured params aren&#x27;t readonly. And the moment you add a private readonly field to keep things safe, you&#x27;re right back to writing the exact boilerplate you were trying to avoid.</p>
+<p>Anyone else still sticking with traditional constructors, or have you fully converted?</p>
+<p><a href="https://www.reddit.com/r/dotnet/comments/1yvefp2/am_i_the_only_one_who_thinks_c_12_primary/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What is the greatest feature in .NET/C#?</title>
+      <link>https://www.reddit.com/r/dotnet/comments/1yuzolv/what_is_the_greatest_feature_in_netc/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/dotnet/comments/1yuzolv/what_is_the_greatest_feature_in_netc/</guid>
+      <comments>https://www.reddit.com/r/dotnet/comments/1yuzolv/what_is_the_greatest_feature_in_netc/</comments>
+      <pubDate>Sun, 27 Dec 2026 18:45:32 +0000</pubDate>
+      <dc:creator>u/slava-mi</dc:creator>
+      <description>My personal top:
+
+Roslyn (Source Generators + Analyzers)
+
+Roslyn (Source Generators + Analyzers)
+
+Patterns matching
+
+Patterns matching
+
+Expression Trees
+
+Expression Trees
+
+Span&lt;T&gt; and ref struct
+
+Span&lt;T&gt; and ref struct
+
+What is yours?</description>
+      <content:encoded><![CDATA[<p>My personal top:</p>
+<p>Roslyn (Source Generators + Analyzers)</p>
+<p>Roslyn (Source Generators + Analyzers)</p>
+<p>Patterns matching</p>
+<p>Patterns matching</p>
+<p>Expression Trees</p>
+<p>Expression Trees</p>
+<p>Span&lt;T&gt; and ref struct</p>
+<p>Span&lt;T&gt; and ref struct</p>
+<p>What is yours?</p>
+<p><a href="https://www.reddit.com/r/dotnet/comments/1yuzolv/what_is_the_greatest_feature_in_netc/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>MassTransit is collecting YOUR data</title>
+      <link>https://www.reddit.com/r/dotnet/comments/1yy0ojf/masstransit_is_collecting_your_data/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/dotnet/comments/1yy0ojf/masstransit_is_collecting_your_data/</guid>
+      <comments>https://www.reddit.com/r/dotnet/comments/1yy0ojf/masstransit_is_collecting_your_data/</comments>
+      <pubDate>Thu, 31 Dec 2026 10:10:36 +0000</pubDate>
+      <dc:creator>u/WheelRich</dc:creator>
+      <description>Recently upgraded to MassTransit 9, licence paid.
+
+I was disappointed to discover a 'new' feature that is enabled by default (since 8.4) for collecting 'anonymous' telemetry data.
+
+https://masstransit.massient.com/reference/usage-telemetry
+
+This is not acceptable. I would expect a feature like this to be disabled by default and opting in should be an explicit, deliberate and conscious decision.
+
+It may be basic configuration data, but it is MY data.
+
+&lt;/rant&gt;
+
+EDIT: Corrected 'opt-in' wording</description>
+      <content:encoded><![CDATA[<p>Recently upgraded to MassTransit 9, licence paid.</p>
+<p>I was disappointed to discover a &#x27;new&#x27; feature that is enabled by default (since 8.4) for collecting &#x27;anonymous&#x27; telemetry data.</p>
+<p>https://masstransit.massient.com/reference/usage-telemetry</p>
+<p>This is not acceptable. I would expect a feature like this to be disabled by default and opting in should be an explicit, deliberate and conscious decision.</p>
+<p>It may be basic configuration data, but it is MY data.</p>
+<p>&lt;/rant&gt;</p>
+<p>EDIT: Corrected &#x27;opt-in&#x27; wording</p>
+<p><a href="https://www.reddit.com/r/dotnet/comments/1yy0ojf/masstransit_is_collecting_your_data/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>MediatR is a Trojan horse for the Service Locator anti-pattern (and hides cyclic dependencies)</title>
+      <link>https://www.reddit.com/r/dotnet/comments/1yvsxoh/mediatr_is_a_trojan_horse_for_the_service_locator/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/dotnet/comments/1yvsxoh/mediatr_is_a_trojan_horse_for_the_service_locator/</guid>
+      <comments>https://www.reddit.com/r/dotnet/comments/1yvsxoh/mediatr_is_a_trojan_horse_for_the_service_locator/</comments>
+      <pubDate>Mon, 28 Dec 2026 18:26:30 +0000</pubDate>
+      <dc:creator>u/SmallSpecialist5389</dc:creator>
+      <description>Twenty years ago, the .NET community pretty much agreed that Service Locator (IServiceProvider injected everywhere or some static class having all the dependencies) is an anti-pattern. It hides real dependencies, flattens a clean layered pyramid into a tangled graph, and turns startup wiring errors into runtime bugs.Somehow a few years ago, MediatR became the default "Clean Architecture" template, even though for most CRUD apps, injecting ISender everywhere is just Service Locator wearing a CQRS mask.
+
+Two things bother me most when ISender is used across the service layer:
+
+First, every class ends up depending on a single god-interface (ISender). You can't look at a constructor anymore and see that it needs IOrderService and IBillingService, and F12 (Go to Definition) stops dead at Send().
+
+Second, it silently allows cyclic dependencies at any level. With normal constructor DI, if ServiceA and ServiceB depend on each other, the container blows up immediately on startup and forces you to fix your layering. With ISender, HandlerA can call Send(new QueryB()) and HandlerB can call Send(new QueryA()) with zero compile-time or startup checks until you hit infinite recursion at runtime. Your clean pyramid structure erodes fast.
+
+To be fair, MediatR does have valid use cases. It works great for Console App / CLI command routing, or as a thin top-level orchestrator when you genuinely need decoupled fan-out (INotification). The mistake is letting ISender leak down into your business logic. Keep it strictly at the top entry boundary, and keep all actual business logic in a strict, strongly typed dependency pyramid underneath.
+
+Curious where people stand on this now, especially after MediatR went commercial - are teams still defaulting to it everywhere, or moving back to plain interfaces and explicit DI?</description>
+      <content:encoded><![CDATA[<p>Twenty years ago, the .NET community pretty much agreed that Service Locator (IServiceProvider injected everywhere or some static class having all the dependencies) is an anti-pattern. It hides real dependencies, flattens a clean layered pyramid into a tangled graph, and turns startup wiring errors into runtime bugs.Somehow a few years ago, MediatR became the default &quot;Clean Architecture&quot; template, even though for most CRUD apps, injecting ISender everywhere is just Service Locator wearing a CQRS mask.</p>
+<p>Two things bother me most when ISender is used across the service layer:</p>
+<p>First, every class ends up depending on a single god-interface (ISender). You can&#x27;t look at a constructor anymore and see that it needs IOrderService and IBillingService, and F12 (Go to Definition) stops dead at Send().</p>
+<p>Second, it silently allows cyclic dependencies at any level. With normal constructor DI, if ServiceA and ServiceB depend on each other, the container blows up immediately on startup and forces you to fix your layering. With ISender, HandlerA can call Send(new QueryB()) and HandlerB can call Send(new QueryA()) with zero compile-time or startup checks until you hit infinite recursion at runtime. Your clean pyramid structure erodes fast.</p>
+<p>To be fair, MediatR does have valid use cases. It works great for Console App / CLI command routing, or as a thin top-level orchestrator when you genuinely need decoupled fan-out (INotification). The mistake is letting ISender leak down into your business logic. Keep it strictly at the top entry boundary, and keep all actual business logic in a strict, strongly typed dependency pyramid underneath.</p>
+<p>Curious where people stand on this now, especially after MediatR went commercial - are teams still defaulting to it everywhere, or moving back to plain interfaces and explicit DI?</p>
+<p><a href="https://www.reddit.com/r/dotnet/comments/1yvsxoh/mediatr_is_a_trojan_horse_for_the_service_locator/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Odinson: a C# JSON serializer that beats Rust's serde_json in 14 of 16 tests and annihilates System.Text.Json in speed and size</title>
+      <link>https://www.reddit.com/r/dotnet/comments/1yzh5ev/odinson_a_c_json_serializer_that_beats_rusts/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/dotnet/comments/1yzh5ev/odinson_a_c_json_serializer_that_beats_rusts/</guid>
+      <comments>https://www.reddit.com/r/dotnet/comments/1yzh5ev/odinson_a_c_json_serializer_that_beats_rusts/</comments>
+      <pubDate>Sat, 02 Jan 2027 07:26:29 +0000</pubDate>
+      <dc:creator>u/zionsati</dc:creator>
+      <category>Promotion</category>
+      <description>I only wrote this because System.Text.Json was too fat.
+
+If you've read the NetWasm docs, you've seen the awkward disclaimer we've always had to carry: use System.Text.Json and your wasm gets pretty big. I've been trying to fix that in the compiler since v0.1.0. Months of trimming, and it never got anywhere near small enough.
+
+So I gave up on trimming it and wrote my own JSON serializer instead.
+
+[Json]
+public partial record Order(int Id, string Customer, decimal Total);
+
+Order? order = Order.FromJson(utf8Bytes);
+string? json = order?.ToJson();
+
+That's the whole API for most people. No options object, no context class, no reflection. A source generator writes plain C# for exactly the types you mark.
+
+A WebAssembly app with 30 JSON types went from 4,371 KB to 838 KB. Job done.
+
+Then I timed it. And no, this isn't only for WebAssembly. This is ordinary .NET 11 on an Intel i7 7820HQ (my old laptop), in microseconds, lower is better:
+
+I ran the same eight on an Apple M1 Max. Over both machines:
+
+System.Text.Json: 16 wins out of 16, by 1.9 to 3.7 times. That's against its source generated mode, not reflection.
+
+System.Text.Json: 16 wins out of 16, by 1.9 to 3.7 times. That's against its source generated mode, not reflection.
+
+serde_json: 14 out of 16, by up to 2.6 times. It beat me by about 8% at writing the catalog on Intel and at reading it on the M1.
+
+serde_json: 14 out of 16, by up to 2.6 times. It beat me by about 8% at writing the catalog on Intel and at reading it on the M1.
+
+sonic-rs: 11 out of 16. It uses SIMD everywhere and it's seriously good. It's the one I'm chasing now.
+
+sonic-rs: 11 out of 16. It uses SIMD everywhere and it's seriously good. It's the one I'm chasing now.
+
+Before you ask:
+
+Is it fair to Rust? I tried. Release build, fat LTO, target-cpu=native, mimalloc. Every library fills the same types and has to end up with the same data. The .NET numbers are after warm-up, with the garbage collector's time included.
+
+Is it fair to Rust? I tried. Release build, fat LTO, target-cpu=native, mimalloc. Every library fills the same types and has to end up with the same data. The .NET numbers are after warm-up, with the garbage collector's time included.
+
+Why are the tweets 632 KB in and 82 KB out? Twitter's file is full of fields the program doesn't want. All four libraries skip those when reading, and write only what they kept.
+
+Why are the tweets 632 KB in and 82 KB out? Twitter's file is full of fields the program doesn't want. All four libraries skip those when reading, and write only what they kept.
+
+What it doesn't do: it needs .NET 10 or later, your types have to be known at build time, and it doesn't have every option System.Text.Json has. If you need object members or runtime types, stay where you are.
+
+MIT licensed, and the benchmark is in the repo: https://github.com/zion-sati/Odinson
+
+p.s Sekiban (an event sourcing and CQRS framework for .NET) author tested it and it gave them a 34% boost in performance just by swapping out STJ!</description>
+      <content:encoded><![CDATA[<p>I only wrote this because System.Text.Json was too fat.</p>
+<p>If you&#x27;ve read the NetWasm docs, you&#x27;ve seen the awkward disclaimer we&#x27;ve always had to carry: use System.Text.Json and your wasm gets pretty big. I&#x27;ve been trying to fix that in the compiler since v0.1.0. Months of trimming, and it never got anywhere near small enough.</p>
+<p>So I gave up on trimming it and wrote my own JSON serializer instead.</p>
+<p>[Json]
+public partial record Order(int Id, string Customer, decimal Total);</p>
+<p>Order? order = Order.FromJson(utf8Bytes);
+string? json = order?.ToJson();</p>
+<p>That&#x27;s the whole API for most people. No options object, no context class, no reflection. A source generator writes plain C# for exactly the types you mark.</p>
+<p>A WebAssembly app with 30 JSON types went from 4,371 KB to 838 KB. Job done.</p>
+<p>Then I timed it. And no, this isn&#x27;t only for WebAssembly. This is ordinary .NET 11 on an Intel i7 7820HQ (my old laptop), in microseconds, lower is better:</p>
+<p>I ran the same eight on an Apple M1 Max. Over both machines:</p>
+<p>System.Text.Json: 16 wins out of 16, by 1.9 to 3.7 times. That&#x27;s against its source generated mode, not reflection.</p>
+<p>System.Text.Json: 16 wins out of 16, by 1.9 to 3.7 times. That&#x27;s against its source generated mode, not reflection.</p>
+<p>serde_json: 14 out of 16, by up to 2.6 times. It beat me by about 8% at writing the catalog on Intel and at reading it on the M1.</p>
+<p>serde_json: 14 out of 16, by up to 2.6 times. It beat me by about 8% at writing the catalog on Intel and at reading it on the M1.</p>
+<p>sonic-rs: 11 out of 16. It uses SIMD everywhere and it&#x27;s seriously good. It&#x27;s the one I&#x27;m chasing now.</p>
+<p>sonic-rs: 11 out of 16. It uses SIMD everywhere and it&#x27;s seriously good. It&#x27;s the one I&#x27;m chasing now.</p>
+<p>Before you ask:</p>
+<p>Is it fair to Rust? I tried. Release build, fat LTO, target-cpu=native, mimalloc. Every library fills the same types and has to end up with the same data. The .NET numbers are after warm-up, with the garbage collector&#x27;s time included.</p>
+<p>Is it fair to Rust? I tried. Release build, fat LTO, target-cpu=native, mimalloc. Every library fills the same types and has to end up with the same data. The .NET numbers are after warm-up, with the garbage collector&#x27;s time included.</p>
+<p>Why are the tweets 632 KB in and 82 KB out? Twitter&#x27;s file is full of fields the program doesn&#x27;t want. All four libraries skip those when reading, and write only what they kept.</p>
+<p>Why are the tweets 632 KB in and 82 KB out? Twitter&#x27;s file is full of fields the program doesn&#x27;t want. All four libraries skip those when reading, and write only what they kept.</p>
+<p>What it doesn&#x27;t do: it needs .NET 10 or later, your types have to be known at build time, and it doesn&#x27;t have every option System.Text.Json has. If you need object members or runtime types, stay where you are.</p>
+<p>MIT licensed, and the benchmark is in the repo: https://github.com/zion-sati/Odinson</p>
+<p>p.s Sekiban (an event sourcing and CQRS framework for .NET) author tested it and it gave them a 34% boost in performance just by swapping out STJ!</p>
+<p><a href="https://www.reddit.com/r/dotnet/comments/1yzh5ev/odinson_a_c_json_serializer_that_beats_rusts/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Here 7 open source C# libraries for AI agents so you don't have to build it again</title>
+      <link>https://www.reddit.com/r/dotnet/comments/1yuw2i5/here_7_open_source_c_libraries_for_ai_agents_so/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/dotnet/comments/1yuw2i5/here_7_open_source_c_libraries_for_ai_agents_so/</guid>
+      <comments>https://www.reddit.com/r/dotnet/comments/1yuw2i5/here_7_open_source_c_libraries_for_ai_agents_so/</comments>
+      <pubDate>Sun, 27 Dec 2026 16:14:39 +0000</pubDate>
+      <dc:creator>u/csharp-agent</dc:creator>
+      <category>Promotion</category>
+      <description>Here 7 open source C# libraries for AI agents so you don't have to build it again</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/acbx0ussm4ai1.png" alt="Here 7 open source C# libraries for AI agents so you don&#x27;t have to build it again"></p>
+<p><a href="https://www.reddit.com/r/dotnet/comments/1yuw2i5/here_7_open_source_c_libraries_for_ai_agents_so/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/acbx0ussm4ai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/acbx0ussm4ai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/acbx0ussm4ai1.png"/>
+    </item>
+    <item>
+      <title>I made a library that runs WinForms apps in the terminal, using the same forms, designer files and event handlers</title>
+      <link>https://www.reddit.com/r/dotnet/comments/1yucs7k/i_made_a_library_that_runs_winforms_apps_in_the/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/dotnet/comments/1yucs7k/i_made_a_library_that_runs_winforms_apps_in_the/</guid>
+      <comments>https://www.reddit.com/r/dotnet/comments/1yucs7k/i_made_a_library_that_runs_winforms_apps_in_the/</comments>
+      <pubDate>Sat, 26 Dec 2026 22:52:23 +0000</pubDate>
+      <dc:creator>u/sailorcm</dc:creator>
+      <category>Promotion</category>
+      <description>I made a library that runs WinForms apps in the terminal, using the same forms, designer files and event handlers</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/BRUNOsys-UG/TextForms">github.com</a></p>
+<p><a href="https://www.reddit.com/r/dotnet/comments/1yucs7k/i_made_a_library_that_runs_winforms_apps_in_the/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>So what is the real (almost) demand for C#? and why we are talking about Rust?</title>
+      <link>https://www.reddit.com/r/dotnet/comments/1yvjoxm/so_what_is_the_real_almost_demand_for_c_and_why/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/dotnet/comments/1yvjoxm/so_what_is_the_real_almost_demand_for_c_and_why/</guid>
+      <comments>https://www.reddit.com/r/dotnet/comments/1yvjoxm/so_what_is_the_real_almost_demand_for_c_and_why/</comments>
+      <pubDate>Mon, 28 Dec 2026 11:45:26 +0000</pubDate>
+      <dc:creator>u/csharp-agent</dc:creator>
+      <description>So what is the real (almost) demand for C#? and why we are talking about Rust?</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/okzri035aaai1.png" alt="So what is the real (almost) demand for C#? and why we are talking about Rust?"></p>
+<p><a href="https://www.reddit.com/r/dotnet/comments/1yvjoxm/so_what_is_the_real_almost_demand_for_c_and_why/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/okzri035aaai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/okzri035aaai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/okzri035aaai1.png"/>
+    </item>
+    <item>
+      <title>What feature in .NET/C# are you still missing?</title>
+      <link>https://www.reddit.com/r/dotnet/comments/1yvljlg/what_feature_in_netc_are_you_still_missing/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/dotnet/comments/1yvljlg/what_feature_in_netc_are_you_still_missing/</guid>
+      <comments>https://www.reddit.com/r/dotnet/comments/1yvljlg/what_feature_in_netc_are_you_still_missing/</comments>
+      <pubDate>Mon, 28 Dec 2026 13:22:37 +0000</pubDate>
+      <dc:creator>u/slava-mi</dc:creator>
+      <description>Yesterday we discussed what features we love, so it's only fair to ask the opposite: what features are we still missing?
+
+So, here is my list (hard part):
+
+Traits
+
+Traits
+
+Anonymous unions - User | NotFound
+
+Anonymous unions - User | NotFound
+
+Better register allocation in RyuJIT
+
+Better register allocation in RyuJIT
+
+Protobuf as a first-class citizen
+
+Protobuf as a first-class citizen
+
+Explicit bounds-check opt-out: array[index!]
+
+Explicit bounds-check opt-out: array[index!]
+
+What is yours?</description>
+      <content:encoded><![CDATA[<p>Yesterday we discussed what features we love, so it&#x27;s only fair to ask the opposite: what features are we still missing?</p>
+<p>So, here is my list (hard part):</p>
+<p>Traits</p>
+<p>Traits</p>
+<p>Anonymous unions - User | NotFound</p>
+<p>Anonymous unions - User | NotFound</p>
+<p>Better register allocation in RyuJIT</p>
+<p>Better register allocation in RyuJIT</p>
+<p>Protobuf as a first-class citizen</p>
+<p>Protobuf as a first-class citizen</p>
+<p>Explicit bounds-check opt-out: array[index!]</p>
+<p>Explicit bounds-check opt-out: array[index!]</p>
+<p>What is yours?</p>
+<p><a href="https://www.reddit.com/r/dotnet/comments/1yvljlg/what_feature_in_netc_are_you_still_missing/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>The most beautifully designed WinUI app?</title>
+      <link>https://www.reddit.com/r/dotnet/comments/1yx11vn/the_most_beautifully_designed_winui_app/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/dotnet/comments/1yx11vn/the_most_beautifully_designed_winui_app/</guid>
+      <comments>https://www.reddit.com/r/dotnet/comments/1yx11vn/the_most_beautifully_designed_winui_app/</comments>
+      <pubDate>Wed, 30 Dec 2026 04:36:27 +0000</pubDate>
+      <dc:creator>u/alzearafat</dc:creator>
+      <description>Hi everyone,
+
+I'm a UI/UX designer learning Native Windows development (WinUI) and looking for inspiration. What do you think is the most beautifully designed WinUI app out there? I need to know the highest bar any native Windows app can visually achieve.
+
+I think the new XBOX app is beautiful, but to be honest, I'm not sure it's native or Rust-based/GPUI lol. I'm only interested in .NET.
+
+Thanks!</description>
+      <content:encoded><![CDATA[<p>Hi everyone,</p>
+<p>I&#x27;m a UI/UX designer learning Native Windows development (WinUI) and looking for inspiration. What do you think is the most beautifully designed WinUI app out there? I need to know the highest bar any native Windows app can visually achieve.</p>
+<p>I think the new XBOX app is beautiful, but to be honest, I&#x27;m not sure it&#x27;s native or Rust-based/GPUI lol. I&#x27;m only interested in .NET.</p>
+<p>Thanks!</p>
+<p><a href="https://www.reddit.com/r/dotnet/comments/1yx11vn/the_most_beautifully_designed_winui_app/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

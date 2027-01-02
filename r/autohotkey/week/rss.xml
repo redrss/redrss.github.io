@@ -1,0 +1,658 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/AutoHotkey: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/AutoHotkey/top/?t=week</link>
+    <description>The highest-scoring posts on r/AutoHotkey over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/AutoHotkey</category>
+    <lastBuildDate>Sat, 02 Jan 2027 05:10:14 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/autohotkey/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>I finally did it! Just automated 3 hours of my work-from-home job every day.</title>
+      <link>https://www.reddit.com/r/AutoHotkey/comments/1yutvk0/i_finally_did_it_just_automated_3_hours_of_my/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AutoHotkey/comments/1yutvk0/i_finally_did_it_just_automated_3_hours_of_my/</guid>
+      <comments>https://www.reddit.com/r/AutoHotkey/comments/1yutvk0/i_finally_did_it_just_automated_3_hours_of_my/</comments>
+      <pubDate>Sun, 27 Dec 2026 14:37:59 +0000</pubDate>
+      <dc:creator>u/LonNosiop</dc:creator>
+      <category>General Question</category>
+      <description>I've been stuck on a 14-month project where I have to gather fleet equipment info from two different places and then make sure the entries in source B align with those in source A within a database. I started off with a few basic shortcuts for clicking, copying, and pasting. Then I linked them with some if WinActive and WinWaitActive commands, plus added actions to skip to the next line if something goes wrong. There’s still a bunch of manual work and some tricky parts that require thought, but the grind is mostly gone! Now, I can dedicate hours each day to learning new scripting languages, doing household chores, or just chilling with a nap or some video games when I want!
+
+I really appreciate this community for all the support over the last couple of years. AHK is incredible, and I'm so thankful I stumbled upon it!
+
+For anyone thinking about doing something similar: just a heads up, keep this to yourself. Seriously, don’t bring it up with your coworkers or boss. They probably won’t take it well and you definitely won’t see any financial rewards. I learned that the hard way last time. It’s better to use that extra time to improve your work-life balance or pick up new skills.</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve been stuck on a 14-month project where I have to gather fleet equipment info from two different places and then make sure the entries in source B align with those in source A within a database. I started off with a few basic shortcuts for clicking, copying, and pasting. Then I linked them with some if WinActive and WinWaitActive commands, plus added actions to skip to the next line if something goes wrong. There’s still a bunch of manual work and some tricky parts that require thought, but the grind is mostly gone! Now, I can dedicate hours each day to learning new scripting languages, doing household chores, or just chilling with a nap or some video games when I want!</p>
+<p>I really appreciate this community for all the support over the last couple of years. AHK is incredible, and I&#x27;m so thankful I stumbled upon it!</p>
+<p>For anyone thinking about doing something similar: just a heads up, keep this to yourself. Seriously, don’t bring it up with your coworkers or boss. They probably won’t take it well and you definitely won’t see any financial rewards. I learned that the hard way last time. It’s better to use that extra time to improve your work-life balance or pick up new skills.</p>
+<p><a href="https://www.reddit.com/r/AutoHotkey/comments/1yutvk0/i_finally_did_it_just_automated_3_hours_of_my/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>v2.0.36 has released</title>
+      <link>https://www.reddit.com/r/AutoHotkey/comments/1ywgo70/v2036_has_released/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AutoHotkey/comments/1ywgo70/v2036_has_released/</guid>
+      <comments>https://www.reddit.com/r/AutoHotkey/comments/1ywgo70/v2036_has_released/</comments>
+      <pubDate>Tue, 29 Dec 2026 13:58:45 +0000</pubDate>
+      <dc:creator>u/UndeadPacer1987</dc:creator>
+      <category>Resource</category>
+      <description>Download: https://www.autohotkey.com/download/ahk-v2.exe
+
+Fixed StatusBarGetText/Wait crashing if the bar part is owner-drawn.Fixed undefined behavior or crashes on exit if a Menu is referenced only by its item's callback.Fixed undefined behavior or crashes in Format when:
+
+A width/precision specifier exceeds 2**31.
+
+A width/precision specifier exceeds 2**31.
+
+Total length exceeds 2**31 characters on x64 or 2**31-1 characters on x86.
+
+Total length exceeds 2**31 characters on x64 or 2**31-1 characters on x86.
+
+The precision specifier for an integer exceeds the available memory (4 bytes per digit). There is now an upper limit of 256 digits to guarantee safe behavior in low memory conditions. This applies only when the type specifier is any of "diouxX". It does not apply to the width specifier.
+
+The precision specifier for an integer exceeds the available memory (4 bytes per digit). There is now an upper limit of 256 digits to guarantee safe behavior in low memory conditions. This applies only when the type specifier is any of "diouxX". It does not apply to the width specifier.
+
+Fixes contributed by HotKeyIt in PR #393:
+
+Fixed file functions using an undefined path if GetFullPathName fails, such as if the path is too long or consists of only spaces. This affected FileCopy, FileMove, DirMove, DirCopy, DirDelete, FileRecycle, FileCreateShortcut, FileInstall, TraySetIcon, #Include and the Ini functions.Fixed RegDeleteKey failing if a subkey's name has 255 characters.Fixed RegCreateKey() overwriting the current value of a registry loop (and potentially crashing).Fixed SoundGetName crashing if the component's index is 0 (which is invalid).Fixed a memory leak in the Sound functions when searching for a component by name.Fixed StatusBarWait leaking a process handle and memory if the text matched or the wait timed out.Fixed StatusBarWait to throw instead of returning 1 if the text couldn't be read.Fixed ComObjConnect to release the event sink immediately if connecting fails, so that subsequent attempts are not silently ignored.Fixed ImageSearch destroying the icon of "HICON:*handle", and not deleting the temporary bitmap created from the icon.Fixed ControlGetItems writing one character past the end of its buffer if the control returned a string longer than expected.Fixed Drive functions to not accept "ax\" as a drive letter.Fixed a buffer overrun in the Drive functions when the path is exactly 259 characters.Fixed A_Clipboard containing undefined characters after a file name if it exceeds 998 characters.Fixed Shutdown leaking a token handle.Fixed DirSelect leaking memory if a root directory is specified or the dialog is cancelled.Fixed LoadPicture loading and not freeing gdiplus.dll if the image had already been loaded by other means.Fixed Round overflowing a buffer if the result has more than 255 characters.Fixed Min and Max not properly validating the type of each parameter after the first parameter.Fixed SubStr, StrReplace and RegExReplace returning a pointer to volatile stack memory if the haystack is a number which isn't in a variable and no replacements are made.Fixed SplitPath reading past the end of the input string if it is empty.Fixed FileRead returning no value for text larger than 2 GB.Fixed OnMessage and similar functions skipping a callback if one callback added and removed another callback.Fixed Gui events allowing a second thread after a callback removes itself.Fixed crashes when a Gui is destroyed by one of its own events or messages.Fixed static variable initializers being evaluated more than once if used as the target of a gotoor break out of a nested loop above it, or if the function had called itself in a loop above it.Fixed a crash at load time if a fat arrow function has a non-constant parameter default. This happened if the statement which contains the function is directly under If/Else/Loop or similar (without braces) or is the condition of else if.Fixed CallbackCreate erroneously releasing the function if ParamCount exceeds 31 on x86 (immediately prior to throwing the expected error).Fixed Sort crashing or mixing up options if its sorting callback recursively calls Sort.Fixed a dangling pointer after a temporary breakpoint is hit in a fat arrow function.Fixed use of freed memory if __Delete is called at exit and a reference to a global or static variable had been taken with &amp;amp;var.
+
+lexikos cooked again. 👀</description>
+      <content:encoded><![CDATA[<p>Download: https://www.autohotkey.com/download/ahk-v2.exe</p>
+<p>Fixed StatusBarGetText/Wait crashing if the bar part is owner-drawn.Fixed undefined behavior or crashes on exit if a Menu is referenced only by its item&#x27;s callback.Fixed undefined behavior or crashes in Format when:</p>
+<p>A width/precision specifier exceeds 2**31.</p>
+<p>A width/precision specifier exceeds 2**31.</p>
+<p>Total length exceeds 2**31 characters on x64 or 2**31-1 characters on x86.</p>
+<p>Total length exceeds 2**31 characters on x64 or 2**31-1 characters on x86.</p>
+<p>The precision specifier for an integer exceeds the available memory (4 bytes per digit). There is now an upper limit of 256 digits to guarantee safe behavior in low memory conditions. This applies only when the type specifier is any of &quot;diouxX&quot;. It does not apply to the width specifier.</p>
+<p>The precision specifier for an integer exceeds the available memory (4 bytes per digit). There is now an upper limit of 256 digits to guarantee safe behavior in low memory conditions. This applies only when the type specifier is any of &quot;diouxX&quot;. It does not apply to the width specifier.</p>
+<p>Fixes contributed by HotKeyIt in PR #393:</p>
+<p>Fixed file functions using an undefined path if GetFullPathName fails, such as if the path is too long or consists of only spaces. This affected FileCopy, FileMove, DirMove, DirCopy, DirDelete, FileRecycle, FileCreateShortcut, FileInstall, TraySetIcon, #Include and the Ini functions.Fixed RegDeleteKey failing if a subkey&#x27;s name has 255 characters.Fixed RegCreateKey() overwriting the current value of a registry loop (and potentially crashing).Fixed SoundGetName crashing if the component&#x27;s index is 0 (which is invalid).Fixed a memory leak in the Sound functions when searching for a component by name.Fixed StatusBarWait leaking a process handle and memory if the text matched or the wait timed out.Fixed StatusBarWait to throw instead of returning 1 if the text couldn&#x27;t be read.Fixed ComObjConnect to release the event sink immediately if connecting fails, so that subsequent attempts are not silently ignored.Fixed ImageSearch destroying the icon of &quot;HICON:*handle&quot;, and not deleting the temporary bitmap created from the icon.Fixed ControlGetItems writing one character past the end of its buffer if the control returned a string longer than expected.Fixed Drive functions to not accept &quot;ax\&quot; as a drive letter.Fixed a buffer overrun in the Drive functions when the path is exactly 259 characters.Fixed A_Clipboard containing undefined characters after a file name if it exceeds 998 characters.Fixed Shutdown leaking a token handle.Fixed DirSelect leaking memory if a root directory is specified or the dialog is cancelled.Fixed LoadPicture loading and not freeing gdiplus.dll if the image had already been loaded by other means.Fixed Round overflowing a buffer if the result has more than 255 characters.Fixed Min and Max not properly validating the type of each parameter after the first parameter.Fixed SubStr, StrReplace and RegExReplace returning a pointer to volatile stack memory if the haystack is a number which isn&#x27;t in a variable and no replacements are made.Fixed SplitPath reading past the end of the input string if it is empty.Fixed FileRead returning no value for text larger than 2 GB.Fixed OnMessage and similar functions skipping a callback if one callback added and removed another callback.Fixed Gui events allowing a second thread after a callback removes itself.Fixed crashes when a Gui is destroyed by one of its own events or messages.Fixed static variable initializers being evaluated more than once if used as the target of a gotoor break out of a nested loop above it, or if the function had called itself in a loop above it.Fixed a crash at load time if a fat arrow function has a non-constant parameter default. This happened if the statement which contains the function is directly under If/Else/Loop or similar (without braces) or is the condition of else if.Fixed CallbackCreate erroneously releasing the function if ParamCount exceeds 31 on x86 (immediately prior to throwing the expected error).Fixed Sort crashing or mixing up options if its sorting callback recursively calls Sort.Fixed a dangling pointer after a temporary breakpoint is hit in a fat arrow function.Fixed use of freed memory if __Delete is called at exit and a reference to a global or static variable had been taken with &amp;amp;var.</p>
+<p>lexikos cooked again. 👀</p>
+<p><a href="https://www.reddit.com/r/AutoHotkey/comments/1ywgo70/v2036_has_released/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What's the smallest script you use every single day?</title>
+      <link>https://www.reddit.com/r/AutoHotkey/comments/1yve9j1/whats_the_smallest_script_you_use_every_single_day/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AutoHotkey/comments/1yve9j1/whats_the_smallest_script_you_use_every_single_day/</guid>
+      <comments>https://www.reddit.com/r/AutoHotkey/comments/1yve9j1/whats_the_smallest_script_you_use_every_single_day/</comments>
+      <pubDate>Mon, 28 Dec 2026 06:17:13 +0000</pubDate>
+      <dc:creator>u/Unlucky-Drink-4454</dc:creator>
+      <category>Meta / Discussion</category>
+      <description>The tiny one, a few lines at most, that you'd miss within an hour if it stopped running. Post the code if it's short.</description>
+      <content:encoded><![CDATA[<p>The tiny one, a few lines at most, that you&#x27;d miss within an hour if it stopped running. Post the code if it&#x27;s short.</p>
+<p><a href="https://www.reddit.com/r/AutoHotkey/comments/1yve9j1/whats_the_smallest_script_you_use_every_single_day/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Unified Assist based on AHK V2</title>
+      <link>https://www.reddit.com/r/AutoHotkey/comments/1ytv8n7/unified_assist_based_on_ahk_v2/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AutoHotkey/comments/1ytv8n7/unified_assist_based_on_ahk_v2/</guid>
+      <comments>https://www.reddit.com/r/AutoHotkey/comments/1ytv8n7/unified_assist_based_on_ahk_v2/</comments>
+      <pubDate>Sat, 26 Dec 2026 07:53:34 +0000</pubDate>
+      <dc:creator>u/rabbit_says</dc:creator>
+      <category>v2 Tool / Script Share</category>
+      <description>So I have been using the ahk v1 for fair amount of years and there were multiple scripts in daily simple automations. Which was fine and cool but why stop why ai can do more.
+
+With the availabilty of the AI I could make or experiement which weren't possible so here I'm presenting Unified Assist V2. V2 is the iteration of my earlier v1 scripts now remde in the v2 and actually nicesly packaged and integrated in one program rather then 10 scripts running.
+
+So the goal is simple, make a automation tool entirely based on the ahk or the built in windows dll / calls. Never duplicate the feature which already exist in another program like Powertoys or Sharex so there won't be any screenshot feature in this.
+
+This tool is to compliment the other tools rather then doing replacing them.
+
+Repo Link: https://github.com/AneesAmjad/Unified-Assist-V2/
+
+Current Modules at this momemt:
+
+Action Chains
+
+Action Chains
+
+Action Palette
+
+Action Palette
+
+Advanced Calculator
+
+Advanced Calculator
+
+Archive Files
+
+Archive Files
+
+Automation
+
+Automation
+
+Clipboard Queue
+
+Clipboard Queue
+
+Explorer Context Menu
+
+Explorer Context Menu
+
+External Run
+
+External Run
+
+File Triage Mode
+
+File Triage Mode
+
+Floater
+
+Floater
+
+Folder Management
+
+Folder Management
+
+Git Sync
+
+Git Sync
+
+GitHub Quick Issue
+
+GitHub Quick Issue
+
+Hot Corners
+
+Hot Corners
+
+Idle Mouse
+
+Idle Mouse
+
+Input Lock
+
+Input Lock
+
+Instant Switching
+
+Instant Switching
+
+Local Al
+
+Local Al
+
+Minimize To Tray
+
+Minimize To Tray
+
+Pie Launcher
+
+Pie Launcher
+
+Quick Access Popup
+
+Quick Access Popup
+
+Quick Capture Inbox
+
+Quick Capture Inbox
+
+Quick Lookup
+
+Quick Lookup
+
+Running Programs
+
+Running Programs
+
+Scroll Anywhere
+
+Scroll Anywhere
+
+Shelf
+
+Shelf
+
+Text Actions
+
+Text Actions
+
+Text Cleanup
+
+Text Cleanup
+
+Text Snippets
+
+Text Snippets
+
+Tree View
+
+Tree View
+
+Wheel Volume
+
+Wheel Volume
+
+Window Dock
+
+Window Dock
+
+Window Management
+
+Window Management</description>
+      <content:encoded><![CDATA[<p>So I have been using the ahk v1 for fair amount of years and there were multiple scripts in daily simple automations. Which was fine and cool but why stop why ai can do more.</p>
+<p>With the availabilty of the AI I could make or experiement which weren&#x27;t possible so here I&#x27;m presenting Unified Assist V2. V2 is the iteration of my earlier v1 scripts now remde in the v2 and actually nicesly packaged and integrated in one program rather then 10 scripts running.</p>
+<p>So the goal is simple, make a automation tool entirely based on the ahk or the built in windows dll / calls. Never duplicate the feature which already exist in another program like Powertoys or Sharex so there won&#x27;t be any screenshot feature in this.</p>
+<p>This tool is to compliment the other tools rather then doing replacing them.</p>
+<p>Repo Link: https://github.com/AneesAmjad/Unified-Assist-V2/</p>
+<p>Current Modules at this momemt:</p>
+<p>Action Chains</p>
+<p>Action Chains</p>
+<p>Action Palette</p>
+<p>Action Palette</p>
+<p>Advanced Calculator</p>
+<p>Advanced Calculator</p>
+<p>Archive Files</p>
+<p>Archive Files</p>
+<p>Automation</p>
+<p>Automation</p>
+<p>Clipboard Queue</p>
+<p>Clipboard Queue</p>
+<p>Explorer Context Menu</p>
+<p>Explorer Context Menu</p>
+<p>External Run</p>
+<p>External Run</p>
+<p>File Triage Mode</p>
+<p>File Triage Mode</p>
+<p>Floater</p>
+<p>Floater</p>
+<p>Folder Management</p>
+<p>Folder Management</p>
+<p>Git Sync</p>
+<p>Git Sync</p>
+<p>GitHub Quick Issue</p>
+<p>GitHub Quick Issue</p>
+<p>Hot Corners</p>
+<p>Hot Corners</p>
+<p>Idle Mouse</p>
+<p>Idle Mouse</p>
+<p>Input Lock</p>
+<p>Input Lock</p>
+<p>Instant Switching</p>
+<p>Instant Switching</p>
+<p>Local Al</p>
+<p>Local Al</p>
+<p>Minimize To Tray</p>
+<p>Minimize To Tray</p>
+<p>Pie Launcher</p>
+<p>Pie Launcher</p>
+<p>Quick Access Popup</p>
+<p>Quick Access Popup</p>
+<p>Quick Capture Inbox</p>
+<p>Quick Capture Inbox</p>
+<p>Quick Lookup</p>
+<p>Quick Lookup</p>
+<p>Running Programs</p>
+<p>Running Programs</p>
+<p>Scroll Anywhere</p>
+<p>Scroll Anywhere</p>
+<p>Shelf</p>
+<p>Shelf</p>
+<p>Text Actions</p>
+<p>Text Actions</p>
+<p>Text Cleanup</p>
+<p>Text Cleanup</p>
+<p>Text Snippets</p>
+<p>Text Snippets</p>
+<p>Tree View</p>
+<p>Tree View</p>
+<p>Wheel Volume</p>
+<p>Wheel Volume</p>
+<p>Window Dock</p>
+<p>Window Dock</p>
+<p>Window Management</p>
+<p>Window Management</p>
+<p><a href="https://www.reddit.com/r/AutoHotkey/comments/1ytv8n7/unified_assist_based_on_ahk_v2/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>AutoHotkey script v1: Is this possible guys. Hold number keys 1–12 for 3 seconds to trigger F1–F12?</title>
+      <link>https://www.reddit.com/r/AutoHotkey/comments/1yxftof/autohotkey_script_v1_is_this_possible_guys_hold/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AutoHotkey/comments/1yxftof/autohotkey_script_v1_is_this_possible_guys_hold/</guid>
+      <comments>https://www.reddit.com/r/AutoHotkey/comments/1yxftof/autohotkey_script_v1_is_this_possible_guys_hold/</comments>
+      <pubDate>Wed, 30 Dec 2026 17:22:12 +0000</pubDate>
+      <dc:creator>u/decru-x</dc:creator>
+      <category>v1 Script Help</category>
+      <description>Hi everyone!
+
+I'm looking for an AutoHotkey script that does the following:
+
+When I press a number key (1–12) normally, it should type the number as usual.
+
+When I press a number key (1–12) normally, it should type the number as usual.
+
+When I hold the number key for 1.5 seconds, it should trigger the corresponding function key instead.
+
+When I hold the number key for 1.5 seconds, it should trigger the corresponding function key instead.
+
+For example:
+
+Tap 1 = 1
+
+Tap 1 = 1
+
+Hold 1 for 1.5 seconds = F1
+
+Hold 1 for 1.5 seconds = F1
+
+Tap 2 = 2
+
+Tap 2 = 2
+
+Hold 2 for 3 seconds = F2
+
+Hold 2 for 3 seconds = F2
+
+And so on, all the way to F12.
+
+And so on, all the way to F12.
+
+Basically, I want the number keys to retain their normal functionality when tapped, but act as function keys when held for 1.5 seconds.
+
+Is this possible with AutoHotkey? If so, could someone help me with a working script?
+
+Thanks in advance!</description>
+      <content:encoded><![CDATA[<p>Hi everyone!</p>
+<p>I&#x27;m looking for an AutoHotkey script that does the following:</p>
+<p>When I press a number key (1–12) normally, it should type the number as usual.</p>
+<p>When I press a number key (1–12) normally, it should type the number as usual.</p>
+<p>When I hold the number key for 1.5 seconds, it should trigger the corresponding function key instead.</p>
+<p>When I hold the number key for 1.5 seconds, it should trigger the corresponding function key instead.</p>
+<p>For example:</p>
+<p>Tap 1 = 1</p>
+<p>Tap 1 = 1</p>
+<p>Hold 1 for 1.5 seconds = F1</p>
+<p>Hold 1 for 1.5 seconds = F1</p>
+<p>Tap 2 = 2</p>
+<p>Tap 2 = 2</p>
+<p>Hold 2 for 3 seconds = F2</p>
+<p>Hold 2 for 3 seconds = F2</p>
+<p>And so on, all the way to F12.</p>
+<p>And so on, all the way to F12.</p>
+<p>Basically, I want the number keys to retain their normal functionality when tapped, but act as function keys when held for 1.5 seconds.</p>
+<p>Is this possible with AutoHotkey? If so, could someone help me with a working script?</p>
+<p>Thanks in advance!</p>
+<p><a href="https://www.reddit.com/r/AutoHotkey/comments/1yxftof/autohotkey_script_v1_is_this_possible_guys_hold/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Windows right click menu one click fix</title>
+      <link>https://www.reddit.com/r/AutoHotkey/comments/1yx8qny/windows_right_click_menu_one_click_fix/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AutoHotkey/comments/1yx8qny/windows_right_click_menu_one_click_fix/</guid>
+      <comments>https://www.reddit.com/r/AutoHotkey/comments/1yx8qny/windows_right_click_menu_one_click_fix/</comments>
+      <pubDate>Wed, 30 Dec 2026 12:12:55 +0000</pubDate>
+      <dc:creator>u/von_Elsewhere</dc:creator>
+      <category>v2 Tool / Script Share</category>
+      <description>This script allows to use the windows and many of its apps right click menus (aka context menus) with a single rmb click. It pops up the menu with a downclick and left clicks on a menu option on upclick.
+
+Some apps don't work with it and heuristic guesses may produce false positives. The script requires you to set up and maintain a group of known right click menu wintitles and a group of wintitles for apps that should use mouse cursor change detection vector. Example groups are included.
+
+You can also rely solely on heuristics if you wish to and expand on those. I tried that first, but eventually came to realize that explicit rclick menu wintitles are the most secure way. Nowadays the heuristics are largely a leftover and a backup for menus that aren't (yet) covered in the list of known rclick menu wintitles. Some apps may still require them to work with this script as not all apps' rclick menu wintitles differ from the main app.
+
+I've been asked to share this a couple of times in the past so I cleaned it up to share here. It's still not the prettiest since it's essentially a working prototype, but it works. Feel free to modify it to your liking.
+
+Depends on MouseIsOver() function that can be found here: https://www.autohotkey.com/docs/v2/lib/_HotIf.htm#ExVolume
+
+/* USE LIKE THIS:
+
+*RButton:: {
+	ContextMenuChooser()
+}
+
+*RButton up:: {
+	Click("R U")
+}
+
+*/
+
+#Include &lt;ContextMenuGroup&gt;
+#Include &lt;MouseIsOver&gt;
+
+ContextMenuChooser() {
+	MouseGetPos(,,&amp;idOnDown)
+	classOnDown := WinGetClass(idOnDown)
+	
+	cursorHasChanged() {
+		MouseGetPos(,,&amp;idOnUp)
+		if WinExist("ahk_group ContextMenuCursorChange ahk_id " idOnDown) { ; Guard the guess based on mouse cursor change because of false positive risks
+			return (WinGetClass(idOnUp) == classOnDown &amp;&amp; A_Cursor != cursorOnDown &amp;&amp; A_Cursor ~= "Arrow|Unknown")
+		}
+	}
+	idHasChanged() {
+		MouseGetPos(,,&amp;idOnUp)
+		return (WinGetProcessName(idOnUp) == WinGetProcessName(idOnDown) &amp;&amp; !WinGetTitle(idOnUp) &amp;&amp; idOnDown != idOnUp)
+	}
+	classHasChanged() {
+		MouseGetPos(,,&amp;idOnUp)
+		return (WinGetClass(idOnUp) != classOnDown &amp;&amp; WinGetProcessName(idOnUp) == WinGetProcessName(idOnDown))
+	}
+	mouseIsOverKnownContextMenu() {
+		SetTitleMatchMode("RegEx")
+		return MouseIsOver("ahk_group ContextMenus")
+	}
+
+	chooseOnRelease() {
+		if (mouseIsOverKnownContextMenu() || classHasChanged() || idHasChanged() || cursorHasChanged()) { ; Try to infer if the cursor is on a right click menu. Change-based guesses can cause false positives.
+			Click() ; Choose an option
+		}
+		else {
+			Send("{Escape}") ; Close the rclick menu if hover on rclick menu can't be determined or guessed
+		}
+		Hotkey("*RButton up", "*RButton up", "On") ; Restore the original right click hotkey functionality
+	}
+
+	tempRmbUpDisable() {
+		Hotkey("*RButton up", (*) =&gt; Hotkey("*RButton up", "*RButton up", "On"), "On") ; Make the next right click do nothing, then restore the original right click functionality for the subsequent right clicks
+	}
+
+	tempRmbUpDisable() ; Prevents double rmb up when the rmb is released
+	cursorOnDown := A_Cursor
+	Send("{Blind}{RButton}") ; Makes the rclick menu appear
+
+	if (KeyWait("RButton", "T0.3")) { ; Return early when only clicked -&gt; normal rclick menu behavior
+		return
+	}
+	
+	Hotkey("*RButton up", (*) =&gt; chooseOnRelease(), "On")
+}
+
+ContextMenuGroup.ahk example:
+
+SetTitleMatchMode("RegEx")
+GroupAdd("ContextMenus", "ahk_class ^#32768$") ; Default Windows context menu
+GroupAdd("ContextMenus", "^Jump List for.*$ ahk_class ^Windows\.UI\.Core\.CoreWindow$ ahk_exe \\ShellExperienceHost.exe$") ; Taskbar Quick Launch icons
+GroupAdd("ContextMenus", "ahk_class ^MozillaDropShadowWindowClass$") ; Firefox
+GroupAdd("ContextMenus", "ahk_class ^UIX:Window$") ; PDF XChange
+GroupAdd("ContextMenus", "ahk_class ^Net UI Tool Window$") ; MS Office
+GroupAdd("ContextMenus", "ahk_class ^WindowsForms10\.Window\..+$ ahk_exe \\TinyWall.exe$") ; TinyWall Tray Menu
+GroupAdd("ContextMenus", "ahk_class ^BUTTERY_TASKBAR_MENU$ ahk_exe \\buttery-taskbar.exe$") ; Buttery Taskbar
+GroupAdd("ContextMenus", "ahk_class ^Qt\d+QWindowPopup(DropShadow)?SaveBits$") ; Telegram, Calibre, qBitTorrent, etc Qt-based apps
+GroupAdd("ContextMenus", "^$ ahk_class ^Chrome_WidgetWin_1$ ahk_exe \\Signal.exe$") ; Signal
+GroupAdd("ContextMenus", "ahk_class ^HwndWrapper\[\w+;;[\d\w-]+\]$") ; pCloud, Proton Drive, ...
+GroupAdd("ContextMenus", "ahk_class ^Xaml_WindowedPopupClass$") ; Windows Calculator
+GroupAdd("ContextMenus", "ahk_class ^gdkWindowTemp$ ahk_exe \\Nicotine\+\.exe$") ; Nicotine+
+GroupAdd("ContextMenus", "^menu$ ahk_class ^JUCE_[\d\w]+$") ; Tray icon menus of apps that use JUCE framework
+
+GroupAdd("ContextMenuCursorChange", "ahk_exe \\Code.exe$") ; VSCode
+GroupAdd("ContextMenuCursorChange", "ahk_exe \\Obsidian.exe$") ; Obsidian
+GroupAdd("ContextMenuCursorChange", "ahk_exe \\Discord.exe$") ; Discord</description>
+      <content:encoded><![CDATA[<p>This script allows to use the windows and many of its apps right click menus (aka context menus) with a single rmb click. It pops up the menu with a downclick and left clicks on a menu option on upclick.</p>
+<p>Some apps don&#x27;t work with it and heuristic guesses may produce false positives. The script requires you to set up and maintain a group of known right click menu wintitles and a group of wintitles for apps that should use mouse cursor change detection vector. Example groups are included.</p>
+<p>You can also rely solely on heuristics if you wish to and expand on those. I tried that first, but eventually came to realize that explicit rclick menu wintitles are the most secure way. Nowadays the heuristics are largely a leftover and a backup for menus that aren&#x27;t (yet) covered in the list of known rclick menu wintitles. Some apps may still require them to work with this script as not all apps&#x27; rclick menu wintitles differ from the main app.</p>
+<p>I&#x27;ve been asked to share this a couple of times in the past so I cleaned it up to share here. It&#x27;s still not the prettiest since it&#x27;s essentially a working prototype, but it works. Feel free to modify it to your liking.</p>
+<p>Depends on MouseIsOver() function that can be found here: https://www.autohotkey.com/docs/v2/lib/_HotIf.htm#ExVolume</p>
+<p>/* USE LIKE THIS:</p>
+<p>*RButton:: {
+	ContextMenuChooser()
+}</p>
+<p>*RButton up:: {
+	Click(&quot;R U&quot;)
+}</p>
+<p>*/</p>
+<p>#Include &lt;ContextMenuGroup&gt;
+#Include &lt;MouseIsOver&gt;</p>
+<p>ContextMenuChooser() {
+	MouseGetPos(,,&amp;idOnDown)
+	classOnDown := WinGetClass(idOnDown)
+	
+	cursorHasChanged() {
+		MouseGetPos(,,&amp;idOnUp)
+		if WinExist(&quot;ahk_group ContextMenuCursorChange ahk_id &quot; idOnDown) { ; Guard the guess based on mouse cursor change because of false positive risks
+			return (WinGetClass(idOnUp) == classOnDown &amp;&amp; A_Cursor != cursorOnDown &amp;&amp; A_Cursor ~= &quot;Arrow|Unknown&quot;)
+		}
+	}
+	idHasChanged() {
+		MouseGetPos(,,&amp;idOnUp)
+		return (WinGetProcessName(idOnUp) == WinGetProcessName(idOnDown) &amp;&amp; !WinGetTitle(idOnUp) &amp;&amp; idOnDown != idOnUp)
+	}
+	classHasChanged() {
+		MouseGetPos(,,&amp;idOnUp)
+		return (WinGetClass(idOnUp) != classOnDown &amp;&amp; WinGetProcessName(idOnUp) == WinGetProcessName(idOnDown))
+	}
+	mouseIsOverKnownContextMenu() {
+		SetTitleMatchMode(&quot;RegEx&quot;)
+		return MouseIsOver(&quot;ahk_group ContextMenus&quot;)
+	}</p>
+<p>chooseOnRelease() {
+		if (mouseIsOverKnownContextMenu() || classHasChanged() || idHasChanged() || cursorHasChanged()) { ; Try to infer if the cursor is on a right click menu. Change-based guesses can cause false positives.
+			Click() ; Choose an option
+		}
+		else {
+			Send(&quot;{Escape}&quot;) ; Close the rclick menu if hover on rclick menu can&#x27;t be determined or guessed
+		}
+		Hotkey(&quot;*RButton up&quot;, &quot;*RButton up&quot;, &quot;On&quot;) ; Restore the original right click hotkey functionality
+	}</p>
+<p>tempRmbUpDisable() {
+		Hotkey(&quot;*RButton up&quot;, (*) =&gt; Hotkey(&quot;*RButton up&quot;, &quot;*RButton up&quot;, &quot;On&quot;), &quot;On&quot;) ; Make the next right click do nothing, then restore the original right click functionality for the subsequent right clicks
+	}</p>
+<p>tempRmbUpDisable() ; Prevents double rmb up when the rmb is released
+	cursorOnDown := A_Cursor
+	Send(&quot;{Blind}{RButton}&quot;) ; Makes the rclick menu appear</p>
+<p>if (KeyWait(&quot;RButton&quot;, &quot;T0.3&quot;)) { ; Return early when only clicked -&gt; normal rclick menu behavior
+		return
+	}
+	
+	Hotkey(&quot;*RButton up&quot;, (*) =&gt; chooseOnRelease(), &quot;On&quot;)
+}</p>
+<p>ContextMenuGroup.ahk example:</p>
+<p>SetTitleMatchMode(&quot;RegEx&quot;)
+GroupAdd(&quot;ContextMenus&quot;, &quot;ahk_class ^#32768$&quot;) ; Default Windows context menu
+GroupAdd(&quot;ContextMenus&quot;, &quot;^Jump List for.*$ ahk_class ^Windows\.UI\.Core\.CoreWindow$ ahk_exe \\ShellExperienceHost.exe$&quot;) ; Taskbar Quick Launch icons
+GroupAdd(&quot;ContextMenus&quot;, &quot;ahk_class ^MozillaDropShadowWindowClass$&quot;) ; Firefox
+GroupAdd(&quot;ContextMenus&quot;, &quot;ahk_class ^UIX:Window$&quot;) ; PDF XChange
+GroupAdd(&quot;ContextMenus&quot;, &quot;ahk_class ^Net UI Tool Window$&quot;) ; MS Office
+GroupAdd(&quot;ContextMenus&quot;, &quot;ahk_class ^WindowsForms10\.Window\..+$ ahk_exe \\TinyWall.exe$&quot;) ; TinyWall Tray Menu
+GroupAdd(&quot;ContextMenus&quot;, &quot;ahk_class ^BUTTERY_TASKBAR_MENU$ ahk_exe \\buttery-taskbar.exe$&quot;) ; Buttery Taskbar
+GroupAdd(&quot;ContextMenus&quot;, &quot;ahk_class ^Qt\d+QWindowPopup(DropShadow)?SaveBits$&quot;) ; Telegram, Calibre, qBitTorrent, etc Qt-based apps
+GroupAdd(&quot;ContextMenus&quot;, &quot;^$ ahk_class ^Chrome_WidgetWin_1$ ahk_exe \\Signal.exe$&quot;) ; Signal
+GroupAdd(&quot;ContextMenus&quot;, &quot;ahk_class ^HwndWrapper\[\w+;;[\d\w-]+\]$&quot;) ; pCloud, Proton Drive, ...
+GroupAdd(&quot;ContextMenus&quot;, &quot;ahk_class ^Xaml_WindowedPopupClass$&quot;) ; Windows Calculator
+GroupAdd(&quot;ContextMenus&quot;, &quot;ahk_class ^gdkWindowTemp$ ahk_exe \\Nicotine\+\.exe$&quot;) ; Nicotine+
+GroupAdd(&quot;ContextMenus&quot;, &quot;^menu$ ahk_class ^JUCE_[\d\w]+$&quot;) ; Tray icon menus of apps that use JUCE framework</p>
+<p>GroupAdd(&quot;ContextMenuCursorChange&quot;, &quot;ahk_exe \\Code.exe$&quot;) ; VSCode
+GroupAdd(&quot;ContextMenuCursorChange&quot;, &quot;ahk_exe \\Obsidian.exe$&quot;) ; Obsidian
+GroupAdd(&quot;ContextMenuCursorChange&quot;, &quot;ahk_exe \\Discord.exe$&quot;) ; Discord</p>
+<p><a href="https://www.reddit.com/r/AutoHotkey/comments/1yx8qny/windows_right_click_menu_one_click_fix/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Antigravity downloaded and configured AutoHotkey by itself.</title>
+      <link>https://www.reddit.com/r/AutoHotkey/comments/1yvzth2/antigravity_downloaded_and_configured_autohotkey/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AutoHotkey/comments/1yvzth2/antigravity_downloaded_and_configured_autohotkey/</guid>
+      <comments>https://www.reddit.com/r/AutoHotkey/comments/1yvzth2/antigravity_downloaded_and_configured_autohotkey/</comments>
+      <pubDate>Mon, 28 Dec 2026 23:10:38 +0000</pubDate>
+      <dc:creator>u/zigtok</dc:creator>
+      <category>Meta / Discussion</category>
+      <description>I was having a PrtSc key map to Greenshot issue on my laptop. Apparently, Lenovo maps the key straight to the snipping tool, bypassing the normal key mapping. I did not know this, I just knew that I had everything setup right in the app and Windows, but it kept on opening the sniping tool.
+
+I opened up Antigravity to see if it could solve the problem. It found the issue with the key mapping Lenovo does. Then it downloaded AutoHotkey, configured it and made sure everything was set to auto start.
+
+BTW, I use AutoHotkey at work. I just thought this was interesting that Gemini used AutoHotkey to solve my problem. Pretty good solution really.</description>
+      <content:encoded><![CDATA[<p>I was having a PrtSc key map to Greenshot issue on my laptop. Apparently, Lenovo maps the key straight to the snipping tool, bypassing the normal key mapping. I did not know this, I just knew that I had everything setup right in the app and Windows, but it kept on opening the sniping tool.</p>
+<p>I opened up Antigravity to see if it could solve the problem. It found the issue with the key mapping Lenovo does. Then it downloaded AutoHotkey, configured it and made sure everything was set to auto start.</p>
+<p>BTW, I use AutoHotkey at work. I just thought this was interesting that Gemini used AutoHotkey to solve my problem. Pretty good solution really.</p>
+<p><a href="https://www.reddit.com/r/AutoHotkey/comments/1yvzth2/antigravity_downloaded_and_configured_autohotkey/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Trying to fix a cheap Bluetooth keyboard and touchpad in AHK v2 without Interception (bad scrolling and messy Fn/media keys)</title>
+      <link>https://www.reddit.com/r/AutoHotkey/comments/1yy5po4/trying_to_fix_a_cheap_bluetooth_keyboard_and/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AutoHotkey/comments/1yy5po4/trying_to_fix_a_cheap_bluetooth_keyboard_and/</guid>
+      <comments>https://www.reddit.com/r/AutoHotkey/comments/1yy5po4/trying_to_fix_a_cheap_bluetooth_keyboard_and/</comments>
+      <pubDate>Thu, 31 Dec 2026 14:48:22 +0000</pubDate>
+      <dc:creator>u/Aloncifer</dc:creator>
+      <category>v2 Script Help</category>
+      <description>I use a cheap DZH B033 tri-fold Bluetooth keyboard with a touchpad. I already flipped FlipFlopWheel = 1 in the Registry for its touchpad (COL03) to fix scroll direction, and I am avoiding Interception because of anti-cheat and Bluetooth sleep/reconnect bugs.
+
+Two things are still driving me crazy and I want to handle them cleanly in AHK v2:
+
+Runaway touchpad scroll spikes. Fast 2-finger flicks send discrete ±120 multiples that ramp up to -1080 in 45 ms (and horizontal HWHEEL spikes to +960). Smooth-scroll apps soften single 120 ticks, but big bursts still teleport down the page. How would you clamp and smooth that in AHK v2 without making a normal mouse wheel feel sluggish?
+
+Runaway touchpad scroll spikes. Fast 2-finger flicks send discrete ±120 multiples that ramp up to -1080 in 45 ms (and horizontal HWHEEL spikes to +960). Smooth-scroll apps soften single 120 ticks, but big bursts still teleport down the page. How would you clamp and smooth that in AHK v2 without making a normal mouse wheel feel sluggish?
+
+Annoying Fn and media keys. The firmware strips Shift on Shift + Fn, so I cannot press Shift + F1 to F12 directly. Media keys come through COL02 (synthetic Windows VKs, so Interception would not help there anyway). What is the cleanest AHK v2 pattern to remap those and still have usable Shift + F1 to F12 shortcuts?
+
+Annoying Fn and media keys. The firmware strips Shift on Shift + Fn, so I cannot press Shift + F1 to F12 directly. Media keys come through COL02 (synthetic Windows VKs, so Interception would not help there anyway). What is the cleanest AHK v2 pattern to remap those and still have usable Shift + F1 to F12 shortcuts?
+
+If anyone wants the raw key codes or touchpad logs from the B033, I put them in a GitHub Gist (and posted the full breakdown on r/keyboards).</description>
+      <content:encoded><![CDATA[<p>I use a cheap DZH B033 tri-fold Bluetooth keyboard with a touchpad. I already flipped FlipFlopWheel = 1 in the Registry for its touchpad (COL03) to fix scroll direction, and I am avoiding Interception because of anti-cheat and Bluetooth sleep/reconnect bugs.</p>
+<p>Two things are still driving me crazy and I want to handle them cleanly in AHK v2:</p>
+<p>Runaway touchpad scroll spikes. Fast 2-finger flicks send discrete ±120 multiples that ramp up to -1080 in 45 ms (and horizontal HWHEEL spikes to +960). Smooth-scroll apps soften single 120 ticks, but big bursts still teleport down the page. How would you clamp and smooth that in AHK v2 without making a normal mouse wheel feel sluggish?</p>
+<p>Runaway touchpad scroll spikes. Fast 2-finger flicks send discrete ±120 multiples that ramp up to -1080 in 45 ms (and horizontal HWHEEL spikes to +960). Smooth-scroll apps soften single 120 ticks, but big bursts still teleport down the page. How would you clamp and smooth that in AHK v2 without making a normal mouse wheel feel sluggish?</p>
+<p>Annoying Fn and media keys. The firmware strips Shift on Shift + Fn, so I cannot press Shift + F1 to F12 directly. Media keys come through COL02 (synthetic Windows VKs, so Interception would not help there anyway). What is the cleanest AHK v2 pattern to remap those and still have usable Shift + F1 to F12 shortcuts?</p>
+<p>Annoying Fn and media keys. The firmware strips Shift on Shift + Fn, so I cannot press Shift + F1 to F12 directly. Media keys come through COL02 (synthetic Windows VKs, so Interception would not help there anyway). What is the cleanest AHK v2 pattern to remap those and still have usable Shift + F1 to F12 shortcuts?</p>
+<p>If anyone wants the raw key codes or touchpad logs from the B033, I put them in a GitHub Gist (and posted the full breakdown on r/keyboards).</p>
+<p><a href="https://www.reddit.com/r/AutoHotkey/comments/1yy5po4/trying_to_fix_a_cheap_bluetooth_keyboard_and/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>ELIFG - How to make a key that I can smack and it type the same text</title>
+      <link>https://www.reddit.com/r/AutoHotkey/comments/1ywjthg/elifg_how_to_make_a_key_that_i_can_smack_and_it/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AutoHotkey/comments/1ywjthg/elifg_how_to_make_a_key_that_i_can_smack_and_it/</guid>
+      <comments>https://www.reddit.com/r/AutoHotkey/comments/1ywjthg/elifg_how_to_make_a_key_that_i_can_smack_and_it/</comments>
+      <pubDate>Tue, 29 Dec 2026 16:09:48 +0000</pubDate>
+      <dc:creator>u/DismalAssignment3019</dc:creator>
+      <category>v2 Script Help</category>
+      <description>Searching for someone with the patience of a saint to explain to a technological cavewoman (you all know code, I dont know what a script is) how to make a key that I can hit and it types out text in a box I click online.
+
+Lets say I help with identifying rocks online and many times I find people are posting the same rock which I need to type out the name of over and over. I want to be able to hit the 1 key on my number key pad and it type out the name. I would be over the moon if I could set all of the numbers on my number pad to different words/phrases.
+
+I have been online for hours watching youtube videos trying to figure out it and I am so utterly confused. I have downloaded autohotkey and I did make and save a new script which I think is in my documents folder but I haven't typed anything into it.</description>
+      <content:encoded><![CDATA[<p>Searching for someone with the patience of a saint to explain to a technological cavewoman (you all know code, I dont know what a script is) how to make a key that I can hit and it types out text in a box I click online.</p>
+<p>Lets say I help with identifying rocks online and many times I find people are posting the same rock which I need to type out the name of over and over. I want to be able to hit the 1 key on my number key pad and it type out the name. I would be over the moon if I could set all of the numbers on my number pad to different words/phrases.</p>
+<p>I have been online for hours watching youtube videos trying to figure out it and I am so utterly confused. I have downloaded autohotkey and I did make and save a new script which I think is in my documents folder but I haven&#x27;t typed anything into it.</p>
+<p><a href="https://www.reddit.com/r/AutoHotkey/comments/1ywjthg/elifg_how_to_make_a_key_that_i_can_smack_and_it/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>AutoRustKey - ARK: a Rust interpreter for AHK v2 syntax, to build modern-looking apps that also run on Windows 7</title>
+      <link>https://www.reddit.com/r/AutoHotkey/comments/1yx609u/autorustkey_ark_a_rust_interpreter_for_ahk_v2/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AutoHotkey/comments/1yx609u/autorustkey_ark_a_rust_interpreter_for_ahk_v2/</guid>
+      <comments>https://www.reddit.com/r/AutoHotkey/comments/1yx609u/autorustkey_ark_a_rust_interpreter_for_ahk_v2/</comments>
+      <pubDate>Wed, 30 Dec 2026 09:27:58 +0000</pubDate>
+      <dc:creator>u/vfpskin</dc:creator>
+      <category>General Question</category>
+      <description>I needed desktop apps with a modern look, skins and a layout that adapts to the window, and I needed them on old PCs that most modern tools no longer support. So I wrote (vibe coded) **ARK (AutoRustKey)**: it runs scripts with AutoHotkey v2 syntax and adds a skinnable GUI layer and SQLite.
+
+**What it adds:** CSS-like skins with transitions and animations, responsive layouts, SQLite, PDF and `.xlsx`, control of other programs through UI Automation, visual designers, and a compiler to standalone `.exe`. `Gui()` still uses native controls.
+
+**The honest part:** it is the first public version. It has 7 known differences with AHK v2, heavy loops are slower than in AHK, continuous animations use CPU, and the installers are not signed. I build it with the help of AI tools and test it on real Windows 7 machines.
+
+**Next:** closer AHK compatibility, more controls, more CSS effects, better speed.
+
+It is free and open source (MIT), an independent project not affiliated with AutoHotkey. Suggestions are welcome, and so are forks.
+
+https://github.com/vfpskin/AutoRustKey-ARK
+
+What would you want to see in it? And if you still have a Windows 7 PC around, I would love to know how it runs there.</description>
+      <content:encoded><![CDATA[<p>I needed desktop apps with a modern look, skins and a layout that adapts to the window, and I needed them on old PCs that most modern tools no longer support. So I wrote (vibe coded) **ARK (AutoRustKey)**: it runs scripts with AutoHotkey v2 syntax and adds a skinnable GUI layer and SQLite.</p>
+<p>**What it adds:** CSS-like skins with transitions and animations, responsive layouts, SQLite, PDF and `.xlsx`, control of other programs through UI Automation, visual designers, and a compiler to standalone `.exe`. `Gui()` still uses native controls.</p>
+<p>**The honest part:** it is the first public version. It has 7 known differences with AHK v2, heavy loops are slower than in AHK, continuous animations use CPU, and the installers are not signed. I build it with the help of AI tools and test it on real Windows 7 machines.</p>
+<p>**Next:** closer AHK compatibility, more controls, more CSS effects, better speed.</p>
+<p>It is free and open source (MIT), an independent project not affiliated with AutoHotkey. Suggestions are welcome, and so are forks.</p>
+<p>https://github.com/vfpskin/AutoRustKey-ARK</p>
+<p>What would you want to see in it? And if you still have a Windows 7 PC around, I would love to know how it runs there.</p>
+<p><a href="https://www.reddit.com/r/AutoHotkey/comments/1yx609u/autorustkey_ark_a_rust_interpreter_for_ahk_v2/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

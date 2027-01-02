@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/QuestPiracy: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/QuestPiracy/top/?t=month</link>
+    <description>The highest-scoring posts on r/QuestPiracy over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/QuestPiracy</category>
+    <lastBuildDate>Sat, 02 Jan 2027 14:39:40 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/questpiracy/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>QuestPiracy community update | Week of December 6, 2026</title>
+      <link>https://www.reddit.com/r/QuestPiracy/comments/1yeqnu0/questpiracy_community_update_week_of_december_6/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/QuestPiracy/comments/1yeqnu0/questpiracy_community_update_week_of_december_6/</guid>
+      <comments>https://www.reddit.com/r/QuestPiracy/comments/1yeqnu0/questpiracy_community_update_week_of_december_6/</comments>
+      <pubDate>Mon, 07 Dec 2026 01:39:33 +0000</pubDate>
+      <dc:creator>u/DeliciousMeatPopV2</dc:creator>
+      <category>Announcement</category>
+      <description>Because people dont like to read long shit, especially entitled children: info/sources here: https://qpmegathread.top
+
+If you’re here because your Quest says “this app is not approved for use,” the short answer is there’s still no general fix since QuestUtility died. If you’re here about H3VR2 specifically, read the part about saves before you rename anything.
+
+We’ve also clarified a couple subreddit rœules, vrSrc has donor options people keep asking about, and ARMGDDN Games could really use some testers and repackers. Im keeping it all in one pinned post so nobody has to dig through a bunch of posts to find the new stuff we been talking about.
+
+Some people can still launch the affected apps just fine. Others get “this app is not approved for use” trying to launch the same game. Renaming may work for some games, but from the reports ive heard, renaming H3VR2 doesnt fix it and it breaks saves. Id leave that one alone. When there’s a confirmed fix, it’ll be posted on the sub and the telegram.
+
+My Venture fork, Venture Unknown Source Edition, is working for this problem. It lets you toggle the dev identity per game and still use your Meta login for games you own. If you report that something works or doesnt work, please mention the game, which version of Venture you used, and whether the toggle was on. That gives the next person with the same game something to go on. Venture Unknown Source Edition
+
+Also to clear it up, renaming is NOT required to use the dev identity. 3 different people argued with me about this this week like im not the dev. If the game has com.dev.whatever.whatever it will suggest turning on the dev identity, but its not required. There is a simple toggle.
+
+Known games that give the "this app is not approved for use" error:Hotdogs, Horse Shoes, and Hand Grenades 2The Thrill of the Fight 1The Thrill of the Fight 2Batman Arkham ShadowsPistol WhippedAudio TripRobo QuestResident Evil 4I Expect You to DieEspire 1Outta HandVermillionGorn 2Sweet SurrenderAncient DungeonJob simulatorSuper HotIronmanDeadpoolWrath: Aeon of RuinPuzzling PlacesRed Matter 2Eleven Table TennisTable TroopersNightclub SimulatorParadiddleVoxel PlaygroundHaymaker
+
+If you know more speak up please and I'll add them
+
+1. Sometimes the answer is “you have to buy it.” Yes, thats a perfectly reasonable answer in a piracy subreddit. Somebody bought the game in the first place, and having the files doesnt mean every game or app can be cracked. If you know a working method, share it. If you want to understand why a purchase is required, ask. Giving somebody shit because the answer costs money is where we draw the line.
+
+2. Posting the raw public vrSrc JSON anywhere is an instant permanent ban. We share directions to it everywhere and you’re welcome to do the same. The contents can change, and people will keep finding that outdated copy you pasted into a comment six months ago. Posting the actual server info everywhere also makes it easier for ISPs to block it, which is already happening. Send people to the_vrSrc so they can always find the current copy.
+
+If something breaks, open a GitHub issue and send your damn logs. Tell me which version you’re using, what you tried, and what happened when you tried it. “The app crashed” leaves me guessing. “It closes when i launch this game with this setting enabled, here’s my log” gives me something i can actually look into.
+
+For VR CyberDeck, follow the log guide and include your logs in a VR CyberDeck issue
+
+For VR CyberDeck, follow the log guide and include your logs in a VR CyberDeck issue
+
+For Venture, open Settings, scroll down to Troubleshooting, and upload your logs. Copy the PrivateBin link it gives you and either send it to me or paste it in your issue
+
+For Venture, open Settings, scroll down to Troubleshooting, and upload your logs. Copy the PrivateBin link it gives you and either send it to me or paste it in your issue
+
+If the problem involves the dev identity toggle or something else specific to Unknown Source Edition, open an issue on my fork
+
+If the problem involves the dev identity toggle or something else specific to Unknown Source Edition, open an issue on my fork
+
+If it’s a general Venture issue, report it to the people who maintain the original Venture project
+
+If it’s a general Venture issue, report it to the people who maintain the original Venture project
+
+If you arent sure where it belongs, post it on mine and say you werent sure. Ill let you know.
+
+vrSrc is alive and running on its new server. Thats old news by now. What some of you missed is that they’ve set up crypto donations. $1 gets you 10 days of donor access. That includes earlier game drops, FTP downloads, Previous Quest access for games that are no longer on the free server, a webloader, and Lynx, their native Quest sideloader.
+
+The people running vrSrc want to stay anonymous. Their official Telegram channel is the_vrSrc, and thats where to get server announcements and the current JSON. You can read it in a browser without installing Telegram or making an account. Put /s/ between t dot me and the_vrSrc. Their site also lists file updates and has more info about donor access. vrSrc website
+
+Rookie Sideloader supports Windows and requires version 3.4 or newer for vrSrc
+
+Rookie Sideloader supports Windows and requires version 3.4 or newer for vrSrc
+
+VR CyberDeck supports Windows, Linux and macOS and requires version 1.2.1 or newer for vrSrc
+
+VR CyberDeck supports Windows, Linux and macOS and requires version 1.2.1 or newer for vrSrc
+
+Both apps need the current JSON from the official channel. If you want to download directly on the headset, Lynx is available to donors. There’s currently no approved free native Quest downloader using the vrSrc API. Other sources have their own setups. You can find those guides and video tutorials on the QuestPiracy Megathread.
+
+Ive had people contact me wanting to share projects here that use stolen vrSrc API keys. If your app connects to vrSrc using VR CyberDeck’s key or Rookie’s key, you dont have permission to use it. If you try to promote it here, ill ban you everywhere i moderate. The application process is straightforward. Get your own damn key. Apply for vrSrc developer access
+
+Getting a key gives your app permission to connect to their server. If you want to share your project on this subreddit, leave a comment on the Megathread for us to review or message the mods before you start posting it. Tell us what it does and give us the source so we can check it out. If your ducks are in a row, chances are we’ll say yes.
+
+Dropping download links in replies to random people and hoping the mods wont notice is a great way to make your project look like malware. Having the source available doesnt get you out of asking first. Promote an unreviewed project here without asking and it’s an instant permanent ban. We’re not giving mystery downloads the benefit of the doubt on somebody else’s headset.
+
+If VR CyberDeck loads an empty game list even after refreshing, Rookie shows the list but gives you Error 500 when you download, or a fresh Rookie install says “config server is not reachable,” try a VPN before spending your afternoon reinstalling stuff.
+
+If the same setup suddenly works, your ISP may be blocking part of vrSrc. People have reported success with Proton VPN and Cloudflare WARP. CyberDeck may also show a warning banner when it detects a possible block.
+
+The megathread has info on sources, tools, and groups, including both standalone and pcvr.
+
+For troubleshooting that needs screenshots, logs and a few rounds of “ok, try this,” search QuestPiracy on Telegram. Thats our live support group. the_vrSrc is the separate channel for vrSrc server updates. File requests and “where can i download this game/the games?” posts will get removed here and in the support group and result in possible warns/bans.
+
+And yes, the Discord offer still stands. If somebody wants to run it, moderate it and deal with Discord drama, ill put your link in the sidebar. Have fun with that.
+
+If you find a broken link on the Megathread itself, tell me which page its on and what you clicked. A screenshot helps. If a download is dead on some other site the Megathread links to, take that up with the people running that site.
+
+For APK renaming, i recommend Quest APK Renamer, which is linked on the Megathread. If you’re looking for my own projects from the old KaladinDMP account, most of them are back on my current GitHub. QuestPiracy Megathread | My GitHub
+
+Me and Old Man could really use some people who’ll stick around and help get releases out. The shortage is getting bad. If games sit around waiting for somebody to repack or test them, they dont get released. And if we arent releasing games, what are people sticking around for?
+
+Repackers can start with zero experience. If you can drag and drop files, you know enough to get started. We’ll teach you the rest
+
+Repackers can start with zero experience. If you can drag and drop files, you know enough to get started. We’ll teach you the rest
+
+Testers need Virtual Desktop or a non-Oculus headset. If you use Steam Link, please skip the tester role. You can still help with repacking
+
+Testers need Virtual Desktop or a non-Oculus headset. If you use Steam Link, please skip the tester role. You can still help with repacking
+
+If you want to help, reach out to us at ARMGDDN Games and tell us which role you’re interested in. If it’s testing, include your headset and how you connect it to your PC. We’re looking for regular help. Me and Old Man already do plenty without taking on all the testing and repacking too.
+
+We’ve also switched to a new installer. If you want to see what it looks like before your next install, watch it in action here.
+
+If you’re still looking for the old ARMGDDN Browser, we use a custom app now and it requires Telegram. You can find the details at ARMGDDNBrowser.com.
+
+If something in this post is wrong, tell me what needs correcting. If something broke, send logs. If you got a game working that other people are stuck on, tell us which game and what you did. There are too many useful things we could be doing here to waste time arguing with people who dont want help and dont want to help anyone else. This includes anyone refusing to read.
+
+Some idiot actually admitted in his post "i didnt read shit, no one does, i had to say i did to post." Thanks for the honesty, enjoy your permanent ban.   You dont want to waste the time reading? Fine, but i dont want to waste the time telling people things that are already in the megathread. I feel like this sub is actually getting useful finally, we been breaking weekly records of people on the sub (35k a week i think) and the spam posts are being caught quick. Thanks to the other mods for helping, i think its basically just me and u/xsy_m... Now is the time to keep up the hard work! Help by reporting obvious infractions.
+
+Sorry i havent made a new post like this in a while but not much had changed. Have a happy holiday my next post like this will probably be next year</description>
+      <content:encoded><![CDATA[<p>Because people dont like to read long shit, especially entitled children: info/sources here: https://qpmegathread.top</p>
+<p>If you’re here because your Quest says “this app is not approved for use,” the short answer is there’s still no general fix since QuestUtility died. If you’re here about H3VR2 specifically, read the part about saves before you rename anything.</p>
+<p>We’ve also clarified a couple subreddit rœules, vrSrc has donor options people keep asking about, and ARMGDDN Games could really use some testers and repackers. Im keeping it all in one pinned post so nobody has to dig through a bunch of posts to find the new stuff we been talking about.</p>
+<p>Some people can still launch the affected apps just fine. Others get “this app is not approved for use” trying to launch the same game. Renaming may work for some games, but from the reports ive heard, renaming H3VR2 doesnt fix it and it breaks saves. Id leave that one alone. When there’s a confirmed fix, it’ll be posted on the sub and the telegram.</p>
+<p>My Venture fork, Venture Unknown Source Edition, is working for this problem. It lets you toggle the dev identity per game and still use your Meta login for games you own. If you report that something works or doesnt work, please mention the game, which version of Venture you used, and whether the toggle was on. That gives the next person with the same game something to go on. Venture Unknown Source Edition</p>
+<p>Also to clear it up, renaming is NOT required to use the dev identity. 3 different people argued with me about this this week like im not the dev. If the game has com.dev.whatever.whatever it will suggest turning on the dev identity, but its not required. There is a simple toggle.</p>
+<p>Known games that give the &quot;this app is not approved for use&quot; error:Hotdogs, Horse Shoes, and Hand Grenades 2The Thrill of the Fight 1The Thrill of the Fight 2Batman Arkham ShadowsPistol WhippedAudio TripRobo QuestResident Evil 4I Expect You to DieEspire 1Outta HandVermillionGorn 2Sweet SurrenderAncient DungeonJob simulatorSuper HotIronmanDeadpoolWrath: Aeon of RuinPuzzling PlacesRed Matter 2Eleven Table TennisTable TroopersNightclub SimulatorParadiddleVoxel PlaygroundHaymaker</p>
+<p>If you know more speak up please and I&#x27;ll add them</p>
+<p>1. Sometimes the answer is “you have to buy it.” Yes, thats a perfectly reasonable answer in a piracy subreddit. Somebody bought the game in the first place, and having the files doesnt mean every game or app can be cracked. If you know a working method, share it. If you want to understand why a purchase is required, ask. Giving somebody shit because the answer costs money is where we draw the line.</p>
+<p>2. Posting the raw public vrSrc JSON anywhere is an instant permanent ban. We share directions to it everywhere and you’re welcome to do the same. The contents can change, and people will keep finding that outdated copy you pasted into a comment six months ago. Posting the actual server info everywhere also makes it easier for ISPs to block it, which is already happening. Send people to the_vrSrc so they can always find the current copy.</p>
+<p>If something breaks, open a GitHub issue and send your damn logs. Tell me which version you’re using, what you tried, and what happened when you tried it. “The app crashed” leaves me guessing. “It closes when i launch this game with this setting enabled, here’s my log” gives me something i can actually look into.</p>
+<p>For VR CyberDeck, follow the log guide and include your logs in a VR CyberDeck issue</p>
+<p>For VR CyberDeck, follow the log guide and include your logs in a VR CyberDeck issue</p>
+<p>For Venture, open Settings, scroll down to Troubleshooting, and upload your logs. Copy the PrivateBin link it gives you and either send it to me or paste it in your issue</p>
+<p>For Venture, open Settings, scroll down to Troubleshooting, and upload your logs. Copy the PrivateBin link it gives you and either send it to me or paste it in your issue</p>
+<p>If the problem involves the dev identity toggle or something else specific to Unknown Source Edition, open an issue on my fork</p>
+<p>If the problem involves the dev identity toggle or something else specific to Unknown Source Edition, open an issue on my fork</p>
+<p>If it’s a general Venture issue, report it to the people who maintain the original Venture project</p>
+<p>If it’s a general Venture issue, report it to the people who maintain the original Venture project</p>
+<p>If you arent sure where it belongs, post it on mine and say you werent sure. Ill let you know.</p>
+<p>vrSrc is alive and running on its new server. Thats old news by now. What some of you missed is that they’ve set up crypto donations. $1 gets you 10 days of donor access. That includes earlier game drops, FTP downloads, Previous Quest access for games that are no longer on the free server, a webloader, and Lynx, their native Quest sideloader.</p>
+<p>The people running vrSrc want to stay anonymous. Their official Telegram channel is the_vrSrc, and thats where to get server announcements and the current JSON. You can read it in a browser without installing Telegram or making an account. Put /s/ between t dot me and the_vrSrc. Their site also lists file updates and has more info about donor access. vrSrc website</p>
+<p>Rookie Sideloader supports Windows and requires version 3.4 or newer for vrSrc</p>
+<p>Rookie Sideloader supports Windows and requires version 3.4 or newer for vrSrc</p>
+<p>VR CyberDeck supports Windows, Linux and macOS and requires version 1.2.1 or newer for vrSrc</p>
+<p>VR CyberDeck supports Windows, Linux and macOS and requires version 1.2.1 or newer for vrSrc</p>
+<p>Both apps need the current JSON from the official channel. If you want to download directly on the headset, Lynx is available to donors. There’s currently no approved free native Quest downloader using the vrSrc API. Other sources have their own setups. You can find those guides and video tutorials on the QuestPiracy Megathread.</p>
+<p>Ive had people contact me wanting to share projects here that use stolen vrSrc API keys. If your app connects to vrSrc using VR CyberDeck’s key or Rookie’s key, you dont have permission to use it. If you try to promote it here, ill ban you everywhere i moderate. The application process is straightforward. Get your own damn key. Apply for vrSrc developer access</p>
+<p>Getting a key gives your app permission to connect to their server. If you want to share your project on this subreddit, leave a comment on the Megathread for us to review or message the mods before you start posting it. Tell us what it does and give us the source so we can check it out. If your ducks are in a row, chances are we’ll say yes.</p>
+<p>Dropping download links in replies to random people and hoping the mods wont notice is a great way to make your project look like malware. Having the source available doesnt get you out of asking first. Promote an unreviewed project here without asking and it’s an instant permanent ban. We’re not giving mystery downloads the benefit of the doubt on somebody else’s headset.</p>
+<p>If VR CyberDeck loads an empty game list even after refreshing, Rookie shows the list but gives you Error 500 when you download, or a fresh Rookie install says “config server is not reachable,” try a VPN before spending your afternoon reinstalling stuff.</p>
+<p>If the same setup suddenly works, your ISP may be blocking part of vrSrc. People have reported success with Proton VPN and Cloudflare WARP. CyberDeck may also show a warning banner when it detects a possible block.</p>
+<p>The megathread has info on sources, tools, and groups, including both standalone and pcvr.</p>
+<p>For troubleshooting that needs screenshots, logs and a few rounds of “ok, try this,” search QuestPiracy on Telegram. Thats our live support group. the_vrSrc is the separate channel for vrSrc server updates. File requests and “where can i download this game/the games?” posts will get removed here and in the support group and result in possible warns/bans.</p>
+<p>And yes, the Discord offer still stands. If somebody wants to run it, moderate it and deal with Discord drama, ill put your link in the sidebar. Have fun with that.</p>
+<p>If you find a broken link on the Megathread itself, tell me which page its on and what you clicked. A screenshot helps. If a download is dead on some other site the Megathread links to, take that up with the people running that site.</p>
+<p>For APK renaming, i recommend Quest APK Renamer, which is linked on the Megathread. If you’re looking for my own projects from the old KaladinDMP account, most of them are back on my current GitHub. QuestPiracy Megathread | My GitHub</p>
+<p>Me and Old Man could really use some people who’ll stick around and help get releases out. The shortage is getting bad. If games sit around waiting for somebody to repack or test them, they dont get released. And if we arent releasing games, what are people sticking around for?</p>
+<p>Repackers can start with zero experience. If you can drag and drop files, you know enough to get started. We’ll teach you the rest</p>
+<p>Repackers can start with zero experience. If you can drag and drop files, you know enough to get started. We’ll teach you the rest</p>
+<p>Testers need Virtual Desktop or a non-Oculus headset. If you use Steam Link, please skip the tester role. You can still help with repacking</p>
+<p>Testers need Virtual Desktop or a non-Oculus headset. If you use Steam Link, please skip the tester role. You can still help with repacking</p>
+<p>If you want to help, reach out to us at ARMGDDN Games and tell us which role you’re interested in. If it’s testing, include your headset and how you connect it to your PC. We’re looking for regular help. Me and Old Man already do plenty without taking on all the testing and repacking too.</p>
+<p>We’ve also switched to a new installer. If you want to see what it looks like before your next install, watch it in action here.</p>
+<p>If you’re still looking for the old ARMGDDN Browser, we use a custom app now and it requires Telegram. You can find the details at ARMGDDNBrowser.com.</p>
+<p>If something in this post is wrong, tell me what needs correcting. If something broke, send logs. If you got a game working that other people are stuck on, tell us which game and what you did. There are too many useful things we could be doing here to waste time arguing with people who dont want help and dont want to help anyone else. This includes anyone refusing to read.</p>
+<p>Some idiot actually admitted in his post &quot;i didnt read shit, no one does, i had to say i did to post.&quot; Thanks for the honesty, enjoy your permanent ban.   You dont want to waste the time reading? Fine, but i dont want to waste the time telling people things that are already in the megathread. I feel like this sub is actually getting useful finally, we been breaking weekly records of people on the sub (35k a week i think) and the spam posts are being caught quick. Thanks to the other mods for helping, i think its basically just me and u/xsy_m... Now is the time to keep up the hard work! Help by reporting obvious infractions.</p>
+<p>Sorry i havent made a new post like this in a while but not much had changed. Have a happy holiday my next post like this will probably be next year</p>
+<p><a href="https://www.reddit.com/r/QuestPiracy/comments/1yeqnu0/questpiracy_community_update_week_of_december_6/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>There is now an alternative to VrSrc - YAAS has added a free public mirror</title>
+      <link>https://www.reddit.com/r/QuestPiracy/comments/1yj3bb4/there_is_now_an_alternative_to_vrsrc_yaas_has/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/QuestPiracy/comments/1yj3bb4/there_is_now_an_alternative_to_vrsrc_yaas_has/</guid>
+      <comments>https://www.reddit.com/r/QuestPiracy/comments/1yj3bb4/there_is_now_an_alternative_to_vrsrc_yaas_has/</comments>
+      <pubDate>Sat, 12 Dec 2026 12:59:49 +0000</pubDate>
+      <dc:creator>u/DeliciousMeatPopV2</dc:creator>
+      <category>Tools/Software</category>
+      <description>So earlier tonight someone made a post here and i perm banned them for breaking Rule 1. Shortly afterwards i got a message on Telegram and as it turns out, i just banned an old friend of mine lol.
+
+Anyway, some of you who have been around long enough might remember Skrimix from the FFA/NIF days. He's the developer behind YAAS (Yet Another Android Sideloader), an open source sideloader that supports Windows, Linux and macOS, and he's recently added a FREE public mirror!
+
+You can download the app, check out the source code, report issues, etc. on the official GitHub.
+
+https://github.com/skrimix/yaas
+
+Once you have YAAS installed, you can find the information needed to add the free mirror on the YAASPublic Telegram channel.
+
+You DO NOT need Telegram to access this information. The same little trick we use for vrSrc works here too.
+
+Reddit hates Telegram links so bear with me...
+
+t . me/s/yaaspublic
+
+Just remove the spaces.
+
+The s/ portion of the link allows you to view the channel directly in your browser without installing Telegram or even having an account. I'd recommend bookmarking it so you can keep up with any changes or announcements.
+
+If you already use Telegram, just remove the s/ portion (leaving a single slash) or search for @YAASPublic and join the channel normally.
+
+Always good to see another free option available to the community, especially from someone some of us have known since the FFA days!
+
+EDIT: Well i was excited about this but apparently some things never change, dont be surprised to see uncrackable and otherwise non working releases in the list of games, not everything is broken obviously but this group is known to have an automated method and to not test releases. Expect MOST games not on vrsrc to not work, vrsrc tests everything before it goes up, so while it might stop working after the fact it worked when it went up for the testers. I cant say the same for YAASPublic. It might be useful, since there is no way to contact these people that i know of, to begin posting about the games not on vrsrc that actually work.</description>
+      <content:encoded><![CDATA[<p>So earlier tonight someone made a post here and i perm banned them for breaking Rule 1. Shortly afterwards i got a message on Telegram and as it turns out, i just banned an old friend of mine lol.</p>
+<p>Anyway, some of you who have been around long enough might remember Skrimix from the FFA/NIF days. He&#x27;s the developer behind YAAS (Yet Another Android Sideloader), an open source sideloader that supports Windows, Linux and macOS, and he&#x27;s recently added a FREE public mirror!</p>
+<p>You can download the app, check out the source code, report issues, etc. on the official GitHub.</p>
+<p>https://github.com/skrimix/yaas</p>
+<p>Once you have YAAS installed, you can find the information needed to add the free mirror on the YAASPublic Telegram channel.</p>
+<p>You DO NOT need Telegram to access this information. The same little trick we use for vrSrc works here too.</p>
+<p>Reddit hates Telegram links so bear with me...</p>
+<p>t . me/s/yaaspublic</p>
+<p>Just remove the spaces.</p>
+<p>The s/ portion of the link allows you to view the channel directly in your browser without installing Telegram or even having an account. I&#x27;d recommend bookmarking it so you can keep up with any changes or announcements.</p>
+<p>If you already use Telegram, just remove the s/ portion (leaving a single slash) or search for @YAASPublic and join the channel normally.</p>
+<p>Always good to see another free option available to the community, especially from someone some of us have known since the FFA days!</p>
+<p>EDIT: Well i was excited about this but apparently some things never change, dont be surprised to see uncrackable and otherwise non working releases in the list of games, not everything is broken obviously but this group is known to have an automated method and to not test releases. Expect MOST games not on vrsrc to not work, vrsrc tests everything before it goes up, so while it might stop working after the fact it worked when it went up for the testers. I cant say the same for YAASPublic. It might be useful, since there is no way to contact these people that i know of, to begin posting about the games not on vrsrc that actually work.</p>
+<p><a href="https://www.reddit.com/r/QuestPiracy/comments/1yj3bb4/there_is_now_an_alternative_to_vrsrc_yaas_has/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>IMPORTANT: Manual update required for my Venture fork (Quest emulator for PCVR), now renamed Unknown Sources</title>
+      <link>https://www.reddit.com/r/QuestPiracy/comments/1yo5yhz/important_manual_update_required_for_my_venture/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/QuestPiracy/comments/1yo5yhz/important_manual_update_required_for_my_venture/</guid>
+      <comments>https://www.reddit.com/r/QuestPiracy/comments/1yo5yhz/important_manual_update_required_for_my_venture/</comments>
+      <pubDate>Fri, 18 Dec 2026 20:49:45 +0000</pubDate>
+      <dc:creator>u/DeliciousMeatPopV2</dc:creator>
+      <description>IMPORTANT: Manual update required for my Venture fork (Quest emulator for PCVR), now renamed Unknown Sources</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/xpo00wcurd8i1.png" alt="IMPORTANT: Manual update required for my Venture fork (Quest emulator for PCVR), now renamed Unknown Sources"></p>
+<p><a href="https://www.reddit.com/r/QuestPiracy/comments/1yo5yhz/important_manual_update_required_for_my_venture/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/xpo00wcurd8i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/xpo00wcurd8i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/xpo00wcurd8i1.png"/>
+    </item>
+    <item>
+      <title>Paperhold: Read your manga/comics in VR</title>
+      <link>https://www.reddit.com/r/QuestPiracy/comments/1ykdebl/paperhold_read_your_mangacomics_in_vr/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/QuestPiracy/comments/1ykdebl/paperhold_read_your_mangacomics_in_vr/</guid>
+      <comments>https://www.reddit.com/r/QuestPiracy/comments/1ykdebl/paperhold_read_your_mangacomics_in_vr/</comments>
+      <pubDate>Mon, 14 Dec 2026 03:53:38 +0000</pubDate>
+      <dc:creator>u/LeonidasTMT</dc:creator>
+      <category>Tools/Software</category>
+      <description>Paperhold: Read your manga/comics in VR</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/paperhold-read-your-manga-comics-in-vr-v0-czByanhvb3k2ZzdpMYh6dYTvOwmQmz5pefxu4Nkz4VTjCeKrwf8iSBfkAqJV.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=3ed11bd751bdd16437fb5daba2aa903e5e5e29c1" alt="Paperhold: Read your manga/comics in VR"></p>
+<p><a href="https://www.reddit.com/r/QuestPiracy/comments/1ykdebl/paperhold_read_your_mangacomics_in_vr/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/paperhold-read-your-manga-comics-in-vr-v0-czByanhvb3k2ZzdpMYh6dYTvOwmQmz5pefxu4Nkz4VTjCeKrwf8iSBfkAqJV.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=3ed11bd751bdd16437fb5daba2aa903e5e5e29c1" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/paperhold-read-your-manga-comics-in-vr-v0-czByanhvb3k2ZzdpMYh6dYTvOwmQmz5pefxu4Nkz4VTjCeKrwf8iSBfkAqJV.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=3ed11bd751bdd16437fb5daba2aa903e5e5e29c1" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/paperhold-read-your-manga-comics-in-vr-v0-czByanhvb3k2ZzdpMYh6dYTvOwmQmz5pefxu4Nkz4VTjCeKrwf8iSBfkAqJV.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=3ed11bd751bdd16437fb5daba2aa903e5e5e29c1"/>
+    </item>
+    <item>
+      <title>does rookie not update that often or am i doing something wrong?</title>
+      <link>https://www.reddit.com/r/QuestPiracy/comments/1yvu9yx/does_rookie_not_update_that_often_or_am_i_doing/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/QuestPiracy/comments/1yvu9yx/does_rookie_not_update_that_often_or_am_i_doing/</guid>
+      <comments>https://www.reddit.com/r/QuestPiracy/comments/1yvu9yx/does_rookie_not_update_that_often_or_am_i_doing/</comments>
+      <pubDate>Mon, 28 Dec 2026 19:19:34 +0000</pubDate>
+      <dc:creator>u/Evi1Mas0chistH3llg8</dc:creator>
+      <category>Support</category>
+      <description>does rookie not update that often or am i doing something wrong?</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/gisv745hocai1.png" alt="does rookie not update that often or am i doing something wrong?"></p>
+<p><a href="https://www.reddit.com/r/QuestPiracy/comments/1yvu9yx/does_rookie_not_update_that_often_or_am_i_doing/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/gisv745hocai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/gisv745hocai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/gisv745hocai1.png"/>
+    </item>
+    <item>
+      <title>modsb4thursday: The mod installer for Blade and Sorcery: Nomad</title>
+      <link>https://www.reddit.com/r/QuestPiracy/comments/1yrckvj/modsb4thursday_the_mod_installer_for_blade_and/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/QuestPiracy/comments/1yrckvj/modsb4thursday_the_mod_installer_for_blade_and/</guid>
+      <comments>https://www.reddit.com/r/QuestPiracy/comments/1yrckvj/modsb4thursday_the_mod_installer_for_blade_and/</comments>
+      <pubDate>Tue, 22 Dec 2026 22:01:58 +0000</pubDate>
+      <dc:creator>u/OndryX_</dc:creator>
+      <category>Tools/Software</category>
+      <description>modsb4thursday: The mod installer for Blade and Sorcery: Nomad</description>
+      <content:encoded><![CDATA[<p><a href="https://modsb4thursday.vercel.app/">modsb4thursday.vercel.app</a></p>
+<p><a href="https://www.reddit.com/r/QuestPiracy/comments/1yrckvj/modsb4thursday_the_mod_installer_for_blade_and/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Unknown Sources does not appear without Wi-Fi</title>
+      <link>https://www.reddit.com/r/QuestPiracy/comments/1ylu54x/unknown_sources_does_not_appear_without_wifi/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/QuestPiracy/comments/1ylu54x/unknown_sources_does_not_appear_without_wifi/</guid>
+      <comments>https://www.reddit.com/r/QuestPiracy/comments/1ylu54x/unknown_sources_does_not_appear_without_wifi/</comments>
+      <pubDate>Tue, 15 Dec 2026 23:08:22 +0000</pubDate>
+      <dc:creator>u/ExDysEm</dc:creator>
+      <category>Support</category>
+      <description>So, after updating my Quest 2 quite a bit ago, the 'Unknown Sources' list of apps just straight up does not appear in the little menu on the left when searching for apps, but that only happens when the headset is not connected to the internet. When it does, the menu appears, every single app works.
+
+I have Lightning Launcher too, but it also seems to dissapear from the usual list of apps if I'm not connected ot the internet.
+
+I have read the rules, searched the megathread and read all the pinned posts. I haven't seen anything about that list disappearing just by being connected to the internet. There is a single post that's over a year old by a deleted account with deleted comments that only suggests pinning the launcher.
+
+Since my country is currently undergoing internet issues with the biggest ISPs, not only is not that an option, but I'm also asking about the 'Unknown Sources' not appearing with WiFi off in particular.
+
+I'd appreciate some help.</description>
+      <content:encoded><![CDATA[<p>So, after updating my Quest 2 quite a bit ago, the &#x27;Unknown Sources&#x27; list of apps just straight up does not appear in the little menu on the left when searching for apps, but that only happens when the headset is not connected to the internet. When it does, the menu appears, every single app works.</p>
+<p>I have Lightning Launcher too, but it also seems to dissapear from the usual list of apps if I&#x27;m not connected ot the internet.</p>
+<p>I have read the rules, searched the megathread and read all the pinned posts. I haven&#x27;t seen anything about that list disappearing just by being connected to the internet. There is a single post that&#x27;s over a year old by a deleted account with deleted comments that only suggests pinning the launcher.</p>
+<p>Since my country is currently undergoing internet issues with the biggest ISPs, not only is not that an option, but I&#x27;m also asking about the &#x27;Unknown Sources&#x27; not appearing with WiFi off in particular.</p>
+<p>I&#x27;d appreciate some help.</p>
+<p><a href="https://www.reddit.com/r/QuestPiracy/comments/1ylu54x/unknown_sources_does_not_appear_without_wifi/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Do you guys use a throwaway Meta account for pirating?</title>
+      <link>https://www.reddit.com/r/QuestPiracy/comments/1ycz05p/do_you_guys_use_a_throwaway_meta_account_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/QuestPiracy/comments/1ycz05p/do_you_guys_use_a_throwaway_meta_account_for/</guid>
+      <comments>https://www.reddit.com/r/QuestPiracy/comments/1ycz05p/do_you_guys_use_a_throwaway_meta_account_for/</comments>
+      <pubDate>Fri, 04 Dec 2026 20:49:07 +0000</pubDate>
+      <dc:creator>u/Schuperman161616</dc:creator>
+      <category>Discussion</category>
+      <description>I know Meta doesn't ban for piracy, but I'm wondering if I should open a seperate Meta as an extra precaution. What do you guys usually to do?
+
+I have read the rules, searched the megathread and read all the pinned posts.</description>
+      <content:encoded><![CDATA[<p>I know Meta doesn&#x27;t ban for piracy, but I&#x27;m wondering if I should open a seperate Meta as an extra precaution. What do you guys usually to do?</p>
+<p>I have read the rules, searched the megathread and read all the pinned posts.</p>
+<p><a href="https://www.reddit.com/r/QuestPiracy/comments/1ycz05p/do_you_guys_use_a_throwaway_meta_account_for/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Quest 2 losing support</title>
+      <link>https://www.reddit.com/r/QuestPiracy/comments/1yvygft/quest_2_losing_support/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/QuestPiracy/comments/1yvygft/quest_2_losing_support/</guid>
+      <comments>https://www.reddit.com/r/QuestPiracy/comments/1yvygft/quest_2_losing_support/</comments>
+      <pubDate>Mon, 28 Dec 2026 22:10:52 +0000</pubDate>
+      <dc:creator>u/XxDextersBoyxX</dc:creator>
+      <category>Support</category>
+      <description>hey idk if anyone can help me out, but does anyone know if after quest 2 loses support in 2027 if I’ll still be able to sideload with rsl thanks.
+
+I have read the rules, searched the megathread and read all the pinned posts.</description>
+      <content:encoded><![CDATA[<p>hey idk if anyone can help me out, but does anyone know if after quest 2 loses support in 2027 if I’ll still be able to sideload with rsl thanks.</p>
+<p>I have read the rules, searched the megathread and read all the pinned posts.</p>
+<p><a href="https://www.reddit.com/r/QuestPiracy/comments/1yvygft/quest_2_losing_support/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>walkabout not launching anymore</title>
+      <link>https://www.reddit.com/r/QuestPiracy/comments/1yqv0kt/walkabout_not_launching_anymore/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/QuestPiracy/comments/1yqv0kt/walkabout_not_launching_anymore/</guid>
+      <comments>https://www.reddit.com/r/QuestPiracy/comments/1yqv0kt/walkabout_not_launching_anymore/</comments>
+      <pubDate>Tue, 22 Dec 2026 08:13:14 +0000</pubDate>
+      <dc:creator>u/Remote_Demand_5140</dc:creator>
+      <category>Support</category>
+      <description>Hey guys, a while ago walkabout mini golf doens't launch anymore. Is there any more news on this?
+
+I searched the internet but stuck on the things i've read. Is there some one who has managed to run the game with the newest update?
+
+Please let me know if you have the awnser. Thx a lot!
+
+I have read the rules, searched the megathread and read all the pinned posts.</description>
+      <content:encoded><![CDATA[<p>Hey guys, a while ago walkabout mini golf doens&#x27;t launch anymore. Is there any more news on this?</p>
+<p>I searched the internet but stuck on the things i&#x27;ve read. Is there some one who has managed to run the game with the newest update?</p>
+<p>Please let me know if you have the awnser. Thx a lot!</p>
+<p>I have read the rules, searched the megathread and read all the pinned posts.</p>
+<p><a href="https://www.reddit.com/r/QuestPiracy/comments/1yqv0kt/walkabout_not_launching_anymore/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

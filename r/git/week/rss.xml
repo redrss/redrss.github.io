@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/git: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/git/top/?t=week</link>
+    <description>The highest-scoring posts on r/git over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/git</category>
+    <lastBuildDate>Sat, 02 Jan 2027 05:04:19 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/git/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>worktree vs. multiple clones - overview</title>
+      <link>https://www.reddit.com/r/git/comments/1ytsr1a/worktree_vs_multiple_clones_overview/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/git/comments/1ytsr1a/worktree_vs_multiple_clones_overview/</guid>
+      <comments>https://www.reddit.com/r/git/comments/1ytsr1a/worktree_vs_multiple_clones_overview/</comments>
+      <pubDate>Sat, 26 Dec 2026 05:18:17 +0000</pubDate>
+      <dc:creator>u/swe129</dc:creator>
+      <description>worktree vs. multiple clones - overview</description>
+      <content:encoded><![CDATA[<p><a href="https://code.slicker.me/git/worktree-vs-clones.htm">code.slicker.me</a></p>
+<p><a href="https://www.reddit.com/r/git/comments/1ytsr1a/worktree_vs_multiple_clones_overview/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>git-diff-flipbook: Press , or . in git diff to see one commit older or newer</title>
+      <link>https://www.reddit.com/r/git/comments/1yuuehn/gitdiffflipbook_press_or_in_git_diff_to_see_one/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/git/comments/1yuuehn/gitdiffflipbook_press_or_in_git_diff_to_see_one/</guid>
+      <comments>https://www.reddit.com/r/git/comments/1yuuehn/gitdiffflipbook_press_or_in_git_diff_to_see_one/</comments>
+      <pubDate>Sun, 27 Dec 2026 15:01:42 +0000</pubDate>
+      <dc:creator>u/cadotif983</dc:creator>
+      <description>git-diff-flipbook: Press , or . in git diff to see one commit older or newer</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/ytriqa6u94ai1.gif" alt="git-diff-flipbook: Press , or . in git diff to see one commit older or newer"></p>
+<p><a href="https://www.reddit.com/r/git/comments/1yuuehn/gitdiffflipbook_press_or_in_git_diff_to_see_one/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/ytriqa6u94ai1.gif" length="0" type="image/gif"/>
+      <media:content url="https://i.redd.it/ytriqa6u94ai1.gif" medium="image" type="image/gif"/>
+      <media:thumbnail url="https://i.redd.it/ytriqa6u94ai1.gif"/>
+    </item>
+    <item>
+      <title>What are some interesting use-cases for git filters?</title>
+      <link>https://www.reddit.com/r/git/comments/1yxdfb1/what_are_some_interesting_usecases_for_git_filters/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/git/comments/1yxdfb1/what_are_some_interesting_usecases_for_git_filters/</guid>
+      <comments>https://www.reddit.com/r/git/comments/1yxdfb1/what_are_some_interesting_usecases_for_git_filters/</comments>
+      <pubDate>Wed, 30 Dec 2026 15:47:08 +0000</pubDate>
+      <dc:creator>u/acidrainery</dc:creator>
+      <description>Git filters lets you modify content on the fly using smudge (index to worktree) and clean (worktree to index) or as a process filter that does both operations.
+
+So far I've only seen some basic examples of how this can be used and this got me thinking about more interesting usecases.</description>
+      <content:encoded><![CDATA[<p>Git filters lets you modify content on the fly using smudge (index to worktree) and clean (worktree to index) or as a process filter that does both operations.</p>
+<p>So far I&#x27;ve only seen some basic examples of how this can be used and this got me thinking about more interesting usecases.</p>
+<p><a href="https://www.reddit.com/r/git/comments/1yxdfb1/what_are_some_interesting_usecases_for_git_filters/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How many of git commands are inspired from BitKeeper?</title>
+      <link>https://www.reddit.com/r/git/comments/1yw6kdv/how_many_of_git_commands_are_inspired_from/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/git/comments/1yw6kdv/how_many_of_git_commands_are_inspired_from/</guid>
+      <comments>https://www.reddit.com/r/git/comments/1yw6kdv/how_many_of_git_commands_are_inspired_from/</comments>
+      <pubDate>Tue, 29 Dec 2026 04:28:07 +0000</pubDate>
+      <dc:creator>u/birdsintheskies</dc:creator>
+      <description>I'm looking to build the last version of BitKeeper around the time when Linux switched to git, just to get some idea about what it was like for the developers around that time.
+
+The first git commit was made on April 7th 2005. In the BitKeeper repo on GitHub, I found the tag bk-3.2.3 from August 2004 so I was hoping to build this, but dozens of files are missing and the original bitkeeper repository at bkbits.net is down. The official website only has the newer 7.3.3 version and I can't find the original version 3.2.3 anywhere.
+
+Looking at Downloads page on archive.org, it says bk-3.2.0 was the version available on April 6th 2005, but there is no download link, so I didn't get very far in learning what it was like.
+
+Anyone here used BitKeeper during those days? What was it like compared to early git?</description>
+      <content:encoded><![CDATA[<p>I&#x27;m looking to build the last version of BitKeeper around the time when Linux switched to git, just to get some idea about what it was like for the developers around that time.</p>
+<p>The first git commit was made on April 7th 2005. In the BitKeeper repo on GitHub, I found the tag bk-3.2.3 from August 2004 so I was hoping to build this, but dozens of files are missing and the original bitkeeper repository at bkbits.net is down. The official website only has the newer 7.3.3 version and I can&#x27;t find the original version 3.2.3 anywhere.</p>
+<p>Looking at Downloads page on archive.org, it says bk-3.2.0 was the version available on April 6th 2005, but there is no download link, so I didn&#x27;t get very far in learning what it was like.</p>
+<p>Anyone here used BitKeeper during those days? What was it like compared to early git?</p>
+<p><a href="https://www.reddit.com/r/git/comments/1yw6kdv/how_many_of_git_commands_are_inspired_from/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Local HTTP access to git repos</title>
+      <link>https://www.reddit.com/r/git/comments/1ywem5l/local_http_access_to_git_repos/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/git/comments/1ywem5l/local_http_access_to_git_repos/</guid>
+      <comments>https://www.reddit.com/r/git/comments/1ywem5l/local_http_access_to_git_repos/</comments>
+      <pubDate>Tue, 29 Dec 2026 12:15:07 +0000</pubDate>
+      <dc:creator>u/bayinfosys_ed</dc:creator>
+      <description>Hello all, I have a side-project for git-native project management. A little protocol captured in a library.
+
+Part of the library (and benefit of the protocol) is that a webpage can query the repo to get the status of the project, render a kanban board, allow changes, etc. I've implemented this with github, but I would really like to be local.
+
+Is there some standard way/library of having the git protocol exposed via HTTP? so the webpage can make requests to localhost, list repos, get branches/history for a particular repo, etc?</description>
+      <content:encoded><![CDATA[<p>Hello all, I have a side-project for git-native project management. A little protocol captured in a library.</p>
+<p>Part of the library (and benefit of the protocol) is that a webpage can query the repo to get the status of the project, render a kanban board, allow changes, etc. I&#x27;ve implemented this with github, but I would really like to be local.</p>
+<p>Is there some standard way/library of having the git protocol exposed via HTTP? so the webpage can make requests to localhost, list repos, get branches/history for a particular repo, etc?</p>
+<p><a href="https://www.reddit.com/r/git/comments/1ywem5l/local_http_access_to_git_repos/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Some questions on commit signing</title>
+      <link>https://www.reddit.com/r/git/comments/1yyzr4a/some_questions_on_commit_signing/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/git/comments/1yyzr4a/some_questions_on_commit_signing/</guid>
+      <comments>https://www.reddit.com/r/git/comments/1yyzr4a/some_questions_on_commit_signing/</comments>
+      <pubDate>Fri, 01 Jan 2027 17:32:36 +0000</pubDate>
+      <dc:creator>u/codeandfire</dc:creator>
+      <category>support</category>
+      <description>Hi,
+
+I have some questions about why commit signing is necessary and how it should be done.
+
+I've understood that the rationale behind commit signing is the following:
+
+Anyone with push access to a repository can impersonate as you by setting your name and email in their gitconfig.
+
+Anyone with push access to a repository can impersonate as you by setting your name and email in their gitconfig.
+
+A Git repository's commit history can be tampered with, so a signature on each commit acts as a verification of that commit's integrity.
+
+A Git repository's commit history can be tampered with, so a signature on each commit acts as a verification of that commit's integrity.
+
+With respect to the first point above, I must admit that I didn't really think about how GitHub/GitLab maps a user account to any given commit. So if someone else pushes commits with my name and email, does the GitHub/GitLab UI really show those commits as authored by my user account (in the case that the commits are unsigned, of course)?
+
+In order to link your signing SSH/GPG key to your identity (thus proving that this key belongs to you):
+
+Is it sufficient to simply upload the (public) key to your GitHub/GitLab account?
+
+Is it sufficient to simply upload the (public) key to your GitHub/GitLab account?
+
+Or in the case of a GPG key, should it be uploaded to a keyserver?
+
+Or in the case of a GPG key, should it be uploaded to a keyserver?
+
+Or ideally, should there be a separate key management store that links each committer to their SSH/GPG key?
+
+Or ideally, should there be a separate key management store that links each committer to their SSH/GPG key?
+
+One last point - GitHub/GitLab mark a commit as Verified if the commit author email matches the email on the commit signature. Is this Verified mark foolproof? Because if someone can set your name and email in their gitconfig, then they could also create an SSH/GPG signing key with your email (unless it could be proved that this key they've used is not linked with your identity).
+
+Thanks!</description>
+      <content:encoded><![CDATA[<p>Hi,</p>
+<p>I have some questions about why commit signing is necessary and how it should be done.</p>
+<p>I&#x27;ve understood that the rationale behind commit signing is the following:</p>
+<p>Anyone with push access to a repository can impersonate as you by setting your name and email in their gitconfig.</p>
+<p>Anyone with push access to a repository can impersonate as you by setting your name and email in their gitconfig.</p>
+<p>A Git repository&#x27;s commit history can be tampered with, so a signature on each commit acts as a verification of that commit&#x27;s integrity.</p>
+<p>A Git repository&#x27;s commit history can be tampered with, so a signature on each commit acts as a verification of that commit&#x27;s integrity.</p>
+<p>With respect to the first point above, I must admit that I didn&#x27;t really think about how GitHub/GitLab maps a user account to any given commit. So if someone else pushes commits with my name and email, does the GitHub/GitLab UI really show those commits as authored by my user account (in the case that the commits are unsigned, of course)?</p>
+<p>In order to link your signing SSH/GPG key to your identity (thus proving that this key belongs to you):</p>
+<p>Is it sufficient to simply upload the (public) key to your GitHub/GitLab account?</p>
+<p>Is it sufficient to simply upload the (public) key to your GitHub/GitLab account?</p>
+<p>Or in the case of a GPG key, should it be uploaded to a keyserver?</p>
+<p>Or in the case of a GPG key, should it be uploaded to a keyserver?</p>
+<p>Or ideally, should there be a separate key management store that links each committer to their SSH/GPG key?</p>
+<p>Or ideally, should there be a separate key management store that links each committer to their SSH/GPG key?</p>
+<p>One last point - GitHub/GitLab mark a commit as Verified if the commit author email matches the email on the commit signature. Is this Verified mark foolproof? Because if someone can set your name and email in their gitconfig, then they could also create an SSH/GPG signing key with your email (unless it could be proved that this key they&#x27;ve used is not linked with your identity).</p>
+<p>Thanks!</p>
+<p><a href="https://www.reddit.com/r/git/comments/1yyzr4a/some_questions_on_commit_signing/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How to deal with non-diffable assets as a game dev?</title>
+      <link>https://www.reddit.com/r/git/comments/1yyxkb9/how_to_deal_with_nondiffable_assets_as_a_game_dev/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/git/comments/1yyxkb9/how_to_deal_with_nondiffable_assets_as_a_game_dev/</guid>
+      <comments>https://www.reddit.com/r/git/comments/1yyxkb9/how_to_deal_with_nondiffable_assets_as_a_game_dev/</comments>
+      <pubDate>Fri, 01 Jan 2027 16:00:27 +0000</pubDate>
+      <dc:creator>u/ConiferDigital</dc:creator>
+      <category>support</category>
+      <description>How to deal with non-diffable assets as a game dev?</description>
+      <content:encoded><![CDATA[<p><a href="https://www.reddit.com/r/git/comments/1yyxkb9/how_to_deal_with_nondiffable_assets_as_a_game_dev/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Lunora, actual good rust music player</title>
+      <link>https://www.reddit.com/r/git/comments/1yzcznq/lunora_actual_good_rust_music_player/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/git/comments/1yzcznq/lunora_actual_good_rust_music_player/</guid>
+      <comments>https://www.reddit.com/r/git/comments/1yzcznq/lunora_actual_good_rust_music_player/</comments>
+      <pubDate>Sat, 02 Jan 2027 03:33:19 +0000</pubDate>
+      <dc:creator>u/Puzzleheaded_Tap_831</dc:creator>
+      <description>Lunora, actual good rust music player</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/foidslayer1337/Lunora-windows-android">github.com</a></p>
+<p><a href="https://www.reddit.com/r/git/comments/1yzcznq/lunora_actual_good_rust_music_player/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Publishing Git repos with a static site generator</title>
+      <link>https://www.reddit.com/r/git/comments/1yv6n5p/publishing_git_repos_with_a_static_site_generator/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/git/comments/1yv6n5p/publishing_git_repos_with_a_static_site_generator/</guid>
+      <comments>https://www.reddit.com/r/git/comments/1yv6n5p/publishing_git_repos_with_a_static_site_generator/</comments>
+      <pubDate>Sun, 27 Dec 2026 23:53:13 +0000</pubDate>
+      <dc:creator>u/hubhinge52</dc:creator>
+      <description>Publishing Git repos with a static site generator</description>
+      <content:encoded><![CDATA[<p><a href="https://simonwillison.net/2026/Dec/27/git-repos-static">simonwillison.net</a></p>
+<p><a href="https://www.reddit.com/r/git/comments/1yv6n5p/publishing_git_repos_with_a_static_site_generator/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Help Choosing Git Hosting Service</title>
+      <link>https://www.reddit.com/r/git/comments/1yz7wjt/help_choosing_git_hosting_service/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/git/comments/1yz7wjt/help_choosing_git_hosting_service/</guid>
+      <comments>https://www.reddit.com/r/git/comments/1yz7wjt/help_choosing_git_hosting_service/</comments>
+      <pubDate>Fri, 01 Jan 2027 23:23:15 +0000</pubDate>
+      <dc:creator>u/SinisterScythe2</dc:creator>
+      <category>support</category>
+      <description>Help Choosing Git Hosting Service</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/m43qz64mf6bi1.png" alt="Help Choosing Git Hosting Service"></p>
+<p><a href="https://www.reddit.com/r/git/comments/1yz7wjt/help_choosing_git_hosting_service/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/m43qz64mf6bi1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/m43qz64mf6bi1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/m43qz64mf6bi1.png"/>
+    </item>
+  </channel>
+</rss>

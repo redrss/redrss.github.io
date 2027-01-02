@@ -1,0 +1,535 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/Wordpress: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/Wordpress/top/?t=month</link>
+    <description>The highest-scoring posts on r/Wordpress over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/Wordpress</category>
+    <lastBuildDate>Sat, 02 Jan 2027 07:25:27 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/wordpress/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Upcoming Critical PHP Security Release</title>
+      <link>https://www.reddit.com/r/Wordpress/comments/1ymiv19/upcoming_critical_php_security_release/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Wordpress/comments/1ymiv19/upcoming_critical_php_security_release/</guid>
+      <comments>https://www.reddit.com/r/Wordpress/comments/1ymiv19/upcoming_critical_php_security_release/</comments>
+      <pubDate>Wed, 16 Dec 2026 19:51:37 +0000</pubDate>
+      <dc:creator>u/ThinkBig_Brain</dc:creator>
+      <description>Upcoming Critical PHP Security Release</description>
+      <content:encoded><![CDATA[<p><a href="https://www.php.net/index.php#2026-12-16-1">php.net</a></p>
+<p><a href="https://www.reddit.com/r/Wordpress/comments/1ymiv19/upcoming_critical_php_security_release/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I retired 18 legacy WordPress installations without losing the websites, and open-sourced the tool</title>
+      <link>https://www.reddit.com/r/Wordpress/comments/1ydu3zq/i_retired_18_legacy_wordpress_installations/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Wordpress/comments/1ydu3zq/i_retired_18_legacy_wordpress_installations/</guid>
+      <comments>https://www.reddit.com/r/Wordpress/comments/1ydu3zq/i_retired_18_legacy_wordpress_installations/</comments>
+      <pubDate>Sat, 05 Dec 2026 22:33:18 +0000</pubDate>
+      <dc:creator>u/Alarmed-Paint-791</dc:creator>
+      <description>(Posted with prior approval from the moderators.)
+
+Project Name: wp-static-archive
+
+Project Name: wp-static-archive
+
+Repo/Website Link: https://github.com/ulfben/wp-static-archive
+
+Repo/Website Link: https://github.com/ulfben/wp-static-archive
+
+License: MIT
+
+License: MIT
+
+Description: Retire WordPress without losing your website. Build reproducible, verifiable static HTML archives, repair legacy content and preserve original URLs.
+
+Description: Retire WordPress without losing your website. Build reproducible, verifiable static HTML archives, repair legacy content and preserve original URLs.
+
+I teach game development at a university in Sweden, and we've been publishing annual websites documenting student games, conferences and exhibitions since 2008.
+
+Nobody edits these sites anymore, but they contain nearly two decades of history. Keeping 18 WordPress installations, databases, themes and abandoned plugins alive indefinitely seemed like a rather silly way of serving what is essentially static content.
+
+So I built wp-static-archive, a command-line tool for retiring WordPress without retiring the website.
+
+It's is deliberately designed to be operated with the assistance of coding agents. Every old website has its own peculiarities, and archiving one is an iterative process of building, inspecting, identifying problems and applying fixes. The tool provides structured reports, reproducible builds, per-site fix lists and private candidates, allowing an agent to do much of the tedious investigative and corrective work while leaving final review and deployment to the human administrator.
+
+It's a bit more ambitious than simply running wget:
+
+Archives published WordPress content, comments and media, preserving original URLs and permalinks.
+
+Archives published WordPress content, comments and media, preserving original URLs and permalinks.
+
+Handles password-protected posts and pages, either excluding them from the archive or preserving access restrictions through HTTP authentication.
+
+Handles password-protected posts and pages, either excluding them from the archive or preserving access restrictions through HTTP authentication.
+
+Preserves redirects and supports legacy query-string URLs.
+
+Preserves redirects and supports legacy query-string URLs.
+
+Repairs broken links and replaces obsolete web technologies, including Flash players, gallery plugins and broken embeds.
+
+Repairs broken links and replaces obsolete web technologies, including Flash players, gallery plugins and broken embeds.
+
+Inventories archived files and flags potentially sensitive files, such as database dumps and backups, for review.
+
+Inventories archived files and flags potentially sensitive files, such as database dumps and backups, for review.
+
+Compares the archive against the original WordPress installation to catch missing pages, text, comments and files.
+
+Compares the archive against the original WordPress installation to catch missing pages, text, comments and files.
+
+Supports reproducible, site-specific fixes rather than manual edits to the generated HTML.
+
+Supports reproducible, site-specific fixes rather than manual edits to the generated HTML.
+
+Builds private candidates that you can inspect before publishing, with automated nginx deployment and rollback.
+
+Builds private candidates that you can inspect before publishing, with automated nginx deployment and rollback.
+
+Optionally submits the archives to the Wayback Machine.
+
+Optionally submits the archives to the Wayback Machine.
+
+What had already broken
+
+The most horrifying part was discovering how much of the original web had stopped working long ago. Venue maps were blank, fonts had stopped loading, Flash videos were unplayable, and pages were still trying to contact services that ceased to exist years ago.
+
+Rather than faithfully preserving broken functionality, the tool lets you restore functionality using simpler, more sustainable alternatives.
+
+Flash became native HTML video (including transcoding FLV to MP4!), broken Google Maps became OpenStreetMap embeds, fonts were made local, and obsolete gallery plugins were replaced with a small built-in photo viewer.
+
+Some numbers from the 18 sites:
+
+Combined front-page code and markup: 11.5 MB → under 3 MB.
+
+Combined front-page code and markup: 11.5 MB → under 3 MB.
+
+Front-page JavaScript files: 216 → 19.
+
+Front-page JavaScript files: 216 → 19.
+
+Across all 818 archived pages, only 10 still need jQuery.
+
+Across all 818 archived pages, only 10 still need jQuery.
+
+No archived page loads JavaScript from another site.
+
+No archived page loads JavaScript from another site.
+
+In many cases, the replacement wasn't just smaller and more self-contained. It was the first version of the feature that had actually worked in years.
+
+You can browse the actual results here:
+
+https://gotlandgameawards.se/gga08/
+
+https://gotlandgameawards.se/gga08/
+
+https://gotlandgameconference.com/2011/
+
+https://gotlandgameconference.com/2011/
+
+https://gotlandgameconference.com/2022/
+
+https://gotlandgameconference.com/2022/
+
+All served as static files, at their original addresses, without PHP or WordPress handling requests.
+
+Deployment
+
+The tool runs directly on your Linux server and requires shell access to the original WordPress installation. No containers, persistent services or additional web applications to maintain. Building works independently of the web server; automated deployment currently targets nginx.
+
+The README covers installation and usage, and there's a detailed walkthrough of the entire archival process.
+
+It's already running in production on our 18 sites, but it's early days as an open-source project. I fully expect every new site to require its own set of fixes. What I'm interested in is how effectively the current design accommodates those differences, and how much effort it takes to archive a site I've never encountered before.
+
+If you're sitting on an old WordPress installation that you'd rather not maintain for another decade, I'd be interested in hearing from you.
+
+AI Involvement: The tool was developed with extensive assistance from coding agents, guided by human architectural decisions, code reviews, automated tests and regression testing against the 18 production sites. Agent-assisted operation is also an intentional design feature of the tool itself. ChatGPT helped draft this post.
+
+UPDATE 2026-12-12: Some big features made it into the tool since I posted last!
+
+Apache support: archives can now be served by Apache. The tool writes an .htaccess that keeps redirects, password-protected pages and old ?page_id= links working, just as with nginx, and check --server apache lets you test it before going live. Deploying to Apache is still manual: you copy the files into place.
+
+Automated browser checks: the check command loads every page in a headless Chromium and records broken images, scripts and video, JavaScript errors, and any request that still goes to another site. A sample of pages is screenshotted at desktop and phone width, and lightboxes, slideshows and videos are tested to make sure they still work. With --against wordpress you get a side-by-side report of each archived page next to the original WordPress page, with the differences marked.
+
+Safer deploy: deploy refuses to publish a build that is missing pages, has files you haven't reviewed, or would expose a password-protected page. The switch happens in one step, so visitors never see a half-updated site. If anything goes wrong, the previous version is put back automatically.</description>
+      <content:encoded><![CDATA[<p>(Posted with prior approval from the moderators.)</p>
+<p>Project Name: wp-static-archive</p>
+<p>Project Name: wp-static-archive</p>
+<p>Repo/Website Link: https://github.com/ulfben/wp-static-archive</p>
+<p>Repo/Website Link: https://github.com/ulfben/wp-static-archive</p>
+<p>License: MIT</p>
+<p>License: MIT</p>
+<p>Description: Retire WordPress without losing your website. Build reproducible, verifiable static HTML archives, repair legacy content and preserve original URLs.</p>
+<p>Description: Retire WordPress without losing your website. Build reproducible, verifiable static HTML archives, repair legacy content and preserve original URLs.</p>
+<p>I teach game development at a university in Sweden, and we&#x27;ve been publishing annual websites documenting student games, conferences and exhibitions since 2008.</p>
+<p>Nobody edits these sites anymore, but they contain nearly two decades of history. Keeping 18 WordPress installations, databases, themes and abandoned plugins alive indefinitely seemed like a rather silly way of serving what is essentially static content.</p>
+<p>So I built wp-static-archive, a command-line tool for retiring WordPress without retiring the website.</p>
+<p>It&#x27;s is deliberately designed to be operated with the assistance of coding agents. Every old website has its own peculiarities, and archiving one is an iterative process of building, inspecting, identifying problems and applying fixes. The tool provides structured reports, reproducible builds, per-site fix lists and private candidates, allowing an agent to do much of the tedious investigative and corrective work while leaving final review and deployment to the human administrator.</p>
+<p>It&#x27;s a bit more ambitious than simply running wget:</p>
+<p>Archives published WordPress content, comments and media, preserving original URLs and permalinks.</p>
+<p>Archives published WordPress content, comments and media, preserving original URLs and permalinks.</p>
+<p>Handles password-protected posts and pages, either excluding them from the archive or preserving access restrictions through HTTP authentication.</p>
+<p>Handles password-protected posts and pages, either excluding them from the archive or preserving access restrictions through HTTP authentication.</p>
+<p>Preserves redirects and supports legacy query-string URLs.</p>
+<p>Preserves redirects and supports legacy query-string URLs.</p>
+<p>Repairs broken links and replaces obsolete web technologies, including Flash players, gallery plugins and broken embeds.</p>
+<p>Repairs broken links and replaces obsolete web technologies, including Flash players, gallery plugins and broken embeds.</p>
+<p>Inventories archived files and flags potentially sensitive files, such as database dumps and backups, for review.</p>
+<p>Inventories archived files and flags potentially sensitive files, such as database dumps and backups, for review.</p>
+<p>Compares the archive against the original WordPress installation to catch missing pages, text, comments and files.</p>
+<p>Compares the archive against the original WordPress installation to catch missing pages, text, comments and files.</p>
+<p>Supports reproducible, site-specific fixes rather than manual edits to the generated HTML.</p>
+<p>Supports reproducible, site-specific fixes rather than manual edits to the generated HTML.</p>
+<p>Builds private candidates that you can inspect before publishing, with automated nginx deployment and rollback.</p>
+<p>Builds private candidates that you can inspect before publishing, with automated nginx deployment and rollback.</p>
+<p>Optionally submits the archives to the Wayback Machine.</p>
+<p>Optionally submits the archives to the Wayback Machine.</p>
+<p>What had already broken</p>
+<p>The most horrifying part was discovering how much of the original web had stopped working long ago. Venue maps were blank, fonts had stopped loading, Flash videos were unplayable, and pages were still trying to contact services that ceased to exist years ago.</p>
+<p>Rather than faithfully preserving broken functionality, the tool lets you restore functionality using simpler, more sustainable alternatives.</p>
+<p>Flash became native HTML video (including transcoding FLV to MP4!), broken Google Maps became OpenStreetMap embeds, fonts were made local, and obsolete gallery plugins were replaced with a small built-in photo viewer.</p>
+<p>Some numbers from the 18 sites:</p>
+<p>Combined front-page code and markup: 11.5 MB → under 3 MB.</p>
+<p>Combined front-page code and markup: 11.5 MB → under 3 MB.</p>
+<p>Front-page JavaScript files: 216 → 19.</p>
+<p>Front-page JavaScript files: 216 → 19.</p>
+<p>Across all 818 archived pages, only 10 still need jQuery.</p>
+<p>Across all 818 archived pages, only 10 still need jQuery.</p>
+<p>No archived page loads JavaScript from another site.</p>
+<p>No archived page loads JavaScript from another site.</p>
+<p>In many cases, the replacement wasn&#x27;t just smaller and more self-contained. It was the first version of the feature that had actually worked in years.</p>
+<p>You can browse the actual results here:</p>
+<p>https://gotlandgameawards.se/gga08/</p>
+<p>https://gotlandgameawards.se/gga08/</p>
+<p>https://gotlandgameconference.com/2011/</p>
+<p>https://gotlandgameconference.com/2011/</p>
+<p>https://gotlandgameconference.com/2022/</p>
+<p>https://gotlandgameconference.com/2022/</p>
+<p>All served as static files, at their original addresses, without PHP or WordPress handling requests.</p>
+<p>Deployment</p>
+<p>The tool runs directly on your Linux server and requires shell access to the original WordPress installation. No containers, persistent services or additional web applications to maintain. Building works independently of the web server; automated deployment currently targets nginx.</p>
+<p>The README covers installation and usage, and there&#x27;s a detailed walkthrough of the entire archival process.</p>
+<p>It&#x27;s already running in production on our 18 sites, but it&#x27;s early days as an open-source project. I fully expect every new site to require its own set of fixes. What I&#x27;m interested in is how effectively the current design accommodates those differences, and how much effort it takes to archive a site I&#x27;ve never encountered before.</p>
+<p>If you&#x27;re sitting on an old WordPress installation that you&#x27;d rather not maintain for another decade, I&#x27;d be interested in hearing from you.</p>
+<p>AI Involvement: The tool was developed with extensive assistance from coding agents, guided by human architectural decisions, code reviews, automated tests and regression testing against the 18 production sites. Agent-assisted operation is also an intentional design feature of the tool itself. ChatGPT helped draft this post.</p>
+<p>UPDATE 2026-12-12: Some big features made it into the tool since I posted last!</p>
+<p>Apache support: archives can now be served by Apache. The tool writes an .htaccess that keeps redirects, password-protected pages and old ?page_id= links working, just as with nginx, and check --server apache lets you test it before going live. Deploying to Apache is still manual: you copy the files into place.</p>
+<p>Automated browser checks: the check command loads every page in a headless Chromium and records broken images, scripts and video, JavaScript errors, and any request that still goes to another site. A sample of pages is screenshotted at desktop and phone width, and lightboxes, slideshows and videos are tested to make sure they still work. With --against wordpress you get a side-by-side report of each archived page next to the original WordPress page, with the differences marked.</p>
+<p>Safer deploy: deploy refuses to publish a build that is missing pages, has files you haven&#x27;t reviewed, or would expose a password-protected page. The switch happens in one step, so visitors never see a half-updated site. If anything goes wrong, the previous version is put back automatically.</p>
+<p><a href="https://www.reddit.com/r/Wordpress/comments/1ydu3zq/i_retired_18_legacy_wordpress_installations/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>WordPress 7.2 released</title>
+      <link>https://www.reddit.com/r/Wordpress/comments/1yg0qpu/wordpress_72_released/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Wordpress/comments/1yg0qpu/wordpress_72_released/</guid>
+      <comments>https://www.reddit.com/r/Wordpress/comments/1yg0qpu/wordpress_72_released/</comments>
+      <pubDate>Tue, 08 Dec 2026 15:58:33 +0000</pubDate>
+      <dc:creator>u/picobots</dc:creator>
+      <description>WordPress 7.2 released</description>
+      <content:encoded><![CDATA[<p><a href="https://wordpress.org/download/releases/">wordpress.org</a></p>
+<p><a href="https://www.reddit.com/r/Wordpress/comments/1yg0qpu/wordpress_72_released/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Is there even a reason to get into the website industry anymore?</title>
+      <link>https://www.reddit.com/r/Wordpress/comments/1ym7664/is_there_even_a_reason_to_get_into_the_website/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Wordpress/comments/1ym7664/is_there_even_a_reason_to_get_into_the_website/</guid>
+      <comments>https://www.reddit.com/r/Wordpress/comments/1ym7664/is_there_even_a_reason_to_get_into_the_website/</comments>
+      <pubDate>Wed, 16 Dec 2026 11:13:46 +0000</pubDate>
+      <dc:creator>u/instinct_ow</dc:creator>
+      <description>I've been learning WP for the last 9 months while juggling school and other projects and I have made one fully operational optimized site as an exercise. But as everyone else I'm worried about AI. Is there even a point in trying to learn the skill? I mean specifically the action of building the actual website instead of pasting a prompt and then modifying from there. I just feel so useless (I know what a crazy thought) compared to the power of AI. Im sorry for being the one of many AI posts but I'm not simply asking "Is AI going to take my job?" I'm asking "Is it even worth it to try to get into the industry KNOWING AI and how it is advancing?" I hope the answer to the latter is yes. Thanks for anyone who takes the time to answer!</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve been learning WP for the last 9 months while juggling school and other projects and I have made one fully operational optimized site as an exercise. But as everyone else I&#x27;m worried about AI. Is there even a point in trying to learn the skill? I mean specifically the action of building the actual website instead of pasting a prompt and then modifying from there. I just feel so useless (I know what a crazy thought) compared to the power of AI. Im sorry for being the one of many AI posts but I&#x27;m not simply asking &quot;Is AI going to take my job?&quot; I&#x27;m asking &quot;Is it even worth it to try to get into the industry KNOWING AI and how it is advancing?&quot; I hope the answer to the latter is yes. Thanks for anyone who takes the time to answer!</p>
+<p><a href="https://www.reddit.com/r/Wordpress/comments/1ym7664/is_there_even_a_reason_to_get_into_the_website/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>The SEO plugin is dead</title>
+      <link>https://www.reddit.com/r/Wordpress/comments/1yud0nw/the_seo_plugin_is_dead/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Wordpress/comments/1yud0nw/the_seo_plugin_is_dead/</guid>
+      <comments>https://www.reddit.com/r/Wordpress/comments/1yud0nw/the_seo_plugin_is_dead/</comments>
+      <pubDate>Sat, 26 Dec 2026 23:03:36 +0000</pubDate>
+      <dc:creator>u/jroberts67</dc:creator>
+      <description>A fantastic must read article: https://www.jonoalderson.com/conjecture/the-seo-plugin-is-dead/</description>
+      <content:encoded><![CDATA[<p>A fantastic must read article: https://www.jonoalderson.com/conjecture/the-seo-plugin-is-dead/</p>
+<p><a href="https://www.reddit.com/r/Wordpress/comments/1yud0nw/the_seo_plugin_is_dead/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ipsum is now the "default WordPress theme" as it replaces "year-based default theme names".</title>
+      <link>https://www.reddit.com/r/Wordpress/comments/1ygy20w/ipsum_is_now_the_default_wordpress_theme_as_it/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Wordpress/comments/1ygy20w/ipsum_is_now_the_default_wordpress_theme_as_it/</guid>
+      <comments>https://www.reddit.com/r/Wordpress/comments/1ygy20w/ipsum_is_now_the_default_wordpress_theme_as_it/</comments>
+      <pubDate>Wed, 09 Dec 2026 19:05:38 +0000</pubDate>
+      <dc:creator>u/flight750</dc:creator>
+      <description>"Ipsum is the proposal for the next default theme, planned to be bundled in WordPress 7.2. It is an intentionally minimal blog theme that centers on a blank canvas to make your own, with built-in room for creativity. The approach for this theme also marks a move away from year-based naming ..." per the article at https://make.wordpress.org/core/2026/09/16/introducing-ipsum-the-new-default-theme/</description>
+      <content:encoded><![CDATA[<p>&quot;Ipsum is the proposal for the next default theme, planned to be bundled in WordPress 7.2. It is an intentionally minimal blog theme that centers on a blank canvas to make your own, with built-in room for creativity. The approach for this theme also marks a move away from year-based naming ...&quot; per the article at https://make.wordpress.org/core/2026/09/16/introducing-ipsum-the-new-default-theme/</p>
+<p><a href="https://www.reddit.com/r/Wordpress/comments/1ygy20w/ipsum_is_now_the_default_wordpress_theme_as_it/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>A ghost admin (ID 88888) appeared in my WordPress database. Anyone else?</title>
+      <link>https://www.reddit.com/r/Wordpress/comments/1ycayoh/a_ghost_admin_id_88888_appeared_in_my_wordpress/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Wordpress/comments/1ycayoh/a_ghost_admin_id_88888_appeared_in_my_wordpress/</guid>
+      <comments>https://www.reddit.com/r/Wordpress/comments/1ycayoh/a_ghost_admin_id_88888_appeared_in_my_wordpress/</comments>
+      <pubDate>Fri, 04 Dec 2026 01:07:45 +0000</pubDate>
+      <dc:creator>u/maarten20012001</dc:creator>
+      <description>Update 3: SiteGround's sysadmins finished their review and couldn't identify the entry point. Two things they told me that matter here: the other affected SiteGround clients they found are on different servers, and identical wpadmin / ID 88888 accounts have reportedly been seen at other hosts too. So a same-server neighbour or a SiteGround-only issue looks less likely. Their theory is an earlier compromise, before our 30-day log window, that left something dormant and was activated weeks later. If you're cleaning up: rotate the DB password and salts, check mu-plugins and drop-ins, and don't assume a clean log for the day of the insert rules out an older break-in.
+
+Update 2: Siteground offered a free security audit.
+
+Update: At least three other SiteGround customers in the comments had the identical attack (17 Nov, 27 Nov, early Dec): wpadmin, ID 88888, first-try login, plugin uploaded twice, logout within ~90 seconds. According to one of them, SiteGround confirmed that another customer on the same server can connect to your MySQL if they have your credentials.
+
+If you're on SiteGround shared hosting: change your database password (Site Tools &gt; Site &gt; MySQL &gt; Users), put it in wp-config.php, regenerate your salts, and check for a wpadmin user or a users AUTO_INCREMENT of 88889 or higher.
+
+--------------------------------------
+
+Last month my WordPress site on SiteGround was hit by the fake plugin "WP SiteGround Control". It injected hidden casino links into every page for a month before someone told me. The cleanup is done. What I can't figure out is how the attacker got in.
+
+What happened
+
+On 4 Nov someone logged in to wp-admin as wpadmin on the first try, with no failed attempts. Within 90 seconds they uploaded and activated the plugin, put a copy in mu-plugins and logged out.
+
+On 4 Nov someone logged in to wp-admin as wpadmin on the first try, with no failed attempts. Within 90 seconds they uploaded and activated the plugin, put a copy in mu-plugins and logged out.
+
+That account did not exist in SiteGround's backup of 3 Nov. It had user ID 88888, so it was inserted straight into the database with a fixed ID somewhere in those ~17 hours.
+
+That account did not exist in SiteGround's backup of 3 Nov. It had user ID 88888, so it was inserted straight into the database with a fixed ID somewhere in those ~17 hours.
+
+Same username, user ID and login IP as in CleanTalk's write-up, so this looks like a campaign, not a one-off.
+
+Same username, user ID and login IP as in CleanTalk's write-up, so this looks like a campaign, not a one-off.
+
+Ruled out
+
+The website itself: I went through the full access logs for that window. No request could have written to the database: no login attempts, xmlrpc, admin-ajax, REST writes or injection attempts.
+
+The website itself: I went through the full access logs for that window. No request could have written to the database: no login attempts, xmlrpc, admin-ajax, REST writes or injection attempts.
+
+SSH: SiteGround confirmed zero SSH logins.
+
+SSH: SiteGround confirmed zero SSH logins.
+
+My Client Area / phpMyAdmin: the login history in my account data export shows no Client Area logins between 27 Oct and 3 Dec. Nobody else has access to the account.
+
+My Client Area / phpMyAdmin: the login history in my account data export shows no Client Area logins between 27 Oct and 3 Dec. Nobody else has access to the account.
+
+Files: core and plugin checksums are clean, no unexpected file changes in that window, and it's the only site on the account.
+
+Files: core and plugin checksums are clean, no unexpected file changes in that window, and it's the only site on the account.
+
+Not ruled out
+
+Something on the hosting side: an existing session or phpMyAdmin token, staff access, or an internal process.
+
+Something on the hosting side: an existing session or phpMyAdmin token, staff access, or an internal process.
+
+Another account on the same shared server connecting to MySQL with a stolen database password. MySQL query logging is off, so there is no evidence either way.
+
+Another account on the same shared server connecting to MySQL with a stolen database password. MySQL query logging is off, so there is no evidence either way.
+
+I have a ticket open with SiteGround and will update this post with their answer.
+
+How to check your own site
+
+A plugin called "WP SiteGround Control" (1.6.2), or wp-content/mu-plugins/wp-siteground-control.php
+
+A plugin called "WP SiteGround Control" (1.6.2), or wp-content/mu-plugins/wp-siteground-control.php
+
+A user wpadmin, or a users table whose next ID is 88889 or higher (SHOW CREATE TABLE wp_users;, look at AUTO_INCREMENT; the user may already be gone)
+
+A user wpadmin, or a users table whose next ID is 88889 or higher (SHOW CREATE TABLE wp_users;, look at AUTO_INCREMENT; the user may already be gone)
+
+An off-screen div (position:absolute; left:-9999px style) full of casino links, loaded from boston-hub[.]com/get.php
+
+An off-screen div (position:absolute; left:-9999px style) full of casino links, loaded from boston-hub[.]com/get.php
+
+A wp-admin login from 135.136.16.5
+
+A wp-admin login from 135.136.16.5
+
+Questions
+
+Have you found this plugin or a wpadmin user with ID 88888?
+
+Have you found this plugin or a wpadmin user with ID 88888?
+
+Did you, or SiteGround, ever find out how the account got into the database?
+
+Did you, or SiteGround, ever find out how the account got into the database?</description>
+      <content:encoded><![CDATA[<p>Update 3: SiteGround&#x27;s sysadmins finished their review and couldn&#x27;t identify the entry point. Two things they told me that matter here: the other affected SiteGround clients they found are on different servers, and identical wpadmin / ID 88888 accounts have reportedly been seen at other hosts too. So a same-server neighbour or a SiteGround-only issue looks less likely. Their theory is an earlier compromise, before our 30-day log window, that left something dormant and was activated weeks later. If you&#x27;re cleaning up: rotate the DB password and salts, check mu-plugins and drop-ins, and don&#x27;t assume a clean log for the day of the insert rules out an older break-in.</p>
+<p>Update 2: Siteground offered a free security audit.</p>
+<p>Update: At least three other SiteGround customers in the comments had the identical attack (17 Nov, 27 Nov, early Dec): wpadmin, ID 88888, first-try login, plugin uploaded twice, logout within ~90 seconds. According to one of them, SiteGround confirmed that another customer on the same server can connect to your MySQL if they have your credentials.</p>
+<p>If you&#x27;re on SiteGround shared hosting: change your database password (Site Tools &gt; Site &gt; MySQL &gt; Users), put it in wp-config.php, regenerate your salts, and check for a wpadmin user or a users AUTO_INCREMENT of 88889 or higher.</p>
+<p>--------------------------------------</p>
+<p>Last month my WordPress site on SiteGround was hit by the fake plugin &quot;WP SiteGround Control&quot;. It injected hidden casino links into every page for a month before someone told me. The cleanup is done. What I can&#x27;t figure out is how the attacker got in.</p>
+<p>What happened</p>
+<p>On 4 Nov someone logged in to wp-admin as wpadmin on the first try, with no failed attempts. Within 90 seconds they uploaded and activated the plugin, put a copy in mu-plugins and logged out.</p>
+<p>On 4 Nov someone logged in to wp-admin as wpadmin on the first try, with no failed attempts. Within 90 seconds they uploaded and activated the plugin, put a copy in mu-plugins and logged out.</p>
+<p>That account did not exist in SiteGround&#x27;s backup of 3 Nov. It had user ID 88888, so it was inserted straight into the database with a fixed ID somewhere in those ~17 hours.</p>
+<p>That account did not exist in SiteGround&#x27;s backup of 3 Nov. It had user ID 88888, so it was inserted straight into the database with a fixed ID somewhere in those ~17 hours.</p>
+<p>Same username, user ID and login IP as in CleanTalk&#x27;s write-up, so this looks like a campaign, not a one-off.</p>
+<p>Same username, user ID and login IP as in CleanTalk&#x27;s write-up, so this looks like a campaign, not a one-off.</p>
+<p>Ruled out</p>
+<p>The website itself: I went through the full access logs for that window. No request could have written to the database: no login attempts, xmlrpc, admin-ajax, REST writes or injection attempts.</p>
+<p>The website itself: I went through the full access logs for that window. No request could have written to the database: no login attempts, xmlrpc, admin-ajax, REST writes or injection attempts.</p>
+<p>SSH: SiteGround confirmed zero SSH logins.</p>
+<p>SSH: SiteGround confirmed zero SSH logins.</p>
+<p>My Client Area / phpMyAdmin: the login history in my account data export shows no Client Area logins between 27 Oct and 3 Dec. Nobody else has access to the account.</p>
+<p>My Client Area / phpMyAdmin: the login history in my account data export shows no Client Area logins between 27 Oct and 3 Dec. Nobody else has access to the account.</p>
+<p>Files: core and plugin checksums are clean, no unexpected file changes in that window, and it&#x27;s the only site on the account.</p>
+<p>Files: core and plugin checksums are clean, no unexpected file changes in that window, and it&#x27;s the only site on the account.</p>
+<p>Not ruled out</p>
+<p>Something on the hosting side: an existing session or phpMyAdmin token, staff access, or an internal process.</p>
+<p>Something on the hosting side: an existing session or phpMyAdmin token, staff access, or an internal process.</p>
+<p>Another account on the same shared server connecting to MySQL with a stolen database password. MySQL query logging is off, so there is no evidence either way.</p>
+<p>Another account on the same shared server connecting to MySQL with a stolen database password. MySQL query logging is off, so there is no evidence either way.</p>
+<p>I have a ticket open with SiteGround and will update this post with their answer.</p>
+<p>How to check your own site</p>
+<p>A plugin called &quot;WP SiteGround Control&quot; (1.6.2), or wp-content/mu-plugins/wp-siteground-control.php</p>
+<p>A plugin called &quot;WP SiteGround Control&quot; (1.6.2), or wp-content/mu-plugins/wp-siteground-control.php</p>
+<p>A user wpadmin, or a users table whose next ID is 88889 or higher (SHOW CREATE TABLE wp_users;, look at AUTO_INCREMENT; the user may already be gone)</p>
+<p>A user wpadmin, or a users table whose next ID is 88889 or higher (SHOW CREATE TABLE wp_users;, look at AUTO_INCREMENT; the user may already be gone)</p>
+<p>An off-screen div (position:absolute; left:-9999px style) full of casino links, loaded from boston-hub[.]com/get.php</p>
+<p>An off-screen div (position:absolute; left:-9999px style) full of casino links, loaded from boston-hub[.]com/get.php</p>
+<p>A wp-admin login from 135.136.16.5</p>
+<p>A wp-admin login from 135.136.16.5</p>
+<p>Questions</p>
+<p>Have you found this plugin or a wpadmin user with ID 88888?</p>
+<p>Have you found this plugin or a wpadmin user with ID 88888?</p>
+<p>Did you, or SiteGround, ever find out how the account got into the database?</p>
+<p>Did you, or SiteGround, ever find out how the account got into the database?</p>
+<p><a href="https://www.reddit.com/r/Wordpress/comments/1ycayoh/a_ghost_admin_id_88888_appeared_in_my_wordpress/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>State of CMS 2026 results: which CMSs people use and leave</title>
+      <link>https://www.reddit.com/r/Wordpress/comments/1yio0d3/state_of_cms_2026_results_which_cmss_people_use/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Wordpress/comments/1yio0d3/state_of_cms_2026_results_which_cmss_people_use/</guid>
+      <comments>https://www.reddit.com/r/Wordpress/comments/1yio0d3/state_of_cms_2026_results_which_cmss_people_use/</comments>
+      <pubDate>Fri, 11 Dec 2026 22:16:07 +0000</pubDate>
+      <dc:creator>u/JeffTS</dc:creator>
+      <description>State of CMS 2026 results: which CMSs people use and leave</description>
+      <content:encoded><![CDATA[<p><a href="https://stateofcms.com/2026/results">stateofcms.com</a></p>
+<p><a href="https://www.reddit.com/r/Wordpress/comments/1yio0d3/state_of_cms_2026_results_which_cmss_people_use/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>So, all theme marketplaces are now dead. Do you still develop themes? How do you sell them?</title>
+      <link>https://www.reddit.com/r/Wordpress/comments/1yfw3ls/so_all_theme_marketplaces_are_now_dead_do_you/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Wordpress/comments/1yfw3ls/so_all_theme_marketplaces_are_now_dead_do_you/</guid>
+      <comments>https://www.reddit.com/r/Wordpress/comments/1yfw3ls/so_all_theme_marketplaces_are_now_dead_do_you/</comments>
+      <pubDate>Tue, 08 Dec 2026 12:24:45 +0000</pubDate>
+      <dc:creator>u/BullfrogVegetable714</dc:creator>
+      <description>In the title, by "dead" I meant dead to new authors and products. Existing products will still probably generate income for a while (only the big fish of course).
+
+I knew for a while that ThemeForest stopped accepting WordPress theme submissions, as well as new author applications.But I was surprised to find out that the other big market, TemplateMonster has also stopped accepting WordPress themes submissions.
+
+Is the theme market completely dead?
+
+I mean, I understand that it's probably because of an influx of identically looking AI-generated themes PLUS the fact that anyone can build a lightweight theme for their needs, but again - whatever you build is going to look exactly like everything else on the web.
+
+What about plugins, is it also dead? I mean, I can see all the reasons it would be dead. On my own websites I use literally zero plugins except Yoast, everything else is built from scratch, but I doubt everyone else is doing the same. Or am I wrong?</description>
+      <content:encoded><![CDATA[<p>In the title, by &quot;dead&quot; I meant dead to new authors and products. Existing products will still probably generate income for a while (only the big fish of course).</p>
+<p>I knew for a while that ThemeForest stopped accepting WordPress theme submissions, as well as new author applications.But I was surprised to find out that the other big market, TemplateMonster has also stopped accepting WordPress themes submissions.</p>
+<p>Is the theme market completely dead?</p>
+<p>I mean, I understand that it&#x27;s probably because of an influx of identically looking AI-generated themes PLUS the fact that anyone can build a lightweight theme for their needs, but again - whatever you build is going to look exactly like everything else on the web.</p>
+<p>What about plugins, is it also dead? I mean, I can see all the reasons it would be dead. On my own websites I use literally zero plugins except Yoast, everything else is built from scratch, but I doubt everyone else is doing the same. Or am I wrong?</p>
+<p><a href="https://www.reddit.com/r/Wordpress/comments/1yfw3ls/so_all_theme_marketplaces_are_now_dead_do_you/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Has AI killed WordPress maintenance jobs? It certainly didn't remove the need for them.</title>
+      <link>https://www.reddit.com/r/Wordpress/comments/1ygu4v4/has_ai_killed_wordpress_maintenance_jobs_it/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Wordpress/comments/1ygu4v4/has_ai_killed_wordpress_maintenance_jobs_it/</guid>
+      <comments>https://www.reddit.com/r/Wordpress/comments/1ygu4v4/has_ai_killed_wordpress_maintenance_jobs_it/</comments>
+      <pubDate>Wed, 09 Dec 2026 16:26:49 +0000</pubDate>
+      <dc:creator>u/StefanTLDWP</dc:creator>
+      <description>Out of the 12.8 million WordPress sites checked over the last 7 days:
+
+37% of sites that show their PHP version run end-of-life PHP (8.1 or older). Another 20% are on PHP 8.2, which reaches end of life on 31 December.
+
+37% of sites that show their PHP version run end-of-life PHP (8.1 or older). Another 20% are on PHP 8.2, which reaches end of life on 31 December.
+
+21% of sites that show their WordPress version run one with known vulnerabilities.
+
+21% of sites that show their WordPress version run one with known vulnerabilities.
+
+Plugins (sites using it, version visible, % of those on a vulnerable version):
+
+Elementor (3,366,760, 3,148,863, 52%)
+
+Elementor (3,366,760, 3,148,863, 52%)
+
+Elementor Pro (1,875,001, 1,755,227, 54%)
+
+Elementor Pro (1,875,001, 1,755,227, 54%)
+
+Contact Form 7 (3,032,415, 2,800,560, 75%)
+
+Contact Form 7 (3,032,415, 2,800,560, 75%)
+
+WooCommerce (1,529,435, 1,388,317, 55%)
+
+WooCommerce (1,529,435, 1,388,317, 55%)
+
+Themes (sites using it, version visible, % of those on a vulnerable version):
+
+Divi (887,197, 759,094, 53%)
+
+Divi (887,197, 759,094, 53%)
+
+Avada (200,550, 87,400, 84%)
+
+Avada (200,550, 87,400, 84%)
+
+BeTheme (91,787, 89,778, 86%)
+
+BeTheme (91,787, 89,778, 86%)
+
+(Vulnerable: the detected version is affected by at least one publicly disclosed vulnerability. It doesn't mean the site has been hacked.)
+
+I came up with an idea for this post after reading so many posts recently that talk about AI overtaking jobs in the software industry, and I can see and feel the same to a point (although in freelancing, where part of the year plays a big role).
+
+But if AI now takes care of maintenance for WP owners, what were the numbers before AI? xD
+
+I don't know, as I don't have the data going back far enough in the past, but I can tell you this:
+
+If you're a WP owner, regular maintenance and patching are crucial to your website's security.
+
+And the more often you do it, the easier it is, and the fewer problems will happen along the way.
+
+We should be happy that we're a part of an ecosystem that releases prompt patches and updates, but that won't get us far if we don't do our due diligence.
+
+What do you think, and do you regularly update your stack? :P</description>
+      <content:encoded><![CDATA[<p>Out of the 12.8 million WordPress sites checked over the last 7 days:</p>
+<p>37% of sites that show their PHP version run end-of-life PHP (8.1 or older). Another 20% are on PHP 8.2, which reaches end of life on 31 December.</p>
+<p>37% of sites that show their PHP version run end-of-life PHP (8.1 or older). Another 20% are on PHP 8.2, which reaches end of life on 31 December.</p>
+<p>21% of sites that show their WordPress version run one with known vulnerabilities.</p>
+<p>21% of sites that show their WordPress version run one with known vulnerabilities.</p>
+<p>Plugins (sites using it, version visible, % of those on a vulnerable version):</p>
+<p>Elementor (3,366,760, 3,148,863, 52%)</p>
+<p>Elementor (3,366,760, 3,148,863, 52%)</p>
+<p>Elementor Pro (1,875,001, 1,755,227, 54%)</p>
+<p>Elementor Pro (1,875,001, 1,755,227, 54%)</p>
+<p>Contact Form 7 (3,032,415, 2,800,560, 75%)</p>
+<p>Contact Form 7 (3,032,415, 2,800,560, 75%)</p>
+<p>WooCommerce (1,529,435, 1,388,317, 55%)</p>
+<p>WooCommerce (1,529,435, 1,388,317, 55%)</p>
+<p>Themes (sites using it, version visible, % of those on a vulnerable version):</p>
+<p>Divi (887,197, 759,094, 53%)</p>
+<p>Divi (887,197, 759,094, 53%)</p>
+<p>Avada (200,550, 87,400, 84%)</p>
+<p>Avada (200,550, 87,400, 84%)</p>
+<p>BeTheme (91,787, 89,778, 86%)</p>
+<p>BeTheme (91,787, 89,778, 86%)</p>
+<p>(Vulnerable: the detected version is affected by at least one publicly disclosed vulnerability. It doesn&#x27;t mean the site has been hacked.)</p>
+<p>I came up with an idea for this post after reading so many posts recently that talk about AI overtaking jobs in the software industry, and I can see and feel the same to a point (although in freelancing, where part of the year plays a big role).</p>
+<p>But if AI now takes care of maintenance for WP owners, what were the numbers before AI? xD</p>
+<p>I don&#x27;t know, as I don&#x27;t have the data going back far enough in the past, but I can tell you this:</p>
+<p>If you&#x27;re a WP owner, regular maintenance and patching are crucial to your website&#x27;s security.</p>
+<p>And the more often you do it, the easier it is, and the fewer problems will happen along the way.</p>
+<p>We should be happy that we&#x27;re a part of an ecosystem that releases prompt patches and updates, but that won&#x27;t get us far if we don&#x27;t do our due diligence.</p>
+<p>What do you think, and do you regularly update your stack? :P</p>
+<p><a href="https://www.reddit.com/r/Wordpress/comments/1ygu4v4/has_ai_killed_wordpress_maintenance_jobs_it/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

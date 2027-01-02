@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/git: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/git/top/?t=month</link>
+    <description>The highest-scoring posts on r/git over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/git</category>
+    <lastBuildDate>Fri, 01 Jan 2027 23:05:12 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/git/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Please think twice before posting about your new GUI</title>
+      <link>https://www.reddit.com/r/git/comments/1yoq4ty/please_think_twice_before_posting_about_your_new/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/git/comments/1yoq4ty/please_think_twice_before_posting_about_your_new/</guid>
+      <comments>https://www.reddit.com/r/git/comments/1yoq4ty/please_think_twice_before_posting_about_your_new/</comments>
+      <pubDate>Sat, 19 Dec 2026 15:23:14 +0000</pubDate>
+      <dc:creator>u/ccharles</dc:creator>
+      <description>Revised rules and guidelines are coming in the new year. In the meantime, here's some advice: Nobody cares about the Git GUI you slopped together over the weekend.
+
+With very few exceptions, this isn't an interesting problem to solve. There are tons of products on the market, from free and open-source to polished, paid, commercial tools, and unless you've got something meaningfully better it's going to get removed. We've been absolutely buried with these posts recently. Please don't add to the pile.
+
+If you do post about a GUI you created it's your responsibility to convince us (users and mods) that it should stay up. Disclose all AI use (this isn't automatically a disqualifier, but we will remove slop) and articulate as clearly as possible why your product is actually worth our attention.</description>
+      <content:encoded><![CDATA[<p>Revised rules and guidelines are coming in the new year. In the meantime, here&#x27;s some advice: Nobody cares about the Git GUI you slopped together over the weekend.</p>
+<p>With very few exceptions, this isn&#x27;t an interesting problem to solve. There are tons of products on the market, from free and open-source to polished, paid, commercial tools, and unless you&#x27;ve got something meaningfully better it&#x27;s going to get removed. We&#x27;ve been absolutely buried with these posts recently. Please don&#x27;t add to the pile.</p>
+<p>If you do post about a GUI you created it&#x27;s your responsibility to convince us (users and mods) that it should stay up. Disclose all AI use (this isn&#x27;t automatically a disqualifier, but we will remove slop) and articulate as clearly as possible why your product is actually worth our attention.</p>
+<p><a href="https://www.reddit.com/r/git/comments/1yoq4ty/please_think_twice_before_posting_about_your_new/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Git 2.98 is out: faster pushes, git history squash, and the road to Git 3.0</title>
+      <link>https://www.reddit.com/r/git/comments/1yqis30/git_298_is_out_faster_pushes_git_history_squash/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/git/comments/1yqis30/git_298_is_out_faster_pushes_git_history_squash/</guid>
+      <comments>https://www.reddit.com/r/git/comments/1yqis30/git_298_is_out_faster_pushes_git_history_squash/</comments>
+      <pubDate>Mon, 21 Dec 2026 21:42:07 +0000</pubDate>
+      <dc:creator>u/fdelux6</dc:creator>
+      <description>Git 2.98 is out. Some changes you may notice day to day:
+
+git log --follow is fast again after the slowdown in 2.56. A bug since 2.50 that could expire some reflog entries after 30 days instead of 90 is fixed. git blame now reads .git-blame-ignore-revs on its own, and git history has a new squash subcommand.
+
+Pushes and fetches in large repos can be much faster with git config transfer.connectivityCheck auto. It is off by default.
+
+The jump from 2.56 to 2.98 is on purpose. 2.99 comes next, then 3.0 with new defaults such as SHA-256 and reftable for new repos.
+
+GitHub highlights: https://blog.github.com/open-source/git/highlights-from-git-2-98/
+
+Release announcement: https://lore.kernel.org/git/xmqqa4lya7or.fsf@gitster.g/
+
+Linuxiac: https://linuxiac.com/git-2-98-released-with-faster-pushes-ahead-of-git-3-0/</description>
+      <content:encoded><![CDATA[<p>Git 2.98 is out. Some changes you may notice day to day:</p>
+<p>git log --follow is fast again after the slowdown in 2.56. A bug since 2.50 that could expire some reflog entries after 30 days instead of 90 is fixed. git blame now reads .git-blame-ignore-revs on its own, and git history has a new squash subcommand.</p>
+<p>Pushes and fetches in large repos can be much faster with git config transfer.connectivityCheck auto. It is off by default.</p>
+<p>The jump from 2.56 to 2.98 is on purpose. 2.99 comes next, then 3.0 with new defaults such as SHA-256 and reftable for new repos.</p>
+<p>GitHub highlights: https://blog.github.com/open-source/git/highlights-from-git-2-98/</p>
+<p>Release announcement: https://lore.kernel.org/git/xmqqa4lya7or.fsf@gitster.g/</p>
+<p>Linuxiac: https://linuxiac.com/git-2-98-released-with-faster-pushes-ahead-of-git-3-0/</p>
+<p><a href="https://www.reddit.com/r/git/comments/1yqis30/git_298_is_out_faster_pushes_git_history_squash/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Should Git already look beyond SHA-256?</title>
+      <link>https://www.reddit.com/r/git/comments/1yc91e0/should_git_already_look_beyond_sha256/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/git/comments/1yc91e0/should_git_already_look_beyond_sha256/</guid>
+      <comments>https://www.reddit.com/r/git/comments/1yc91e0/should_git_already_look_beyond_sha256/</comments>
+      <pubDate>Thu, 03 Dec 2026 23:40:38 +0000</pubDate>
+      <dc:creator>u/Balance-</dc:creator>
+      <description>Git selected SHA-256 back in 2018. With Git 3.0 approaching, some recent developments make me wonder whether that decision deserves another look:
+
+A collision for 38-step SHA-256: recent advances in AI-assisted cryptanalysis.
+
+A collision for 38-step SHA-256: recent advances in AI-assisted cryptanalysis.
+
+Ethereum's preference for Keccak-256 in the post-quantum, post-AI era.
+
+Ethereum's preference for Keccak-256 in the post-quantum, post-AI era.
+
+GitButler's criticism of Git 3.0's SHA-256 default.
+
+GitButler's criticism of Git 3.0's SHA-256 default.
+
+Fossil SCM's approach to SHA-3 and hash agility.
+
+Fossil SCM's approach to SHA-3 and hash agility.
+
+SHA-256 isn't broken, but given how long the migration from SHA-1 has taken, should Git be considering alternatives like SHA3-256, SHAKE256, KT256 or even longer hashes?
+
+Or is SHA-256 still the most sensible choice, with cryptographic agility being the bigger priority?
+
+Curious what others think. Has there been any recent discussion among Git maintainers about this?</description>
+      <content:encoded><![CDATA[<p>Git selected SHA-256 back in 2018. With Git 3.0 approaching, some recent developments make me wonder whether that decision deserves another look:</p>
+<p>A collision for 38-step SHA-256: recent advances in AI-assisted cryptanalysis.</p>
+<p>A collision for 38-step SHA-256: recent advances in AI-assisted cryptanalysis.</p>
+<p>Ethereum&#x27;s preference for Keccak-256 in the post-quantum, post-AI era.</p>
+<p>Ethereum&#x27;s preference for Keccak-256 in the post-quantum, post-AI era.</p>
+<p>GitButler&#x27;s criticism of Git 3.0&#x27;s SHA-256 default.</p>
+<p>GitButler&#x27;s criticism of Git 3.0&#x27;s SHA-256 default.</p>
+<p>Fossil SCM&#x27;s approach to SHA-3 and hash agility.</p>
+<p>Fossil SCM&#x27;s approach to SHA-3 and hash agility.</p>
+<p>SHA-256 isn&#x27;t broken, but given how long the migration from SHA-1 has taken, should Git be considering alternatives like SHA3-256, SHAKE256, KT256 or even longer hashes?</p>
+<p>Or is SHA-256 still the most sensible choice, with cryptographic agility being the bigger priority?</p>
+<p>Curious what others think. Has there been any recent discussion among Git maintainers about this?</p>
+<p><a href="https://www.reddit.com/r/git/comments/1yc91e0/should_git_already_look_beyond_sha256/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What are the breaking changes coming in 3.0 that are less talked about?</title>
+      <link>https://www.reddit.com/r/git/comments/1yd9qm7/what_are_the_breaking_changes_coming_in_30_that/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/git/comments/1yd9qm7/what_are_the_breaking_changes_coming_in_30_that/</guid>
+      <comments>https://www.reddit.com/r/git/comments/1yd9qm7/what_are_the_breaking_changes_coming_in_30_that/</comments>
+      <pubDate>Sat, 05 Dec 2026 05:27:49 +0000</pubDate>
+      <dc:creator>u/birdsintheskies</dc:creator>
+      <description>The ones everyone talks about are master -&gt; main and sha1 -&gt; sha256. Besides these, are there others that are less talked about?</description>
+      <content:encoded><![CDATA[<p>The ones everyone talks about are master -&gt; main and sha1 -&gt; sha256. Besides these, are there others that are less talked about?</p>
+<p><a href="https://www.reddit.com/r/git/comments/1yd9qm7/what_are_the_breaking_changes_coming_in_30_that/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>worktree vs. multiple clones - overview</title>
+      <link>https://www.reddit.com/r/git/comments/1ytsr1a/worktree_vs_multiple_clones_overview/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/git/comments/1ytsr1a/worktree_vs_multiple_clones_overview/</guid>
+      <comments>https://www.reddit.com/r/git/comments/1ytsr1a/worktree_vs_multiple_clones_overview/</comments>
+      <pubDate>Sat, 26 Dec 2026 05:18:17 +0000</pubDate>
+      <dc:creator>u/swe129</dc:creator>
+      <description>worktree vs. multiple clones - overview</description>
+      <content:encoded><![CDATA[<p><a href="https://code.slicker.me/git/worktree-vs-clones.htm">code.slicker.me</a></p>
+<p><a href="https://www.reddit.com/r/git/comments/1ytsr1a/worktree_vs_multiple_clones_overview/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>git-diff-flipbook: Press , or . in git diff to see one commit older or newer</title>
+      <link>https://www.reddit.com/r/git/comments/1yuuehn/gitdiffflipbook_press_or_in_git_diff_to_see_one/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/git/comments/1yuuehn/gitdiffflipbook_press_or_in_git_diff_to_see_one/</guid>
+      <comments>https://www.reddit.com/r/git/comments/1yuuehn/gitdiffflipbook_press_or_in_git_diff_to_see_one/</comments>
+      <pubDate>Sun, 27 Dec 2026 15:01:42 +0000</pubDate>
+      <dc:creator>u/cadotif983</dc:creator>
+      <description>git-diff-flipbook: Press , or . in git diff to see one commit older or newer</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/ytriqa6u94ai1.gif" alt="git-diff-flipbook: Press , or . in git diff to see one commit older or newer"></p>
+<p><a href="https://www.reddit.com/r/git/comments/1yuuehn/gitdiffflipbook_press_or_in_git_diff_to_see_one/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/ytriqa6u94ai1.gif" length="0" type="image/gif"/>
+      <media:content url="https://i.redd.it/ytriqa6u94ai1.gif" medium="image" type="image/gif"/>
+      <media:thumbnail url="https://i.redd.it/ytriqa6u94ai1.gif"/>
+    </item>
+    <item>
+      <title>How do you resume a 12 hour fetch</title>
+      <link>https://www.reddit.com/r/git/comments/1yc1ese/how_do_you_resume_a_12_hour_fetch/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/git/comments/1yc1ese/how_do_you_resume_a_12_hour_fetch/</guid>
+      <comments>https://www.reddit.com/r/git/comments/1yc1ese/how_do_you_resume_a_12_hour_fetch/</comments>
+      <pubDate>Thu, 03 Dec 2026 18:26:08 +0000</pubDate>
+      <dc:creator>u/h3is5e</dc:creator>
+      <description>Some muppets, AOSP, decided to put their tools in a repo. The packed file is around 100G. How do you resume a fetch without re-downloading the whole pack files again using git fetch?
+
+I guess I could download their entire pack for the whole repo using https, and you offsets in http, but having a few 10s of G of pack files because the network outage is a bit annoying.</description>
+      <content:encoded><![CDATA[<p>Some muppets, AOSP, decided to put their tools in a repo. The packed file is around 100G. How do you resume a fetch without re-downloading the whole pack files again using git fetch?</p>
+<p>I guess I could download their entire pack for the whole repo using https, and you offsets in http, but having a few 10s of G of pack files because the network outage is a bit annoying.</p>
+<p><a href="https://www.reddit.com/r/git/comments/1yc1ese/how_do_you_resume_a_12_hour_fetch/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>The 3 Git undo buttons, and when to use each (restore vs reset --soft vs revert)</title>
+      <link>https://www.reddit.com/r/git/comments/1ytq9a0/the_3_git_undo_buttons_and_when_to_use_each/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/git/comments/1ytq9a0/the_3_git_undo_buttons_and_when_to_use_each/</guid>
+      <comments>https://www.reddit.com/r/git/comments/1ytq9a0/the_3_git_undo_buttons_and_when_to_use_each/</comments>
+      <pubDate>Sat, 26 Dec 2026 02:53:49 +0000</pubDate>
+      <dc:creator>u/Important_Respect958</dc:creator>
+      <description>A lot of "Git panic" moments come down to one question: which undo do I want?
+
+After walking a few juniors through this, the useful split is just 3 buckets — file-only, commit not pushed yet, commit already pushed.
+
+reset --hard is deliberately not in the table. It can discard uncommitted work. If you need to make a change to a shared commit, prefer revert; if it truly must be rewritten, coordinate with the people on the branch and use a safer force option (--force-with-lease) rather than plain --force.
+
+Don't run another risky command. Find the old commit with:
+
+git reflog
+
+Then create a branch at the commit you want:
+
+git switch -c rescue &lt;hash&gt;
+git log --oneline -3
+
+By default, reflog entries are kept for 90 days (unreachable commits: 30 days), but running more commands can make recovery harder. For future risky operations:
+
+git branch backup/2026-12-18
+
+This usually means the remote has commits you don't have yet. Pull and merge, then push:
+
+git pull --no-rebase origin main
+git push
+
+If you get conflict markers (&lt;&lt;&lt;&lt;&lt;&lt;&lt;, =======, &gt;&gt;&gt;&gt;&gt;&gt;&gt;), keep the lines you want, delete the marker lines, then:
+
+git add &lt;file&gt;
+git commit
+
+If you're unsure, git merge --abort puts the merge back to before it started. And avoid git push --force unless you really mean to overwrite someone else's history.
+
+What's the mistake you see most often? Happy to answer questions in the comments.</description>
+      <content:encoded><![CDATA[<p>A lot of &quot;Git panic&quot; moments come down to one question: which undo do I want?</p>
+<p>After walking a few juniors through this, the useful split is just 3 buckets — file-only, commit not pushed yet, commit already pushed.</p>
+<p>reset --hard is deliberately not in the table. It can discard uncommitted work. If you need to make a change to a shared commit, prefer revert; if it truly must be rewritten, coordinate with the people on the branch and use a safer force option (--force-with-lease) rather than plain --force.</p>
+<p>Don&#x27;t run another risky command. Find the old commit with:</p>
+<p>git reflog</p>
+<p>Then create a branch at the commit you want:</p>
+<p>git switch -c rescue &lt;hash&gt;
+git log --oneline -3</p>
+<p>By default, reflog entries are kept for 90 days (unreachable commits: 30 days), but running more commands can make recovery harder. For future risky operations:</p>
+<p>git branch backup/2026-12-18</p>
+<p>This usually means the remote has commits you don&#x27;t have yet. Pull and merge, then push:</p>
+<p>git pull --no-rebase origin main
+git push</p>
+<p>If you get conflict markers (&lt;&lt;&lt;&lt;&lt;&lt;&lt;, =======, &gt;&gt;&gt;&gt;&gt;&gt;&gt;), keep the lines you want, delete the marker lines, then:</p>
+<p>git add &lt;file&gt;
+git commit</p>
+<p>If you&#x27;re unsure, git merge --abort puts the merge back to before it started. And avoid git push --force unless you really mean to overwrite someone else&#x27;s history.</p>
+<p>What&#x27;s the mistake you see most often? Happy to answer questions in the comments.</p>
+<p><a href="https://www.reddit.com/r/git/comments/1ytq9a0/the_3_git_undo_buttons_and_when_to_use_each/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Git 2.98 cuts push connectivity-check CPU time 68% to 98% across 11 large monorepos in GitHub's rollout</title>
+      <link>https://www.reddit.com/r/git/comments/1yqgtod/git_298_cuts_push_connectivitycheck_cpu_time_68/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/git/comments/1yqgtod/git_298_cuts_push_connectivitycheck_cpu_time_68/</guid>
+      <comments>https://www.reddit.com/r/git/comments/1yqgtod/git_298_cuts_push_connectivitycheck_cpu_time_68/</comments>
+      <pubDate>Mon, 21 Dec 2026 20:18:41 +0000</pubDate>
+      <dc:creator>u/ryanmerket</dc:creator>
+      <description>Git 2.98 cuts push connectivity-check CPU time 68% to 98% across 11 large monorepos in GitHub's rollout</description>
+      <content:encoded><![CDATA[<p><a href="https://runtimewire.com/article/github-reports-68-to-98-less-push-check-cpu-time-in-11-large-monorepos">runtimewire.com</a></p>
+<p><a href="https://www.reddit.com/r/git/comments/1yqgtod/git_298_cuts_push_connectivitycheck_cpu_time_68/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>A textconv driver that makes git diff/log readable for Blender .blend files</title>
+      <link>https://www.reddit.com/r/git/comments/1yowipx/a_textconv_driver_that_makes_git_difflog_readable/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/git/comments/1yowipx/a_textconv_driver_that_makes_git_difflog_readable/</guid>
+      <comments>https://www.reddit.com/r/git/comments/1yowipx/a_textconv_driver_that_makes_git_difflog_readable/</comments>
+      <pubDate>Sat, 19 Dec 2026 20:07:45 +0000</pubDate>
+      <dc:creator>u/RelationFit1583</dc:creator>
+      <description>A textconv driver that makes git diff/log readable for Blender .blend files</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/92aglyl1pk8i1.png" alt="A textconv driver that makes git diff/log readable for Blender .blend files"></p>
+<p><a href="https://www.reddit.com/r/git/comments/1yowipx/a_textconv_driver_that_makes_git_difflog_readable/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/92aglyl1pk8i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/92aglyl1pk8i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/92aglyl1pk8i1.png"/>
+    </item>
+  </channel>
+</rss>

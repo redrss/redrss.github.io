@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/AskProgramming: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/AskProgramming/top/?t=month</link>
+    <description>The highest-scoring posts on r/AskProgramming over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/AskProgramming</category>
+    <lastBuildDate>Sat, 02 Jan 2027 02:40:22 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/askprogramming/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Why limit password sizes?</title>
+      <link>https://www.reddit.com/r/AskProgramming/comments/1yoig2n/why_limit_password_sizes/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskProgramming/comments/1yoig2n/why_limit_password_sizes/</guid>
+      <comments>https://www.reddit.com/r/AskProgramming/comments/1yoig2n/why_limit_password_sizes/</comments>
+      <pubDate>Sat, 19 Dec 2026 07:54:23 +0000</pubDate>
+      <dc:creator>u/jc-from-sin</dc:creator>
+      <description>In the year of our lord 2026 I encounter often websites that limit password sizes. Mostly Chinese and Japanese websites, recently ArcStation from Ukraine but also German websites.
+
+Passwords limited to12, 20 or 32 charcters.
+
+Is there something I'm missing, because that seems dumb as funk. Sometimes I think developers confuse the field size of a database column where you store a hash to the unhashed password length.
+
+Edit: sure I get sensible limits, like anything less than 1024 characters.</description>
+      <content:encoded><![CDATA[<p>In the year of our lord 2026 I encounter often websites that limit password sizes. Mostly Chinese and Japanese websites, recently ArcStation from Ukraine but also German websites.</p>
+<p>Passwords limited to12, 20 or 32 charcters.</p>
+<p>Is there something I&#x27;m missing, because that seems dumb as funk. Sometimes I think developers confuse the field size of a database column where you store a hash to the unhashed password length.</p>
+<p>Edit: sure I get sensible limits, like anything less than 1024 characters.</p>
+<p><a href="https://www.reddit.com/r/AskProgramming/comments/1yoig2n/why_limit_password_sizes/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Passion and satisfaction from 100 to zero.</title>
+      <link>https://www.reddit.com/r/AskProgramming/comments/1yw39rt/passion_and_satisfaction_from_100_to_zero/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskProgramming/comments/1yw39rt/passion_and_satisfaction_from_100_to_zero/</guid>
+      <comments>https://www.reddit.com/r/AskProgramming/comments/1yw39rt/passion_and_satisfaction_from_100_to_zero/</comments>
+      <pubDate>Tue, 29 Dec 2026 01:45:26 +0000</pubDate>
+      <dc:creator>u/Full-West-8608</dc:creator>
+      <description>My passion for coding is gone, AI killed it. I’ve learned far far less this year and have just been prompting an agent. Nobody writes code anymore, and I don't want to do it.
+
+It sucks because I learned so much, got really good at using my machine and editor fast, learned multiple languages, tons of projects, etc. Now I don’t know where to go. It used to feel like magic, and it was so cool that I could do something nobody else could, even just writing a simple script for a friend. Now nobody even needs to write that stuff anymore.
+
+I’m struggling to look for other things. Pre-AI, once I learned a bit of programming, I knew right away that this was 100% the thing I wanted to do. I don't know where else to find that same feeling, satisfaction, and everything that came with it. I could learn Blender or something, but it’s not the same, and I bet it’s just going to turn into a prompt machine anyway. Anyone else feel this way?</description>
+      <content:encoded><![CDATA[<p>My passion for coding is gone, AI killed it. I’ve learned far far less this year and have just been prompting an agent. Nobody writes code anymore, and I don&#x27;t want to do it.</p>
+<p>It sucks because I learned so much, got really good at using my machine and editor fast, learned multiple languages, tons of projects, etc. Now I don’t know where to go. It used to feel like magic, and it was so cool that I could do something nobody else could, even just writing a simple script for a friend. Now nobody even needs to write that stuff anymore.</p>
+<p>I’m struggling to look for other things. Pre-AI, once I learned a bit of programming, I knew right away that this was 100% the thing I wanted to do. I don&#x27;t know where else to find that same feeling, satisfaction, and everything that came with it. I could learn Blender or something, but it’s not the same, and I bet it’s just going to turn into a prompt machine anyway. Anyone else feel this way?</p>
+<p><a href="https://www.reddit.com/r/AskProgramming/comments/1yw39rt/passion_and_satisfaction_from_100_to_zero/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Manager asked for an AI tool that could automate our jobs, should I do it?</title>
+      <link>https://www.reddit.com/r/AskProgramming/comments/1yn32x8/manager_asked_for_an_ai_tool_that_could_automate/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskProgramming/comments/1yn32x8/manager_asked_for_an_ai_tool_that_could_automate/</guid>
+      <comments>https://www.reddit.com/r/AskProgramming/comments/1yn32x8/manager_asked_for_an_ai_tool_that_could_automate/</comments>
+      <pubDate>Thu, 17 Dec 2026 13:48:34 +0000</pubDate>
+      <dc:creator>u/testevpsa</dc:creator>
+      <category>Other</category>
+      <description>Hello, I'm a mechanical engineer working on the costs department, it is a multinational company, my core duty is to quote parts based on client drawings.
+
+Ive learned to code years ago and actually made some freelancing gigs before AI era, development can become a new career with a bigger salary.
+
+Each one of the team has a "focus" quoting different products.
+
+Some months ago, manager asked us to train or develop a way to use AI to escale our production (AI use is being pushed by execs, true headquarters are in another country.)
+
+We brushed it off as we have no developers, it is not a software company, but it had acquired other Software companies to attach to the business. (Solutions for the same field)
+
+Our IT environment lacks a lot of permissions but now I believe it is possible.
+
+I can create a tool to automate at least 50% one person on my team and from another colleague.
+
+My fears:
+
+There will be no reward, it can cost some people jobs.
+
+As it isn't a tech company, I can't see how they could promote or reward me.
+
+I believe they can see as a opportunity to cut costs and give me a handshake for it.
+
+Now, being a developer for me is an ambition/curiosity thing as I it could be a better career.
+
+Should I do it?
+
+There is any upside/downsides that I'm not seeing?</description>
+      <content:encoded><![CDATA[<p>Hello, I&#x27;m a mechanical engineer working on the costs department, it is a multinational company, my core duty is to quote parts based on client drawings.</p>
+<p>Ive learned to code years ago and actually made some freelancing gigs before AI era, development can become a new career with a bigger salary.</p>
+<p>Each one of the team has a &quot;focus&quot; quoting different products.</p>
+<p>Some months ago, manager asked us to train or develop a way to use AI to escale our production (AI use is being pushed by execs, true headquarters are in another country.)</p>
+<p>We brushed it off as we have no developers, it is not a software company, but it had acquired other Software companies to attach to the business. (Solutions for the same field)</p>
+<p>Our IT environment lacks a lot of permissions but now I believe it is possible.</p>
+<p>I can create a tool to automate at least 50% one person on my team and from another colleague.</p>
+<p>My fears:</p>
+<p>There will be no reward, it can cost some people jobs.</p>
+<p>As it isn&#x27;t a tech company, I can&#x27;t see how they could promote or reward me.</p>
+<p>I believe they can see as a opportunity to cut costs and give me a handshake for it.</p>
+<p>Now, being a developer for me is an ambition/curiosity thing as I it could be a better career.</p>
+<p>Should I do it?</p>
+<p>There is any upside/downsides that I&#x27;m not seeing?</p>
+<p><a href="https://www.reddit.com/r/AskProgramming/comments/1yn32x8/manager_asked_for_an_ai_tool_that_could_automate/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Gift for a programmer</title>
+      <link>https://www.reddit.com/r/AskProgramming/comments/1yfn6b2/gift_for_a_programmer/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskProgramming/comments/1yfn6b2/gift_for_a_programmer/</guid>
+      <comments>https://www.reddit.com/r/AskProgramming/comments/1yfn6b2/gift_for_a_programmer/</comments>
+      <pubDate>Tue, 08 Dec 2026 03:38:12 +0000</pubDate>
+      <dc:creator>u/MysteriousAd5601</dc:creator>
+      <description>Hello, I need help picking a gift for my boyfriend who is a programmer. He is currently a computer engineering major and loves to program. He is very talented and loves what he does, but I am completely clueless (besides the basics he teaches me) i often have to ask him what he’d like but I hate it because it takes the surprise element away.
+
+I want to get him something that he can use at school, work, or in his personal projects.I appreciate any recommendations!
+
+Edit** Looking to spend 200-400 maybe?</description>
+      <content:encoded><![CDATA[<p>Hello, I need help picking a gift for my boyfriend who is a programmer. He is currently a computer engineering major and loves to program. He is very talented and loves what he does, but I am completely clueless (besides the basics he teaches me) i often have to ask him what he’d like but I hate it because it takes the surprise element away.</p>
+<p>I want to get him something that he can use at school, work, or in his personal projects.I appreciate any recommendations!</p>
+<p>Edit** Looking to spend 200-400 maybe?</p>
+<p><a href="https://www.reddit.com/r/AskProgramming/comments/1yfn6b2/gift_for_a_programmer/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How do you debug bugs that only happen randomly?</title>
+      <link>https://www.reddit.com/r/AskProgramming/comments/1yo3f4j/how_do_you_debug_bugs_that_only_happen_randomly/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskProgramming/comments/1yo3f4j/how_do_you_debug_bugs_that_only_happen_randomly/</guid>
+      <comments>https://www.reddit.com/r/AskProgramming/comments/1yo3f4j/how_do_you_debug_bugs_that_only_happen_randomly/</comments>
+      <pubDate>Fri, 18 Dec 2026 19:00:44 +0000</pubDate>
+      <dc:creator>u/CupCool1802</dc:creator>
+      <description>I've been dealing with bugs that happen randomly, and the frustrating part is that everything works fine when I try to reproduce them. Sometimes I end up spending more time trying to figure out how to trigger the bug than actually fixing it.
+
+How do you guys usually approach these situations? Do you rely on logs, debugging tools, or just try to narrow down what could be causing it?</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve been dealing with bugs that happen randomly, and the frustrating part is that everything works fine when I try to reproduce them. Sometimes I end up spending more time trying to figure out how to trigger the bug than actually fixing it.</p>
+<p>How do you guys usually approach these situations? Do you rely on logs, debugging tools, or just try to narrow down what could be causing it?</p>
+<p><a href="https://www.reddit.com/r/AskProgramming/comments/1yo3f4j/how_do_you_debug_bugs_that_only_happen_randomly/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Recommendations For Non-AI Focused Code Editors</title>
+      <link>https://www.reddit.com/r/AskProgramming/comments/1yvw8ki/recommendations_for_nonai_focused_code_editors/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskProgramming/comments/1yvw8ki/recommendations_for_nonai_focused_code_editors/</guid>
+      <comments>https://www.reddit.com/r/AskProgramming/comments/1yvw8ki/recommendations_for_nonai_focused_code_editors/</comments>
+      <pubDate>Mon, 28 Dec 2026 20:38:49 +0000</pubDate>
+      <dc:creator>u/Charismatic_Robot</dc:creator>
+      <description>I've been using VS Code for 4 years now and it used to be my favorite editor to just focus on the code and nothing else. But unfortunately more recently, Microsoft has started really focusing on more AI integration with the editor and I just don't personally like the direction it seems to be heading.
+
+Does anyone have any recommendations for similar code editors that don't include all the AI bloat?
+
+Some things I like about VS Code:
+
+Intellisense/linting: pretty basic feature but a non negotiable for me. It's the reason I've never seriously used things like notepad++.
+
+Custom themes and fonts: another gimmie but it helps me glance through my code easier.
+
+Auto-formatting: custom tab spacing and formatting macros help me a lot.
+
+In app file management: I love the file navigation and split tab features.
+
+Multi-language support: I work with lots of languages for different hobby projects so being able to use one editor is for all of them is really nice.
+
+Windows &amp; WSL2 support: I do all my personal development on Windows with WSL2 so I'd like either a Windows editor that can access WSL2 or one that works on both Windows and Linux.
+
+Free or one time fee options: I'd consider a one time fee program but I'm not interested in a personal license.
+
+I've heard a lot about zed, but from their website it looks just as AI focused as VS Code so if you use it, I'd be interested to hear how in your face the AI integration actually is.
+
+If there's really nothing better out there then I'll probably just continue to use VS Code and keep disabling all the AI features they keep adding. I was just curious if others have had similar frustrations and found alternatives.
+
+TL;DR: VS Code's recent shift toward AI integration has me frustrated and I'm curious about other code editor options.</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve been using VS Code for 4 years now and it used to be my favorite editor to just focus on the code and nothing else. But unfortunately more recently, Microsoft has started really focusing on more AI integration with the editor and I just don&#x27;t personally like the direction it seems to be heading.</p>
+<p>Does anyone have any recommendations for similar code editors that don&#x27;t include all the AI bloat?</p>
+<p>Some things I like about VS Code:</p>
+<p>Intellisense/linting: pretty basic feature but a non negotiable for me. It&#x27;s the reason I&#x27;ve never seriously used things like notepad++.</p>
+<p>Custom themes and fonts: another gimmie but it helps me glance through my code easier.</p>
+<p>Auto-formatting: custom tab spacing and formatting macros help me a lot.</p>
+<p>In app file management: I love the file navigation and split tab features.</p>
+<p>Multi-language support: I work with lots of languages for different hobby projects so being able to use one editor is for all of them is really nice.</p>
+<p>Windows &amp; WSL2 support: I do all my personal development on Windows with WSL2 so I&#x27;d like either a Windows editor that can access WSL2 or one that works on both Windows and Linux.</p>
+<p>Free or one time fee options: I&#x27;d consider a one time fee program but I&#x27;m not interested in a personal license.</p>
+<p>I&#x27;ve heard a lot about zed, but from their website it looks just as AI focused as VS Code so if you use it, I&#x27;d be interested to hear how in your face the AI integration actually is.</p>
+<p>If there&#x27;s really nothing better out there then I&#x27;ll probably just continue to use VS Code and keep disabling all the AI features they keep adding. I was just curious if others have had similar frustrations and found alternatives.</p>
+<p>TL;DR: VS Code&#x27;s recent shift toward AI integration has me frustrated and I&#x27;m curious about other code editor options.</p>
+<p><a href="https://www.reddit.com/r/AskProgramming/comments/1yvw8ki/recommendations_for_nonai_focused_code_editors/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>how do you adopt agentic engineering without losing your understanding of your own work?</title>
+      <link>https://www.reddit.com/r/AskProgramming/comments/1yqvox5/how_do_you_adopt_agentic_engineering_without/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskProgramming/comments/1yqvox5/how_do_you_adopt_agentic_engineering_without/</guid>
+      <comments>https://www.reddit.com/r/AskProgramming/comments/1yqvox5/how_do_you_adopt_agentic_engineering_without/</comments>
+      <pubDate>Tue, 22 Dec 2026 08:58:17 +0000</pubDate>
+      <dc:creator>u/xoVinny-</dc:creator>
+      <category>Career/Edu</category>
+      <description>i’m a recent cs graduate soon to start working, and it feels like agentic engineering and ai-driven workflows are being shoved down our throats. regardless of how i feel about it, i recognize that this is where the industry is heading, and i can’t really do anything about it.
+
+my issue is that every time i adopt these workflows, i end up feeling extremely incompetent. my own project gradually becomes a black box, and i find myself having to go back, review everything, and understand the implementation to the point where manually writing the code might have taken just as much time.
+
+for example, let’s say i want to build a chess engine from scratch and experiment with some novel ideas of my own. if i’m delegating the implementation to agents, how am i supposed to develop a deep understanding of the engine itself? at best, i only end up having an abstract, high level understanding of the project. it feels counterintuitive to have ai teach me how my own codebase works after it’s already been written. (some people have recommended this to me)
+
+it’s entirely possible that i’m simply not doing this effectively. i haven’t gone particularly deep down the agentic workflow rabbit hole, and i’d genuinely like to improve rather than dismiss something i don’t fully understand.
+
+im very aware that plenty of professionals leverage this to the fullest, but how do you maintain technical ownership and a deep understanding of your codebase while actually benefiting from the productivity gains?are there specific practices, workflows, or resources that helped you overcome this?</description>
+      <content:encoded><![CDATA[<p>i’m a recent cs graduate soon to start working, and it feels like agentic engineering and ai-driven workflows are being shoved down our throats. regardless of how i feel about it, i recognize that this is where the industry is heading, and i can’t really do anything about it.</p>
+<p>my issue is that every time i adopt these workflows, i end up feeling extremely incompetent. my own project gradually becomes a black box, and i find myself having to go back, review everything, and understand the implementation to the point where manually writing the code might have taken just as much time.</p>
+<p>for example, let’s say i want to build a chess engine from scratch and experiment with some novel ideas of my own. if i’m delegating the implementation to agents, how am i supposed to develop a deep understanding of the engine itself? at best, i only end up having an abstract, high level understanding of the project. it feels counterintuitive to have ai teach me how my own codebase works after it’s already been written. (some people have recommended this to me)</p>
+<p>it’s entirely possible that i’m simply not doing this effectively. i haven’t gone particularly deep down the agentic workflow rabbit hole, and i’d genuinely like to improve rather than dismiss something i don’t fully understand.</p>
+<p>im very aware that plenty of professionals leverage this to the fullest, but how do you maintain technical ownership and a deep understanding of your codebase while actually benefiting from the productivity gains?are there specific practices, workflows, or resources that helped you overcome this?</p>
+<p><a href="https://www.reddit.com/r/AskProgramming/comments/1yqvox5/how_do_you_adopt_agentic_engineering_without/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>whats the craziest interview question you ever had to deal with?</title>
+      <link>https://www.reddit.com/r/AskProgramming/comments/1yqtgbd/whats_the_craziest_interview_question_you_ever/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskProgramming/comments/1yqtgbd/whats_the_craziest_interview_question_you_ever/</guid>
+      <comments>https://www.reddit.com/r/AskProgramming/comments/1yqtgbd/whats_the_craziest_interview_question_you_ever/</comments>
+      <pubDate>Tue, 22 Dec 2026 06:36:34 +0000</pubDate>
+      <dc:creator>u/buzzlightyear77777</dc:creator>
+      <description>i went for one interview, they ask me to write using a pen and paper the entire code for EMAILS to function. .NET c#. who tf can even remember that? absolutely ridiculous</description>
+      <content:encoded><![CDATA[<p>i went for one interview, they ask me to write using a pen and paper the entire code for EMAILS to function. .NET c#. who tf can even remember that? absolutely ridiculous</p>
+<p><a href="https://www.reddit.com/r/AskProgramming/comments/1yqtgbd/whats_the_craziest_interview_question_you_ever/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Help on how to advance</title>
+      <link>https://www.reddit.com/r/AskProgramming/comments/1yqbruz/help_on_how_to_advance/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskProgramming/comments/1yqbruz/help_on_how_to_advance/</guid>
+      <comments>https://www.reddit.com/r/AskProgramming/comments/1yqbruz/help_on_how_to_advance/</comments>
+      <pubDate>Mon, 21 Dec 2026 16:56:37 +0000</pubDate>
+      <dc:creator>u/joecoolseq101</dc:creator>
+      <category>Career/Edu</category>
+      <description>I’m currently learning C++ and python. I want to go into cybersecurity and so what would be the best language for that or should I just give up because AI can do it better?</description>
+      <content:encoded><![CDATA[<p>I’m currently learning C++ and python. I want to go into cybersecurity and so what would be the best language for that or should I just give up because AI can do it better?</p>
+<p><a href="https://www.reddit.com/r/AskProgramming/comments/1yqbruz/help_on_how_to_advance/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What to do When Team is Burning Out</title>
+      <link>https://www.reddit.com/r/AskProgramming/comments/1yho1ot/what_to_do_when_team_is_burning_out/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskProgramming/comments/1yho1ot/what_to_do_when_team_is_burning_out/</guid>
+      <comments>https://www.reddit.com/r/AskProgramming/comments/1yho1ot/what_to_do_when_team_is_burning_out/</comments>
+      <pubDate>Thu, 10 Dec 2026 17:16:03 +0000</pubDate>
+      <dc:creator>u/BigCatsAreFat</dc:creator>
+      <category>Career/Edu</category>
+      <description>Remote team is piloting full agentic for a new implementation. To say we are moving at break neck speed is an understatement.
+
+In general team meetings and from leadership, messaging feels like its all upside, "look at how much is getting done!" No one really brings up any issues or downsides but I've felt like there was more going on.
+
+I got assigned talking with team members in 1 on 1s to get more details on novel skills people have made or bottlenecks we can fix.  5/5 conversations hard pivoted to conversations about burnout, tools not being as helpful as claimed, the poor quality work being pushed through and just what AI means for the world.
+
+I'm a senior but not really in leadership, just a little older and more outspoken than your average bear I guess. So a lot of these people implicitly or explicitly ask me for guidance and I suddenly feel like a code monkey doing therapy.
+
+Im probably going to talk to some leaders I have more trust in but feeling in over my head.  Any one else ever made it through something like this?
+
+Also please talk to your coworkers, you are not alone and if you have an issue, they probably do too.</description>
+      <content:encoded><![CDATA[<p>Remote team is piloting full agentic for a new implementation. To say we are moving at break neck speed is an understatement.</p>
+<p>In general team meetings and from leadership, messaging feels like its all upside, &quot;look at how much is getting done!&quot; No one really brings up any issues or downsides but I&#x27;ve felt like there was more going on.</p>
+<p>I got assigned talking with team members in 1 on 1s to get more details on novel skills people have made or bottlenecks we can fix.  5/5 conversations hard pivoted to conversations about burnout, tools not being as helpful as claimed, the poor quality work being pushed through and just what AI means for the world.</p>
+<p>I&#x27;m a senior but not really in leadership, just a little older and more outspoken than your average bear I guess. So a lot of these people implicitly or explicitly ask me for guidance and I suddenly feel like a code monkey doing therapy.</p>
+<p>Im probably going to talk to some leaders I have more trust in but feeling in over my head.  Any one else ever made it through something like this?</p>
+<p>Also please talk to your coworkers, you are not alone and if you have an issue, they probably do too.</p>
+<p><a href="https://www.reddit.com/r/AskProgramming/comments/1yho1ot/what_to_do_when_team_is_burning_out/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

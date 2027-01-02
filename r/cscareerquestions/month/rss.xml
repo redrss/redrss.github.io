@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/cscareerquestions: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/cscareerquestions/top/?t=month</link>
+    <description>The highest-scoring posts on r/cscareerquestions over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/cscareerquestions</category>
+    <lastBuildDate>Sat, 02 Jan 2027 16:09:15 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/cscareerquestions/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>It will never be like that again, will it?</title>
+      <link>https://www.reddit.com/r/cscareerquestions/comments/1yrzbbi/it_will_never_be_like_that_again_will_it/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cscareerquestions/comments/1yrzbbi/it_will_never_be_like_that_again_will_it/</guid>
+      <comments>https://www.reddit.com/r/cscareerquestions/comments/1yrzbbi/it_will_never_be_like_that_again_will_it/</comments>
+      <pubDate>Wed, 23 Dec 2026 17:42:49 +0000</pubDate>
+      <dc:creator>u/CobraKai5807</dc:creator>
+      <description>In less then five years, I went from having multiple companies offering near 6 figure salaries in a bidding war over my services.....to being rejected for a basic IT job by the local library that pays only half as much and requires working Saturdays.  This after a 2% interview rate to resume submissions.
+
+There have been downturns previously but that was pre-AI.  Combine that with my age (late 40s) and it's time to get out, eh?</description>
+      <content:encoded><![CDATA[<p>In less then five years, I went from having multiple companies offering near 6 figure salaries in a bidding war over my services.....to being rejected for a basic IT job by the local library that pays only half as much and requires working Saturdays.  This after a 2% interview rate to resume submissions.</p>
+<p>There have been downturns previously but that was pre-AI.  Combine that with my age (late 40s) and it&#x27;s time to get out, eh?</p>
+<p><a href="https://www.reddit.com/r/cscareerquestions/comments/1yrzbbi/it_will_never_be_like_that_again_will_it/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>So, had my first ever talk with a CTO of a company.</title>
+      <link>https://www.reddit.com/r/cscareerquestions/comments/1yjzi48/so_had_my_first_ever_talk_with_a_cto_of_a_company/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cscareerquestions/comments/1yjzi48/so_had_my_first_ever_talk_with_a_cto_of_a_company/</guid>
+      <comments>https://www.reddit.com/r/cscareerquestions/comments/1yjzi48/so_had_my_first_ever_talk_with_a_cto_of_a_company/</comments>
+      <pubDate>Sun, 13 Dec 2026 16:56:30 +0000</pubDate>
+      <dc:creator>u/DeathnTaxes66</dc:creator>
+      <description>sorry if its rant-y, but idk where else to post.
+
+It was an interview-ish type call, 11pm. I wanted to work for their startup (they create, host, maintain, and secure websites). So, you know, he asks me about my docker/infra experience. I SSH into my own server via Tailscale on screen,  I explain my Docker Compose, my "No-Ports-Open" approach, my CI/CD via GitHub Actions (and local runner), etc.
+
+Until, he asked me one question:
+
+"Okay, but... what can you do that a Claude Max can't do?"
+
+So. I responded with a bunch of points:
+
+"Claude is a leak threat, accidentally runs docker inspect or accidentally ignores the user set rule, that forbids the .env, and now you have to rotate all keys inside because all of the keys are on Anthropic's servers."
+
+"Claude is a leak threat, accidentally runs docker inspect or accidentally ignores the user set rule, that forbids the .env, and now you have to rotate all keys inside because all of the keys are on Anthropic's servers."
+
+"During an outage, time is everything, and where Claude has to do a bunch of stuff to learn what does what, or tokenize some .md files, I know how it works before I go in, and can fix it quicker therefore."
+
+"During an outage, time is everything, and where Claude has to do a bunch of stuff to learn what does what, or tokenize some .md files, I know how it works before I go in, and can fix it quicker therefore."
+
+"With claude, you have to keep a long list of .md files that get bloaty, drift from reality, and miss small and crucial details. So you skip maintenance cost."
+
+"With claude, you have to keep a long list of .md files that get bloaty, drift from reality, and miss small and crucial details. So you skip maintenance cost."
+
+"Claude, as good as it is, and trust me, I use it, still makes mistakes, it can mis-diagnose an error from a log, go on a fruitless chase whether MySQL is indeed MySQL, which slows the outage being fixed."
+
+"Claude, as good as it is, and trust me, I use it, still makes mistakes, it can mis-diagnose an error from a log, go on a fruitless chase whether MySQL is indeed MySQL, which slows the outage being fixed."
+
+"Claude struggles in multi-step deployments, yeah, it likely will go and single shot an httpd site, but will struggle, in my own experience, with apps that require multiple moving parts, (I showed him an example with one of my apps that has a DB, Backend, Frontend, and Cloudflare tunnel container)"
+
+"Claude struggles in multi-step deployments, yeah, it likely will go and single shot an httpd site, but will struggle, in my own experience, with apps that require multiple moving parts, (I showed him an example with one of my apps that has a DB, Backend, Frontend, and Cloudflare tunnel container)"
+
+"I will use Claude too, yeah, but me and claude will be much, much faster than just claude, as I will direct it, and it'll do the dumb voluminous work"
+
+"I will use Claude too, yeah, but me and claude will be much, much faster than just claude, as I will direct it, and it'll do the dumb voluminous work"
+
+a bunch more, anyway, the CTO's responses.
+
+"And... why is that bad? Like, even if they do leak (the .env keys), our customers won't know, right?"
+
+"And... why is that bad? Like, even if they do leak (the .env keys), our customers won't know, right?"
+
+"Are you sure you're using Claude correctly? Never made me any problems. (I then had to show I had a paid Claude subscription, my prompting style, etc.)
+
+"Are you sure you're using Claude correctly? Never made me any problems. (I then had to show I had a paid Claude subscription, my prompting style, etc.)
+
+Question is, are most startup CTO's like this? Is infra going to be replaced by Claude? Devops? CI/CD?</description>
+      <content:encoded><![CDATA[<p>sorry if its rant-y, but idk where else to post.</p>
+<p>It was an interview-ish type call, 11pm. I wanted to work for their startup (they create, host, maintain, and secure websites). So, you know, he asks me about my docker/infra experience. I SSH into my own server via Tailscale on screen,  I explain my Docker Compose, my &quot;No-Ports-Open&quot; approach, my CI/CD via GitHub Actions (and local runner), etc.</p>
+<p>Until, he asked me one question:</p>
+<p>&quot;Okay, but... what can you do that a Claude Max can&#x27;t do?&quot;</p>
+<p>So. I responded with a bunch of points:</p>
+<p>&quot;Claude is a leak threat, accidentally runs docker inspect or accidentally ignores the user set rule, that forbids the .env, and now you have to rotate all keys inside because all of the keys are on Anthropic&#x27;s servers.&quot;</p>
+<p>&quot;Claude is a leak threat, accidentally runs docker inspect or accidentally ignores the user set rule, that forbids the .env, and now you have to rotate all keys inside because all of the keys are on Anthropic&#x27;s servers.&quot;</p>
+<p>&quot;During an outage, time is everything, and where Claude has to do a bunch of stuff to learn what does what, or tokenize some .md files, I know how it works before I go in, and can fix it quicker therefore.&quot;</p>
+<p>&quot;During an outage, time is everything, and where Claude has to do a bunch of stuff to learn what does what, or tokenize some .md files, I know how it works before I go in, and can fix it quicker therefore.&quot;</p>
+<p>&quot;With claude, you have to keep a long list of .md files that get bloaty, drift from reality, and miss small and crucial details. So you skip maintenance cost.&quot;</p>
+<p>&quot;With claude, you have to keep a long list of .md files that get bloaty, drift from reality, and miss small and crucial details. So you skip maintenance cost.&quot;</p>
+<p>&quot;Claude, as good as it is, and trust me, I use it, still makes mistakes, it can mis-diagnose an error from a log, go on a fruitless chase whether MySQL is indeed MySQL, which slows the outage being fixed.&quot;</p>
+<p>&quot;Claude, as good as it is, and trust me, I use it, still makes mistakes, it can mis-diagnose an error from a log, go on a fruitless chase whether MySQL is indeed MySQL, which slows the outage being fixed.&quot;</p>
+<p>&quot;Claude struggles in multi-step deployments, yeah, it likely will go and single shot an httpd site, but will struggle, in my own experience, with apps that require multiple moving parts, (I showed him an example with one of my apps that has a DB, Backend, Frontend, and Cloudflare tunnel container)&quot;</p>
+<p>&quot;Claude struggles in multi-step deployments, yeah, it likely will go and single shot an httpd site, but will struggle, in my own experience, with apps that require multiple moving parts, (I showed him an example with one of my apps that has a DB, Backend, Frontend, and Cloudflare tunnel container)&quot;</p>
+<p>&quot;I will use Claude too, yeah, but me and claude will be much, much faster than just claude, as I will direct it, and it&#x27;ll do the dumb voluminous work&quot;</p>
+<p>&quot;I will use Claude too, yeah, but me and claude will be much, much faster than just claude, as I will direct it, and it&#x27;ll do the dumb voluminous work&quot;</p>
+<p>a bunch more, anyway, the CTO&#x27;s responses.</p>
+<p>&quot;And... why is that bad? Like, even if they do leak (the .env keys), our customers won&#x27;t know, right?&quot;</p>
+<p>&quot;And... why is that bad? Like, even if they do leak (the .env keys), our customers won&#x27;t know, right?&quot;</p>
+<p>&quot;Are you sure you&#x27;re using Claude correctly? Never made me any problems. (I then had to show I had a paid Claude subscription, my prompting style, etc.)</p>
+<p>&quot;Are you sure you&#x27;re using Claude correctly? Never made me any problems. (I then had to show I had a paid Claude subscription, my prompting style, etc.)</p>
+<p>Question is, are most startup CTO&#x27;s like this? Is infra going to be replaced by Claude? Devops? CI/CD?</p>
+<p><a href="https://www.reddit.com/r/cscareerquestions/comments/1yjzi48/so_had_my_first_ever_talk_with_a_cto_of_a_company/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Collaborating with colleagues via walls of AI slop is demoralising.</title>
+      <link>https://www.reddit.com/r/cscareerquestions/comments/1ykliit/collaborating_with_colleagues_via_walls_of_ai/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cscareerquestions/comments/1ykliit/collaborating_with_colleagues_via_walls_of_ai/</guid>
+      <comments>https://www.reddit.com/r/cscareerquestions/comments/1ykliit/collaborating_with_colleagues_via_walls_of_ai/</comments>
+      <pubDate>Mon, 14 Dec 2026 12:14:31 +0000</pubDate>
+      <dc:creator>u/Fruitcakey</dc:creator>
+      <description>Apologies if this is against the rules, or a "low quality post" but I honestly just need to rant a little with an audience who might understand what I'm going through.
+
+I'm a senior dev with 10 years of experience. I use AI a lot. I'm pragmatic and practical about the opportunities it presents. But I am so fucking sick of all discourse being routed through Claude.
+
+I've set a personal rule for myself: If I'm communicating - whether it's email or Jira or whatever - I should be the one typing and putting everything in my own words. It keeps me engaged with the problems I am trying to solve, which is more important than ever when we're not as intimately familiar with the implementation details now that AI does the work.
+
+However, while I think this personal boundary is completely sensible and valid - I am starting to think, why do I bother? Will this ever get better? Is it actually hopeless?
+
+I'll read a ticket which the product manager has vibed into existence.
+
+There will be 20 points of overly-specific acceptance criteria.
+
+I'll ask a question about point 10, because I am experienced enough to recognise a better way.
+
+I'll be met with some resistance. There may be a compromise. Claude will spin it whichever way is convenient for the person using it.
+
+I'll do my best with the ticket and then pass it to QA.
+
+QA - or more appropriately, Claude acting as QA - will nit-pick any slight deviation from the AC and direct all follow up questions to me.
+
+It feels like I am often the only person in this process actually thinking.
+
+When the tickets are written by AI, and the code is written by AI, and the testing is done by AI, and the feedback from testing is written by AI - am I fighting a losing battle by trying to keep some semblance of agency?
+
+I'm just struggling to see the light at the end of the tunnel here. It is so disheartening to type something out and have the most generic AI slop come back as a response.
+
+We're all participating in this stupid song and dance where we say "Good catch, that one was easy to miss!" Because someone's Claude conversation picked up on the most minor bullshit. I have to politely respond as though I'm talking to my colleagues - who I like - when I'm really just talking to their AI. As if I don't do enough of that every day.
+
+The whole SDLC has been lost to the agents, and trying to exist in the process as a regular thinking human is demoralising.</description>
+      <content:encoded><![CDATA[<p>Apologies if this is against the rules, or a &quot;low quality post&quot; but I honestly just need to rant a little with an audience who might understand what I&#x27;m going through.</p>
+<p>I&#x27;m a senior dev with 10 years of experience. I use AI a lot. I&#x27;m pragmatic and practical about the opportunities it presents. But I am so fucking sick of all discourse being routed through Claude.</p>
+<p>I&#x27;ve set a personal rule for myself: If I&#x27;m communicating - whether it&#x27;s email or Jira or whatever - I should be the one typing and putting everything in my own words. It keeps me engaged with the problems I am trying to solve, which is more important than ever when we&#x27;re not as intimately familiar with the implementation details now that AI does the work.</p>
+<p>However, while I think this personal boundary is completely sensible and valid - I am starting to think, why do I bother? Will this ever get better? Is it actually hopeless?</p>
+<p>I&#x27;ll read a ticket which the product manager has vibed into existence.</p>
+<p>There will be 20 points of overly-specific acceptance criteria.</p>
+<p>I&#x27;ll ask a question about point 10, because I am experienced enough to recognise a better way.</p>
+<p>I&#x27;ll be met with some resistance. There may be a compromise. Claude will spin it whichever way is convenient for the person using it.</p>
+<p>I&#x27;ll do my best with the ticket and then pass it to QA.</p>
+<p>QA - or more appropriately, Claude acting as QA - will nit-pick any slight deviation from the AC and direct all follow up questions to me.</p>
+<p>It feels like I am often the only person in this process actually thinking.</p>
+<p>When the tickets are written by AI, and the code is written by AI, and the testing is done by AI, and the feedback from testing is written by AI - am I fighting a losing battle by trying to keep some semblance of agency?</p>
+<p>I&#x27;m just struggling to see the light at the end of the tunnel here. It is so disheartening to type something out and have the most generic AI slop come back as a response.</p>
+<p>We&#x27;re all participating in this stupid song and dance where we say &quot;Good catch, that one was easy to miss!&quot; Because someone&#x27;s Claude conversation picked up on the most minor bullshit. I have to politely respond as though I&#x27;m talking to my colleagues - who I like - when I&#x27;m really just talking to their AI. As if I don&#x27;t do enough of that every day.</p>
+<p>The whole SDLC has been lost to the agents, and trying to exist in the process as a regular thinking human is demoralising.</p>
+<p><a href="https://www.reddit.com/r/cscareerquestions/comments/1ykliit/collaborating_with_colleagues_via_walls_of_ai/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>For the average devs who don’t work for big tech. What is your salary?</title>
+      <link>https://www.reddit.com/r/cscareerquestions/comments/1ystfpk/for_the_average_devs_who_dont_work_for_big_tech/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cscareerquestions/comments/1ystfpk/for_the_average_devs_who_dont_work_for_big_tech/</guid>
+      <comments>https://www.reddit.com/r/cscareerquestions/comments/1ystfpk/for_the_average_devs_who_dont_work_for_big_tech/</comments>
+      <pubDate>Thu, 24 Dec 2026 19:29:19 +0000</pubDate>
+      <dc:creator>u/modeezy23</dc:creator>
+      <description>Everyone talks about these 250k+ salaries but I don’t think you can get there unless it’s big tech. I make 152k fully remote as a Senior SWE with 6yoe.</description>
+      <content:encoded><![CDATA[<p>Everyone talks about these 250k+ salaries but I don’t think you can get there unless it’s big tech. I make 152k fully remote as a Senior SWE with 6yoe.</p>
+<p><a href="https://www.reddit.com/r/cscareerquestions/comments/1ystfpk/for_the_average_devs_who_dont_work_for_big_tech/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Working engineer here, I don't think CS is a dead end</title>
+      <link>https://www.reddit.com/r/cscareerquestions/comments/1ykkysr/working_engineer_here_i_dont_think_cs_is_a_dead/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cscareerquestions/comments/1ykkysr/working_engineer_here_i_dont_think_cs_is_a_dead/</guid>
+      <comments>https://www.reddit.com/r/cscareerquestions/comments/1ykkysr/working_engineer_here_i_dont_think_cs_is_a_dead/</comments>
+      <pubDate>Mon, 14 Dec 2026 11:43:14 +0000</pubDate>
+      <dc:creator>u/Specialist_Agent3599</dc:creator>
+      <description>I keep seeing students here convinced they picked a dead degree because of AI. I work as a backend engineer on fairly large systems, 5 years in, and I honestly don't see it.
+
+Yes, writing code is no longer the bottleneck. Agents write most of mine. But someone still has to decide what to build, understand why the system is shaped the way it is, figure out why it broke at 3am, and take responsibility for it. None of that went away. If anything there's more of it, because there's more software than ever.
+
+What did change: just knowing a language isn't enough to get hired anymore. The juniors I've seen do well this year could explain how things work, debug without the agent, and talk to non engineers.
+
+So my honest advice: still do the degree, but don't let AI do your learning for you. Build things the hard way first, then use the tools.
+
+I might be wrong, so I'm curious what students here are actually seeing in internships and interviews right now.</description>
+      <content:encoded><![CDATA[<p>I keep seeing students here convinced they picked a dead degree because of AI. I work as a backend engineer on fairly large systems, 5 years in, and I honestly don&#x27;t see it.</p>
+<p>Yes, writing code is no longer the bottleneck. Agents write most of mine. But someone still has to decide what to build, understand why the system is shaped the way it is, figure out why it broke at 3am, and take responsibility for it. None of that went away. If anything there&#x27;s more of it, because there&#x27;s more software than ever.</p>
+<p>What did change: just knowing a language isn&#x27;t enough to get hired anymore. The juniors I&#x27;ve seen do well this year could explain how things work, debug without the agent, and talk to non engineers.</p>
+<p>So my honest advice: still do the degree, but don&#x27;t let AI do your learning for you. Build things the hard way first, then use the tools.</p>
+<p>I might be wrong, so I&#x27;m curious what students here are actually seeing in internships and interviews right now.</p>
+<p><a href="https://www.reddit.com/r/cscareerquestions/comments/1ykkysr/working_engineer_here_i_dont_think_cs_is_a_dead/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Spotify cuts 5% of workforce and closes Netherlands office</title>
+      <link>https://www.reddit.com/r/cscareerquestions/comments/1ygw371/spotify_cuts_5_of_workforce_and_closes/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cscareerquestions/comments/1ygw371/spotify_cuts_5_of_workforce_and_closes/</guid>
+      <comments>https://www.reddit.com/r/cscareerquestions/comments/1ygw371/spotify_cuts_5_of_workforce_and_closes/</comments>
+      <pubDate>Wed, 09 Dec 2026 17:46:12 +0000</pubDate>
+      <dc:creator>u/Scared_Range_7736</dc:creator>
+      <description>Spotify is cutting about 5% of its workforce, or roughly 400 employees, as part of a company wide restructuring announced by co-CEOs Alex Norstrom and Gustav Soderstrom. The company also proposed changes in certain countries that could affect around 250 more roles in 2027, plans to close its office in the Netherlands, and will shrink its engineering footprint in Germany to focus talent in major hubs like Stockholm, London, New York, Los Angeles, Sao Paulo, and Singapore. Leadership framed the move around faster decision making and adapting to generative AI reshaping the music industry, calling it the biggest shift since piracy and the move to mobile.
+
+Source:https://www.reuters.com/business/world-at-work/spotify-cuts-5-its-jobs-2026-12-09/</description>
+      <content:encoded><![CDATA[<p>Spotify is cutting about 5% of its workforce, or roughly 400 employees, as part of a company wide restructuring announced by co-CEOs Alex Norstrom and Gustav Soderstrom. The company also proposed changes in certain countries that could affect around 250 more roles in 2027, plans to close its office in the Netherlands, and will shrink its engineering footprint in Germany to focus talent in major hubs like Stockholm, London, New York, Los Angeles, Sao Paulo, and Singapore. Leadership framed the move around faster decision making and adapting to generative AI reshaping the music industry, calling it the biggest shift since piracy and the move to mobile.</p>
+<p>Source:https://www.reuters.com/business/world-at-work/spotify-cuts-5-its-jobs-2026-12-09/</p>
+<p><a href="https://www.reddit.com/r/cscareerquestions/comments/1ygw371/spotify_cuts_5_of_workforce_and_closes/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ineligible for Rehire at Amazon</title>
+      <link>https://www.reddit.com/r/cscareerquestions/comments/1yhxbaj/ineligible_for_rehire_at_amazon/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cscareerquestions/comments/1yhxbaj/ineligible_for_rehire_at_amazon/</guid>
+      <comments>https://www.reddit.com/r/cscareerquestions/comments/1yhxbaj/ineligible_for_rehire_at_amazon/</comments>
+      <pubDate>Thu, 10 Dec 2026 23:57:59 +0000</pubDate>
+      <dc:creator>u/champs1league</dc:creator>
+      <description>Hey everyone,
+
+So this was my situation at Amazon:
+
+I joined as a Programmer Analyst (L5) and moved into an L4 SDE. I then got an offer from Microsoft so I left. I actually had great relationships with my team and my manager. During my time there I was interviewing for other teams but never accepted (even though I did get offers). Never was put on PIP or Focus or anything.
+
+In January 2025 I gave my two week notice in and my manager mentioned he was disappointed since he had laid out a plan for me and asked for some more time which I complied with and gave 3 weeks instead.
+
+Fast forward to now a recruiter reached out saying they’d like me to interview for a position at Amazon to which I did. I submitted my info and they mentioned I am no eligible to get rehired?
+
+Like wtf is this. I left on great terms and worked my ass off in that company. I got good reviews all the time. I never was told my performance needed improvement or anything.</description>
+      <content:encoded><![CDATA[<p>Hey everyone,</p>
+<p>So this was my situation at Amazon:</p>
+<p>I joined as a Programmer Analyst (L5) and moved into an L4 SDE. I then got an offer from Microsoft so I left. I actually had great relationships with my team and my manager. During my time there I was interviewing for other teams but never accepted (even though I did get offers). Never was put on PIP or Focus or anything.</p>
+<p>In January 2025 I gave my two week notice in and my manager mentioned he was disappointed since he had laid out a plan for me and asked for some more time which I complied with and gave 3 weeks instead.</p>
+<p>Fast forward to now a recruiter reached out saying they’d like me to interview for a position at Amazon to which I did. I submitted my info and they mentioned I am no eligible to get rehired?</p>
+<p>Like wtf is this. I left on great terms and worked my ass off in that company. I got good reviews all the time. I never was told my performance needed improvement or anything.</p>
+<p><a href="https://www.reddit.com/r/cscareerquestions/comments/1yhxbaj/ineligible_for_rehire_at_amazon/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hot Take: AI doom posts have a place here and should stay on this sub. We should be honest about the industry.</title>
+      <link>https://www.reddit.com/r/cscareerquestions/comments/1yems47/hot_take_ai_doom_posts_have_a_place_here_and/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cscareerquestions/comments/1yems47/hot_take_ai_doom_posts_have_a_place_here_and/</guid>
+      <comments>https://www.reddit.com/r/cscareerquestions/comments/1yems47/hot_take_ai_doom_posts_have_a_place_here_and/</comments>
+      <pubDate>Sun, 06 Dec 2026 22:36:15 +0000</pubDate>
+      <dc:creator>u/Special_Regret_6805</dc:creator>
+      <description>Are they annoying and are we sick of the AI doom posts constantly?
+
+Absolutely.
+
+Are they important?
+
+Yes.
+
+Am I a bot? Nope, yet I continually get called a bot for even talking about AI.
+
+This is cscareerquestions. AI is strongly impacting our career, and will continue to do so. We have to be honest with ourselves. Saying everything is AI slop and that we're tired of the AI doomer posts - we have to be honest and talk about it.
+
+The past few months I literally do not even write any code anymore. Thats important to talk about. Those who are going into CS today should read these posts and really question if its the right decision.</description>
+      <content:encoded><![CDATA[<p>Are they annoying and are we sick of the AI doom posts constantly?</p>
+<p>Absolutely.</p>
+<p>Are they important?</p>
+<p>Yes.</p>
+<p>Am I a bot? Nope, yet I continually get called a bot for even talking about AI.</p>
+<p>This is cscareerquestions. AI is strongly impacting our career, and will continue to do so. We have to be honest with ourselves. Saying everything is AI slop and that we&#x27;re tired of the AI doomer posts - we have to be honest and talk about it.</p>
+<p>The past few months I literally do not even write any code anymore. Thats important to talk about. Those who are going into CS today should read these posts and really question if its the right decision.</p>
+<p><a href="https://www.reddit.com/r/cscareerquestions/comments/1yems47/hot_take_ai_doom_posts_have_a_place_here_and/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>One of the things I really miss is being able to answer any question about my code instantly because I was the one who wrote it.. I used to love being asked about my code, now I hate it because you'd tell me "what did you use to send that request" and I'd be staring at you.</title>
+      <link>https://www.reddit.com/r/cscareerquestions/comments/1yvraiy/one_of_the_things_i_really_miss_is_being_able_to/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cscareerquestions/comments/1yvraiy/one_of_the_things_i_really_miss_is_being_able_to/</guid>
+      <comments>https://www.reddit.com/r/cscareerquestions/comments/1yvraiy/one_of_the_things_i_really_miss_is_being_able_to/</comments>
+      <pubDate>Mon, 28 Dec 2026 17:22:09 +0000</pubDate>
+      <dc:creator>u/aym4ne</dc:creator>
+      <description>title</description>
+      <content:encoded><![CDATA[<p>title</p>
+<p><a href="https://www.reddit.com/r/cscareerquestions/comments/1yvraiy/one_of_the_things_i_really_miss_is_being_able_to/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>If CS is cooked what careers arent cooked?</title>
+      <link>https://www.reddit.com/r/cscareerquestions/comments/1yelec2/if_cs_is_cooked_what_careers_arent_cooked/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cscareerquestions/comments/1yelec2/if_cs_is_cooked_what_careers_arent_cooked/</guid>
+      <comments>https://www.reddit.com/r/cscareerquestions/comments/1yelec2/if_cs_is_cooked_what_careers_arent_cooked/</comments>
+      <pubDate>Sun, 06 Dec 2026 21:34:47 +0000</pubDate>
+      <dc:creator>u/Beneficial-Diver5973</dc:creator>
+      <description>So, are we at the point where almost every white-collar job can be done, at least partially, by AI?
+
+What careers will still have real job security 5–10 years from now?
+
+I am in college and want to know
+
+Current: ECE major</description>
+      <content:encoded><![CDATA[<p>So, are we at the point where almost every white-collar job can be done, at least partially, by AI?</p>
+<p>What careers will still have real job security 5–10 years from now?</p>
+<p>I am in college and want to know</p>
+<p>Current: ECE major</p>
+<p><a href="https://www.reddit.com/r/cscareerquestions/comments/1yelec2/if_cs_is_cooked_what_careers_arent_cooked/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

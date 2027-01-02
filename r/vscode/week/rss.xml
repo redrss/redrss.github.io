@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/vscode: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/vscode/top/?t=week</link>
+    <description>The highest-scoring posts on r/vscode over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/vscode</category>
+    <lastBuildDate>Sat, 02 Jan 2027 19:45:43 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/vscode/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Is VSCode getting slower and slower?</title>
+      <link>https://www.reddit.com/r/vscode/comments/1yyscu5/is_vscode_getting_slower_and_slower/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vscode/comments/1yyscu5/is_vscode_getting_slower_and_slower/</guid>
+      <comments>https://www.reddit.com/r/vscode/comments/1yyscu5/is_vscode_getting_slower_and_slower/</comments>
+      <pubDate>Fri, 01 Jan 2027 11:26:04 +0000</pubDate>
+      <dc:creator>u/Terrible-End-2947</dc:creator>
+      <description>VSCode has always been an alternative for me to quickly open Projects (mostly .NET and Typescript) to look up things or do some quick adjustments but it feels like it is getting slower and slower lately, or am I imagining this? VS2026 seems to be quicker and snappier which has always been the opposite.
+
+And no I don't use many extensions and regularly clean up unused ones.</description>
+      <content:encoded><![CDATA[<p>VSCode has always been an alternative for me to quickly open Projects (mostly .NET and Typescript) to look up things or do some quick adjustments but it feels like it is getting slower and slower lately, or am I imagining this? VS2026 seems to be quicker and snappier which has always been the opposite.</p>
+<p>And no I don&#x27;t use many extensions and regularly clean up unused ones.</p>
+<p><a href="https://www.reddit.com/r/vscode/comments/1yyscu5/is_vscode_getting_slower_and_slower/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>VScode vs other Agentic coding tools, what am i missing ?</title>
+      <link>https://www.reddit.com/r/vscode/comments/1yzkysw/vscode_vs_other_agentic_coding_tools_what_am_i/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vscode/comments/1yzkysw/vscode_vs_other_agentic_coding_tools_what_am_i/</guid>
+      <comments>https://www.reddit.com/r/vscode/comments/1yzkysw/vscode_vs_other_agentic_coding_tools_what_am_i/</comments>
+      <pubDate>Sat, 02 Jan 2027 11:26:32 +0000</pubDate>
+      <dc:creator>u/JSA_ZuZ</dc:creator>
+      <description>I am an avid user of codex and claude code for personal projects (subscription) and have tested Bionic before for local models and quick peek on Antigravity. I am aware of other tools like opencode, hermess, pewdiepie's Odysseus, T3code, and other ones ( i understand none are really comparable apple to apple .. ) .. here's what i am missing or maybe not ..
+
+At my work (Big non-tech company), the only 3 ways we are able to use AI are :
+
+- a custom built web agentic harness with sandboxing for all non tech users that does 90% of the work, they don't need more, access to all frontier models, a lot of limits vs the public harnesses )
+
+- AzureDatabrick for the few Hightech users who can run open models or train models ..
+
+- and the one that interests me most : VScode with Github copilot integration (API/byToken)
+
+I have been watching a lot of youtube videos lately with people bragging not opening VScode anymore for many months .. I was forced to use VScode at work since its the only pratical solution for me to effectively use AI agents .. I discovered Agent mode (instead of editor) and ability to install codex or claude code SDK .. with github copilot i have a huge choice of frontier models and it's also possible to run local open models ..
+
+Am I the only one starting to enjoy VScode+GHcp more and more ? I believe there's no objectively number one harness. But what are really the negative sides of VScode+GHcp vs Claude code (the people's favorite, regardless of Declaude movement) .. I have a personal bias maybe because i'm starting to hate Claude code and everyone around me have not even tried VScode+GHcp</description>
+      <content:encoded><![CDATA[<p>I am an avid user of codex and claude code for personal projects (subscription) and have tested Bionic before for local models and quick peek on Antigravity. I am aware of other tools like opencode, hermess, pewdiepie&#x27;s Odysseus, T3code, and other ones ( i understand none are really comparable apple to apple .. ) .. here&#x27;s what i am missing or maybe not ..</p>
+<p>At my work (Big non-tech company), the only 3 ways we are able to use AI are :</p>
+<p>- a custom built web agentic harness with sandboxing for all non tech users that does 90% of the work, they don&#x27;t need more, access to all frontier models, a lot of limits vs the public harnesses )</p>
+<p>- AzureDatabrick for the few Hightech users who can run open models or train models ..</p>
+<p>- and the one that interests me most : VScode with Github copilot integration (API/byToken)</p>
+<p>I have been watching a lot of youtube videos lately with people bragging not opening VScode anymore for many months .. I was forced to use VScode at work since its the only pratical solution for me to effectively use AI agents .. I discovered Agent mode (instead of editor) and ability to install codex or claude code SDK .. with github copilot i have a huge choice of frontier models and it&#x27;s also possible to run local open models ..</p>
+<p>Am I the only one starting to enjoy VScode+GHcp more and more ? I believe there&#x27;s no objectively number one harness. But what are really the negative sides of VScode+GHcp vs Claude code (the people&#x27;s favorite, regardless of Declaude movement) .. I have a personal bias maybe because i&#x27;m starting to hate Claude code and everyone around me have not even tried VScode+GHcp</p>
+<p><a href="https://www.reddit.com/r/vscode/comments/1yzkysw/vscode_vs_other_agentic_coding_tools_what_am_i/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Weekly theme sharing thread</title>
+      <link>https://www.reddit.com/r/vscode/comments/1yvl2w3/weekly_theme_sharing_thread/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vscode/comments/1yvl2w3/weekly_theme_sharing_thread/</guid>
+      <comments>https://www.reddit.com/r/vscode/comments/1yvl2w3/weekly_theme_sharing_thread/</comments>
+      <pubDate>Mon, 28 Dec 2026 13:00:30 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <description>Weekly thread to show off new themes, and ask what certain themes/fonts are.
+
+Creators, please do not post your theme every week.
+
+New posts regarding themes will be removed.</description>
+      <content:encoded><![CDATA[<p>Weekly thread to show off new themes, and ask what certain themes/fonts are.</p>
+<p>Creators, please do not post your theme every week.</p>
+<p>New posts regarding themes will be removed.</p>
+<p><a href="https://www.reddit.com/r/vscode/comments/1yvl2w3/weekly_theme_sharing_thread/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Git Atlas for VS Code: commit graph, pull requests and inbox in the secondary side bar</title>
+      <link>https://www.reddit.com/r/vscode/comments/1yyxpsc/git_atlas_for_vs_code_commit_graph_pull_requests/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vscode/comments/1yyxpsc/git_atlas_for_vs_code_commit_graph_pull_requests/</guid>
+      <comments>https://www.reddit.com/r/vscode/comments/1yyxpsc/git_atlas_for_vs_code_commit_graph_pull_requests/</comments>
+      <pubDate>Fri, 01 Jan 2027 16:06:31 +0000</pubDate>
+      <dc:creator>u/SebDevYogi</dc:creator>
+      <description>Git Atlas for VS Code: commit graph, pull requests and inbox in the secondary side bar</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/git-atlas-for-vs-code-commit-graph-pull-requests-and-inbox-v0-xmkjv2m4a4bi1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=fc000f15f31d676379849aa1d1cb1bf247f92a70" alt="Git Atlas for VS Code: commit graph, pull requests and inbox in the secondary side bar"></p>
+<p><a href="https://www.reddit.com/r/vscode/comments/1yyxpsc/git_atlas_for_vs_code_commit_graph_pull_requests/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/git-atlas-for-vs-code-commit-graph-pull-requests-and-inbox-v0-xmkjv2m4a4bi1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=fc000f15f31d676379849aa1d1cb1bf247f92a70" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/git-atlas-for-vs-code-commit-graph-pull-requests-and-inbox-v0-xmkjv2m4a4bi1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=fc000f15f31d676379849aa1d1cb1bf247f92a70" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/git-atlas-for-vs-code-commit-graph-pull-requests-and-inbox-v0-xmkjv2m4a4bi1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=fc000f15f31d676379849aa1d1cb1bf247f92a70"/>
+    </item>
+    <item>
+      <title>Codex keeps bugging out when switching between chats</title>
+      <link>https://www.reddit.com/r/vscode/comments/1yy9n0a/codex_keeps_bugging_out_when_switching_between/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vscode/comments/1yy9n0a/codex_keeps_bugging_out_when_switching_between/</guid>
+      <comments>https://www.reddit.com/r/vscode/comments/1yy9n0a/codex_keeps_bugging_out_when_switching_between/</comments>
+      <pubDate>Thu, 31 Dec 2026 17:39:39 +0000</pubDate>
+      <dc:creator>u/Wearesyke</dc:creator>
+      <description>Codex keeps bugging out when switching between chats</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/oyhyxojolxai1.png" alt="Codex keeps bugging out when switching between chats"></p>
+<p><a href="https://www.reddit.com/r/vscode/comments/1yy9n0a/codex_keeps_bugging_out_when_switching_between/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/oyhyxojolxai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/oyhyxojolxai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/oyhyxojolxai1.png"/>
+    </item>
+    <item>
+      <title>Lightweight VS Code alternative with full TypeScript/React IntelliSense and auto-import support?</title>
+      <link>https://www.reddit.com/r/vscode/comments/1yxxrcz/lightweight_vs_code_alternative_with_full/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vscode/comments/1yxxrcz/lightweight_vs_code_alternative_with_full/</guid>
+      <comments>https://www.reddit.com/r/vscode/comments/1yxxrcz/lightweight_vs_code_alternative_with_full/</comments>
+      <pubDate>Thu, 31 Dec 2026 07:05:05 +0000</pubDate>
+      <dc:creator>u/SleepPuzzleheaded435</dc:creator>
+      <description>I’m looking for a lightweight code editor for my development workflow.I currently use VS Code, but it’s becoming too slow on my Lenovo IdeaPad 3 (8 GB RAM). Startup takes a long time, opening files feels sluggish, and the overall editing experience isn’t smooth.I’m looking for an alternative that provides:
+
+Intelligent autocomplete for JavaScript and TypeScript.
+
+Intelligent autocomplete for JavaScript and TypeScript.
+
+Automatic component imports in React/Next.js (including JSX/TSX).
+
+Automatic component imports in React/Next.js (including JSX/TSX).
+
+File path and module import autocomplete.
+
+File path and module import autocomplete.
+
+Automatic indentation and formatting on paste and save.
+
+Automatic indentation and formatting on paste and save.
+
+TypeScript language server integration.
+
+TypeScript language server integration.
+
+A responsive, lightweight interface.
+
+A responsive, lightweight interface.
+
+I’ve tried Sublime Text with LSP, but couldn’t get the same auto-import experience as VS Code.I’m considering RSCode, Zed, Lapce and Neovim, but I’d prefer something that works well out of the box without requiring extensive configuration.For developers using React/Next.js on lower-end hardware: which editor would you recommend, and does it provide a VS Code-like experience?</description>
+      <content:encoded><![CDATA[<p>I’m looking for a lightweight code editor for my development workflow.I currently use VS Code, but it’s becoming too slow on my Lenovo IdeaPad 3 (8 GB RAM). Startup takes a long time, opening files feels sluggish, and the overall editing experience isn’t smooth.I’m looking for an alternative that provides:</p>
+<p>Intelligent autocomplete for JavaScript and TypeScript.</p>
+<p>Intelligent autocomplete for JavaScript and TypeScript.</p>
+<p>Automatic component imports in React/Next.js (including JSX/TSX).</p>
+<p>Automatic component imports in React/Next.js (including JSX/TSX).</p>
+<p>File path and module import autocomplete.</p>
+<p>File path and module import autocomplete.</p>
+<p>Automatic indentation and formatting on paste and save.</p>
+<p>Automatic indentation and formatting on paste and save.</p>
+<p>TypeScript language server integration.</p>
+<p>TypeScript language server integration.</p>
+<p>A responsive, lightweight interface.</p>
+<p>A responsive, lightweight interface.</p>
+<p>I’ve tried Sublime Text with LSP, but couldn’t get the same auto-import experience as VS Code.I’m considering RSCode, Zed, Lapce and Neovim, but I’d prefer something that works well out of the box without requiring extensive configuration.For developers using React/Next.js on lower-end hardware: which editor would you recommend, and does it provide a VS Code-like experience?</p>
+<p><a href="https://www.reddit.com/r/vscode/comments/1yxxrcz/lightweight_vs_code_alternative_with_full/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Question about the uninstallation of claude code</title>
+      <link>https://www.reddit.com/r/vscode/comments/1yxvcna/question_about_the_uninstallation_of_claude_code/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vscode/comments/1yxvcna/question_about_the_uninstallation_of_claude_code/</guid>
+      <comments>https://www.reddit.com/r/vscode/comments/1yxvcna/question_about_the_uninstallation_of_claude_code/</comments>
+      <pubDate>Thu, 31 Dec 2026 04:51:59 +0000</pubDate>
+      <dc:creator>u/NevaDeS</dc:creator>
+      <description>Question about the uninstallation of claude code</description>
+      <content:encoded><![CDATA[<p><a href="https://www.reddit.com/r/vscode/comments/1yxvcna/question_about_the_uninstallation_of_claude_code/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Windows Smart App Control is blocking GCC-compiled C programs and GDB (MSYS2 UCRT64)</title>
+      <link>https://www.reddit.com/r/vscode/comments/1ywarsl/windows_smart_app_control_is_blocking_gcccompiled/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vscode/comments/1ywarsl/windows_smart_app_control_is_blocking_gcccompiled/</guid>
+      <comments>https://www.reddit.com/r/vscode/comments/1ywarsl/windows_smart_app_control_is_blocking_gcccompiled/</comments>
+      <pubDate>Tue, 29 Dec 2026 08:23:42 +0000</pubDate>
+      <dc:creator>u/Fluffy-Rent-3538</dc:creator>
+      <description>I'm setting up a C programming environment in VS Code on Windows 11 home 26h2 using MSYS2 (UCRT64), but I've encountered an issue with Windows Smart App Control.
+
+OS: Windows 11
+
+OS: Windows 11
+
+IDE: Visual Studio Code
+
+IDE: Visual Studio Code
+
+Compiler: GCC 16.2.0 (MSYS2 UCRT64)
+
+Compiler: GCC 16.2.0 (MSYS2 UCRT64)
+
+Debugger: GDB 18.1
+
+Debugger: GDB 18.1
+
+MSYS2 installation: C:\msys64
+
+MSYS2 installation: C:\msys64
+
+PATH: C:\msys64\ucrt64\bin
+
+PATH: C:\msys64\ucrt64\bin
+
+GCC is installed correctly and works from PowerShell:
+
+gcc --version
+
+However, GDB is blocked when I try to execute it:
+
+An Application Control policy has blocked this file.
+
+I installed GDB successfully through pacman, but Windows still prevents it from running.
+
+The same issue occurs with my own compiled C programs. Compilation succeeds, but execution is blocked:
+
+[Running] gcc main.c -o main.exe
+
+'main.exe' was blocked by your organization's Device Guard policy.
+
+[Done] exited with code=4551
+
+Smart App Control is ON.
+
+Smart App Control is ON.
+
+Evaluation mode is greyed out.
+
+Evaluation mode is greyed out.
+
+GCC works, but GDB and locally compiled executables are blocked.
+
+GCC works, but GDB and locally compiled executables are blocked.
+
+Windows Code Integrity Event ID 3077 identifies the following policy:
+
+Windows Code Integrity Event ID 3077 identifies the following policy:
+
+Policy ID:
+0283ac0f-fff1-49ae-ada1-8a933130cad6
+
+Friendly Name:
+VerifiedAndReputableDesktop
+
+Is Currently Enforced: true
+
+The event indicates that GDB does not meet the Enterprise signing-level requirements or violates the Code Integrity policy.
+
+Is Smart App Control responsible for blocking both GDB and locally compiled executables?
+
+Is Smart App Control responsible for blocking both GDB and locally compiled executables?
+
+Is there a way to allow development tools and self-compiled programs without disabling Smart App Control?
+
+Is there a way to allow development tools and self-compiled programs without disabling Smart App Control?
+
+Is there an alternative debugger compatible with this security configuration?
+
+Is there an alternative debugger compatible with this security configuration?
+
+Would WSL2 or a Linux virtual machine be a better solution?
+
+Would WSL2 or a Linux virtual machine be a better solution?
+
+I want to keep Windows security enabled while having a functional C development environment.
+
+Any suggestions or workarounds would be appreciated!Windows Smart App Control is blocking GCC-compiled C programs and GDB (MSYS2 UCRT64)I'm setting up a C programming environment in VS Code on Windows 11 using MSYS2 (UCRT64), but I've encountered an issue with Windows Smart App Control.My setupOS: Windows 11
+
+IDE: Visual Studio Code
+
+Compiler: GCC 16.2.0 (MSYS2 UCRT64)
+
+Debugger: GDB 18.1
+
+MSYS2 installation: C:\msys64
+
+PATH: C:\msys64\ucrt64\binThe problemGCC is installed correctly and works from PowerShell:gcc --versionHowever, GDB is blocked when I try to execute it:An Application Control policy has blocked this file.I installed GDB successfully through pacman, but Windows still prevents it from running.The same issue occurs with my own compiled C programs. Compilation succeeds, but execution is blocked:[Running] gcc main.c -o main.exe
+
+'main.exe' was blocked by your organization's Device Guard policy.
+
+[Done] exited with code=4551What I've investigatedSmart App Control is ON.
+
+Evaluation mode is greyed out.
+
+GCC works, but GDB and locally compiled executables are blocked.
+
+Windows Code Integrity Event ID 3077 identifies the following policy:Policy ID:0283ac0f-fff1-49ae-ada1-8a933130cad6
+
+Friendly Name:VerifiedAndReputableDesktop
+
+Is Currently Enforced: trueThe event indicates that GDB does not meet the Enterprise signing-level requirements or violates the Code Integrity policy.My questionsIs Smart App Control responsible for blocking both GDB and locally compiled executables?
+
+Is there a way to allow development tools and self-compiled programs without disabling Smart App Control?
+
+Is there an alternative debugger compatible with this security configuration?
+
+Would WSL2 or a Linux virtual machine be a better solution?I want to keep Windows security enabled while having a functional C development environment.Any suggestions or workarounds would be appreciated!</description>
+      <content:encoded><![CDATA[<p>I&#x27;m setting up a C programming environment in VS Code on Windows 11 home 26h2 using MSYS2 (UCRT64), but I&#x27;ve encountered an issue with Windows Smart App Control.</p>
+<p>OS: Windows 11</p>
+<p>OS: Windows 11</p>
+<p>IDE: Visual Studio Code</p>
+<p>IDE: Visual Studio Code</p>
+<p>Compiler: GCC 16.2.0 (MSYS2 UCRT64)</p>
+<p>Compiler: GCC 16.2.0 (MSYS2 UCRT64)</p>
+<p>Debugger: GDB 18.1</p>
+<p>Debugger: GDB 18.1</p>
+<p>MSYS2 installation: C:\msys64</p>
+<p>MSYS2 installation: C:\msys64</p>
+<p>PATH: C:\msys64\ucrt64\bin</p>
+<p>PATH: C:\msys64\ucrt64\bin</p>
+<p>GCC is installed correctly and works from PowerShell:</p>
+<p>gcc --version</p>
+<p>However, GDB is blocked when I try to execute it:</p>
+<p>An Application Control policy has blocked this file.</p>
+<p>I installed GDB successfully through pacman, but Windows still prevents it from running.</p>
+<p>The same issue occurs with my own compiled C programs. Compilation succeeds, but execution is blocked:</p>
+<p>[Running] gcc main.c -o main.exe</p>
+<p>&#x27;main.exe&#x27; was blocked by your organization&#x27;s Device Guard policy.</p>
+<p>[Done] exited with code=4551</p>
+<p>Smart App Control is ON.</p>
+<p>Smart App Control is ON.</p>
+<p>Evaluation mode is greyed out.</p>
+<p>Evaluation mode is greyed out.</p>
+<p>GCC works, but GDB and locally compiled executables are blocked.</p>
+<p>GCC works, but GDB and locally compiled executables are blocked.</p>
+<p>Windows Code Integrity Event ID 3077 identifies the following policy:</p>
+<p>Windows Code Integrity Event ID 3077 identifies the following policy:</p>
+<p>Policy ID:
+0283ac0f-fff1-49ae-ada1-8a933130cad6</p>
+<p>Friendly Name:
+VerifiedAndReputableDesktop</p>
+<p>Is Currently Enforced: true</p>
+<p>The event indicates that GDB does not meet the Enterprise signing-level requirements or violates the Code Integrity policy.</p>
+<p>Is Smart App Control responsible for blocking both GDB and locally compiled executables?</p>
+<p>Is Smart App Control responsible for blocking both GDB and locally compiled executables?</p>
+<p>Is there a way to allow development tools and self-compiled programs without disabling Smart App Control?</p>
+<p>Is there a way to allow development tools and self-compiled programs without disabling Smart App Control?</p>
+<p>Is there an alternative debugger compatible with this security configuration?</p>
+<p>Is there an alternative debugger compatible with this security configuration?</p>
+<p>Would WSL2 or a Linux virtual machine be a better solution?</p>
+<p>Would WSL2 or a Linux virtual machine be a better solution?</p>
+<p>I want to keep Windows security enabled while having a functional C development environment.</p>
+<p>Any suggestions or workarounds would be appreciated!Windows Smart App Control is blocking GCC-compiled C programs and GDB (MSYS2 UCRT64)I&#x27;m setting up a C programming environment in VS Code on Windows 11 using MSYS2 (UCRT64), but I&#x27;ve encountered an issue with Windows Smart App Control.My setupOS: Windows 11</p>
+<p>IDE: Visual Studio Code</p>
+<p>Compiler: GCC 16.2.0 (MSYS2 UCRT64)</p>
+<p>Debugger: GDB 18.1</p>
+<p>MSYS2 installation: C:\msys64</p>
+<p>PATH: C:\msys64\ucrt64\binThe problemGCC is installed correctly and works from PowerShell:gcc --versionHowever, GDB is blocked when I try to execute it:An Application Control policy has blocked this file.I installed GDB successfully through pacman, but Windows still prevents it from running.The same issue occurs with my own compiled C programs. Compilation succeeds, but execution is blocked:[Running] gcc main.c -o main.exe</p>
+<p>&#x27;main.exe&#x27; was blocked by your organization&#x27;s Device Guard policy.</p>
+<p>[Done] exited with code=4551What I&#x27;ve investigatedSmart App Control is ON.</p>
+<p>Evaluation mode is greyed out.</p>
+<p>GCC works, but GDB and locally compiled executables are blocked.</p>
+<p>Windows Code Integrity Event ID 3077 identifies the following policy:Policy ID:0283ac0f-fff1-49ae-ada1-8a933130cad6</p>
+<p>Friendly Name:VerifiedAndReputableDesktop</p>
+<p>Is Currently Enforced: trueThe event indicates that GDB does not meet the Enterprise signing-level requirements or violates the Code Integrity policy.My questionsIs Smart App Control responsible for blocking both GDB and locally compiled executables?</p>
+<p>Is there a way to allow development tools and self-compiled programs without disabling Smart App Control?</p>
+<p>Is there an alternative debugger compatible with this security configuration?</p>
+<p>Would WSL2 or a Linux virtual machine be a better solution?I want to keep Windows security enabled while having a functional C development environment.Any suggestions or workarounds would be appreciated!</p>
+<p><a href="https://www.reddit.com/r/vscode/comments/1ywarsl/windows_smart_app_control_is_blocking_gcccompiled/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bulk backing up of Copilot Chat sessions from HP to HP</title>
+      <link>https://www.reddit.com/r/vscode/comments/1ywi2ze/bulk_backing_up_of_copilot_chat_sessions_from_hp/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vscode/comments/1ywi2ze/bulk_backing_up_of_copilot_chat_sessions_from_hp/</guid>
+      <comments>https://www.reddit.com/r/vscode/comments/1ywi2ze/bulk_backing_up_of_copilot_chat_sessions_from_hp/</comments>
+      <pubDate>Tue, 29 Dec 2026 14:59:44 +0000</pubDate>
+      <dc:creator>u/RhubarbBusy7122</dc:creator>
+      <description>I am doing a data transfer between work computers and I copied the Users/ folder with the chat sessions and workspace storage to new computer. Tried to reindex chats and it is not appearing
+
+Import one chat at a time, but Windows File Explorer gets pstuck on “working on it” and file never shows up
+
+Does anyone know a systematic way to do this?</description>
+      <content:encoded><![CDATA[<p>I am doing a data transfer between work computers and I copied the Users/ folder with the chat sessions and workspace storage to new computer. Tried to reindex chats and it is not appearing</p>
+<p>Import one chat at a time, but Windows File Explorer gets pstuck on “working on it” and file never shows up</p>
+<p>Does anyone know a systematic way to do this?</p>
+<p><a href="https://www.reddit.com/r/vscode/comments/1ywi2ze/bulk_backing_up_of_copilot_chat_sessions_from_hp/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

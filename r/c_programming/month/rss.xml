@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/C_Programming: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/C_Programming/top/?t=month</link>
+    <description>The highest-scoring posts on r/C_Programming over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/C_Programming</category>
+    <lastBuildDate>Sat, 02 Jan 2027 01:42:00 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/c_programming/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Dude at my work just committed this [AI written] function into code base</title>
+      <link>https://www.reddit.com/r/C_Programming/comments/1yjj90q/dude_at_my_work_just_committed_this_ai_written/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/C_Programming/comments/1yjj90q/dude_at_my_work_just_committed_this_ai_written/</guid>
+      <comments>https://www.reddit.com/r/C_Programming/comments/1yjj90q/dude_at_my_work_just_committed_this_ai_written/</comments>
+      <pubDate>Sun, 13 Dec 2026 01:40:02 +0000</pubDate>
+      <dc:creator>u/non-existing-person</dc:creator>
+      <category>Etc</category>
+      <description>uint32_t read_32bit(const u8 *p) {
+    return (u32)p[0] | (u32)p[1] &lt;&lt; 8 | (u32)p[2] &lt;&lt; 16 | (u32)p[3] &lt;&lt; 24;
+}
+
+Function written by an AI. Who cares this code reads hardware registers. Who cares that register value may change in the middle of a read. AI IS GONNA REPLACE US ALL. That dude also thinks AI is awesome.
+
+Thing is, he's not stupid nor bad programmer. At least he wasn't pre-AI era. But he got obscenely lazy now with AI.
+
+[edit] lol, I wasn't clear enough, sorry guys, I used too much mental shortcuts, my bad. Yes, this is driver code for some 32bit microcontroller. Yes, it's also used on hardware registers of memory mapped device. And thing is, memory mapped registers may change, just like that, without CPU noticing it. My main beef here is that AI can't understand things like that and it can cause hard to find bugs.</description>
+      <content:encoded><![CDATA[<p>uint32_t read_32bit(const u8 *p) {
+    return (u32)p[0] | (u32)p[1] &lt;&lt; 8 | (u32)p[2] &lt;&lt; 16 | (u32)p[3] &lt;&lt; 24;
+}</p>
+<p>Function written by an AI. Who cares this code reads hardware registers. Who cares that register value may change in the middle of a read. AI IS GONNA REPLACE US ALL. That dude also thinks AI is awesome.</p>
+<p>Thing is, he&#x27;s not stupid nor bad programmer. At least he wasn&#x27;t pre-AI era. But he got obscenely lazy now with AI.</p>
+<p>[edit] lol, I wasn&#x27;t clear enough, sorry guys, I used too much mental shortcuts, my bad. Yes, this is driver code for some 32bit microcontroller. Yes, it&#x27;s also used on hardware registers of memory mapped device. And thing is, memory mapped registers may change, just like that, without CPU noticing it. My main beef here is that AI can&#x27;t understand things like that and it can cause hard to find bugs.</p>
+<p><a href="https://www.reddit.com/r/C_Programming/comments/1yjj90q/dude_at_my_work_just_committed_this_ai_written/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>CHESS GAME FROM SCRATCH IN C (WITHOUT USING AI, NO AI SLOP)</title>
+      <link>https://www.reddit.com/r/C_Programming/comments/1yvujbf/chess_game_from_scratch_in_c_without_using_ai_no/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/C_Programming/comments/1yvujbf/chess_game_from_scratch_in_c_without_using_ai_no/</guid>
+      <comments>https://www.reddit.com/r/C_Programming/comments/1yvujbf/chess_game_from_scratch_in_c_without_using_ai_no/</comments>
+      <pubDate>Mon, 28 Dec 2026 19:30:15 +0000</pubDate>
+      <dc:creator>u/Sea-Assistant331</dc:creator>
+      <description>I’m aware that some parts of the code could have been implemented in a better or more optimal way. Even the way the chess pieces are represented is not necessarily the best approach. However, these were my own choices and attempts to make things work. I wanted to figure things out myself, experiment, make mistakes, and learn along the way, without using AI. It may not be the most efficient implementation, but it is my work and my attempt.
+
+GITHUB REPOSITORY: [HERE]
+
+THE MAIN FILE IS : C.c
+
+U CAN FIND MORE SHOWCASES INSIDE THE REPO.</description>
+      <content:encoded><![CDATA[<p>I’m aware that some parts of the code could have been implemented in a better or more optimal way. Even the way the chess pieces are represented is not necessarily the best approach. However, these were my own choices and attempts to make things work. I wanted to figure things out myself, experiment, make mistakes, and learn along the way, without using AI. It may not be the most efficient implementation, but it is my work and my attempt.</p>
+<p>GITHUB REPOSITORY: [HERE]</p>
+<p>THE MAIN FILE IS : C.c</p>
+<p>U CAN FIND MORE SHOWCASES INSIDE THE REPO.</p>
+<p><a href="https://www.reddit.com/r/C_Programming/comments/1yvujbf/chess_game_from_scratch_in_c_without_using_ai_no/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Mods need to ban these 100% AI generated posts and projects</title>
+      <link>https://www.reddit.com/r/C_Programming/comments/1ygzrbv/mods_need_to_ban_these_100_ai_generated_posts_and/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/C_Programming/comments/1ygzrbv/mods_need_to_ban_these_100_ai_generated_posts_and/</guid>
+      <comments>https://www.reddit.com/r/C_Programming/comments/1ygzrbv/mods_need_to_ban_these_100_ai_generated_posts_and/</comments>
+      <pubDate>Wed, 09 Dec 2026 20:14:51 +0000</pubDate>
+      <dc:creator>u/Apprehensive-End6779</dc:creator>
+      <category>Discussion</category>
+      <description>This stuff doesn't contribute much of anything to the commons and it's mostly unimpressive riffraff with little to no actual backing behind it. Vibe coders stroke their egos in a post with benchmarks and other stuff instead of describing what their project actually does concisely. I'm tired of this shit. Mods should look at the wasteland this sub has become and reconsider rule 8</description>
+      <content:encoded><![CDATA[<p>This stuff doesn&#x27;t contribute much of anything to the commons and it&#x27;s mostly unimpressive riffraff with little to no actual backing behind it. Vibe coders stroke their egos in a post with benchmarks and other stuff instead of describing what their project actually does concisely. I&#x27;m tired of this shit. Mods should look at the wasteland this sub has become and reconsider rule 8</p>
+<p><a href="https://www.reddit.com/r/C_Programming/comments/1ygzrbv/mods_need_to_ban_these_100_ai_generated_posts_and/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ok. This preprocessor trick is going completely over my head.</title>
+      <link>https://www.reddit.com/r/C_Programming/comments/1yr8zp6/ok_this_preprocessor_trick_is_going_completely/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/C_Programming/comments/1yr8zp6/ok_this_preprocessor_trick_is_going_completely/</guid>
+      <comments>https://www.reddit.com/r/C_Programming/comments/1yr8zp6/ok_this_preprocessor_trick_is_going_completely/</comments>
+      <pubDate>Tue, 22 Dec 2026 19:26:02 +0000</pubDate>
+      <dc:creator>u/Important-General558</dc:creator>
+      <category>Question</category>
+      <description>This is from Exercise 8 from Chapter 14 of the Book of C Programming: A Modern Approach (second edition) by K N King.
+
+We have to create a macro which expands
+
+const char *str = LINE_FILE;
+
+to
+
+const char * str = "Line 10 of file foo.c";
+
+The solution that I've got online after trying a lot is going over my head completely.
+
+#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+// "Line 10 of file foo.c"
+#define LINE(x) #x
+#define GETLINENUM(x) LINE(x)
+#define LINE_FILE "Line "GETLINENUM(__LINE__)" of file "__FILE__
+
+int main() {
+
+    char *x = LINE_FILE;
+    printf("%s\n", x);
+    
+    return 0;
+}
+
+I can't understand this shit. Someone please explain this to me.</description>
+      <content:encoded><![CDATA[<p>This is from Exercise 8 from Chapter 14 of the Book of C Programming: A Modern Approach (second edition) by K N King.</p>
+<p>We have to create a macro which expands</p>
+<p>const char *str = LINE_FILE;</p>
+<p>to</p>
+<p>const char * str = &quot;Line 10 of file foo.c&quot;;</p>
+<p>The solution that I&#x27;ve got online after trying a lot is going over my head completely.</p>
+<p>#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;</p>
+<p>// &quot;Line 10 of file foo.c&quot;
+#define LINE(x) #x
+#define GETLINENUM(x) LINE(x)
+#define LINE_FILE &quot;Line &quot;GETLINENUM(__LINE__)&quot; of file &quot;__FILE__</p>
+<p>int main() {</p>
+<p>char *x = LINE_FILE;
+    printf(&quot;%s\n&quot;, x);
+    
+    return 0;
+}</p>
+<p>I can&#x27;t understand this shit. Someone please explain this to me.</p>
+<p><a href="https://www.reddit.com/r/C_Programming/comments/1yr8zp6/ok_this_preprocessor_trick_is_going_completely/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Learning C as my AI antidote</title>
+      <link>https://www.reddit.com/r/C_Programming/comments/1yu3qlk/learning_c_as_my_ai_antidote/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/C_Programming/comments/1yu3qlk/learning_c_as_my_ai_antidote/</guid>
+      <comments>https://www.reddit.com/r/C_Programming/comments/1yu3qlk/learning_c_as_my_ai_antidote/</comments>
+      <pubDate>Sat, 26 Dec 2026 16:07:00 +0000</pubDate>
+      <dc:creator>u/Malleus_Malefica</dc:creator>
+      <category>Review</category>
+      <description>Hi, a few weeks back I decided to get back to the joy of coding without AI by learning C, and it's been great. I'm about halfway through King's C Programming: A Modern Approach.
+
+Decided to make something a little different for my first C project, a Rosary CLI tool. I wanted to build something I'd actually use.
+
+https://github.com/LiamKenneth/rosary-cli
+
+Sharing in case someone else finds it useful, but I'd also appreciate any feedback on the code from experienced C devs.
+
+cheers</description>
+      <content:encoded><![CDATA[<p>Hi, a few weeks back I decided to get back to the joy of coding without AI by learning C, and it&#x27;s been great. I&#x27;m about halfway through King&#x27;s C Programming: A Modern Approach.</p>
+<p>Decided to make something a little different for my first C project, a Rosary CLI tool. I wanted to build something I&#x27;d actually use.</p>
+<p>https://github.com/LiamKenneth/rosary-cli</p>
+<p>Sharing in case someone else finds it useful, but I&#x27;d also appreciate any feedback on the code from experienced C devs.</p>
+<p>cheers</p>
+<p><a href="https://www.reddit.com/r/C_Programming/comments/1yu3qlk/learning_c_as_my_ai_antidote/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>C Indefensibles</title>
+      <link>https://www.reddit.com/r/C_Programming/comments/1ywe7jv/c_indefensibles/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/C_Programming/comments/1ywe7jv/c_indefensibles/</guid>
+      <comments>https://www.reddit.com/r/C_Programming/comments/1ywe7jv/c_indefensibles/</comments>
+      <pubDate>Tue, 29 Dec 2026 11:53:29 +0000</pubDate>
+      <dc:creator>u/willenberg42</dc:creator>
+      <description>[I'm sure this has been litigated and relitigated here, on Usenet and on Stack Overflow before, but I need to get this off my chest ONCE]
+
+I've been teaching introductory C programming to first-semester ECE students for years and I do it with gusto - explaining why it works the way it does, with a peek at computer and memory models and assembly, and exploring it's strengths and limitations, with a mention of how other languages build on it or deliberately do things differently.
+
+However, there's just a few small design choices in Standard C that I cannot in good conscience defend, where I am basically saying "Sorry, this is dumb and I'm not going to defend it, but you've got to know and remember it anyway to have the complete picture". I am not talking about other paradigms, why C++ or Java or Python or Haskell are better because of entirely different approaches.
+
+These are the ones that I can remember off the top of my head:
+
+No binary literals and format specifiers:For a close-to-the-metal language with plenty of embedded usage that offers hex and octal literals, not being able to use 0b1011, or %b in stdio functions, is bonkers.
+
+No binary literals and format specifiers:For a close-to-the-metal language with plenty of embedded usage that offers hex and octal literals, not being able to use 0b1011, or %b in stdio functions, is bonkers.
+
+1b) Also, 0 as an octal prefix instead of 0o like 0x?? What a dumb choice, ignoring mathematical consensus that prefixing zeroes to numbers does not change their value. Here, it just traps beginners into writing octals instead of decimals, something no one born after 1975 would want to.
+
+2) switch..case syntax:Give C kudos for actually implenting fairly structured programming, whatever Niklaus Wirth might have said (may he rest in peace - I've learned and used Pascal and Delphi for a long time, maybe that's part of my problem).switch..case is where I get that its syntax is a cheap adaption from common assembly patterns, and that it allows some cheap "all of the above" hacks.But for consistency with all other C control structures, it should ditch (quasi-)mandatory breaks for single-statement or {}-Block syntax behind every case/default.
+
+3) * belonging to the name, not the type, in pointer declaration.Just to be able to declare both regular variables and pointers in the same line, the definitionint *A, B;declares an int pointer A and an int B. It's not about the spaces, of course, I could write itint* A, B;and it would just be a bit extra confusing. I still do that in function arguments to make my point.That second line (and, obviously, the first, too) SHOULD declare two int pointers A and B in a sane world.3b) It does not get less confusing when we declare constant pointers vs. pointers to constants - many examples even useint *const awith the space on the left for the former to spite the rest of us.
+
+4) Lastly, inconsistentvoid* malloc(size_t bytes);   vs.void* calloc(size_t elements, size_t size);prototypes (see what I did there with the * ?). Some will defend this as a half-hearted attempted at weak-tea typing, but really, it does not afford calloc() any useful extra information, just some extra multiplying to do. On the other hand, it creates massive inconsistency with malloc() and realloc().
+
+Well, these are the ones I can remember for my bored post-holiday rant.a) What Standard C feature is indefensible to you?b) Care to educate the 99th moron (me) while feature X makes total sense and we just don't get it?</description>
+      <content:encoded><![CDATA[<p>[I&#x27;m sure this has been litigated and relitigated here, on Usenet and on Stack Overflow before, but I need to get this off my chest ONCE]</p>
+<p>I&#x27;ve been teaching introductory C programming to first-semester ECE students for years and I do it with gusto - explaining why it works the way it does, with a peek at computer and memory models and assembly, and exploring it&#x27;s strengths and limitations, with a mention of how other languages build on it or deliberately do things differently.</p>
+<p>However, there&#x27;s just a few small design choices in Standard C that I cannot in good conscience defend, where I am basically saying &quot;Sorry, this is dumb and I&#x27;m not going to defend it, but you&#x27;ve got to know and remember it anyway to have the complete picture&quot;. I am not talking about other paradigms, why C++ or Java or Python or Haskell are better because of entirely different approaches.</p>
+<p>These are the ones that I can remember off the top of my head:</p>
+<p>No binary literals and format specifiers:For a close-to-the-metal language with plenty of embedded usage that offers hex and octal literals, not being able to use 0b1011, or %b in stdio functions, is bonkers.</p>
+<p>No binary literals and format specifiers:For a close-to-the-metal language with plenty of embedded usage that offers hex and octal literals, not being able to use 0b1011, or %b in stdio functions, is bonkers.</p>
+<p>1b) Also, 0 as an octal prefix instead of 0o like 0x?? What a dumb choice, ignoring mathematical consensus that prefixing zeroes to numbers does not change their value. Here, it just traps beginners into writing octals instead of decimals, something no one born after 1975 would want to.</p>
+<p>2) switch..case syntax:Give C kudos for actually implenting fairly structured programming, whatever Niklaus Wirth might have said (may he rest in peace - I&#x27;ve learned and used Pascal and Delphi for a long time, maybe that&#x27;s part of my problem).switch..case is where I get that its syntax is a cheap adaption from common assembly patterns, and that it allows some cheap &quot;all of the above&quot; hacks.But for consistency with all other C control structures, it should ditch (quasi-)mandatory breaks for single-statement or {}-Block syntax behind every case/default.</p>
+<p>3) * belonging to the name, not the type, in pointer declaration.Just to be able to declare both regular variables and pointers in the same line, the definitionint *A, B;declares an int pointer A and an int B. It&#x27;s not about the spaces, of course, I could write itint* A, B;and it would just be a bit extra confusing. I still do that in function arguments to make my point.That second line (and, obviously, the first, too) SHOULD declare two int pointers A and B in a sane world.3b) It does not get less confusing when we declare constant pointers vs. pointers to constants - many examples even useint *const awith the space on the left for the former to spite the rest of us.</p>
+<p>4) Lastly, inconsistentvoid* malloc(size_t bytes);   vs.void* calloc(size_t elements, size_t size);prototypes (see what I did there with the * ?). Some will defend this as a half-hearted attempted at weak-tea typing, but really, it does not afford calloc() any useful extra information, just some extra multiplying to do. On the other hand, it creates massive inconsistency with malloc() and realloc().</p>
+<p>Well, these are the ones I can remember for my bored post-holiday rant.a) What Standard C feature is indefensible to you?b) Care to educate the 99th moron (me) while feature X makes total sense and we just don&#x27;t get it?</p>
+<p><a href="https://www.reddit.com/r/C_Programming/comments/1ywe7jv/c_indefensibles/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Introduction to Concurrent Programming in C</title>
+      <link>https://www.reddit.com/r/C_Programming/comments/1yqi0j8/introduction_to_concurrent_programming_in_c/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/C_Programming/comments/1yqi0j8/introduction_to_concurrent_programming_in_c/</guid>
+      <comments>https://www.reddit.com/r/C_Programming/comments/1yqi0j8/introduction_to_concurrent_programming_in_c/</comments>
+      <pubDate>Mon, 21 Dec 2026 21:08:45 +0000</pubDate>
+      <dc:creator>u/8d8n4mbo28026ulk</dc:creator>
+      <description>Introduction to Concurrent Programming in C</description>
+      <content:encoded><![CDATA[<p><a href="https://storm-lang.org/Programs/Progvis/Concurrency_book.html">storm-lang.org</a></p>
+<p><a href="https://www.reddit.com/r/C_Programming/comments/1yqi0j8/introduction_to_concurrent_programming_in_c/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Writing a compiler out of spite so I can write games for my own CPU in C99</title>
+      <link>https://www.reddit.com/r/C_Programming/comments/1yy6p8f/writing_a_compiler_out_of_spite_so_i_can_write/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/C_Programming/comments/1yy6p8f/writing_a_compiler_out_of_spite_so_i_can_write/</guid>
+      <comments>https://www.reddit.com/r/C_Programming/comments/1yy6p8f/writing_a_compiler_out_of_spite_so_i_can_write/</comments>
+      <pubDate>Thu, 31 Dec 2026 15:32:20 +0000</pubDate>
+      <dc:creator>u/AnnoyingMemer</dc:creator>
+      <category>Project</category>
+      <description>Writing a compiler out of spite so I can write games for my own CPU in C99</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/ChristosMaragkos/fancc">github.com</a></p>
+<p><a href="https://www.reddit.com/r/C_Programming/comments/1yy6p8f/writing_a_compiler_out_of_spite_so_i_can_write/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Why is Double-Free undefined behavior?</title>
+      <link>https://www.reddit.com/r/C_Programming/comments/1ye6057/why_is_doublefree_undefined_behavior/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/C_Programming/comments/1ye6057/why_is_doublefree_undefined_behavior/</guid>
+      <comments>https://www.reddit.com/r/C_Programming/comments/1ye6057/why_is_doublefree_undefined_behavior/</comments>
+      <pubDate>Sun, 06 Dec 2026 09:22:39 +0000</pubDate>
+      <dc:creator>u/FernwehSmith</dc:creator>
+      <description>I'm wondering what the reasoning is for leaving double-freeing of memory as undefined behavior? I've run into it on a project and I'm getting runtime errors reporting the double free. I suppose from where I'm sitting (with my very limited C experience), I would have expected that freeing memory that has previously been freed (and not since reallocated) would be a no-op.
+
+Maybe I'm misunderstanding how memory allocation works. But in a very oversimplified way my understanding is that the pointers that free expects are the ones that correspond to the beginning of a dynamically allocated block of memory. And when one uses malloc (realloc or calloc), the allocator allocates the memory you need and gives you a pointer to the start of it. With that understanding I would have thought free could only have two outcomes. Either the pointer doesn't point to the start of an allocated block, and nothing happens. Or it does and the memory is freed.
+
+Any insight would be greatly appreciated!
+
+Also as an aside, does free only work with [m/c/re]alloc? Or can it free other allocators as well.</description>
+      <content:encoded><![CDATA[<p>I&#x27;m wondering what the reasoning is for leaving double-freeing of memory as undefined behavior? I&#x27;ve run into it on a project and I&#x27;m getting runtime errors reporting the double free. I suppose from where I&#x27;m sitting (with my very limited C experience), I would have expected that freeing memory that has previously been freed (and not since reallocated) would be a no-op.</p>
+<p>Maybe I&#x27;m misunderstanding how memory allocation works. But in a very oversimplified way my understanding is that the pointers that free expects are the ones that correspond to the beginning of a dynamically allocated block of memory. And when one uses malloc (realloc or calloc), the allocator allocates the memory you need and gives you a pointer to the start of it. With that understanding I would have thought free could only have two outcomes. Either the pointer doesn&#x27;t point to the start of an allocated block, and nothing happens. Or it does and the memory is freed.</p>
+<p>Any insight would be greatly appreciated!</p>
+<p>Also as an aside, does free only work with [m/c/re]alloc? Or can it free other allocators as well.</p>
+<p><a href="https://www.reddit.com/r/C_Programming/comments/1ye6057/why_is_doublefree_undefined_behavior/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>We have protobuf at home</title>
+      <link>https://www.reddit.com/r/C_Programming/comments/1yq0aou/we_have_protobuf_at_home/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/C_Programming/comments/1yq0aou/we_have_protobuf_at_home/</guid>
+      <comments>https://www.reddit.com/r/C_Programming/comments/1yq0aou/we_have_protobuf_at_home/</comments>
+      <pubDate>Mon, 21 Dec 2026 06:50:37 +0000</pubDate>
+      <dc:creator>u/Kabra___kiiiiiiiid</dc:creator>
+      <description>We have protobuf at home</description>
+      <content:encoded><![CDATA[<p><a href="https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/">linkdd.github.io</a></p>
+<p><a href="https://www.reddit.com/r/C_Programming/comments/1yq0aou/we_have_protobuf_at_home/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

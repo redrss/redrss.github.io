@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/Addons4Kodi: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/Addons4Kodi/top/?t=week</link>
+    <description>The highest-scoring posts on r/Addons4Kodi over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/Addons4Kodi</category>
+    <lastBuildDate>Fri, 01 Jan 2027 18:19:22 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/addons4kodi/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ok, let's talk about Prism — an apology, and a full recode</title>
+      <link>https://www.reddit.com/r/Addons4Kodi/comments/1ytmj8b/ok_lets_talk_about_prism_an_apology_and_a_full/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Addons4Kodi/comments/1ytmj8b/ok_lets_talk_about_prism_an_apology_and_a_full/</guid>
+      <comments>https://www.reddit.com/r/Addons4Kodi/comments/1ytmj8b/ok_lets_talk_about_prism_an_apology_and_a_full/</comments>
+      <pubDate>Fri, 25 Dec 2026 23:29:42 +0000</pubDate>
+      <dc:creator>u/Goldenfreddy0703</dc:creator>
+      <category>Announcement</category>
+      <description>Hey everyone — and Merry Christmas to those celebrating!
+
+AI disclosure: AI is part of my workflow — AI tools help write and suggest code, but every function in Prism is code I've reviewed, understood, and tested myself. My rule is simple: if I can't explain what a piece of code does, it doesn't ship. The architecture, the decisions, and the responsibility for this addon are all mine.
+
+First, an apology. A few months ago I released Prism way too early. It was in alpha, and it showed — bugs everywhere, half the features didn't work, and it was slow and sluggish. If you tried it during that period and walked away, I don't blame you, and I'm sorry for shipping it in that state.
+
+Part of the sluggishness came from how the old version was built: it pieced each page together from a bunch of separate services — artwork from TMDB, TVDB, and Fanart.tv, cast info from IMDb and AniList, other menus hitting TMDB and Tenrai — and most of those calls were made per item, per page. That added up to something absurd like 60 API calls for a single page. Instead of endlessly patching, I stepped away for a bit and did a full recode from the ground up. That version is out now — and this time I'm happy with it.
+
+For anyone who missed it the first time: Prism is an all-in-one addon for Movies, TV Shows, and Anime — browse, discover, track, and play from a single menu. It's a community-maintained fork of Seren, and all credit to Nixgates for the original — if you knew Seren, you'll feel at home here. (Original post here: https://www.reddit.com/r/Addons4Kodi/comments/1vvsbl6/release_prism_allinone_kodi_addon_for_movies_tv/ — you can see how rough it was.)
+
+The recode, in short:
+
+Release Calendar completely rebuilt — brand-new UI with a day-by-day strip of upcoming releases, filter tabs (Movies / TV Shows / Anime / All / My List, plus sub &amp; dub), countdown timers, and a featured panel with synopsis, genres, and ratings. Simulcast sub/dub times powered by AnimeSchedule.net — big thanks to them
+
+Release Calendar completely rebuilt — brand-new UI with a day-by-day strip of upcoming releases, filter tabs (Movies / TV Shows / Anime / All / My List, plus sub &amp; dub), countdown timers, and a featured panel with synopsis, genres, and ratings. Simulcast sub/dub times powered by AnimeSchedule.net — big thanks to them
+
+Cache and watchlist systems completely rewritten
+
+Cache and watchlist systems completely rewritten
+
+Scraping significantly improved — it now runs in tiers with pre-emptive termination, so once solid sources are found it stops instead of scraping everything anyway
+
+Scraping significantly improved — it now runs in tiers with pre-emptive termination, so once solid sources are found it stops instead of scraping everything anyway
+
+API usage cut way down — from ~60 calls per page to ~20–25. Part of that is the recode, and part is the Simkl devs, who deserve a shout-out: they don't offer batch calls, but they've massively expanded their API over the last few months (more metadata, more artwork, more IDs), so one call now covers what used to require fanning out to several other services
+
+API usage cut way down — from ~60 calls per page to ~20–25. Part of that is the recode, and part is the Simkl devs, who deserve a shout-out: they don't offer batch calls, but they've massively expanded their API over the last few months (more metadata, more artwork, more IDs), so one call now covers what used to require fanning out to several other services
+
+Big cleanup: tons of dead and legacy code removed, and the whole codebase is now consistent
+
+Big cleanup: tons of dead and legacy code removed, and the whole codebase is now consistent
+
+Settings overhauled, especially filtering and sorting
+
+Settings overhauled, especially filtering and sorting
+
+Subtitles significantly improved
+
+Subtitles significantly improved
+
+Bugs from the old version, confirmed fixed (big thanks to everyone who reported these on GitHub):
+
+AllDebrid scraping — AllDebrid changed their API, which broke it; it's fixed and working now
+
+AllDebrid scraping — AllDebrid changed their API, which broke it; it's fixed and working now
+
+Cloud/debrid episode matching accepting the wrong file (e.g. an S02E01 ... 7.1.mkv filename matching the "7.1" as episode 7) — filename coordinates are now checked before loose fallback matching
+
+Cloud/debrid episode matching accepting the wrong file (e.g. an S02E01 ... 7.1.mkv filename matching the "7.1" as episode 7) — filename coordinates are now checked before loose fallback matching
+
+"Hide unaired items" hiding upcoming shows/seasons incorrectly — fixed
+
+"Hide unaired items" hiding upcoming shows/seasons incorrectly — fixed
+
+25 issues have been closed since July, and I'm actively maintaining this — bug reports on GitHub Issues get looked at.
+
+What you get:
+
+Simkl integration — watchlists, progress, ratings, Next Up, and the all-new Release Calendar
+
+Simkl integration — watchlists, progress, ratings, Next Up, and the all-new Release Calendar
+
+Discover lists for movies, TV, and anime (trending, popular, top-rated, more)
+
+Discover lists for movies, TV, and anime (trending, popular, top-rated, more)
+
+Local file playback + optional debrid support (Real-Debrid, Premiumize, AllDebrid, TorBox, Offcloud)
+
+Local file playback + optional debrid support (Real-Debrid, Premiumize, AllDebrid, TorBox, Offcloud)
+
+Smart Play — resume, shuffle, chapter-aware playback, skip intro/outro, Playing Next dialog
+
+Smart Play — resume, shuffle, chapter-aware playback, skip intro/outro, Playing Next dialog
+
+Theme Manager with themes for AZ, AuraMod, AH2, Artic Fuse 1/2/3 and more
+
+Theme Manager with themes for AZ, AuraMod, AH2, Artic Fuse 1/2/3 and more
+
+TMDb Helper integration — Prism works as a player from TheMovieDb Helper via my player pack, which merges the a4k openproject players with G-Man's maintained pack (credit to both): github.com/Goldenfreddy0703/TMDbPlayers
+
+TMDb Helper integration — Prism works as a player from TheMovieDb Helper via my player pack, which merges the a4k openproject players with G-Man's maintained pack (credit to both): github.com/Goldenfreddy0703/TMDbPlayers
+
+Provider package system (third-party packages, installed at your discretion — nothing is bundled)
+
+Provider package system (third-party packages, installed at your discretion — nothing is bundled)
+
+Kodi 21 (Omega) and Kodi 22 (Piers) — it runs on Kodi 20 (Nexus) too, but that's the buggiest platform for it right now; 21 is the sweet spot
+
+Kodi 21 (Omega) and Kodi 22 (Piers) — it runs on Kodi 20 (Nexus) too, but that's the buggiest platform for it right now; 21 is the sweet spot
+
+Install / update:
+
+Repo source: https://goldenfreddy0703.github.io/repository.prism Install Context Prism first, then Prism. Full walkthrough in the Wiki: github.com/Goldenfreddy0703/Prism
+
+If you also use TheMovieDb Helper, my player pack installs straight from its settings — Settings → Players → Update players from URL: https://api.github.com/repos/Goldenfreddy0703/TMDbPlayers/zipball
+
+What's next: expanded adaptive provider support for users without debrid accounts, ongoing polish, and more calendar refinements as feedback comes in. Follow the GitHub repo for progress.
+
+What I'd love from you: honest feedback — especially from anyone who tried the alpha and bailed; you're exactly who this recode was for. If something misbehaves after updating, try Tools → Clear Cache / Rebuild Database before reporting.
+
+One more genuine thank-you, to the Simkl team — they've been hard at work these past few months and improved the heck out of their API. Prism leans on it heavily, and a lot of how smooth this version feels is because of their work. If you use Simkl, go give them some love.
+
+Prism is and always will be free and open-source (GPL-3.0). Thanks for the second chance — and Merry Christmas, everyone. 🎄</description>
+      <content:encoded><![CDATA[<p>Hey everyone — and Merry Christmas to those celebrating!</p>
+<p>AI disclosure: AI is part of my workflow — AI tools help write and suggest code, but every function in Prism is code I&#x27;ve reviewed, understood, and tested myself. My rule is simple: if I can&#x27;t explain what a piece of code does, it doesn&#x27;t ship. The architecture, the decisions, and the responsibility for this addon are all mine.</p>
+<p>First, an apology. A few months ago I released Prism way too early. It was in alpha, and it showed — bugs everywhere, half the features didn&#x27;t work, and it was slow and sluggish. If you tried it during that period and walked away, I don&#x27;t blame you, and I&#x27;m sorry for shipping it in that state.</p>
+<p>Part of the sluggishness came from how the old version was built: it pieced each page together from a bunch of separate services — artwork from TMDB, TVDB, and Fanart.tv, cast info from IMDb and AniList, other menus hitting TMDB and Tenrai — and most of those calls were made per item, per page. That added up to something absurd like 60 API calls for a single page. Instead of endlessly patching, I stepped away for a bit and did a full recode from the ground up. That version is out now — and this time I&#x27;m happy with it.</p>
+<p>For anyone who missed it the first time: Prism is an all-in-one addon for Movies, TV Shows, and Anime — browse, discover, track, and play from a single menu. It&#x27;s a community-maintained fork of Seren, and all credit to Nixgates for the original — if you knew Seren, you&#x27;ll feel at home here. (Original post here: https://www.reddit.com/r/Addons4Kodi/comments/1vvsbl6/release_prism_allinone_kodi_addon_for_movies_tv/ — you can see how rough it was.)</p>
+<p>The recode, in short:</p>
+<p>Release Calendar completely rebuilt — brand-new UI with a day-by-day strip of upcoming releases, filter tabs (Movies / TV Shows / Anime / All / My List, plus sub &amp; dub), countdown timers, and a featured panel with synopsis, genres, and ratings. Simulcast sub/dub times powered by AnimeSchedule.net — big thanks to them</p>
+<p>Release Calendar completely rebuilt — brand-new UI with a day-by-day strip of upcoming releases, filter tabs (Movies / TV Shows / Anime / All / My List, plus sub &amp; dub), countdown timers, and a featured panel with synopsis, genres, and ratings. Simulcast sub/dub times powered by AnimeSchedule.net — big thanks to them</p>
+<p>Cache and watchlist systems completely rewritten</p>
+<p>Cache and watchlist systems completely rewritten</p>
+<p>Scraping significantly improved — it now runs in tiers with pre-emptive termination, so once solid sources are found it stops instead of scraping everything anyway</p>
+<p>Scraping significantly improved — it now runs in tiers with pre-emptive termination, so once solid sources are found it stops instead of scraping everything anyway</p>
+<p>API usage cut way down — from ~60 calls per page to ~20–25. Part of that is the recode, and part is the Simkl devs, who deserve a shout-out: they don&#x27;t offer batch calls, but they&#x27;ve massively expanded their API over the last few months (more metadata, more artwork, more IDs), so one call now covers what used to require fanning out to several other services</p>
+<p>API usage cut way down — from ~60 calls per page to ~20–25. Part of that is the recode, and part is the Simkl devs, who deserve a shout-out: they don&#x27;t offer batch calls, but they&#x27;ve massively expanded their API over the last few months (more metadata, more artwork, more IDs), so one call now covers what used to require fanning out to several other services</p>
+<p>Big cleanup: tons of dead and legacy code removed, and the whole codebase is now consistent</p>
+<p>Big cleanup: tons of dead and legacy code removed, and the whole codebase is now consistent</p>
+<p>Settings overhauled, especially filtering and sorting</p>
+<p>Settings overhauled, especially filtering and sorting</p>
+<p>Subtitles significantly improved</p>
+<p>Subtitles significantly improved</p>
+<p>Bugs from the old version, confirmed fixed (big thanks to everyone who reported these on GitHub):</p>
+<p>AllDebrid scraping — AllDebrid changed their API, which broke it; it&#x27;s fixed and working now</p>
+<p>AllDebrid scraping — AllDebrid changed their API, which broke it; it&#x27;s fixed and working now</p>
+<p>Cloud/debrid episode matching accepting the wrong file (e.g. an S02E01 ... 7.1.mkv filename matching the &quot;7.1&quot; as episode 7) — filename coordinates are now checked before loose fallback matching</p>
+<p>Cloud/debrid episode matching accepting the wrong file (e.g. an S02E01 ... 7.1.mkv filename matching the &quot;7.1&quot; as episode 7) — filename coordinates are now checked before loose fallback matching</p>
+<p>&quot;Hide unaired items&quot; hiding upcoming shows/seasons incorrectly — fixed</p>
+<p>&quot;Hide unaired items&quot; hiding upcoming shows/seasons incorrectly — fixed</p>
+<p>25 issues have been closed since July, and I&#x27;m actively maintaining this — bug reports on GitHub Issues get looked at.</p>
+<p>What you get:</p>
+<p>Simkl integration — watchlists, progress, ratings, Next Up, and the all-new Release Calendar</p>
+<p>Simkl integration — watchlists, progress, ratings, Next Up, and the all-new Release Calendar</p>
+<p>Discover lists for movies, TV, and anime (trending, popular, top-rated, more)</p>
+<p>Discover lists for movies, TV, and anime (trending, popular, top-rated, more)</p>
+<p>Local file playback + optional debrid support (Real-Debrid, Premiumize, AllDebrid, TorBox, Offcloud)</p>
+<p>Local file playback + optional debrid support (Real-Debrid, Premiumize, AllDebrid, TorBox, Offcloud)</p>
+<p>Smart Play — resume, shuffle, chapter-aware playback, skip intro/outro, Playing Next dialog</p>
+<p>Smart Play — resume, shuffle, chapter-aware playback, skip intro/outro, Playing Next dialog</p>
+<p>Theme Manager with themes for AZ, AuraMod, AH2, Artic Fuse 1/2/3 and more</p>
+<p>Theme Manager with themes for AZ, AuraMod, AH2, Artic Fuse 1/2/3 and more</p>
+<p>TMDb Helper integration — Prism works as a player from TheMovieDb Helper via my player pack, which merges the a4k openproject players with G-Man&#x27;s maintained pack (credit to both): github.com/Goldenfreddy0703/TMDbPlayers</p>
+<p>TMDb Helper integration — Prism works as a player from TheMovieDb Helper via my player pack, which merges the a4k openproject players with G-Man&#x27;s maintained pack (credit to both): github.com/Goldenfreddy0703/TMDbPlayers</p>
+<p>Provider package system (third-party packages, installed at your discretion — nothing is bundled)</p>
+<p>Provider package system (third-party packages, installed at your discretion — nothing is bundled)</p>
+<p>Kodi 21 (Omega) and Kodi 22 (Piers) — it runs on Kodi 20 (Nexus) too, but that&#x27;s the buggiest platform for it right now; 21 is the sweet spot</p>
+<p>Kodi 21 (Omega) and Kodi 22 (Piers) — it runs on Kodi 20 (Nexus) too, but that&#x27;s the buggiest platform for it right now; 21 is the sweet spot</p>
+<p>Install / update:</p>
+<p>Repo source: https://goldenfreddy0703.github.io/repository.prism Install Context Prism first, then Prism. Full walkthrough in the Wiki: github.com/Goldenfreddy0703/Prism</p>
+<p>If you also use TheMovieDb Helper, my player pack installs straight from its settings — Settings → Players → Update players from URL: https://api.github.com/repos/Goldenfreddy0703/TMDbPlayers/zipball</p>
+<p>What&#x27;s next: expanded adaptive provider support for users without debrid accounts, ongoing polish, and more calendar refinements as feedback comes in. Follow the GitHub repo for progress.</p>
+<p>What I&#x27;d love from you: honest feedback — especially from anyone who tried the alpha and bailed; you&#x27;re exactly who this recode was for. If something misbehaves after updating, try Tools → Clear Cache / Rebuild Database before reporting.</p>
+<p>One more genuine thank-you, to the Simkl team — they&#x27;ve been hard at work these past few months and improved the heck out of their API. Prism leans on it heavily, and a lot of how smooth this version feels is because of their work. If you use Simkl, go give them some love.</p>
+<p>Prism is and always will be free and open-source (GPL-3.0). Thanks for the second chance — and Merry Christmas, everyone. 🎄</p>
+<p><a href="https://www.reddit.com/r/Addons4Kodi/comments/1ytmj8b/ok_lets_talk_about_prism_an_apology_and_a_full/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Adult addon Cumination new repository v1.0.5</title>
+      <link>https://www.reddit.com/r/Addons4Kodi/comments/1yuv8t4/adult_addon_cumination_new_repository_v105/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Addons4Kodi/comments/1yuv8t4/adult_addon_cumination_new_repository_v105/</guid>
+      <comments>https://www.reddit.com/r/Addons4Kodi/comments/1yuv8t4/adult_addon_cumination_new_repository_v105/</comments>
+      <pubDate>Sun, 27 Dec 2026 15:39:07 +0000</pubDate>
+      <dc:creator>u/Wise_Buy_7976</dc:creator>
+      <category>Announcement</category>
+      <description>Adult addon Cumination have a new repository file.
+
+If you download it with the CREW repo you won't get updates until they fix it.
+
+To get updates now, Input https://dobbelina.github.io/ into your file manager and download
+
+repository.dobbelina-1.0.5.zip and install it., (This is the original source)</description>
+      <content:encoded><![CDATA[<p>Adult addon Cumination have a new repository file.</p>
+<p>If you download it with the CREW repo you won&#x27;t get updates until they fix it.</p>
+<p>To get updates now, Input https://dobbelina.github.io/ into your file manager and download</p>
+<p>repository.dobbelina-1.0.5.zip and install it., (This is the original source)</p>
+<p><a href="https://www.reddit.com/r/Addons4Kodi/comments/1yuv8t4/adult_addon_cumination_new_repository_v105/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Help with Kodi Umbrella and Debrid!</title>
+      <link>https://www.reddit.com/r/Addons4Kodi/comments/1yxgep7/help_with_kodi_umbrella_and_debrid/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Addons4Kodi/comments/1yxgep7/help_with_kodi_umbrella_and_debrid/</guid>
+      <comments>https://www.reddit.com/r/Addons4Kodi/comments/1yxgep7/help_with_kodi_umbrella_and_debrid/</comments>
+      <pubDate>Wed, 30 Dec 2026 17:45:18 +0000</pubDate>
+      <dc:creator>u/Minimum-Glove-8846</dc:creator>
+      <category>Something not working. Need help.</category>
+      <description>Hey guys!! First time user of Kodi and Umbrella, installed it today and set up an a paid account with Real Debrid. I’ve got Umbrella 2.2.7 as an add on on Kodi, and linked it to my real Debrid account but every time I try and play a stream it’s saying there’s no stream available, am I missing something? Apologies for being a thicky in advance!</description>
+      <content:encoded><![CDATA[<p>Hey guys!! First time user of Kodi and Umbrella, installed it today and set up an a paid account with Real Debrid. I’ve got Umbrella 2.2.7 as an add on on Kodi, and linked it to my real Debrid account but every time I try and play a stream it’s saying there’s no stream available, am I missing something? Apologies for being a thicky in advance!</p>
+<p><a href="https://www.reddit.com/r/Addons4Kodi/comments/1yxgep7/help_with_kodi_umbrella_and_debrid/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>JetProxy 1.1.3 – anyone seeing playback failures on 127.0.0.1:49777 after update</title>
+      <link>https://www.reddit.com/r/Addons4Kodi/comments/1yu1u9h/jetproxy_113_anyone_seeing_playback_failures_on/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Addons4Kodi/comments/1yu1u9h/jetproxy_113_anyone_seeing_playback_failures_on/</guid>
+      <comments>https://www.reddit.com/r/Addons4Kodi/comments/1yu1u9h/jetproxy_113_anyone_seeing_playback_failures_on/</comments>
+      <pubDate>Sat, 26 Dec 2026 14:38:18 +0000</pubDate>
+      <dc:creator>u/serendrewpity</dc:creator>
+      <category>Something not working. Need help.</category>
+      <description>Has anyone else had streams stop working through JetProxy after updating from 1.1.2 to 1.1.3? I’m seeing “Playback failed” on multiple sources. Rebooting didn’t help. Restoring my backed-up 1.1.2 installation got playback working again with the same settings.
+
+Raspberry Pi 4 Model B, LibreELEC 12.2.1 (64-bit), Kodi 21.3 Omega
+
+Raspberry Pi 4 Model B, LibreELEC 12.2.1 (64-bit), Kodi 21.3 Omega
+
+JetProxy 1.1.3 (plugin.video.jetproxy), Magnetic Repo
+
+JetProxy 1.1.3 (plugin.video.jetproxy), Magnetic Repo
+
+InputStream FFmpegDirect 21.3.8.3, timeshift mode
+
+InputStream FFmpegDirect 21.3.8.3, timeshift mode
+
+My setup automatically retries failed streams.
+
+My setup automatically retries failed streams.
+
+I found 12 of these errors in under a minute. The address is JetProxy’s local listener. I’ve removed the stream URLs.
+
+2026-12-20 17:10:25.235 T:1711 error &lt;general&gt;: CCurlFile::Stat - &lt;http://127.0.0.1:49777/[redacted]&gt; Failed: Couldn't connect to server(7)
+
+2026-12-20 17:10:44.982 T:1760 error &lt;general&gt;: CCurlFile::Stat - &lt;http://127.0.0.1:49777/[redacted]&gt; Failed: Couldn't connect to server(7)
+
+In JetProxy 1.1.3, `startProxy()` in `main.py` calls `/stop` and immediately tries to bind port 49777 again. In `server.py`, the stop handler replies HTTP 200 before a background thread finishes closing the old listener. If the port is still occupied, the new bind fails. The playback code catches the exception and still hands Kodi the local URL.
+
+Start Kodi with JetProxy 1.1.3 enabled. Once the listener is up on 49777, launch a known working stream through JetProxy. If it fails, check whether 49777 is still listening immediately afterward. It’s timing-dependent, so a later check can miss it.
+
+On a second Pi, I tested JetProxy’s startup and shutdown code on temporary local ports. All three runs produced “address already in use” followed by “connection refused.”
+
+When I let the replacement server retry for up to 1.5 seconds if the port was busy, it started successfully in all five runs. I haven’t tested that change with live playback.
+
+Has anyone else seen this with JetProxy 1.1.3? Which add-on were you using? If the maintainer sees this, could you check the stop/rebind timing and whether playback should fail immediately when the proxy can’t start?
+
+JP's documentation lists t4ils as its developer but I couldn't find a GitHub repo issue tracker to publish this (I don't have access to Telegram).</description>
+      <content:encoded><![CDATA[<p>Has anyone else had streams stop working through JetProxy after updating from 1.1.2 to 1.1.3? I’m seeing “Playback failed” on multiple sources. Rebooting didn’t help. Restoring my backed-up 1.1.2 installation got playback working again with the same settings.</p>
+<p>Raspberry Pi 4 Model B, LibreELEC 12.2.1 (64-bit), Kodi 21.3 Omega</p>
+<p>Raspberry Pi 4 Model B, LibreELEC 12.2.1 (64-bit), Kodi 21.3 Omega</p>
+<p>JetProxy 1.1.3 (plugin.video.jetproxy), Magnetic Repo</p>
+<p>JetProxy 1.1.3 (plugin.video.jetproxy), Magnetic Repo</p>
+<p>InputStream FFmpegDirect 21.3.8.3, timeshift mode</p>
+<p>InputStream FFmpegDirect 21.3.8.3, timeshift mode</p>
+<p>My setup automatically retries failed streams.</p>
+<p>My setup automatically retries failed streams.</p>
+<p>I found 12 of these errors in under a minute. The address is JetProxy’s local listener. I’ve removed the stream URLs.</p>
+<p>2026-12-20 17:10:25.235 T:1711 error &lt;general&gt;: CCurlFile::Stat - &lt;http://127.0.0.1:49777/[redacted]&gt; Failed: Couldn&#x27;t connect to server(7)</p>
+<p>2026-12-20 17:10:44.982 T:1760 error &lt;general&gt;: CCurlFile::Stat - &lt;http://127.0.0.1:49777/[redacted]&gt; Failed: Couldn&#x27;t connect to server(7)</p>
+<p>In JetProxy 1.1.3, `startProxy()` in `main.py` calls `/stop` and immediately tries to bind port 49777 again. In `server.py`, the stop handler replies HTTP 200 before a background thread finishes closing the old listener. If the port is still occupied, the new bind fails. The playback code catches the exception and still hands Kodi the local URL.</p>
+<p>Start Kodi with JetProxy 1.1.3 enabled. Once the listener is up on 49777, launch a known working stream through JetProxy. If it fails, check whether 49777 is still listening immediately afterward. It’s timing-dependent, so a later check can miss it.</p>
+<p>On a second Pi, I tested JetProxy’s startup and shutdown code on temporary local ports. All three runs produced “address already in use” followed by “connection refused.”</p>
+<p>When I let the replacement server retry for up to 1.5 seconds if the port was busy, it started successfully in all five runs. I haven’t tested that change with live playback.</p>
+<p>Has anyone else seen this with JetProxy 1.1.3? Which add-on were you using? If the maintainer sees this, could you check the stop/rebind timing and whether playback should fail immediately when the proxy can’t start?</p>
+<p>JP&#x27;s documentation lists t4ils as its developer but I couldn&#x27;t find a GitHub repo issue tracker to publish this (I don&#x27;t have access to Telegram).</p>
+<p><a href="https://www.reddit.com/r/Addons4Kodi/comments/1yu1u9h/jetproxy_113_anyone_seeing_playback_failures_on/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Lookmovie issue does anyone knows why its down?</title>
+      <link>https://www.reddit.com/r/Addons4Kodi/comments/1yug6ks/lookmovie_issue_does_anyone_knows_why_its_down/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Addons4Kodi/comments/1yug6ks/lookmovie_issue_does_anyone_knows_why_its_down/</guid>
+      <comments>https://www.reddit.com/r/Addons4Kodi/comments/1yug6ks/lookmovie_issue_does_anyone_knows_why_its_down/</comments>
+      <pubDate>Sun, 27 Dec 2026 01:38:26 +0000</pubDate>
+      <dc:creator>u/AdFun2093</dc:creator>
+      <category>Something not working. Need help.</category>
+      <description>Its not working and hasn’t since yesterday anyone knows why specifically? And any good alternatives that don’t use real debris?</description>
+      <content:encoded><![CDATA[<p>Its not working and hasn’t since yesterday anyone knows why specifically? And any good alternatives that don’t use real debris?</p>
+<p><a href="https://www.reddit.com/r/Addons4Kodi/comments/1yug6ks/lookmovie_issue_does_anyone_knows_why_its_down/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Umbrella trakt issue</title>
+      <link>https://www.reddit.com/r/Addons4Kodi/comments/1ywu89w/umbrella_trakt_issue/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Addons4Kodi/comments/1ywu89w/umbrella_trakt_issue/</guid>
+      <comments>https://www.reddit.com/r/Addons4Kodi/comments/1ywu89w/umbrella_trakt_issue/</comments>
+      <pubDate>Tue, 29 Dec 2026 23:12:35 +0000</pubDate>
+      <dc:creator>u/Repulsive_Share_8417</dc:creator>
+      <category>Something not working. Need help.</category>
+      <description>Im having problems with umbrella and trakt. It will scrobble and trak episodes of TV show or movies but not both at the same time. When you go into progress trakt in the umbrella menu either one or the other is empty. Ive un authorized and then authorized makes no difference. Weirdly trakt itself is recording the progress in its app though. Not getting ant error messages.</description>
+      <content:encoded><![CDATA[<p>Im having problems with umbrella and trakt. It will scrobble and trak episodes of TV show or movies but not both at the same time. When you go into progress trakt in the umbrella menu either one or the other is empty. Ive un authorized and then authorized makes no difference. Weirdly trakt itself is recording the progress in its app though. Not getting ant error messages.</p>
+<p><a href="https://www.reddit.com/r/Addons4Kodi/comments/1ywu89w/umbrella_trakt_issue/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How do you actually make a usable setup with your skins?</title>
+      <link>https://www.reddit.com/r/Addons4Kodi/comments/1yvgg7t/how_do_you_actually_make_a_usable_setup_with_your/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Addons4Kodi/comments/1yvgg7t/how_do_you_actually_make_a_usable_setup_with_your/</guid>
+      <comments>https://www.reddit.com/r/Addons4Kodi/comments/1yvgg7t/how_do_you_actually_make_a_usable_setup_with_your/</comments>
+      <pubDate>Mon, 28 Dec 2026 08:26:24 +0000</pubDate>
+      <dc:creator>u/Hashishelp1</dc:creator>
+      <category>Everything working. Need guidance.</category>
+      <description>Are there any guides on how to make a good setup on something like arctic fuse 3 or bingie?
+
+I have tried both Umbrella and Fenlight+ and it seems impossible to properly replace all the useless TMDB widgets that come preset.
+
+For example replacing the search functionality that will search through either Umbrella or Fenlight+ seems impossible.
+
+The general widgets are also very limited and require trakt if you want to have watch history but trakt is unusable these days.</description>
+      <content:encoded><![CDATA[<p>Are there any guides on how to make a good setup on something like arctic fuse 3 or bingie?</p>
+<p>I have tried both Umbrella and Fenlight+ and it seems impossible to properly replace all the useless TMDB widgets that come preset.</p>
+<p>For example replacing the search functionality that will search through either Umbrella or Fenlight+ seems impossible.</p>
+<p>The general widgets are also very limited and require trakt if you want to have watch history but trakt is unusable these days.</p>
+<p><a href="https://www.reddit.com/r/Addons4Kodi/comments/1yvgg7t/how_do_you_actually_make_a_usable_setup_with_your/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>No available source for the crew and scrubs2</title>
+      <link>https://www.reddit.com/r/Addons4Kodi/comments/1ywcyga/no_available_source_for_the_crew_and_scrubs2/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Addons4Kodi/comments/1ywcyga/no_available_source_for_the_crew_and_scrubs2/</guid>
+      <comments>https://www.reddit.com/r/Addons4Kodi/comments/1ywcyga/no_available_source_for_the_crew_and_scrubs2/</comments>
+      <pubDate>Tue, 29 Dec 2026 10:39:13 +0000</pubDate>
+      <dc:creator>u/No-Cantaloupe3928</dc:creator>
+      <category>Looking for content / addon</category>
+      <description>So no matter what link i select in the movie section of the crew and scrubs2 add ons, it always goes thru the sources and u can see it finding links and going thru all the providers.  And i shows that it finds say 4 in 4k, 19 in 1024, and 78 in sd.  Then it deletes duplicates.  But instead of listing all the sources it finds, it always says "no sources available".
+
+Cant figure out why, any ideas?</description>
+      <content:encoded><![CDATA[<p>So no matter what link i select in the movie section of the crew and scrubs2 add ons, it always goes thru the sources and u can see it finding links and going thru all the providers.  And i shows that it finds say 4 in 4k, 19 in 1024, and 78 in sd.  Then it deletes duplicates.  But instead of listing all the sources it finds, it always says &quot;no sources available&quot;.</p>
+<p>Cant figure out why, any ideas?</p>
+<p><a href="https://www.reddit.com/r/Addons4Kodi/comments/1ywcyga/no_available_source_for_the_crew_and_scrubs2/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Unwatched episode thumbnails still show in Arctic Fuse 3 with TMDbHelper</title>
+      <link>https://www.reddit.com/r/Addons4Kodi/comments/1yv4lrt/unwatched_episode_thumbnails_still_show_in_arctic/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Addons4Kodi/comments/1yv4lrt/unwatched_episode_thumbnails_still_show_in_arctic/</guid>
+      <comments>https://www.reddit.com/r/Addons4Kodi/comments/1yv4lrt/unwatched_episode_thumbnails_still_show_in_arctic/</comments>
+      <pubDate>Sun, 27 Dec 2026 22:19:22 +0000</pubDate>
+      <dc:creator>u/Surprise-7</dc:creator>
+      <category>Something not working. Need help.</category>
+      <description>Hi, episode stills for unwatched episodes still show and spoil later episodes. Setup: Ugoos AM6B+, CoreELEC 21.3, Kodi 21.3, Arctic Fuse 3, TMDbHelper 6.22.9, Mdblist. No local library. I already disabled episode plot and episode thumb under Show information for unwatched items and pressed OK, but the stills still appear. Is there a setting to hide or blur them without editing skin files? Thanks in advance.</description>
+      <content:encoded><![CDATA[<p>Hi, episode stills for unwatched episodes still show and spoil later episodes. Setup: Ugoos AM6B+, CoreELEC 21.3, Kodi 21.3, Arctic Fuse 3, TMDbHelper 6.22.9, Mdblist. No local library. I already disabled episode plot and episode thumb under Show information for unwatched items and pressed OK, but the stills still appear. Is there a setting to hide or blur them without editing skin files? Thanks in advance.</p>
+<p><a href="https://www.reddit.com/r/Addons4Kodi/comments/1yv4lrt/unwatched_episode_thumbnails_still_show_in_arctic/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>PlutoTV live feed - no one is watching</title>
+      <link>https://www.reddit.com/r/Addons4Kodi/comments/1ywb814/plutotv_live_feed_no_one_is_watching/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Addons4Kodi/comments/1ywb814/plutotv_live_feed_no_one_is_watching/</guid>
+      <comments>https://www.reddit.com/r/Addons4Kodi/comments/1ywb814/plutotv_live_feed_no_one_is_watching/</comments>
+      <pubDate>Tue, 29 Dec 2026 08:52:14 +0000</pubDate>
+      <dc:creator>u/Donksdev</dc:creator>
+      <category>Something not working. Need help.</category>
+      <description>I am using the PlutoTV plugin on Jellyfin to get it slotted into my live TV area. It's working really well except it keeps booting me back to the guide after 5 minutes and the log says "no one is watching, ended feed".
+
+Has anyone experienced this and got Kodi and Jellyfin to talk so it recognises the feed is actively being watched?</description>
+      <content:encoded><![CDATA[<p>I am using the PlutoTV plugin on Jellyfin to get it slotted into my live TV area. It&#x27;s working really well except it keeps booting me back to the guide after 5 minutes and the log says &quot;no one is watching, ended feed&quot;.</p>
+<p>Has anyone experienced this and got Kodi and Jellyfin to talk so it recognises the feed is actively being watched?</p>
+<p><a href="https://www.reddit.com/r/Addons4Kodi/comments/1ywb814/plutotv_live_feed_no_one_is_watching/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

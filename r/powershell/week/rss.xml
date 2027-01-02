@@ -1,0 +1,469 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/PowerShell: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/PowerShell/top/?t=week</link>
+    <description>The highest-scoring posts on r/PowerShell over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/PowerShell</category>
+    <lastBuildDate>Sat, 02 Jan 2027 17:50:37 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/powershell/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>What's a script you wrote to save time that never paid back the hours you put into it?</title>
+      <link>https://www.reddit.com/r/PowerShell/comments/1yy1zry/whats_a_script_you_wrote_to_save_time_that_never/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerShell/comments/1yy1zry/whats_a_script_you_wrote_to_save_time_that_never/</guid>
+      <comments>https://www.reddit.com/r/PowerShell/comments/1yy1zry/whats_a_script_you_wrote_to_save_time_that_never/</comments>
+      <pubDate>Thu, 31 Dec 2026 11:32:55 +0000</pubDate>
+      <dc:creator>u/Kabel_Salat05</dc:creator>
+      <category>Question</category>
+      <description>There's something about spending an entire afternoon automating a task that takes four minutes a month. I'm still learning PowerShell and I can already see how that happens, because writing the script is just more fun than doing the task. To be fair, you learn something every time, and a script doesn't forget a step on a Friday. So maybe the time saved is the wrong way to count it. What was your worst deal, and would you still do it again?</description>
+      <content:encoded><![CDATA[<p>There&#x27;s something about spending an entire afternoon automating a task that takes four minutes a month. I&#x27;m still learning PowerShell and I can already see how that happens, because writing the script is just more fun than doing the task. To be fair, you learn something every time, and a script doesn&#x27;t forget a step on a Friday. So maybe the time saved is the wrong way to count it. What was your worst deal, and would you still do it again?</p>
+<p><a href="https://www.reddit.com/r/PowerShell/comments/1yy1zry/whats_a_script_you_wrote_to_save_time_that_never/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Which one-liner do you miss most on a machine that isn't yours?</title>
+      <link>https://www.reddit.com/r/PowerShell/comments/1yveqj3/which_oneliner_do_you_miss_most_on_a_machine_that/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerShell/comments/1yveqj3/which_oneliner_do_you_miss_most_on_a_machine_that/</guid>
+      <comments>https://www.reddit.com/r/PowerShell/comments/1yveqj3/which_oneliner_do_you_miss_most_on_a_machine_that/</comments>
+      <pubDate>Mon, 28 Dec 2026 06:45:00 +0000</pubDate>
+      <dc:creator>u/Unlucky-Drink-4454</dc:creator>
+      <category>AI Disclosure</category>
+      <description>The one that lives in your profile, and you only remember that when you type it on someone else's server. Post it with a word on what it does.
+
+(ai helped me)</description>
+      <content:encoded><![CDATA[<p>The one that lives in your profile, and you only remember that when you type it on someone else&#x27;s server. Post it with a word on what it does.</p>
+<p>(ai helped me)</p>
+<p><a href="https://www.reddit.com/r/PowerShell/comments/1yveqj3/which_oneliner_do_you_miss_most_on_a_machine_that/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>A small read-only module that tells you which security fixes a Windows Server build is missing</title>
+      <link>https://www.reddit.com/r/PowerShell/comments/1yxfesy/a_small_readonly_module_that_tells_you_which/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerShell/comments/1yxfesy/a_small_readonly_module_that_tells_you_which/</guid>
+      <comments>https://www.reddit.com/r/PowerShell/comments/1yxfesy/a_small_readonly_module_that_tells_you_which/</comments>
+      <pubDate>Wed, 30 Dec 2026 17:05:44 +0000</pubDate>
+      <dc:creator>u/SwingTooLate</dc:creator>
+      <category>Script Sharing</category>
+      <description>I wrote it because I wanted that answer without an agent or an account. Test-CAPatchLevel takes the build of a server, compares it with public Microsoft and CISA data, and says how many fixes are missing, which ones are being exploited and which KB to install. It sends nothing about your servers. It works offline if you copy two JSON files.
+
+Install-Module ConsolaAbierta -Scope CurrentUser
+
+Tested on Server 2022 and 2025, with 5.1 and 7. The code is on GitHub: https://github.com/raycbn/consola-abierta/tree/main/powershell
+
+I would like to know if the output is useful in a pipeline or what you would change.
+
+Update: 1.1.0 also covers Windows 11 (23H2 and later) and Windows 10 22H2, after a question in the comments.
+
+AI disclosure: this is my project and I built it with the help of AI (Claude), including the code and this post.</description>
+      <content:encoded><![CDATA[<p>I wrote it because I wanted that answer without an agent or an account. Test-CAPatchLevel takes the build of a server, compares it with public Microsoft and CISA data, and says how many fixes are missing, which ones are being exploited and which KB to install. It sends nothing about your servers. It works offline if you copy two JSON files.</p>
+<p>Install-Module ConsolaAbierta -Scope CurrentUser</p>
+<p>Tested on Server 2022 and 2025, with 5.1 and 7. The code is on GitHub: https://github.com/raycbn/consola-abierta/tree/main/powershell</p>
+<p>I would like to know if the output is useful in a pipeline or what you would change.</p>
+<p>Update: 1.1.0 also covers Windows 11 (23H2 and later) and Windows 10 22H2, after a question in the comments.</p>
+<p>AI disclosure: this is my project and I built it with the help of AI (Claude), including the code and this post.</p>
+<p><a href="https://www.reddit.com/r/PowerShell/comments/1yxfesy/a_small_readonly_module_that_tells_you_which/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Best Practices Sharing</title>
+      <link>https://www.reddit.com/r/PowerShell/comments/1yyg8nn/best_practices_sharing/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerShell/comments/1yyg8nn/best_practices_sharing/</guid>
+      <comments>https://www.reddit.com/r/PowerShell/comments/1yyg8nn/best_practices_sharing/</comments>
+      <pubDate>Thu, 31 Dec 2026 22:55:24 +0000</pubDate>
+      <dc:creator>u/JSChronicles</dc:creator>
+      <category>Information</category>
+      <description>This is an aggregation of best practices that I have mentally accrued and from books I read and the "Beginner resources" that I put together for this subreddit that is on the wiki (that I know most of you haven't read or knew was there).
+
+I put together these so people can both read and learn for normal coding and then also for those that haven't taken the time to learn.
+
+I'm tired of repeating the same problems people are writing day-to-day. Instead just using my AI skill to use with your AI of choice or read it to learn how to write better code. I personally think this can help a lot of people to learn what great powershell code can look like. I'm still adding to it because I just haven't finished all the examples.
+
+Powershell specifics are here https://github.com/JSChronicles/coding-best-practices/tree/main/skills%2Fpowershell-best-practices
+
+Wiki I was talking about (it's like 7-8 years old now and hasn't been kept up with) https://www.reddit.com/r/PowerShell/s/iArgSdC6uJ</description>
+      <content:encoded><![CDATA[<p>This is an aggregation of best practices that I have mentally accrued and from books I read and the &quot;Beginner resources&quot; that I put together for this subreddit that is on the wiki (that I know most of you haven&#x27;t read or knew was there).</p>
+<p>I put together these so people can both read and learn for normal coding and then also for those that haven&#x27;t taken the time to learn.</p>
+<p>I&#x27;m tired of repeating the same problems people are writing day-to-day. Instead just using my AI skill to use with your AI of choice or read it to learn how to write better code. I personally think this can help a lot of people to learn what great powershell code can look like. I&#x27;m still adding to it because I just haven&#x27;t finished all the examples.</p>
+<p>Powershell specifics are here https://github.com/JSChronicles/coding-best-practices/tree/main/skills%2Fpowershell-best-practices</p>
+<p>Wiki I was talking about (it&#x27;s like 7-8 years old now and hasn&#x27;t been kept up with) https://www.reddit.com/r/PowerShell/s/iArgSdC6uJ</p>
+<p><a href="https://www.reddit.com/r/PowerShell/comments/1yyg8nn/best_practices_sharing/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Script: join Entra devices, Intune devices and M365 licenses into one report</title>
+      <link>https://www.reddit.com/r/PowerShell/comments/1ywxh1s/script_join_entra_devices_intune_devices_and_m365/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerShell/comments/1ywxh1s/script_join_entra_devices_intune_devices_and_m365/</guid>
+      <comments>https://www.reddit.com/r/PowerShell/comments/1ywxh1s/script_join_entra_devices_intune_devices_and_m365/</comments>
+      <pubDate>Wed, 30 Dec 2026 01:38:21 +0000</pubDate>
+      <dc:creator>u/JK7998</dc:creator>
+      <category>AI Disclosure</category>
+      <description>Script: join Entra devices, Intune devices and M365 licenses into one report</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/licensesift/Get-DeviceLicenseReport">github.com</a></p>
+<p><a href="https://www.reddit.com/r/PowerShell/comments/1ywxh1s/script_join_entra_devices_intune_devices_and_m365/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Questions about reporting preexisting errors in my prompt.</title>
+      <link>https://www.reddit.com/r/PowerShell/comments/1yvh3kt/questions_about_reporting_preexisting_errors_in/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerShell/comments/1yvh3kt/questions_about_reporting_preexisting_errors_in/</guid>
+      <comments>https://www.reddit.com/r/PowerShell/comments/1yvh3kt/questions_about_reporting_preexisting_errors_in/</comments>
+      <pubDate>Mon, 28 Dec 2026 09:07:07 +0000</pubDate>
+      <dc:creator>u/SymfonyWonderer2</dc:creator>
+      <category>Question</category>
+      <description>I just started using the prompt function to do a few things:
+
+Display a shortened prompt that includes:
+
+'PS:' to make the prompt clear that it is running in PowerShell.
+
+'[Admn]' when the session is running as Administrator.
+
+The abbreviated current working directory.
+
+The drive letter and colon.
+
+The name of the first subdirectory in the current working directory chain followed by a slash.
+
+A series of dots from zero when at the root up to five, or .#. , where # is the the depth below the root when six or more subdirectories deep.
+
+The name of the last subdirectory in the current working directory chain prefixed by a slash, unless there were no dots.
+
+'&gt;' to end the prompt.
+
+The 'PS:' and '&gt;' are white when $? is true and red when an error occurred, before the current CLI began.
+
+Prompt suppression.  When the prompt function is called by the user, they may specify an optional parameter called '-suppress' followed by 'on' or 'off'.
+
+When 'on', the CLI prompt string is displays only '&gt;', unless $? is false, in which case all of what is Outlined in the 'Display a shortened prompt ' objective, above, is displayed each time CLI prompt is displayed, until $? is true.
+
+When 'off', the CLI prompt string is displayed as outlined in that same objective, above.
+
+The default value of '-suppress' is what it was previously set to in earlier user calls of prompt in the current session or 'off', if there were aren't any prior calls.
+
+Questions:
+
+At the beginning of the prompt function, I'd like to save that there was an error noted by $? being false, so that by the end of that call, whether there were or weren't any other errors, the same error record from Get-Error can be accessed.  I also want to redisplay the same information for that error the next time prompt is called.
+
+Is there a way to know the error record's absolute index?
+
+Before exiting, prompt will save the last error record's absolute index or datetime of the last error that may have occurred while prompt executed.  This way those errors are not shown in latter calls to prompt.  I only want errors occurring outside of prompt to be shown by prompt.
+
+My plan is to save the error record's absolute index or datetime values to two Global variables, then the next time prompt runs, it can detect new errors or the same one reported by the earlier prompt execution.
+
+Alternatively, the most current error record could be cloned and saved if the absolute indices or datetimes won't work.
+
+Thanks</description>
+      <content:encoded><![CDATA[<p>I just started using the prompt function to do a few things:</p>
+<p>Display a shortened prompt that includes:</p>
+<p>&#x27;PS:&#x27; to make the prompt clear that it is running in PowerShell.</p>
+<p>&#x27;[Admn]&#x27; when the session is running as Administrator.</p>
+<p>The abbreviated current working directory.</p>
+<p>The drive letter and colon.</p>
+<p>The name of the first subdirectory in the current working directory chain followed by a slash.</p>
+<p>A series of dots from zero when at the root up to five, or .#. , where # is the the depth below the root when six or more subdirectories deep.</p>
+<p>The name of the last subdirectory in the current working directory chain prefixed by a slash, unless there were no dots.</p>
+<p>&#x27;&gt;&#x27; to end the prompt.</p>
+<p>The &#x27;PS:&#x27; and &#x27;&gt;&#x27; are white when $? is true and red when an error occurred, before the current CLI began.</p>
+<p>Prompt suppression.  When the prompt function is called by the user, they may specify an optional parameter called &#x27;-suppress&#x27; followed by &#x27;on&#x27; or &#x27;off&#x27;.</p>
+<p>When &#x27;on&#x27;, the CLI prompt string is displays only &#x27;&gt;&#x27;, unless $? is false, in which case all of what is Outlined in the &#x27;Display a shortened prompt &#x27; objective, above, is displayed each time CLI prompt is displayed, until $? is true.</p>
+<p>When &#x27;off&#x27;, the CLI prompt string is displayed as outlined in that same objective, above.</p>
+<p>The default value of &#x27;-suppress&#x27; is what it was previously set to in earlier user calls of prompt in the current session or &#x27;off&#x27;, if there were aren&#x27;t any prior calls.</p>
+<p>Questions:</p>
+<p>At the beginning of the prompt function, I&#x27;d like to save that there was an error noted by $? being false, so that by the end of that call, whether there were or weren&#x27;t any other errors, the same error record from Get-Error can be accessed.  I also want to redisplay the same information for that error the next time prompt is called.</p>
+<p>Is there a way to know the error record&#x27;s absolute index?</p>
+<p>Before exiting, prompt will save the last error record&#x27;s absolute index or datetime of the last error that may have occurred while prompt executed.  This way those errors are not shown in latter calls to prompt.  I only want errors occurring outside of prompt to be shown by prompt.</p>
+<p>My plan is to save the error record&#x27;s absolute index or datetime values to two Global variables, then the next time prompt runs, it can detect new errors or the same one reported by the earlier prompt execution.</p>
+<p>Alternatively, the most current error record could be cloned and saved if the absolute indices or datetimes won&#x27;t work.</p>
+<p>Thanks</p>
+<p><a href="https://www.reddit.com/r/PowerShell/comments/1yvh3kt/questions_about_reporting_preexisting_errors_in/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What have you done with PowerShell this month?</title>
+      <link>https://www.reddit.com/r/PowerShell/comments/1yysw0u/what_have_you_done_with_powershell_this_month/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerShell/comments/1yysw0u/what_have_you_done_with_powershell_this_month/</guid>
+      <comments>https://www.reddit.com/r/PowerShell/comments/1yysw0u/what_have_you_done_with_powershell_this_month/</comments>
+      <pubDate>Fri, 01 Jan 2027 12:00:28 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <category>Script Sharing</category>
+      <description>A sticked post for the community to share their projects throughout the month.
+
+Make sure to post a link to the code!</description>
+      <content:encoded><![CDATA[<p>A sticked post for the community to share their projects throughout the month.</p>
+<p>Make sure to post a link to the code!</p>
+<p><a href="https://www.reddit.com/r/PowerShell/comments/1yysw0u/what_have_you_done_with_powershell_this_month/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>PowerShell Auld Lang Syne</title>
+      <link>https://www.reddit.com/r/PowerShell/comments/1yygbfe/powershell_auld_lang_syne/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerShell/comments/1yygbfe/powershell_auld_lang_syne/</guid>
+      <comments>https://www.reddit.com/r/PowerShell/comments/1yygbfe/powershell_auld_lang_syne/</comments>
+      <pubDate>Thu, 31 Dec 2026 22:59:51 +0000</pubDate>
+      <dc:creator>u/StartAutomating</dc:creator>
+      <category>Script Sharing</category>
+      <description>Happy New Year!
+
+We greet the new year with the same song every time.
+
+For about a minute after midnight, people everywhere sing "Auld Lang Syne" to celebrate the changing of the calendar.
+
+This year, I made PowerShell into a musical language. It seems fitting to ring in the new year with a new chiptune rendition of Auld Lang Syne, courtesy of PowerShell and Wave.
+
+Let's start off by defining our melody.
+
+This is just the notes we will play.
+
+$melody = @(
+    # Should old acquaintance be forgot,    
+    "g C@1.5 b@0.5 C E D@1.5 C@0.5 D"
+    # and never brought to mind?
+    "E@0.5 D@0.5 C@1.5 C@0.5 E G A@3"
+    # Should old acquaintance be forgot,
+    "A G@1.5 E@0.5 E C D@1.5 C@0.5 D"
+    # and auld lang syne?
+    "E@0.5 D@0.5 C@1.5 a@0.5 a g C@3"
+    # For auld lang syne, my dear,
+    "A G@1.5 E@0.5 E C D@1.5 C@0.5 D"
+    # for auld lang syne,
+    "A G@1.5 E@0.5 E G A@3"
+    # we'll take a cup of kindness yet
+    "A G@1.5 E@0.5 E C D@1.5 C@0.5 E"
+    # for auld lang syne.
+    "E C a a g C@3"
+)
+
+Lowercase means we will play in the third octave. Uppercase means we will play in the fourth octave. @ means we want to stretch the note instead of playing the default duration.
+
+To play, simply:
+
+wave bpm (128/2) note $melody play
+
+Auld Lang Syne generally has a chorus effect, if only because multiple people are normally belting out the tune.
+
+We can add a chorus effect by using a slightly off key chord
+
+$auldReverbLow =
+    wave chords @(
+        0.99  # each reverb is the note, off by 1/100th of a frequency   
+    ) weights @(
+        # We're playing the original note at 7/8ths volume
+        (7/8)
+        # and the reverb at 1/8th
+        (1/8)        
+    ) bpm (128/2) note $melody
+
+To play just the reverb, we can
+
+$auldReverbLow | wave play
+
+This reverb is going low. It's 1/100th of a frequency lower than our original tune.
+
+We can do another variation of this, going up instead:
+
+$auldReverbHigh =
+    wave chords @(
+        1.01  # each reverb is the note, off by 1/100th of a frequency   
+    ) weights @(
+        # We're playing the original note at 7/8ths volume
+        (7/8)
+        # and the reverb at 1/8th
+        (1/8)        
+    ) bpm (128/2) note $melody
+
+Let's hear it:
+
+$auldReverbHigh | wave play
+
+We could make Auld Lang Syne extra "spacey" by doing both choruses at once.  Give it a try if you'd like.
+
+We could also play Auld Lang Syne with a stereo chorus.  IMO, this sounds much better.
+
+We can make stereo in Wave in a few ways.
+
+Today, we'll use the -Stereo parameter to provide a [double[][]] of samples:
+
+$auldStereo = wave -Stereo @(
+    # The first channel will be our low reverb
+    ,$auldReverbLow.Samples
+    # The second channel will be our high reverb
+    ,$auldReverbHigh.Samples
+)
+
+Let's save this off:
+
+$auldStereo | wave title "Auld Lang Sign" save ./auld-stereo.wav
+
+And play it:
+
+$auldStereo | wave play
+
+For bonus points, let's see how we can use RoughDraft to make some visuals.
+
+$converted = Convert-Media -InputPath ./auld-stereo.wav -OutputPath .mp3
+
+$visuals = @{
+    ShowWaveform = $true
+    ShowWaveformDrawMode = 'full'
+    ShowWaveformScale = 'lin'
+    ShowWaveformMode = 'cline'
+    ShowWaveformColor = '#4488ff','#224488'
+}
+
+$visualized = 
+    $converted | 
+        Edit-Media -OutputPath ./auld-stereo.mp4 @visuals
+
+# Fixing pixel format
+$visualized | 
+    Convert-Media -PixelFormat yuv420p -OutputPath ./auld-lang-syne.mp4
+
+Hope you're all enjoying exploring PowerShell's musical capabilities.
+
+My New Year's Resolution:  Keep sharing sweet PowerShell.
+
+See you next year!</description>
+      <content:encoded><![CDATA[<p>Happy New Year!</p>
+<p>We greet the new year with the same song every time.</p>
+<p>For about a minute after midnight, people everywhere sing &quot;Auld Lang Syne&quot; to celebrate the changing of the calendar.</p>
+<p>This year, I made PowerShell into a musical language. It seems fitting to ring in the new year with a new chiptune rendition of Auld Lang Syne, courtesy of PowerShell and Wave.</p>
+<p>Let&#x27;s start off by defining our melody.</p>
+<p>This is just the notes we will play.</p>
+<p>$melody = @(
+    # Should old acquaintance be forgot,    
+    &quot;g C@1.5 b@0.5 C E D@1.5 C@0.5 D&quot;
+    # and never brought to mind?
+    &quot;E@0.5 D@0.5 C@1.5 C@0.5 E G A@3&quot;
+    # Should old acquaintance be forgot,
+    &quot;A G@1.5 E@0.5 E C D@1.5 C@0.5 D&quot;
+    # and auld lang syne?
+    &quot;E@0.5 D@0.5 C@1.5 a@0.5 a g C@3&quot;
+    # For auld lang syne, my dear,
+    &quot;A G@1.5 E@0.5 E C D@1.5 C@0.5 D&quot;
+    # for auld lang syne,
+    &quot;A G@1.5 E@0.5 E G A@3&quot;
+    # we&#x27;ll take a cup of kindness yet
+    &quot;A G@1.5 E@0.5 E C D@1.5 C@0.5 E&quot;
+    # for auld lang syne.
+    &quot;E C a a g C@3&quot;
+)</p>
+<p>Lowercase means we will play in the third octave. Uppercase means we will play in the fourth octave. @ means we want to stretch the note instead of playing the default duration.</p>
+<p>To play, simply:</p>
+<p>wave bpm (128/2) note $melody play</p>
+<p>Auld Lang Syne generally has a chorus effect, if only because multiple people are normally belting out the tune.</p>
+<p>We can add a chorus effect by using a slightly off key chord</p>
+<p>$auldReverbLow =
+    wave chords @(
+        0.99  # each reverb is the note, off by 1/100th of a frequency   
+    ) weights @(
+        # We&#x27;re playing the original note at 7/8ths volume
+        (7/8)
+        # and the reverb at 1/8th
+        (1/8)        
+    ) bpm (128/2) note $melody</p>
+<p>To play just the reverb, we can</p>
+<p>$auldReverbLow | wave play</p>
+<p>This reverb is going low. It&#x27;s 1/100th of a frequency lower than our original tune.</p>
+<p>We can do another variation of this, going up instead:</p>
+<p>$auldReverbHigh =
+    wave chords @(
+        1.01  # each reverb is the note, off by 1/100th of a frequency   
+    ) weights @(
+        # We&#x27;re playing the original note at 7/8ths volume
+        (7/8)
+        # and the reverb at 1/8th
+        (1/8)        
+    ) bpm (128/2) note $melody</p>
+<p>Let&#x27;s hear it:</p>
+<p>$auldReverbHigh | wave play</p>
+<p>We could make Auld Lang Syne extra &quot;spacey&quot; by doing both choruses at once.  Give it a try if you&#x27;d like.</p>
+<p>We could also play Auld Lang Syne with a stereo chorus.  IMO, this sounds much better.</p>
+<p>We can make stereo in Wave in a few ways.</p>
+<p>Today, we&#x27;ll use the -Stereo parameter to provide a [double[][]] of samples:</p>
+<p>$auldStereo = wave -Stereo @(
+    # The first channel will be our low reverb
+    ,$auldReverbLow.Samples
+    # The second channel will be our high reverb
+    ,$auldReverbHigh.Samples
+)</p>
+<p>Let&#x27;s save this off:</p>
+<p>$auldStereo | wave title &quot;Auld Lang Sign&quot; save ./auld-stereo.wav</p>
+<p>And play it:</p>
+<p>$auldStereo | wave play</p>
+<p>For bonus points, let&#x27;s see how we can use RoughDraft to make some visuals.</p>
+<p>$converted = Convert-Media -InputPath ./auld-stereo.wav -OutputPath .mp3</p>
+<p>$visuals = @{
+    ShowWaveform = $true
+    ShowWaveformDrawMode = &#x27;full&#x27;
+    ShowWaveformScale = &#x27;lin&#x27;
+    ShowWaveformMode = &#x27;cline&#x27;
+    ShowWaveformColor = &#x27;#4488ff&#x27;,&#x27;#224488&#x27;
+}</p>
+<p>$visualized = 
+    $converted | 
+        Edit-Media -OutputPath ./auld-stereo.mp4 @visuals</p>
+<p># Fixing pixel format
+$visualized | 
+    Convert-Media -PixelFormat yuv420p -OutputPath ./auld-lang-syne.mp4</p>
+<p>Hope you&#x27;re all enjoying exploring PowerShell&#x27;s musical capabilities.</p>
+<p>My New Year&#x27;s Resolution:  Keep sharing sweet PowerShell.</p>
+<p>See you next year!</p>
+<p><a href="https://www.reddit.com/r/PowerShell/comments/1yygbfe/powershell_auld_lang_syne/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How can I view the Write-Host comdlet's para definition</title>
+      <link>https://www.reddit.com/r/PowerShell/comments/1yx09j3/how_can_i_view_the_writehost_comdlets_para/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerShell/comments/1yx09j3/how_can_i_view_the_writehost_comdlets_para/</guid>
+      <comments>https://www.reddit.com/r/PowerShell/comments/1yx09j3/how_can_i_view_the_writehost_comdlets_para/</comments>
+      <pubDate>Wed, 30 Dec 2026 03:56:46 +0000</pubDate>
+      <dc:creator>u/SymfonyWonderer2</dc:creator>
+      <category>Question</category>
+      <description>I'm developing a function that has a few parameters that are the same as Write-Host: at least one required string value, an optional -BackgroundColor and/or -ForegroundColor, followed by the same color names that are used by Write-Host or $PSStyle's Background* and Foreground* properties (just the * part), -Separator and it's value,  and maybe a few others.  Besides all of these, I also like that the color names can be specified without quotes or as string variable, or a number, etc.
+
+Much of this follows the normal param sub-parameter's statement's syntax, but to me, some seems more advanced.  And, so I'd like to see what the param statement and parameter/argument validation would look like if Write-Host were written in PowerShell v7.7.1.
+
+I tried 'Go to Definition', searching for 'Write-Host definition' in Google, and reading a few articles at MicroSoft's Learn PowerShell site, after which I know what Write-Host does, but I can only code the simpler parameter handling that Write-Host must actually be doing.
+
+Please help.
+
+Thanks</description>
+      <content:encoded><![CDATA[<p>I&#x27;m developing a function that has a few parameters that are the same as Write-Host: at least one required string value, an optional -BackgroundColor and/or -ForegroundColor, followed by the same color names that are used by Write-Host or $PSStyle&#x27;s Background* and Foreground* properties (just the * part), -Separator and it&#x27;s value,  and maybe a few others.  Besides all of these, I also like that the color names can be specified without quotes or as string variable, or a number, etc.</p>
+<p>Much of this follows the normal param sub-parameter&#x27;s statement&#x27;s syntax, but to me, some seems more advanced.  And, so I&#x27;d like to see what the param statement and parameter/argument validation would look like if Write-Host were written in PowerShell v7.7.1.</p>
+<p>I tried &#x27;Go to Definition&#x27;, searching for &#x27;Write-Host definition&#x27; in Google, and reading a few articles at MicroSoft&#x27;s Learn PowerShell site, after which I know what Write-Host does, but I can only code the simpler parameter handling that Write-Host must actually be doing.</p>
+<p>Please help.</p>
+<p>Thanks</p>
+<p><a href="https://www.reddit.com/r/PowerShell/comments/1yx09j3/how_can_i_view_the_writehost_comdlets_para/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I just released v2.1.0 of arafetch, a kotofetch-inspired Arabic poetry tool for Windows Terminal</title>
+      <link>https://www.reddit.com/r/PowerShell/comments/1yx85az/i_just_released_v210_of_arafetch_a/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerShell/comments/1yx85az/i_just_released_v210_of_arafetch_a/</guid>
+      <comments>https://www.reddit.com/r/PowerShell/comments/1yx85az/i_just_released_v210_of_arafetch_a/</comments>
+      <pubDate>Wed, 30 Dec 2026 11:39:45 +0000</pubDate>
+      <dc:creator>u/Ry5250</dc:creator>
+      <category>Script Sharing</category>
+      <description>Hey everyone,
+
+After seeing kotofetch (which displays Chinese/Japanese quotes in the terminal), I thought about making something similar for classical Arabic poetry, so I built arafetch. Since terminals often break Arabic letter shaping and RTL order, it renders each verse as a Sixel image in Windows Terminal (1.22+) using PowerShell 7.
+
+I just released v2.1.0, which adds 10 card styles (parchment, Andalusian, Kufic, night sky, desert, and more), style cycling, custom JSON styles, extra Arabic fonts, and smooth animations. It also includes Arabic explanations and English translations for some of the verses.
+
+Install from PowerShell Gallery:
+
+Install-Module arafetch -Scope CurrentUser
+arafetch
+
+GitHub: https://github.com/Rayan-Esseghir/arafetch
+
+If you'd like to try it out, go for it! I'd love to hear what you think.</description>
+      <content:encoded><![CDATA[<p>Hey everyone,</p>
+<p>After seeing kotofetch (which displays Chinese/Japanese quotes in the terminal), I thought about making something similar for classical Arabic poetry, so I built arafetch. Since terminals often break Arabic letter shaping and RTL order, it renders each verse as a Sixel image in Windows Terminal (1.22+) using PowerShell 7.</p>
+<p>I just released v2.1.0, which adds 10 card styles (parchment, Andalusian, Kufic, night sky, desert, and more), style cycling, custom JSON styles, extra Arabic fonts, and smooth animations. It also includes Arabic explanations and English translations for some of the verses.</p>
+<p>Install from PowerShell Gallery:</p>
+<p>Install-Module arafetch -Scope CurrentUser
+arafetch</p>
+<p>GitHub: https://github.com/Rayan-Esseghir/arafetch</p>
+<p>If you&#x27;d like to try it out, go for it! I&#x27;d love to hear what you think.</p>
+<p><a href="https://www.reddit.com/r/PowerShell/comments/1yx85az/i_just_released_v210_of_arafetch_a/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

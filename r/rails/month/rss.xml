@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/rails: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/rails/top/?t=month</link>
+    <description>The highest-scoring posts on r/rails over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/rails</category>
+    <lastBuildDate>Fri, 01 Jan 2027 20:00:43 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/rails/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ruby 4.1 Is the Most Memory Efficient Version of Ruby</title>
+      <link>https://www.reddit.com/r/rails/comments/1yp3ia9/ruby_41_is_the_most_memory_efficient_version_of/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rails/comments/1yp3ia9/ruby_41_is_the_most_memory_efficient_version_of/</guid>
+      <comments>https://www.reddit.com/r/rails/comments/1yp3ia9/ruby_41_is_the_most_memory_efficient_version_of/</comments>
+      <pubDate>Sun, 20 Dec 2026 01:57:16 +0000</pubDate>
+      <dc:creator>u/peterzhu2118</dc:creator>
+      <category>Learning</category>
+      <description>Ruby 4.1 Is the Most Memory Efficient Version of Ruby</description>
+      <content:encoded><![CDATA[<p><a href="https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/">railsatscale.com</a></p>
+<p><a href="https://www.reddit.com/r/rails/comments/1yp3ia9/ruby_41_is_the_most_memory_efficient_version_of/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ruby Native is now free for individuals</title>
+      <link>https://www.reddit.com/r/rails/comments/1ylo0x9/ruby_native_is_now_free_for_individuals/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rails/comments/1ylo0x9/ruby_native_is_now_free_for_individuals/</guid>
+      <comments>https://www.reddit.com/r/rails/comments/1ylo0x9/ruby_native_is_now_free_for_individuals/</comments>
+      <pubDate>Tue, 15 Dec 2026 18:49:42 +0000</pubDate>
+      <dc:creator>u/joemasilotti</dc:creator>
+      <category>News</category>
+      <description>Ruby Native is now free for individuals</description>
+      <content:encoded><![CDATA[<p><a href="https://rubynative.com/try">rubynative.com</a></p>
+<p><a href="https://www.reddit.com/r/rails/comments/1ylo0x9/ruby_native_is_now_free_for_individuals/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>A Gem Maintainer Refused to Maintain Legacy Ruby. Four Weeks Later, I Shut Down 80 Server Instances.</title>
+      <link>https://www.reddit.com/r/rails/comments/1yi96q5/a_gem_maintainer_refused_to_maintain_legacy_ruby/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rails/comments/1yi96q5/a_gem_maintainer_refused_to_maintain_legacy_ruby/</guid>
+      <comments>https://www.reddit.com/r/rails/comments/1yi96q5/a_gem_maintainer_refused_to_maintain_legacy_ruby/</comments>
+      <pubDate>Fri, 11 Dec 2026 11:22:19 +0000</pubDate>
+      <dc:creator>u/badtothebones88</dc:creator>
+      <category>Discussion</category>
+      <description>A few weeks ago, I was doing routine gem updates on one of my Rails apps when I hit a wall with state_machines. The latest release had dropped support for every Ruby version below 4.0.
+
+Everything was humming along fine on Ruby 3.4.7, so I emailed the maintainer and asked if he could loosen the Ruby constraint so I could stay on 3.4 a little longer.
+
+His reply was one sentence:
+
+"You upgrading is cheaper for both of us than me maintaining legacy."
+
+"You upgrading is cheaper for both of us than me maintaining legacy."
+
+My first reaction was annoyance. I tried to ditch the gem first and compared aasm, statesman, and workflow, then found state_machines issue #169 on why it's still 0.x after more than a decade. Rewriting working transitions, callbacks, and guards was going to burn more time and risk more bugs than upgrading Ruby.
+
+So I moved three Rails apps to Ruby 4.0.10 + Rails 8.1.4.1 and measured the two live ones one variable at a time on the exact same Linux boxes (x86_64, jemalloc, +YJIT, n = 20 warm runs):
+
+Pilot app parallel test suite (bin/rails test, 10 processes on M1 Max): 9.88 s (748 tests) -&gt; 6.02 s (791 tests), -39.1% wall time.
+
+Pilot app parallel test suite (bin/rails test, 10 processes on M1 Max): 9.88 s (748 tests) -&gt; 6.02 s (791 tests), -39.1% wall time.
+
+Across both live Linux apps (one starting on Rails 7.2, the other on 8.0.2): pure-Ruby loops sped up 18% to 19%, stdlib JSON p95 dropped 21% to 36%, and uncached ActiveRecord p95 tail spikes dropped 69.1% on one app and 48.5% on the other.
+
+Across both live Linux apps (one starting on Rails 7.2, the other on 8.0.2): pure-Ruby loops sped up 18% to 19%, stdlib JSON p95 dropped 21% to 36%, and uncached ActiveRecord p95 tail spikes dropped 69.1% on one app and 48.5% on the other.
+
+Not everything got faster: on Rails 8.1.4.1, median ActiveRecord hydration ticked up slightly on both apps (+5.0% and +2.7%), and one 1,000-item billing rules p95 went from 7.98 ms to 10.75 ms (+34.7%).
+
+Not everything got faster: on Rails 8.1.4.1, median ActiveRecord hydration ticked up slightly on both apps (+5.0% and +2.7%), and one 1,000-item billing rules p95 went from 7.98 ms to 10.75 ms (+34.7%).
+
+Peak RSS with jemalloc stayed flat on one app (+1.0 MB) and rose +27.1 MB on the other.
+
+Peak RSS with jemalloc stayed flat on one app (+1.0 MB) and rose +27.1 MB on the other.
+
+Quick laptop check (arm64, 4.0.10): YJIT beat ZJIT across every heavier pure-Ruby and ActiveRecord workload (200 Liquid templates took 23.83 ms on YJIT vs. 42.72 ms on ZJIT), so production stayed on YJIT.
+
+Quick laptop check (arm64, 4.0.10): YJIT beat ZJIT across every heavier pure-Ruby and ActiveRecord workload (200 Liquid templates took 23.83 ms on YJIT vs. 42.72 ms on ZJIT), so production stayed on YJIT.
+
+The Ruby 4.0 speedup turned out to be the smallest win of the month. Once the GC tail spikes stopped blurring my graphs, I finally saw that most of the RAM and extra servers I was paying for belonged to the layers wrapped around Rails. That kicked off a month-long tear-down that let me shut down 80 of my 230 server instances without leaving Ruby for business logic.
+
+Full write-up with the gem comparison and all three Linux benchmark tables (no paywall): https://medium.com/@drewdan/a-gem-maintainer-refused-to-maintain-legacy-ruby-four-weeks-later-i-shut-down-80-server-instances-b925e7f752fc</description>
+      <content:encoded><![CDATA[<p>A few weeks ago, I was doing routine gem updates on one of my Rails apps when I hit a wall with state_machines. The latest release had dropped support for every Ruby version below 4.0.</p>
+<p>Everything was humming along fine on Ruby 3.4.7, so I emailed the maintainer and asked if he could loosen the Ruby constraint so I could stay on 3.4 a little longer.</p>
+<p>His reply was one sentence:</p>
+<p>&quot;You upgrading is cheaper for both of us than me maintaining legacy.&quot;</p>
+<p>&quot;You upgrading is cheaper for both of us than me maintaining legacy.&quot;</p>
+<p>My first reaction was annoyance. I tried to ditch the gem first and compared aasm, statesman, and workflow, then found state_machines issue #169 on why it&#x27;s still 0.x after more than a decade. Rewriting working transitions, callbacks, and guards was going to burn more time and risk more bugs than upgrading Ruby.</p>
+<p>So I moved three Rails apps to Ruby 4.0.10 + Rails 8.1.4.1 and measured the two live ones one variable at a time on the exact same Linux boxes (x86_64, jemalloc, +YJIT, n = 20 warm runs):</p>
+<p>Pilot app parallel test suite (bin/rails test, 10 processes on M1 Max): 9.88 s (748 tests) -&gt; 6.02 s (791 tests), -39.1% wall time.</p>
+<p>Pilot app parallel test suite (bin/rails test, 10 processes on M1 Max): 9.88 s (748 tests) -&gt; 6.02 s (791 tests), -39.1% wall time.</p>
+<p>Across both live Linux apps (one starting on Rails 7.2, the other on 8.0.2): pure-Ruby loops sped up 18% to 19%, stdlib JSON p95 dropped 21% to 36%, and uncached ActiveRecord p95 tail spikes dropped 69.1% on one app and 48.5% on the other.</p>
+<p>Across both live Linux apps (one starting on Rails 7.2, the other on 8.0.2): pure-Ruby loops sped up 18% to 19%, stdlib JSON p95 dropped 21% to 36%, and uncached ActiveRecord p95 tail spikes dropped 69.1% on one app and 48.5% on the other.</p>
+<p>Not everything got faster: on Rails 8.1.4.1, median ActiveRecord hydration ticked up slightly on both apps (+5.0% and +2.7%), and one 1,000-item billing rules p95 went from 7.98 ms to 10.75 ms (+34.7%).</p>
+<p>Not everything got faster: on Rails 8.1.4.1, median ActiveRecord hydration ticked up slightly on both apps (+5.0% and +2.7%), and one 1,000-item billing rules p95 went from 7.98 ms to 10.75 ms (+34.7%).</p>
+<p>Peak RSS with jemalloc stayed flat on one app (+1.0 MB) and rose +27.1 MB on the other.</p>
+<p>Peak RSS with jemalloc stayed flat on one app (+1.0 MB) and rose +27.1 MB on the other.</p>
+<p>Quick laptop check (arm64, 4.0.10): YJIT beat ZJIT across every heavier pure-Ruby and ActiveRecord workload (200 Liquid templates took 23.83 ms on YJIT vs. 42.72 ms on ZJIT), so production stayed on YJIT.</p>
+<p>Quick laptop check (arm64, 4.0.10): YJIT beat ZJIT across every heavier pure-Ruby and ActiveRecord workload (200 Liquid templates took 23.83 ms on YJIT vs. 42.72 ms on ZJIT), so production stayed on YJIT.</p>
+<p>The Ruby 4.0 speedup turned out to be the smallest win of the month. Once the GC tail spikes stopped blurring my graphs, I finally saw that most of the RAM and extra servers I was paying for belonged to the layers wrapped around Rails. That kicked off a month-long tear-down that let me shut down 80 of my 230 server instances without leaving Ruby for business logic.</p>
+<p>Full write-up with the gem comparison and all three Linux benchmark tables (no paywall): https://medium.com/@drewdan/a-gem-maintainer-refused-to-maintain-legacy-ruby-four-weeks-later-i-shut-down-80-server-instances-b925e7f752fc</p>
+<p><a href="https://www.reddit.com/r/rails/comments/1yi96q5/a_gem_maintainer_refused_to_maintain_legacy_ruby/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Have you moved on from Rails?</title>
+      <link>https://www.reddit.com/r/rails/comments/1ydhdzh/have_you_moved_on_from_rails/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rails/comments/1ydhdzh/have_you_moved_on_from_rails/</guid>
+      <comments>https://www.reddit.com/r/rails/comments/1ydhdzh/have_you_moved_on_from_rails/</comments>
+      <pubDate>Sat, 05 Dec 2026 13:07:16 +0000</pubDate>
+      <dc:creator>u/pkim_</dc:creator>
+      <description>I'm thankful that Rails kicked off my career but I no longer use it other than at work. Has anyone else moved on to some other framework/tech stack?
+
+I've really been enjoying Elixir/Phoenix, scales much better and doesn't use a lot of resources.</description>
+      <content:encoded><![CDATA[<p>I&#x27;m thankful that Rails kicked off my career but I no longer use it other than at work. Has anyone else moved on to some other framework/tech stack?</p>
+<p>I&#x27;ve really been enjoying Elixir/Phoenix, scales much better and doesn&#x27;t use a lot of resources.</p>
+<p><a href="https://www.reddit.com/r/rails/comments/1ydhdzh/have_you_moved_on_from_rails/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Is it just me, or does Laravel seem more active than Rails lately?</title>
+      <link>https://www.reddit.com/r/rails/comments/1yglfew/is_it_just_me_or_does_laravel_seem_more_active/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rails/comments/1yglfew/is_it_just_me_or_does_laravel_seem_more_active/</guid>
+      <comments>https://www.reddit.com/r/rails/comments/1yglfew/is_it_just_me_or_does_laravel_seem_more_active/</comments>
+      <pubDate>Wed, 09 Dec 2026 08:45:14 +0000</pubDate>
+      <dc:creator>u/Necessary-Limit6515</dc:creator>
+      <category>Question</category>
+      <description>I’m a Rails dev learning Go (Rails opportunities are really poor now in Canada), so the Laravel Go release caught my attention and got me following Laravel more closely.
+
+Between the frequent releases, Laravel Cloud, Laravel Rust and now Laravel Go, it feels like there’s a lot happening on that side.
+
+The idea of Laravel Go is dfntly a good idea.
+
+Having familiar conventions for routing, migrations, and background jobs while still having Go’s static typing and compile-time checks feels really useful when working with AI because the compiler catches things like mismatched types and incorrect function calls before the app even runs.
+
+Anyone with experience in both frameworks feel the same? or maybe you see it in a diferent way.</description>
+      <content:encoded><![CDATA[<p>I’m a Rails dev learning Go (Rails opportunities are really poor now in Canada), so the Laravel Go release caught my attention and got me following Laravel more closely.</p>
+<p>Between the frequent releases, Laravel Cloud, Laravel Rust and now Laravel Go, it feels like there’s a lot happening on that side.</p>
+<p>The idea of Laravel Go is dfntly a good idea.</p>
+<p>Having familiar conventions for routing, migrations, and background jobs while still having Go’s static typing and compile-time checks feels really useful when working with AI because the compiler catches things like mismatched types and incorrect function calls before the app even runs.</p>
+<p>Anyone with experience in both frameworks feel the same? or maybe you see it in a diferent way.</p>
+<p><a href="https://www.reddit.com/r/rails/comments/1yglfew/is_it_just_me_or_does_laravel_seem_more_active/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>The Cambrian Explosion of Compiled Rails</title>
+      <link>https://www.reddit.com/r/rails/comments/1yw9ocl/the_cambrian_explosion_of_compiled_rails/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rails/comments/1yw9ocl/the_cambrian_explosion_of_compiled_rails/</guid>
+      <comments>https://www.reddit.com/r/rails/comments/1yw9ocl/the_cambrian_explosion_of_compiled_rails/</comments>
+      <pubDate>Tue, 29 Dec 2026 07:17:42 +0000</pubDate>
+      <dc:creator>u/lulalala_anime</dc:creator>
+      <description>The Cambrian Explosion of Compiled Rails</description>
+      <content:encoded><![CDATA[<p><a href="https://code.lulalala.com/2026/1229-0001.html">code.lulalala.com</a></p>
+<p><a href="https://www.reddit.com/r/rails/comments/1yw9ocl/the_cambrian_explosion_of_compiled_rails/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I built Railsbox — run a real Rails application entirely in the browser, without hosting a Rails server</title>
+      <link>https://www.reddit.com/r/rails/comments/1yuql9r/i_built_railsbox_run_a_real_rails_application/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rails/comments/1yuql9r/i_built_railsbox_run_a_real_rails_application/</guid>
+      <comments>https://www.reddit.com/r/rails/comments/1yuql9r/i_built_railsbox_run_a_real_rails_application/</comments>
+      <pubDate>Sun, 27 Dec 2026 11:44:55 +0000</pubDate>
+      <dc:creator>u/pinfada</dc:creator>
+      <category>Open source</category>
+      <description>Hey everyone,
+
+I wanted a way to let people try a Rails project straight from GitHub without installing anything or maintaining a demo server.
+
+So I built Railsbox.
+
+It runs a real Rails app inside a Linux VM in the browser (Ruby, Puma, and SQLite or PostgreSQL), powered by v86/Wasm, and the whole thing can be hosted statically on GitHub Pages.
+
+The main downside right now is startup time (~30–60s, sometimes more). I'd love to hear any ideas on how to bring that down.
+
+GitHub
+
+GitHub
+
+Live demos
+
+Live demos
+
+Would you find this useful for your own projects?</description>
+      <content:encoded><![CDATA[<p>Hey everyone,</p>
+<p>I wanted a way to let people try a Rails project straight from GitHub without installing anything or maintaining a demo server.</p>
+<p>So I built Railsbox.</p>
+<p>It runs a real Rails app inside a Linux VM in the browser (Ruby, Puma, and SQLite or PostgreSQL), powered by v86/Wasm, and the whole thing can be hosted statically on GitHub Pages.</p>
+<p>The main downside right now is startup time (~30–60s, sometimes more). I&#x27;d love to hear any ideas on how to bring that down.</p>
+<p>GitHub</p>
+<p>GitHub</p>
+<p>Live demos</p>
+<p>Live demos</p>
+<p>Would you find this useful for your own projects?</p>
+<p><a href="https://www.reddit.com/r/rails/comments/1yuql9r/i_built_railsbox_run_a_real_rails_application/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Help me: I need a job.😭</title>
+      <link>https://www.reddit.com/r/rails/comments/1ykjivb/help_me_i_need_a_job/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rails/comments/1ykjivb/help_me_i_need_a_job/</guid>
+      <comments>https://www.reddit.com/r/rails/comments/1ykjivb/help_me_i_need_a_job/</comments>
+      <pubDate>Mon, 14 Dec 2026 10:12:19 +0000</pubDate>
+      <dc:creator>u/Most-Wanted-Man</dc:creator>
+      <description>Sorry. I am desperate.
+
+I live in the Philippines.
+
+I got laid off.
+
+I have 2 children with special needs.
+
+I have 10+ years experience in software development. Any job in software development I can take. Even 2000 usd a month it is ok.
+
+Help me please.</description>
+      <content:encoded><![CDATA[<p>Sorry. I am desperate.</p>
+<p>I live in the Philippines.</p>
+<p>I got laid off.</p>
+<p>I have 2 children with special needs.</p>
+<p>I have 10+ years experience in software development. Any job in software development I can take. Even 2000 usd a month it is ok.</p>
+<p>Help me please.</p>
+<p><a href="https://www.reddit.com/r/rails/comments/1ykjivb/help_me_i_need_a_job/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Just smile and nod</title>
+      <link>https://www.reddit.com/r/rails/comments/1ygnfcw/just_smile_and_nod/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rails/comments/1ygnfcw/just_smile_and_nod/</guid>
+      <comments>https://www.reddit.com/r/rails/comments/1ygnfcw/just_smile_and_nod/</comments>
+      <pubDate>Wed, 09 Dec 2026 11:00:56 +0000</pubDate>
+      <dc:creator>u/Select_Condition2805</dc:creator>
+      <description>Just smile and nod</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/4px4t4jimi6i1.png" alt="Just smile and nod"></p>
+<p><a href="https://www.reddit.com/r/rails/comments/1ygnfcw/just_smile_and_nod/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/4px4t4jimi6i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/4px4t4jimi6i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/4px4t4jimi6i1.png"/>
+    </item>
+    <item>
+      <title>Railwork v0.2 – Running Rails 8 on V8 Isolates (Cloudflare Workers + D1/PostgreSQL) via Rust &amp; CRuby Wasm</title>
+      <link>https://www.reddit.com/r/rails/comments/1ymcjja/railwork_v02_running_rails_8_on_v8_isolates/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rails/comments/1ymcjja/railwork_v02_running_rails_8_on_v8_isolates/</guid>
+      <comments>https://www.reddit.com/r/rails/comments/1ymcjja/railwork_v02_running_rails_8_on_v8_isolates/</comments>
+      <pubDate>Wed, 16 Dec 2026 15:37:24 +0000</pubDate>
+      <dc:creator>u/TurbulentTransition1</dc:creator>
+      <description>Railwork v0.2 – Running Rails 8 on V8 Isolates (Cloudflare Workers + D1/PostgreSQL) via Rust &amp; CRuby Wasm</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/gvkmh9tcyx7i1.jpeg" alt="Railwork v0.2 – Running Rails 8 on V8 Isolates (Cloudflare Workers + D1/PostgreSQL) via Rust &amp; CRuby Wasm"></p>
+<p><a href="https://www.reddit.com/r/rails/comments/1ymcjja/railwork_v02_running_rails_8_on_v8_isolates/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/gvkmh9tcyx7i1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/gvkmh9tcyx7i1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/gvkmh9tcyx7i1.jpeg"/>
+    </item>
+  </channel>
+</rss>

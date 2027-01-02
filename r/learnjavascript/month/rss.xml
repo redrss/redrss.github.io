@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/learnjavascript: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/learnjavascript/top/?t=month</link>
+    <description>The highest-scoring posts on r/learnjavascript over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/learnjavascript</category>
+    <lastBuildDate>Fri, 01 Jan 2027 13:55:01 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/learnjavascript/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>somebody explain this to me im losing it</title>
+      <link>https://www.reddit.com/r/learnjavascript/comments/1yg0v0g/somebody_explain_this_to_me_im_losing_it/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnjavascript/comments/1yg0v0g/somebody_explain_this_to_me_im_losing_it/</guid>
+      <comments>https://www.reddit.com/r/learnjavascript/comments/1yg0v0g/somebody_explain_this_to_me_im_losing_it/</comments>
+      <pubDate>Tue, 08 Dec 2026 16:03:08 +0000</pubDate>
+      <dc:creator>u/Dependent-Space-8511</dc:creator>
+      <description>fetch(url)
+  .then(res =&gt; res.json())
+  .then(data =&gt; setProducts(data));
+
+why we have use two .then keywordonce the data is captured why would have to use the .then again ?</description>
+      <content:encoded><![CDATA[<p>fetch(url)
+  .then(res =&gt; res.json())
+  .then(data =&gt; setProducts(data));</p>
+<p>why we have use two .then keywordonce the data is captured why would have to use the .then again ?</p>
+<p><a href="https://www.reddit.com/r/learnjavascript/comments/1yg0v0g/somebody_explain_this_to_me_im_losing_it/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What kind of projects that I should do after learning html,css and JS?</title>
+      <link>https://www.reddit.com/r/learnjavascript/comments/1yq6hgf/what_kind_of_projects_that_i_should_do_after/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnjavascript/comments/1yq6hgf/what_kind_of_projects_that_i_should_do_after/</guid>
+      <comments>https://www.reddit.com/r/learnjavascript/comments/1yq6hgf/what_kind_of_projects_that_i_should_do_after/</comments>
+      <pubDate>Mon, 21 Dec 2026 13:08:57 +0000</pubDate>
+      <dc:creator>u/Mean_Tomorrow_6612</dc:creator>
+      <description>Hey guys I have recently finished JS course and I did mini projects like weather api , amazon and etc so now I need to build a complete website with a good style and by the way I learnt some GSAP animation so I wonder also should I do some animations on my website or keep it static cuz there are a lot of people hate animation so I need to balance this issue .
+
+and what is the most important thing that I should take care of in Web development to get hired whether as intern or junior ?</description>
+      <content:encoded><![CDATA[<p>Hey guys I have recently finished JS course and I did mini projects like weather api , amazon and etc so now I need to build a complete website with a good style and by the way I learnt some GSAP animation so I wonder also should I do some animations on my website or keep it static cuz there are a lot of people hate animation so I need to balance this issue .</p>
+<p>and what is the most important thing that I should take care of in Web development to get hired whether as intern or junior ?</p>
+<p><a href="https://www.reddit.com/r/learnjavascript/comments/1yq6hgf/what_kind_of_projects_that_i_should_do_after/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How the hell do i learn enough js to build things and not get stuck in the tutorial hell ?</title>
+      <link>https://www.reddit.com/r/learnjavascript/comments/1ystnhi/how_the_hell_do_i_learn_enough_js_to_build_things/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnjavascript/comments/1ystnhi/how_the_hell_do_i_learn_enough_js_to_build_things/</guid>
+      <comments>https://www.reddit.com/r/learnjavascript/comments/1ystnhi/how_the_hell_do_i_learn_enough_js_to_build_things/</comments>
+      <pubDate>Thu, 24 Dec 2026 19:39:39 +0000</pubDate>
+      <dc:creator>u/dreamysleepyexplorer</dc:creator>
+      <description>I have learnt html,css about a year ago , and then started learning js , but I am stuck on arrays and functions , and i genuinely dont understand how do I start building projects , also I am stuck in tutorial hell , please help me</description>
+      <content:encoded><![CDATA[<p>I have learnt html,css about a year ago , and then started learning js , but I am stuck on arrays and functions , and i genuinely dont understand how do I start building projects , also I am stuck in tutorial hell , please help me</p>
+<p><a href="https://www.reddit.com/r/learnjavascript/comments/1ystnhi/how_the_hell_do_i_learn_enough_js_to_build_things/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Are there publicly accessible, free(!) learning resources for JavaScript and NodeJS available for online viewing or downloading?</title>
+      <link>https://www.reddit.com/r/learnjavascript/comments/1yd5c8q/are_there_publicly_accessible_free_learning/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnjavascript/comments/1yd5c8q/are_there_publicly_accessible_free_learning/</guid>
+      <comments>https://www.reddit.com/r/learnjavascript/comments/1yd5c8q/are_there_publicly_accessible_free_learning/</comments>
+      <pubDate>Sat, 05 Dec 2026 01:35:15 +0000</pubDate>
+      <dc:creator>u/KrankzinnigeNaam</dc:creator>
+      <description>Are there publicly accessible learning resources for JavaScript and NodeJS that can be viewed online or downloaded?</description>
+      <content:encoded><![CDATA[<p>Are there publicly accessible learning resources for JavaScript and NodeJS that can be viewed online or downloaded?</p>
+<p><a href="https://www.reddit.com/r/learnjavascript/comments/1yd5c8q/are_there_publicly_accessible_free_learning/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What was it like when you first started learning JavaScript?</title>
+      <link>https://www.reddit.com/r/learnjavascript/comments/1yg6evi/what_was_it_like_when_you_first_started_learning/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnjavascript/comments/1yg6evi/what_was_it_like_when_you_first_started_learning/</guid>
+      <comments>https://www.reddit.com/r/learnjavascript/comments/1yg6evi/what_was_it_like_when_you_first_started_learning/</comments>
+      <pubDate>Tue, 08 Dec 2026 19:44:36 +0000</pubDate>
+      <dc:creator>u/22mayan22</dc:creator>
+      <description>I'm curious to hear about your experience when you first started learning JavaScript.
+
+Did you find it overwhelming, relatively easy to pick up, or somewhere in between? What concepts or aspects did you struggle with the most?
+
+I'd also love to know what helped you understand things better. Was it building projects, solving exercises, watching tutorials, reading documentation, or something else?
+
+How long did it take before you started feeling comfortable and confident with your JavaScript skills? Was there a particular point when things started clicking?
+
+I'd really appreciate hearing your honest experiences, including the frustrating parts and what you wish you'd known when you first started!
+
+Thanks :D</description>
+      <content:encoded><![CDATA[<p>I&#x27;m curious to hear about your experience when you first started learning JavaScript.</p>
+<p>Did you find it overwhelming, relatively easy to pick up, or somewhere in between? What concepts or aspects did you struggle with the most?</p>
+<p>I&#x27;d also love to know what helped you understand things better. Was it building projects, solving exercises, watching tutorials, reading documentation, or something else?</p>
+<p>How long did it take before you started feeling comfortable and confident with your JavaScript skills? Was there a particular point when things started clicking?</p>
+<p>I&#x27;d really appreciate hearing your honest experiences, including the frustrating parts and what you wish you&#x27;d known when you first started!</p>
+<p>Thanks :D</p>
+<p><a href="https://www.reddit.com/r/learnjavascript/comments/1yg6evi/what_was_it_like_when_you_first_started_learning/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How can I increase the performance on websites?</title>
+      <link>https://www.reddit.com/r/learnjavascript/comments/1yv86fz/how_can_i_increase_the_performance_on_websites/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnjavascript/comments/1yv86fz/how_can_i_increase_the_performance_on_websites/</guid>
+      <comments>https://www.reddit.com/r/learnjavascript/comments/1yv86fz/how_can_i_increase_the_performance_on_websites/</comments>
+      <pubDate>Mon, 28 Dec 2026 01:00:57 +0000</pubDate>
+      <dc:creator>u/Mean_Tomorrow_6612</dc:creator>
+      <description>Hey guys actually I am making a fashion brand e-commerce website to combine html,css,gsap and js in one website so I notice when I scroll into big photos the rendering takes more than 2ms maybe 4ms or smth so how can I handle this becaues I don't know anything about performance in FE and I am learning FE based on a roadmap so I will be grateful if somebody told me what is the proper time to know about performance because it is very important to the user</description>
+      <content:encoded><![CDATA[<p>Hey guys actually I am making a fashion brand e-commerce website to combine html,css,gsap and js in one website so I notice when I scroll into big photos the rendering takes more than 2ms maybe 4ms or smth so how can I handle this becaues I don&#x27;t know anything about performance in FE and I am learning FE based on a roadmap so I will be grateful if somebody told me what is the proper time to know about performance because it is very important to the user</p>
+<p><a href="https://www.reddit.com/r/learnjavascript/comments/1yv86fz/how_can_i_increase_the_performance_on_websites/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Question to web developers who have job</title>
+      <link>https://www.reddit.com/r/learnjavascript/comments/1yj4bkw/question_to_web_developers_who_have_job/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnjavascript/comments/1yj4bkw/question_to_web_developers_who_have_job/</guid>
+      <comments>https://www.reddit.com/r/learnjavascript/comments/1yj4bkw/question_to_web_developers_who_have_job/</comments>
+      <pubDate>Sat, 12 Dec 2026 13:53:04 +0000</pubDate>
+      <dc:creator>u/Accurate_Issue_8977</dc:creator>
+      <description>what did they ask you in interview what level of dsa they asked and how did you prepare yourself for dsa</description>
+      <content:encoded><![CDATA[<p>what did they ask you in interview what level of dsa they asked and how did you prepare yourself for dsa</p>
+<p><a href="https://www.reddit.com/r/learnjavascript/comments/1yj4bkw/question_to_web_developers_who_have_job/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>"Reading" JavaScript Code with TTS (Not an LLM)</title>
+      <link>https://www.reddit.com/r/learnjavascript/comments/1yxfrb4/reading_javascript_code_with_tts_not_an_llm/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnjavascript/comments/1yxfrb4/reading_javascript_code_with_tts_not_an_llm/</guid>
+      <comments>https://www.reddit.com/r/learnjavascript/comments/1yxfrb4/reading_javascript_code_with_tts_not_an_llm/</comments>
+      <pubDate>Wed, 30 Dec 2026 17:19:40 +0000</pubDate>
+      <dc:creator>u/thebearingedge</dc:creator>
+      <description>I'm on break / on-call from work this week and am feeling mega nostalgia for being a bootcamp instructor so I've been tinkering with this program that parses JS into English. It's not really trying to explain the logic so much as it's explaining the syntax. The "reading" technique was invented, I think, at the first school I worked at, and then refined quite a bit at the second. By the time students finished the program, they could one-shot just about anything that wasn't ES7+.Weirdly, I genereated an AI slop snake implementation and got a bunch of special (i.e. hard-to-read) code. But when I made it error on illegal/unhandled syntax, the code shrank by like 25%.
+
+If you're a beginner, take it from me, your team will really appreciate you keeping your code simple AF.
+
+Anyway, hope to build this out into a full tool soon.
+
+https://youtu.be/uGs90HSsNHQ</description>
+      <content:encoded><![CDATA[<p>I&#x27;m on break / on-call from work this week and am feeling mega nostalgia for being a bootcamp instructor so I&#x27;ve been tinkering with this program that parses JS into English. It&#x27;s not really trying to explain the logic so much as it&#x27;s explaining the syntax. The &quot;reading&quot; technique was invented, I think, at the first school I worked at, and then refined quite a bit at the second. By the time students finished the program, they could one-shot just about anything that wasn&#x27;t ES7+.Weirdly, I genereated an AI slop snake implementation and got a bunch of special (i.e. hard-to-read) code. But when I made it error on illegal/unhandled syntax, the code shrank by like 25%.</p>
+<p>If you&#x27;re a beginner, take it from me, your team will really appreciate you keeping your code simple AF.</p>
+<p>Anyway, hope to build this out into a full tool soon.</p>
+<p>https://youtu.be/uGs90HSsNHQ</p>
+<p><a href="https://www.reddit.com/r/learnjavascript/comments/1yxfrb4/reading_javascript_code_with_tts_not_an_llm/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>is there some way to self teach myself javascript</title>
+      <link>https://www.reddit.com/r/learnjavascript/comments/1ytroo4/is_there_some_way_to_self_teach_myself_javascript/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnjavascript/comments/1ytroo4/is_there_some_way_to_self_teach_myself_javascript/</guid>
+      <comments>https://www.reddit.com/r/learnjavascript/comments/1ytroo4/is_there_some_way_to_self_teach_myself_javascript/</comments>
+      <pubDate>Sat, 26 Dec 2026 04:16:21 +0000</pubDate>
+      <dc:creator>u/Designer-Club5300</dc:creator>
+      <description>I am trying to self teach myself javascript because I want to make a minecraft addon based on my favorite show (Kamen Rider) and in the future I want to make a server like those roblox bandit beaters on minecraft on bedrock. is there any way of self teaching, I know some because of boot.dev but I can't go far cause I am broke. I will take the hard way or the easy way but NO AI.</description>
+      <content:encoded><![CDATA[<p>I am trying to self teach myself javascript because I want to make a minecraft addon based on my favorite show (Kamen Rider) and in the future I want to make a server like those roblox bandit beaters on minecraft on bedrock. is there any way of self teaching, I know some because of boot.dev but I can&#x27;t go far cause I am broke. I will take the hard way or the easy way but NO AI.</p>
+<p><a href="https://www.reddit.com/r/learnjavascript/comments/1ytroo4/is_there_some_way_to_self_teach_myself_javascript/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How do i remember code</title>
+      <link>https://www.reddit.com/r/learnjavascript/comments/1yg9ixm/how_do_i_remember_code/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnjavascript/comments/1yg9ixm/how_do_i_remember_code/</guid>
+      <comments>https://www.reddit.com/r/learnjavascript/comments/1yg9ixm/how_do_i_remember_code/</comments>
+      <pubDate>Tue, 08 Dec 2026 21:58:12 +0000</pubDate>
+      <dc:creator>u/Relizesss</dc:creator>
+      <description>Im doing javascript and every time i try create something my self i always forget some advanced things that i learned and even created something other projects with, i know i cant store everything in my mind because im no genius but if someone can tell me the best ways to memorise code it would help</description>
+      <content:encoded><![CDATA[<p>Im doing javascript and every time i try create something my self i always forget some advanced things that i learned and even created something other projects with, i know i cant store everything in my mind because im no genius but if someone can tell me the best ways to memorise code it would help</p>
+<p><a href="https://www.reddit.com/r/learnjavascript/comments/1yg9ixm/how_do_i_remember_code/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

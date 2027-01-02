@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/learnprogramming: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/learnprogramming/top/?t=week</link>
+    <description>The highest-scoring posts on r/learnprogramming over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/learnprogramming</category>
+    <lastBuildDate>Sat, 02 Jan 2027 17:39:05 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/learnprogramming/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Company Claiming I need to Rename or Remove my Repository</title>
+      <link>https://www.reddit.com/r/learnprogramming/comments/1yvsgd7/company_claiming_i_need_to_rename_or_remove_my/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnprogramming/comments/1yvsgd7/company_claiming_i_need_to_rename_or_remove_my/</guid>
+      <comments>https://www.reddit.com/r/learnprogramming/comments/1yvsgd7/company_claiming_i_need_to_rename_or_remove_my/</comments>
+      <pubDate>Mon, 28 Dec 2026 18:07:53 +0000</pubDate>
+      <dc:creator>u/ThrowRA_RaggingIOU</dc:creator>
+      <description>Hello all.
+
+I wasn't sure which Sub-Reddit this fit in. This seemed the best.
+
+I woke up this morning to an email that claims my repository has to be renamed or removed because it matches the name of their company. This was a project I made maybe 5 years ago. I have since archived it. When I made the repo I found no other libs or companies that had the name.
+
+I have redacted the name of the company and by extension my repo since this situation is new and an ongoing informal discussion.
+
+Redacted email: https://pastebin.com/C3DXCKUb
+
+I don't want to lose my repo but I also don't want to have to rename it. I'm not too sure what to do or how to respond to their request. Does anyone have experience with this? From what I can tell the company is indeed a registered entity with Ireland's Local Enterprise Office.</description>
+      <content:encoded><![CDATA[<p>Hello all.</p>
+<p>I wasn&#x27;t sure which Sub-Reddit this fit in. This seemed the best.</p>
+<p>I woke up this morning to an email that claims my repository has to be renamed or removed because it matches the name of their company. This was a project I made maybe 5 years ago. I have since archived it. When I made the repo I found no other libs or companies that had the name.</p>
+<p>I have redacted the name of the company and by extension my repo since this situation is new and an ongoing informal discussion.</p>
+<p>Redacted email: https://pastebin.com/C3DXCKUb</p>
+<p>I don&#x27;t want to lose my repo but I also don&#x27;t want to have to rename it. I&#x27;m not too sure what to do or how to respond to their request. Does anyone have experience with this? From what I can tell the company is indeed a registered entity with Ireland&#x27;s Local Enterprise Office.</p>
+<p><a href="https://www.reddit.com/r/learnprogramming/comments/1yvsgd7/company_claiming_i_need_to_rename_or_remove_my/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How do people actually learn to build projects from scratch? I feel like I'm missing something.</title>
+      <link>https://www.reddit.com/r/learnprogramming/comments/1ywn9r3/how_do_people_actually_learn_to_build_projects/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnprogramming/comments/1ywn9r3/how_do_people_actually_learn_to_build_projects/</guid>
+      <comments>https://www.reddit.com/r/learnprogramming/comments/1ywn9r3/how_do_people_actually_learn_to_build_projects/</comments>
+      <pubDate>Tue, 29 Dec 2026 18:26:03 +0000</pubDate>
+      <dc:creator>u/KeyPhilosopher6020</dc:creator>
+      <category>Topic</category>
+      <description>I'm a computer science student, and one thing I've always wondered is how people actually build projects.
+
+I see developers building web apps, working with APIs, databases, servers, Linux, networking, cloud, and all kinds of technologies. They seem to switch between completely different areas and build things so quickly, sometimes making it look like they can build almost anything.
+
+But I genuinely don't understand how they get to that point.
+
+When I want to build a project, I often don't know where to start, what to learn first, how to connect different technologies, or how to figure things out when I get stuck.
+
+Do they learn everything beforehand? Do they just Google things as they go? Do they follow tutorials and eventually become capable of building things independently? How do they know what to do next when building something they've never built before?
+
+I'm not just asking how to learn programming or which courses to take. I'm trying to understand the actual process of going from knowing some concepts to being able to independently build real-world projects.
+
+If you've been through this stage, I'd really appreciate hearing how you learned to build things and what helped you become confident enough to work on projects you had no idea how to build initially.</description>
+      <content:encoded><![CDATA[<p>I&#x27;m a computer science student, and one thing I&#x27;ve always wondered is how people actually build projects.</p>
+<p>I see developers building web apps, working with APIs, databases, servers, Linux, networking, cloud, and all kinds of technologies. They seem to switch between completely different areas and build things so quickly, sometimes making it look like they can build almost anything.</p>
+<p>But I genuinely don&#x27;t understand how they get to that point.</p>
+<p>When I want to build a project, I often don&#x27;t know where to start, what to learn first, how to connect different technologies, or how to figure things out when I get stuck.</p>
+<p>Do they learn everything beforehand? Do they just Google things as they go? Do they follow tutorials and eventually become capable of building things independently? How do they know what to do next when building something they&#x27;ve never built before?</p>
+<p>I&#x27;m not just asking how to learn programming or which courses to take. I&#x27;m trying to understand the actual process of going from knowing some concepts to being able to independently build real-world projects.</p>
+<p>If you&#x27;ve been through this stage, I&#x27;d really appreciate hearing how you learned to build things and what helped you become confident enough to work on projects you had no idea how to build initially.</p>
+<p><a href="https://www.reddit.com/r/learnprogramming/comments/1ywn9r3/how_do_people_actually_learn_to_build_projects/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How do you know that you reached a level to say you “mastered” a programming language</title>
+      <link>https://www.reddit.com/r/learnprogramming/comments/1yv04d1/how_do_you_know_that_you_reached_a_level_to_say/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnprogramming/comments/1yv04d1/how_do_you_know_that_you_reached_a_level_to_say/</guid>
+      <comments>https://www.reddit.com/r/learnprogramming/comments/1yv04d1/how_do_you_know_that_you_reached_a_level_to_say/</comments>
+      <pubDate>Sun, 27 Dec 2026 19:03:46 +0000</pubDate>
+      <dc:creator>u/Himothy01092001</dc:creator>
+      <description>Just the title really, for context I’ve been studying Python for beginners. Got quite comfortable with syntax, objects, and classes and whatever it may be… But when am I able to say it in my resume with confidence that I can actually do it?</description>
+      <content:encoded><![CDATA[<p>Just the title really, for context I’ve been studying Python for beginners. Got quite comfortable with syntax, objects, and classes and whatever it may be… But when am I able to say it in my resume with confidence that I can actually do it?</p>
+<p><a href="https://www.reddit.com/r/learnprogramming/comments/1yv04d1/how_do_you_know_that_you_reached_a_level_to_say/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How to answer - "why bother?"</title>
+      <link>https://www.reddit.com/r/learnprogramming/comments/1yvzmyb/how_to_answer_why_bother/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnprogramming/comments/1yvzmyb/how_to_answer_why_bother/</guid>
+      <comments>https://www.reddit.com/r/learnprogramming/comments/1yvzmyb/how_to_answer_why_bother/</comments>
+      <pubDate>Mon, 28 Dec 2026 23:02:36 +0000</pubDate>
+      <dc:creator>u/Boring_Potential6321</dc:creator>
+      <description>I'm training to become a secondary Computing teacher after 5 years working as a dev / QA.
+
+A question that I (and every other CS teacher) gets a lot is essentially:
+
+"Why bother learning to program when AI already does it better?.... In a few years it will be able to produce bug proof output and humans will be irrelevant".
+
+I have my own thoughts on this, but I don't want to mislead young people, so I'm wondering what other people might say if posed this question by a student, parent or anyone else.
+
+My stock answers are that the industry has always been fast changing, technological demand will continue to grow and that the required skills will likely just be different and more focused on understanding overall system design, 'soft' communication skills and business aptitude.
+
+In truth though, I'm starting to lose confidence in these answers, seeing what the latest models are already capable of today and understanding the exponential growth that is to come.
+
+I know that no one knows the future, but please help me in trying to steer our youth in the right direction. Thanks.</description>
+      <content:encoded><![CDATA[<p>I&#x27;m training to become a secondary Computing teacher after 5 years working as a dev / QA.</p>
+<p>A question that I (and every other CS teacher) gets a lot is essentially:</p>
+<p>&quot;Why bother learning to program when AI already does it better?.... In a few years it will be able to produce bug proof output and humans will be irrelevant&quot;.</p>
+<p>I have my own thoughts on this, but I don&#x27;t want to mislead young people, so I&#x27;m wondering what other people might say if posed this question by a student, parent or anyone else.</p>
+<p>My stock answers are that the industry has always been fast changing, technological demand will continue to grow and that the required skills will likely just be different and more focused on understanding overall system design, &#x27;soft&#x27; communication skills and business aptitude.</p>
+<p>In truth though, I&#x27;m starting to lose confidence in these answers, seeing what the latest models are already capable of today and understanding the exponential growth that is to come.</p>
+<p>I know that no one knows the future, but please help me in trying to steer our youth in the right direction. Thanks.</p>
+<p><a href="https://www.reddit.com/r/learnprogramming/comments/1yvzmyb/how_to_answer_why_bother/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What's the difference between stating the value of a variable with = and with {} in c++?</title>
+      <link>https://www.reddit.com/r/learnprogramming/comments/1yze36a/whats_the_difference_between_stating_the_value_of/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnprogramming/comments/1yze36a/whats_the_difference_between_stating_the_value_of/</guid>
+      <comments>https://www.reddit.com/r/learnprogramming/comments/1yze36a/whats_the_difference_between_stating_the_value_of/</comments>
+      <pubDate>Sat, 02 Jan 2027 04:33:17 +0000</pubDate>
+      <dc:creator>u/Thhaki</dc:creator>
+      <description>So I'm watching Daniel Gakwaya's 31 hour C++ Course and in the Statements and Functions chapter he first shows this code:
+
+int main(int argc, char **argv){int firstNumber = 12;int secondNumber = 9;int sum = firstNumber + secondNumber;std::cout &lt;&lt; "The sum of the two numbers is : &lt;&lt; sum &lt;&lt; std::endl;return 0;}
+
+And I'm like okay I understand, but then when he goes into VS Code he starts writing code and instead of doing this:
+
+int first_number = 3;int second_number = 7;
+
+He does this:
+
+int first_number {3};int second_number {7};
+
+And I really don't understand where that came from, so, what is the difference and when should I use the {} instead of the = to define the value of the variable?</description>
+      <content:encoded><![CDATA[<p>So I&#x27;m watching Daniel Gakwaya&#x27;s 31 hour C++ Course and in the Statements and Functions chapter he first shows this code:</p>
+<p>int main(int argc, char **argv){int firstNumber = 12;int secondNumber = 9;int sum = firstNumber + secondNumber;std::cout &lt;&lt; &quot;The sum of the two numbers is : &lt;&lt; sum &lt;&lt; std::endl;return 0;}</p>
+<p>And I&#x27;m like okay I understand, but then when he goes into VS Code he starts writing code and instead of doing this:</p>
+<p>int first_number = 3;int second_number = 7;</p>
+<p>He does this:</p>
+<p>int first_number {3};int second_number {7};</p>
+<p>And I really don&#x27;t understand where that came from, so, what is the difference and when should I use the {} instead of the = to define the value of the variable?</p>
+<p><a href="https://www.reddit.com/r/learnprogramming/comments/1yze36a/whats_the_difference_between_stating_the_value_of/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How to approach learning Rust</title>
+      <link>https://www.reddit.com/r/learnprogramming/comments/1yyn9nd/how_to_approach_learning_rust/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnprogramming/comments/1yyn9nd/how_to_approach_learning_rust/</guid>
+      <comments>https://www.reddit.com/r/learnprogramming/comments/1yyn9nd/how_to_approach_learning_rust/</comments>
+      <pubDate>Fri, 01 Jan 2027 05:50:29 +0000</pubDate>
+      <dc:creator>u/Murlock_Holmes</dc:creator>
+      <description>Hail, and well met!
+
+I’ve seen several courses mentioned, a couple books (the one with the crab seems popular), and some Udemy courses.
+
+The issue is, though, usually the classes or books are made in such a way that it assumes you know nothing about programming. It’s very slow and dry, but thorough which I’m sure is important for beginners.
+
+So, my brains not as good as it used to be, but I was a SWE for ten years until 2025. I know all the basics of coding, software lifecycle, etc..
+
+What, in your opinion, is the best resource coming from at least an adept programmer in five languages.</description>
+      <content:encoded><![CDATA[<p>Hail, and well met!</p>
+<p>I’ve seen several courses mentioned, a couple books (the one with the crab seems popular), and some Udemy courses.</p>
+<p>The issue is, though, usually the classes or books are made in such a way that it assumes you know nothing about programming. It’s very slow and dry, but thorough which I’m sure is important for beginners.</p>
+<p>So, my brains not as good as it used to be, but I was a SWE for ten years until 2025. I know all the basics of coding, software lifecycle, etc..</p>
+<p>What, in your opinion, is the best resource coming from at least an adept programmer in five languages.</p>
+<p><a href="https://www.reddit.com/r/learnprogramming/comments/1yyn9nd/how_to_approach_learning_rust/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I just don't feel like I want to code ever since a break</title>
+      <link>https://www.reddit.com/r/learnprogramming/comments/1yy8j2h/i_just_dont_feel_like_i_want_to_code_ever_since_a/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnprogramming/comments/1yy8j2h/i_just_dont_feel_like_i_want_to_code_ever_since_a/</guid>
+      <comments>https://www.reddit.com/r/learnprogramming/comments/1yy8j2h/i_just_dont_feel_like_i_want_to_code_ever_since_a/</comments>
+      <pubDate>Thu, 31 Dec 2026 16:51:45 +0000</pubDate>
+      <dc:creator>u/Funny_Homework5796</dc:creator>
+      <description>I'm a student who's been learning programming for a while now.
+
+I originally started with Python, learned the basics and even got into some introductory OOP. Eventually, I became more interested in low-level programming, so I switched to C.
+
+I've covered quite a bit of C now, including structs and pointers. I understand the basics of pointers, although obviously I still have a lot to learn.
+
+The reason I got into programming in the first place was just for fun. But over time, I started developing a bigger interest in embedded systems and low-level software engineering.
+
+My long-term dream is to work as a software engineer in Formula 1, particularly on the embedded/low-level side of things. I'm talking about things like ECUs, vehicle control systems and the software that helps manage a car.
+
+The problem is that I had to stop coding for around a month because of exams. Now that I'm trying to get back into it, I just don't feel the same motivation I used to.
+
+It's not that I've suddenly lost interest in engineering or the field itself. I still find the technical side fascinating, and I enjoy solving problems when I actually sit down and do them. I just don't seem to have that same urge to open my editor and start coding.
+
+I'm wondering if anyone who's been through something similar could share their experience.
+
+Does motivation normally fluctuate like this? Did you ever have a period where you just couldn't bring yourself to code, despite still enjoying programming?
+
+And for those working in the industry, what keeps you interested in programming beyond the career itself?
+
+Would appreciate some honest advice. Thanks!</description>
+      <content:encoded><![CDATA[<p>I&#x27;m a student who&#x27;s been learning programming for a while now.</p>
+<p>I originally started with Python, learned the basics and even got into some introductory OOP. Eventually, I became more interested in low-level programming, so I switched to C.</p>
+<p>I&#x27;ve covered quite a bit of C now, including structs and pointers. I understand the basics of pointers, although obviously I still have a lot to learn.</p>
+<p>The reason I got into programming in the first place was just for fun. But over time, I started developing a bigger interest in embedded systems and low-level software engineering.</p>
+<p>My long-term dream is to work as a software engineer in Formula 1, particularly on the embedded/low-level side of things. I&#x27;m talking about things like ECUs, vehicle control systems and the software that helps manage a car.</p>
+<p>The problem is that I had to stop coding for around a month because of exams. Now that I&#x27;m trying to get back into it, I just don&#x27;t feel the same motivation I used to.</p>
+<p>It&#x27;s not that I&#x27;ve suddenly lost interest in engineering or the field itself. I still find the technical side fascinating, and I enjoy solving problems when I actually sit down and do them. I just don&#x27;t seem to have that same urge to open my editor and start coding.</p>
+<p>I&#x27;m wondering if anyone who&#x27;s been through something similar could share their experience.</p>
+<p>Does motivation normally fluctuate like this? Did you ever have a period where you just couldn&#x27;t bring yourself to code, despite still enjoying programming?</p>
+<p>And for those working in the industry, what keeps you interested in programming beyond the career itself?</p>
+<p>Would appreciate some honest advice. Thanks!</p>
+<p><a href="https://www.reddit.com/r/learnprogramming/comments/1yy8j2h/i_just_dont_feel_like_i_want_to_code_ever_since_a/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How to prevent forgetting and still learn in the age of ai coding.</title>
+      <link>https://www.reddit.com/r/learnprogramming/comments/1yznw1q/how_to_prevent_forgetting_and_still_learn_in_the/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnprogramming/comments/1yznw1q/how_to_prevent_forgetting_and_still_learn_in_the/</guid>
+      <comments>https://www.reddit.com/r/learnprogramming/comments/1yznw1q/how_to_prevent_forgetting_and_still_learn_in_the/</comments>
+      <pubDate>Sat, 02 Jan 2027 14:06:00 +0000</pubDate>
+      <dc:creator>u/mehmetflix_</dc:creator>
+      <category>Discussion</category>
+      <description>im 16 and im trying to learn coding. i dont code with ai tools and write the code myself so that i learn stuff but that makes me extremely slow compared to other people.
+
+recently i was in a project which i couldn't spend enough time on so i had to rush it with 4 days left till deadline and i was left with no option but to partly code it with i. i didn't seriously code with ai till now and it felt very fast that im now considering to start mainly using ai tools but im hesitating because i think it will cause stuff like syntax forgetting and not teach me anything.
+
+is there a way to still keep learning like you do when you code by hand while benefiting from the speed of coding agents?
+
+dont reply with "you dont need to learn" because even if we discuss for hours it will not change my mind i still wanna know what i write and not be dependent on a coding agent.
+
+thanks in advance!</description>
+      <content:encoded><![CDATA[<p>im 16 and im trying to learn coding. i dont code with ai tools and write the code myself so that i learn stuff but that makes me extremely slow compared to other people.</p>
+<p>recently i was in a project which i couldn&#x27;t spend enough time on so i had to rush it with 4 days left till deadline and i was left with no option but to partly code it with i. i didn&#x27;t seriously code with ai till now and it felt very fast that im now considering to start mainly using ai tools but im hesitating because i think it will cause stuff like syntax forgetting and not teach me anything.</p>
+<p>is there a way to still keep learning like you do when you code by hand while benefiting from the speed of coding agents?</p>
+<p>dont reply with &quot;you dont need to learn&quot; because even if we discuss for hours it will not change my mind i still wanna know what i write and not be dependent on a coding agent.</p>
+<p>thanks in advance!</p>
+<p><a href="https://www.reddit.com/r/learnprogramming/comments/1yznw1q/how_to_prevent_forgetting_and_still_learn_in_the/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I want to learn C but I don't know where to start any help?</title>
+      <link>https://www.reddit.com/r/learnprogramming/comments/1yvyze6/i_want_to_learn_c_but_i_dont_know_where_to_start/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnprogramming/comments/1yvyze6/i_want_to_learn_c_but_i_dont_know_where_to_start/</guid>
+      <comments>https://www.reddit.com/r/learnprogramming/comments/1yvyze6/i_want_to_learn_c_but_i_dont_know_where_to_start/</comments>
+      <pubDate>Mon, 28 Dec 2026 22:33:57 +0000</pubDate>
+      <dc:creator>u/AntAny3035</dc:creator>
+      <category>Topic</category>
+      <description>I want to learn C but I don't know where to start any help?</description>
+      <content:encoded><![CDATA[<p>I want to learn C but I don&#x27;t know where to start any help?</p>
+<p><a href="https://www.reddit.com/r/learnprogramming/comments/1yvyze6/i_want_to_learn_c_but_i_dont_know_where_to_start/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How am I supposed to read error messages?</title>
+      <link>https://www.reddit.com/r/learnprogramming/comments/1ywktvf/how_am_i_supposed_to_read_error_messages/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnprogramming/comments/1ywktvf/how_am_i_supposed_to_read_error_messages/</guid>
+      <comments>https://www.reddit.com/r/learnprogramming/comments/1ywktvf/how_am_i_supposed_to_read_error_messages/</comments>
+      <pubDate>Tue, 29 Dec 2026 16:50:32 +0000</pubDate>
+      <dc:creator>u/Toolsmith_Tim</dc:creator>
+      <description>Hi there, I've just recently picked up the hobby of learning to program, and as a complete newbie I am puzzled by error messages, as tutorials seem to seldom explain them and their syntax.
+
+I look at something like "RecursionError: maximum recursion depth exceeded" while having no idea what any of those words mean, and everyone else just seems to get it. Is there some kind of dictionary written somewhere which contains plain English definition of these words and concepts for someone who is just starting? I'd love to be able to debug my code while actually being able to understand this technobabble.
+
+Today people might use AI to interpret error messages for them and write them a patch, although this is something I do not want to do, I'd like to write my code manually. I am inspired by programmers in the 90s, who with a primitive internet and books created things like Half-Life and Quake, without all of the online tutorials and AI tools we have today. How did it work back in the day? How was someone expected to understand an error message? Surely the guy who created C++ or C made an error reference book the first ever time it was created? Otherwise how would anyone actually learn it.
+
+Maybe I have no idea what I'm talking about, I'm pretty lost in this regard. Any help or responses would be much apricated.
+
+Edit: I think I worded what I did poorly, I didn't code a Recursion script from scratch, I downloaded something online and tried messing with it, as well as being indecisive as to what language to actually learn, I've bounced between them. But, thanks! I know understand better that I shouldn't learn errors by memory and they they have to be figured out individually</description>
+      <content:encoded><![CDATA[<p>Hi there, I&#x27;ve just recently picked up the hobby of learning to program, and as a complete newbie I am puzzled by error messages, as tutorials seem to seldom explain them and their syntax.</p>
+<p>I look at something like &quot;RecursionError: maximum recursion depth exceeded&quot; while having no idea what any of those words mean, and everyone else just seems to get it. Is there some kind of dictionary written somewhere which contains plain English definition of these words and concepts for someone who is just starting? I&#x27;d love to be able to debug my code while actually being able to understand this technobabble.</p>
+<p>Today people might use AI to interpret error messages for them and write them a patch, although this is something I do not want to do, I&#x27;d like to write my code manually. I am inspired by programmers in the 90s, who with a primitive internet and books created things like Half-Life and Quake, without all of the online tutorials and AI tools we have today. How did it work back in the day? How was someone expected to understand an error message? Surely the guy who created C++ or C made an error reference book the first ever time it was created? Otherwise how would anyone actually learn it.</p>
+<p>Maybe I have no idea what I&#x27;m talking about, I&#x27;m pretty lost in this regard. Any help or responses would be much apricated.</p>
+<p>Edit: I think I worded what I did poorly, I didn&#x27;t code a Recursion script from scratch, I downloaded something online and tried messing with it, as well as being indecisive as to what language to actually learn, I&#x27;ve bounced between them. But, thanks! I know understand better that I shouldn&#x27;t learn errors by memory and they they have to be figured out individually</p>
+<p><a href="https://www.reddit.com/r/learnprogramming/comments/1ywktvf/how_am_i_supposed_to_read_error_messages/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

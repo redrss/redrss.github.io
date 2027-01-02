@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/aws: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/aws/top/?t=month</link>
+    <description>The highest-scoring posts on r/aws over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/aws</category>
+    <lastBuildDate>Sat, 02 Jan 2027 13:39:55 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/aws/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Re:Invent is a god damn joke</title>
+      <link>https://www.reddit.com/r/aws/comments/1ycj2oh/reinvent_is_a_god_damn_joke/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/aws/comments/1ycj2oh/reinvent_is_a_god_damn_joke/</guid>
+      <comments>https://www.reddit.com/r/aws/comments/1ycj2oh/reinvent_is_a_god_damn_joke/</comments>
+      <pubDate>Fri, 04 Dec 2026 08:27:37 +0000</pubDate>
+      <dc:creator>u/hairy_butt_creek</dc:creator>
+      <category>re:Invent</category>
+      <description>AI. AI. Agents. AI! Oh we kinda did something new with Route 53 but it’s not AI so go fuck yourself. Security checkpoints every now and again with long lines. Didn’t line up 45 minutes before a scheduled talk? Fuck off we are full. Take out your laptop. Why’d you take out your laptop you idiot this security line uses AI. Hey potential vendor tell me about your product. Well we use AI here if you want some socks simply complete these 12 tasks and get a pair. Nah I don’t care about socks can you share details about your product? Oh you got hired to do magic and hand out socks and know nothing. Go walk the expo floor a bit and don’t worry about running into people lazily walking around as they play on their phones. Important deals have to be made. Business. So many people changed the world. All important stuff. Enjoy a party with networking as you eat shitty Costco food and wait in line for 30 minutes for a shitty beer.</description>
+      <content:encoded><![CDATA[<p>AI. AI. Agents. AI! Oh we kinda did something new with Route 53 but it’s not AI so go fuck yourself. Security checkpoints every now and again with long lines. Didn’t line up 45 minutes before a scheduled talk? Fuck off we are full. Take out your laptop. Why’d you take out your laptop you idiot this security line uses AI. Hey potential vendor tell me about your product. Well we use AI here if you want some socks simply complete these 12 tasks and get a pair. Nah I don’t care about socks can you share details about your product? Oh you got hired to do magic and hand out socks and know nothing. Go walk the expo floor a bit and don’t worry about running into people lazily walking around as they play on their phones. Important deals have to be made. Business. So many people changed the world. All important stuff. Enjoy a party with networking as you eat shitty Costco food and wait in line for 30 minutes for a shitty beer.</p>
+<p><a href="https://www.reddit.com/r/aws/comments/1ycj2oh/reinvent_is_a_god_damn_joke/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Thanks for not washing your hands, nerds</title>
+      <link>https://www.reddit.com/r/aws/comments/1ydqrse/thanks_for_not_washing_your_hands_nerds/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/aws/comments/1ydqrse/thanks_for_not_washing_your_hands_nerds/</guid>
+      <comments>https://www.reddit.com/r/aws/comments/1ydqrse/thanks_for_not_washing_your_hands_nerds/</comments>
+      <pubDate>Sat, 05 Dec 2026 20:00:55 +0000</pubDate>
+      <dc:creator>u/Mysterious_Bake_4860</dc:creator>
+      <category>re:Invent</category>
+      <description>Thanks for not washing your hands, nerds</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/thanks-for-not-washing-your-hands-nerds-v0-h3qql2pdrs5i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=fe640cecacca2becc32956bc31690b1679f06020" alt="Thanks for not washing your hands, nerds"></p>
+<p><a href="https://www.reddit.com/r/aws/comments/1ydqrse/thanks_for_not_washing_your_hands_nerds/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/thanks-for-not-washing-your-hands-nerds-v0-h3qql2pdrs5i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=fe640cecacca2becc32956bc31690b1679f06020" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/thanks-for-not-washing-your-hands-nerds-v0-h3qql2pdrs5i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=fe640cecacca2becc32956bc31690b1679f06020" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/thanks-for-not-washing-your-hands-nerds-v0-h3qql2pdrs5i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=fe640cecacca2becc32956bc31690b1679f06020"/>
+    </item>
+    <item>
+      <title>Introducing database branching for Amazon Aurora PostgreSQL: isolated copies of production for testing</title>
+      <link>https://www.reddit.com/r/aws/comments/1yc5zu9/introducing_database_branching_for_amazon_aurora/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/aws/comments/1yc5zu9/introducing_database_branching_for_amazon_aurora/</guid>
+      <comments>https://www.reddit.com/r/aws/comments/1yc5zu9/introducing_database_branching_for_amazon_aurora/</comments>
+      <pubDate>Thu, 03 Dec 2026 21:29:01 +0000</pubDate>
+      <dc:creator>u/athenaindev</dc:creator>
+      <category>article</category>
+      <description>Introducing database branching for Amazon Aurora PostgreSQL: isolated copies of production for testing</description>
+      <content:encoded><![CDATA[<p><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/">aws.amazon.com</a></p>
+<p><a href="https://www.reddit.com/r/aws/comments/1yc5zu9/introducing_database_branching_for_amazon_aurora/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>EU forces AWS and Azure to end vendor lock-in</title>
+      <link>https://www.reddit.com/r/aws/comments/1yfzat1/eu_forces_aws_and_azure_to_end_vendor_lockin/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/aws/comments/1yfzat1/eu_forces_aws_and_azure_to_end_vendor_lockin/</guid>
+      <comments>https://www.reddit.com/r/aws/comments/1yfzat1/eu_forces_aws_and_azure_to_end_vendor_lockin/</comments>
+      <pubDate>Tue, 08 Dec 2026 14:58:42 +0000</pubDate>
+      <dc:creator>u/m71nu</dc:creator>
+      <category>article</category>
+      <description>EU forces AWS and Azure to end vendor lock-in</description>
+      <content:encoded><![CDATA[<p><a href="https://ioplus.nl/en/posts/eu-forces-aws-and-azure-to-end-vendor-lock-in">ioplus.nl</a></p>
+<p><a href="https://www.reddit.com/r/aws/comments/1yfzat1/eu_forces_aws_and_azure_to_end_vendor_lockin/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Stolen HashiCorp release keys put Terraform and Vault users at risk - Affects AWS (+ GCP + Azure) Provider(s)</title>
+      <link>https://www.reddit.com/r/aws/comments/1yf4svl/stolen_hashicorp_release_keys_put_terraform_and/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/aws/comments/1yf4svl/stolen_hashicorp_release_keys_put_terraform_and/</guid>
+      <comments>https://www.reddit.com/r/aws/comments/1yf4svl/stolen_hashicorp_release_keys_put_terraform_and/</comments>
+      <pubDate>Mon, 07 Dec 2026 14:38:51 +0000</pubDate>
+      <dc:creator>u/analpillvibrator</dc:creator>
+      <category>CloudFormation/CDK/IaC</category>
+      <description>Stolen HashiCorp release keys put Terraform and Vault users at risk - Affects AWS (+ GCP + Azure) Provider(s)</description>
+      <content:encoded><![CDATA[<p><a href="https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk">aikido.dev</a></p>
+<p><a href="https://www.reddit.com/r/aws/comments/1yf4svl/stolen_hashicorp_release_keys_put_terraform_and/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>S3 Wormhole is now EPIC Wormhole</title>
+      <link>https://www.reddit.com/r/aws/comments/1yl0kfi/s3_wormhole_is_now_epic_wormhole/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/aws/comments/1yl0kfi/s3_wormhole_is_now_epic_wormhole/</guid>
+      <comments>https://www.reddit.com/r/aws/comments/1yl0kfi/s3_wormhole_is_now_epic_wormhole/</comments>
+      <pubDate>Mon, 14 Dec 2026 22:51:07 +0000</pubDate>
+      <dc:creator>u/perciva</dc:creator>
+      <category>networking</category>
+      <description>S3 Wormhole is now EPIC Wormhole</description>
+      <content:encoded><![CDATA[<p><a href="https://www.daemonology.net/blog/2026-12-14-S3-Wormhole-is-now-EPIC-Wormhole.html">daemonology.net</a></p>
+<p><a href="https://www.reddit.com/r/aws/comments/1yl0kfi/s3_wormhole_is_now_epic_wormhole/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Introducing DynamoDB caching with Amazon ElastiCache: sub-millisecond reads, lower costs, and a serverless alternative to DAX</title>
+      <link>https://www.reddit.com/r/aws/comments/1ykx38f/introducing_dynamodb_caching_with_amazon/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/aws/comments/1ykx38f/introducing_dynamodb_caching_with_amazon/</guid>
+      <comments>https://www.reddit.com/r/aws/comments/1ykx38f/introducing_dynamodb_caching_with_amazon/</comments>
+      <pubDate>Mon, 14 Dec 2026 20:20:41 +0000</pubDate>
+      <dc:creator>u/mbh-aws</dc:creator>
+      <category>article</category>
+      <description>Introducing DynamoDB caching with Amazon ElastiCache: sub-millisecond reads, lower costs, and a serverless alternative to DAX</description>
+      <content:encoded><![CDATA[<p><a href="https://aws.amazon.com/blogs/database/accelerate-your-dynamodb-workloads-with-dynamodb-caching-with-amazon-elasticache-serverless-for-valkey/">aws.amazon.com</a></p>
+<p><a href="https://www.reddit.com/r/aws/comments/1ykx38f/introducing_dynamodb_caching_with_amazon/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>AWS has a new way to hike prices, and GPUs may just be the beginning</title>
+      <link>https://www.reddit.com/r/aws/comments/1ywkccn/aws_has_a_new_way_to_hike_prices_and_gpus_may/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/aws/comments/1ywkccn/aws_has_a_new_way_to_hike_prices_and_gpus_may/</guid>
+      <comments>https://www.reddit.com/r/aws/comments/1ywkccn/aws_has_a_new_way_to_hike_prices_and_gpus_may/</comments>
+      <pubDate>Tue, 29 Dec 2026 16:30:51 +0000</pubDate>
+      <dc:creator>u/Much_Preparation_832</dc:creator>
+      <category>article</category>
+      <description>AWS has a new way to hike prices, and GPUs may just be the beginning</description>
+      <content:encoded><![CDATA[<p><a href="https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535">theregister.com</a></p>
+<p><a href="https://www.reddit.com/r/aws/comments/1ywkccn/aws_has_a_new_way_to_hike_prices_and_gpus_may/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Amazon EBS now supports multi-Availability Zone volumes</title>
+      <link>https://www.reddit.com/r/aws/comments/1yjwsdq/amazon_ebs_now_supports_multiavailability_zone/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/aws/comments/1yjwsdq/amazon_ebs_now_supports_multiavailability_zone/</guid>
+      <comments>https://www.reddit.com/r/aws/comments/1yjwsdq/amazon_ebs_now_supports_multiavailability_zone/</comments>
+      <pubDate>Sun, 13 Dec 2026 14:56:59 +0000</pubDate>
+      <dc:creator>u/ckilborn</dc:creator>
+      <category>storage</category>
+      <description>Amazon EBS now supports multi-Availability Zone volumes</description>
+      <content:encoded><![CDATA[<p><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes/">aws.amazon.com</a></p>
+<p><a href="https://www.reddit.com/r/aws/comments/1yjwsdq/amazon_ebs_now_supports_multiavailability_zone/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>DuckDB goes serverless on AWS</title>
+      <link>https://www.reddit.com/r/aws/comments/1yhuj1r/duckdb_goes_serverless_on_aws/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/aws/comments/1yhuj1r/duckdb_goes_serverless_on_aws/</guid>
+      <comments>https://www.reddit.com/r/aws/comments/1yhuj1r/duckdb_goes_serverless_on_aws/</comments>
+      <pubDate>Thu, 10 Dec 2026 21:47:19 +0000</pubDate>
+      <dc:creator>u/rowlandev</dc:creator>
+      <category>article</category>
+      <description>DuckDB goes serverless on AWS</description>
+      <content:encoded><![CDATA[<p><a href="https://builder.aws.com/content/3M4MuSwYZFh14BA6rVY2EaWZg7T/duckdb-meet-amazon-athena">builder.aws.com</a></p>
+<p><a href="https://www.reddit.com/r/aws/comments/1yhuj1r/duckdb_goes_serverless_on_aws/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

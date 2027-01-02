@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/cpp_questions: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/cpp_questions/top/?t=week</link>
+    <description>The highest-scoring posts on r/cpp_questions over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/cpp_questions</category>
+    <lastBuildDate>Sat, 02 Jan 2027 15:23:20 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/cpp_questions/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>C++ vs rust</title>
+      <link>https://www.reddit.com/r/cpp_questions/comments/1ywk5qs/c_vs_rust/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp_questions/comments/1ywk5qs/c_vs_rust/</guid>
+      <comments>https://www.reddit.com/r/cpp_questions/comments/1ywk5qs/c_vs_rust/</comments>
+      <pubDate>Tue, 29 Dec 2026 16:23:27 +0000</pubDate>
+      <dc:creator>u/Fresh_Heron_3707</dc:creator>
+      <category>OPEN</category>
+      <description>I am c++ guy, not overly skilled but as someone who enjoys looking at the silicon and the low level architecture of a computer. However rust's memory safety is offering something that is becoming more compelling. I know Rust is like the 30th c++ "killer", so I was wondering personally what keeps you using C++ over rust. To for me personally I am still learning c++ so I don't want to jump ship for that reason. I started programing in python and C++ was my first compiled language.</description>
+      <content:encoded><![CDATA[<p>I am c++ guy, not overly skilled but as someone who enjoys looking at the silicon and the low level architecture of a computer. However rust&#x27;s memory safety is offering something that is becoming more compelling. I know Rust is like the 30th c++ &quot;killer&quot;, so I was wondering personally what keeps you using C++ over rust. To for me personally I am still learning c++ so I don&#x27;t want to jump ship for that reason. I started programing in python and C++ was my first compiled language.</p>
+<p><a href="https://www.reddit.com/r/cpp_questions/comments/1ywk5qs/c_vs_rust/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Is C++'s inheritance a real advantage over Rust?</title>
+      <link>https://www.reddit.com/r/cpp_questions/comments/1yyo0vp/is_cs_inheritance_a_real_advantage_over_rust/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp_questions/comments/1yyo0vp/is_cs_inheritance_a_real_advantage_over_rust/</guid>
+      <comments>https://www.reddit.com/r/cpp_questions/comments/1yyo0vp/is_cs_inheritance_a_real_advantage_over_rust/</comments>
+      <pubDate>Fri, 01 Jan 2027 06:38:32 +0000</pubDate>
+      <dc:creator>u/Free-Border9269</dc:creator>
+      <category>OPEN</category>
+      <description>I noticed that the Rust community doesn't really see the lack of inheritance as a drawback—in fact, many consider it a feature.
+
+https://www.reddit.com/r/rust/comments/1yyl7tq/why_doesnt_rust_support_native_inheritance/
+
+However, when you try to simulate inheritance with composition, you run into the hassle of writing forwarding boilerplate.
+
+How does the C++ community view inheritance today? Do you see it as a historical mistake, or do you think the Rust community is being a bit too dogmatic about it? Is the general attitude more along the lines of "remove it to prevent misuse," or "we give you the tool, and whether it gets misused is up to your own discipline"?</description>
+      <content:encoded><![CDATA[<p>I noticed that the Rust community doesn&#x27;t really see the lack of inheritance as a drawback—in fact, many consider it a feature.</p>
+<p>https://www.reddit.com/r/rust/comments/1yyl7tq/why_doesnt_rust_support_native_inheritance/</p>
+<p>However, when you try to simulate inheritance with composition, you run into the hassle of writing forwarding boilerplate.</p>
+<p>How does the C++ community view inheritance today? Do you see it as a historical mistake, or do you think the Rust community is being a bit too dogmatic about it? Is the general attitude more along the lines of &quot;remove it to prevent misuse,&quot; or &quot;we give you the tool, and whether it gets misused is up to your own discipline&quot;?</p>
+<p><a href="https://www.reddit.com/r/cpp_questions/comments/1yyo0vp/is_cs_inheritance_a_real_advantage_over_rust/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>4 Years of C++ Experience, but I Feel My Knowledge Is Not Strong Enough. What Should I Learn to Crack Interviews?</title>
+      <link>https://www.reddit.com/r/cpp_questions/comments/1yx8hj6/4_years_of_c_experience_but_i_feel_my_knowledge/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp_questions/comments/1yx8hj6/4_years_of_c_experience_but_i_feel_my_knowledge/</guid>
+      <comments>https://www.reddit.com/r/cpp_questions/comments/1yx8hj6/4_years_of_c_experience_but_i_feel_my_knowledge/</comments>
+      <pubDate>Wed, 30 Dec 2026 11:59:38 +0000</pubDate>
+      <dc:creator>u/Material-Prompt-5791</dc:creator>
+      <category>OPEN</category>
+      <description>Hi everyone,
+
+I have around 4 years of professional experience as a C++ developer. In my current company, I have primarily worked on Windows desktop applications using C++, MFC, Win32 API. I've also worked on data migration software, including UI development, job management, background processing, IPC, and other application-related tasks.
+
+However, I feel that my technical growth has been limited in my current company. I haven't had many opportunities to work deeply with modern C++ (C++11/14/17/20), multithreading, advanced STL, memory management, or system-level programming.
+
+Recently, I've started studying these topics seriously because I want to switch companies and become a stronger C++ developer.
+
+I would appreciate advice from experienced C++ developers and interviewers on a few questions:
+
+Interview preparation: What topics are generally expected from someone with 3–5 years of C++ experience?
+
+Interview preparation: What topics are generally expected from someone with 3–5 years of C++ experience?
+
+Core C++: How deeply should I understand pointers, references, RAII, smart pointers, move semantics, templates, STL, and memory management?
+
+Core C++: How deeply should I understand pointers, references, RAII, smart pointers, move semantics, templates, STL, and memory management?
+
+DSA: How much LeetCode or problem-solving practice is expected for experienced C++ developers?
+
+DSA: How much LeetCode or problem-solving practice is expected for experienced C++ developers?
+
+Multithreading: Should I be able to implement a thread pool, producer-consumer pattern, mutexes, condition variables, and understand atomics?
+
+Multithreading: Should I be able to implement a thread pool, producer-consumer pattern, mutexes, condition variables, and understand atomics?
+
+Practical development: How important are design patterns, system design, networking, OS concepts, and debugging?
+
+Practical development: How important are design patterns, system design, networking, OS concepts, and debugging?
+
+Different domains: What additional skills are expected if I want to move into embedded C++, backend development, or other C++ domains?
+
+Different domains: What additional skills are expected if I want to move into embedded C++, backend development, or other C++ domains?
+
+My main question is: What level of C++ knowledge is realistically expected from a developer with 4 years of experience to get into a good product-based company?
+
+I am ready to put in consistent effort, but I don't want to spend months learning random topics without a clear direction.
+
+I'd really appreciate advice based on your actual interview and professional experience.
+
+Thanks!</description>
+      <content:encoded><![CDATA[<p>Hi everyone,</p>
+<p>I have around 4 years of professional experience as a C++ developer. In my current company, I have primarily worked on Windows desktop applications using C++, MFC, Win32 API. I&#x27;ve also worked on data migration software, including UI development, job management, background processing, IPC, and other application-related tasks.</p>
+<p>However, I feel that my technical growth has been limited in my current company. I haven&#x27;t had many opportunities to work deeply with modern C++ (C++11/14/17/20), multithreading, advanced STL, memory management, or system-level programming.</p>
+<p>Recently, I&#x27;ve started studying these topics seriously because I want to switch companies and become a stronger C++ developer.</p>
+<p>I would appreciate advice from experienced C++ developers and interviewers on a few questions:</p>
+<p>Interview preparation: What topics are generally expected from someone with 3–5 years of C++ experience?</p>
+<p>Interview preparation: What topics are generally expected from someone with 3–5 years of C++ experience?</p>
+<p>Core C++: How deeply should I understand pointers, references, RAII, smart pointers, move semantics, templates, STL, and memory management?</p>
+<p>Core C++: How deeply should I understand pointers, references, RAII, smart pointers, move semantics, templates, STL, and memory management?</p>
+<p>DSA: How much LeetCode or problem-solving practice is expected for experienced C++ developers?</p>
+<p>DSA: How much LeetCode or problem-solving practice is expected for experienced C++ developers?</p>
+<p>Multithreading: Should I be able to implement a thread pool, producer-consumer pattern, mutexes, condition variables, and understand atomics?</p>
+<p>Multithreading: Should I be able to implement a thread pool, producer-consumer pattern, mutexes, condition variables, and understand atomics?</p>
+<p>Practical development: How important are design patterns, system design, networking, OS concepts, and debugging?</p>
+<p>Practical development: How important are design patterns, system design, networking, OS concepts, and debugging?</p>
+<p>Different domains: What additional skills are expected if I want to move into embedded C++, backend development, or other C++ domains?</p>
+<p>Different domains: What additional skills are expected if I want to move into embedded C++, backend development, or other C++ domains?</p>
+<p>My main question is: What level of C++ knowledge is realistically expected from a developer with 4 years of experience to get into a good product-based company?</p>
+<p>I am ready to put in consistent effort, but I don&#x27;t want to spend months learning random topics without a clear direction.</p>
+<p>I&#x27;d really appreciate advice based on your actual interview and professional experience.</p>
+<p>Thanks!</p>
+<p><a href="https://www.reddit.com/r/cpp_questions/comments/1yx8hj6/4_years_of_c_experience_but_i_feel_my_knowledge/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Does C++ have more foot-guns than C?</title>
+      <link>https://www.reddit.com/r/cpp_questions/comments/1ywl0hu/does_c_have_more_footguns_than_c/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp_questions/comments/1ywl0hu/does_c_have_more_footguns_than_c/</guid>
+      <comments>https://www.reddit.com/r/cpp_questions/comments/1ywl0hu/does_c_have_more_footguns_than_c/</comments>
+      <pubDate>Tue, 29 Dec 2026 16:57:49 +0000</pubDate>
+      <dc:creator>u/setdelmar</dc:creator>
+      <category>OPEN</category>
+      <description>I've barely written any code over the past year, but whenever I read posts about C++ and its intricacies, I'm reminded of just how much there seems to be to keep track of, for example:
+
+Value categories
+
+Value categories
+
+Data types
+
+Data types
+
+Object lifetimes
+
+Object lifetimes
+
+What's available in the C++ Standard Library and how it behaves
+
+What's available in the C++ Standard Library and how it behaves
+
+Changes in behavior across C++ standards
+
+Changes in behavior across C++ standards
+
+I'm under the impression, based on things I've heard, that these aspects of the language provide greater flexibility to experienced software engineers but also introduce more potential foot-guns for those who are less knowledgeable or less thorough in their documentation and design.
+
+How true is that, and how much does it have to do with why some programmers continue to prefer C over C++?</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve barely written any code over the past year, but whenever I read posts about C++ and its intricacies, I&#x27;m reminded of just how much there seems to be to keep track of, for example:</p>
+<p>Value categories</p>
+<p>Value categories</p>
+<p>Data types</p>
+<p>Data types</p>
+<p>Object lifetimes</p>
+<p>Object lifetimes</p>
+<p>What&#x27;s available in the C++ Standard Library and how it behaves</p>
+<p>What&#x27;s available in the C++ Standard Library and how it behaves</p>
+<p>Changes in behavior across C++ standards</p>
+<p>Changes in behavior across C++ standards</p>
+<p>I&#x27;m under the impression, based on things I&#x27;ve heard, that these aspects of the language provide greater flexibility to experienced software engineers but also introduce more potential foot-guns for those who are less knowledgeable or less thorough in their documentation and design.</p>
+<p>How true is that, and how much does it have to do with why some programmers continue to prefer C over C++?</p>
+<p><a href="https://www.reddit.com/r/cpp_questions/comments/1ywl0hu/does_c_have_more_footguns_than_c/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>i need to destruct an object before it goes out of scope?</title>
+      <link>https://www.reddit.com/r/cpp_questions/comments/1yxdjww/i_need_to_destruct_an_object_before_it_goes_out/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp_questions/comments/1yxdjww/i_need_to_destruct_an_object_before_it_goes_out/</guid>
+      <comments>https://www.reddit.com/r/cpp_questions/comments/1yxdjww/i_need_to_destruct_an_object_before_it_goes_out/</comments>
+      <pubDate>Wed, 30 Dec 2026 15:52:13 +0000</pubDate>
+      <dc:creator>u/Electronic_Nerve_561</dc:creator>
+      <category>OPEN</category>
+      <description>long story short, raylib has to unload textures before the window is closed
+
+my texture is loaded when my Player class gets loaded, it looks something like this
+
+Player fighter({-350.0f, 150.0f}, STANDING, "./assets/Martial Hero 3/Sprite/Idle.png", 10);
+
+right inside main, and we have
+
+CloseWindow(); at the end of main
+
+which means when fighter goes out of scope, it gets destructed AFTER CloseWindow() gets called
+
+the only way i found to get around that is to wrap my variables (specifically fighter) into a different scope, is that really the best way? my brain says i could also just make a window class that holds everything and have it handle the destruction before closing but what is the standard thing people do in this situation?</description>
+      <content:encoded><![CDATA[<p>long story short, raylib has to unload textures before the window is closed</p>
+<p>my texture is loaded when my Player class gets loaded, it looks something like this</p>
+<p>Player fighter({-350.0f, 150.0f}, STANDING, &quot;./assets/Martial Hero 3/Sprite/Idle.png&quot;, 10);</p>
+<p>right inside main, and we have</p>
+<p>CloseWindow(); at the end of main</p>
+<p>which means when fighter goes out of scope, it gets destructed AFTER CloseWindow() gets called</p>
+<p>the only way i found to get around that is to wrap my variables (specifically fighter) into a different scope, is that really the best way? my brain says i could also just make a window class that holds everything and have it handle the destruction before closing but what is the standard thing people do in this situation?</p>
+<p><a href="https://www.reddit.com/r/cpp_questions/comments/1yxdjww/i_need_to_destruct_an_object_before_it_goes_out/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Building a low-latency trading system in C++ from scratch</title>
+      <link>https://www.reddit.com/r/cpp_questions/comments/1yyvtmy/building_a_lowlatency_trading_system_in_c_from/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp_questions/comments/1yyvtmy/building_a_lowlatency_trading_system_in_c_from/</guid>
+      <comments>https://www.reddit.com/r/cpp_questions/comments/1yyvtmy/building_a_lowlatency_trading_system_in_c_from/</comments>
+      <pubDate>Fri, 01 Jan 2027 14:40:19 +0000</pubDate>
+      <dc:creator>u/Federal_Tackle3053</dc:creator>
+      <category>OPEN</category>
+      <description>Alongside my work in MFT, I have been building a project called Pulse-Order to better understand how low-latency trading infrastructure works, from receiving market data and reconstructing order books to managing risk and executing orders.
+
+I'm building each component independently and testing it before integrating everything.
+
+PulseFeed: Market data ingestion, Nasdaq ITCH 5.0 decoding, UDP multicast, packet recovery and kernel bypass.
+
+PulseFeed: Market data ingestion, Nasdaq ITCH 5.0 decoding, UDP multicast, packet recovery and kernel bypass.
+
+PulseBook: L3 order book reconstruction, market depth and order book imbalance.
+
+PulseBook: L3 order book reconstruction, market depth and order book imbalance.
+
+PulseAlpha: Strategy development, market making and statistical arbitrage.
+
+PulseAlpha: Strategy development, market making and statistical arbitrage.
+
+PulseRisk: Pre-trade risk checks, position limits and kill switches.
+
+PulseRisk: Pre-trade risk checks, position limits and kill switches.
+
+PulseExecution: Order management, exchange connectivity and execution handling.
+
+PulseExecution: Order management, exchange connectivity and execution handling.
+
+PulseReplay: Historical backtesting, exchange simulation, queue position modelling and PnL analysis.
+
+PulseReplay: Historical backtesting, exchange simulation, queue position modelling and PnL analysis.
+
+I'm currently working on the market data layer. So far, I've processed 268 Million real Nasdaq ITCH messages, independently verified 1.93 billion fields with zero mismatches and implemented automatic packet loss recovery. Next up is DPDK and AF_XDP.
+
+The eventual goal is single-digit microsecond (TTT) tick-to-trade latency and testing strategies against live market data through paper trading.
+
+I'm curious to hear from people working in quant or low-latency trading infrastructure. What am I overlooking? Are there any components you'd design differently or problems worth exploring before integrating everything?</description>
+      <content:encoded><![CDATA[<p>Alongside my work in MFT, I have been building a project called Pulse-Order to better understand how low-latency trading infrastructure works, from receiving market data and reconstructing order books to managing risk and executing orders.</p>
+<p>I&#x27;m building each component independently and testing it before integrating everything.</p>
+<p>PulseFeed: Market data ingestion, Nasdaq ITCH 5.0 decoding, UDP multicast, packet recovery and kernel bypass.</p>
+<p>PulseFeed: Market data ingestion, Nasdaq ITCH 5.0 decoding, UDP multicast, packet recovery and kernel bypass.</p>
+<p>PulseBook: L3 order book reconstruction, market depth and order book imbalance.</p>
+<p>PulseBook: L3 order book reconstruction, market depth and order book imbalance.</p>
+<p>PulseAlpha: Strategy development, market making and statistical arbitrage.</p>
+<p>PulseAlpha: Strategy development, market making and statistical arbitrage.</p>
+<p>PulseRisk: Pre-trade risk checks, position limits and kill switches.</p>
+<p>PulseRisk: Pre-trade risk checks, position limits and kill switches.</p>
+<p>PulseExecution: Order management, exchange connectivity and execution handling.</p>
+<p>PulseExecution: Order management, exchange connectivity and execution handling.</p>
+<p>PulseReplay: Historical backtesting, exchange simulation, queue position modelling and PnL analysis.</p>
+<p>PulseReplay: Historical backtesting, exchange simulation, queue position modelling and PnL analysis.</p>
+<p>I&#x27;m currently working on the market data layer. So far, I&#x27;ve processed 268 Million real Nasdaq ITCH messages, independently verified 1.93 billion fields with zero mismatches and implemented automatic packet loss recovery. Next up is DPDK and AF_XDP.</p>
+<p>The eventual goal is single-digit microsecond (TTT) tick-to-trade latency and testing strategies against live market data through paper trading.</p>
+<p>I&#x27;m curious to hear from people working in quant or low-latency trading infrastructure. What am I overlooking? Are there any components you&#x27;d design differently or problems worth exploring before integrating everything?</p>
+<p><a href="https://www.reddit.com/r/cpp_questions/comments/1yyvtmy/building_a_lowlatency_trading_system_in_c_from/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Interested in Electronics and C++ — What's the Best Way to Get Started?</title>
+      <link>https://www.reddit.com/r/cpp_questions/comments/1yx2vy2/interested_in_electronics_and_c_whats_the_best/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp_questions/comments/1yx2vy2/interested_in_electronics_and_c_whats_the_best/</guid>
+      <comments>https://www.reddit.com/r/cpp_questions/comments/1yx2vy2/interested_in_electronics_and_c_whats_the_best/</comments>
+      <pubDate>Wed, 30 Dec 2026 06:15:35 +0000</pubDate>
+      <dc:creator>u/Capable_Rub_8994</dc:creator>
+      <category>SOLVED</category>
+      <description>I've been having some thoughts lately, and I'd really like to hear your opinions.
+
+To give you a bit of background, I've always been interested in programming in general. I've tried learning Python, but honestly, I found it a bit boring. I also gave HTML a shot, but the whole markup/tag system wasn't really my thing. I had a similar experience with JavaScript.
+
+That said, I do have some basic knowledge of what programming languages are, their different syntaxes, applications, and what you can generally do with them.
+
+I'm currently running my own computer maintenance and repair shop, and lately, I've been seriously considering going to university to study Electronic Engineering. It's a field I've always found fascinating: understanding hardware, learning how electricity works, designing and building your own projects, repairing electronic components, and eventually being able to offer more comprehensive repair services.
+
+From what I've seen, C++ is widely used in this field, which brings me to my main question:
+
+How would you recommend getting started with C++? What can and can't you do with it?
+
+I've always heard that it's a pretty difficult language to learn, and with AI becoming so advanced, I'm also wondering whether learning it from scratch is still a worthwhile investment.
+
+Don't get me wrong, though. I'm not looking to just vibe-code everything with AI. I genuinely enjoy programming, even if all I'm doing is writing a simple print("Hello World"). There's something satisfying about learning how things work and making something yourself.
+
+My interest goes beyond simply learning C++. I want to understand electronics from the ground up: how circuits work, the fundamentals of electricity, electronic components, microcontrollers, hardware design, and component-level repair.
+
+Eventually, I'd love to be able to design and build my own electronic projects, understand what's happening beneath the surface of the hardware I work with, and use programming as a tool to bring those ideas to life.
+
+I'm particularly interested in learning C++ because I've seen how widely it's used in embedded systems and electronics, and I'd like to understand how software and hardware interact rather than just writing code without knowing what's happening behind it.
+
+Sorry for the long post, but I wanted to give you enough context to make my question clear.
+
+Have a great evening, everyone, and thanks for taking the time to read this!
+
+Cheers!</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve been having some thoughts lately, and I&#x27;d really like to hear your opinions.</p>
+<p>To give you a bit of background, I&#x27;ve always been interested in programming in general. I&#x27;ve tried learning Python, but honestly, I found it a bit boring. I also gave HTML a shot, but the whole markup/tag system wasn&#x27;t really my thing. I had a similar experience with JavaScript.</p>
+<p>That said, I do have some basic knowledge of what programming languages are, their different syntaxes, applications, and what you can generally do with them.</p>
+<p>I&#x27;m currently running my own computer maintenance and repair shop, and lately, I&#x27;ve been seriously considering going to university to study Electronic Engineering. It&#x27;s a field I&#x27;ve always found fascinating: understanding hardware, learning how electricity works, designing and building your own projects, repairing electronic components, and eventually being able to offer more comprehensive repair services.</p>
+<p>From what I&#x27;ve seen, C++ is widely used in this field, which brings me to my main question:</p>
+<p>How would you recommend getting started with C++? What can and can&#x27;t you do with it?</p>
+<p>I&#x27;ve always heard that it&#x27;s a pretty difficult language to learn, and with AI becoming so advanced, I&#x27;m also wondering whether learning it from scratch is still a worthwhile investment.</p>
+<p>Don&#x27;t get me wrong, though. I&#x27;m not looking to just vibe-code everything with AI. I genuinely enjoy programming, even if all I&#x27;m doing is writing a simple print(&quot;Hello World&quot;). There&#x27;s something satisfying about learning how things work and making something yourself.</p>
+<p>My interest goes beyond simply learning C++. I want to understand electronics from the ground up: how circuits work, the fundamentals of electricity, electronic components, microcontrollers, hardware design, and component-level repair.</p>
+<p>Eventually, I&#x27;d love to be able to design and build my own electronic projects, understand what&#x27;s happening beneath the surface of the hardware I work with, and use programming as a tool to bring those ideas to life.</p>
+<p>I&#x27;m particularly interested in learning C++ because I&#x27;ve seen how widely it&#x27;s used in embedded systems and electronics, and I&#x27;d like to understand how software and hardware interact rather than just writing code without knowing what&#x27;s happening behind it.</p>
+<p>Sorry for the long post, but I wanted to give you enough context to make my question clear.</p>
+<p>Have a great evening, everyone, and thanks for taking the time to read this!</p>
+<p>Cheers!</p>
+<p><a href="https://www.reddit.com/r/cpp_questions/comments/1yx2vy2/interested_in_electronics_and_c_whats_the_best/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Code review for my first bigger C++ project (Tic-Tac-Toe)</title>
+      <link>https://www.reddit.com/r/cpp_questions/comments/1yuwrpo/code_review_for_my_first_bigger_c_project/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp_questions/comments/1yuwrpo/code_review_for_my_first_bigger_c_project/</guid>
+      <comments>https://www.reddit.com/r/cpp_questions/comments/1yuwrpo/code_review_for_my_first_bigger_c_project/</comments>
+      <pubDate>Sun, 27 Dec 2026 16:44:37 +0000</pubDate>
+      <dc:creator>u/ktos0811</dc:creator>
+      <category>OPEN</category>
+      <description>This is my first bigger C++ project, a Tic-Tac-Toe game. I am learning and this project is a part of my experiments with C++, so I know there are probably bad habits, design flaws, or things that could be written better, and I'd really appreciate honest feedback.
+
+Link to the game</description>
+      <content:encoded><![CDATA[<p>This is my first bigger C++ project, a Tic-Tac-Toe game. I am learning and this project is a part of my experiments with C++, so I know there are probably bad habits, design flaws, or things that could be written better, and I&#x27;d really appreciate honest feedback.</p>
+<p>Link to the game</p>
+<p><a href="https://www.reddit.com/r/cpp_questions/comments/1yuwrpo/code_review_for_my_first_bigger_c_project/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Whats you actual workflow when you wanna write a library?</title>
+      <link>https://www.reddit.com/r/cpp_questions/comments/1yz9jnr/whats_you_actual_workflow_when_you_wanna_write_a/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp_questions/comments/1yz9jnr/whats_you_actual_workflow_when_you_wanna_write_a/</guid>
+      <comments>https://www.reddit.com/r/cpp_questions/comments/1yz9jnr/whats_you_actual_workflow_when_you_wanna_write_a/</comments>
+      <pubDate>Sat, 02 Jan 2027 00:36:46 +0000</pubDate>
+      <dc:creator>u/Interesting_Cake5060</dc:creator>
+      <category>OPEN</category>
+      <description>Hello everyone I would like to learn how to develop libraries that other people could use. If everything is clear to me regarding the code of the library itself, there is one question that troubles me: how to release the library code?
+
+This question breaks down into several parts.
+
+How to manage dependencies?
+
+How to manage dependencies?
+
+How to make it so that people can build the code regardless of the compiler?
+
+How to make it so that people can build the code regardless of the compiler?
+
+How to make it so that they can work with the code from any IDE?
+
+How to make it so that they can work with the code from any IDE?
+
+At the moment, I’ve settled on managing dependencies using conan. (I still don’t know how to solve the problem of old libraries or libraries that aren’t available in conan. Apparently, I’ll have to write my own recipe for them). Overall, conan support is available in all IDEs. (except, probably, Qt Creator?) For Visual Studio, conan support is only available for MSBuild projects, which is unfortunate.
+
+Right now, my dependecy workflow looks like this: I just create a conanfile.txt, set up a profile for my compiler (by the way, this is a bit strange, because I can configure it in CMakePresets; I wonder if Conan can pull the compiler value from the presets), then I just run “install,” and that’s it. Conan generates presets for me, and I can modify them (for example, add flags). Although I don’t really like the fact that the preset names always contain the word “Conan,” I rename them each time to match the name of my library.
+
+Regarding the second question, as far as I understand, if the code is written in a compiler‑independent style, then everything is fine and we can build it with any compiler. BUT I would like to know if there is some kind of checker/utility that would verify this.
+
+Regarding the third question. Sometimes I like to work with Visual Studio because of the debugger and more stable performance with large projects. Sometimes I just need an editor, and I use either Sublime or VS Code. The problem is that every time, Visual Studio pulls in all its toolchain. For some reason, each IDE downloads its own CMake. And tries to use that one. It’s frustrating. I like to write code using MSYS2 and clang. It would be cool to learn how to make it so that a user of my library could open it in any IDE. By “open,” I mean that the project would be set up correctly and pull in the necessary components.
+
+Good C++ developers, please share your tips on how you do this?</description>
+      <content:encoded><![CDATA[<p>Hello everyone I would like to learn how to develop libraries that other people could use. If everything is clear to me regarding the code of the library itself, there is one question that troubles me: how to release the library code?</p>
+<p>This question breaks down into several parts.</p>
+<p>How to manage dependencies?</p>
+<p>How to manage dependencies?</p>
+<p>How to make it so that people can build the code regardless of the compiler?</p>
+<p>How to make it so that people can build the code regardless of the compiler?</p>
+<p>How to make it so that they can work with the code from any IDE?</p>
+<p>How to make it so that they can work with the code from any IDE?</p>
+<p>At the moment, I’ve settled on managing dependencies using conan. (I still don’t know how to solve the problem of old libraries or libraries that aren’t available in conan. Apparently, I’ll have to write my own recipe for them). Overall, conan support is available in all IDEs. (except, probably, Qt Creator?) For Visual Studio, conan support is only available for MSBuild projects, which is unfortunate.</p>
+<p>Right now, my dependecy workflow looks like this: I just create a conanfile.txt, set up a profile for my compiler (by the way, this is a bit strange, because I can configure it in CMakePresets; I wonder if Conan can pull the compiler value from the presets), then I just run “install,” and that’s it. Conan generates presets for me, and I can modify them (for example, add flags). Although I don’t really like the fact that the preset names always contain the word “Conan,” I rename them each time to match the name of my library.</p>
+<p>Regarding the second question, as far as I understand, if the code is written in a compiler‑independent style, then everything is fine and we can build it with any compiler. BUT I would like to know if there is some kind of checker/utility that would verify this.</p>
+<p>Regarding the third question. Sometimes I like to work with Visual Studio because of the debugger and more stable performance with large projects. Sometimes I just need an editor, and I use either Sublime or VS Code. The problem is that every time, Visual Studio pulls in all its toolchain. For some reason, each IDE downloads its own CMake. And tries to use that one. It’s frustrating. I like to write code using MSYS2 and clang. It would be cool to learn how to make it so that a user of my library could open it in any IDE. By “open,” I mean that the project would be set up correctly and pull in the necessary components.</p>
+<p>Good C++ developers, please share your tips on how you do this?</p>
+<p><a href="https://www.reddit.com/r/cpp_questions/comments/1yz9jnr/whats_you_actual_workflow_when_you_wanna_write_a/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Is it fine to use new with a char type to allocate a fixed-size void* buffer?</title>
+      <link>https://www.reddit.com/r/cpp_questions/comments/1yz5wrb/is_it_fine_to_use_new_with_a_char_type_to/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp_questions/comments/1yz5wrb/is_it_fine_to_use_new_with_a_char_type_to/</guid>
+      <comments>https://www.reddit.com/r/cpp_questions/comments/1yz5wrb/is_it_fine_to_use_new_with_a_char_type_to/</comments>
+      <pubDate>Fri, 01 Jan 2027 21:53:25 +0000</pubDate>
+      <dc:creator>u/Ok-Counter-6984</dc:creator>
+      <category>SOLVED</category>
+      <description>I come from C, and I like messing around with DirectX and Vulkan. Sometimes we will need to allocate a void* buffer of a fixed size, but C++ forbids that due to type cast rules.
+
+It fine to allocate the void buffer as a char array and then cast it to void*? Or does it cause some unintended behavior? I am a bit new to how C++ handles constructors and destructors, but idk if POD types really matter when using new or if I can freely use reinterpret_cast on them.</description>
+      <content:encoded><![CDATA[<p>I come from C, and I like messing around with DirectX and Vulkan. Sometimes we will need to allocate a void* buffer of a fixed size, but C++ forbids that due to type cast rules.</p>
+<p>It fine to allocate the void buffer as a char array and then cast it to void*? Or does it cause some unintended behavior? I am a bit new to how C++ handles constructors and destructors, but idk if POD types really matter when using new or if I can freely use reinterpret_cast on them.</p>
+<p><a href="https://www.reddit.com/r/cpp_questions/comments/1yz5wrb/is_it_fine_to_use_new_with_a_char_type_to/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

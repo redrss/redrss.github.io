@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/gsuite: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/gsuite/top/?t=month</link>
+    <description>The highest-scoring posts on r/gsuite over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/gsuite</category>
+    <lastBuildDate>Sat, 02 Jan 2027 01:39:17 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/gsuite/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Expanding beyond 300 Seats</title>
+      <link>https://www.reddit.com/r/gsuite/comments/1yshao0/expanding_beyond_300_seats/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gsuite/comments/1yshao0/expanding_beyond_300_seats/</guid>
+      <comments>https://www.reddit.com/r/gsuite/comments/1yshao0/expanding_beyond_300_seats/</comments>
+      <pubDate>Thu, 24 Dec 2026 08:56:07 +0000</pubDate>
+      <dc:creator>u/idkasuwant</dc:creator>
+      <description>Hello all,
+
+We are currently using Business Starter priced at 8.4 Euros per seat per month, but we are soon hitting our 300 seats limit (unwanted/junk users already were deleted).  However, I am checking the price per seat for the enterprise plan, the cheapest is at around 32 USD dollars per seat per month, which is a huge jump on pricing. I already contacted reseller and all are offering prices per seat in a similar range.
+
+Is there a way to increase seats at the similar pricing we are paying now? If not what would be the best way to increase our seats without having this huge cost jump?</description>
+      <content:encoded><![CDATA[<p>Hello all,</p>
+<p>We are currently using Business Starter priced at 8.4 Euros per seat per month, but we are soon hitting our 300 seats limit (unwanted/junk users already were deleted).  However, I am checking the price per seat for the enterprise plan, the cheapest is at around 32 USD dollars per seat per month, which is a huge jump on pricing. I already contacted reseller and all are offering prices per seat in a similar range.</p>
+<p>Is there a way to increase seats at the similar pricing we are paying now? If not what would be the best way to increase our seats without having this huge cost jump?</p>
+<p><a href="https://www.reddit.com/r/gsuite/comments/1yshao0/expanding_beyond_300_seats/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>IMAP with MODSEQ is 10-20x slower on my legacy G Suite accounts than on gmail.com. Anyone else?</title>
+      <link>https://www.reddit.com/r/gsuite/comments/1yun39t/imap_with_modseq_is_1020x_slower_on_my_legacy_g/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gsuite/comments/1yun39t/imap_with_modseq_is_1020x_slower_on_my_legacy_g/</guid>
+      <comments>https://www.reddit.com/r/gsuite/comments/1yun39t/imap_with_modseq_is_1020x_slower_on_my_legacy_g/</comments>
+      <pubDate>Sun, 27 Dec 2026 08:05:33 +0000</pubDate>
+      <dc:creator>u/Born_Beyond6745</dc:creator>
+      <description>I would appreciate your thoughts!
+
+I have two accounts on a G Suite legacy free edition domain. Apple Mail (latest MacOS) is often stalling while syncing both, and after sleeping older mail (often 2-4 years worth of mail) temporarily disappear from Apple Mail altogether. Only restarting Apple Mail makes them appear again. A support ticket with Apple has been open for 6 months now, but no progress so far. Issue happens on two GSuite accounts on two different Macs. No user profile settings have been imported on either Mac.
+
+Personal gmail.com accounts work fine on both Macs. Also interesting: the two GSuite accounts work fine on iPhones.
+
+I took the mail client out of the picture and tested imap.gmail.com directly with curl and OAuth, using the newest 4,000 messages in the inbox:
+
+FETCH (FLAGS UID)
+
+- All three accounts: 0 to 3 seconds
+
+FETCH (FLAGS UID MODSEQ)
+
+- Workspace account 1: 18 to 42 seconds (6 runs)
+
+- Workspace account 2: 39 to 42 seconds (3 runs)
+
+- gmail.com account: 2 seconds in 8 of 9 runs, 6 seconds once
+
+Already checked: few labels, no IMAP folder size limit, no warnings in the Admin console, and the gmail.com inbox is about as large (13,000 messages). The legacy edition has no Google support.
+
+Does anyone else see this on a Workspace or legacy account?
+
+Does anyone else see this on a Workspace or legacy account?
+
+Is there a known cause or fix, other than limiting the folder size?
+
+Is there a known cause or fix, other than limiting the folder size?
+
+Thank you! :-)</description>
+      <content:encoded><![CDATA[<p>I would appreciate your thoughts!</p>
+<p>I have two accounts on a G Suite legacy free edition domain. Apple Mail (latest MacOS) is often stalling while syncing both, and after sleeping older mail (often 2-4 years worth of mail) temporarily disappear from Apple Mail altogether. Only restarting Apple Mail makes them appear again. A support ticket with Apple has been open for 6 months now, but no progress so far. Issue happens on two GSuite accounts on two different Macs. No user profile settings have been imported on either Mac.</p>
+<p>Personal gmail.com accounts work fine on both Macs. Also interesting: the two GSuite accounts work fine on iPhones.</p>
+<p>I took the mail client out of the picture and tested imap.gmail.com directly with curl and OAuth, using the newest 4,000 messages in the inbox:</p>
+<p>FETCH (FLAGS UID)</p>
+<p>- All three accounts: 0 to 3 seconds</p>
+<p>FETCH (FLAGS UID MODSEQ)</p>
+<p>- Workspace account 1: 18 to 42 seconds (6 runs)</p>
+<p>- Workspace account 2: 39 to 42 seconds (3 runs)</p>
+<p>- gmail.com account: 2 seconds in 8 of 9 runs, 6 seconds once</p>
+<p>Already checked: few labels, no IMAP folder size limit, no warnings in the Admin console, and the gmail.com inbox is about as large (13,000 messages). The legacy edition has no Google support.</p>
+<p>Does anyone else see this on a Workspace or legacy account?</p>
+<p>Does anyone else see this on a Workspace or legacy account?</p>
+<p>Is there a known cause or fix, other than limiting the folder size?</p>
+<p>Is there a known cause or fix, other than limiting the folder size?</p>
+<p>Thank you! :-)</p>
+<p><a href="https://www.reddit.com/r/gsuite/comments/1yun39t/imap_with_modseq_is_1020x_slower_on_my_legacy_g/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>can you remove external access to one drive file without changing permissions on the whole folder?</title>
+      <link>https://www.reddit.com/r/gsuite/comments/1yrpaui/can_you_remove_external_access_to_one_drive_file/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gsuite/comments/1yrpaui/can_you_remove_external_access_to_one_drive_file/</guid>
+      <comments>https://www.reddit.com/r/gsuite/comments/1yrpaui/can_you_remove_external_access_to_one_drive_file/</comments>
+      <pubDate>Wed, 23 Dec 2026 09:31:09 +0000</pubDate>
+      <dc:creator>u/eleanor-finch8</dc:creator>
+      <category>Workspace</category>
+      <description>Hi all, we are working out which google workspace issues we are comfortable letting an AI SOC handle automatically. We have narrowed it down to mate and prophet and this is one of the examples our workspace admins brought up.
+
+Someone shares a folder with an outside law firm. A few months later somebody else drops a spreadsheet with employee information into that folder without realizing who has access.
+
+We want the spreadsheet out of there ASAP. The attorneys still need access to everything else in the folder.
+
+How are you guys handling these? Do you move the file somewhere private and notify the owner?? I am a little concerned about moving files around in other people's shared drives without knowing what else depends on them.</description>
+      <content:encoded><![CDATA[<p>Hi all, we are working out which google workspace issues we are comfortable letting an AI SOC handle automatically. We have narrowed it down to mate and prophet and this is one of the examples our workspace admins brought up.</p>
+<p>Someone shares a folder with an outside law firm. A few months later somebody else drops a spreadsheet with employee information into that folder without realizing who has access.</p>
+<p>We want the spreadsheet out of there ASAP. The attorneys still need access to everything else in the folder.</p>
+<p>How are you guys handling these? Do you move the file somewhere private and notify the owner?? I am a little concerned about moving files around in other people&#x27;s shared drives without knowing what else depends on them.</p>
+<p><a href="https://www.reddit.com/r/gsuite/comments/1yrpaui/can_you_remove_external_access_to_one_drive_file/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Is GCPW going to change soon?</title>
+      <link>https://www.reddit.com/r/gsuite/comments/1yhmr62/is_gcpw_going_to_change_soon/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gsuite/comments/1yhmr62/is_gcpw_going_to_change_soon/</guid>
+      <comments>https://www.reddit.com/r/gsuite/comments/1yhmr62/is_gcpw_going_to_change_soon/</comments>
+      <pubDate>Thu, 10 Dec 2026 16:23:47 +0000</pubDate>
+      <dc:creator>u/MasterMaintenance672</dc:creator>
+      <description>I'm an IT admin at a school district and we have some media lab PCs with Windows 11 on them, and for the student user accounts we use GCPW so they can just log in with their Google credentials. I heard that something regarding GCPW is going to change and new users won't be able to get user tokens. I feel like this isn't accurate, but I wanted to make sure so I could plan ahead. Thanks for any info!</description>
+      <content:encoded><![CDATA[<p>I&#x27;m an IT admin at a school district and we have some media lab PCs with Windows 11 on them, and for the student user accounts we use GCPW so they can just log in with their Google credentials. I heard that something regarding GCPW is going to change and new users won&#x27;t be able to get user tokens. I feel like this isn&#x27;t accurate, but I wanted to make sure so I could plan ahead. Thanks for any info!</p>
+<p><a href="https://www.reddit.com/r/gsuite/comments/1yhmr62/is_gcpw_going_to_change_soon/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I accidentally bought a google domain while doing the workspace certification</title>
+      <link>https://www.reddit.com/r/gsuite/comments/1yuowrd/i_accidentally_bought_a_google_domain_while_doing/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gsuite/comments/1yuowrd/i_accidentally_bought_a_google_domain_while_doing/</guid>
+      <comments>https://www.reddit.com/r/gsuite/comments/1yuowrd/i_accidentally_bought_a_google_domain_while_doing/</comments>
+      <pubDate>Sun, 27 Dec 2026 10:00:24 +0000</pubDate>
+      <dc:creator>u/Beririyl</dc:creator>
+      <description>Good evening,
+
+I was doing the google workspace certification and i thought they temporarily charged me 12 dollars for it not knowing that it was for the domain.
+
+Can I still refund it? I already cancelled my subscription and the domain. :((
+
+SOLVED: I messaged them thru X and will receive a refund</description>
+      <content:encoded><![CDATA[<p>Good evening,</p>
+<p>I was doing the google workspace certification and i thought they temporarily charged me 12 dollars for it not knowing that it was for the domain.</p>
+<p>Can I still refund it? I already cancelled my subscription and the domain. :((</p>
+<p>SOLVED: I messaged them thru X and will receive a refund</p>
+<p><a href="https://www.reddit.com/r/gsuite/comments/1yuowrd/i_accidentally_bought_a_google_domain_while_doing/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claude Meetings on client calls and the retention question nobody has answered</title>
+      <link>https://www.reddit.com/r/gsuite/comments/1yq9mac/claude_meetings_on_client_calls_and_the_retention/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gsuite/comments/1yq9mac/claude_meetings_on_client_calls_and_the_retention/</guid>
+      <comments>https://www.reddit.com/r/gsuite/comments/1yq9mac/claude_meetings_on_client_calls_and_the_retention/</comments>
+      <pubDate>Mon, 21 Dec 2026 15:28:58 +0000</pubDate>
+      <dc:creator>u/No_Trainer_1677</dc:creator>
+      <description>Most of our client work happens on Google Meet. The partners saw Claude Meetings in the beta and want it on every call, client calls included. I'm the one who signs off on the admin settings.
+
+There's a setting for whether outside guests are allowed. From what I can see it's a yes or no. Some of our clients won't mind Claude sitting in as a visible participant. Others will be furious, and I don't see a way to allow it for one client and block it for the next short of telling people to remember.
+
+Retention is worse. The transcript, summary and screen descriptions go to a meeting page in claude.ai. Anthropic hasn't published how long those pages are kept, and hasn't said whether Enterprise custom retention applies to them. I'm NOT telling a client their call is stored somewhere for an unknown period while we wait on Anthropic to answer that.
+
+Guest setting on or off for you all?</description>
+      <content:encoded><![CDATA[<p>Most of our client work happens on Google Meet. The partners saw Claude Meetings in the beta and want it on every call, client calls included. I&#x27;m the one who signs off on the admin settings.</p>
+<p>There&#x27;s a setting for whether outside guests are allowed. From what I can see it&#x27;s a yes or no. Some of our clients won&#x27;t mind Claude sitting in as a visible participant. Others will be furious, and I don&#x27;t see a way to allow it for one client and block it for the next short of telling people to remember.</p>
+<p>Retention is worse. The transcript, summary and screen descriptions go to a meeting page in claude.ai. Anthropic hasn&#x27;t published how long those pages are kept, and hasn&#x27;t said whether Enterprise custom retention applies to them. I&#x27;m NOT telling a client their call is stored somewhere for an unknown period while we wait on Anthropic to answer that.</p>
+<p>Guest setting on or off for you all?</p>
+<p><a href="https://www.reddit.com/r/gsuite/comments/1yq9mac/claude_meetings_on_client_calls_and_the_retention/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Looking to see exact links that were viewed</title>
+      <link>https://www.reddit.com/r/gsuite/comments/1ypgcyz/looking_to_see_exact_links_that_were_viewed/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gsuite/comments/1ypgcyz/looking_to_see_exact_links_that_were_viewed/</guid>
+      <comments>https://www.reddit.com/r/gsuite/comments/1ypgcyz/looking_to_see_exact_links_that_were_viewed/</comments>
+      <pubDate>Sun, 20 Dec 2026 14:45:29 +0000</pubDate>
+      <dc:creator>u/outlawededuaction</dc:creator>
+      <description>Looking to see exact links that were viewed</description>
+      <content:encoded><![CDATA[<p><a href="https://www.reddit.com/r/gsuite/comments/1ypgcyz/looking_to_see_exact_links_that_were_viewed/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>shared drive backup for small business with limited IT abilities!</title>
+      <link>https://www.reddit.com/r/gsuite/comments/1yhyjdq/shared_drive_backup_for_small_business_with/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gsuite/comments/1yhyjdq/shared_drive_backup_for_small_business_with/</guid>
+      <comments>https://www.reddit.com/r/gsuite/comments/1yhyjdq/shared_drive_backup_for_small_business_with/</comments>
+      <pubDate>Fri, 11 Dec 2026 00:54:38 +0000</pubDate>
+      <dc:creator>u/MakerGirl33</dc:creator>
+      <description>hi all,i'm looking for a "set it and forget it" backup solution for the shared drive of my small business. we are on macs. I've read through the posts and have set tried to setup rclone but it's honestly all greek to me. what are some trustworthy and inexpensive solutions?
+
+my ultimate goal is to automatically back up the shared drive to a computer and then a hardrive. looks like google takeout does not work for shared drives.
+
+appreciate any recommendations that don't require IT knowledge!
+
+EDIT: Current shared drive is over 250 GB, backup needed for under 5 users</description>
+      <content:encoded><![CDATA[<p>hi all,i&#x27;m looking for a &quot;set it and forget it&quot; backup solution for the shared drive of my small business. we are on macs. I&#x27;ve read through the posts and have set tried to setup rclone but it&#x27;s honestly all greek to me. what are some trustworthy and inexpensive solutions?</p>
+<p>my ultimate goal is to automatically back up the shared drive to a computer and then a hardrive. looks like google takeout does not work for shared drives.</p>
+<p>appreciate any recommendations that don&#x27;t require IT knowledge!</p>
+<p>EDIT: Current shared drive is over 250 GB, backup needed for under 5 users</p>
+<p><a href="https://www.reddit.com/r/gsuite/comments/1yhyjdq/shared_drive_backup_for_small_business_with/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Apple Calendar sync issues</title>
+      <link>https://www.reddit.com/r/gsuite/comments/1yexeg0/apple_calendar_sync_issues/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gsuite/comments/1yexeg0/apple_calendar_sync_issues/</guid>
+      <comments>https://www.reddit.com/r/gsuite/comments/1yexeg0/apple_calendar_sync_issues/</comments>
+      <pubDate>Mon, 07 Dec 2026 07:46:20 +0000</pubDate>
+      <dc:creator>u/ThrowRA_100421</dc:creator>
+      <description>I've been having problems with my Apple Calendar on my MacBook not syncing properly with my Gmail account calendar, but it's fine on my iPhone. I'm on Golden Gate 27.2.
+
+What goes wrong is:
+
+I move an event to a new time on Apple Calendar on my MacBook. It does save. A few minutes later, it moves itself back to the original time.
+
+I move an event to a new time on Apple Calendar on my MacBook. It does save. A few minutes later, it moves itself back to the original time.
+
+When I check on Google Calendar on my browser or iPhone's default iOS Calendar app, it shows the correct new time.
+
+When I check on Google Calendar on my browser or iPhone's default iOS Calendar app, it shows the correct new time.
+
+I have removed my Gmail account and readded it and it was fixed for a while but the problem has returned.</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve been having problems with my Apple Calendar on my MacBook not syncing properly with my Gmail account calendar, but it&#x27;s fine on my iPhone. I&#x27;m on Golden Gate 27.2.</p>
+<p>What goes wrong is:</p>
+<p>I move an event to a new time on Apple Calendar on my MacBook. It does save. A few minutes later, it moves itself back to the original time.</p>
+<p>I move an event to a new time on Apple Calendar on my MacBook. It does save. A few minutes later, it moves itself back to the original time.</p>
+<p>When I check on Google Calendar on my browser or iPhone&#x27;s default iOS Calendar app, it shows the correct new time.</p>
+<p>When I check on Google Calendar on my browser or iPhone&#x27;s default iOS Calendar app, it shows the correct new time.</p>
+<p>I have removed my Gmail account and readded it and it was fixed for a while but the problem has returned.</p>
+<p><a href="https://www.reddit.com/r/gsuite/comments/1yexeg0/apple_calendar_sync_issues/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Writing the external calls part of our AI policy, some clients ban bots and some want a notice</title>
+      <link>https://www.reddit.com/r/gsuite/comments/1ycq7or/writing_the_external_calls_part_of_our_ai_policy/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gsuite/comments/1ycq7or/writing_the_external_calls_part_of_our_ai_policy/</guid>
+      <comments>https://www.reddit.com/r/gsuite/comments/1ycq7or/writing_the_external_calls_part_of_our_ai_policy/</comments>
+      <pubDate>Fri, 04 Dec 2026 14:57:48 +0000</pubDate>
+      <dc:creator>u/Proud_Pick6115</dc:creator>
+      <description>I'm the Workspace admin and I got handed the external calls section of our AI acceptable use policy. Most of our client calls run on Meet.
+
+Some clients ban recording bots outright. It's in their contracts. Others are fine with recording as long as there's a visible notice everyone on the call can see. A few haven't said anything either way.
+
+My plan is no bots on any external call by default, with a per-client exception list that sales has to request and I approve. Every recorded call gets a visible notice. I don't think the policy should try to spell out every client contract. The exception list handles that.
+
+Is default deny with an exception list reasonable, or am I making this harder to enforce than it needs to be?</description>
+      <content:encoded><![CDATA[<p>I&#x27;m the Workspace admin and I got handed the external calls section of our AI acceptable use policy. Most of our client calls run on Meet.</p>
+<p>Some clients ban recording bots outright. It&#x27;s in their contracts. Others are fine with recording as long as there&#x27;s a visible notice everyone on the call can see. A few haven&#x27;t said anything either way.</p>
+<p>My plan is no bots on any external call by default, with a per-client exception list that sales has to request and I approve. Every recorded call gets a visible notice. I don&#x27;t think the policy should try to spell out every client contract. The exception list handles that.</p>
+<p>Is default deny with an exception list reasonable, or am I making this harder to enforce than it needs to be?</p>
+<p><a href="https://www.reddit.com/r/gsuite/comments/1ycq7or/writing_the_external_calls_part_of_our_ai_policy/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/privacy: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/privacy/top/?t=month</link>
+    <description>The highest-scoring posts on r/privacy over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/privacy</category>
+    <lastBuildDate>Sat, 02 Jan 2027 18:23:22 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/privacy/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>I blocked my smart TVs from phoning home. In 1 month, LG, Samsung and Roku tried ~270k times</title>
+      <link>https://www.reddit.com/r/privacy/comments/1yhuu1n/i_blocked_my_smart_tvs_from_phoning_home_in_1/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/privacy/comments/1yhuu1n/i_blocked_my_smart_tvs_from_phoning_home_in_1/</guid>
+      <comments>https://www.reddit.com/r/privacy/comments/1yhuu1n/i_blocked_my_smart_tvs_from_phoning_home_in_1/</comments>
+      <pubDate>Thu, 10 Dec 2026 22:01:11 +0000</pubDate>
+      <dc:creator>u/zupiterss</dc:creator>
+      <category>discussion</category>
+      <description>I set up DNS-level blocking on my home router to stop telemetry and ad "pings" from my TVs and smart devices. This is only 1 month of logs (Nov 10 to Dec 10), so treat it as a snapshot.
+
+LG, Samsung and Roku together made ~270k blocked attempts, about 60% of everything blocked on my network that month.
+
+LG (~230k blocked).
+
+When blocked, the TV retries nonstop, peaking around 10k attempts a day.
+
+When blocked, the TV retries nonstop, peaking around 10k attempts a day.
+
+It shows "not connected", but Netflix, YouTube and other streaming apps keep working.
+
+It shows "not connected", but Netflix, YouTube and other streaming apps keep working.
+
+Blocking ThinQ broke the washer and dryer app, so I had to allow it.
+
+Blocking ThinQ broke the washer and dryer app, so I had to allow it.
+
+Roku keeps working normally with the logging domains blocked.
+
+Roku keeps working normally with the logging domains blocked.
+
+Takeaways
+
+Smart TVs retry blocked telemetry constantly. A single LG TV was the noisiest device on my network by far.
+
+Smart TVs retry blocked telemetry constantly. A single LG TV was the noisiest device on my network by far.
+
+DNS blocking stops a lot, but not everything. TVs can use hardcoded DNS servers or encrypted DNS to get around it, and most consumer routers can't stop that.
+
+DNS blocking stops a lot, but not everything. TVs can use hardcoded DNS servers or encrypted DNS to get around it, and most consumer routers can't stop that.
+
+Also turn off the in-TV settings: LG "Live Plus", Samsung "Viewing Information Services", and Roku "Smart TV Experience". These are the ACR features that track what you watch.
+
+Also turn off the in-TV settings: LG "Live Plus", Samsung "Viewing Information Services", and Roku "Smart TV Experience". These are the ACR features that track what you watch.
+
+The most private option is to keep the TV offline and use an external streaming box.
+
+The most private option is to keep the TV offline and use an external streaming box.</description>
+      <content:encoded><![CDATA[<p>I set up DNS-level blocking on my home router to stop telemetry and ad &quot;pings&quot; from my TVs and smart devices. This is only 1 month of logs (Nov 10 to Dec 10), so treat it as a snapshot.</p>
+<p>LG, Samsung and Roku together made ~270k blocked attempts, about 60% of everything blocked on my network that month.</p>
+<p>LG (~230k blocked).</p>
+<p>When blocked, the TV retries nonstop, peaking around 10k attempts a day.</p>
+<p>When blocked, the TV retries nonstop, peaking around 10k attempts a day.</p>
+<p>It shows &quot;not connected&quot;, but Netflix, YouTube and other streaming apps keep working.</p>
+<p>It shows &quot;not connected&quot;, but Netflix, YouTube and other streaming apps keep working.</p>
+<p>Blocking ThinQ broke the washer and dryer app, so I had to allow it.</p>
+<p>Blocking ThinQ broke the washer and dryer app, so I had to allow it.</p>
+<p>Roku keeps working normally with the logging domains blocked.</p>
+<p>Roku keeps working normally with the logging domains blocked.</p>
+<p>Takeaways</p>
+<p>Smart TVs retry blocked telemetry constantly. A single LG TV was the noisiest device on my network by far.</p>
+<p>Smart TVs retry blocked telemetry constantly. A single LG TV was the noisiest device on my network by far.</p>
+<p>DNS blocking stops a lot, but not everything. TVs can use hardcoded DNS servers or encrypted DNS to get around it, and most consumer routers can&#x27;t stop that.</p>
+<p>DNS blocking stops a lot, but not everything. TVs can use hardcoded DNS servers or encrypted DNS to get around it, and most consumer routers can&#x27;t stop that.</p>
+<p>Also turn off the in-TV settings: LG &quot;Live Plus&quot;, Samsung &quot;Viewing Information Services&quot;, and Roku &quot;Smart TV Experience&quot;. These are the ACR features that track what you watch.</p>
+<p>Also turn off the in-TV settings: LG &quot;Live Plus&quot;, Samsung &quot;Viewing Information Services&quot;, and Roku &quot;Smart TV Experience&quot;. These are the ACR features that track what you watch.</p>
+<p>The most private option is to keep the TV offline and use an external streaming box.</p>
+<p>The most private option is to keep the TV offline and use an external streaming box.</p>
+<p><a href="https://www.reddit.com/r/privacy/comments/1yhuu1n/i_blocked_my_smart_tvs_from_phoning_home_in_1/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Germany's parliament has voted to make internet providers log the IP addresses assigned to every subscriber in the country, timestamped to the second and stored for three months, so that everyone who goes online already has a file waiting for the day the authorities decide to become suspicious</title>
+      <link>https://www.reddit.com/r/privacy/comments/1yrnvrr/germanys_parliament_has_voted_to_make_internet/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/privacy/comments/1yrnvrr/germanys_parliament_has_voted_to_make_internet/</guid>
+      <comments>https://www.reddit.com/r/privacy/comments/1yrnvrr/germanys_parliament_has_voted_to_make_internet/</comments>
+      <pubDate>Wed, 23 Dec 2026 07:58:38 +0000</pubDate>
+      <dc:creator>u/SignificantLegs</dc:creator>
+      <category>news</category>
+      <description>Germany's parliament has voted to make internet providers log the IP addresses assigned to every subscriber in the country, timestamped to the second and stored for three months, so that everyone who goes online already has a file waiting for the day the authorities decide to become suspicious</description>
+      <content:encoded><![CDATA[<p><a href="https://reclaimthenet.org/germany-votes-to-log-every-internet-users-connections-for-three-months">reclaimthenet.org</a></p>
+<p><a href="https://www.reddit.com/r/privacy/comments/1yrnvrr/germanys_parliament_has_voted_to_make_internet/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Sugar baby dating site leak exposes 2.2 million files including users’ ID selfies</title>
+      <link>https://www.reddit.com/r/privacy/comments/1yuy1p8/sugar_baby_dating_site_leak_exposes_22_million/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/privacy/comments/1yuy1p8/sugar_baby_dating_site_leak_exposes_22_million/</guid>
+      <comments>https://www.reddit.com/r/privacy/comments/1yuy1p8/sugar_baby_dating_site_leak_exposes_22_million/</comments>
+      <pubDate>Sun, 27 Dec 2026 17:38:15 +0000</pubDate>
+      <dc:creator>u/Ok-Law-3268</dc:creator>
+      <category>data breach</category>
+      <description>Sugar baby dating site leak exposes 2.2 million files including users’ ID selfies</description>
+      <content:encoded><![CDATA[<p><a href="https://www.dexerto.com/entertainment/sugar-baby-dating-site-leak-exposes-2-2-million-files-including-users-id-selfies-3438820/">dexerto.com</a></p>
+<p><a href="https://www.reddit.com/r/privacy/comments/1yuy1p8/sugar_baby_dating_site_leak_exposes_22_million/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ex-sex workers fired from corporate jobs after AI tools expose adult industry pasts</title>
+      <link>https://www.reddit.com/r/privacy/comments/1ydx25l/exsex_workers_fired_from_corporate_jobs_after_ai/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/privacy/comments/1ydx25l/exsex_workers_fired_from_corporate_jobs_after_ai/</guid>
+      <comments>https://www.reddit.com/r/privacy/comments/1ydx25l/exsex_workers_fired_from_corporate_jobs_after_ai/</comments>
+      <pubDate>Sun, 06 Dec 2026 00:55:46 +0000</pubDate>
+      <dc:creator>u/esporx</dc:creator>
+      <category>news</category>
+      <description>Ex-sex workers fired from corporate jobs after AI tools expose adult industry pasts</description>
+      <content:encoded><![CDATA[<p><a href="https://www.tokyoreporter.com/entertainment/adult-video/ex-sex-workers-fired-from-corporate-jobs-after-ai-tools-expose-adult-industry-pasts/">tokyoreporter.com</a></p>
+<p><a href="https://www.reddit.com/r/privacy/comments/1ydx25l/exsex_workers_fired_from_corporate_jobs_after_ai/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Anthropic admits to collecting extensive user data through Claude desktop app</title>
+      <link>https://www.reddit.com/r/privacy/comments/1yvl40i/anthropic_admits_to_collecting_extensive_user/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/privacy/comments/1yvl40i/anthropic_admits_to_collecting_extensive_user/</guid>
+      <comments>https://www.reddit.com/r/privacy/comments/1yvl40i/anthropic_admits_to_collecting_extensive_user/</comments>
+      <pubDate>Mon, 28 Dec 2026 13:01:43 +0000</pubDate>
+      <dc:creator>u/SignificantLegs</dc:creator>
+      <category>data breach</category>
+      <description>Anthropic admits to collecting extensive user data through Claude desktop app</description>
+      <content:encoded><![CDATA[<p><a href="https://www.aa.com.tr/en/world/anthropic-admits-to-collecting-extensive-user-data-through-claude-desktop-app/4173377">aa.com.tr</a></p>
+<p><a href="https://www.reddit.com/r/privacy/comments/1yvl40i/anthropic_admits_to_collecting_extensive_user/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>The EU is sneaking mass surveillance through the backdoor</title>
+      <link>https://www.reddit.com/r/privacy/comments/1ydnjjr/the_eu_is_sneaking_mass_surveillance_through_the/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/privacy/comments/1ydnjjr/the_eu_is_sneaking_mass_surveillance_through_the/</guid>
+      <comments>https://www.reddit.com/r/privacy/comments/1ydnjjr/the_eu_is_sneaking_mass_surveillance_through_the/</comments>
+      <pubDate>Sat, 05 Dec 2026 17:41:52 +0000</pubDate>
+      <dc:creator>u/SignificantLegs</dc:creator>
+      <category>news</category>
+      <description>The EU is sneaking mass surveillance through the backdoor</description>
+      <content:encoded><![CDATA[<p><a href="https://unherd.com/newsroom/the-eu-is-sneaking-mass-surveillance-through-the-backdoor/">unherd.com</a></p>
+<p><a href="https://www.reddit.com/r/privacy/comments/1ydnjjr/the_eu_is_sneaking_mass_surveillance_through_the/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>42% of tested websites with 'reject all' cookies option still loaded tracking services anyway — 97% lack strong Content Security Policy, and 47.9% earn poor or failing marks</title>
+      <link>https://www.reddit.com/r/privacy/comments/1yqpg3m/42_of_tested_websites_with_reject_all_cookies/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/privacy/comments/1yqpg3m/42_of_tested_websites_with_reject_all_cookies/</guid>
+      <comments>https://www.reddit.com/r/privacy/comments/1yqpg3m/42_of_tested_websites_with_reject_all_cookies/</comments>
+      <pubDate>Tue, 22 Dec 2026 02:58:17 +0000</pubDate>
+      <dc:creator>u/jupa300</dc:creator>
+      <category>news</category>
+      <description>42% of tested websites with 'reject all' cookies option still loaded tracking services anyway — 97% lack strong Content Security Policy, and 47.9% earn poor or failing marks</description>
+      <content:encoded><![CDATA[<p><a href="https://www.tomshardware.com/tech-industry/cyber-security/42-percent-of-tested-websites-with-reject-all-cookies-option-still-loaded-tracking-services-anyway-97-percent-lack-strong-content-security-policy-and-47-9-percent-earn-poor-or-failing-marks">tomshardware.com</a></p>
+<p><a href="https://www.reddit.com/r/privacy/comments/1yqpg3m/42_of_tested_websites_with_reject_all_cookies/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Sony waited 3 months to tell us they can train AI on our data. We need to report this to the FTC and our state AGs</title>
+      <link>https://www.reddit.com/r/privacy/comments/1yy3o86/sony_waited_3_months_to_tell_us_they_can_train_ai/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/privacy/comments/1yy3o86/sony_waited_3_months_to_tell_us_they_can_train_ai/</guid>
+      <comments>https://www.reddit.com/r/privacy/comments/1yy3o86/sony_waited_3_months_to_tell_us_they_can_train_ai/</comments>
+      <pubDate>Thu, 31 Dec 2026 13:09:13 +0000</pubDate>
+      <dc:creator>u/Melo_Ne</dc:creator>
+      <category>discussion</category>
+      <description>So we're all getting the privacy policy email from PlayStation now. The policy it's announing went into effect September 29. It's December 31. How do you "update" people on something you already did three months ago?
+
+The email calls it using our info for "AI powered tools and capabilities" and says no action is needed from us. Go read the actual policy. It says "developing and training artificial intelligence and machine learning models." Funny how that part didn't make it into the email.
+
+Nobody asked us if we were ok with this. There's no way we can find to opt out of the AI part in the US. The policy doesn't say what data they're using either, and apparently just continuing to use PSN counts as us agreeing to it. I emailed their privacy team and got an auto-reply saying they're closed until January 3. They're sending this out while the people who handle our complaints are on vacation and hoping we won’t notice because of holidays.…
+
+I’ve already filed complaints in with the FTC and the New York Attorney General. They need more than one, so let's pile on:
+
+FTC: reportfraud.ftc.govNew York AG: ag.ny.gov/file-complaint (pick the internet and privacy form)Anywhere else: search your state's attorney general + "file a complaint"Sony directly: sie-privacy@sony.com
+
+New York will ask for a supporting document, so save the Sony email as a PDF first. The FTC won't fix our individual cases but they do use these reports to decide who to go after, so file even if you think it's pointless.
+
+Also go into Settings &gt; Users and Accounts &gt; Privacy on your PS5 and turn off voice data collection while you're at it.
+
+My complaint as a template:
+
+[Fill in the brackets and delete anything that isn't true for you.]
+    
+      I am a PlayStation account holder in [STATE]. I am filing this complaint about Sony Interactive Entertainment LLC, 2207 Bridgepointe Parkway, San Mateo, CA 94404.
+    
+      On [DATE YOU GOT THE EMAIL], Sony emailed me that it was updating its PlayStation Privacy Policy, "effective from September 29, 2026." That was 3 months after the policy took effect. It also said, "No action is needed from you for these changes to take effect."
+    
+      The revised policy allows Sony to use personal information for "developing and training artificial intelligence and machine learning models." The email describes this only as using information "to develop, enhance, and optimize new technologies, such as AI powered tools and capabilities." It does not say that my personal information may be used to train AI models.
+    
+      My concerns are:
+    
+      Late notice. I was told after the change took effect, so I had no chance to object or close my account first.
+    
+      No consent. The email did not ask for my consent, and the policy treats continued use of the service as acceptance.
+    
+      No clear way out. I found no option to keep my personal information out of AI training.
+    
+      Unclear scope. The policy does not say which information may be used, or whether information collected before the change is included.
+    
+      [ADD A SENTENCE OR TWO ABOUT YOU: how long you've had your account, what you use it for, or what worries you most.]
+    
+      In February 2024, FTC staff wrote that it may be unfair or deceptive for a company to adopt more permissive data practices, including for AI training, and to inform consumers only through a surreptitious, retroactive amendment to its privacy policy. I believe Sony's conduct raises that concern.
+    
+      I can provide a copy of the email.
+
+[Fill in the brackets and delete anything that isn't true for you.]
+
+I am a PlayStation account holder in [STATE]. I am filing this complaint about Sony Interactive Entertainment LLC, 2207 Bridgepointe Parkway, San Mateo, CA 94404.
+
+On [DATE YOU GOT THE EMAIL], Sony emailed me that it was updating its PlayStation Privacy Policy, "effective from September 29, 2026." That was 3 months after the policy took effect. It also said, "No action is needed from you for these changes to take effect."
+
+The revised policy allows Sony to use personal information for "developing and training artificial intelligence and machine learning models." The email describes this only as using information "to develop, enhance, and optimize new technologies, such as AI powered tools and capabilities." It does not say that my personal information may be used to train AI models.
+
+My concerns are:
+
+Late notice. I was told after the change took effect, so I had no chance to object or close my account first.
+
+No consent. The email did not ask for my consent, and the policy treats continued use of the service as acceptance.
+
+No clear way out. I found no option to keep my personal information out of AI training.
+
+Unclear scope. The policy does not say which information may be used, or whether information collected before the change is included.
+
+[ADD A SENTENCE OR TWO ABOUT YOU: how long you've had your account, what you use it for, or what worries you most.]
+
+In February 2024, FTC staff wrote that it may be unfair or deceptive for a company to adopt more permissive data practices, including for AI training, and to inform consumers only through a surreptitious, retroactive amendment to its privacy policy. I believe Sony's conduct raises that concern.
+
+I can provide a copy of the email.</description>
+      <content:encoded><![CDATA[<p>So we&#x27;re all getting the privacy policy email from PlayStation now. The policy it&#x27;s announing went into effect September 29. It&#x27;s December 31. How do you &quot;update&quot; people on something you already did three months ago?</p>
+<p>The email calls it using our info for &quot;AI powered tools and capabilities&quot; and says no action is needed from us. Go read the actual policy. It says &quot;developing and training artificial intelligence and machine learning models.&quot; Funny how that part didn&#x27;t make it into the email.</p>
+<p>Nobody asked us if we were ok with this. There&#x27;s no way we can find to opt out of the AI part in the US. The policy doesn&#x27;t say what data they&#x27;re using either, and apparently just continuing to use PSN counts as us agreeing to it. I emailed their privacy team and got an auto-reply saying they&#x27;re closed until January 3. They&#x27;re sending this out while the people who handle our complaints are on vacation and hoping we won’t notice because of holidays.…</p>
+<p>I’ve already filed complaints in with the FTC and the New York Attorney General. They need more than one, so let&#x27;s pile on:</p>
+<p>FTC: reportfraud.ftc.govNew York AG: ag.ny.gov/file-complaint (pick the internet and privacy form)Anywhere else: search your state&#x27;s attorney general + &quot;file a complaint&quot;Sony directly: sie-privacy@sony.com</p>
+<p>New York will ask for a supporting document, so save the Sony email as a PDF first. The FTC won&#x27;t fix our individual cases but they do use these reports to decide who to go after, so file even if you think it&#x27;s pointless.</p>
+<p>Also go into Settings &gt; Users and Accounts &gt; Privacy on your PS5 and turn off voice data collection while you&#x27;re at it.</p>
+<p>My complaint as a template:</p>
+<p>[Fill in the brackets and delete anything that isn&#x27;t true for you.]
+    
+      I am a PlayStation account holder in [STATE]. I am filing this complaint about Sony Interactive Entertainment LLC, 2207 Bridgepointe Parkway, San Mateo, CA 94404.
+    
+      On [DATE YOU GOT THE EMAIL], Sony emailed me that it was updating its PlayStation Privacy Policy, &quot;effective from September 29, 2026.&quot; That was 3 months after the policy took effect. It also said, &quot;No action is needed from you for these changes to take effect.&quot;
+    
+      The revised policy allows Sony to use personal information for &quot;developing and training artificial intelligence and machine learning models.&quot; The email describes this only as using information &quot;to develop, enhance, and optimize new technologies, such as AI powered tools and capabilities.&quot; It does not say that my personal information may be used to train AI models.
+    
+      My concerns are:
+    
+      Late notice. I was told after the change took effect, so I had no chance to object or close my account first.
+    
+      No consent. The email did not ask for my consent, and the policy treats continued use of the service as acceptance.
+    
+      No clear way out. I found no option to keep my personal information out of AI training.
+    
+      Unclear scope. The policy does not say which information may be used, or whether information collected before the change is included.
+    
+      [ADD A SENTENCE OR TWO ABOUT YOU: how long you&#x27;ve had your account, what you use it for, or what worries you most.]
+    
+      In February 2024, FTC staff wrote that it may be unfair or deceptive for a company to adopt more permissive data practices, including for AI training, and to inform consumers only through a surreptitious, retroactive amendment to its privacy policy. I believe Sony&#x27;s conduct raises that concern.
+    
+      I can provide a copy of the email.</p>
+<p>[Fill in the brackets and delete anything that isn&#x27;t true for you.]</p>
+<p>I am a PlayStation account holder in [STATE]. I am filing this complaint about Sony Interactive Entertainment LLC, 2207 Bridgepointe Parkway, San Mateo, CA 94404.</p>
+<p>On [DATE YOU GOT THE EMAIL], Sony emailed me that it was updating its PlayStation Privacy Policy, &quot;effective from September 29, 2026.&quot; That was 3 months after the policy took effect. It also said, &quot;No action is needed from you for these changes to take effect.&quot;</p>
+<p>The revised policy allows Sony to use personal information for &quot;developing and training artificial intelligence and machine learning models.&quot; The email describes this only as using information &quot;to develop, enhance, and optimize new technologies, such as AI powered tools and capabilities.&quot; It does not say that my personal information may be used to train AI models.</p>
+<p>My concerns are:</p>
+<p>Late notice. I was told after the change took effect, so I had no chance to object or close my account first.</p>
+<p>No consent. The email did not ask for my consent, and the policy treats continued use of the service as acceptance.</p>
+<p>No clear way out. I found no option to keep my personal information out of AI training.</p>
+<p>Unclear scope. The policy does not say which information may be used, or whether information collected before the change is included.</p>
+<p>[ADD A SENTENCE OR TWO ABOUT YOU: how long you&#x27;ve had your account, what you use it for, or what worries you most.]</p>
+<p>In February 2024, FTC staff wrote that it may be unfair or deceptive for a company to adopt more permissive data practices, including for AI training, and to inform consumers only through a surreptitious, retroactive amendment to its privacy policy. I believe Sony&#x27;s conduct raises that concern.</p>
+<p>I can provide a copy of the email.</p>
+<p><a href="https://www.reddit.com/r/privacy/comments/1yy3o86/sony_waited_3_months_to_tell_us_they_can_train_ai/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Google is limiting Search results for users who aren’t signed in</title>
+      <link>https://www.reddit.com/r/privacy/comments/1yn1oan/google_is_limiting_search_results_for_users_who/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/privacy/comments/1yn1oan/google_is_limiting_search_results_for_users_who/</guid>
+      <comments>https://www.reddit.com/r/privacy/comments/1yn1oan/google_is_limiting_search_results_for_users_who/</comments>
+      <pubDate>Thu, 17 Dec 2026 12:37:23 +0000</pubDate>
+      <dc:creator>u/IntellectuallyDriven</dc:creator>
+      <category>news</category>
+      <description>Google is limiting Search results for users who aren’t signed in</description>
+      <content:encoded><![CDATA[<p><a href="https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in">theverge.com</a></p>
+<p><a href="https://www.reddit.com/r/privacy/comments/1yn1oan/google_is_limiting_search_results_for_users_who/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>YouTube added a “feature” that when sending a YouTube link to someone you will automatically DM that person that same link on YouTubes messenger, if you were to post a YouTube link publicly it will essentially dox you by showing everyone who clicks your profile name. This feature is on by default.</title>
+      <link>https://www.reddit.com/r/privacy/comments/1yhhsd3/youtube_added_a_feature_that_when_sending_a/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/privacy/comments/1yhhsd3/youtube_added_a_feature_that_when_sending_a/</guid>
+      <comments>https://www.reddit.com/r/privacy/comments/1yhhsd3/youtube_added_a_feature_that_when_sending_a/</comments>
+      <pubDate>Thu, 10 Dec 2026 12:41:14 +0000</pubDate>
+      <dc:creator>u/imliterallyluci</dc:creator>
+      <category>discussion</category>
+      <description>I shared a YouTube link with a friend over Snapchat and after doing so YouTube automatically and without asking me direct messaged that same thing to her on their apps own messaging service.
+
+The second I sent the song to her I immediately receive a notification saying my YouTube message had been sent, I had no clue what it was referring to so I opened the app and saw that my profile had messaged her, I had never messaged her on YouTube beforehand, I didn’t even know her accounts name, I did now though, along with her full name.
+
+Absolutely unbelievable invasion of privacy, and to do it automatically as well, I didn’t even know YouTube had a way to message people before this.
+
+I never agreed to this specific feature, Neither did she. I never would’ve agreed to the feature. This just truly took me by surprise, really pissing me off and honestly it scared me, because I’m now thinking back to everytime in recent memory I’ve publicly linked a YouTube video, even if we only counted Reddit it’d have to be at least 15 to 20 times. How many random people have learned of my private account because of this?
+
+What’s your opinion on this? I’m actually really shocked I haven’t seen more about this online, I’m guessing that like me the majority of users have no clue what’s happening to them.
+
+GUIDE TO DISABLE THIS “FEATURE”
+
+Go to YouTube, go to your profile and open the settings menu, find the “privacy” option and open it,immediately after opening you will see “channel visibility for shared links” disable it.</description>
+      <content:encoded><![CDATA[<p>I shared a YouTube link with a friend over Snapchat and after doing so YouTube automatically and without asking me direct messaged that same thing to her on their apps own messaging service.</p>
+<p>The second I sent the song to her I immediately receive a notification saying my YouTube message had been sent, I had no clue what it was referring to so I opened the app and saw that my profile had messaged her, I had never messaged her on YouTube beforehand, I didn’t even know her accounts name, I did now though, along with her full name.</p>
+<p>Absolutely unbelievable invasion of privacy, and to do it automatically as well, I didn’t even know YouTube had a way to message people before this.</p>
+<p>I never agreed to this specific feature, Neither did she. I never would’ve agreed to the feature. This just truly took me by surprise, really pissing me off and honestly it scared me, because I’m now thinking back to everytime in recent memory I’ve publicly linked a YouTube video, even if we only counted Reddit it’d have to be at least 15 to 20 times. How many random people have learned of my private account because of this?</p>
+<p>What’s your opinion on this? I’m actually really shocked I haven’t seen more about this online, I’m guessing that like me the majority of users have no clue what’s happening to them.</p>
+<p>GUIDE TO DISABLE THIS “FEATURE”</p>
+<p>Go to YouTube, go to your profile and open the settings menu, find the “privacy” option and open it,immediately after opening you will see “channel visibility for shared links” disable it.</p>
+<p><a href="https://www.reddit.com/r/privacy/comments/1yhhsd3/youtube_added_a_feature_that_when_sending_a/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

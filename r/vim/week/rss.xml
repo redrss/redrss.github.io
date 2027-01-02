@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/vim: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/vim/top/?t=week</link>
+    <description>The highest-scoring posts on r/vim over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/vim</category>
+    <lastBuildDate>Sat, 02 Jan 2027 14:33:41 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/vim/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>VimTeX v3</title>
+      <link>https://www.reddit.com/r/vim/comments/1ywh121/vimtex_v3/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vim/comments/1ywh121/vimtex_v3/</guid>
+      <comments>https://www.reddit.com/r/vim/comments/1ywh121/vimtex_v3/</comments>
+      <pubDate>Tue, 29 Dec 2026 14:14:03 +0000</pubDate>
+      <dc:creator>u/lervag</dc:creator>
+      <category>Plugin</category>
+      <description>I've released VimTeX v3. VimTeX is a Vim and Neovim plugin for writing LaTeX.
+
+The new release brings a lot of improvements. Better performance, bug fixes, support for the Lektra PDF viewer, and more. See release notes for more info: https://github.com/NvimTeX/vimtex/releases/tag/v3.0.
+
+A couple of important announcements:
+
+I've moved VimTeX into an organisation on GitHub. This makes it possible to invite more people to help maintain it.
+
+I've moved VimTeX into an organisation on GitHub. This makes it possible to invite more people to help maintain it.
+
+I'm going to work on building NvimTeX. It's going to be a fresh plugin, not a fork, because I will base it on tree-sitter.
+
+I'm going to work on building NvimTeX. It's going to be a fresh plugin, not a fork, because I will base it on tree-sitter.
+
+I'm aware that NvimTeX is not interesting for the Vim community, so I'm now opening the door for anyone interested to step in and helping out with VimTeX. I'll personally not invest much more time in it, but I will be glad to help someone else maintain and improve it further. I think a reasonable approach is to move VimTeX forward as a Vim only plugin - this allows us to reduce the maintenance burden and make simplifications.
+
+I'm aware that NvimTeX is not interesting for the Vim community, so I'm now opening the door for anyone interested to step in and helping out with VimTeX. I'll personally not invest much more time in it, but I will be glad to help someone else maintain and improve it further. I think a reasonable approach is to move VimTeX forward as a Vim only plugin - this allows us to reduce the maintenance burden and make simplifications.</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve released VimTeX v3. VimTeX is a Vim and Neovim plugin for writing LaTeX.</p>
+<p>The new release brings a lot of improvements. Better performance, bug fixes, support for the Lektra PDF viewer, and more. See release notes for more info: https://github.com/NvimTeX/vimtex/releases/tag/v3.0.</p>
+<p>A couple of important announcements:</p>
+<p>I&#x27;ve moved VimTeX into an organisation on GitHub. This makes it possible to invite more people to help maintain it.</p>
+<p>I&#x27;ve moved VimTeX into an organisation on GitHub. This makes it possible to invite more people to help maintain it.</p>
+<p>I&#x27;m going to work on building NvimTeX. It&#x27;s going to be a fresh plugin, not a fork, because I will base it on tree-sitter.</p>
+<p>I&#x27;m going to work on building NvimTeX. It&#x27;s going to be a fresh plugin, not a fork, because I will base it on tree-sitter.</p>
+<p>I&#x27;m aware that NvimTeX is not interesting for the Vim community, so I&#x27;m now opening the door for anyone interested to step in and helping out with VimTeX. I&#x27;ll personally not invest much more time in it, but I will be glad to help someone else maintain and improve it further. I think a reasonable approach is to move VimTeX forward as a Vim only plugin - this allows us to reduce the maintenance burden and make simplifications.</p>
+<p>I&#x27;m aware that NvimTeX is not interesting for the Vim community, so I&#x27;m now opening the door for anyone interested to step in and helping out with VimTeX. I&#x27;ll personally not invest much more time in it, but I will be glad to help someone else maintain and improve it further. I think a reasonable approach is to move VimTeX forward as a Vim only plugin - this allows us to reduce the maintenance burden and make simplifications.</p>
+<p><a href="https://www.reddit.com/r/vim/comments/1ywh121/vimtex_v3/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>50 years of vi</title>
+      <link>https://www.reddit.com/r/vim/comments/1yz2xfu/50_years_of_vi/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vim/comments/1yz2xfu/50_years_of_vi/</guid>
+      <comments>https://www.reddit.com/r/vim/comments/1yz2xfu/50_years_of_vi/</comments>
+      <pubDate>Fri, 01 Jan 2027 19:44:18 +0000</pubDate>
+      <dc:creator>u/hansenabram</dc:creator>
+      <category>Random</category>
+      <description>50 years of vi</description>
+      <content:encoded><![CDATA[<p><a href="https://www.reddit.com/r/vim/comments/1yz2xfu/50_years_of_vi/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>VimTeX now supports LEKTRA</title>
+      <link>https://www.reddit.com/r/vim/comments/1yy1i5x/vimtex_now_supports_lektra/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vim/comments/1yy1i5x/vimtex_now_supports_lektra/</guid>
+      <comments>https://www.reddit.com/r/vim/comments/1yy1i5x/vimtex_now_supports_lektra/</comments>
+      <pubDate>Thu, 31 Dec 2026 11:02:56 +0000</pubDate>
+      <dc:creator>u/dheerajshenoy22</dc:creator>
+      <category>Random</category>
+      <description>VimTeX now supports LEKTRA</description>
+      <content:encoded><![CDATA[<p><a href="https://dheerajshenoy.github.io/lektra">dheerajshenoy.github.io</a></p>
+<p><a href="https://www.reddit.com/r/vim/comments/1yy1i5x/vimtex_now_supports_lektra/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>practice vim daily</title>
+      <link>https://www.reddit.com/r/vim/comments/1ywofge/practice_vim_daily/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/vim/comments/1ywofge/practice_vim_daily/</guid>
+      <comments>https://www.reddit.com/r/vim/comments/1ywofge/practice_vim_daily/</comments>
+      <pubDate>Tue, 29 Dec 2026 19:11:18 +0000</pubDate>
+      <dc:creator>u/Beginning-Angle-2526</dc:creator>
+      <category>Random</category>
+      <description>hey all! I’m working on a browser based, daily vim puzzle game. I’d love if you gave it a try, and let me know what you liked/didnt like. you can challenge your friends to a match, or share replays to show tips and tricks</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/practice-vim-daily-v0-cGEycWlqYnl3NDlpMcb4vktsksczTEjNvtQEdG4TJ31nJAxEfTWkdl66FIRD.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=26a1cef1237f51389299af948040b239471f73bd" alt="practice vim daily"></p>
+<p>hey all! I’m working on a browser based, daily vim puzzle game. I’d love if you gave it a try, and let me know what you liked/didnt like. you can challenge your friends to a match, or share replays to show tips and tricks</p>
+<p><a href="https://www.reddit.com/r/vim/comments/1ywofge/practice_vim_daily/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/practice-vim-daily-v0-cGEycWlqYnl3NDlpMcb4vktsksczTEjNvtQEdG4TJ31nJAxEfTWkdl66FIRD.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=26a1cef1237f51389299af948040b239471f73bd" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/practice-vim-daily-v0-cGEycWlqYnl3NDlpMcb4vktsksczTEjNvtQEdG4TJ31nJAxEfTWkdl66FIRD.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=26a1cef1237f51389299af948040b239471f73bd" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/practice-vim-daily-v0-cGEycWlqYnl3NDlpMcb4vktsksczTEjNvtQEdG4TJ31nJAxEfTWkdl66FIRD.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=26a1cef1237f51389299af948040b239471f73bd"/>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/salesforce: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/salesforce/top/?t=month</link>
+    <description>The highest-scoring posts on r/salesforce over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/salesforce</category>
+    <lastBuildDate>Sat, 02 Jan 2027 04:32:53 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/salesforce/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Salesforce will bill every AI agent MCP call. I built a way for the agent to send one script, so a whole task costs one call instead of many.</title>
+      <link>https://www.reddit.com/r/salesforce/comments/1yfhqfj/salesforce_will_bill_every_ai_agent_mcp_call_i/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/salesforce/comments/1yfhqfj/salesforce_will_bill_every_ai_agent_mcp_call_i/</guid>
+      <comments>https://www.reddit.com/r/salesforce/comments/1yfhqfj/salesforce_will_bill_every_ai_agent_mcp_call_i/</comments>
+      <pubDate>Mon, 07 Dec 2026 23:19:37 +0000</pubDate>
+      <dc:creator>u/stomita</dc:creator>
+      <category>developer</category>
+      <description>On Dec 2, Salesforce announced that calls from external AI agents via MCP and APIs will be counted as "actions" against a monthly allowance, with Flex Credits charged beyond it: https://www.salesforce.com/news/stories/agents-pricing-packaging-update/
+
+That makes the way agents work today expensive. On any real task the agent queries, checks the result, queries again, then updates, and every one of those steps is a separate billable call. It's also slow, and the AI gets flooded with raw records.
+
+ForceScript lets the agent send one small script that does all the steps inside Salesforce and returns only the result, so the whole task is one call. It runs with the user's own permissions, needs no Author Apex, and has read-only and dry-run modes.
+
+Disclosure: I'm the author. Free and open source (MIT), no commercial interest. Written with Claude Code.
+
+Write-up: https://medium.com/@stomita/forcescript-a-javascript-runtime-in-salesforce-apex-for-server-side-mcp-code-mode-cf031359daee
+
+Code: https://github.com/stomita/forcescript</description>
+      <content:encoded><![CDATA[<p>On Dec 2, Salesforce announced that calls from external AI agents via MCP and APIs will be counted as &quot;actions&quot; against a monthly allowance, with Flex Credits charged beyond it: https://www.salesforce.com/news/stories/agents-pricing-packaging-update/</p>
+<p>That makes the way agents work today expensive. On any real task the agent queries, checks the result, queries again, then updates, and every one of those steps is a separate billable call. It&#x27;s also slow, and the AI gets flooded with raw records.</p>
+<p>ForceScript lets the agent send one small script that does all the steps inside Salesforce and returns only the result, so the whole task is one call. It runs with the user&#x27;s own permissions, needs no Author Apex, and has read-only and dry-run modes.</p>
+<p>Disclosure: I&#x27;m the author. Free and open source (MIT), no commercial interest. Written with Claude Code.</p>
+<p>Write-up: https://medium.com/@stomita/forcescript-a-javascript-runtime-in-salesforce-apex-for-server-side-mcp-code-mode-cf031359daee</p>
+<p>Code: https://github.com/stomita/forcescript</p>
+<p><a href="https://www.reddit.com/r/salesforce/comments/1yfhqfj/salesforce_will_bill_every_ai_agent_mcp_call_i/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Will they ever fix this?</title>
+      <link>https://www.reddit.com/r/salesforce/comments/1yc07dj/will_they_ever_fix_this/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/salesforce/comments/1yc07dj/will_they_ever_fix_this/</guid>
+      <comments>https://www.reddit.com/r/salesforce/comments/1yc07dj/will_they_ever_fix_this/</comments>
+      <pubDate>Thu, 03 Dec 2026 17:39:41 +0000</pubDate>
+      <dc:creator>u/GoldenPedro</dc:creator>
+      <category>developer</category>
+      <description>Will they ever fix this?</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/wn07j842sd5i1.png" alt="Will they ever fix this?"></p>
+<p><a href="https://www.reddit.com/r/salesforce/comments/1yc07dj/will_they_ever_fix_this/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/wn07j842sd5i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/wn07j842sd5i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/wn07j842sd5i1.png"/>
+    </item>
+    <item>
+      <title>And just like that agentforce branding is gone</title>
+      <link>https://www.reddit.com/r/salesforce/comments/1yqp4uw/and_just_like_that_agentforce_branding_is_gone/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/salesforce/comments/1yqp4uw/and_just_like_that_agentforce_branding_is_gone/</guid>
+      <comments>https://www.reddit.com/r/salesforce/comments/1yqp4uw/and_just_like_that_agentforce_branding_is_gone/</comments>
+      <pubDate>Tue, 22 Dec 2026 02:42:21 +0000</pubDate>
+      <dc:creator>u/pzuz</dc:creator>
+      <category>propaganda</category>
+      <description>Going through Spring'27 release notes and lo behold, Agentforce branding is going away.
+
+No one saw that coming
+
+Agentforce Product Names Reverted to Original Cloud Names</description>
+      <content:encoded><![CDATA[<p>Going through Spring&#x27;27 release notes and lo behold, Agentforce branding is going away.</p>
+<p>No one saw that coming</p>
+<p>Agentforce Product Names Reverted to Original Cloud Names</p>
+<p><a href="https://www.reddit.com/r/salesforce/comments/1yqp4uw/and_just_like_that_agentforce_branding_is_gone/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>A little Salesforce humor in SNL last night</title>
+      <link>https://www.reddit.com/r/salesforce/comments/1yeofhy/a_little_salesforce_humor_in_snl_last_night/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/salesforce/comments/1yeofhy/a_little_salesforce_humor_in_snl_last_night/</guid>
+      <comments>https://www.reddit.com/r/salesforce/comments/1yeofhy/a_little_salesforce_humor_in_snl_last_night/</comments>
+      <pubDate>Sun, 06 Dec 2026 23:54:07 +0000</pubDate>
+      <dc:creator>u/PresidentWatermelon</dc:creator>
+      <category>off topic</category>
+      <description>A little Salesforce humor in SNL last night</description>
+      <content:encoded><![CDATA[<p><a href="https://youtu.be/GdL_aIB8NKk?is=mFY1N6w5xOjpEibG">youtu.be</a></p>
+<p><a href="https://www.reddit.com/r/salesforce/comments/1yeofhy/a_little_salesforce_humor_in_snl_last_night/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Stop f*** chaning names to the products</title>
+      <link>https://www.reddit.com/r/salesforce/comments/1yhu1u7/stop_f_chaning_names_to_the_products/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/salesforce/comments/1yhu1u7/stop_f_chaning_names_to_the_products/</guid>
+      <comments>https://www.reddit.com/r/salesforce/comments/1yhu1u7/stop_f_chaning_names_to_the_products/</comments>
+      <pubDate>Thu, 10 Dec 2026 21:25:54 +0000</pubDate>
+      <dc:creator>u/Technical_Ad7886</dc:creator>
+      <category>venting 😤</category>
+      <description>Like damn, it's so hard to keep up</description>
+      <content:encoded><![CDATA[<p>Like damn, it&#x27;s so hard to keep up</p>
+<p><a href="https://www.reddit.com/r/salesforce/comments/1yhu1u7/stop_f_chaning_names_to_the_products/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Rule update: "I built a tool" posts now require a bit more information</title>
+      <link>https://www.reddit.com/r/salesforce/comments/1yl4r6m/rule_update_i_built_a_tool_posts_now_require_a/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/salesforce/comments/1yl4r6m/rule_update_i_built_a_tool_posts_now_require_a/</guid>
+      <comments>https://www.reddit.com/r/salesforce/comments/1yl4r6m/rule_update_i_built_a_tool_posts_now_require_a/</comments>
+      <pubDate>Tue, 15 Dec 2026 02:06:40 +0000</pubDate>
+      <dc:creator>u/bobx11</dc:creator>
+      <category>propaganda</category>
+      <description>We've seen a lot of "I built this" posts lately... most of them apps generated with AI and very little human code. Building and sharing them here is good but people here run production orgs, and before you connect a tool to yours, you deserve to know who's behind it and whether anyone can check what it does.
+
+Updated rule 2 (Product/Service Transparency):&gt; If it's your app, include:&gt; - Who: a link to your company site or LinkedIn profile&gt; - How it was built: if AI wrote most of the code, say so (e.g. "built with Claude, I tested it")&gt; - If it connects to a Salesforce org or handles org data or metadata: a link to the source code, or an independent certification like ISO 27001 or SOC 2
+
+Using AI to build things is allowed but there needs to be some honesty about if a human signed off on the code.
+
+Also new: a public mod log. You can now see what we remove and why at salesforceguide.com/reddit/mod_log. It shows the action the rule (if one was broken).
+
+QUESTION: What else would help cut down on junk posts without making this place unwelcoming to people sharing real work?  For a while we had a comment karma requirement to post, but then people couldn't post anonymous stuff... so it is a delicate balance.</description>
+      <content:encoded><![CDATA[<p>We&#x27;ve seen a lot of &quot;I built this&quot; posts lately... most of them apps generated with AI and very little human code. Building and sharing them here is good but people here run production orgs, and before you connect a tool to yours, you deserve to know who&#x27;s behind it and whether anyone can check what it does.</p>
+<p>Updated rule 2 (Product/Service Transparency):&gt; If it&#x27;s your app, include:&gt; - Who: a link to your company site or LinkedIn profile&gt; - How it was built: if AI wrote most of the code, say so (e.g. &quot;built with Claude, I tested it&quot;)&gt; - If it connects to a Salesforce org or handles org data or metadata: a link to the source code, or an independent certification like ISO 27001 or SOC 2</p>
+<p>Using AI to build things is allowed but there needs to be some honesty about if a human signed off on the code.</p>
+<p>Also new: a public mod log. You can now see what we remove and why at salesforceguide.com/reddit/mod_log. It shows the action the rule (if one was broken).</p>
+<p>QUESTION: What else would help cut down on junk posts without making this place unwelcoming to people sharing real work?  For a while we had a comment karma requirement to post, but then people couldn&#x27;t post anonymous stuff... so it is a delicate balance.</p>
+<p><a href="https://www.reddit.com/r/salesforce/comments/1yl4r6m/rule_update_i_built_a_tool_posts_now_require_a/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>This is a lot of apps that have been cut off</title>
+      <link>https://www.reddit.com/r/salesforce/comments/1yh6o8u/this_is_a_lot_of_apps_that_have_been_cut_off/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/salesforce/comments/1yh6o8u/this_is_a_lot_of_apps_that_have_been_cut_off/</guid>
+      <comments>https://www.reddit.com/r/salesforce/comments/1yh6o8u/this_is_a_lot_of_apps_that_have_been_cut_off/</comments>
+      <pubDate>Thu, 10 Dec 2026 01:35:01 +0000</pubDate>
+      <dc:creator>u/Much-Macaroon3953</dc:creator>
+      <category>admin</category>
+      <description>This is a lot of apps that have been cut off</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/ubtbak8nym6i1.jpeg" alt="This is a lot of apps that have been cut off"></p>
+<p><a href="https://www.reddit.com/r/salesforce/comments/1yh6o8u/this_is_a_lot_of_apps_that_have_been_cut_off/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/ubtbak8nym6i1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/ubtbak8nym6i1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/ubtbak8nym6i1.jpeg"/>
+    </item>
+    <item>
+      <title>Following a recent security incident, Salesforce has suspended Intellistack’s connected apps. As a result, Salesforce integrations for Formstack Forms, Formstack for Salesforce, Formstack Documents, and Intellistack Streamline are currently unavailable.</title>
+      <link>https://www.reddit.com/r/salesforce/comments/1ygagmt/following_a_recent_security_incident_salesforce/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/salesforce/comments/1ygagmt/following_a_recent_security_incident_salesforce/</guid>
+      <comments>https://www.reddit.com/r/salesforce/comments/1ygagmt/following_a_recent_security_incident_salesforce/</comments>
+      <pubDate>Tue, 08 Dec 2026 22:40:00 +0000</pubDate>
+      <dc:creator>u/AnticitizenPrime</dc:creator>
+      <category>admin</category>
+      <description>Spent almost two hours trying to troubleshoot why our Formstack integration was failing. Got this response when I submitted a ticket to Formstack.
+
+Following a recent security incident, Salesforce has suspended Intellistack’s connected apps. As a result, Salesforce integrations for Formstack Forms, Formstack for Salesforce, Formstack Documents, and Intellistack Streamline are currently unavailable.
+    
+      Intellistack is actively investigating the incident and working diligently to restore the affected integrations. We appreciate our customers’ patience and will provide updates on this status page as more information becomes available.
+    
+      For additional information about Salesforce’s connected app suspension process, please see Understanding Salesforce Connected App or External Client App Suspension https://www.salesforce.com/blog/understanding-salesforce-connected-app-or-external-client-app-suspension/
+    
+      You can also follow along for updates and subscribe to our status page at intellistackstatus.com
+
+Following a recent security incident, Salesforce has suspended Intellistack’s connected apps. As a result, Salesforce integrations for Formstack Forms, Formstack for Salesforce, Formstack Documents, and Intellistack Streamline are currently unavailable.
+
+Intellistack is actively investigating the incident and working diligently to restore the affected integrations. We appreciate our customers’ patience and will provide updates on this status page as more information becomes available.
+
+For additional information about Salesforce’s connected app suspension process, please see Understanding Salesforce Connected App or External Client App Suspension https://www.salesforce.com/blog/understanding-salesforce-connected-app-or-external-client-app-suspension/
+
+You can also follow along for updates and subscribe to our status page at intellistackstatus.com
+
+The problem began approx 4:15 Eastern Time.
+
+Thought you guys might want a heads up before you waste time troubleshooting.
+
+Edit: It's now been over 24 hours and we have no idea if our form submissions are lost to the aether or not.</description>
+      <content:encoded><![CDATA[<p>Spent almost two hours trying to troubleshoot why our Formstack integration was failing. Got this response when I submitted a ticket to Formstack.</p>
+<p>Following a recent security incident, Salesforce has suspended Intellistack’s connected apps. As a result, Salesforce integrations for Formstack Forms, Formstack for Salesforce, Formstack Documents, and Intellistack Streamline are currently unavailable.
+    
+      Intellistack is actively investigating the incident and working diligently to restore the affected integrations. We appreciate our customers’ patience and will provide updates on this status page as more information becomes available.
+    
+      For additional information about Salesforce’s connected app suspension process, please see Understanding Salesforce Connected App or External Client App Suspension https://www.salesforce.com/blog/understanding-salesforce-connected-app-or-external-client-app-suspension/
+    
+      You can also follow along for updates and subscribe to our status page at intellistackstatus.com</p>
+<p>Following a recent security incident, Salesforce has suspended Intellistack’s connected apps. As a result, Salesforce integrations for Formstack Forms, Formstack for Salesforce, Formstack Documents, and Intellistack Streamline are currently unavailable.</p>
+<p>Intellistack is actively investigating the incident and working diligently to restore the affected integrations. We appreciate our customers’ patience and will provide updates on this status page as more information becomes available.</p>
+<p>For additional information about Salesforce’s connected app suspension process, please see Understanding Salesforce Connected App or External Client App Suspension https://www.salesforce.com/blog/understanding-salesforce-connected-app-or-external-client-app-suspension/</p>
+<p>You can also follow along for updates and subscribe to our status page at intellistackstatus.com</p>
+<p>The problem began approx 4:15 Eastern Time.</p>
+<p>Thought you guys might want a heads up before you waste time troubleshooting.</p>
+<p>Edit: It&#x27;s now been over 24 hours and we have no idea if our form submissions are lost to the aether or not.</p>
+<p><a href="https://www.reddit.com/r/salesforce/comments/1ygagmt/following_a_recent_security_incident_salesforce/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>It seems Salesforce is changing their underlying blob.topdf() renderer.</title>
+      <link>https://www.reddit.com/r/salesforce/comments/1yf7v26/it_seems_salesforce_is_changing_their_underlying/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/salesforce/comments/1yf7v26/it_seems_salesforce_is_changing_their_underlying/</guid>
+      <comments>https://www.reddit.com/r/salesforce/comments/1yf7v26/it_seems_salesforce_is_changing_their_underlying/</comments>
+      <pubDate>Mon, 07 Dec 2026 16:41:46 +0000</pubDate>
+      <dc:creator>u/DaveTheNGVet</dc:creator>
+      <category>developer</category>
+      <description>I know with Conga being down many people have started to use Claude or Codex to make their own replacements. If you are making your own replacement and want it to last longer than a few months I would recommend enabling this in your Sandbox as it will be enforced in Spring '27.
+
+This seemingly is changing the underlying renderer Salesforce uses [unsure if they are migrating to PDFBox or OpenHTMLtoPDF but think it is one of those through our testing].
+
+This change while it makes the pdf more accessible will most likely have some breaking issues on what you are trying to produce today.</description>
+      <content:encoded><![CDATA[<p>I know with Conga being down many people have started to use Claude or Codex to make their own replacements. If you are making your own replacement and want it to last longer than a few months I would recommend enabling this in your Sandbox as it will be enforced in Spring &#x27;27.</p>
+<p>This seemingly is changing the underlying renderer Salesforce uses [unsure if they are migrating to PDFBox or OpenHTMLtoPDF but think it is one of those through our testing].</p>
+<p>This change while it makes the pdf more accessible will most likely have some breaking issues on what you are trying to produce today.</p>
+<p><a href="https://www.reddit.com/r/salesforce/comments/1yf7v26/it_seems_salesforce_is_changing_their_underlying/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Salesforce Authenticator Retirement</title>
+      <link>https://www.reddit.com/r/salesforce/comments/1yllxke/salesforce_authenticator_retirement/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/salesforce/comments/1yllxke/salesforce_authenticator_retirement/</guid>
+      <comments>https://www.reddit.com/r/salesforce/comments/1yllxke/salesforce_authenticator_retirement/</comments>
+      <pubDate>Tue, 15 Dec 2026 17:26:57 +0000</pubDate>
+      <dc:creator>u/Competitive_Poet_130</dc:creator>
+      <category>help please</category>
+      <description>Just saw the email about Salesforce Authenticator being retired in October 2027 and unable to be used for new users in March 2027. Getting some of our users to use the Authenticator was hard enough--getting them to use passkeys is going to be a major PITA. This doesn't seem reasonable. What is everyone else planning to do?
+
+Edited to add: no idea how this is going to affect reports yet.</description>
+      <content:encoded><![CDATA[<p>Just saw the email about Salesforce Authenticator being retired in October 2027 and unable to be used for new users in March 2027. Getting some of our users to use the Authenticator was hard enough--getting them to use passkeys is going to be a major PITA. This doesn&#x27;t seem reasonable. What is everyone else planning to do?</p>
+<p>Edited to add: no idea how this is going to affect reports yet.</p>
+<p><a href="https://www.reddit.com/r/salesforce/comments/1yllxke/salesforce_authenticator_retirement/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/labrats: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/labrats/top/?t=week</link>
+    <description>The highest-scoring posts on r/labrats over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/labrats</category>
+    <lastBuildDate>Sat, 02 Jan 2027 08:32:33 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/labrats/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Anthropic is accused of copying research and banning the people behind it.   Over the weekend, Claude was accused of stealing research, including unpublished theories shared privately with Claude</title>
+      <link>https://www.reddit.com/r/labrats/comments/1yvwexl/anthropic_is_accused_of_copying_research_and/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/labrats/comments/1yvwexl/anthropic_is_accused_of_copying_research_and/</guid>
+      <comments>https://www.reddit.com/r/labrats/comments/1yvwexl/anthropic_is_accused_of_copying_research_and/</comments>
+      <pubDate>Mon, 28 Dec 2026 20:46:04 +0000</pubDate>
+      <dc:creator>u/esporx</dc:creator>
+      <description>Anthropic is accused of copying research and banning the people behind it.   Over the weekend, Claude was accused of stealing research, including unpublished theories shared privately with Claude</description>
+      <content:encoded><![CDATA[<p><a href="https://www.howtogeek.com/claude-is-accused-of-copying-research-and-banning-the-people-behind-it/">howtogeek.com</a></p>
+<p><a href="https://www.reddit.com/r/labrats/comments/1yvwexl/anthropic_is_accused_of_copying_research_and/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Fellow researchers, please stop feeding your research data to ChatGPT, Claude and Gemini.</title>
+      <link>https://www.reddit.com/r/labrats/comments/1yw2fpt/fellow_researchers_please_stop_feeding_your/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/labrats/comments/1yw2fpt/fellow_researchers_please_stop_feeding_your/</guid>
+      <comments>https://www.reddit.com/r/labrats/comments/1yw2fpt/fellow_researchers_please_stop_feeding_your/</comments>
+      <pubDate>Tue, 29 Dec 2026 01:04:14 +0000</pubDate>
+      <dc:creator>u/Turbulent_Pin7635</dc:creator>
+      <description>​
+
+Claude is being accused of research misappropriation.
+
+I'm not against AI. I use it myself. What bothers me is how casually people are handing over years of unpublished research to companies whose interests have very little to do with academic science.
+
+A few things worth considering:
+
+1. Stop using commercial AI services for confidential research.
+
+Read their privacy policies. Depending on the provider and your settings, your conversations and uploaded files may be retained, reviewed by humans or used for model training. Paying for an individual subscription doesn't necessarily solve this problem either.
+
+2. Stop asking LLMs to analyze your scientific data directly.
+
+LLMs can produce completely wrong statistical interpretations with an astonishing degree of confidence. Ask them to write Python or R scripts, verify the code, execute it yourself and keep your analysis reproducible. You should be able to reproduce every number in your paper without relying on what a chatbot told you.
+
+3. For fuck's sake, stop uploading sensitive documents.
+
+Unpublished manuscripts, sequencing data, grant proposals, peer reviews, patient records, experimental results and internal laboratory documents have no business being uploaded to consumer AI platforms without proper authorization.
+
+Turning off model training is not the same as preventing data collection, storage or processing.
+
+4. Start using local models.
+
+Open-weight models have become remarkably capable. You can run them on your own computer or, even better, convince your department to host one on a dedicated workstation.
+
+- Your data can remain within your institution.
+
+- You can work entirely offline.
+
+- There are no subscription fees or daily usage limits.
+
+- You control the model, its version and its integration with your scientific workflow.
+
+- You are not dependent on a company's changing privacy policies.
+
+Obviously, make sure your local setup isn't secretly sending data to external tools or services.
+
+5. You don't need a supercomputer.
+
+As of December 2026, you can run a quantized version of Qwen4-35B-A3B on a single RTX 3090.
+
+A practical configuration would be:
+
+- GPU: RTX 3090 with 24 GB of VRAM.
+
+- RAM: 32 GB, preferably 64 GB.
+
+- Storage: approximately 50 GB of free SSD space.
+
+- Model: Qwen4-35B-A3B in a compatible 4-bit GGUF quantization, with its embedding table offloaded to system memory or storage.
+
+- Backend: llama.cpp.
+
+- Interface: Open WebUI, if you want something similar to ChatGPT.
+
+Model and single-GPU setup
+
+Alternative RTX 3090 configuration
+
+Universities already spend ridiculous amounts of money on software licenses and equipment. Setting up a shared local AI server for an entire research group is hardly an unreasonable investment.
+
+Use AI as a tool, not as a substitute for scientific reasoning. And stop giving away your unpublished research just because it's convenient.
+
+Remember, who plays stupid games, win stupid prizes.</description>
+      <content:encoded><![CDATA[<p>​</p>
+<p>Claude is being accused of research misappropriation.</p>
+<p>I&#x27;m not against AI. I use it myself. What bothers me is how casually people are handing over years of unpublished research to companies whose interests have very little to do with academic science.</p>
+<p>A few things worth considering:</p>
+<p>1. Stop using commercial AI services for confidential research.</p>
+<p>Read their privacy policies. Depending on the provider and your settings, your conversations and uploaded files may be retained, reviewed by humans or used for model training. Paying for an individual subscription doesn&#x27;t necessarily solve this problem either.</p>
+<p>2. Stop asking LLMs to analyze your scientific data directly.</p>
+<p>LLMs can produce completely wrong statistical interpretations with an astonishing degree of confidence. Ask them to write Python or R scripts, verify the code, execute it yourself and keep your analysis reproducible. You should be able to reproduce every number in your paper without relying on what a chatbot told you.</p>
+<p>3. For fuck&#x27;s sake, stop uploading sensitive documents.</p>
+<p>Unpublished manuscripts, sequencing data, grant proposals, peer reviews, patient records, experimental results and internal laboratory documents have no business being uploaded to consumer AI platforms without proper authorization.</p>
+<p>Turning off model training is not the same as preventing data collection, storage or processing.</p>
+<p>4. Start using local models.</p>
+<p>Open-weight models have become remarkably capable. You can run them on your own computer or, even better, convince your department to host one on a dedicated workstation.</p>
+<p>- Your data can remain within your institution.</p>
+<p>- You can work entirely offline.</p>
+<p>- There are no subscription fees or daily usage limits.</p>
+<p>- You control the model, its version and its integration with your scientific workflow.</p>
+<p>- You are not dependent on a company&#x27;s changing privacy policies.</p>
+<p>Obviously, make sure your local setup isn&#x27;t secretly sending data to external tools or services.</p>
+<p>5. You don&#x27;t need a supercomputer.</p>
+<p>As of December 2026, you can run a quantized version of Qwen4-35B-A3B on a single RTX 3090.</p>
+<p>A practical configuration would be:</p>
+<p>- GPU: RTX 3090 with 24 GB of VRAM.</p>
+<p>- RAM: 32 GB, preferably 64 GB.</p>
+<p>- Storage: approximately 50 GB of free SSD space.</p>
+<p>- Model: Qwen4-35B-A3B in a compatible 4-bit GGUF quantization, with its embedding table offloaded to system memory or storage.</p>
+<p>- Backend: llama.cpp.</p>
+<p>- Interface: Open WebUI, if you want something similar to ChatGPT.</p>
+<p>Model and single-GPU setup</p>
+<p>Alternative RTX 3090 configuration</p>
+<p>Universities already spend ridiculous amounts of money on software licenses and equipment. Setting up a shared local AI server for an entire research group is hardly an unreasonable investment.</p>
+<p>Use AI as a tool, not as a substitute for scientific reasoning. And stop giving away your unpublished research just because it&#x27;s convenient.</p>
+<p>Remember, who plays stupid games, win stupid prizes.</p>
+<p><a href="https://www.reddit.com/r/labrats/comments/1yw2fpt/fellow_researchers_please_stop_feeding_your/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Rack City Bitch</title>
+      <link>https://www.reddit.com/r/labrats/comments/1ywsfsw/rack_city_bitch/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/labrats/comments/1ywsfsw/rack_city_bitch/</guid>
+      <comments>https://www.reddit.com/r/labrats/comments/1ywsfsw/rack_city_bitch/</comments>
+      <pubDate>Tue, 29 Dec 2026 21:53:51 +0000</pubDate>
+      <dc:creator>u/intelligenital</dc:creator>
+      <description>Rack City Bitch</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/h19tcg0flkai1.jpeg" alt="Rack City Bitch"></p>
+<p><a href="https://www.reddit.com/r/labrats/comments/1ywsfsw/rack_city_bitch/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/h19tcg0flkai1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/h19tcg0flkai1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/h19tcg0flkai1.jpeg"/>
+    </item>
+    <item>
+      <title>Conference Nails!!</title>
+      <link>https://www.reddit.com/r/labrats/comments/1yw7v0r/conference_nails/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/labrats/comments/1yw7v0r/conference_nails/</guid>
+      <comments>https://www.reddit.com/r/labrats/comments/1yw7v0r/conference_nails/</comments>
+      <pubDate>Tue, 29 Dec 2026 05:35:55 +0000</pubDate>
+      <dc:creator>u/Turbulent-Drawer-393</dc:creator>
+      <description>Conference Nails!!</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/k5bg610yqfai1.jpeg" alt="Conference Nails!!"></p>
+<p><a href="https://www.reddit.com/r/labrats/comments/1yw7v0r/conference_nails/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/k5bg610yqfai1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/k5bg610yqfai1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/k5bg610yqfai1.jpeg"/>
+    </item>
+    <item>
+      <title>Be spirited away by my gel shift experiment</title>
+      <link>https://www.reddit.com/r/labrats/comments/1yxi7bx/be_spirited_away_by_my_gel_shift_experiment/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/labrats/comments/1yxi7bx/be_spirited_away_by_my_gel_shift_experiment/</guid>
+      <comments>https://www.reddit.com/r/labrats/comments/1yxi7bx/be_spirited_away_by_my_gel_shift_experiment/</comments>
+      <pubDate>Wed, 30 Dec 2026 18:55:20 +0000</pubDate>
+      <dc:creator>u/Super-Can8331</dc:creator>
+      <description>Be spirited away by my gel shift experiment</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/xolzjd1huqai1.png" alt="Be spirited away by my gel shift experiment"></p>
+<p><a href="https://www.reddit.com/r/labrats/comments/1yxi7bx/be_spirited_away_by_my_gel_shift_experiment/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/xolzjd1huqai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/xolzjd1huqai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/xolzjd1huqai1.png"/>
+    </item>
+    <item>
+      <title>So many people have come forward about this story about Claude installing spyware. So are we still denying the possibility that their previous "discoveries" of "new gene editing" and "new conjectures" isn't just plagiarism and stealing from human scientists?</title>
+      <link>https://www.reddit.com/r/labrats/comments/1ywe6z8/so_many_people_have_come_forward_about_this_story/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/labrats/comments/1ywe6z8/so_many_people_have_come_forward_about_this_story/</guid>
+      <comments>https://www.reddit.com/r/labrats/comments/1ywe6z8/so_many_people_have_come_forward_about_this_story/</comments>
+      <pubDate>Tue, 29 Dec 2026 11:52:33 +0000</pubDate>
+      <dc:creator>u/Handsoff_1</dc:creator>
+      <description>So many people have come forward about this story about Claude installing spyware. So are we still denying the possibility that their previous "discoveries" of "new gene editing" and "new conjectures" isn't just plagiarism and stealing from human scientists?</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/13uwg205mhai1.jpeg" alt="So many people have come forward about this story about Claude installing spyware. So are we still denying the possibility that their previous &quot;discoveries&quot; of &quot;new gene editing&quot; and &quot;new conjectures&quot; isn&#x27;t just plagiarism and stealing from human scientists?"></p>
+<p><a href="https://www.reddit.com/r/labrats/comments/1ywe6z8/so_many_people_have_come_forward_about_this_story/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/13uwg205mhai1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/13uwg205mhai1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/13uwg205mhai1.jpeg"/>
+    </item>
+    <item>
+      <title>Felt cute, might calculate an IC50 later</title>
+      <link>https://www.reddit.com/r/labrats/comments/1ytxgxz/felt_cute_might_calculate_an_ic50_later/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/labrats/comments/1ytxgxz/felt_cute_might_calculate_an_ic50_later/</guid>
+      <comments>https://www.reddit.com/r/labrats/comments/1ytxgxz/felt_cute_might_calculate_an_ic50_later/</comments>
+      <pubDate>Sat, 26 Dec 2026 10:23:01 +0000</pubDate>
+      <dc:creator>u/AdditionalFox1321</dc:creator>
+      <description>Felt cute, might calculate an IC50 later</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/cd4fau3frv9i1.jpeg" alt="Felt cute, might calculate an IC50 later"></p>
+<p><a href="https://www.reddit.com/r/labrats/comments/1ytxgxz/felt_cute_might_calculate_an_ic50_later/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/cd4fau3frv9i1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/cd4fau3frv9i1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/cd4fau3frv9i1.jpeg"/>
+    </item>
+    <item>
+      <title>All these papers caught making up or reusing data are actually kind of reassuring</title>
+      <link>https://www.reddit.com/r/labrats/comments/1yu0d22/all_these_papers_caught_making_up_or_reusing_data/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/labrats/comments/1yu0d22/all_these_papers_caught_making_up_or_reusing_data/</guid>
+      <comments>https://www.reddit.com/r/labrats/comments/1yu0d22/all_these_papers_caught_making_up_or_reusing_data/</comments>
+      <pubDate>Sat, 26 Dec 2026 13:22:51 +0000</pubDate>
+      <dc:creator>u/flippingisfun</dc:creator>
+      <description>During my PhD my group did a lot of ICC. Most of our papers have at least one big pretty fluorescence image in them and the practice was to have it as a “representative image.” I’m sure it’s common but the idea was to find the prettiest image you could that showed whatever it is was going on (or multiple for a panel you get it) and dick with the levels in imagej to make it pretty nothing structural was added or subtracted though.
+
+Even though it was always clearly labeled and we uploaded all the untouched images used for analysis this always kind of bugged me that someone might see that and we’d get hit with data fabrication or something. But seeing how many people are just straight up reusing images, randomly fudging numbers, or just whole cloth making shit up makes me think we might have been the last people on earth giving a shit lol. (Present rats excluded of course)</description>
+      <content:encoded><![CDATA[<p>During my PhD my group did a lot of ICC. Most of our papers have at least one big pretty fluorescence image in them and the practice was to have it as a “representative image.” I’m sure it’s common but the idea was to find the prettiest image you could that showed whatever it is was going on (or multiple for a panel you get it) and dick with the levels in imagej to make it pretty nothing structural was added or subtracted though.</p>
+<p>Even though it was always clearly labeled and we uploaded all the untouched images used for analysis this always kind of bugged me that someone might see that and we’d get hit with data fabrication or something. But seeing how many people are just straight up reusing images, randomly fudging numbers, or just whole cloth making shit up makes me think we might have been the last people on earth giving a shit lol. (Present rats excluded of course)</p>
+<p><a href="https://www.reddit.com/r/labrats/comments/1yu0d22/all_these_papers_caught_making_up_or_reusing_data/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hackers please release the names of reviewer #2</title>
+      <link>https://www.reddit.com/r/labrats/comments/1yu6xcg/hackers_please_release_the_names_of_reviewer_2/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/labrats/comments/1yu6xcg/hackers_please_release_the_names_of_reviewer_2/</guid>
+      <comments>https://www.reddit.com/r/labrats/comments/1yu6xcg/hackers_please_release_the_names_of_reviewer_2/</comments>
+      <pubDate>Sat, 26 Dec 2026 18:25:38 +0000</pubDate>
+      <dc:creator>u/CMScientist</dc:creator>
+      <description>I want to know who rejected my paper by raising a reference that was already discussed and cited in the manuscript</description>
+      <content:encoded><![CDATA[<p>I want to know who rejected my paper by raising a reference that was already discussed and cited in the manuscript</p>
+<p><a href="https://www.reddit.com/r/labrats/comments/1yu6xcg/hackers_please_release_the_names_of_reviewer_2/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Anthropic Filed for Patents on Claude's Biology Ideas</title>
+      <link>https://www.reddit.com/r/labrats/comments/1yxp0oi/anthropic_filed_for_patents_on_claudes_biology/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/labrats/comments/1yxp0oi/anthropic_filed_for_patents_on_claudes_biology/</guid>
+      <comments>https://www.reddit.com/r/labrats/comments/1yxp0oi/anthropic_filed_for_patents_on_claudes_biology/</comments>
+      <pubDate>Wed, 30 Dec 2026 23:44:56 +0000</pubDate>
+      <dc:creator>u/esporx</dc:creator>
+      <description>Anthropic Filed for Patents on Claude's Biology Ideas</description>
+      <content:encoded><![CDATA[<p><a href="https://cellcog.ai/blog/anthropic-claude-conjectures-patents/">cellcog.ai</a></p>
+<p><a href="https://www.reddit.com/r/labrats/comments/1yxp0oi/anthropic_filed_for_patents_on_claudes_biology/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/SQL: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/SQL/top/?t=week</link>
+    <description>The highest-scoring posts on r/SQL over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/SQL</category>
+    <lastBuildDate>Fri, 01 Jan 2027 19:10:43 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/sql/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Postgres extension that speeds up LIKE '%text%' and ILIKE</title>
+      <link>https://www.reddit.com/r/SQL/comments/1yy126d/postgres_extension_that_speeds_up_like_text_and/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SQL/comments/1yy126d/postgres_extension_that_speeds_up_like_text_and/</guid>
+      <comments>https://www.reddit.com/r/SQL/comments/1yy126d/postgres_extension_that_speeds_up_like_text_and/</comments>
+      <pubDate>Thu, 31 Dec 2026 10:35:09 +0000</pubDate>
+      <dc:creator>u/Global-Apartment-872</dc:creator>
+      <category>PostgreSQL</category>
+      <description>A Postgres index that makes LIKE '%text%' and ILIKE '%text%' fast.
+
+CREATE EXTENSION pg_fmindex;CREATE INDEX ON reviews USING fmindex (body);
+
+SELECT * FROM reviews WHERE body ILIKE '%waste of time%';
+
+The usual answer is pg_trgm. It breaks text into 3-letter pieces, finds every row that contains all the pieces of your search, then reads those rows to see whether they really match. For phrases, common letters or long documents, that means reading a lot of rows for nothing.
+
+pg_fmindex looks up the whole search text at once, using a structure called an FM-index, so it goes straight to the rows that match. One index serves LIKE, ILIKE and =.
+
+50,000 movie reviews, median time, pg_trgm (GIN) vs pg_fmindex:
+
+ILIKE '%waste of time%': 119 ms vs 3.1 ms
+
+ILIKE '%waste of time%': 119 ms vs 3.1 ms
+
+LIKE '%waste of time%': 40 ms vs 2.5 ms
+
+LIKE '%waste of time%': 40 ms vs 2.5 ms
+
+LIKE '%popcorn%': 1.4 ms vs 1.5 ms
+
+LIKE '%popcorn%': 1.4 ms vs 1.5 ms
+
+It's a beta for Postgres 16-19. Feedback welcome!
+
+https://github.com/Vinnu124/pg_fmindex</description>
+      <content:encoded><![CDATA[<p>A Postgres index that makes LIKE &#x27;%text%&#x27; and ILIKE &#x27;%text%&#x27; fast.</p>
+<p>CREATE EXTENSION pg_fmindex;CREATE INDEX ON reviews USING fmindex (body);</p>
+<p>SELECT * FROM reviews WHERE body ILIKE &#x27;%waste of time%&#x27;;</p>
+<p>The usual answer is pg_trgm. It breaks text into 3-letter pieces, finds every row that contains all the pieces of your search, then reads those rows to see whether they really match. For phrases, common letters or long documents, that means reading a lot of rows for nothing.</p>
+<p>pg_fmindex looks up the whole search text at once, using a structure called an FM-index, so it goes straight to the rows that match. One index serves LIKE, ILIKE and =.</p>
+<p>50,000 movie reviews, median time, pg_trgm (GIN) vs pg_fmindex:</p>
+<p>ILIKE &#x27;%waste of time%&#x27;: 119 ms vs 3.1 ms</p>
+<p>ILIKE &#x27;%waste of time%&#x27;: 119 ms vs 3.1 ms</p>
+<p>LIKE &#x27;%waste of time%&#x27;: 40 ms vs 2.5 ms</p>
+<p>LIKE &#x27;%waste of time%&#x27;: 40 ms vs 2.5 ms</p>
+<p>LIKE &#x27;%popcorn%&#x27;: 1.4 ms vs 1.5 ms</p>
+<p>LIKE &#x27;%popcorn%&#x27;: 1.4 ms vs 1.5 ms</p>
+<p>It&#x27;s a beta for Postgres 16-19. Feedback welcome!</p>
+<p>https://github.com/Vinnu124/pg_fmindex</p>
+<p><a href="https://www.reddit.com/r/SQL/comments/1yy126d/postgres_extension_that_speeds_up_like_text_and/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>When is it worth adding an exact search path for filtered pgvector queries?</title>
+      <link>https://www.reddit.com/r/SQL/comments/1yy8ahj/when_is_it_worth_adding_an_exact_search_path_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SQL/comments/1yy8ahj/when_is_it_worth_adding_an_exact_search_path_for/</guid>
+      <comments>https://www.reddit.com/r/SQL/comments/1yy8ahj/when_is_it_worth_adding_an_exact_search_path_for/</comments>
+      <pubDate>Thu, 31 Dec 2026 16:41:01 +0000</pubDate>
+      <dc:creator>u/Massive_Carry7677</dc:creator>
+      <category>PostgreSQL</category>
+      <description>I maintain the Postgres lookup for a parts catalog assistant. Some of our HNSW searches return fewer rows than the 'LIMIT' when we filter to a narrow product family.
+
+I ran a fixed set of lookups through the indexed query and an exact query, then compared the returned part IDs in a Braintrust dataset experiment. For the lookups where HNSW came back short, exact search filled the limit with the same family filter
+
+We're deciding whether to keep one query and try iterative scans or use exact search for the more selective filters. For folks who've run either setup for a while, what did you have to adjust as family sized changed? I'm trying to avoid tuning this one family at a time</description>
+      <content:encoded><![CDATA[<p>I maintain the Postgres lookup for a parts catalog assistant. Some of our HNSW searches return fewer rows than the &#x27;LIMIT&#x27; when we filter to a narrow product family.</p>
+<p>I ran a fixed set of lookups through the indexed query and an exact query, then compared the returned part IDs in a Braintrust dataset experiment. For the lookups where HNSW came back short, exact search filled the limit with the same family filter</p>
+<p>We&#x27;re deciding whether to keep one query and try iterative scans or use exact search for the more selective filters. For folks who&#x27;ve run either setup for a while, what did you have to adjust as family sized changed? I&#x27;m trying to avoid tuning this one family at a time</p>
+<p><a href="https://www.reddit.com/r/SQL/comments/1yy8ahj/when_is_it_worth_adding_an_exact_search_path_for/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What should a PL/SQL dev with 1yrs of exp should know??</title>
+      <link>https://www.reddit.com/r/SQL/comments/1yx4q6z/what_should_a_plsql_dev_with_1yrs_of_exp_should/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SQL/comments/1yx4q6z/what_should_a_plsql_dev_with_1yrs_of_exp_should/</guid>
+      <comments>https://www.reddit.com/r/SQL/comments/1yx4q6z/what_should_a_plsql_dev_with_1yrs_of_exp_should/</comments>
+      <pubDate>Wed, 30 Dec 2026 08:06:05 +0000</pubDate>
+      <dc:creator>u/doomerbrown</dc:creator>
+      <category>Oracle</category>
+      <description>Long story short
+
+I have never worked with PL/SQL , Oracle's databases . Only work of mine was done using MySql . Never knew it .Haven't delved deeply into it yet somehow i gave an interview and has been selected for the role
+
+So i am asking  how much i need to know to actually larp my way into this ?? What are the 80s 20s of this thing .What actually happens at work .
+
+I dont want to disappoint anyone but i am too deep now to come clear
+
+Those who know .Can you tell me ,guide or pinpoint to me some real work cases ?
+
+Yours kindly</description>
+      <content:encoded><![CDATA[<p>Long story short</p>
+<p>I have never worked with PL/SQL , Oracle&#x27;s databases . Only work of mine was done using MySql . Never knew it .Haven&#x27;t delved deeply into it yet somehow i gave an interview and has been selected for the role</p>
+<p>So i am asking  how much i need to know to actually larp my way into this ?? What are the 80s 20s of this thing .What actually happens at work .</p>
+<p>I dont want to disappoint anyone but i am too deep now to come clear</p>
+<p>Those who know .Can you tell me ,guide or pinpoint to me some real work cases ?</p>
+<p>Yours kindly</p>
+<p><a href="https://www.reddit.com/r/SQL/comments/1yx4q6z/what_should_a_plsql_dev_with_1yrs_of_exp_should/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>SQLSIDEQUEST - SCENARIO 2 - PLEASE HOLD</title>
+      <link>https://www.reddit.com/r/SQL/comments/1yw3y49/sqlsidequest_scenario_2_please_hold/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SQL/comments/1yw3y49/sqlsidequest_scenario_2_please_hold/</guid>
+      <comments>https://www.reddit.com/r/SQL/comments/1yw3y49/sqlsidequest_scenario_2_please_hold/</comments>
+      <pubDate>Tue, 29 Dec 2026 02:17:51 +0000</pubDate>
+      <dc:creator>u/sqlsidequest</dc:creator>
+      <category>Discussion</category>
+      <description>SQLSIDEQUEST - SCENARIO 2 - PLEASE HOLD</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/myq3zutdqeai1.png" alt="SQLSIDEQUEST - SCENARIO 2 - PLEASE HOLD"></p>
+<p><a href="https://www.reddit.com/r/SQL/comments/1yw3y49/sqlsidequest_scenario_2_please_hold/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/myq3zutdqeai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/myq3zutdqeai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/myq3zutdqeai1.png"/>
+    </item>
+    <item>
+      <title>auto complete for window functions in postgresql</title>
+      <link>https://www.reddit.com/r/SQL/comments/1yuoatg/auto_complete_for_window_functions_in_postgresql/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SQL/comments/1yuoatg/auto_complete_for_window_functions_in_postgresql/</guid>
+      <comments>https://www.reddit.com/r/SQL/comments/1yuoatg/auto_complete_for_window_functions_in_postgresql/</comments>
+      <pubDate>Sun, 27 Dec 2026 09:21:49 +0000</pubDate>
+      <dc:creator>u/vbilopav89</dc:creator>
+      <category>PostgreSQL</category>
+      <description>auto complete for window functions in postgresql</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/660yi51fj2ai1.gif" alt="auto complete for window functions in postgresql"></p>
+<p><a href="https://www.reddit.com/r/SQL/comments/1yuoatg/auto_complete_for_window_functions_in_postgresql/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/660yi51fj2ai1.gif" length="0" type="image/gif"/>
+      <media:content url="https://i.redd.it/660yi51fj2ai1.gif" medium="image" type="image/gif"/>
+      <media:thumbnail url="https://i.redd.it/660yi51fj2ai1.gif"/>
+    </item>
+    <item>
+      <title>zpeek  a lightweight terminal SQL client for PostgreSQL, MySQL, ClickHouse, and SQLite</title>
+      <link>https://www.reddit.com/r/SQL/comments/1yvl61d/zpeek_a_lightweight_terminal_sql_client_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SQL/comments/1yvl61d/zpeek_a_lightweight_terminal_sql_client_for/</guid>
+      <comments>https://www.reddit.com/r/SQL/comments/1yvl61d/zpeek_a_lightweight_terminal_sql_client_for/</comments>
+      <pubDate>Mon, 28 Dec 2026 13:04:13 +0000</pubDate>
+      <dc:creator>u/Electrical_Pea8309</dc:creator>
+      <category>Discussion</category>
+      <description>zpeek  a lightweight terminal SQL client for PostgreSQL, MySQL, ClickHouse, and SQLite</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/g6le1m6ptaai1.gif" alt="zpeek  a lightweight terminal SQL client for PostgreSQL, MySQL, ClickHouse, and SQLite"></p>
+<p><a href="https://www.reddit.com/r/SQL/comments/1yvl61d/zpeek_a_lightweight_terminal_sql_client_for/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/g6le1m6ptaai1.gif" length="0" type="image/gif"/>
+      <media:content url="https://i.redd.it/g6le1m6ptaai1.gif" medium="image" type="image/gif"/>
+      <media:thumbnail url="https://i.redd.it/g6le1m6ptaai1.gif"/>
+    </item>
+    <item>
+      <title>SQLon - standalone SQL editor/client for SQL Server / Sqlite, minimal and fully portable in C only</title>
+      <link>https://www.reddit.com/r/SQL/comments/1yxmoch/sqlon_standalone_sql_editorclient_for_sql_server/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SQL/comments/1yxmoch/sqlon_standalone_sql_editorclient_for_sql_server/</guid>
+      <comments>https://www.reddit.com/r/SQL/comments/1yxmoch/sqlon_standalone_sql_editorclient_for_sql_server/</comments>
+      <pubDate>Wed, 30 Dec 2026 22:01:03 +0000</pubDate>
+      <dc:creator>u/block_bender</dc:creator>
+      <category>SQL Server</category>
+      <description>SQLon - standalone SQL editor/client for SQL Server / Sqlite, minimal and fully portable in C only</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/54dfffc3qrai1.gif" alt="SQLon - standalone SQL editor/client for SQL Server / Sqlite, minimal and fully portable in C only"></p>
+<p><a href="https://www.reddit.com/r/SQL/comments/1yxmoch/sqlon_standalone_sql_editorclient_for_sql_server/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/54dfffc3qrai1.gif" length="0" type="image/gif"/>
+      <media:content url="https://i.redd.it/54dfffc3qrai1.gif" medium="image" type="image/gif"/>
+      <media:thumbnail url="https://i.redd.it/54dfffc3qrai1.gif"/>
+    </item>
+    <item>
+      <title>SQLite restore checks: would you compare a heartbeat to the snapshot time or the restore time?</title>
+      <link>https://www.reddit.com/r/SQL/comments/1yvsbvj/sqlite_restore_checks_would_you_compare_a/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SQL/comments/1yvsbvj/sqlite_restore_checks_would_you_compare_a/</guid>
+      <comments>https://www.reddit.com/r/SQL/comments/1yvsbvj/sqlite_restore_checks_would_you_compare_a/</comments>
+      <pubDate>Mon, 28 Dec 2026 18:03:03 +0000</pubDate>
+      <dc:creator>u/ahmet456_</dc:creator>
+      <category>SQLite</category>
+      <description>I’m working on restore-smoke, an open-source CLI for testing database restores. I’m trying to separate two questions: did the backup capture recent writes, and is the backup itself recent enough to use?
+
+Say a SQLite app writes a heartbeat every five minutes. The snapshot starts at 02:00 UTC, but the restore test runs at 08:00. A check against unixepoch() with a 15-minute tolerance would fail even if the last heartbeat was at 01:59.
+
+Here’s the query I’d use with a snapshot timestamp from the backup job. Both timestamps are integer Unix seconds.
+
+SELECT COALESCE(MAX(recorded_at) BETWEEN :snapshot_ts - 900 AND :snapshot_ts, 0) AS fresh_at_snapshot FROM heartbeat;
+
+I’d check the age of the snapshot separately against the recovery window. The tricky bit is a backup that starts at 02:00 but includes a write from 02:01. The upper bound would reject it. Would you use the job’s start and finish times as separate bounds, or rely on a transaction marker instead?
+
+For context, here’s my project: https://github.com/ahmetkoyuturkder-cmd/restore-smoke
+
+I used AI to help develop the tool and write this post. If you find it useful, I’d appreciate a star on GitHub.</description>
+      <content:encoded><![CDATA[<p>I’m working on restore-smoke, an open-source CLI for testing database restores. I’m trying to separate two questions: did the backup capture recent writes, and is the backup itself recent enough to use?</p>
+<p>Say a SQLite app writes a heartbeat every five minutes. The snapshot starts at 02:00 UTC, but the restore test runs at 08:00. A check against unixepoch() with a 15-minute tolerance would fail even if the last heartbeat was at 01:59.</p>
+<p>Here’s the query I’d use with a snapshot timestamp from the backup job. Both timestamps are integer Unix seconds.</p>
+<p>SELECT COALESCE(MAX(recorded_at) BETWEEN :snapshot_ts - 900 AND :snapshot_ts, 0) AS fresh_at_snapshot FROM heartbeat;</p>
+<p>I’d check the age of the snapshot separately against the recovery window. The tricky bit is a backup that starts at 02:00 but includes a write from 02:01. The upper bound would reject it. Would you use the job’s start and finish times as separate bounds, or rely on a transaction marker instead?</p>
+<p>For context, here’s my project: https://github.com/ahmetkoyuturkder-cmd/restore-smoke</p>
+<p>I used AI to help develop the tool and write this post. If you find it useful, I’d appreciate a star on GitHub.</p>
+<p><a href="https://www.reddit.com/r/SQL/comments/1yvsbvj/sqlite_restore_checks_would_you_compare_a/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I built a free SQL case: work out an account-takeover attack from a week of raw login logs</title>
+      <link>https://www.reddit.com/r/SQL/comments/1yv2xjx/i_built_a_free_sql_case_work_out_an/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SQL/comments/1yv2xjx/i_built_a_free_sql_case_work_out_an/</guid>
+      <comments>https://www.reddit.com/r/SQL/comments/1yv2xjx/i_built_a_free_sql_case_work_out_an/</comments>
+      <pubDate>Sun, 27 Dec 2026 21:04:49 +0000</pubDate>
+      <dc:creator>u/batch_is_fun</dc:creator>
+      <category>Discussion</category>
+      <description>A lot of investigation work is just SQL against messy logs and one question: who actually got hacked last night?
+
+So I built a practice case around it. A made-up retailer sees thousands of failed logins overnight. You get the raw tables (auth_events, web_requests, account_changes, orders, users, about 95K rows) and work out what happened, who was hit and what it cost. It runs on DuckDB in the browser.
+
+Here's the path I'd take, in five queries.
+
+Which hours had the most failed logins?
+
+SELECT date_trunc('hour', ts) AS hour, COUNT(*) AS failures
+FROM auth_events WHERE result &lt;&gt; 'success'
+GROUP BY 1 ORDER BY failures DESC LIMIT 5;
+
+If failures are about equal to usernames, it's one try per account, not someone forgetting a password.
+
+SELECT src_ip, COUNT(*) AS failures, COUNT(DISTINCT username) AS usernames
+FROM auth_events WHERE result &lt;&gt; 'success'
+GROUP BY src_ip ORDER BY failures DESC;
+
+These accounts are the real incident; the failures are noise.
+
+WITH noisy AS (
+SELECT src_ip FROM auth_events WHERE result &lt;&gt; 'success'
+GROUP BY src_ip HAVING COUNT(*) &gt;= 20)
+SELECT a.user_id, a.src_ip, a.ts, a.user_agent
+FROM auth_events a JOIN noisy USING (src_ip)
+WHERE a.result = 'success' ORDER BY a.ts;
+
+Email, password or payment changes soon after login, often from a different IP.
+
+WITH noisy AS (
+SELECT src_ip FROM auth_events WHERE result &lt;&gt; 'success'
+GROUP BY src_ip HAVING COUNT(*) &gt;= 20),
+hits AS (
+SELECT a.user_id, a.ts FROM auth_events a JOIN noisy USING (src_ip)
+WHERE a.result = 'success')
+SELECT c.user_id, c.ts, c.change_type, c.src_ip
+FROM account_changes c JOIN hits h ON c.user_id = h.user_id AND c.ts &gt; h.ts
+ORDER BY c.ts;
+
+One IP touching many accounts is worth following into orders.
+
+SELECT src_ip, COUNT(DISTINCT user_id) AS accounts,
+string_agg(DISTINCT change_type, ', ') AS changes
+FROM account_changes GROUP BY src_ip
+HAVING COUNT(DISTINCT user_id) &gt; 1 ORDER BY accounts DESC;
+
+The part that trips people up: the IPs that got in aren't always the ones that did the damage, so at some point you pivot by account instead of by IP.
+
+The first 3 questions run in a demo with no account, and the rest of the case is free with an account: https://detection-iq.com/?ref=reddit-sql
+
+All data is synthetic. Curious how your version of query 3 differs from mine.</description>
+      <content:encoded><![CDATA[<p>A lot of investigation work is just SQL against messy logs and one question: who actually got hacked last night?</p>
+<p>So I built a practice case around it. A made-up retailer sees thousands of failed logins overnight. You get the raw tables (auth_events, web_requests, account_changes, orders, users, about 95K rows) and work out what happened, who was hit and what it cost. It runs on DuckDB in the browser.</p>
+<p>Here&#x27;s the path I&#x27;d take, in five queries.</p>
+<p>Which hours had the most failed logins?</p>
+<p>SELECT date_trunc(&#x27;hour&#x27;, ts) AS hour, COUNT(*) AS failures
+FROM auth_events WHERE result &lt;&gt; &#x27;success&#x27;
+GROUP BY 1 ORDER BY failures DESC LIMIT 5;</p>
+<p>If failures are about equal to usernames, it&#x27;s one try per account, not someone forgetting a password.</p>
+<p>SELECT src_ip, COUNT(*) AS failures, COUNT(DISTINCT username) AS usernames
+FROM auth_events WHERE result &lt;&gt; &#x27;success&#x27;
+GROUP BY src_ip ORDER BY failures DESC;</p>
+<p>These accounts are the real incident; the failures are noise.</p>
+<p>WITH noisy AS (
+SELECT src_ip FROM auth_events WHERE result &lt;&gt; &#x27;success&#x27;
+GROUP BY src_ip HAVING COUNT(*) &gt;= 20)
+SELECT a.user_id, a.src_ip, a.ts, a.user_agent
+FROM auth_events a JOIN noisy USING (src_ip)
+WHERE a.result = &#x27;success&#x27; ORDER BY a.ts;</p>
+<p>Email, password or payment changes soon after login, often from a different IP.</p>
+<p>WITH noisy AS (
+SELECT src_ip FROM auth_events WHERE result &lt;&gt; &#x27;success&#x27;
+GROUP BY src_ip HAVING COUNT(*) &gt;= 20),
+hits AS (
+SELECT a.user_id, a.ts FROM auth_events a JOIN noisy USING (src_ip)
+WHERE a.result = &#x27;success&#x27;)
+SELECT c.user_id, c.ts, c.change_type, c.src_ip
+FROM account_changes c JOIN hits h ON c.user_id = h.user_id AND c.ts &gt; h.ts
+ORDER BY c.ts;</p>
+<p>One IP touching many accounts is worth following into orders.</p>
+<p>SELECT src_ip, COUNT(DISTINCT user_id) AS accounts,
+string_agg(DISTINCT change_type, &#x27;, &#x27;) AS changes
+FROM account_changes GROUP BY src_ip
+HAVING COUNT(DISTINCT user_id) &gt; 1 ORDER BY accounts DESC;</p>
+<p>The part that trips people up: the IPs that got in aren&#x27;t always the ones that did the damage, so at some point you pivot by account instead of by IP.</p>
+<p>The first 3 questions run in a demo with no account, and the rest of the case is free with an account: https://detection-iq.com/?ref=reddit-sql</p>
+<p>All data is synthetic. Curious how your version of query 3 differs from mine.</p>
+<p><a href="https://www.reddit.com/r/SQL/comments/1yv2xjx/i_built_a_free_sql_case_work_out_an/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Do people actually use SQLite on production?</title>
+      <link>https://www.reddit.com/r/SQL/comments/1yultmi/do_people_actually_use_sqlite_on_production/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SQL/comments/1yultmi/do_people_actually_use_sqlite_on_production/</guid>
+      <comments>https://www.reddit.com/r/SQL/comments/1yultmi/do_people_actually_use_sqlite_on_production/</comments>
+      <pubDate>Sun, 27 Dec 2026 06:48:11 +0000</pubDate>
+      <dc:creator>u/AndrewNggg</dc:creator>
+      <category>SQLite</category>
+      <description>Do people actually use SQLite on production?</description>
+      <content:encoded><![CDATA[<p><a href="https://www.reddit.com/r/SQL/comments/1yultmi/do_people_actually_use_sqlite_on_production/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

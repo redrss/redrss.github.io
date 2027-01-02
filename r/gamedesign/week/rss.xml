@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/gamedesign: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/gamedesign/top/?t=week</link>
+    <description>The highest-scoring posts on r/gamedesign over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/gamedesign</category>
+    <lastBuildDate>Fri, 01 Jan 2027 17:05:05 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/gamedesign/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Reverse Lanchester’s law in tactical games?</title>
+      <link>https://www.reddit.com/r/gamedesign/comments/1yvatg0/reverse_lanchesters_law_in_tactical_games/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gamedesign/comments/1yvatg0/reverse_lanchesters_law_in_tactical_games/</guid>
+      <comments>https://www.reddit.com/r/gamedesign/comments/1yvatg0/reverse_lanchesters_law_in_tactical_games/</comments>
+      <pubDate>Mon, 28 Dec 2026 03:13:01 +0000</pubDate>
+      <dc:creator>u/LiquidZebra</dc:creator>
+      <category>Discussion</category>
+      <description>The law says “focus fire wins”, and in tactical turn-based games this also translates into “alpha strike team turn with focus fire wins”. XCom, Jagged Alliance, darkest Dungeon, many war games all have this meta. In a ranged combat heavy game that means most fights play out very similarly. Letting the enemy take a full team turn means the enemy can run the same tactic and likely kill some of your troops.
+
+This law works IRL, but I’m looking for examples of games which reversed the Lanchesters law for gameplay purposes - “Focus fire loses”. Given: both sides can exchange fire of perform actions (no backwards kiting)
+
+Think XCom where keeping the entire pod alive somehow is a winning strategy? battle brothers has Ghouls (nachos) that eat corpses and grow stronger as a sort of attempt at doing this - routing them without killing and denying them corpses is the winning strategy.
+
+I think chess may be one, where “focus fire” doesn’t always win, but that is too drawn-out over too many turns. Different “last hit” MOBA also punish the player for pushing creeps into enemy tower, as opposed to spacing out last hits, but those are not turn based games.
+
+The law:https://en.wikipedia.org/wiki/Lanchester%27s_laws
+
+Mathematically it’s pretty easy to invert, but I can’t think of games that do that successfully. “Terminator: dark fate - defiance” lets me keep some snipers on “do not fire” mode to watch the flanks, but that is far from “spread your fire to win”.
+
+“Into the breach” is an example of a game where protecting objectives is more important than killing enemies, but that’s hyper-specific to the setting, and those enemies do not change their intents - they are “dumb” enemies that explicitly can not run the focus fire meta.</description>
+      <content:encoded><![CDATA[<p>The law says “focus fire wins”, and in tactical turn-based games this also translates into “alpha strike team turn with focus fire wins”. XCom, Jagged Alliance, darkest Dungeon, many war games all have this meta. In a ranged combat heavy game that means most fights play out very similarly. Letting the enemy take a full team turn means the enemy can run the same tactic and likely kill some of your troops.</p>
+<p>This law works IRL, but I’m looking for examples of games which reversed the Lanchesters law for gameplay purposes - “Focus fire loses”. Given: both sides can exchange fire of perform actions (no backwards kiting)</p>
+<p>Think XCom where keeping the entire pod alive somehow is a winning strategy? battle brothers has Ghouls (nachos) that eat corpses and grow stronger as a sort of attempt at doing this - routing them without killing and denying them corpses is the winning strategy.</p>
+<p>I think chess may be one, where “focus fire” doesn’t always win, but that is too drawn-out over too many turns. Different “last hit” MOBA also punish the player for pushing creeps into enemy tower, as opposed to spacing out last hits, but those are not turn based games.</p>
+<p>The law:https://en.wikipedia.org/wiki/Lanchester%27s_laws</p>
+<p>Mathematically it’s pretty easy to invert, but I can’t think of games that do that successfully. “Terminator: dark fate - defiance” lets me keep some snipers on “do not fire” mode to watch the flanks, but that is far from “spread your fire to win”.</p>
+<p>“Into the breach” is an example of a game where protecting objectives is more important than killing enemies, but that’s hyper-specific to the setting, and those enemies do not change their intents - they are “dumb” enemies that explicitly can not run the focus fire meta.</p>
+<p><a href="https://www.reddit.com/r/gamedesign/comments/1yvatg0/reverse_lanchesters_law_in_tactical_games/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How do you stop defenders from camping the exits without a rule that forbids it?</title>
+      <link>https://www.reddit.com/r/gamedesign/comments/1yxfmgb/how_do_you_stop_defenders_from_camping_the_exits/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gamedesign/comments/1yxfmgb/how_do_you_stop_defenders_from_camping_the_exits/</guid>
+      <comments>https://www.reddit.com/r/gamedesign/comments/1yxfmgb/how_do_you_stop_defenders_from_camping_the_exits/</comments>
+      <pubDate>Wed, 30 Dec 2026 17:14:11 +0000</pubDate>
+      <dc:creator>u/Last_Peach_5331</dc:creator>
+      <category>Question</category>
+      <description>I'm working on an asymmetric multiplayer game: up to 8 prisoners against up to 4 guards, several ways out, and at least half of the prisoners have to escape. The boring best move for the guards is obvious: stand at the exits and wait.
+
+What I have against it so far:
+
+The prisoners can break things, for example set a bin on fire or flood a toilet. When two things are broken at the same time, a two minute countdown starts. If no guard repairs one of them in time, the guards are fired and the prisoners win without anybody escaping.
+
+One guard can stop the countdown, but the next one is 15 seconds shorter, and so on down to 25 seconds.
+
+The guards also have duties: cell searches, cameras, the daily schedule.
+
+The hole somebody pointed out to me: one guard can run the repairs while the other three keep standing at the exits. The shrinking timer makes that harder and harder, but it only bites late in the round.
+
+What would you try first: a repair that needs two guards, a real cost for standing in one place, or a way for the prisoners to find out which exit is covered? And do you know a game that solved this without telling the defenders "you may not stand here"?
+
+Edit: thank you, this is far more than I hoped for. Several answers depend on how the exits work, so I wrote down the three current ones, and which game this is, in a comment.</description>
+      <content:encoded><![CDATA[<p>I&#x27;m working on an asymmetric multiplayer game: up to 8 prisoners against up to 4 guards, several ways out, and at least half of the prisoners have to escape. The boring best move for the guards is obvious: stand at the exits and wait.</p>
+<p>What I have against it so far:</p>
+<p>The prisoners can break things, for example set a bin on fire or flood a toilet. When two things are broken at the same time, a two minute countdown starts. If no guard repairs one of them in time, the guards are fired and the prisoners win without anybody escaping.</p>
+<p>One guard can stop the countdown, but the next one is 15 seconds shorter, and so on down to 25 seconds.</p>
+<p>The guards also have duties: cell searches, cameras, the daily schedule.</p>
+<p>The hole somebody pointed out to me: one guard can run the repairs while the other three keep standing at the exits. The shrinking timer makes that harder and harder, but it only bites late in the round.</p>
+<p>What would you try first: a repair that needs two guards, a real cost for standing in one place, or a way for the prisoners to find out which exit is covered? And do you know a game that solved this without telling the defenders &quot;you may not stand here&quot;?</p>
+<p>Edit: thank you, this is far more than I hoped for. Several answers depend on how the exits work, so I wrote down the three current ones, and which game this is, in a comment.</p>
+<p><a href="https://www.reddit.com/r/gamedesign/comments/1yxfmgb/how_do_you_stop_defenders_from_camping_the_exits/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How do you learn game design?</title>
+      <link>https://www.reddit.com/r/gamedesign/comments/1ytihaj/how_do_you_learn_game_design/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gamedesign/comments/1ytihaj/how_do_you_learn_game_design/</guid>
+      <comments>https://www.reddit.com/r/gamedesign/comments/1ytihaj/how_do_you_learn_game_design/</comments>
+      <pubDate>Fri, 25 Dec 2026 19:58:45 +0000</pubDate>
+      <dc:creator>u/SeaSilver12</dc:creator>
+      <category>Question</category>
+      <description>edit - Thank you very much u/Tarilis u/Constant_Physics8504 u/Aethreas u/parkway_parkway u/Suspicious_Bird8950 u/loopywolf u/AStoryAboutHome u/rubiaal u/VEC7OR_VULTUR3 u/GroundbreakingCup391 u/mauriciocap u/KevinCow u/AlinaWithAFace u/ryannelsn u/link6616 u/DevJuic3 u/gr8h8 u/DoTheMario u/adrixshadow u/GlassboundIllusion u/Arash_Mou u/TwistedSpiral u/Itchy_Community_7627 u/Zip2kx u/KeyCommittee3067 and anyone I missed.  Although I will not respond to each of you individually, I have read through your replies and I've found it very helpful.  So I will keep that all in mind.  Thanks again for taking the time to respond and for your advice!
+
+---
+
+Hello.  I hope this question isn't too vague and general but I'm wondering how you go about learning game design.
+
+I know for game development (the art, gameplay programming, and all the technical stuff), you can glean a fair amount of stuff from YouTube tutorials (as long as you have at least some vague idea where to begin) and I know that those skills also require much practice (once you know what you're doing, that is).
+
+But, when it comes to game design, what I see on YouTube seems to be a whole lot of opinion, and most of it seems rather dubious (a lot of hobbyists self-proclaimed indies with no credentials going around making bold claims, thinking themselves or pretending themselves to be experts on what good game design looks like and what you should do and what you shouldn't do, and perhaps some of this is well-intentioned although I suspect much of it is a lot of bunk, probably put out by game designer wannabes or content creator wannabes just trying to boost their own popularity and their channel's view count and subscriber count; and I--because I don't know the first thing about game design--am not really in a position to know who is telling the truth versus who is lying versus who's simply an overconfident idiot versus whom I should actually listen to).
+
+To give a little more on my own background, I actually majored in "game design and development" at a local college and earned my bachelor's degree in that, but, sadly, it wasn't a very good bachelor's program and, despite the major being called "game design and development", we learned almost no game design whatsoever there (to be frank, we didn't learn a whole lot of game development either, although we did at least learn a few things when it came to game development; the same unfortunately cannot be said for game design).
+
+So anyway, I guess the first part of my question is simply about navigating the game design landscape.  It all seems rather esoteric and occult, and I find myself questioning whether it's even a real science or not.  Surely if it is a science then the game design principles have already been formalized in an uncontroversial manner and there is in fact a more reliable and more objective way to approach it rather than just watching random YouTube videos and hoping that the people making these videos can be trusted?  At the very least, this seems to be a huge waste of time. Maybe you learn some things which are correct or useful, or maybe you learn a lot of nonsense which you get tricked into thinking is correct or useful when in fact it's not and when it fact it may even be harmful, or maybe you've just watched a 30 minute video and walked away thinking, "That was a complete waste of time.  The guy didn't even really say anything".
+
+Poking around DigiPen's website, I found this video where they claim that yes, game design is a real science, and yes, DigiPen teaches it to its B.A. Game Design students such that they graduate knowing "why to do everything".  Granted, this video is basically an advertisement so I know it's biased, but, nevertheless, I do not doubt that DigiPen (and perhaps other schools like it, unlike the school I attended) actually do know what good game design is and that they do actually teach it to their students.  In fact, I am so convinced, that if I had the money and if I were younger then I'd seriously consider going back to school to study it, and DigiPen would be at the top of my list.  But it seems the ship has set sail.  It looks like my only option at this point is to somehow study it on my own.
+
+But now I'm just sort of wondering, are there any books on game design, or resources or anything, which are universally recognized by the game industry itself?  I don't have the time or money to buy and read hundreds of books written by self-published nobodies looking to make a quick buck, but if there are any "classics" or anything regarded as reputable then I figure I should check them out.
+
+Honestly, I'm not even sure I really understand what "game design" even is, although I recognize that some games are just more fun than others and I'm guessing this is mostly on account of the game design.
+
+Then I also have a bit of a concern with regard to the apparent subjectivity, or perhaps this may be an indicator that I'm not even cut out for game design.  Recently I've been playing The Great Ace Attorney Chronicles and I know that this game (and the Ace Attorney series in general) is highly esteemed for its excellent game design, but I'm not quite seeing it.  I had fun with the first Phoenix Wright but this one's narrative just feels like it drags on and on.  I find it boring and at times I even question whether or not I'm even having any fun playing it--I think it would be more fun if there were more breaks in the story and more "Would you like to save the game?" rather than me just sitting there for hours at a time wondering, "Is this part almost over? I'm getting bored..."  I think the first game at least had better pacing.  But also, in this one the game mechanics seem more finicky.  I think I also had this problem with the other games, but it seems even worse here: you need to present just the right piece of evidence at the right time in order to trigger the game to progress, and sometimes this requires examining the same piece of evidence multiple times to get the court record to update, or it requires "pressing" the same piece of dialogue multiple times during the cross-examination, or whatever.  Even if the evidence you present makes sense, if it's not what the game is looking for in that moment then the judge won't accept it and will penalize you even though in your mind it made perfect sense.  I find this annoying and frustrating.  Anyway, sorry for the rant, but I guess the point is that if I were making this same game, I would have designed the game very differently.  But I do realize I'm not a game designer so there's a good chance my game design decisions would not be the right decisions.  Nevertheless, if game design is supposed to be about making the game fun, then I (as player) can't really see why this game was designed the way it was, seeing as it's not all that fun (or at least not as fun as it could have been).  And I'm also not sure why other people (players) say it has such great game design.  (And obviously this is just one example of a game, but there are all sorts of games which players seem to love but I don't really care for.)  In order to be a game designer, do you need to have the same tastes and instincts as the most highly esteemed game designers?</description>
+      <content:encoded><![CDATA[<p>edit - Thank you very much u/Tarilis u/Constant_Physics8504 u/Aethreas u/parkway_parkway u/Suspicious_Bird8950 u/loopywolf u/AStoryAboutHome u/rubiaal u/VEC7OR_VULTUR3 u/GroundbreakingCup391 u/mauriciocap u/KevinCow u/AlinaWithAFace u/ryannelsn u/link6616 u/DevJuic3 u/gr8h8 u/DoTheMario u/adrixshadow u/GlassboundIllusion u/Arash_Mou u/TwistedSpiral u/Itchy_Community_7627 u/Zip2kx u/KeyCommittee3067 and anyone I missed.  Although I will not respond to each of you individually, I have read through your replies and I&#x27;ve found it very helpful.  So I will keep that all in mind.  Thanks again for taking the time to respond and for your advice!</p>
+<p>---</p>
+<p>Hello.  I hope this question isn&#x27;t too vague and general but I&#x27;m wondering how you go about learning game design.</p>
+<p>I know for game development (the art, gameplay programming, and all the technical stuff), you can glean a fair amount of stuff from YouTube tutorials (as long as you have at least some vague idea where to begin) and I know that those skills also require much practice (once you know what you&#x27;re doing, that is).</p>
+<p>But, when it comes to game design, what I see on YouTube seems to be a whole lot of opinion, and most of it seems rather dubious (a lot of hobbyists self-proclaimed indies with no credentials going around making bold claims, thinking themselves or pretending themselves to be experts on what good game design looks like and what you should do and what you shouldn&#x27;t do, and perhaps some of this is well-intentioned although I suspect much of it is a lot of bunk, probably put out by game designer wannabes or content creator wannabes just trying to boost their own popularity and their channel&#x27;s view count and subscriber count; and I--because I don&#x27;t know the first thing about game design--am not really in a position to know who is telling the truth versus who is lying versus who&#x27;s simply an overconfident idiot versus whom I should actually listen to).</p>
+<p>To give a little more on my own background, I actually majored in &quot;game design and development&quot; at a local college and earned my bachelor&#x27;s degree in that, but, sadly, it wasn&#x27;t a very good bachelor&#x27;s program and, despite the major being called &quot;game design and development&quot;, we learned almost no game design whatsoever there (to be frank, we didn&#x27;t learn a whole lot of game development either, although we did at least learn a few things when it came to game development; the same unfortunately cannot be said for game design).</p>
+<p>So anyway, I guess the first part of my question is simply about navigating the game design landscape.  It all seems rather esoteric and occult, and I find myself questioning whether it&#x27;s even a real science or not.  Surely if it is a science then the game design principles have already been formalized in an uncontroversial manner and there is in fact a more reliable and more objective way to approach it rather than just watching random YouTube videos and hoping that the people making these videos can be trusted?  At the very least, this seems to be a huge waste of time. Maybe you learn some things which are correct or useful, or maybe you learn a lot of nonsense which you get tricked into thinking is correct or useful when in fact it&#x27;s not and when it fact it may even be harmful, or maybe you&#x27;ve just watched a 30 minute video and walked away thinking, &quot;That was a complete waste of time.  The guy didn&#x27;t even really say anything&quot;.</p>
+<p>Poking around DigiPen&#x27;s website, I found this video where they claim that yes, game design is a real science, and yes, DigiPen teaches it to its B.A. Game Design students such that they graduate knowing &quot;why to do everything&quot;.  Granted, this video is basically an advertisement so I know it&#x27;s biased, but, nevertheless, I do not doubt that DigiPen (and perhaps other schools like it, unlike the school I attended) actually do know what good game design is and that they do actually teach it to their students.  In fact, I am so convinced, that if I had the money and if I were younger then I&#x27;d seriously consider going back to school to study it, and DigiPen would be at the top of my list.  But it seems the ship has set sail.  It looks like my only option at this point is to somehow study it on my own.</p>
+<p>But now I&#x27;m just sort of wondering, are there any books on game design, or resources or anything, which are universally recognized by the game industry itself?  I don&#x27;t have the time or money to buy and read hundreds of books written by self-published nobodies looking to make a quick buck, but if there are any &quot;classics&quot; or anything regarded as reputable then I figure I should check them out.</p>
+<p>Honestly, I&#x27;m not even sure I really understand what &quot;game design&quot; even is, although I recognize that some games are just more fun than others and I&#x27;m guessing this is mostly on account of the game design.</p>
+<p>Then I also have a bit of a concern with regard to the apparent subjectivity, or perhaps this may be an indicator that I&#x27;m not even cut out for game design.  Recently I&#x27;ve been playing The Great Ace Attorney Chronicles and I know that this game (and the Ace Attorney series in general) is highly esteemed for its excellent game design, but I&#x27;m not quite seeing it.  I had fun with the first Phoenix Wright but this one&#x27;s narrative just feels like it drags on and on.  I find it boring and at times I even question whether or not I&#x27;m even having any fun playing it--I think it would be more fun if there were more breaks in the story and more &quot;Would you like to save the game?&quot; rather than me just sitting there for hours at a time wondering, &quot;Is this part almost over? I&#x27;m getting bored...&quot;  I think the first game at least had better pacing.  But also, in this one the game mechanics seem more finicky.  I think I also had this problem with the other games, but it seems even worse here: you need to present just the right piece of evidence at the right time in order to trigger the game to progress, and sometimes this requires examining the same piece of evidence multiple times to get the court record to update, or it requires &quot;pressing&quot; the same piece of dialogue multiple times during the cross-examination, or whatever.  Even if the evidence you present makes sense, if it&#x27;s not what the game is looking for in that moment then the judge won&#x27;t accept it and will penalize you even though in your mind it made perfect sense.  I find this annoying and frustrating.  Anyway, sorry for the rant, but I guess the point is that if I were making this same game, I would have designed the game very differently.  But I do realize I&#x27;m not a game designer so there&#x27;s a good chance my game design decisions would not be the right decisions.  Nevertheless, if game design is supposed to be about making the game fun, then I (as player) can&#x27;t really see why this game was designed the way it was, seeing as it&#x27;s not all that fun (or at least not as fun as it could have been).  And I&#x27;m also not sure why other people (players) say it has such great game design.  (And obviously this is just one example of a game, but there are all sorts of games which players seem to love but I don&#x27;t really care for.)  In order to be a game designer, do you need to have the same tastes and instincts as the most highly esteemed game designers?</p>
+<p><a href="https://www.reddit.com/r/gamedesign/comments/1ytihaj/how_do_you_learn_game_design/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How do you teach a mechanic to players without a tutorial pop-up?</title>
+      <link>https://www.reddit.com/r/gamedesign/comments/1yx7p9d/how_do_you_teach_a_mechanic_to_players_without_a/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gamedesign/comments/1yx7p9d/how_do_you_teach_a_mechanic_to_players_without_a/</guid>
+      <comments>https://www.reddit.com/r/gamedesign/comments/1yx7p9d/how_do_you_teach_a_mechanic_to_players_without_a/</comments>
+      <pubDate>Wed, 30 Dec 2026 11:12:53 +0000</pubDate>
+      <dc:creator>u/tek0x</dc:creator>
+      <category>Question</category>
+      <description>Some games teach through level layout, safe first encounters or simply watching an enemy use the ability first. What are your favourite examples of teaching a mechanic without any text?</description>
+      <content:encoded><![CDATA[<p>Some games teach through level layout, safe first encounters or simply watching an enemy use the ability first. What are your favourite examples of teaching a mechanic without any text?</p>
+<p><a href="https://www.reddit.com/r/gamedesign/comments/1yx7p9d/how_do_you_teach_a_mechanic_to_players_without_a/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How to balance for just barely not enough?</title>
+      <link>https://www.reddit.com/r/gamedesign/comments/1yv7dwh/how_to_balance_for_just_barely_not_enough/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gamedesign/comments/1yv7dwh/how_to_balance_for_just_barely_not_enough/</guid>
+      <comments>https://www.reddit.com/r/gamedesign/comments/1yv7dwh/how_to_balance_for_just_barely_not_enough/</comments>
+      <pubDate>Mon, 28 Dec 2026 00:23:16 +0000</pubDate>
+      <dc:creator>u/AlmostNerd9f</dc:creator>
+      <category>Question</category>
+      <description>Hi guys, I'm developing a game about my struggles as a person with depression and ADHD. I'm using spoon theory (a way of representing limited energy for Nero divergent people) as the core mechanic. Each day you spend your limited time and energy to accomplish the different chores you need to do.
+
+The twist is that you don't have enough energy to accomplish everything everyday. When you leave a chore it becomes more expensive to fix and may start affecting or blocking off other chores (if your floor is covered in laundry it's impossible to sweep.)
+
+I want the game to be balanced so that you constantly have just barely not enough. I want to conjure that feeling of everything slowly falling apart as you just don't have enough energy to do everything.
+
+My question is do you have any examples of games that have tight resource management or any advice to balance on that line? Thanks &lt;3</description>
+      <content:encoded><![CDATA[<p>Hi guys, I&#x27;m developing a game about my struggles as a person with depression and ADHD. I&#x27;m using spoon theory (a way of representing limited energy for Nero divergent people) as the core mechanic. Each day you spend your limited time and energy to accomplish the different chores you need to do.</p>
+<p>The twist is that you don&#x27;t have enough energy to accomplish everything everyday. When you leave a chore it becomes more expensive to fix and may start affecting or blocking off other chores (if your floor is covered in laundry it&#x27;s impossible to sweep.)</p>
+<p>I want the game to be balanced so that you constantly have just barely not enough. I want to conjure that feeling of everything slowly falling apart as you just don&#x27;t have enough energy to do everything.</p>
+<p>My question is do you have any examples of games that have tight resource management or any advice to balance on that line? Thanks &lt;3</p>
+<p><a href="https://www.reddit.com/r/gamedesign/comments/1yv7dwh/how_to_balance_for_just_barely_not_enough/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Making deliberate, character-driven mistakes feel intentional instead of like a misplay</title>
+      <link>https://www.reddit.com/r/gamedesign/comments/1yu884c/making_deliberate_characterdriven_mistakes_feel/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gamedesign/comments/1yu884c/making_deliberate_characterdriven_mistakes_feel/</guid>
+      <comments>https://www.reddit.com/r/gamedesign/comments/1yu884c/making_deliberate_characterdriven_mistakes_feel/</comments>
+      <pubDate>Sat, 26 Dec 2026 19:22:39 +0000</pubDate>
+      <dc:creator>u/Old_Roguer</dc:creator>
+      <category>Question</category>
+      <description>I'm designing a turn-based tactical grid dungeon crawler where your party acts autonomously under deterministic combat rules (strict LOS, reach, hazards, permadeath). The hook is that your heroes aren't mindless puppets. They play smart most of the time, but their alignments, greed, or trauma scars sometimes push them into risky calls.
+
+For example, a Rogue might fight smart all room and then break formation mid-fight to grab an unguarded chest. Or a stressed Fighter might refuse to step past a poison cloud to save an ally. You play from an Observer-Director seat with a live thought log, scarce nudge commands, and instant manual takeover on any turn.
+
+Design question: When a capable, fallible ally deliberately passes up the optimal play because of a flaw or scar, what single visual or UI cue makes their reasoning clear in half a second? The goal is to have it read as a memorable character moment rather than a baffling misplay or bad pathing.</description>
+      <content:encoded><![CDATA[<p>I&#x27;m designing a turn-based tactical grid dungeon crawler where your party acts autonomously under deterministic combat rules (strict LOS, reach, hazards, permadeath). The hook is that your heroes aren&#x27;t mindless puppets. They play smart most of the time, but their alignments, greed, or trauma scars sometimes push them into risky calls.</p>
+<p>For example, a Rogue might fight smart all room and then break formation mid-fight to grab an unguarded chest. Or a stressed Fighter might refuse to step past a poison cloud to save an ally. You play from an Observer-Director seat with a live thought log, scarce nudge commands, and instant manual takeover on any turn.</p>
+<p>Design question: When a capable, fallible ally deliberately passes up the optimal play because of a flaw or scar, what single visual or UI cue makes their reasoning clear in half a second? The goal is to have it read as a memorable character moment rather than a baffling misplay or bad pathing.</p>
+<p><a href="https://www.reddit.com/r/gamedesign/comments/1yu884c/making_deliberate_characterdriven_mistakes_feel/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How to handle random events in an Oregon Trail-like game?</title>
+      <link>https://www.reddit.com/r/gamedesign/comments/1yurzoj/how_to_handle_random_events_in_an_oregon/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gamedesign/comments/1yurzoj/how_to_handle_random_events_in_an_oregon/</guid>
+      <comments>https://www.reddit.com/r/gamedesign/comments/1yurzoj/how_to_handle_random_events_in_an_oregon/</comments>
+      <pubDate>Sun, 27 Dec 2026 13:04:55 +0000</pubDate>
+      <dc:creator>u/1011686</dc:creator>
+      <category>Question</category>
+      <description>Im designing a game much like the Oregon Trail, but in a more fantastical setting, and with the inclusion of more mechanics. One key mechanic is that when confronted with a task or decision, or when going hunting/gathering, etc, the player picks which party members will participate, and this will 'tire' those members giving them a stacking debuff on further tasks until they rest properly. Individual characters will also have RPG-esque classes and passive skills, so I'm hopeful this will create tension where e.g. continually reusing your 'best unit' for hunting gives an increasing risk of injuring them or worse.
+
+I've been coming up with possible random events the travel party could encounter, just extremely brief descriptions of what happens and what choices there may be, and it feels like theres a huge variety possible, and many ways of categorising them.
+
+Like, weather events such as rain, hail, or extreme cold and heat; Location events like a settlement, a river, a cave, a ravine, ruins; Internal party events like an injury, sickness, equipment breaking, someone learning a new skill or a relationship developing; Animal &amp; monster events where the party is attacked, or encounters animals in non-combat scenarios; Person events, like bandits, traders, other settlers, starving beggars, military soldiers.
+
+Among all those theres many events where it feels natural for there to be a choice, and possibly nested choices, and others where its simply a bad thing, like a wagon part breaking (or more rarely a good thing, like seeing a meteor shower at night) happens and theres no choice to be made.
+
+Some events will be mostly or all negative (where choices would only determine in what way theyre negative), some will be mostly or all positive, and some would be dependent on character resources and abilities.
+
+Some events will be more 'mundane', like getting stuck in the mud, and others would be much more special, like meeting a travelling witch.
+
+So with all these kinds of distinctions present, what would make sense as a method for actually choosing among them all? As the simplest method of just putting everything in one big list and picking one at random feels like itd end up completely unbalanced.
+
+Overall I do want events to mostly cost the player one kind of resource or another, and I'd like them to be decently immersive in providing a sense of mundane struggle with this kind of journey while also keeping a bit of wonder and excitement with more unique encounters with more fantastical outcomes (both negative and positive). I've been trying to look into the event systems of similar games but theres nothing ive seen that quite matches what i want, though theres plenty i intend to take inspiration from.</description>
+      <content:encoded><![CDATA[<p>Im designing a game much like the Oregon Trail, but in a more fantastical setting, and with the inclusion of more mechanics. One key mechanic is that when confronted with a task or decision, or when going hunting/gathering, etc, the player picks which party members will participate, and this will &#x27;tire&#x27; those members giving them a stacking debuff on further tasks until they rest properly. Individual characters will also have RPG-esque classes and passive skills, so I&#x27;m hopeful this will create tension where e.g. continually reusing your &#x27;best unit&#x27; for hunting gives an increasing risk of injuring them or worse.</p>
+<p>I&#x27;ve been coming up with possible random events the travel party could encounter, just extremely brief descriptions of what happens and what choices there may be, and it feels like theres a huge variety possible, and many ways of categorising them.</p>
+<p>Like, weather events such as rain, hail, or extreme cold and heat; Location events like a settlement, a river, a cave, a ravine, ruins; Internal party events like an injury, sickness, equipment breaking, someone learning a new skill or a relationship developing; Animal &amp; monster events where the party is attacked, or encounters animals in non-combat scenarios; Person events, like bandits, traders, other settlers, starving beggars, military soldiers.</p>
+<p>Among all those theres many events where it feels natural for there to be a choice, and possibly nested choices, and others where its simply a bad thing, like a wagon part breaking (or more rarely a good thing, like seeing a meteor shower at night) happens and theres no choice to be made.</p>
+<p>Some events will be mostly or all negative (where choices would only determine in what way theyre negative), some will be mostly or all positive, and some would be dependent on character resources and abilities.</p>
+<p>Some events will be more &#x27;mundane&#x27;, like getting stuck in the mud, and others would be much more special, like meeting a travelling witch.</p>
+<p>So with all these kinds of distinctions present, what would make sense as a method for actually choosing among them all? As the simplest method of just putting everything in one big list and picking one at random feels like itd end up completely unbalanced.</p>
+<p>Overall I do want events to mostly cost the player one kind of resource or another, and I&#x27;d like them to be decently immersive in providing a sense of mundane struggle with this kind of journey while also keeping a bit of wonder and excitement with more unique encounters with more fantastical outcomes (both negative and positive). I&#x27;ve been trying to look into the event systems of similar games but theres nothing ive seen that quite matches what i want, though theres plenty i intend to take inspiration from.</p>
+<p><a href="https://www.reddit.com/r/gamedesign/comments/1yurzoj/how_to_handle_random_events_in_an_oregon/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>At what point does class variety become overwhelming rather than interesting?</title>
+      <link>https://www.reddit.com/r/gamedesign/comments/1ywwm5r/at_what_point_does_class_variety_become/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gamedesign/comments/1ywwm5r/at_what_point_does_class_variety_become/</guid>
+      <comments>https://www.reddit.com/r/gamedesign/comments/1ywwm5r/at_what_point_does_class_variety_become/</comments>
+      <pubDate>Wed, 30 Dec 2026 00:57:12 +0000</pubDate>
+      <dc:creator>u/CrimsonEclipseGS</dc:creator>
+      <category>Discussion</category>
+      <description>I'm currently developing an MMORPG and one of the design decisions I've made is allowing players to change their class outside of combat while maintaining individual progression for each class.
+
+You start with the traditional Warrior, Ranger and Mage. Additional classes are unlocked through exploration, quests, achievements and progressing existing classes.
+
+For example, a player who spends time exploring a coastal region might discover a class specializing in fighting aquatic creatures. Another player might unlock a new class through a combination of previously mastered classes.
+
+My intention is to have several hundred classes available eventually, including professions and unconventional classes with fairly specific applications.
+
+Something I've been going back and forth on is how much information should be available to the player.
+
+Would you prefer having access to a complete class tree from the beginning so you can plan your progression? Or would you prefer discovering classes organically throughout the world, with some remaining completely hidden until you meet their requirements?
+
+At what point does having that many options actually become detrimental to your experience?</description>
+      <content:encoded><![CDATA[<p>I&#x27;m currently developing an MMORPG and one of the design decisions I&#x27;ve made is allowing players to change their class outside of combat while maintaining individual progression for each class.</p>
+<p>You start with the traditional Warrior, Ranger and Mage. Additional classes are unlocked through exploration, quests, achievements and progressing existing classes.</p>
+<p>For example, a player who spends time exploring a coastal region might discover a class specializing in fighting aquatic creatures. Another player might unlock a new class through a combination of previously mastered classes.</p>
+<p>My intention is to have several hundred classes available eventually, including professions and unconventional classes with fairly specific applications.</p>
+<p>Something I&#x27;ve been going back and forth on is how much information should be available to the player.</p>
+<p>Would you prefer having access to a complete class tree from the beginning so you can plan your progression? Or would you prefer discovering classes organically throughout the world, with some remaining completely hidden until you meet their requirements?</p>
+<p>At what point does having that many options actually become detrimental to your experience?</p>
+<p><a href="https://www.reddit.com/r/gamedesign/comments/1ywwm5r/at_what_point_does_class_variety_become/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Good takes on node maps?</title>
+      <link>https://www.reddit.com/r/gamedesign/comments/1ytstp6/good_takes_on_node_maps/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gamedesign/comments/1ytstp6/good_takes_on_node_maps/</guid>
+      <comments>https://www.reddit.com/r/gamedesign/comments/1ytstp6/good_takes_on_node_maps/</comments>
+      <pubDate>Sat, 26 Dec 2026 05:22:38 +0000</pubDate>
+      <dc:creator>u/Music-is-fun</dc:creator>
+      <category>Question</category>
+      <description>TL;DR: Suggest games that have done node maps in some new and interesting way!
+
+I'm developing a pinball roguelike. We've made the core gameplay satisfying and essentially we've built a really fun toy to interact with.
+
+We've now moved to designing progression and honestly I'm a bit stumped.
+
+The design of node maps is great. They give players agency and add a layer interesting decisions and adaptation on top of the core gameplay. However, I feel like I've seen them enough times to feel like using one is unimaginative, there must be something better!
+
+So, I would be immensely glad if you could suggest me any games where they've done something cool and unique with a progression system that in some way mimics a node map!</description>
+      <content:encoded><![CDATA[<p>TL;DR: Suggest games that have done node maps in some new and interesting way!</p>
+<p>I&#x27;m developing a pinball roguelike. We&#x27;ve made the core gameplay satisfying and essentially we&#x27;ve built a really fun toy to interact with.</p>
+<p>We&#x27;ve now moved to designing progression and honestly I&#x27;m a bit stumped.</p>
+<p>The design of node maps is great. They give players agency and add a layer interesting decisions and adaptation on top of the core gameplay. However, I feel like I&#x27;ve seen them enough times to feel like using one is unimaginative, there must be something better!</p>
+<p>So, I would be immensely glad if you could suggest me any games where they&#x27;ve done something cool and unique with a progression system that in some way mimics a node map!</p>
+<p><a href="https://www.reddit.com/r/gamedesign/comments/1ytstp6/good_takes_on_node_maps/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What would you think about a creature survival game where you PLAY as the monster instead of a tamer?</title>
+      <link>https://www.reddit.com/r/gamedesign/comments/1ywuhf0/what_would_you_think_about_a_creature_survival/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/gamedesign/comments/1ywuhf0/what_would_you_think_about_a_creature_survival/</guid>
+      <comments>https://www.reddit.com/r/gamedesign/comments/1ywuhf0/what_would_you_think_about_a_creature_survival/</comments>
+      <pubDate>Tue, 29 Dec 2026 23:24:17 +0000</pubDate>
+      <dc:creator>u/BattleStars_</dc:creator>
+      <category>Question</category>
+      <description>​
+
+I've been thinking about a game concept and I'm curious what people here would think about this idea.
+
+Most creature-based games put you in the role of a tamer. You explore the world, catch creatures, train them and build a team.
+
+But what if you flipped that idea around?
+
+Instead of playing as a human who collects monsters, you actually play as the creature yourself.
+
+The basic idea is a multiplayer creature survival game, somewhat inspired by games like The Isle or Path of Titans, but with a more casual approach. Pokemon meets survival
+
+Some of the core ideas:
+
+- Play as a creature: You start as a small, relatively weak monster and survive in a large world.
+
+- Evolution: Grow through 3 evolution stages, from small to medium to your final evolution.
+
+- Training: Learn new moves and abilities as you progress.
+
+- Progression: Develop your creature and unlock new ways to play.
+
+- Multiplayer: Servers supporting up to 100 players.
+
+- PvE and PvP: Explore, survive, fight other creatures, encounter environmental challenges and interact with other players.
+
+- More casual survival: Less hardcore survival simulation, more focus on exploration, progression and having fun with your creature.
+
+It's not really intended to be a traditional creature collector. It's more like taking the creature-collecting fantasy and turning it into a multiplayer survival experience where you experience the world from the monster's perspective.
+
+I'm curious about a few things:
+
+Would you find playing AS the monster more interesting than playing as a tamer who catches and collects them?
+
+Would you find playing AS the monster more interesting than playing as a tamer who catches and collects them?
+
+Would evolving your own creature over time be satisfying enough to keep you playing?
+
+Would evolving your own creature over time be satisfying enough to keep you playing?
+
+What would you expect from a game like this? What kind of activities, progression systems or multiplayer features would you want?
+
+What would you expect from a game like this? What kind of activities, progression systems or multiplayer features would you want?
+
+Do you think this concept still fits within the creature-collector genre, or would you consider it something entirely different?
+
+Do you think this concept still fits within the creature-collector genre, or would you consider it something entirely different?
+
+I'd genuinely love to hear your thoughts, including what you think might be missing or what could make this concept interesting.</description>
+      <content:encoded><![CDATA[<p>​</p>
+<p>I&#x27;ve been thinking about a game concept and I&#x27;m curious what people here would think about this idea.</p>
+<p>Most creature-based games put you in the role of a tamer. You explore the world, catch creatures, train them and build a team.</p>
+<p>But what if you flipped that idea around?</p>
+<p>Instead of playing as a human who collects monsters, you actually play as the creature yourself.</p>
+<p>The basic idea is a multiplayer creature survival game, somewhat inspired by games like The Isle or Path of Titans, but with a more casual approach. Pokemon meets survival</p>
+<p>Some of the core ideas:</p>
+<p>- Play as a creature: You start as a small, relatively weak monster and survive in a large world.</p>
+<p>- Evolution: Grow through 3 evolution stages, from small to medium to your final evolution.</p>
+<p>- Training: Learn new moves and abilities as you progress.</p>
+<p>- Progression: Develop your creature and unlock new ways to play.</p>
+<p>- Multiplayer: Servers supporting up to 100 players.</p>
+<p>- PvE and PvP: Explore, survive, fight other creatures, encounter environmental challenges and interact with other players.</p>
+<p>- More casual survival: Less hardcore survival simulation, more focus on exploration, progression and having fun with your creature.</p>
+<p>It&#x27;s not really intended to be a traditional creature collector. It&#x27;s more like taking the creature-collecting fantasy and turning it into a multiplayer survival experience where you experience the world from the monster&#x27;s perspective.</p>
+<p>I&#x27;m curious about a few things:</p>
+<p>Would you find playing AS the monster more interesting than playing as a tamer who catches and collects them?</p>
+<p>Would you find playing AS the monster more interesting than playing as a tamer who catches and collects them?</p>
+<p>Would evolving your own creature over time be satisfying enough to keep you playing?</p>
+<p>Would evolving your own creature over time be satisfying enough to keep you playing?</p>
+<p>What would you expect from a game like this? What kind of activities, progression systems or multiplayer features would you want?</p>
+<p>What would you expect from a game like this? What kind of activities, progression systems or multiplayer features would you want?</p>
+<p>Do you think this concept still fits within the creature-collector genre, or would you consider it something entirely different?</p>
+<p>Do you think this concept still fits within the creature-collector genre, or would you consider it something entirely different?</p>
+<p>I&#x27;d genuinely love to hear your thoughts, including what you think might be missing or what could make this concept interesting.</p>
+<p><a href="https://www.reddit.com/r/gamedesign/comments/1ywuhf0/what_would_you_think_about_a_creature_survival/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

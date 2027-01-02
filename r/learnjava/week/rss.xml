@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/learnjava: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/learnjava/top/?t=week</link>
+    <description>The highest-scoring posts on r/learnjava over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/learnjava</category>
+    <lastBuildDate>Sat, 02 Jan 2027 09:52:01 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/learnjava/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Best way to learn Spring asap</title>
+      <link>https://www.reddit.com/r/learnjava/comments/1ywmi02/best_way_to_learn_spring_asap/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnjava/comments/1ywmi02/best_way_to_learn_spring_asap/</guid>
+      <comments>https://www.reddit.com/r/learnjava/comments/1ywmi02/best_way_to_learn_spring_asap/</comments>
+      <pubDate>Tue, 29 Dec 2026 17:56:28 +0000</pubDate>
+      <dc:creator>u/AnonymousFruitSalad</dc:creator>
+      <description>I landed an interview that's in 7 days for a developer role that's java heavy. I have a decent working knowledge of java but I've never used spring. I need to learn just enough to get through the core essentials of Spring. Plz help</description>
+      <content:encoded><![CDATA[<p>I landed an interview that&#x27;s in 7 days for a developer role that&#x27;s java heavy. I have a decent working knowledge of java but I&#x27;ve never used spring. I need to learn just enough to get through the core essentials of Spring. Plz help</p>
+<p><a href="https://www.reddit.com/r/learnjava/comments/1ywmi02/best_way_to_learn_spring_asap/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Java DSA Interview in 3 Days – Need Urgent Preparation Advice!</title>
+      <link>https://www.reddit.com/r/learnjava/comments/1yx4hpz/java_dsa_interview_in_3_days_need_urgent/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnjava/comments/1yx4hpz/java_dsa_interview_in_3_days_need_urgent/</guid>
+      <comments>https://www.reddit.com/r/learnjava/comments/1yx4hpz/java_dsa_interview_in_3_days_need_urgent/</comments>
+      <pubDate>Wed, 30 Dec 2026 07:51:57 +0000</pubDate>
+      <dc:creator>u/Mountain-Series-2325</dc:creator>
+      <description>Hi everyone,
+
+I have around 5 years of software development experience, primarily in technologies other than Java. Recently, I got an opportunity for a Senior Software Engineer (Java) role, but Java, Spring Boot and REST APIs are mandatory.
+
+My DSA round is in 3 days, and I'm not very comfortable with Java yet.
+
+For those experienced with Java interviews, what should I prioritize in these 3 days? Which Java concepts and Collections should I absolutely know to solve DSA problems? I think I can expect springboot basics and rest basics as well can you me what concepts should I need to brush up
+
+Any useful resources, preparation tips or interview experiences would be really helpful.
+
+I've been unemployed for 5 months, so this opportunity means a lot to me. I really want to make the best of it.
+
+Thanks in advance!</description>
+      <content:encoded><![CDATA[<p>Hi everyone,</p>
+<p>I have around 5 years of software development experience, primarily in technologies other than Java. Recently, I got an opportunity for a Senior Software Engineer (Java) role, but Java, Spring Boot and REST APIs are mandatory.</p>
+<p>My DSA round is in 3 days, and I&#x27;m not very comfortable with Java yet.</p>
+<p>For those experienced with Java interviews, what should I prioritize in these 3 days? Which Java concepts and Collections should I absolutely know to solve DSA problems? I think I can expect springboot basics and rest basics as well can you me what concepts should I need to brush up</p>
+<p>Any useful resources, preparation tips or interview experiences would be really helpful.</p>
+<p>I&#x27;ve been unemployed for 5 months, so this opportunity means a lot to me. I really want to make the best of it.</p>
+<p>Thanks in advance!</p>
+<p><a href="https://www.reddit.com/r/learnjava/comments/1yx4hpz/java_dsa_interview_in_3_days_need_urgent/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>java.lang.IO in Java 25: why this new helper is actually a bad idea</title>
+      <link>https://www.reddit.com/r/learnjava/comments/1ywppft/javalangio_in_java_25_why_this_new_helper_is/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnjava/comments/1ywppft/javalangio_in_java_25_why_this_new_helper_is/</guid>
+      <comments>https://www.reddit.com/r/learnjava/comments/1ywppft/javalangio_in_java_25_why_this_new_helper_is/</comments>
+      <pubDate>Tue, 29 Dec 2026 20:01:36 +0000</pubDate>
+      <dc:creator>u/destrivate</dc:creator>
+      <description>(Quick note: I'm a Russian dev and English isn't my first language, so sorry if anything sounds a bit weird!)
+
+Java 25 added a new IO class with simple methods like IO.println() and IO.readln(). The newest IntelliJ IDEA already pushes you to replace the classic System.out.println() with IO.println().
+
+Why did they make it?They wanted to make Java easier for beginners. Instead of explaining public static void main and System.out.println on day one, a first program now looks very simple, almost like Python:
+
+void main() {
+    String name = IO.readln("What's your name? ");
+    IO.println("Hello, " + name);
+}
+
+Under the hood, it just wraps System.out and System.in. It looks nice for a quick 10-line test, but in real apps it causes annoying problems:
+
+1. It locks your input foreverThe first time you call IO.readln(), Java creates a reader for System.in and saves it forever. You cannot reset or change it while the app is running.
+
+Why this is bad: If you try to change System.in in your unit tests (for example, using System.setIn()), IO.readln() will ignore the new input and keep reading from the old one. It also breaks if you mix it with Scanner.
+
+Why this is bad: If you try to change System.in in your unit tests (for example, using System.setIn()), IO.readln() will ignore the new input and keep reading from the old one. It also breaks if you mix it with Scanner.
+
+2. It makes printing slowIO.print() forces the console to update (flush()) after every single call. If you print a lot of text inside a loop, it turns off buffering and slows down your program.
+
+3. Bad naming and fake simplicity
+
+Adding a super short, common name like IO into java.lang (which is imported everywhere by default) after 30 years can easily clash with existing code.
+
+Adding a super short, common name like IO into java.lang (which is imported everywhere by default) after 30 years can easily clash with existing code.
+
+Beginners get used to this "magic" style, and a few weeks later they still have to learn how normal Java objects actually work.
+
+Beginners get used to this "magic" style, and a few weeks later they still have to learn how normal Java objects actually work.
+
+Bottom line: java.lang.IO is fine for a school lesson or a tiny script, but in real Java 25 projects, it's better to turn off that IntelliJ warning and stick to the classics.
+
+What do you think? Do you like these new beginner-friendly features in Java, or do they just create more confusion?</description>
+      <content:encoded><![CDATA[<p>(Quick note: I&#x27;m a Russian dev and English isn&#x27;t my first language, so sorry if anything sounds a bit weird!)</p>
+<p>Java 25 added a new IO class with simple methods like IO.println() and IO.readln(). The newest IntelliJ IDEA already pushes you to replace the classic System.out.println() with IO.println().</p>
+<p>Why did they make it?They wanted to make Java easier for beginners. Instead of explaining public static void main and System.out.println on day one, a first program now looks very simple, almost like Python:</p>
+<p>void main() {
+    String name = IO.readln(&quot;What&#x27;s your name? &quot;);
+    IO.println(&quot;Hello, &quot; + name);
+}</p>
+<p>Under the hood, it just wraps System.out and System.in. It looks nice for a quick 10-line test, but in real apps it causes annoying problems:</p>
+<p>1. It locks your input foreverThe first time you call IO.readln(), Java creates a reader for System.in and saves it forever. You cannot reset or change it while the app is running.</p>
+<p>Why this is bad: If you try to change System.in in your unit tests (for example, using System.setIn()), IO.readln() will ignore the new input and keep reading from the old one. It also breaks if you mix it with Scanner.</p>
+<p>Why this is bad: If you try to change System.in in your unit tests (for example, using System.setIn()), IO.readln() will ignore the new input and keep reading from the old one. It also breaks if you mix it with Scanner.</p>
+<p>2. It makes printing slowIO.print() forces the console to update (flush()) after every single call. If you print a lot of text inside a loop, it turns off buffering and slows down your program.</p>
+<p>3. Bad naming and fake simplicity</p>
+<p>Adding a super short, common name like IO into java.lang (which is imported everywhere by default) after 30 years can easily clash with existing code.</p>
+<p>Adding a super short, common name like IO into java.lang (which is imported everywhere by default) after 30 years can easily clash with existing code.</p>
+<p>Beginners get used to this &quot;magic&quot; style, and a few weeks later they still have to learn how normal Java objects actually work.</p>
+<p>Beginners get used to this &quot;magic&quot; style, and a few weeks later they still have to learn how normal Java objects actually work.</p>
+<p>Bottom line: java.lang.IO is fine for a school lesson or a tiny script, but in real Java 25 projects, it&#x27;s better to turn off that IntelliJ warning and stick to the classics.</p>
+<p>What do you think? Do you like these new beginner-friendly features in Java, or do they just create more confusion?</p>
+<p><a href="https://www.reddit.com/r/learnjava/comments/1ywppft/javalangio_in_java_25_why_this_new_helper_is/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>need spring security guides to implement in my backened</title>
+      <link>https://www.reddit.com/r/learnjava/comments/1yxgb7h/need_spring_security_guides_to_implement_in_my/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnjava/comments/1yxgb7h/need_spring_security_guides_to_implement_in_my/</guid>
+      <comments>https://www.reddit.com/r/learnjava/comments/1yxgb7h/need_spring_security_guides_to_implement_in_my/</comments>
+      <pubDate>Wed, 30 Dec 2026 17:41:24 +0000</pubDate>
+      <dc:creator>u/Kallaya_Cablan</dc:creator>
+      <description>Hello everyone
+
+I'm building ecommerce backend and need to add spring security to it. any good tutorials or learnings resource you recommend?</description>
+      <content:encoded><![CDATA[<p>Hello everyone</p>
+<p>I&#x27;m building ecommerce backend and need to add spring security to it. any good tutorials or learnings resource you recommend?</p>
+<p><a href="https://www.reddit.com/r/learnjava/comments/1yxgb7h/need_spring_security_guides_to_implement_in_my/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I'm new to java, can i make a basic ASCII grid game in java</title>
+      <link>https://www.reddit.com/r/learnjava/comments/1yxfi7g/im_new_to_java_can_i_make_a_basic_ascii_grid_game/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnjava/comments/1yxfi7g/im_new_to_java_can_i_make_a_basic_ascii_grid_game/</guid>
+      <comments>https://www.reddit.com/r/learnjava/comments/1yxfi7g/im_new_to_java_can_i_make_a_basic_ascii_grid_game/</comments>
+      <pubDate>Wed, 30 Dec 2026 17:09:24 +0000</pubDate>
+      <dc:creator>u/Hot_Cheesecake3258</dc:creator>
+      <description>Hello everyone, I'm new to java(already know python) and want to build something fun to practice. i am thinking of making a simple ASCII game like Rogue. Is java a good fit for something like this?</description>
+      <content:encoded><![CDATA[<p>Hello everyone, I&#x27;m new to java(already know python) and want to build something fun to practice. i am thinking of making a simple ASCII game like Rogue. Is java a good fit for something like this?</p>
+<p><a href="https://www.reddit.com/r/learnjava/comments/1yxfi7g/im_new_to_java_can_i_make_a_basic_ascii_grid_game/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Best resources for learning leetcode in java?</title>
+      <link>https://www.reddit.com/r/learnjava/comments/1yue50m/best_resources_for_learning_leetcode_in_java/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnjava/comments/1yue50m/best_resources_for_learning_leetcode_in_java/</guid>
+      <comments>https://www.reddit.com/r/learnjava/comments/1yue50m/best_resources_for_learning_leetcode_in_java/</comments>
+      <pubDate>Sat, 26 Dec 2026 23:58:47 +0000</pubDate>
+      <dc:creator>u/pleasedontjudgeme13</dc:creator>
+      <description>Sorry if this is a dumb question, but what's the best resource for learning java? I noticed neetcode is in python.
+
+Is it better to switch to python? All my courses have been in java. I've taken a couple beginner courses, a dsa course on code academy and am taking mooc now to really get fundamentals down. I can do fizz buzz in my sleep now lol. But I'm gonna need a lot more repetition and practice to get most common leetcode problems down.
+
+Mooc has been most helpful by far because I can practice a ton. I know I need to learn concepts, but my brain needs deep repetition along with lots of note taking.</description>
+      <content:encoded><![CDATA[<p>Sorry if this is a dumb question, but what&#x27;s the best resource for learning java? I noticed neetcode is in python.</p>
+<p>Is it better to switch to python? All my courses have been in java. I&#x27;ve taken a couple beginner courses, a dsa course on code academy and am taking mooc now to really get fundamentals down. I can do fizz buzz in my sleep now lol. But I&#x27;m gonna need a lot more repetition and practice to get most common leetcode problems down.</p>
+<p>Mooc has been most helpful by far because I can practice a ton. I know I need to learn concepts, but my brain needs deep repetition along with lots of note taking.</p>
+<p><a href="https://www.reddit.com/r/learnjava/comments/1yue50m/best_resources_for_learning_leetcode_in_java/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I'm in 6th sem, looking for interesting java projects for my resume</title>
+      <link>https://www.reddit.com/r/learnjava/comments/1ywor05/im_in_6th_sem_looking_for_interesting_java/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnjava/comments/1ywor05/im_in_6th_sem_looking_for_interesting_java/</guid>
+      <comments>https://www.reddit.com/r/learnjava/comments/1ywor05/im_in_6th_sem_looking_for_interesting_java/</comments>
+      <pubDate>Tue, 29 Dec 2026 19:24:02 +0000</pubDate>
+      <dc:creator>u/Matheiu_Bojja</dc:creator>
+      <description>hello everyone, currently I'm in my 6th semester and looking for some interesting java projects ideas to put on my resume.</description>
+      <content:encoded><![CDATA[<p>hello everyone, currently I&#x27;m in my 6th semester and looking for some interesting java projects ideas to put on my resume.</p>
+<p><a href="https://www.reddit.com/r/learnjava/comments/1ywor05/im_in_6th_sem_looking_for_interesting_java/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

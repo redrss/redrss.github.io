@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/devops: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/devops/top/?t=week</link>
+    <description>The highest-scoring posts on r/devops over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/devops</category>
+    <lastBuildDate>Sat, 02 Jan 2027 14:12:09 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/devops/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>3D printed a physical container to host my Docker containers</title>
+      <link>https://www.reddit.com/r/devops/comments/1yu3omm/3d_printed_a_physical_container_to_host_my_docker/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/devops/comments/1yu3omm/3d_printed_a_physical_container_to_host_my_docker/</guid>
+      <comments>https://www.reddit.com/r/devops/comments/1yu3omm/3d_printed_a_physical_container_to_host_my_docker/</comments>
+      <pubDate>Sat, 26 Dec 2026 16:04:28 +0000</pubDate>
+      <dc:creator>u/komptip</dc:creator>
+      <category>Discussion</category>
+      <description>3D printed a physical container to host my Docker containers</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/1hdbzmbwfx9i1.jpeg" alt="3D printed a physical container to host my Docker containers"></p>
+<p><a href="https://www.reddit.com/r/devops/comments/1yu3omm/3d_printed_a_physical_container_to_host_my_docker/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/1hdbzmbwfx9i1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/1hdbzmbwfx9i1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/1hdbzmbwfx9i1.jpeg"/>
+    </item>
+    <item>
+      <title>I feel like everyone stopped reading and checking if there are off the shelf solutions..</title>
+      <link>https://www.reddit.com/r/devops/comments/1yv8uds/i_feel_like_everyone_stopped_reading_and_checking/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/devops/comments/1yv8uds/i_feel_like_everyone_stopped_reading_and_checking/</guid>
+      <comments>https://www.reddit.com/r/devops/comments/1yv8uds/i_feel_like_everyone_stopped_reading_and_checking/</comments>
+      <pubDate>Mon, 28 Dec 2026 01:33:34 +0000</pubDate>
+      <dc:creator>u/Impressive-Field-546</dc:creator>
+      <category>Discussion</category>
+      <description>Title. Its not only tied to my company. But ppl overall everywhere I look at stopped checking if stuff exists. When they want X and AI can build X even if it will have no support, no maintainers, shit documentation and mountain of bugs - for w/e reason ppl pick LLM to reinvent the wheel „my way”.
+
+Its extremely harmful to our work, it makes stuff unnecessarily complex and harder to maintain later.
+
+Do you face the same issue ? I feel like pragmatism and picking off-the-shelf solutions was silently replaced with DIY AI junkies.
+
+Its terrible.</description>
+      <content:encoded><![CDATA[<p>Title. Its not only tied to my company. But ppl overall everywhere I look at stopped checking if stuff exists. When they want X and AI can build X even if it will have no support, no maintainers, shit documentation and mountain of bugs - for w/e reason ppl pick LLM to reinvent the wheel „my way”.</p>
+<p>Its extremely harmful to our work, it makes stuff unnecessarily complex and harder to maintain later.</p>
+<p>Do you face the same issue ? I feel like pragmatism and picking off-the-shelf solutions was silently replaced with DIY AI junkies.</p>
+<p>Its terrible.</p>
+<p><a href="https://www.reddit.com/r/devops/comments/1yv8uds/i_feel_like_everyone_stopped_reading_and_checking/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How do you handle critical CVEs when the official Docker image lags behind the upstream release?</title>
+      <link>https://www.reddit.com/r/devops/comments/1yu1mov/how_do_you_handle_critical_cves_when_the_official/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/devops/comments/1yu1mov/how_do_you_handle_critical_cves_when_the_official/</guid>
+      <comments>https://www.reddit.com/r/devops/comments/1yu1mov/how_do_you_handle_critical_cves_when_the_official/</comments>
+      <pubDate>Sat, 26 Dec 2026 14:27:27 +0000</pubDate>
+      <dc:creator>u/jyotirawattech</dc:creator>
+      <category>Security</category>
+      <description>Adminer 6.3.4 just patched a CVSS 9.8 pre-auth RCE (GHSA-ppcf-545x-q33p, NUL-byte injection in the Postgres PDO db parameter reaching libpq sslkey). The upstream release is out, but as of today the official Docker image on latest still ships vulnerable 6.3.2 while the docker-library/official-images PR sits unmerged.
+
+This keeps biting teams that rely on image scanners or Renovate/Dependabot bumps against official Docker Hub tags. The upstream advisory says "upgrade to 6.3.4", someone pulls latest or checks for a new tag, and they are still running the vulnerable build.
+
+When a critical CVE lands upstream before the official Docker image updates, do you build a temporary custom image from the upstream release, block it at ingress/VPN, or tear it down until the official tag catches up?</description>
+      <content:encoded><![CDATA[<p>Adminer 6.3.4 just patched a CVSS 9.8 pre-auth RCE (GHSA-ppcf-545x-q33p, NUL-byte injection in the Postgres PDO db parameter reaching libpq sslkey). The upstream release is out, but as of today the official Docker image on latest still ships vulnerable 6.3.2 while the docker-library/official-images PR sits unmerged.</p>
+<p>This keeps biting teams that rely on image scanners or Renovate/Dependabot bumps against official Docker Hub tags. The upstream advisory says &quot;upgrade to 6.3.4&quot;, someone pulls latest or checks for a new tag, and they are still running the vulnerable build.</p>
+<p>When a critical CVE lands upstream before the official Docker image updates, do you build a temporary custom image from the upstream release, block it at ingress/VPN, or tear it down until the official tag catches up?</p>
+<p><a href="https://www.reddit.com/r/devops/comments/1yu1mov/how_do_you_handle_critical_cves_when_the_official/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Where is DevOps actually headed?</title>
+      <link>https://www.reddit.com/r/devops/comments/1yvf87h/where_is_devops_actually_headed/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/devops/comments/1yvf87h/where_is_devops_actually_headed/</guid>
+      <comments>https://www.reddit.com/r/devops/comments/1yvf87h/where_is_devops_actually_headed/</comments>
+      <pubDate>Mon, 28 Dec 2026 07:13:20 +0000</pubDate>
+      <dc:creator>u/imbangalore</dc:creator>
+      <category>Discussion</category>
+      <description>Hi guys, for context: I'm a copywriter, and my friend is a DevOps engineer who has spent 14+ years. I truly believe in his skills.
+
+However, now we're talking about offering it as a service to startups. Two questions on my mind:
+
+To understand why don't we have devops remote team out there? I'd appreciate thoughts / opinions on this. I searched but couldn't find any. What could be the reason around this?
+
+To understand why don't we have devops remote team out there? I'd appreciate thoughts / opinions on this. I searched but couldn't find any. What could be the reason around this?
+
+Curious to know what does your existing companies / clients want? With AI growing this fast, I feel the role is evolving. Even my friend is focussed on reducing AI bills. So I'd love any insights you've seen. Personal experience would really help.
+
+Curious to know what does your existing companies / clients want? With AI growing this fast, I feel the role is evolving. Even my friend is focussed on reducing AI bills. So I'd love any insights you've seen. Personal experience would really help.
+
+(once again, my bad if this sounds a bit silly to ask but I am genuinely curious as well)</description>
+      <content:encoded><![CDATA[<p>Hi guys, for context: I&#x27;m a copywriter, and my friend is a DevOps engineer who has spent 14+ years. I truly believe in his skills.</p>
+<p>However, now we&#x27;re talking about offering it as a service to startups. Two questions on my mind:</p>
+<p>To understand why don&#x27;t we have devops remote team out there? I&#x27;d appreciate thoughts / opinions on this. I searched but couldn&#x27;t find any. What could be the reason around this?</p>
+<p>To understand why don&#x27;t we have devops remote team out there? I&#x27;d appreciate thoughts / opinions on this. I searched but couldn&#x27;t find any. What could be the reason around this?</p>
+<p>Curious to know what does your existing companies / clients want? With AI growing this fast, I feel the role is evolving. Even my friend is focussed on reducing AI bills. So I&#x27;d love any insights you&#x27;ve seen. Personal experience would really help.</p>
+<p>Curious to know what does your existing companies / clients want? With AI growing this fast, I feel the role is evolving. Even my friend is focussed on reducing AI bills. So I&#x27;d love any insights you&#x27;ve seen. Personal experience would really help.</p>
+<p>(once again, my bad if this sounds a bit silly to ask but I am genuinely curious as well)</p>
+<p><a href="https://www.reddit.com/r/devops/comments/1yvf87h/where_is_devops_actually_headed/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Automating incident response and more with AI agents</title>
+      <link>https://www.reddit.com/r/devops/comments/1ywbgpf/automating_incident_response_and_more_with_ai/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/devops/comments/1ywbgpf/automating_incident_response_and_more_with_ai/</guid>
+      <comments>https://www.reddit.com/r/devops/comments/1ywbgpf/automating_incident_response_and_more_with_ai/</comments>
+      <pubDate>Tue, 29 Dec 2026 09:06:32 +0000</pubDate>
+      <dc:creator>u/rhysmcn</dc:creator>
+      <category>Discussion</category>
+      <description>In my previous company, we had a pretty robust implementation of AWS Bedrock, AWS Bedrock AgentCore and various other services/mcps to automate incident response.
+
+The idea on paper is simple: An incident occurs (Alert in slack or pagerduty event) and the agent goes and investigates the issue with all the tools readily available. Engineers get a summary when they login to their laptop of the incident and likely cause. Engineers can also chat to the agent via slack too and ask follow up questions.
+
+The agents also have access to GitHub, Argo, K8s, Knowledge base, AWS MCP etc and this also allows engineers, or even people outside of engineering ask questions about the setup, features of a certain app etc.
+
+So, my questions is now:- Is there any Kubernetes native tooling solving this right now? I have tried to deploy kagent but failed due to a bug in their v1 release.
+
+I am looking for ways to orchestrate agents to do a task, whether that is incident response, find answers to internal questions by utilising tools/mcps, check if our fleet/estate is impacted by a CVE etc etc. The main interface for communicating to the agent should be Slack
+
+Interested to hear what you have built, if it worked, any issues you faced along the way, success/horror stories.</description>
+      <content:encoded><![CDATA[<p>In my previous company, we had a pretty robust implementation of AWS Bedrock, AWS Bedrock AgentCore and various other services/mcps to automate incident response.</p>
+<p>The idea on paper is simple: An incident occurs (Alert in slack or pagerduty event) and the agent goes and investigates the issue with all the tools readily available. Engineers get a summary when they login to their laptop of the incident and likely cause. Engineers can also chat to the agent via slack too and ask follow up questions.</p>
+<p>The agents also have access to GitHub, Argo, K8s, Knowledge base, AWS MCP etc and this also allows engineers, or even people outside of engineering ask questions about the setup, features of a certain app etc.</p>
+<p>So, my questions is now:- Is there any Kubernetes native tooling solving this right now? I have tried to deploy kagent but failed due to a bug in their v1 release.</p>
+<p>I am looking for ways to orchestrate agents to do a task, whether that is incident response, find answers to internal questions by utilising tools/mcps, check if our fleet/estate is impacted by a CVE etc etc. The main interface for communicating to the agent should be Slack</p>
+<p>Interested to hear what you have built, if it worked, any issues you faced along the way, success/horror stories.</p>
+<p><a href="https://www.reddit.com/r/devops/comments/1ywbgpf/automating_incident_response_and_more_with_ai/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How are you actually handling B2B partner SFTP -&gt; S3 in production? Worth eating AWS Transfer Family's cost?</title>
+      <link>https://www.reddit.com/r/devops/comments/1yy3m09/how_are_you_actually_handling_b2b_partner_sftp_s3/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/devops/comments/1yy3m09/how_are_you_actually_handling_b2b_partner_sftp_s3/</guid>
+      <comments>https://www.reddit.com/r/devops/comments/1yy3m09/how_are_you_actually_handling_b2b_partner_sftp_s3/</comments>
+      <pubDate>Thu, 31 Dec 2026 13:05:57 +0000</pubDate>
+      <dc:creator>u/vojtechrichter</dc:creator>
+      <category>Discussion</category>
+      <description>Curious what people here have settled on for partner SFTP/FTPS/AS2 drops into object storage (S3, R2, GCS, Azure).
+
+It feels like every team I talk to falls into one of three buckets:
+
+Just eat AWS Transfer Family ($216/mo per idle endpoint + $0.04/GB, or $720/mo for AS2) because it's set-and-forget and already sits under the AWS BAA/SOC 2 umbrella.
+
+Just eat AWS Transfer Family ($216/mo per idle endpoint + $0.04/GB, or $720/mo for AS2) because it's set-and-forget and already sits under the AWS BAA/SOC 2 umbrella.
+
+Self-host SFTPGo or OpenSSH on an EC2/VPS to avoid the idle tax, then deal with HA failover, S3 multipart quirks, and partner key rotation yourself.
+
+Self-host SFTPGo or OpenSSH on an EC2/VPS to avoid the idle tax, then deal with HA failover, S3 multipart quirks, and partner key rotation yourself.
+
+Pay Files.com / Couchdrop / ExaVault $200-$500+/mo so non-technical ops staff get a UI and audit logs without opening DevOps tickets.
+
+Pay Files.com / Couchdrop / ExaVault $200-$500+/mo so non-technical ops staff get a UI and audit logs without opening DevOps tickets.
+
+For folks running this in production right now - which camp did you land in, roughly what are you spending per month, and is anything about your current setup actually annoying enough that you'd ever bother switching?</description>
+      <content:encoded><![CDATA[<p>Curious what people here have settled on for partner SFTP/FTPS/AS2 drops into object storage (S3, R2, GCS, Azure).</p>
+<p>It feels like every team I talk to falls into one of three buckets:</p>
+<p>Just eat AWS Transfer Family ($216/mo per idle endpoint + $0.04/GB, or $720/mo for AS2) because it&#x27;s set-and-forget and already sits under the AWS BAA/SOC 2 umbrella.</p>
+<p>Just eat AWS Transfer Family ($216/mo per idle endpoint + $0.04/GB, or $720/mo for AS2) because it&#x27;s set-and-forget and already sits under the AWS BAA/SOC 2 umbrella.</p>
+<p>Self-host SFTPGo or OpenSSH on an EC2/VPS to avoid the idle tax, then deal with HA failover, S3 multipart quirks, and partner key rotation yourself.</p>
+<p>Self-host SFTPGo or OpenSSH on an EC2/VPS to avoid the idle tax, then deal with HA failover, S3 multipart quirks, and partner key rotation yourself.</p>
+<p>Pay Files.com / Couchdrop / ExaVault $200-$500+/mo so non-technical ops staff get a UI and audit logs without opening DevOps tickets.</p>
+<p>Pay Files.com / Couchdrop / ExaVault $200-$500+/mo so non-technical ops staff get a UI and audit logs without opening DevOps tickets.</p>
+<p>For folks running this in production right now - which camp did you land in, roughly what are you spending per month, and is anything about your current setup actually annoying enough that you&#x27;d ever bother switching?</p>
+<p><a href="https://www.reddit.com/r/devops/comments/1yy3m09/how_are_you_actually_handling_b2b_partner_sftp_s3/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Weekly Self Promotion Thread</title>
+      <link>https://www.reddit.com/r/devops/comments/1yvfid3/weekly_self_promotion_thread/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/devops/comments/1yvfid3/weekly_self_promotion_thread/</guid>
+      <comments>https://www.reddit.com/r/devops/comments/1yvfid3/weekly_self_promotion_thread/</comments>
+      <pubDate>Mon, 28 Dec 2026 07:30:12 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <description>Hey r/devops,  welcome to our weekly self-promotion thread!
+
+Feel free to use this thread to promote any projects, ideas, or any repos you're wanting to share. Please keep in mind that we ask you to stay friendly, civil, and adhere to the subreddit rules!</description>
+      <content:encoded><![CDATA[<p>Hey r/devops,  welcome to our weekly self-promotion thread!</p>
+<p>Feel free to use this thread to promote any projects, ideas, or any repos you&#x27;re wanting to share. Please keep in mind that we ask you to stay friendly, civil, and adhere to the subreddit rules!</p>
+<p><a href="https://www.reddit.com/r/devops/comments/1yvfid3/weekly_self_promotion_thread/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Windows devs: where do you actually keep your API keys?</title>
+      <link>https://www.reddit.com/r/devops/comments/1yundu9/windows_devs_where_do_you_actually_keep_your_api/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/devops/comments/1yundu9/windows_devs_where_do_you_actually_keep_your_api/</guid>
+      <comments>https://www.reddit.com/r/devops/comments/1yundu9/windows_devs_where_do_you_actually_keep_your_api/</comments>
+      <pubDate>Sun, 27 Dec 2026 08:23:32 +0000</pubDate>
+      <dc:creator>u/Character-Lead-8605</dc:creator>
+      <category>Discussion</category>
+      <description>I've got keys for a handful of APIs now, and they've ended up scattered across .env files in different projects. With AI coding tools reading whole folders, I've started to feel uneasy about that.
+
+How do you handle it on Windows?
+
+- .env files and hope for the best?
+
+- 1Password, dotenvx, Doppler or something else?
+
+- Has a key ever leaked, or nearly?
+
+If you tried a tool and went back to .env files, I'd really like to know why.
+
+Full disclosure: I've built a small offline tool for this for myself, and I'm trying to find out whether it's a real problem for others. Not linking it, I'm just after honest answers.</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve got keys for a handful of APIs now, and they&#x27;ve ended up scattered across .env files in different projects. With AI coding tools reading whole folders, I&#x27;ve started to feel uneasy about that.</p>
+<p>How do you handle it on Windows?</p>
+<p>- .env files and hope for the best?</p>
+<p>- 1Password, dotenvx, Doppler or something else?</p>
+<p>- Has a key ever leaked, or nearly?</p>
+<p>If you tried a tool and went back to .env files, I&#x27;d really like to know why.</p>
+<p>Full disclosure: I&#x27;ve built a small offline tool for this for myself, and I&#x27;m trying to find out whether it&#x27;s a real problem for others. Not linking it, I&#x27;m just after honest answers.</p>
+<p><a href="https://www.reddit.com/r/devops/comments/1yundu9/windows_devs_where_do_you_actually_keep_your_api/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Github actions] Issue with getting the CI running with updated workflow file</title>
+      <link>https://www.reddit.com/r/devops/comments/1yy4yxq/github_actions_issue_with_getting_the_ci_running/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/devops/comments/1yy4yxq/github_actions_issue_with_getting_the_ci_running/</guid>
+      <comments>https://www.reddit.com/r/devops/comments/1yy4yxq/github_actions_issue_with_getting_the_ci_running/</comments>
+      <pubDate>Thu, 31 Dec 2026 14:13:15 +0000</pubDate>
+      <dc:creator>u/Marshal_de_BunkerIX</dc:creator>
+      <category>Discussion</category>
+      <description>Scenario:
+
+Consider Branch A — a stable branch, and Branch B — a feature branch cloned from A.
+
+I have raised a PR for B against A. There was a change to the workflows .yml file [handles PR], and it was updated on branch A. But the CI check running for this PR event still uses the old .yml file. I reopened the PR, but still the same. What am I missing here? Should the workflow actions file be updated on B as well?</description>
+      <content:encoded><![CDATA[<p>Scenario:</p>
+<p>Consider Branch A — a stable branch, and Branch B — a feature branch cloned from A.</p>
+<p>I have raised a PR for B against A. There was a change to the workflows .yml file [handles PR], and it was updated on branch A. But the CI check running for this PR event still uses the old .yml file. I reopened the PR, but still the same. What am I missing here? Should the workflow actions file be updated on B as well?</p>
+<p><a href="https://www.reddit.com/r/devops/comments/1yy4yxq/github_actions_issue_with_getting_the_ci_running/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Homelab, AI agent + SaaS security: Yubikey, SOPS key service, ssh agent</title>
+      <link>https://www.reddit.com/r/devops/comments/1ywf81n/homelab_ai_agent_saas_security_yubikey_sops_key/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/devops/comments/1ywf81n/homelab_ai_agent_saas_security_yubikey_sops_key/</guid>
+      <comments>https://www.reddit.com/r/devops/comments/1ywf81n/homelab_ai_agent_saas_security_yubikey_sops_key/</comments>
+      <pubDate>Tue, 29 Dec 2026 12:48:03 +0000</pubDate>
+      <dc:creator>u/BakGikHung</dc:creator>
+      <category>Security</category>
+      <description>I would like some feedback before letting an idea infect my brain irreversibly.
+
+I run a small hobby SaaS and this has led me to develop a homelab, mostly to manage development workspaces and VMs. Initially, I had a single unencrypted ssh private key that lets me access my whole world.
+
+Recently I moved to a tiered security level (low/med/high) where I the different tiered ssh keys and SOPS age key based on what I need to work on (low security is for dev hosts, etc). My ssh keys and age keys live in pass (the gnupg encrypted password manager), and selectively unlock the keys for a period of time (or use the ssh keys that live on yubikey).
+
+Then recently I essentially wanted something like ssh agent but for SOPS, and I ai-coded something which does that.
+
+I now want to take this idea further and develop a desktop + mobile app which will export ssh-agent and SOPS key service sockets to various hosts and allow selective decryption/signing of ssh requests while keeping the private keys secret. This will allow me to fully control my whole world from my android smartphone, which I've been doing more and more (termux + ssh + tmux + Ai agent running inside).
+
+The app would essentially be a combined ssh agent and SOPS key service which would maintain different outgoing connections and selectively enable decryption / key signing. The goals are:
+
+- better security by completely eliminating any plaintext secrets. Machine access uses ssh keys, and secrets (API keys, passwords) use SOPS encryption
+
+- have full control on what my AI agents are doing. My agents help me troubleshoot networking issues and they login to my pfsense router, mikrotik switch. They don't login to my prod SaaS, i'm a bit more careful about that (it's the highest tier), but I would let me do something like inspect a QA postgres database.
+
+Here's my question: is my proposed idea crazy, or would it make sense, or at this point should I be looking at some other kind of security infra ?</description>
+      <content:encoded><![CDATA[<p>I would like some feedback before letting an idea infect my brain irreversibly.</p>
+<p>I run a small hobby SaaS and this has led me to develop a homelab, mostly to manage development workspaces and VMs. Initially, I had a single unencrypted ssh private key that lets me access my whole world.</p>
+<p>Recently I moved to a tiered security level (low/med/high) where I the different tiered ssh keys and SOPS age key based on what I need to work on (low security is for dev hosts, etc). My ssh keys and age keys live in pass (the gnupg encrypted password manager), and selectively unlock the keys for a period of time (or use the ssh keys that live on yubikey).</p>
+<p>Then recently I essentially wanted something like ssh agent but for SOPS, and I ai-coded something which does that.</p>
+<p>I now want to take this idea further and develop a desktop + mobile app which will export ssh-agent and SOPS key service sockets to various hosts and allow selective decryption/signing of ssh requests while keeping the private keys secret. This will allow me to fully control my whole world from my android smartphone, which I&#x27;ve been doing more and more (termux + ssh + tmux + Ai agent running inside).</p>
+<p>The app would essentially be a combined ssh agent and SOPS key service which would maintain different outgoing connections and selectively enable decryption / key signing. The goals are:</p>
+<p>- better security by completely eliminating any plaintext secrets. Machine access uses ssh keys, and secrets (API keys, passwords) use SOPS encryption</p>
+<p>- have full control on what my AI agents are doing. My agents help me troubleshoot networking issues and they login to my pfsense router, mikrotik switch. They don&#x27;t login to my prod SaaS, i&#x27;m a bit more careful about that (it&#x27;s the highest tier), but I would let me do something like inspect a QA postgres database.</p>
+<p>Here&#x27;s my question: is my proposed idea crazy, or would it make sense, or at this point should I be looking at some other kind of security infra ?</p>
+<p><a href="https://www.reddit.com/r/devops/comments/1ywf81n/homelab_ai_agent_saas_security_yubikey_sops_key/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

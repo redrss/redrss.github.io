@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/AskProgramming: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/AskProgramming/top/?t=week</link>
+    <description>The highest-scoring posts on r/AskProgramming over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/AskProgramming</category>
+    <lastBuildDate>Sat, 02 Jan 2027 15:34:27 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/askprogramming/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Passion and satisfaction from 100 to zero.</title>
+      <link>https://www.reddit.com/r/AskProgramming/comments/1yw39rt/passion_and_satisfaction_from_100_to_zero/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskProgramming/comments/1yw39rt/passion_and_satisfaction_from_100_to_zero/</guid>
+      <comments>https://www.reddit.com/r/AskProgramming/comments/1yw39rt/passion_and_satisfaction_from_100_to_zero/</comments>
+      <pubDate>Tue, 29 Dec 2026 01:45:26 +0000</pubDate>
+      <dc:creator>u/Full-West-8608</dc:creator>
+      <description>My passion for coding is gone, AI killed it. I’ve learned far far less this year and have just been prompting an agent. Nobody writes code anymore, and I don't want to do it.
+
+It sucks because I learned so much, got really good at using my machine and editor fast, learned multiple languages, tons of projects, etc. Now I don’t know where to go. It used to feel like magic, and it was so cool that I could do something nobody else could, even just writing a simple script for a friend. Now nobody even needs to write that stuff anymore.
+
+I’m struggling to look for other things. Pre-AI, once I learned a bit of programming, I knew right away that this was 100% the thing I wanted to do. I don't know where else to find that same feeling, satisfaction, and everything that came with it. I could learn Blender or something, but it’s not the same, and I bet it’s just going to turn into a prompt machine anyway. Anyone else feel this way?</description>
+      <content:encoded><![CDATA[<p>My passion for coding is gone, AI killed it. I’ve learned far far less this year and have just been prompting an agent. Nobody writes code anymore, and I don&#x27;t want to do it.</p>
+<p>It sucks because I learned so much, got really good at using my machine and editor fast, learned multiple languages, tons of projects, etc. Now I don’t know where to go. It used to feel like magic, and it was so cool that I could do something nobody else could, even just writing a simple script for a friend. Now nobody even needs to write that stuff anymore.</p>
+<p>I’m struggling to look for other things. Pre-AI, once I learned a bit of programming, I knew right away that this was 100% the thing I wanted to do. I don&#x27;t know where else to find that same feeling, satisfaction, and everything that came with it. I could learn Blender or something, but it’s not the same, and I bet it’s just going to turn into a prompt machine anyway. Anyone else feel this way?</p>
+<p><a href="https://www.reddit.com/r/AskProgramming/comments/1yw39rt/passion_and_satisfaction_from_100_to_zero/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Recommendations For Non-AI Focused Code Editors</title>
+      <link>https://www.reddit.com/r/AskProgramming/comments/1yvw8ki/recommendations_for_nonai_focused_code_editors/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskProgramming/comments/1yvw8ki/recommendations_for_nonai_focused_code_editors/</guid>
+      <comments>https://www.reddit.com/r/AskProgramming/comments/1yvw8ki/recommendations_for_nonai_focused_code_editors/</comments>
+      <pubDate>Mon, 28 Dec 2026 20:38:49 +0000</pubDate>
+      <dc:creator>u/Charismatic_Robot</dc:creator>
+      <description>I've been using VS Code for 4 years now and it used to be my favorite editor to just focus on the code and nothing else. But unfortunately more recently, Microsoft has started really focusing on more AI integration with the editor and I just don't personally like the direction it seems to be heading.
+
+Does anyone have any recommendations for similar code editors that don't include all the AI bloat?
+
+Some things I like about VS Code:
+
+Intellisense/linting: pretty basic feature but a non negotiable for me. It's the reason I've never seriously used things like notepad++.
+
+Custom themes and fonts: another gimmie but it helps me glance through my code easier.
+
+Auto-formatting: custom tab spacing and formatting macros help me a lot.
+
+In app file management: I love the file navigation and split tab features.
+
+Multi-language support: I work with lots of languages for different hobby projects so being able to use one editor is for all of them is really nice.
+
+Windows &amp; WSL2 support: I do all my personal development on Windows with WSL2 so I'd like either a Windows editor that can access WSL2 or one that works on both Windows and Linux.
+
+Free or one time fee options: I'd consider a one time fee program but I'm not interested in a personal license.
+
+I've heard a lot about zed, but from their website it looks just as AI focused as VS Code so if you use it, I'd be interested to hear how in your face the AI integration actually is.
+
+If there's really nothing better out there then I'll probably just continue to use VS Code and keep disabling all the AI features they keep adding. I was just curious if others have had similar frustrations and found alternatives.
+
+TL;DR: VS Code's recent shift toward AI integration has me frustrated and I'm curious about other code editor options.</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve been using VS Code for 4 years now and it used to be my favorite editor to just focus on the code and nothing else. But unfortunately more recently, Microsoft has started really focusing on more AI integration with the editor and I just don&#x27;t personally like the direction it seems to be heading.</p>
+<p>Does anyone have any recommendations for similar code editors that don&#x27;t include all the AI bloat?</p>
+<p>Some things I like about VS Code:</p>
+<p>Intellisense/linting: pretty basic feature but a non negotiable for me. It&#x27;s the reason I&#x27;ve never seriously used things like notepad++.</p>
+<p>Custom themes and fonts: another gimmie but it helps me glance through my code easier.</p>
+<p>Auto-formatting: custom tab spacing and formatting macros help me a lot.</p>
+<p>In app file management: I love the file navigation and split tab features.</p>
+<p>Multi-language support: I work with lots of languages for different hobby projects so being able to use one editor is for all of them is really nice.</p>
+<p>Windows &amp; WSL2 support: I do all my personal development on Windows with WSL2 so I&#x27;d like either a Windows editor that can access WSL2 or one that works on both Windows and Linux.</p>
+<p>Free or one time fee options: I&#x27;d consider a one time fee program but I&#x27;m not interested in a personal license.</p>
+<p>I&#x27;ve heard a lot about zed, but from their website it looks just as AI focused as VS Code so if you use it, I&#x27;d be interested to hear how in your face the AI integration actually is.</p>
+<p>If there&#x27;s really nothing better out there then I&#x27;ll probably just continue to use VS Code and keep disabling all the AI features they keep adding. I was just curious if others have had similar frustrations and found alternatives.</p>
+<p>TL;DR: VS Code&#x27;s recent shift toward AI integration has me frustrated and I&#x27;m curious about other code editor options.</p>
+<p><a href="https://www.reddit.com/r/AskProgramming/comments/1yvw8ki/recommendations_for_nonai_focused_code_editors/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What should I do?</title>
+      <link>https://www.reddit.com/r/AskProgramming/comments/1yx2bsg/what_should_i_do/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskProgramming/comments/1yx2bsg/what_should_i_do/</guid>
+      <comments>https://www.reddit.com/r/AskProgramming/comments/1yx2bsg/what_should_i_do/</comments>
+      <pubDate>Wed, 30 Dec 2026 05:44:45 +0000</pubDate>
+      <dc:creator>u/ElectronicDistance39</dc:creator>
+      <category>Other</category>
+      <description>I'm a beginner programmer in high school, and I'm currently finishing the basics of programming in Python (conditionals, functions, loops, and variables).
+
+Should I keep learning more advanced Python concepts, or should I start learning other programming languages that might suit me better (Java, JavaScript, HTML, CSS, etc.)?
+
+Would you recommend learning two programming languages at the same time?</description>
+      <content:encoded><![CDATA[<p>I&#x27;m a beginner programmer in high school, and I&#x27;m currently finishing the basics of programming in Python (conditionals, functions, loops, and variables).</p>
+<p>Should I keep learning more advanced Python concepts, or should I start learning other programming languages that might suit me better (Java, JavaScript, HTML, CSS, etc.)?</p>
+<p>Would you recommend learning two programming languages at the same time?</p>
+<p><a href="https://www.reddit.com/r/AskProgramming/comments/1yx2bsg/what_should_i_do/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Working with people but no degree</title>
+      <link>https://www.reddit.com/r/AskProgramming/comments/1yvuez8/working_with_people_but_no_degree/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskProgramming/comments/1yvuez8/working_with_people_but_no_degree/</guid>
+      <comments>https://www.reddit.com/r/AskProgramming/comments/1yvuez8/working_with_people_but_no_degree/</comments>
+      <pubDate>Mon, 28 Dec 2026 19:25:12 +0000</pubDate>
+      <dc:creator>u/WatermelonWithWires</dc:creator>
+      <category>Career/Edu</category>
+      <description>Hello! I've been helping an organization with a web project, which is almost finished, but as far as they know I'm an undergrad student. Actually I work in a different field. I'm not even a student anymore.
+
+I was hoping to get a job in the IT field, but with AI I'm not sure that'll ever happen. If they eventually ask me to join them oficially, or if I want to apply in a different business, should I say I have no degree in CS?</description>
+      <content:encoded><![CDATA[<p>Hello! I&#x27;ve been helping an organization with a web project, which is almost finished, but as far as they know I&#x27;m an undergrad student. Actually I work in a different field. I&#x27;m not even a student anymore.</p>
+<p>I was hoping to get a job in the IT field, but with AI I&#x27;m not sure that&#x27;ll ever happen. If they eventually ask me to join them oficially, or if I want to apply in a different business, should I say I have no degree in CS?</p>
+<p><a href="https://www.reddit.com/r/AskProgramming/comments/1yvuez8/working_with_people_but_no_degree/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Confused about licensing my app for mac and windows</title>
+      <link>https://www.reddit.com/r/AskProgramming/comments/1yyqzb7/confused_about_licensing_my_app_for_mac_and/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskProgramming/comments/1yyqzb7/confused_about_licensing_my_app_for_mac_and/</guid>
+      <comments>https://www.reddit.com/r/AskProgramming/comments/1yyqzb7/confused_about_licensing_my_app_for_mac_and/</comments>
+      <pubDate>Fri, 01 Jan 2027 09:55:45 +0000</pubDate>
+      <dc:creator>u/cryeingriviera</dc:creator>
+      <category>Other</category>
+      <description>I made an app for both mac and windows. I plan to sell it in the app store on each platform but also want to sell it on my website. How would you suggest I license it when someone makes a purchase? I dont want to pay for a SAAS licensing platform like lemon squeezy. This is my first app. My app is a one time purchase, no subscriptions involved.</description>
+      <content:encoded><![CDATA[<p>I made an app for both mac and windows. I plan to sell it in the app store on each platform but also want to sell it on my website. How would you suggest I license it when someone makes a purchase? I dont want to pay for a SAAS licensing platform like lemon squeezy. This is my first app. My app is a one time purchase, no subscriptions involved.</p>
+<p><a href="https://www.reddit.com/r/AskProgramming/comments/1yyqzb7/confused_about_licensing_my_app_for_mac_and/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Wondering something about compatibility</title>
+      <link>https://www.reddit.com/r/AskProgramming/comments/1yys3r8/wondering_something_about_compatibility/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskProgramming/comments/1yys3r8/wondering_something_about_compatibility/</guid>
+      <comments>https://www.reddit.com/r/AskProgramming/comments/1yys3r8/wondering_something_about_compatibility/</comments>
+      <pubDate>Fri, 01 Jan 2027 11:09:31 +0000</pubDate>
+      <dc:creator>u/Silly_Percentage3446</dc:creator>
+      <category>C/C++</category>
+      <description>So, if I write a small script in C++ and compile it on ARM it runs fine, I can compile the exact same code on x86_64 and it runs fine. So what is different in larger programs to make most games not have ARM support? Same thing across OSes, the same C will run on both Windows and Linux, so what makes this different in larger programs?</description>
+      <content:encoded><![CDATA[<p>So, if I write a small script in C++ and compile it on ARM it runs fine, I can compile the exact same code on x86_64 and it runs fine. So what is different in larger programs to make most games not have ARM support? Same thing across OSes, the same C will run on both Windows and Linux, so what makes this different in larger programs?</p>
+<p><a href="https://www.reddit.com/r/AskProgramming/comments/1yys3r8/wondering_something_about_compatibility/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>This is my project</title>
+      <link>https://www.reddit.com/r/AskProgramming/comments/1yy3e4r/this_is_my_project/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskProgramming/comments/1yy3e4r/this_is_my_project/</guid>
+      <comments>https://www.reddit.com/r/AskProgramming/comments/1yy3e4r/this_is_my_project/</comments>
+      <pubDate>Thu, 31 Dec 2026 12:54:57 +0000</pubDate>
+      <dc:creator>u/Distinct-Brief9643</dc:creator>
+      <category>Other</category>
+      <description>I've gotten alot of hate on Reddit and I thought it is a great and friendly place well I guess not but anyways I have a question.
+
+What do  interpreters have byte code is it because the AST is too weak and clunky does it make it easier?
+
+And if I don't use byte code will I be able to hot reload ?
+
+Like what makes me able to hot reload is it that I run code without  finishing the AST process so I just  do it on the run?
+
+Or do I first thoroughly use the AST to make it optimized or something
+
+If you guys didn't know I'm trying to make my own programing language so this is why I'm asking questions</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve gotten alot of hate on Reddit and I thought it is a great and friendly place well I guess not but anyways I have a question.</p>
+<p>What do  interpreters have byte code is it because the AST is too weak and clunky does it make it easier?</p>
+<p>And if I don&#x27;t use byte code will I be able to hot reload ?</p>
+<p>Like what makes me able to hot reload is it that I run code without  finishing the AST process so I just  do it on the run?</p>
+<p>Or do I first thoroughly use the AST to make it optimized or something</p>
+<p>If you guys didn&#x27;t know I&#x27;m trying to make my own programing language so this is why I&#x27;m asking questions</p>
+<p><a href="https://www.reddit.com/r/AskProgramming/comments/1yy3e4r/this_is_my_project/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Is learning C++/Assembly still worth it in 2027?</title>
+      <link>https://www.reddit.com/r/AskProgramming/comments/1yywivm/is_learning_cassembly_still_worth_it_in_2027/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskProgramming/comments/1yywivm/is_learning_cassembly_still_worth_it_in_2027/</guid>
+      <comments>https://www.reddit.com/r/AskProgramming/comments/1yywivm/is_learning_cassembly_still_worth_it_in_2027/</comments>
+      <pubDate>Fri, 01 Jan 2027 15:12:59 +0000</pubDate>
+      <dc:creator>u/musicgal217</dc:creator>
+      <category>C/C++</category>
+      <description>So I'm a 15 year old C++ and low-level dev (i deal with stuff like ASM and logic simulators) that has 1 year of experience, and I've made a lot of projects over the years (my best one was when I made my own programming language in C++) however I stopped in 2024 due to lack of motivation. Well it's 2027 and I think I want to start getting into C++ again.
+
+I used to mess around a lot with Termux, so I have experience in Linux as well.
+
+However I am aware that times have changed a lot since I stopped coding. Is it still worth it to learn C++ in 2027 with all these new advancements and changes to programming like new AI stuff I've been seeing and all these changes with the job market and stuff like that?</description>
+      <content:encoded><![CDATA[<p>So I&#x27;m a 15 year old C++ and low-level dev (i deal with stuff like ASM and logic simulators) that has 1 year of experience, and I&#x27;ve made a lot of projects over the years (my best one was when I made my own programming language in C++) however I stopped in 2024 due to lack of motivation. Well it&#x27;s 2027 and I think I want to start getting into C++ again.</p>
+<p>I used to mess around a lot with Termux, so I have experience in Linux as well.</p>
+<p>However I am aware that times have changed a lot since I stopped coding. Is it still worth it to learn C++ in 2027 with all these new advancements and changes to programming like new AI stuff I&#x27;ve been seeing and all these changes with the job market and stuff like that?</p>
+<p><a href="https://www.reddit.com/r/AskProgramming/comments/1yywivm/is_learning_cassembly_still_worth_it_in_2027/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Do you think this material is good for a beginner?</title>
+      <link>https://www.reddit.com/r/AskProgramming/comments/1yxsx5w/do_you_think_this_material_is_good_for_a_beginner/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskProgramming/comments/1yxsx5w/do_you_think_this_material_is_good_for_a_beginner/</guid>
+      <comments>https://www.reddit.com/r/AskProgramming/comments/1yxsx5w/do_you_think_this_material_is_good_for_a_beginner/</comments>
+      <pubDate>Thu, 31 Dec 2026 02:47:00 +0000</pubDate>
+      <dc:creator>u/dormidoandante</dc:creator>
+      <category>Career/Edu</category>
+      <description>Hi! So, I’m taking an elective course called "Generative Image and Sound Techniques" (I’m a digital arts student). The thing is, I’ve either never heard of these terms before, or I only recognize a few of them. I’m curious if any of you have had any trouble with these topics.
+
+I have provided the study topics for the course below.⬇️
+
+------
+
+Unit 1. MULTIMEDIA IN CONTEXT
+
+Definition and praxis in multimedia production. Origins and evolution of multimedia. New media as tools for capture, production, distribution, exhibition, and storage. The principles of new media. What we mean by interactivity. Myths surrounding the digital and the interactive.
+
+Unit 2. MULTIMEDIA IN GENERAL
+
+The human-computer interface. The metaphors of the frame, the window, and the mirror. A genealogy of the screen. Operational paradigms in software applications. Realistic images versus synthetic images. The database and navigable space as new frontiers.
+
+Unit 3. REAL-TIME GENERATIVE IMAGERY
+
+Color theory. Vector images and bitmaps. Image file formats.
+
+Case study and application: Generative art. Generative imagery using the software Processing and/or p5.js.
+
+– Code elements: comments, functions, expressions, statements, case sensitivity, and spacing.
+
+– Drawing: coordinates, primitive shapes, drawing order, attributes, and drawing modes. Vertices, points, straight lines, curved lines, and shapes. Matrix-based translation, rotation, and scaling.
+
+– Data: data types, variables, and data conversion.
+
+– Mathematics: arithmetic functions, trigonometry, random numbers, and noise.
+
+– Structure: relational expressions, conditionals, iterations, and logical operators. Continuous evaluation and control flow. User-defined functions.
+
+– Input devices: mouse and keyboard data and events.
+
+– Arrays: one-dimensional and two-dimensional.
+
+– Introduction to object-oriented programming. – Arrays of objects.
+
+Unit 4. REAL-TIME LINKED GENERATIVE IMAGERY AND SOUND
+
+Real-time sound control and generation using libraries such as Minim, Sound, and p5.sound, as well as implementations geared toward live coding, such as Gibber.
+
+Integrating sound into multimedia productions; functional and aesthetic implementation strategies. Integration versus simple addition. Open Sound Control (OSC) protocol. Transport-layer protocols: User Datagram Protocol (UDP) and Transmission Control Protocol (TCP). Datagram structure. OSC specification v1.0. Installing OSC libraries in Processing and Pure Data environments. Usage examples: one-way and two-way communication between Processing and Pd.
+
+– The oscP5 library (by Andreas Schlegel) for Processing. Installation.
+
+– NetAddress, OscP5, and OscMessage classes; and their most common methods.
+
+– The osc library (by Martin Peach) for Pure Data.
+
+– Network objects: netserver, netclient, tcpserver, and tcpclient.
+
+– UDP sending objects: packOSC and udpsend. – UDP receiving objects: udpreceive, unpackOSC, and routeOSC.
+
+– TCP sending objects: packOSCstream and tcpsend.
+
+– TCP receiving objects: tcpreceive, unpackOSCstream, and routeOSC.
+
+-------
+
+Note 1: This is an in-person course that meets for about 4 hours a week over four months. Leading up to it, in 2027, I’ll be learning about: introduction to programming, website design (HTML, CSS, WordPress, CSS3, etc.), sound art design, and an introduction to multimedia language. It’ll be my first time learning so many new things in a single year, and I’m a bit worried about getting completely overwhelmed—or "burnt out"—if it ends up being too much.
+
+Note 2: I’m not good at math (actually, I’m terrible at it).
+
+Note 3: Please excuse any spelling or language errors.
+
+thanks for reading 💗</description>
+      <content:encoded><![CDATA[<p>Hi! So, I’m taking an elective course called &quot;Generative Image and Sound Techniques&quot; (I’m a digital arts student). The thing is, I’ve either never heard of these terms before, or I only recognize a few of them. I’m curious if any of you have had any trouble with these topics.</p>
+<p>I have provided the study topics for the course below.⬇️</p>
+<p>------</p>
+<p>Unit 1. MULTIMEDIA IN CONTEXT</p>
+<p>Definition and praxis in multimedia production. Origins and evolution of multimedia. New media as tools for capture, production, distribution, exhibition, and storage. The principles of new media. What we mean by interactivity. Myths surrounding the digital and the interactive.</p>
+<p>Unit 2. MULTIMEDIA IN GENERAL</p>
+<p>The human-computer interface. The metaphors of the frame, the window, and the mirror. A genealogy of the screen. Operational paradigms in software applications. Realistic images versus synthetic images. The database and navigable space as new frontiers.</p>
+<p>Unit 3. REAL-TIME GENERATIVE IMAGERY</p>
+<p>Color theory. Vector images and bitmaps. Image file formats.</p>
+<p>Case study and application: Generative art. Generative imagery using the software Processing and/or p5.js.</p>
+<p>– Code elements: comments, functions, expressions, statements, case sensitivity, and spacing.</p>
+<p>– Drawing: coordinates, primitive shapes, drawing order, attributes, and drawing modes. Vertices, points, straight lines, curved lines, and shapes. Matrix-based translation, rotation, and scaling.</p>
+<p>– Data: data types, variables, and data conversion.</p>
+<p>– Mathematics: arithmetic functions, trigonometry, random numbers, and noise.</p>
+<p>– Structure: relational expressions, conditionals, iterations, and logical operators. Continuous evaluation and control flow. User-defined functions.</p>
+<p>– Input devices: mouse and keyboard data and events.</p>
+<p>– Arrays: one-dimensional and two-dimensional.</p>
+<p>– Introduction to object-oriented programming. – Arrays of objects.</p>
+<p>Unit 4. REAL-TIME LINKED GENERATIVE IMAGERY AND SOUND</p>
+<p>Real-time sound control and generation using libraries such as Minim, Sound, and p5.sound, as well as implementations geared toward live coding, such as Gibber.</p>
+<p>Integrating sound into multimedia productions; functional and aesthetic implementation strategies. Integration versus simple addition. Open Sound Control (OSC) protocol. Transport-layer protocols: User Datagram Protocol (UDP) and Transmission Control Protocol (TCP). Datagram structure. OSC specification v1.0. Installing OSC libraries in Processing and Pure Data environments. Usage examples: one-way and two-way communication between Processing and Pd.</p>
+<p>– The oscP5 library (by Andreas Schlegel) for Processing. Installation.</p>
+<p>– NetAddress, OscP5, and OscMessage classes; and their most common methods.</p>
+<p>– The osc library (by Martin Peach) for Pure Data.</p>
+<p>– Network objects: netserver, netclient, tcpserver, and tcpclient.</p>
+<p>– UDP sending objects: packOSC and udpsend. – UDP receiving objects: udpreceive, unpackOSC, and routeOSC.</p>
+<p>– TCP sending objects: packOSCstream and tcpsend.</p>
+<p>– TCP receiving objects: tcpreceive, unpackOSCstream, and routeOSC.</p>
+<p>-------</p>
+<p>Note 1: This is an in-person course that meets for about 4 hours a week over four months. Leading up to it, in 2027, I’ll be learning about: introduction to programming, website design (HTML, CSS, WordPress, CSS3, etc.), sound art design, and an introduction to multimedia language. It’ll be my first time learning so many new things in a single year, and I’m a bit worried about getting completely overwhelmed—or &quot;burnt out&quot;—if it ends up being too much.</p>
+<p>Note 2: I’m not good at math (actually, I’m terrible at it).</p>
+<p>Note 3: Please excuse any spelling or language errors.</p>
+<p>thanks for reading 💗</p>
+<p><a href="https://www.reddit.com/r/AskProgramming/comments/1yxsx5w/do_you_think_this_material_is_good_for_a_beginner/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What do you think of "Black art of 3D game programming", is it worth it?</title>
+      <link>https://www.reddit.com/r/AskProgramming/comments/1yv5i9s/what_do_you_think_of_black_art_of_3d_game/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskProgramming/comments/1yv5i9s/what_do_you_think_of_black_art_of_3d_game/</guid>
+      <comments>https://www.reddit.com/r/AskProgramming/comments/1yv5i9s/what_do_you_think_of_black_art_of_3d_game/</comments>
+      <pubDate>Sun, 27 Dec 2026 23:00:39 +0000</pubDate>
+      <dc:creator>u/Computer_Liker_68</dc:creator>
+      <category>Other</category>
+      <description>What do you think of "Black art of 3D game programming", is it worth it?</description>
+      <content:encoded><![CDATA[<p><a href="https://www.reddit.com/r/AskProgramming/comments/1yv5i9s/what_do_you_think_of_black_art_of_3d_game/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

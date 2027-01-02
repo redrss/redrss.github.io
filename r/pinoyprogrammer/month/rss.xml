@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/PinoyProgrammer: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/PinoyProgrammer/top/?t=month</link>
+    <description>The highest-scoring posts on r/PinoyProgrammer over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/PinoyProgrammer</category>
+    <lastBuildDate>Sat, 02 Jan 2027 17:40:40 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/pinoyprogrammer/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI took the excitement away</title>
+      <link>https://www.reddit.com/r/PinoyProgrammer/comments/1ykjdgc/ai_took_the_excitement_away/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PinoyProgrammer/comments/1ykjdgc/ai_took_the_excitement_away/</guid>
+      <comments>https://www.reddit.com/r/PinoyProgrammer/comments/1ykjdgc/ai_took_the_excitement_away/</comments>
+      <pubDate>Mon, 14 Dec 2026 10:03:00 +0000</pubDate>
+      <dc:creator>u/Aware_Lunch_7155</dc:creator>
+      <category>programming</category>
+      <description>Nag ttraining ako ngayon about sa new tool na plug in kay Claude tapos may mga skills pang data migration. Tapos dito sa training wala ka na icocode. Irrun mo na lang ang commands. Testest mo na lang at rereview ung gawa ni Claude. Pero ikaw padin responsible sa output nya. Parang ewan lang.
+
+Ayoko na ng ganitong career trajectory na para bang taga check ka kung tama ba ginagawa, tapos pag may namiss ka or may mali, sayo ang sisi. E panu un, mas maraming alam sakin si Claude e. Tapos ang expected is mabilis ka din mag check kasi mabili nakapag generate si Claude.
+
+Nakaka demotivate sya for me. Wala na ung wonder, excitement, problem solving, creativity, enjoyment, satisfaction. Si AI na gumawa lahat. (Wala akong choice currently kundi gamitin tong tool na to).
+
+Sa mga developers out there, ganun din ba kayo?</description>
+      <content:encoded><![CDATA[<p>Nag ttraining ako ngayon about sa new tool na plug in kay Claude tapos may mga skills pang data migration. Tapos dito sa training wala ka na icocode. Irrun mo na lang ang commands. Testest mo na lang at rereview ung gawa ni Claude. Pero ikaw padin responsible sa output nya. Parang ewan lang.</p>
+<p>Ayoko na ng ganitong career trajectory na para bang taga check ka kung tama ba ginagawa, tapos pag may namiss ka or may mali, sayo ang sisi. E panu un, mas maraming alam sakin si Claude e. Tapos ang expected is mabilis ka din mag check kasi mabili nakapag generate si Claude.</p>
+<p>Nakaka demotivate sya for me. Wala na ung wonder, excitement, problem solving, creativity, enjoyment, satisfaction. Si AI na gumawa lahat. (Wala akong choice currently kundi gamitin tong tool na to).</p>
+<p>Sa mga developers out there, ganun din ba kayo?</p>
+<p><a href="https://www.reddit.com/r/PinoyProgrammer/comments/1ykjdgc/ai_took_the_excitement_away/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Finally got a taste of Claude agentic coding</title>
+      <link>https://www.reddit.com/r/PinoyProgrammer/comments/1yd3v6c/finally_got_a_taste_of_claude_agentic_coding/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PinoyProgrammer/comments/1yd3v6c/finally_got_a_taste_of_claude_agentic_coding/</guid>
+      <comments>https://www.reddit.com/r/PinoyProgrammer/comments/1yd3v6c/finally_got_a_taste_of_claude_agentic_coding/</comments>
+      <pubDate>Sat, 05 Dec 2026 00:21:56 +0000</pubDate>
+      <dc:creator>u/AffectionateBack7222</dc:creator>
+      <category>discussion</category>
+      <description>Attended an AI workshop recently and while it's more oriented to non-devs, it opened my eyes to some possibilities. So I finally subscribed to Claude Pro just to see it for myself and let it work on my app that I've been working on for a year at this point. It's an app I made for learning purposes so basic lang siya.
+
+I have a Senior dev friend who got AI pilled this year and he suggested a bunch of token maxing efficient approaches.
+
+I set up my Claude workflow, what skills I think I needed, and iterated for token maxing efficiency. I was baffled by the development velocity. Each big feature that would take me weeks was done in a day.
+
+Claude was doing it all. It gives me a spec sheet and task list per feature, I read through it, approve or discuss further, and it orchestrates different agents for developing the feature, reviewing the code, testing, etc. I let Claude Design handle the UI and import the design to Claude CLI. I was never a UI person so discovering Claude Design was so useful kasi ang random lang talaga ng UI ng app ko.
+
+Nung una I would review the code pa myself pero it's getting everything right most times na hinahayaan ko na lang siya.
+
+I finally understood na iba na talaga playing field ngayon in Software Engineering.
+
+Nanghihinayang rin ako kasi 1 week pa lang halos tapos na lahat ng features na gusto ko. Wala na akong maisip na pag gamitan ng tokens ko, I have to be the bottleneck some more and think about my product and what features I want it to have. It's a simple app lang naman talaga so it's not gonna do much pero sayang yung 1 month lol
+
+I do miss coding and sometimes mag Leet Code ako randomly just to satisfy my brain haha
+
+Time to finally get to reading a Systems Design book kasi mukang higher level stuff na dapat pinag iisipin ko.
+
+EDIT:
+
+For those asking about the workshop:
+
+https://www.facebook.com/aimasterclassbycreatecamp
+
+You can search it manually kung ayaw niyo sa links</description>
+      <content:encoded><![CDATA[<p>Attended an AI workshop recently and while it&#x27;s more oriented to non-devs, it opened my eyes to some possibilities. So I finally subscribed to Claude Pro just to see it for myself and let it work on my app that I&#x27;ve been working on for a year at this point. It&#x27;s an app I made for learning purposes so basic lang siya.</p>
+<p>I have a Senior dev friend who got AI pilled this year and he suggested a bunch of token maxing efficient approaches.</p>
+<p>I set up my Claude workflow, what skills I think I needed, and iterated for token maxing efficiency. I was baffled by the development velocity. Each big feature that would take me weeks was done in a day.</p>
+<p>Claude was doing it all. It gives me a spec sheet and task list per feature, I read through it, approve or discuss further, and it orchestrates different agents for developing the feature, reviewing the code, testing, etc. I let Claude Design handle the UI and import the design to Claude CLI. I was never a UI person so discovering Claude Design was so useful kasi ang random lang talaga ng UI ng app ko.</p>
+<p>Nung una I would review the code pa myself pero it&#x27;s getting everything right most times na hinahayaan ko na lang siya.</p>
+<p>I finally understood na iba na talaga playing field ngayon in Software Engineering.</p>
+<p>Nanghihinayang rin ako kasi 1 week pa lang halos tapos na lahat ng features na gusto ko. Wala na akong maisip na pag gamitan ng tokens ko, I have to be the bottleneck some more and think about my product and what features I want it to have. It&#x27;s a simple app lang naman talaga so it&#x27;s not gonna do much pero sayang yung 1 month lol</p>
+<p>I do miss coding and sometimes mag Leet Code ako randomly just to satisfy my brain haha</p>
+<p>Time to finally get to reading a Systems Design book kasi mukang higher level stuff na dapat pinag iisipin ko.</p>
+<p>EDIT:</p>
+<p>For those asking about the workshop:</p>
+<p>https://www.facebook.com/aimasterclassbycreatecamp</p>
+<p>You can search it manually kung ayaw niyo sa links</p>
+<p><a href="https://www.reddit.com/r/PinoyProgrammer/comments/1yd3v6c/finally_got_a_taste_of_claude_agentic_coding/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Layoff since May 2026 - NEED SOME HOPE</title>
+      <link>https://www.reddit.com/r/PinoyProgrammer/comments/1yvkyok/layoff_since_may_2026_need_some_hope/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PinoyProgrammer/comments/1yvkyok/layoff_since_may_2026_need_some_hope/</guid>
+      <comments>https://www.reddit.com/r/PinoyProgrammer/comments/1yvkyok/layoff_since_may_2026_need_some_hope/</comments>
+      <pubDate>Mon, 28 Dec 2026 12:54:35 +0000</pubDate>
+      <dc:creator>u/OkSeaworthiness367</dc:creator>
+      <category>Job Advice</category>
+      <description>Hi everyone! Isa akong Senior Full Stack developer with over 8 years of experience. Ngayon gusto ko lang magtanong kung worth it pa ba apply as a developer or maybe AI Engineer since meron na naman ako experience creating systems and automation using AI Tools.
+
+Bale na layoff ako last May 2026 and since may nakuha naman akong seperation pay. I took my chance to rest a bit from corporate and I've started creating my own tech startup. Okay  naman nagawa ko yung threee systems and may demand naman sya pero hindi pa ito enough to sustain my day to day needs.
+
+Ngayon december 25 nag start na ako mag apply ulit. I've been passing atleast 5-10 applications a day but mejo nakakaramdam na ako ng takot na baka wala na akong makuhang work.
+
+I've started working professionally being a MERN stack developer last 2019.. and until this year. Sobrang nagamit ko pa din ang Node, React and DB skills ko.
+
+I wonder kung next year may makukuha pa din ba akong work sa skillset ko. Been using AI assisted tools for almost 2 years now. Claude and Codex sobrang heavily used na.
+
+Tho yung system na wino work on ko ngayon, mejo pili pa din yung stack na ginamit ko based sa knowledge. Like fastify, redux, postgre. React Vite, SCSS. etc etc.
+
+Yun lang gusto ko lang mag rant. Nakaka miss lang talaga yung good old days. Na akala mo kada experience mo tataas ng taas sahod mo.
+
+Nakaka miss yung mga DSU with high performing colleague. Damnnnnnnn.. I wonder kung makaka balik pa sa ganun.</description>
+      <content:encoded><![CDATA[<p>Hi everyone! Isa akong Senior Full Stack developer with over 8 years of experience. Ngayon gusto ko lang magtanong kung worth it pa ba apply as a developer or maybe AI Engineer since meron na naman ako experience creating systems and automation using AI Tools.</p>
+<p>Bale na layoff ako last May 2026 and since may nakuha naman akong seperation pay. I took my chance to rest a bit from corporate and I&#x27;ve started creating my own tech startup. Okay  naman nagawa ko yung threee systems and may demand naman sya pero hindi pa ito enough to sustain my day to day needs.</p>
+<p>Ngayon december 25 nag start na ako mag apply ulit. I&#x27;ve been passing atleast 5-10 applications a day but mejo nakakaramdam na ako ng takot na baka wala na akong makuhang work.</p>
+<p>I&#x27;ve started working professionally being a MERN stack developer last 2019.. and until this year. Sobrang nagamit ko pa din ang Node, React and DB skills ko.</p>
+<p>I wonder kung next year may makukuha pa din ba akong work sa skillset ko. Been using AI assisted tools for almost 2 years now. Claude and Codex sobrang heavily used na.</p>
+<p>Tho yung system na wino work on ko ngayon, mejo pili pa din yung stack na ginamit ko based sa knowledge. Like fastify, redux, postgre. React Vite, SCSS. etc etc.</p>
+<p>Yun lang gusto ko lang mag rant. Nakaka miss lang talaga yung good old days. Na akala mo kada experience mo tataas ng taas sahod mo.</p>
+<p>Nakaka miss yung mga DSU with high performing colleague. Damnnnnnnn.. I wonder kung makaka balik pa sa ganun.</p>
+<p><a href="https://www.reddit.com/r/PinoyProgrammer/comments/1yvkyok/layoff_since_may_2026_need_some_hope/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Currently a mid-level engineer and there are rumors in our company that there will be massive layoff next year</title>
+      <link>https://www.reddit.com/r/PinoyProgrammer/comments/1yn5k8h/currently_a_midlevel_engineer_and_there_are/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PinoyProgrammer/comments/1yn5k8h/currently_a_midlevel_engineer_and_there_are/</guid>
+      <comments>https://www.reddit.com/r/PinoyProgrammer/comments/1yn5k8h/currently_a_midlevel_engineer_and_there_are/</comments>
+      <pubDate>Thu, 17 Dec 2026 15:36:49 +0000</pubDate>
+      <dc:creator>u/Ambitious-Anybody-49</dc:creator>
+      <category>advice</category>
+      <description>You already know the reason (AI). Im scared since last year pako nag aapply para makalipat pero wala ako nakuha, 20 - 30 applications per week. And ngaun na mag rumors na pag naging successful ang revamping bg syatems next year, ay ma le-lay off kaming mid and lower engineers. Currently upskilling for agentic ai, pero sobrang bilis ng trends, naooverwhelm ako and not sure kung it will be useful for applying
+
+Nakakainggit ung soft eng sa ibang bansa na they have the option to change careers while hindi ganun kasimple satin ang ganun.</description>
+      <content:encoded><![CDATA[<p>You already know the reason (AI). Im scared since last year pako nag aapply para makalipat pero wala ako nakuha, 20 - 30 applications per week. And ngaun na mag rumors na pag naging successful ang revamping bg syatems next year, ay ma le-lay off kaming mid and lower engineers. Currently upskilling for agentic ai, pero sobrang bilis ng trends, naooverwhelm ako and not sure kung it will be useful for applying</p>
+<p>Nakakainggit ung soft eng sa ibang bansa na they have the option to change careers while hindi ganun kasimple satin ang ganun.</p>
+<p><a href="https://www.reddit.com/r/PinoyProgrammer/comments/1yn5k8h/currently_a_midlevel_engineer_and_there_are/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I have been making this game engine for 3 years now and I made a quick showcase  before the year ends</title>
+      <link>https://www.reddit.com/r/PinoyProgrammer/comments/1ywcs76/i_have_been_making_this_game_engine_for_3_years/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PinoyProgrammer/comments/1ywcs76/i_have_been_making_this_game_engine_for_3_years/</guid>
+      <comments>https://www.reddit.com/r/PinoyProgrammer/comments/1ywcs76/i_have_been_making_this_game_engine_for_3_years/</comments>
+      <pubDate>Tue, 29 Dec 2026 10:28:36 +0000</pubDate>
+      <dc:creator>u/Sea_Cartographer3077</dc:creator>
+      <category>Show Case</category>
+      <description>I have been making this game engine for 3 years now and I made a quick showcase  before the year ends</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/i-have-been-making-this-game-engine-for-3-years-now-and-i-v0-NGtqbjJzNGk0aGFpMR5HJjYzOmuAXuoJICFdYaxevIP0MF_oroy_Nt8omP-q.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=802e9139db362fe399a669279eebe33dbf6e1091" alt="I have been making this game engine for 3 years now and I made a quick showcase  before the year ends"></p>
+<p><a href="https://www.reddit.com/r/PinoyProgrammer/comments/1ywcs76/i_have_been_making_this_game_engine_for_3_years/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/i-have-been-making-this-game-engine-for-3-years-now-and-i-v0-NGtqbjJzNGk0aGFpMR5HJjYzOmuAXuoJICFdYaxevIP0MF_oroy_Nt8omP-q.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=802e9139db362fe399a669279eebe33dbf6e1091" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/i-have-been-making-this-game-engine-for-3-years-now-and-i-v0-NGtqbjJzNGk0aGFpMR5HJjYzOmuAXuoJICFdYaxevIP0MF_oroy_Nt8omP-q.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=802e9139db362fe399a669279eebe33dbf6e1091" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/i-have-been-making-this-game-engine-for-3-years-now-and-i-v0-NGtqbjJzNGk0aGFpMR5HJjYzOmuAXuoJICFdYaxevIP0MF_oroy_Nt8omP-q.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=802e9139db362fe399a669279eebe33dbf6e1091"/>
+    </item>
+    <item>
+      <title>Is it difficult to get a job beyond traditional software, AI, ML, and IT?</title>
+      <link>https://www.reddit.com/r/PinoyProgrammer/comments/1ypj7ip/is_it_difficult_to_get_a_job_beyond_traditional/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PinoyProgrammer/comments/1ypj7ip/is_it_difficult_to_get_a_job_beyond_traditional/</guid>
+      <comments>https://www.reddit.com/r/PinoyProgrammer/comments/1ypj7ip/is_it_difficult_to_get_a_job_beyond_traditional/</comments>
+      <pubDate>Sun, 20 Dec 2026 16:52:34 +0000</pubDate>
+      <dc:creator>u/ProofLeast9846</dc:creator>
+      <category>Job Advice</category>
+      <description>What if someone likes:
+
+statistics (not the traditional AI and ML kind)
+
+statistics (not the traditional AI and ML kind)
+
+low level programming (c/c++/rust/asm) and optimizing for performance at that level. Anything dealing with low level code
+
+low level programming (c/c++/rust/asm) and optimizing for performance at that level. Anything dealing with low level code
+
+game development and emulation
+
+game development and emulation
+
+embedded systems
+
+embedded systems
+
+compiler theory
+
+compiler theory
+
+scientific computing
+
+scientific computing
+
+OS development
+
+OS development
+
+Will it be difficult to land a job with a bachelor’s? Does one need to go beyond the tech job market?</description>
+      <content:encoded><![CDATA[<p>What if someone likes:</p>
+<p>statistics (not the traditional AI and ML kind)</p>
+<p>statistics (not the traditional AI and ML kind)</p>
+<p>low level programming (c/c++/rust/asm) and optimizing for performance at that level. Anything dealing with low level code</p>
+<p>low level programming (c/c++/rust/asm) and optimizing for performance at that level. Anything dealing with low level code</p>
+<p>game development and emulation</p>
+<p>game development and emulation</p>
+<p>embedded systems</p>
+<p>embedded systems</p>
+<p>compiler theory</p>
+<p>compiler theory</p>
+<p>scientific computing</p>
+<p>scientific computing</p>
+<p>OS development</p>
+<p>OS development</p>
+<p>Will it be difficult to land a job with a bachelor’s? Does one need to go beyond the tech job market?</p>
+<p><a href="https://www.reddit.com/r/PinoyProgrammer/comments/1ypj7ip/is_it_difficult_to_get_a_job_beyond_traditional/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>22-year-old fresh IT grad launching a web app: what should I know about payments and legal requirements in the PH? please don't judge 🙏🩷</title>
+      <link>https://www.reddit.com/r/PinoyProgrammer/comments/1yp9sit/22yearold_fresh_it_grad_launching_a_web_app_what/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PinoyProgrammer/comments/1yp9sit/22yearold_fresh_it_grad_launching_a_web_app_what/</guid>
+      <comments>https://www.reddit.com/r/PinoyProgrammer/comments/1yp9sit/22yearold_fresh_it_grad_launching_a_web_app_what/</comments>
+      <pubDate>Sun, 20 Dec 2026 08:11:56 +0000</pubDate>
+      <dc:creator>u/eravocado</dc:creator>
+      <category>advice</category>
+      <description>Hi everyone! I'm 22, a fresh IT graduate in the Philippines. I'm planning to launch a web app, and I want to set up payments properly so I can do things the legal way from the start. I'm still new to the business side, so any advice is appreciated.
+
+What I'm trying to understand:
+
+Payments: Stripe doesn't seem to support PH-registered businesses directly. What do you use to accept international payments? (PayPal, HitPay, Paddle, Lemon Squeezy, something else?)
+
+Registration: Do I need to register a business (DTI or SEC) before I start accepting payments, or can I start as an individual?
+
+IDs and requirements: What IDs or documents did you need to open a payment account or receive money?
+
+Taxes: Do I need BIR registration, and when? From the first payment, or after a certain income?
+
+Fees: How do you handle fees on small payments, like around $5?
+
+Receiving money: Bank, GCash, Wise, or PayPal balance?
+
+Mistakes: What do you wish you knew when you started?
+
+Thanks in advance!</description>
+      <content:encoded><![CDATA[<p>Hi everyone! I&#x27;m 22, a fresh IT graduate in the Philippines. I&#x27;m planning to launch a web app, and I want to set up payments properly so I can do things the legal way from the start. I&#x27;m still new to the business side, so any advice is appreciated.</p>
+<p>What I&#x27;m trying to understand:</p>
+<p>Payments: Stripe doesn&#x27;t seem to support PH-registered businesses directly. What do you use to accept international payments? (PayPal, HitPay, Paddle, Lemon Squeezy, something else?)</p>
+<p>Registration: Do I need to register a business (DTI or SEC) before I start accepting payments, or can I start as an individual?</p>
+<p>IDs and requirements: What IDs or documents did you need to open a payment account or receive money?</p>
+<p>Taxes: Do I need BIR registration, and when? From the first payment, or after a certain income?</p>
+<p>Fees: How do you handle fees on small payments, like around $5?</p>
+<p>Receiving money: Bank, GCash, Wise, or PayPal balance?</p>
+<p>Mistakes: What do you wish you knew when you started?</p>
+<p>Thanks in advance!</p>
+<p><a href="https://www.reddit.com/r/PinoyProgrammer/comments/1yp9sit/22yearold_fresh_it_grad_launching_a_web_app_what/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tech events in the Philippines</title>
+      <link>https://www.reddit.com/r/PinoyProgrammer/comments/1yvyo6g/tech_events_in_the_philippines/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PinoyProgrammer/comments/1yvyo6g/tech_events_in_the_philippines/</guid>
+      <comments>https://www.reddit.com/r/PinoyProgrammer/comments/1yvyo6g/tech_events_in_the_philippines/</comments>
+      <pubDate>Mon, 28 Dec 2026 22:20:24 +0000</pubDate>
+      <dc:creator>u/The_Techie_4751</dc:creator>
+      <category>event</category>
+      <description>Hi everyone! I'm a high school student looking to join  tech conferences, hackathons, or meetups here in the Philippines. I cant really find any tech events here in the Philippines that would let a highschooler join. I am okay with paying entry fees, I just want to learn and connect with others in tech. Where do you usually find announcements for tech events, and are there any specific organizations, Facebook pages, or Discord servers you'd recommend following? Thanks in advance!</description>
+      <content:encoded><![CDATA[<p>Hi everyone! I&#x27;m a high school student looking to join  tech conferences, hackathons, or meetups here in the Philippines. I cant really find any tech events here in the Philippines that would let a highschooler join. I am okay with paying entry fees, I just want to learn and connect with others in tech. Where do you usually find announcements for tech events, and are there any specific organizations, Facebook pages, or Discord servers you&#x27;d recommend following? Thanks in advance!</p>
+<p><a href="https://www.reddit.com/r/PinoyProgrammer/comments/1yvyo6g/tech_events_in_the_philippines/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How rare is it to find people here who like comp sci the field/science?</title>
+      <link>https://www.reddit.com/r/PinoyProgrammer/comments/1yo0lxx/how_rare_is_it_to_find_people_here_who_like_comp/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PinoyProgrammer/comments/1yo0lxx/how_rare_is_it_to_find_people_here_who_like_comp/</guid>
+      <comments>https://www.reddit.com/r/PinoyProgrammer/comments/1yo0lxx/how_rare_is_it_to_find_people_here_who_like_comp/</comments>
+      <pubDate>Fri, 18 Dec 2026 17:05:38 +0000</pubDate>
+      <dc:creator>u/ProofLeast9846</dc:creator>
+      <category>discussion</category>
+      <description>Let’s see if the answer differs for the pinoys here!
+
+Beyond the usual rave of wanting to make tech stuff such as software, AI, ML models, kernels, servers and so on, are there people here who genuinely like comp sci the field?
+
+By this, I mean people who like studying how computers do things so they like studying stuff such as automata theory, compiler theory, computer architecture, OS and kernel dev for the sake of grasping low level optimization, scientific computing for the sake of seeing how computers approximate math formulas, etc</description>
+      <content:encoded><![CDATA[<p>Let’s see if the answer differs for the pinoys here!</p>
+<p>Beyond the usual rave of wanting to make tech stuff such as software, AI, ML models, kernels, servers and so on, are there people here who genuinely like comp sci the field?</p>
+<p>By this, I mean people who like studying how computers do things so they like studying stuff such as automata theory, compiler theory, computer architecture, OS and kernel dev for the sake of grasping low level optimization, scientific computing for the sake of seeing how computers approximate math formulas, etc</p>
+<p><a href="https://www.reddit.com/r/PinoyProgrammer/comments/1yo0lxx/how_rare_is_it_to_find_people_here_who_like_comp/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Who is hiring? (January 2027)</title>
+      <link>https://www.reddit.com/r/PinoyProgrammer/comments/1yyhhql/who_is_hiring_january_2027/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PinoyProgrammer/comments/1yyhhql/who_is_hiring_january_2027/</guid>
+      <comments>https://www.reddit.com/r/PinoyProgrammer/comments/1yyhhql/who_is_hiring_january_2027/</comments>
+      <pubDate>Fri, 01 Jan 2027 00:02:28 +0000</pubDate>
+      <dc:creator>u/thnkdffrntly</dc:creator>
+      <description>Happy New Year! AI will definitely disrupt a lot more things. Best of luck to everyone this year.
+
+This sub gives a platform to companies that would like to hire our fellow Pinoy Programmers.
+
+Before you post, ensure that you have indicated the following:
+
+Your company's name and what it does
+
+Your company's name and what it does
+
+The job
+
+The job
+
+Location if on-site or remote
+
+Location if on-site or remote
+
+Email or a link where job seekers can upload their resume or start their application
+
+Email or a link where job seekers can upload their resume or start their application
+
+Please only post if you are part of the hiring company. Only one post per company. Recruitment or job board companies are not allowed. Any mentions of DM's or private messages asking for Redditors to upload their resume/CV are not allowed.</description>
+      <content:encoded><![CDATA[<p>Happy New Year! AI will definitely disrupt a lot more things. Best of luck to everyone this year.</p>
+<p>This sub gives a platform to companies that would like to hire our fellow Pinoy Programmers.</p>
+<p>Before you post, ensure that you have indicated the following:</p>
+<p>Your company&#x27;s name and what it does</p>
+<p>Your company&#x27;s name and what it does</p>
+<p>The job</p>
+<p>The job</p>
+<p>Location if on-site or remote</p>
+<p>Location if on-site or remote</p>
+<p>Email or a link where job seekers can upload their resume or start their application</p>
+<p>Email or a link where job seekers can upload their resume or start their application</p>
+<p>Please only post if you are part of the hiring company. Only one post per company. Recruitment or job board companies are not allowed. Any mentions of DM&#x27;s or private messages asking for Redditors to upload their resume/CV are not allowed.</p>
+<p><a href="https://www.reddit.com/r/PinoyProgrammer/comments/1yyhhql/who_is_hiring_january_2027/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

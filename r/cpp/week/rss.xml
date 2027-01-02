@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/cpp: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/cpp/top/?t=week</link>
+    <description>The highest-scoring posts on r/cpp over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/cpp</category>
+    <lastBuildDate>Sat, 02 Jan 2027 08:54:36 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/cpp/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>A C++ compiler that is 40 times faster than GCC</title>
+      <link>https://www.reddit.com/r/cpp/comments/1yug5uy/a_c_compiler_that_is_40_times_faster_than_gcc/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp/comments/1yug5uy/a_c_compiler_that_is_40_times_faster_than_gcc/</guid>
+      <comments>https://www.reddit.com/r/cpp/comments/1yug5uy/a_c_compiler_that_is_40_times_faster_than_gcc/</comments>
+      <pubDate>Sun, 27 Dec 2026 01:37:21 +0000</pubDate>
+      <dc:creator>u/Zestyclose_Walk_6827</dc:creator>
+      <description>A C++ compiler that is 40 times faster than GCC</description>
+      <content:encoded><![CDATA[<p><a href="https://lemire.me/blog/2026/12/26/a-c-compiler-that-is-40-times-faster-than-gcc/">lemire.me</a></p>
+<p><a href="https://www.reddit.com/r/cpp/comments/1yug5uy/a_c_compiler_that_is_40_times_faster_than_gcc/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Watch a CPU run code out of order, one cycle at a time [by Matt Godbolt]</title>
+      <link>https://www.reddit.com/r/cpp/comments/1yz49kn/watch_a_cpu_run_code_out_of_order_one_cycle_at_a/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp/comments/1yz49kn/watch_a_cpu_run_code_out_of_order_one_cycle_at_a/</guid>
+      <comments>https://www.reddit.com/r/cpp/comments/1yz49kn/watch_a_cpu_run_code_out_of_order_one_cycle_at_a/</comments>
+      <pubDate>Fri, 01 Jan 2027 20:41:26 +0000</pubDate>
+      <dc:creator>u/javascript</dc:creator>
+      <description>Watch a CPU run code out of order, one cycle at a time [by Matt Godbolt]</description>
+      <content:encoded><![CDATA[<p><a href="https://ooopsie.dev/">ooopsie.dev</a></p>
+<p><a href="https://www.reddit.com/r/cpp/comments/1yz49kn/watch_a_cpu_run_code_out_of_order_one_cycle_at_a/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Experimenting with Place Sets: Borrowing Carbon's model for lifetime checking in C++</title>
+      <link>https://www.reddit.com/r/cpp/comments/1yvsksl/experimenting_with_place_sets_borrowing_carbons/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp/comments/1yvsksl/experimenting_with_place_sets_borrowing_carbons/</guid>
+      <comments>https://www.reddit.com/r/cpp/comments/1yvsksl/experimenting_with_place_sets_borrowing_carbons/</comments>
+      <pubDate>Mon, 28 Dec 2026 18:12:36 +0000</pubDate>
+      <dc:creator>u/BarryRevzin</dc:creator>
+      <description>Experimenting with Place Sets: Borrowing Carbon's model for lifetime checking in C++</description>
+      <content:encoded><![CDATA[<p><a href="https://brevzin.github.io/c++/2026/12/28/place-sets/">brevzin.github.io</a></p>
+<p><a href="https://www.reddit.com/r/cpp/comments/1yvsksl/experimenting_with_place_sets_borrowing_carbons/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>A Query-Based Compilation Model for C++ to Avoid Unnecessary Recompilations</title>
+      <link>https://www.reddit.com/r/cpp/comments/1yw9g5i/a_querybased_compilation_model_for_c_to_avoid/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp/comments/1yw9g5i/a_querybased_compilation_model_for_c_to_avoid/</guid>
+      <comments>https://www.reddit.com/r/cpp/comments/1yw9g5i/a_querybased_compilation_model_for_c_to_avoid/</comments>
+      <pubDate>Tue, 29 Dec 2026 07:04:26 +0000</pubDate>
+      <dc:creator>u/ChuanqiXu9</dc:creator>
+      <description>A Query-Based Compilation Model for C++ to Avoid Unnecessary Recompilations</description>
+      <content:encoded><![CDATA[<p><a href="https://chuanqixu9.github.io/c++/2026/12/29/Query-Based-Compilation-Model.en.html">chuanqixu9.github.io</a></p>
+<p><a href="https://www.reddit.com/r/cpp/comments/1yw9g5i/a_querybased_compilation_model_for_c_to_avoid/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>My experiments with the FTLC Compiler</title>
+      <link>https://www.reddit.com/r/cpp/comments/1yxs8r0/my_experiments_with_the_ftlc_compiler/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp/comments/1yxs8r0/my_experiments_with_the_ftlc_compiler/</guid>
+      <comments>https://www.reddit.com/r/cpp/comments/1yxs8r0/my_experiments_with_the_ftlc_compiler/</comments>
+      <pubDate>Thu, 31 Dec 2026 02:13:05 +0000</pubDate>
+      <dc:creator>u/kostya27</dc:creator>
+      <description>My experiments with the FTLC Compiler</description>
+      <content:encoded><![CDATA[<p><a href="https://medium.com/@kostya27/my-experiments-with-the-ftlc-compiler-dd5efeeac19b">medium.com</a></p>
+<p><a href="https://www.reddit.com/r/cpp/comments/1yxs8r0/my_experiments_with_the_ftlc_compiler/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Making lambdas copy-assignable, in spite of themselves, part 1</title>
+      <link>https://www.reddit.com/r/cpp/comments/1yxu2wl/making_lambdas_copyassignable_in_spite_of/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp/comments/1yxu2wl/making_lambdas_copyassignable_in_spite_of/</guid>
+      <comments>https://www.reddit.com/r/cpp/comments/1yxu2wl/making_lambdas_copyassignable_in_spite_of/</comments>
+      <pubDate>Thu, 31 Dec 2026 03:44:54 +0000</pubDate>
+      <dc:creator>u/pavel_v</dc:creator>
+      <description>Making lambdas copy-assignable, in spite of themselves, part 1</description>
+      <content:encoded><![CDATA[<p><a href="https://devblogs.microsoft.com/oldnewthing/20261222-54/?p=112970/">devblogs.microsoft.com</a></p>
+<p><a href="https://www.reddit.com/r/cpp/comments/1yxu2wl/making_lambdas_copyassignable_in_spite_of/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Reflection shortcomings when generating bindings</title>
+      <link>https://www.reddit.com/r/cpp/comments/1yw3w8i/reflection_shortcomings_when_generating_bindings/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp/comments/1yw3w8i/reflection_shortcomings_when_generating_bindings/</guid>
+      <comments>https://www.reddit.com/r/cpp/comments/1yw3w8i/reflection_shortcomings_when_generating_bindings/</comments>
+      <pubDate>Tue, 29 Dec 2026 02:15:18 +0000</pubDate>
+      <dc:creator>u/Miserable_Guess_1266</dc:creator>
+      <description>I've waited a long time for reflection, and am generally a huge fan of what we got. I'm working on a hobby project to generate bindings for a number of other languages via C++26 reflection.
+
+I've encountered some shortcomings and wanted to see what you think about them.
+
+I can't determine whether an alias or a type was used in a declaration (ie function parameters). This isn't exactly news, it's the result of a conscious decision in the reflection papers. But particularly for arithmetic types, that creates some fundamental problems in my use case.
+
+A simple example: void foo(size_t);
+
+When reflecting this in my gcc 16.2.0 environment, we get type_of(parameters_of(^^foo).front()) == ^^unsigned long long. We have no way of knowing whether the original declaration of foo uses size_t, uint64_t, unsigned long long or any other alias.
+
+What if we need to choose a matching integer type in the target language? Or generate a C++ proxy function with the same parameter types?
+
+If the reflecting compiler and environment is the same that will consume the bindings, the answer is easy: just use the fundamental type we got via reflection! Even if the original function is spelled differently (ie: void foo(size_t) vs void foo_proxy(unsigned long long)), it's guaranteed compatible, otherwise we would have gotten a different reflection.
+
+However, if we assume the reflecting and consuming compilers might be different, any approach results in unenforceable and uncheckable requirements on the user-written API:
+
+Go by size+sign and generate "u?int[0-9][0-9?]_t". This breaks if the public API uses any fundamental type or alias that doesn't have an explicitly defined size and signedness, because those might differ between reflecting and consuming compiler.
+
+Go by size+sign and generate "u?int[0-9][0-9?]_t". This breaks if the public API uses any fundamental type or alias that doesn't have an explicitly defined size and signedness, because those might differ between reflecting and consuming compiler.
+
+Go by the concrete fundamental type and just print that. IE: the reflection is of unsigned long long =&gt; use "unsigned long long" into the proxy function. This breaks if the public API uses any typealias that might diverge on different compilers, like size_t or even uint64_t; on one compiler these may use unsigned long, and unsigned long long on another.
+
+Go by the concrete fundamental type and just print that. IE: the reflection is of unsigned long long =&gt; use "unsigned long long" into the proxy function. This breaks if the public API uses any typealias that might diverge on different compilers, like size_t or even uint64_t; on one compiler these may use unsigned long, and unsigned long long on another.
+
+Option 1 looks decent-ish. It's not unreasonable to tell users that all integral types in their public API must be of explicit signedness and size. The problem is that we can't validate it. We just have trust that they never forget not to use size_t,  int or long long. If they do, they risk obscure linker errors or even unexpected runtime behavior.
+
+(We could do some brittle hacks, like inserting macros. But the fact that we're even considering that "solution" just confirms to me that there is a significant shortcoming!)
+
+I remember the reflection paper left the door open for a specific "get the type including aliases" query, but chose not to include it yet. This would be extremely useful for me and I'm curious to know whether there was a concrete reason to postpone it. Is it an implementation issue because compilers don't keep that information? Or is the fundamental problem more difficult than it seems at first glance?
+
+This case is much less severe, but at one point I tried to re-generate an enum into a binding header. This is almost doable; we can get the underlying type, whether it's scoped or unscoped, and its enumerators with their names and values. There are 2 things missing though!
+
+First, we can't query whether an enumerators value was explicitly assigned. I'm no language lawyer, but as far as I know this is an ODR violation: enum class Foo { bar, baz = 10 }; in one translation unit and enum class Foo { bar = 0, baz = 10 }; in another.
+
+Second, we can't know whether an explicit underlying type was provided or not. And apparently enum class Foo {}; and enum class Foo : int {}; in different TUs would, again, be an ODR violation.
+
+So re-generating an enum in an ODR-compliant way seems impossible.</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve waited a long time for reflection, and am generally a huge fan of what we got. I&#x27;m working on a hobby project to generate bindings for a number of other languages via C++26 reflection.</p>
+<p>I&#x27;ve encountered some shortcomings and wanted to see what you think about them.</p>
+<p>I can&#x27;t determine whether an alias or a type was used in a declaration (ie function parameters). This isn&#x27;t exactly news, it&#x27;s the result of a conscious decision in the reflection papers. But particularly for arithmetic types, that creates some fundamental problems in my use case.</p>
+<p>A simple example: void foo(size_t);</p>
+<p>When reflecting this in my gcc 16.2.0 environment, we get type_of(parameters_of(^^foo).front()) == ^^unsigned long long. We have no way of knowing whether the original declaration of foo uses size_t, uint64_t, unsigned long long or any other alias.</p>
+<p>What if we need to choose a matching integer type in the target language? Or generate a C++ proxy function with the same parameter types?</p>
+<p>If the reflecting compiler and environment is the same that will consume the bindings, the answer is easy: just use the fundamental type we got via reflection! Even if the original function is spelled differently (ie: void foo(size_t) vs void foo_proxy(unsigned long long)), it&#x27;s guaranteed compatible, otherwise we would have gotten a different reflection.</p>
+<p>However, if we assume the reflecting and consuming compilers might be different, any approach results in unenforceable and uncheckable requirements on the user-written API:</p>
+<p>Go by size+sign and generate &quot;u?int[0-9][0-9?]_t&quot;. This breaks if the public API uses any fundamental type or alias that doesn&#x27;t have an explicitly defined size and signedness, because those might differ between reflecting and consuming compiler.</p>
+<p>Go by size+sign and generate &quot;u?int[0-9][0-9?]_t&quot;. This breaks if the public API uses any fundamental type or alias that doesn&#x27;t have an explicitly defined size and signedness, because those might differ between reflecting and consuming compiler.</p>
+<p>Go by the concrete fundamental type and just print that. IE: the reflection is of unsigned long long =&gt; use &quot;unsigned long long&quot; into the proxy function. This breaks if the public API uses any typealias that might diverge on different compilers, like size_t or even uint64_t; on one compiler these may use unsigned long, and unsigned long long on another.</p>
+<p>Go by the concrete fundamental type and just print that. IE: the reflection is of unsigned long long =&gt; use &quot;unsigned long long&quot; into the proxy function. This breaks if the public API uses any typealias that might diverge on different compilers, like size_t or even uint64_t; on one compiler these may use unsigned long, and unsigned long long on another.</p>
+<p>Option 1 looks decent-ish. It&#x27;s not unreasonable to tell users that all integral types in their public API must be of explicit signedness and size. The problem is that we can&#x27;t validate it. We just have trust that they never forget not to use size_t,  int or long long. If they do, they risk obscure linker errors or even unexpected runtime behavior.</p>
+<p>(We could do some brittle hacks, like inserting macros. But the fact that we&#x27;re even considering that &quot;solution&quot; just confirms to me that there is a significant shortcoming!)</p>
+<p>I remember the reflection paper left the door open for a specific &quot;get the type including aliases&quot; query, but chose not to include it yet. This would be extremely useful for me and I&#x27;m curious to know whether there was a concrete reason to postpone it. Is it an implementation issue because compilers don&#x27;t keep that information? Or is the fundamental problem more difficult than it seems at first glance?</p>
+<p>This case is much less severe, but at one point I tried to re-generate an enum into a binding header. This is almost doable; we can get the underlying type, whether it&#x27;s scoped or unscoped, and its enumerators with their names and values. There are 2 things missing though!</p>
+<p>First, we can&#x27;t query whether an enumerators value was explicitly assigned. I&#x27;m no language lawyer, but as far as I know this is an ODR violation: enum class Foo { bar, baz = 10 }; in one translation unit and enum class Foo { bar = 0, baz = 10 }; in another.</p>
+<p>Second, we can&#x27;t know whether an explicit underlying type was provided or not. And apparently enum class Foo {}; and enum class Foo : int {}; in different TUs would, again, be an ODR violation.</p>
+<p>So re-generating an enum in an ODR-compliant way seems impossible.</p>
+<p><a href="https://www.reddit.com/r/cpp/comments/1yw3w8i/reflection_shortcomings_when_generating_bindings/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>constexpr, Reflection and the Future of C++ - Interview with Hana Dusíková</title>
+      <link>https://www.reddit.com/r/cpp/comments/1yw4dra/constexpr_reflection_and_the_future_of_c/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp/comments/1yw4dra/constexpr_reflection_and_the_future_of_c/</guid>
+      <comments>https://www.reddit.com/r/cpp/comments/1yw4dra/constexpr_reflection_and_the_future_of_c/</comments>
+      <pubDate>Tue, 29 Dec 2026 02:39:16 +0000</pubDate>
+      <dc:creator>u/MarekKnapek</dc:creator>
+      <description>constexpr, Reflection and the Future of C++ - Interview with Hana Dusíková</description>
+      <content:encoded><![CDATA[<p><a href="https://youtube.com/watch?v=nH6HJrme2e4">youtube.com</a></p>
+<p><a href="https://www.reddit.com/r/cpp/comments/1yw4dra/constexpr_reflection_and_the_future_of_c/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>MaskRay • Should auld lld be forgot?</title>
+      <link>https://www.reddit.com/r/cpp/comments/1yxv3vc/maskray_should_auld_lld_be_forgot/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp/comments/1yxv3vc/maskray_should_auld_lld_be_forgot/</guid>
+      <comments>https://www.reddit.com/r/cpp/comments/1yxv3vc/maskray_should_auld_lld_be_forgot/</comments>
+      <pubDate>Thu, 31 Dec 2026 04:39:00 +0000</pubDate>
+      <dc:creator>u/MaskRay</dc:creator>
+      <description>MaskRay • Should auld lld be forgot?</description>
+      <content:encoded><![CDATA[<p><a href="https://maskray.me/blog/should-auld-lld-be-forgot">maskray.me</a></p>
+<p><a href="https://www.reddit.com/r/cpp/comments/1yxv3vc/maskray_should_auld_lld_be_forgot/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Portable compile-time type IDs with C++26 reflection</title>
+      <link>https://www.reddit.com/r/cpp/comments/1yys840/portable_compiletime_type_ids_with_c26_reflection/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp/comments/1yys840/portable_compiletime_type_ids_with_c26_reflection/</guid>
+      <comments>https://www.reddit.com/r/cpp/comments/1yys840/portable_compiletime_type_ids_with_c26_reflection/</comments>
+      <pubDate>Fri, 01 Jan 2027 11:17:18 +0000</pubDate>
+      <dc:creator>u/decapod2005</dc:creator>
+      <description>Portable compile-time type IDs with C++26 reflection</description>
+      <content:encoded><![CDATA[<p><a href="https://denkstein.github.io/2027/01/01/portable-compile-time-type-ids-with-c++26-reflection/">denkstein.github.io</a></p>
+<p><a href="https://www.reddit.com/r/cpp/comments/1yys840/portable_compiletime_type_ids_with_c26_reflection/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

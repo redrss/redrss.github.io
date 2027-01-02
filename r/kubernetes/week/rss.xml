@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/kubernetes: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/kubernetes/top/?t=week</link>
+    <description>The highest-scoring posts on r/kubernetes over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/kubernetes</category>
+    <lastBuildDate>Sat, 02 Jan 2027 10:53:53 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/kubernetes/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>What open source tools do you recommend for runtime threat detection on Kubernetes?</title>
+      <link>https://www.reddit.com/r/kubernetes/comments/1yvm6r0/what_open_source_tools_do_you_recommend_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/kubernetes/comments/1yvm6r0/what_open_source_tools_do_you_recommend_for/</guid>
+      <comments>https://www.reddit.com/r/kubernetes/comments/1yvm6r0/what_open_source_tools_do_you_recommend_for/</comments>
+      <pubDate>Mon, 28 Dec 2026 13:53:37 +0000</pubDate>
+      <dc:creator>u/Aggravating_End_6489</dc:creator>
+      <description>I’m looking to add runtime threat detection to our Kubernetes cluster, and I’d like to stick with open source. I’ve heard about a few options but haven’t used any of them yet:•	Falco•	Tetragon (Cilium)•	KubeArmor•	KubescapeHas anyone run these in production? I’d like to know:•	Which one would you pick, and why?•	Is there an open source tool I should consider that isn’t on this list?•	How bad is the CPU and memory overhead, and how hard is rule tuning?
+
+My setup: on-prem cluster running Talos Linux with Cilium
+
+Any real-world opinions are welcome, good or bad. Thanks!</description>
+      <content:encoded><![CDATA[<p>I’m looking to add runtime threat detection to our Kubernetes cluster, and I’d like to stick with open source. I’ve heard about a few options but haven’t used any of them yet:•	Falco•	Tetragon (Cilium)•	KubeArmor•	KubescapeHas anyone run these in production? I’d like to know:•	Which one would you pick, and why?•	Is there an open source tool I should consider that isn’t on this list?•	How bad is the CPU and memory overhead, and how hard is rule tuning?</p>
+<p>My setup: on-prem cluster running Talos Linux with Cilium</p>
+<p>Any real-world opinions are welcome, good or bad. Thanks!</p>
+<p><a href="https://www.reddit.com/r/kubernetes/comments/1yvm6r0/what_open_source_tools_do_you_recommend_for/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Enforcing Maximum Node Age In Bare Metal Environments The Kubernetes Way</title>
+      <link>https://www.reddit.com/r/kubernetes/comments/1yw5qlz/enforcing_maximum_node_age_in_bare_metal/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/kubernetes/comments/1yw5qlz/enforcing_maximum_node_age_in_bare_metal/</guid>
+      <comments>https://www.reddit.com/r/kubernetes/comments/1yw5qlz/enforcing_maximum_node_age_in_bare_metal/</comments>
+      <pubDate>Tue, 29 Dec 2026 03:46:15 +0000</pubDate>
+      <dc:creator>u/marek_slabicki</dc:creator>
+      <description>Enforcing Maximum Node Age In Bare Metal Environments The Kubernetes Way</description>
+      <content:encoded><![CDATA[<p><a href="https://thaniri.ca/blog/2026-12-28-you-should-never-have-a-server-with-an-uptime-greater-than-7-days/">thaniri.ca</a></p>
+<p><a href="https://www.reddit.com/r/kubernetes/comments/1yw5qlz/enforcing_maximum_node_age_in_bare_metal/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>We Deleted a CRD and Lost Our S3 Buckets</title>
+      <link>https://www.reddit.com/r/kubernetes/comments/1yxiyje/we_deleted_a_crd_and_lost_our_s3_buckets/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/kubernetes/comments/1yxiyje/we_deleted_a_crd_and_lost_our_s3_buckets/</guid>
+      <comments>https://www.reddit.com/r/kubernetes/comments/1yxiyje/we_deleted_a_crd_and_lost_our_s3_buckets/</comments>
+      <pubDate>Wed, 30 Dec 2026 19:24:50 +0000</pubDate>
+      <dc:creator>u/wineandcode</dc:creator>
+      <description>We Deleted a CRD and Lost Our S3 Buckets</description>
+      <content:encoded><![CDATA[<p><a href="https://itnext.io/we-deleted-a-crd-and-lost-our-s3-buckets-8488132b8660?source=friends_link&amp;sk=e7c42ffc53b6c20a47632baae241b95f">itnext.io</a></p>
+<p><a href="https://www.reddit.com/r/kubernetes/comments/1yxiyje/we_deleted_a_crd_and_lost_our_s3_buckets/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Which Kubernetes in Cloud do you prefer?</title>
+      <link>https://www.reddit.com/r/kubernetes/comments/1ywrq8o/which_kubernetes_in_cloud_do_you_prefer/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/kubernetes/comments/1ywrq8o/which_kubernetes_in_cloud_do_you_prefer/</guid>
+      <comments>https://www.reddit.com/r/kubernetes/comments/1ywrq8o/which_kubernetes_in_cloud_do_you_prefer/</comments>
+      <pubDate>Tue, 29 Dec 2026 21:23:19 +0000</pubDate>
+      <dc:creator>u/Bionic-Prince</dc:creator>
+      <description>My personal experince is I hate working on Azure's AKS as its laggy and slow to start and breaks more often than AWS EKS and GCP GKE.
+
+If i had to rate my best to public cloud mine would be 😄
+
+GCP GKE
+
+GCP GKE
+
+Digital Ocean Kubernetes
+
+Digital Ocean Kubernetes
+
+AWS EKS
+
+AWS EKS
+
+Last as AKS
+
+Whats are your opionons and experience working with public cloud K8's ?
+
+Side note: Azure VM are 5% more expensive than GCP and AWS too
+
+Edit: My company tried switching to AKS in 2023 and it was a disaster, even existing workflows kept just loading and error prone. Provisioning took over 20 minutes to 45 minutes approx.</description>
+      <content:encoded><![CDATA[<p>My personal experince is I hate working on Azure&#x27;s AKS as its laggy and slow to start and breaks more often than AWS EKS and GCP GKE.</p>
+<p>If i had to rate my best to public cloud mine would be 😄</p>
+<p>GCP GKE</p>
+<p>GCP GKE</p>
+<p>Digital Ocean Kubernetes</p>
+<p>Digital Ocean Kubernetes</p>
+<p>AWS EKS</p>
+<p>AWS EKS</p>
+<p>Last as AKS</p>
+<p>Whats are your opionons and experience working with public cloud K8&#x27;s ?</p>
+<p>Side note: Azure VM are 5% more expensive than GCP and AWS too</p>
+<p>Edit: My company tried switching to AKS in 2023 and it was a disaster, even existing workflows kept just loading and error prone. Provisioning took over 20 minutes to 45 minutes approx.</p>
+<p><a href="https://www.reddit.com/r/kubernetes/comments/1ywrq8o/which_kubernetes_in_cloud_do_you_prefer/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Moving Kyverno policies to CEL</title>
+      <link>https://www.reddit.com/r/kubernetes/comments/1yx8p3i/moving_kyverno_policies_to_cel/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/kubernetes/comments/1yx8p3i/moving_kyverno_policies_to_cel/</guid>
+      <comments>https://www.reddit.com/r/kubernetes/comments/1yx8p3i/moving_kyverno_policies_to_cel/</comments>
+      <pubDate>Wed, 30 Dec 2026 12:10:33 +0000</pubDate>
+      <dc:creator>u/shmileee</dc:creator>
+      <description>Moving Kyverno policies to CEL</description>
+      <content:encoded><![CDATA[<p><a href="https://oponomarov.com/blog/posts/moving-kyverno-policies-to-cel/">oponomarov.com</a></p>
+<p><a href="https://www.reddit.com/r/kubernetes/comments/1yx8p3i/moving_kyverno_policies_to_cel/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>ELI5 - Kubernetes DNS and domain</title>
+      <link>https://www.reddit.com/r/kubernetes/comments/1yxd7rq/eli5_kubernetes_dns_and_domain/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/kubernetes/comments/1yxd7rq/eli5_kubernetes_dns_and_domain/</guid>
+      <comments>https://www.reddit.com/r/kubernetes/comments/1yxd7rq/eli5_kubernetes_dns_and_domain/</comments>
+      <pubDate>Wed, 30 Dec 2026 15:38:45 +0000</pubDate>
+      <dc:creator>u/LadyOfCogs</dc:creator>
+      <description>Hi,
+
+I'm trying set up internal certs for my (hobby, learning as I go) cluster. One thing I noticed is circular dependency 0 - if I set up PKI in OpenBAO and it starts it needs cert from cert-manager which gets it from OpenBAO which needs cert-manager to start to provide certificate..
+
+I wonder if I can use cert-manager with Let's Encrypt. Can I somehow make hostname od pods &lt;pod&gt;.&lt;namespace&gt;.domain.i.control instead of &lt;pod&gt;.namespace? This way all I need is ACME and cert-manager can issue certificate without dependency on OpenBAO.
+
+Could someone explain Kubetes DNS?</description>
+      <content:encoded><![CDATA[<p>Hi,</p>
+<p>I&#x27;m trying set up internal certs for my (hobby, learning as I go) cluster. One thing I noticed is circular dependency 0 - if I set up PKI in OpenBAO and it starts it needs cert from cert-manager which gets it from OpenBAO which needs cert-manager to start to provide certificate..</p>
+<p>I wonder if I can use cert-manager with Let&#x27;s Encrypt. Can I somehow make hostname od pods &lt;pod&gt;.&lt;namespace&gt;.domain.i.control instead of &lt;pod&gt;.namespace? This way all I need is ACME and cert-manager can issue certificate without dependency on OpenBAO.</p>
+<p>Could someone explain Kubetes DNS?</p>
+<p><a href="https://www.reddit.com/r/kubernetes/comments/1yxd7rq/eli5_kubernetes_dns_and_domain/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Independent testing confirms 44.45% reduction in Kubernetes GPU fragmentation scoring runtime using Go optimisation</title>
+      <link>https://www.reddit.com/r/kubernetes/comments/1yv07g3/independent_testing_confirms_4445_reduction_in/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/kubernetes/comments/1yv07g3/independent_testing_confirms_4445_reduction_in/</guid>
+      <comments>https://www.reddit.com/r/kubernetes/comments/1yv07g3/independent_testing_confirms_4445_reduction_in/</comments>
+      <pubDate>Sun, 27 Dec 2026 19:07:20 +0000</pubDate>
+      <dc:creator>u/KingQuantum25</dc:creator>
+      <description>A while back, I worked on optimising the Fragmentation Gradient Descent (FGD) scoring implementation in HKUST's open-source Kubernetes scheduler simulator.The objective was to reduce computational overhead without changing the scheduling algorithm's behaviour.My initial benchmarks showed:
+
+35.8% reduction in execution time per operation (5,742 ns to 3,686 ns).
+
+35.8% reduction in execution time per operation (5,742 ns to 3,686 ns).
+
+32% reduction in memory allocated per operation (400 bytes to 272 bytes).
+
+32% reduction in memory allocated per operation (400 bytes to 272 bytes).
+
+Allocation count reduced from 19 to 17 per operation.
+
+Allocation count reduced from 19 to 17 per operation.
+
+The implementation was subsequently evaluated independently by Singularity Machines, confirming:
+
+44.45% reduction in scoring runtime.
+
+44.45% reduction in scoring runtime.
+
+103,264 additional score comparisons.
+
+103,264 additional score comparisons.
+
+Zero integer-score discrepancies.
+
+Zero integer-score discrepancies.
+
+Identical workload-to-node assignments across 10 matched simulations in subsequent testing.
+
+Identical workload-to-node assignments across 10 matched simulations in subsequent testing.
+
+The latter simulations also showed a modest end-to-end runtime improvement, from an average of 180.55 seconds to 178.83 seconds. The 44.45% reduction relates specifically to the scoring function, rather than total simulation runtime.I've made the implementation, equivalence tests and benchmarking code publicly available through the following pull request:https://github.com/hkust-adsl/kubernetes-scheduler-simulator/pull/19The independent evaluation can be found here:https://producttest.singularitymachines.si/projects/rqce/I'm sharing this in the hope that it will be useful to others working on GPU scheduling, resource management or Go performance optimisation.I'd welcome any technical feedback or further independent reproduction of the results on different hardware.</description>
+      <content:encoded><![CDATA[<p>A while back, I worked on optimising the Fragmentation Gradient Descent (FGD) scoring implementation in HKUST&#x27;s open-source Kubernetes scheduler simulator.The objective was to reduce computational overhead without changing the scheduling algorithm&#x27;s behaviour.My initial benchmarks showed:</p>
+<p>35.8% reduction in execution time per operation (5,742 ns to 3,686 ns).</p>
+<p>35.8% reduction in execution time per operation (5,742 ns to 3,686 ns).</p>
+<p>32% reduction in memory allocated per operation (400 bytes to 272 bytes).</p>
+<p>32% reduction in memory allocated per operation (400 bytes to 272 bytes).</p>
+<p>Allocation count reduced from 19 to 17 per operation.</p>
+<p>Allocation count reduced from 19 to 17 per operation.</p>
+<p>The implementation was subsequently evaluated independently by Singularity Machines, confirming:</p>
+<p>44.45% reduction in scoring runtime.</p>
+<p>44.45% reduction in scoring runtime.</p>
+<p>103,264 additional score comparisons.</p>
+<p>103,264 additional score comparisons.</p>
+<p>Zero integer-score discrepancies.</p>
+<p>Zero integer-score discrepancies.</p>
+<p>Identical workload-to-node assignments across 10 matched simulations in subsequent testing.</p>
+<p>Identical workload-to-node assignments across 10 matched simulations in subsequent testing.</p>
+<p>The latter simulations also showed a modest end-to-end runtime improvement, from an average of 180.55 seconds to 178.83 seconds. The 44.45% reduction relates specifically to the scoring function, rather than total simulation runtime.I&#x27;ve made the implementation, equivalence tests and benchmarking code publicly available through the following pull request:https://github.com/hkust-adsl/kubernetes-scheduler-simulator/pull/19The independent evaluation can be found here:https://producttest.singularitymachines.si/projects/rqce/I&#x27;m sharing this in the hope that it will be useful to others working on GPU scheduling, resource management or Go performance optimisation.I&#x27;d welcome any technical feedback or further independent reproduction of the results on different hardware.</p>
+<p><a href="https://www.reddit.com/r/kubernetes/comments/1yv07g3/independent_testing_confirms_4445_reduction_in/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Every Kubernetes and EKS support date in 2027, from the official pages</title>
+      <link>https://www.reddit.com/r/kubernetes/comments/1yvqvjo/every_kubernetes_and_eks_support_date_in_2027/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/kubernetes/comments/1yvqvjo/every_kubernetes_and_eks_support_date_in_2027/</guid>
+      <comments>https://www.reddit.com/r/kubernetes/comments/1yvqvjo/every_kubernetes_and_eks_support_date_in_2027/</comments>
+      <pubDate>Mon, 28 Dec 2026 17:05:49 +0000</pubDate>
+      <dc:creator>u/Obsessed_Pikachu</dc:creator>
+      <description>I was planning next year's upgrades and wanted every date in one place, so I went through the Kubernetes releases page and the EKS version calendar and wrote them down.
+
+Upstream end of life (no more patches from the Kubernetes project after this):
+
+1.35: 28 Feb 2027
+
+1.35: 28 Feb 2027
+
+1.36: 28 Jun 2027
+
+1.36: 28 Jun 2027
+
+1.37: 28 Oct 2027
+
+1.37: 28 Oct 2027
+
+EKS standard support ends (the cluster moves to extended support and the hourly cluster fee goes up):
+
+1.35: 27 Mar 2027
+
+1.35: 27 Mar 2027
+
+1.36: 2 Aug 2027
+
+1.36: 2 Aug 2027
+
+1.37: 1 Dec 2027
+
+1.37: 1 Dec 2027
+
+EKS extended support ends (last day AWS supports the version at all, clusters still on it get upgraded by AWS on AWS's schedule):
+
+1.32: 23 Mar 2027
+
+1.32: 23 Mar 2027
+
+1.33: 29 Jul 2027
+
+1.33: 29 Jul 2027
+
+1.34: 2 Dec 2027
+
+1.34: 2 Dec 2027
+
+The one I'd circle: late March has two in the same week. 1.32 extended support ends on 23 Mar and 1.35 standard support ends on 27 Mar. If you're on 1.32 and paying for extended support to buy time, 23 Mar is the hard stop.
+
+I also put these on a page with the other 2027 dates (Node 22, Ubuntu 22.04, Lambda runtimes, Python 3.11, PostgreSQL 15) and a calendar file that reminds you 30 and 7 days before each one: deepboda.in/deadlines-2027. It's my own site, free, no signup. Each date links to the page I read it on, so check there before you plan around it.
+
+If you track a date I missed, tell me and I'll add it.</description>
+      <content:encoded><![CDATA[<p>I was planning next year&#x27;s upgrades and wanted every date in one place, so I went through the Kubernetes releases page and the EKS version calendar and wrote them down.</p>
+<p>Upstream end of life (no more patches from the Kubernetes project after this):</p>
+<p>1.35: 28 Feb 2027</p>
+<p>1.35: 28 Feb 2027</p>
+<p>1.36: 28 Jun 2027</p>
+<p>1.36: 28 Jun 2027</p>
+<p>1.37: 28 Oct 2027</p>
+<p>1.37: 28 Oct 2027</p>
+<p>EKS standard support ends (the cluster moves to extended support and the hourly cluster fee goes up):</p>
+<p>1.35: 27 Mar 2027</p>
+<p>1.35: 27 Mar 2027</p>
+<p>1.36: 2 Aug 2027</p>
+<p>1.36: 2 Aug 2027</p>
+<p>1.37: 1 Dec 2027</p>
+<p>1.37: 1 Dec 2027</p>
+<p>EKS extended support ends (last day AWS supports the version at all, clusters still on it get upgraded by AWS on AWS&#x27;s schedule):</p>
+<p>1.32: 23 Mar 2027</p>
+<p>1.32: 23 Mar 2027</p>
+<p>1.33: 29 Jul 2027</p>
+<p>1.33: 29 Jul 2027</p>
+<p>1.34: 2 Dec 2027</p>
+<p>1.34: 2 Dec 2027</p>
+<p>The one I&#x27;d circle: late March has two in the same week. 1.32 extended support ends on 23 Mar and 1.35 standard support ends on 27 Mar. If you&#x27;re on 1.32 and paying for extended support to buy time, 23 Mar is the hard stop.</p>
+<p>I also put these on a page with the other 2027 dates (Node 22, Ubuntu 22.04, Lambda runtimes, Python 3.11, PostgreSQL 15) and a calendar file that reminds you 30 and 7 days before each one: deepboda.in/deadlines-2027. It&#x27;s my own site, free, no signup. Each date links to the page I read it on, so check there before you plan around it.</p>
+<p>If you track a date I missed, tell me and I&#x27;ll add it.</p>
+<p><a href="https://www.reddit.com/r/kubernetes/comments/1yvqvjo/every_kubernetes_and_eks_support_date_in_2027/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Monthly: Who is hiring?</title>
+      <link>https://www.reddit.com/r/kubernetes/comments/1yyrycc/monthly_who_is_hiring/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/kubernetes/comments/1yyrycc/monthly_who_is_hiring/</guid>
+      <comments>https://www.reddit.com/r/kubernetes/comments/1yyrycc/monthly_who_is_hiring/</comments>
+      <pubDate>Fri, 01 Jan 2027 11:00:10 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <category>Periodic</category>
+      <description>This monthly post can be used to share Kubernetes-related job openings within your company. Please include:
+
+Name of the company
+
+Name of the company
+
+Location requirements (or lack thereof)
+
+Location requirements (or lack thereof)
+
+At least one of: a link to a job posting/application page or contact details
+
+At least one of: a link to a job posting/application page or contact details
+
+If you are interested in a job, please contact the poster directly.
+
+Common reasons for comment removal:
+
+Not meeting the above requirements
+
+Not meeting the above requirements
+
+Recruiter post / recruiter listings
+
+Recruiter post / recruiter listings
+
+Negative, inflammatory, or abrasive tone
+
+Negative, inflammatory, or abrasive tone</description>
+      <content:encoded><![CDATA[<p>This monthly post can be used to share Kubernetes-related job openings within your company. Please include:</p>
+<p>Name of the company</p>
+<p>Name of the company</p>
+<p>Location requirements (or lack thereof)</p>
+<p>Location requirements (or lack thereof)</p>
+<p>At least one of: a link to a job posting/application page or contact details</p>
+<p>At least one of: a link to a job posting/application page or contact details</p>
+<p>If you are interested in a job, please contact the poster directly.</p>
+<p>Common reasons for comment removal:</p>
+<p>Not meeting the above requirements</p>
+<p>Not meeting the above requirements</p>
+<p>Recruiter post / recruiter listings</p>
+<p>Recruiter post / recruiter listings</p>
+<p>Negative, inflammatory, or abrasive tone</p>
+<p>Negative, inflammatory, or abrasive tone</p>
+<p><a href="https://www.reddit.com/r/kubernetes/comments/1yyrycc/monthly_who_is_hiring/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Weekly: Show off your new tools and projects thread</title>
+      <link>https://www.reddit.com/r/kubernetes/comments/1yx7hp1/weekly_show_off_your_new_tools_and_projects_thread/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/kubernetes/comments/1yx7hp1/weekly_show_off_your_new_tools_and_projects_thread/</guid>
+      <comments>https://www.reddit.com/r/kubernetes/comments/1yx7hp1/weekly_show_off_your_new_tools_and_projects_thread/</comments>
+      <pubDate>Wed, 30 Dec 2026 11:00:35 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <category>Periodic</category>
+      <description>Share any new Kubernetes tools, UIs, or related projects!</description>
+      <content:encoded><![CDATA[<p>Share any new Kubernetes tools, UIs, or related projects!</p>
+<p><a href="https://www.reddit.com/r/kubernetes/comments/1yx7hp1/weekly_show_off_your_new_tools_and_projects_thread/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

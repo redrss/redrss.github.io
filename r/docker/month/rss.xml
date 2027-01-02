@@ -1,0 +1,439 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/docker: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/docker/top/?t=month</link>
+    <description>The highest-scoring posts on r/docker over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/docker</category>
+    <lastBuildDate>Sat, 02 Jan 2027 02:19:12 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/docker/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Even Docker doesn’t trust containers to sandbox AI agents anymore</title>
+      <link>https://www.reddit.com/r/docker/comments/1ymyrte/even_docker_doesnt_trust_containers_to_sandbox_ai/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/docker/comments/1ymyrte/even_docker_doesnt_trust_containers_to_sandbox_ai/</guid>
+      <comments>https://www.reddit.com/r/docker/comments/1ymyrte/even_docker_doesnt_trust_containers_to_sandbox_ai/</comments>
+      <pubDate>Thu, 17 Dec 2026 09:37:54 +0000</pubDate>
+      <dc:creator>u/DYSpider13</dc:creator>
+      <description>I find it’s pretty funny that Docker, the company that popularized containers, ended up using microVMs to isolate AI coding agents.
+
+For years, whenever someone asked how to safely run untrusted code, the default answer was “just run it in Docker.”
+
+Now Docker itself is putting agents inside dedicated microVMs, each with its own Docker daemon.
+
+Docker’s explanation of why they chose microVMs
+
+Apparently, when an autonomous agent needs to build containers, install arbitrary dependencies and execute whatever code it generates, the traditional container isolation model starts getting uncomfortable.
+
+I've been looking at platforms like E2B and Guplet  that have been betting on Firecracker microVMs for agent isolation too.
+
+Makes me wonder if AI agents are going to bring back virtualization in a big way after a decade of everyone trying to containerize everything**.**
+
+Would love to hear opinion on that</description>
+      <content:encoded><![CDATA[<p>I find it’s pretty funny that Docker, the company that popularized containers, ended up using microVMs to isolate AI coding agents.</p>
+<p>For years, whenever someone asked how to safely run untrusted code, the default answer was “just run it in Docker.”</p>
+<p>Now Docker itself is putting agents inside dedicated microVMs, each with its own Docker daemon.</p>
+<p>Docker’s explanation of why they chose microVMs</p>
+<p>Apparently, when an autonomous agent needs to build containers, install arbitrary dependencies and execute whatever code it generates, the traditional container isolation model starts getting uncomfortable.</p>
+<p>I&#x27;ve been looking at platforms like E2B and Guplet  that have been betting on Firecracker microVMs for agent isolation too.</p>
+<p>Makes me wonder if AI agents are going to bring back virtualization in a big way after a decade of everyone trying to containerize everything**.**</p>
+<p>Would love to hear opinion on that</p>
+<p><a href="https://www.reddit.com/r/docker/comments/1ymyrte/even_docker_doesnt_trust_containers_to_sandbox_ai/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Announcement - login requirement for sbx going away</title>
+      <link>https://www.reddit.com/r/docker/comments/1yhs5hs/announcement_login_requirement_for_sbx_going_away/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/docker/comments/1yhs5hs/announcement_login_requirement_for_sbx_going_away/</guid>
+      <comments>https://www.reddit.com/r/docker/comments/1yhs5hs/announcement_login_requirement_for_sbx_going_away/</comments>
+      <pubDate>Thu, 10 Dec 2026 20:04:35 +0000</pubDate>
+      <dc:creator>u/mirwin87</dc:creator>
+      <description>Hi all! Got some news for the community!
+
+While building Docker Sandboxes (sbx), we've been listening to feedback and seeking to make the product better. The #1 feedback item has been related to the requirement to login. And... we hear you!
+
+We're happy to announce that the login requirement is going away! It's still going to take a bit of time to work through the implementation details. Stay tuned for more updates!
+
+https://github.com/docker/desktop-feedback/issues/466#issuecomment-7421636132</description>
+      <content:encoded><![CDATA[<p>Hi all! Got some news for the community!</p>
+<p>While building Docker Sandboxes (sbx), we&#x27;ve been listening to feedback and seeking to make the product better. The #1 feedback item has been related to the requirement to login. And... we hear you!</p>
+<p>We&#x27;re happy to announce that the login requirement is going away! It&#x27;s still going to take a bit of time to work through the implementation details. Stay tuned for more updates!</p>
+<p>https://github.com/docker/desktop-feedback/issues/466#issuecomment-7421636132</p>
+<p><a href="https://www.reddit.com/r/docker/comments/1yhs5hs/announcement_login_requirement_for_sbx_going_away/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>SSH into dynamically created Docker containers without running a SSH server inside the containers (Open Source)</title>
+      <link>https://www.reddit.com/r/docker/comments/1yok6wj/ssh_into_dynamically_created_docker_containers/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/docker/comments/1yok6wj/ssh_into_dynamically_created_docker_containers/</guid>
+      <comments>https://www.reddit.com/r/docker/comments/1yok6wj/ssh_into_dynamically_created_docker_containers/</comments>
+      <pubDate>Sat, 19 Dec 2026 09:50:53 +0000</pubDate>
+      <dc:creator>u/rblaubaer</dc:creator>
+      <category>Mod Approved</category>
+      <description>I'm one of the developers behind Engity's Bifröst (Apache-2.0-licensed), a project written in Go.
+
+One of the features of Bifröst is to give users the possibility to "SSH" into Docker containers, which are dynamically created for their current session.
+
+As Bifröst implements the SSH protocol itself and directly communicates with the Docker API, there is no need to have a SSH server installed inside these containers. Bifröst itself does not even need to run inside Docker.
+
+Some use cases we had in mind when implementing this:
+
+Disposable jump hosts to give users access to specific networks.
+
+Disposable jump hosts to give users access to specific networks.
+
+Providing developers with environments containing a predefined set of tools.
+
+Providing developers with environments containing a predefined set of tools.
+
+Demo and training environments.
+
+Demo and training environments.
+
+Giving external users access to specific environments, without giving them access to the actual host itself.
+
+Giving external users access to specific environments, without giving them access to the actual host itself.
+
+The whole Docker environment configuration can be dynamically evaluated by using Go Templates. This gives you the possibility to define different images, networks, volume mounts, environment variables, capabilities, etc. depending on who the user is (e.g. based on the groups the user is member of in your Identity Provider).
+
+Once the user's session expires, the container will be disposed automatically by Bifröst.
+
+For the authorization Bifröst supports, beside other mechanisms, OpenID Connect and SAML, without the need of additional client-side software. The users can simply use any standard SSH client.
+
+You don't need an extra database or other extra software to maintain Bifröst. Everything is driven by its configuration as code concept, which can even be logically tested in your CI, without a running Bifröst instance. 🙂
+
+Documentation: bifroest.engity.org
+
+Documentation: bifroest.engity.org
+
+GitHub: engity-com/bifroest
+
+GitHub: engity-com/bifroest
+
+Do you see other use cases for such dynamically created Docker environments? Are there features you would be missing for your use cases?</description>
+      <content:encoded><![CDATA[<p>I&#x27;m one of the developers behind Engity&#x27;s Bifröst (Apache-2.0-licensed), a project written in Go.</p>
+<p>One of the features of Bifröst is to give users the possibility to &quot;SSH&quot; into Docker containers, which are dynamically created for their current session.</p>
+<p>As Bifröst implements the SSH protocol itself and directly communicates with the Docker API, there is no need to have a SSH server installed inside these containers. Bifröst itself does not even need to run inside Docker.</p>
+<p>Some use cases we had in mind when implementing this:</p>
+<p>Disposable jump hosts to give users access to specific networks.</p>
+<p>Disposable jump hosts to give users access to specific networks.</p>
+<p>Providing developers with environments containing a predefined set of tools.</p>
+<p>Providing developers with environments containing a predefined set of tools.</p>
+<p>Demo and training environments.</p>
+<p>Demo and training environments.</p>
+<p>Giving external users access to specific environments, without giving them access to the actual host itself.</p>
+<p>Giving external users access to specific environments, without giving them access to the actual host itself.</p>
+<p>The whole Docker environment configuration can be dynamically evaluated by using Go Templates. This gives you the possibility to define different images, networks, volume mounts, environment variables, capabilities, etc. depending on who the user is (e.g. based on the groups the user is member of in your Identity Provider).</p>
+<p>Once the user&#x27;s session expires, the container will be disposed automatically by Bifröst.</p>
+<p>For the authorization Bifröst supports, beside other mechanisms, OpenID Connect and SAML, without the need of additional client-side software. The users can simply use any standard SSH client.</p>
+<p>You don&#x27;t need an extra database or other extra software to maintain Bifröst. Everything is driven by its configuration as code concept, which can even be logically tested in your CI, without a running Bifröst instance. 🙂</p>
+<p>Documentation: bifroest.engity.org</p>
+<p>Documentation: bifroest.engity.org</p>
+<p>GitHub: engity-com/bifroest</p>
+<p>GitHub: engity-com/bifroest</p>
+<p>Do you see other use cases for such dynamically created Docker environments? Are there features you would be missing for your use cases?</p>
+<p><a href="https://www.reddit.com/r/docker/comments/1yok6wj/ssh_into_dynamically_created_docker_containers/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Maintaining FreePBX Docker since 2023: all the challenges of containerizing software that wasn't designed for containers</title>
+      <link>https://www.reddit.com/r/docker/comments/1yrhc6p/maintaining_freepbx_docker_since_2023_all_the/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/docker/comments/1yrhc6p/maintaining_freepbx_docker_since_2023_all_the/</guid>
+      <comments>https://www.reddit.com/r/docker/comments/1yrhc6p/maintaining_freepbx_docker_since_2023_all_the/</comments>
+      <pubDate>Wed, 23 Dec 2026 01:47:55 +0000</pubDate>
+      <dc:creator>u/escomputers</dc:creator>
+      <category>Mod Approved</category>
+      <description>Hello everyone!Most of you are probably wondering: "Why did this guy want to containerize FreePBX?".
+
+Fair question.
+
+First of all, FreePBX is an robust open source VoIP PBX that has been around for years.
+
+The problem is the long list of commands and configuration steps required before having a running instance (unless you chose to dedicate an entire machine to it using the preconfigured ISO).Moreover, I was tired of paying monthly subscriptions just to have a few phone extensions.And last but not least, I am one of those tech guys with the state of mind: "If I can maintain it, I can run it".
+
+That's why, I decided to containerize FreePBX and to use a Docker Compose project.
+
+Of course, several challenges came up right away. Some of them go well beyond the VoIP world and are particularly relevant to those working with Docker containers.
+
+In particular, I had to find a way:- to persist the system directories such as `/etc` and `/var`, where FreePBX and Asterisk store configuration and data, without compromising the ability to upgrade the underlying image.- To make image builds as reproducible as possible, while keeping dependencies up to date with periodic security patches.- To handle thousands of RTP UDP ports, essential for voice calls to work properly, without giving up bridge networking. By default, Docker starts a separate proxy process for each published port, which can lead to high memory usage when dealing with large port ranges.- To ensure that a new image works not only on a fresh installation, but also when upgrading an existing deployment.
+
+All these challenges involved some intriguing trade-offs:- a startup mechanism that restores specific application files and applies bundled security updates when required, preserving existing volumes at the cost of additional startup logic.
+
+- digest pinned base images, Debian Snapshot repositories and checksum verified packages, accepting the additional maintenance of an automated workflow that identifies security fixes (using Trivy) and proposes validated dependency updates for review.
+
+- bridge networking by forwarding RTP traffic through iptables rules, accepting additional host configuration in exchange for avoiding thousands of individual Docker port mappings.
+
+- a CI pipeline to test fresh installations and upgrades with existing volumes, restarts and container recreation, accepting additional pipeline complexity to catch upgrade related issues before publishing images to the container registries.
+
+So, I'm very curious to see if others have approached similar problems and whether would have made different choices.Feel free to challenge any of the decisions or just ask about specific implementation details. I'd be happy to discuss and learn from other experiences!
+
+https://github.com/escomputers/freepbx-docker</description>
+      <content:encoded><![CDATA[<p>Hello everyone!Most of you are probably wondering: &quot;Why did this guy want to containerize FreePBX?&quot;.</p>
+<p>Fair question.</p>
+<p>First of all, FreePBX is an robust open source VoIP PBX that has been around for years.</p>
+<p>The problem is the long list of commands and configuration steps required before having a running instance (unless you chose to dedicate an entire machine to it using the preconfigured ISO).Moreover, I was tired of paying monthly subscriptions just to have a few phone extensions.And last but not least, I am one of those tech guys with the state of mind: &quot;If I can maintain it, I can run it&quot;.</p>
+<p>That&#x27;s why, I decided to containerize FreePBX and to use a Docker Compose project.</p>
+<p>Of course, several challenges came up right away. Some of them go well beyond the VoIP world and are particularly relevant to those working with Docker containers.</p>
+<p>In particular, I had to find a way:- to persist the system directories such as `/etc` and `/var`, where FreePBX and Asterisk store configuration and data, without compromising the ability to upgrade the underlying image.- To make image builds as reproducible as possible, while keeping dependencies up to date with periodic security patches.- To handle thousands of RTP UDP ports, essential for voice calls to work properly, without giving up bridge networking. By default, Docker starts a separate proxy process for each published port, which can lead to high memory usage when dealing with large port ranges.- To ensure that a new image works not only on a fresh installation, but also when upgrading an existing deployment.</p>
+<p>All these challenges involved some intriguing trade-offs:- a startup mechanism that restores specific application files and applies bundled security updates when required, preserving existing volumes at the cost of additional startup logic.</p>
+<p>- digest pinned base images, Debian Snapshot repositories and checksum verified packages, accepting the additional maintenance of an automated workflow that identifies security fixes (using Trivy) and proposes validated dependency updates for review.</p>
+<p>- bridge networking by forwarding RTP traffic through iptables rules, accepting additional host configuration in exchange for avoiding thousands of individual Docker port mappings.</p>
+<p>- a CI pipeline to test fresh installations and upgrades with existing volumes, restarts and container recreation, accepting additional pipeline complexity to catch upgrade related issues before publishing images to the container registries.</p>
+<p>So, I&#x27;m very curious to see if others have approached similar problems and whether would have made different choices.Feel free to challenge any of the decisions or just ask about specific implementation details. I&#x27;d be happy to discuss and learn from other experiences!</p>
+<p>https://github.com/escomputers/freepbx-docker</p>
+<p><a href="https://www.reddit.com/r/docker/comments/1yrhc6p/maintaining_freepbx_docker_since_2023_all_the/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What are your thoughts on docker sbx?</title>
+      <link>https://www.reddit.com/r/docker/comments/1yfa439/what_are_your_thoughts_on_docker_sbx/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/docker/comments/1yfa439/what_are_your_thoughts_on_docker_sbx/</guid>
+      <comments>https://www.reddit.com/r/docker/comments/1yfa439/what_are_your_thoughts_on_docker_sbx/</comments>
+      <pubDate>Mon, 07 Dec 2026 18:08:18 +0000</pubDate>
+      <dc:creator>u/Hansehart</dc:creator>
+      <description>Hey,
+
+yesterday I saw a video about docker sbx and I like the approach giving an agent more freedom to work in an isolated enviornment. I also like the fact that its seams to ofer both: convenience and security, because they dont have to fight each other.
+
+However compared to other solutions sbx feels to me not an usable option because its closed source and requires the login. I honestly wanted to try it, even though mainly using only FOSS, but the login?
+
+There is e.g also NVIDIA OpenShell. Is there any reason to prefer sbx?</description>
+      <content:encoded><![CDATA[<p>Hey,</p>
+<p>yesterday I saw a video about docker sbx and I like the approach giving an agent more freedom to work in an isolated enviornment. I also like the fact that its seams to ofer both: convenience and security, because they dont have to fight each other.</p>
+<p>However compared to other solutions sbx feels to me not an usable option because its closed source and requires the login. I honestly wanted to try it, even though mainly using only FOSS, but the login?</p>
+<p>There is e.g also NVIDIA OpenShell. Is there any reason to prefer sbx?</p>
+<p><a href="https://www.reddit.com/r/docker/comments/1yfa439/what_are_your_thoughts_on_docker_sbx/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How to disable automatic image pulling by default when running sbx run?</title>
+      <link>https://www.reddit.com/r/docker/comments/1yk3o7e/how_to_disable_automatic_image_pulling_by_default/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/docker/comments/1yk3o7e/how_to_disable_automatic_image_pulling_by_default/</guid>
+      <comments>https://www.reddit.com/r/docker/comments/1yk3o7e/how_to_disable_automatic_image_pulling_by_default/</comments>
+      <pubDate>Sun, 13 Dec 2026 19:55:24 +0000</pubDate>
+      <dc:creator>u/Flimsy_Buddy3485</dc:creator>
+      <description>Is there a way to disable automatic image pulling by default whenever I execute sbx run? Pulling a new image every single time is cluttering my disk with unused images.</description>
+      <content:encoded><![CDATA[<p>Is there a way to disable automatic image pulling by default whenever I execute sbx run? Pulling a new image every single time is cluttering my disk with unused images.</p>
+<p><a href="https://www.reddit.com/r/docker/comments/1yk3o7e/how_to_disable_automatic_image_pulling_by_default/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Practical guide: Proving your AI agent guardrails work with Docker AI Governance</title>
+      <link>https://www.reddit.com/r/docker/comments/1ymysml/practical_guide_proving_your_ai_agent_guardrails/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/docker/comments/1ymysml/practical_guide_proving_your_ai_agent_guardrails/</guid>
+      <comments>https://www.reddit.com/r/docker/comments/1ymysml/practical_guide_proving_your_ai_agent_guardrails/</comments>
+      <pubDate>Thu, 17 Dec 2026 09:39:30 +0000</pubDate>
+      <dc:creator>u/mhrittik</dc:creator>
+      <description>We put a walkthrough on the Docker blog exploring how to move beyond local AI agent sandboxing and enforce security policies across an organization.
+
+The guide covers:
+
+Real-world incidents involving AI agents with excessive permissions
+
+Real-world incidents involving AI agents with excessive permissions
+
+Enforcing organization-wide network and filesystem policies
+
+Enforcing organization-wide network and filesystem policies
+
+Governing MCP access and securely managing credentials
+
+Governing MCP access and securely managing credentials
+
+Testing security boundaries through a practical banking scenario
+
+Testing security boundaries through a practical banking scenario
+
+Verifying policy enforcement through audit logs
+
+Verifying policy enforcement through audit logs
+
+If you're experimenting with AI coding agents across your organization and want to move beyond trusting agents to follow instructions towards enforcing and verifying security boundaries, we'd love to hear your thoughts and any feedback.
+
+https://www.docker.com/blog/prove-your-ai-agent-guardrails-work/</description>
+      <content:encoded><![CDATA[<p>We put a walkthrough on the Docker blog exploring how to move beyond local AI agent sandboxing and enforce security policies across an organization.</p>
+<p>The guide covers:</p>
+<p>Real-world incidents involving AI agents with excessive permissions</p>
+<p>Real-world incidents involving AI agents with excessive permissions</p>
+<p>Enforcing organization-wide network and filesystem policies</p>
+<p>Enforcing organization-wide network and filesystem policies</p>
+<p>Governing MCP access and securely managing credentials</p>
+<p>Governing MCP access and securely managing credentials</p>
+<p>Testing security boundaries through a practical banking scenario</p>
+<p>Testing security boundaries through a practical banking scenario</p>
+<p>Verifying policy enforcement through audit logs</p>
+<p>Verifying policy enforcement through audit logs</p>
+<p>If you&#x27;re experimenting with AI coding agents across your organization and want to move beyond trusting agents to follow instructions towards enforcing and verifying security boundaries, we&#x27;d love to hear your thoughts and any feedback.</p>
+<p>https://www.docker.com/blog/prove-your-ai-agent-guardrails-work/</p>
+<p><a href="https://www.reddit.com/r/docker/comments/1ymysml/practical_guide_proving_your_ai_agent_guardrails/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Is there a Third Party administrator GUI for Docker File Systems?</title>
+      <link>https://www.reddit.com/r/docker/comments/1ykvzql/is_there_a_third_party_administrator_gui_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/docker/comments/1ykvzql/is_there_a_third_party_administrator_gui_for/</guid>
+      <comments>https://www.reddit.com/r/docker/comments/1ykvzql/is_there_a_third_party_administrator_gui_for/</comments>
+      <pubDate>Mon, 14 Dec 2026 19:37:48 +0000</pubDate>
+      <dc:creator>u/ocassionallyaduck</dc:creator>
+      <description>Edit: To clarify, not looking to edit compose files or manage containers. Looking to attach to containers and traverse the containerized file systems in a hierarchy.
+
+Context: I run docker on an Unraid NAS with about 50 containers. My docker.img is about 120gb at present. I am happy with how docker is integrated with my NAS overall.
+
+However, what I am looking for seems to be unrelated to my NAS' implementation of docker, and more a top-level tool I'd like to find for Linux in general. A file browser made for docker, not a file browser in a docker container.
+
+I would like to know if there is a GUI that can allow me to connect within containers to explore the nested file systems easily. Currently if I want to go into a container to grab an artifact that wasn't exposed on a mapped volume, going in via a remote terminal in my NAS dashboard is an option, as is from the NAS terminal using docker cli to attach. This is functional, but not ideal if I am remote or on mobile, etc. I would like to discover if there is a third party tool that can serve this purpose, even if it's just a wrapper for the Docker CLI.
+
+Ideally something that can be used by the admin/root user, and can seamlessly navigate into and out of containers and perform simple file operations.
+
+Looking this up online many answers of "just replace docker entirely with X" are unhelpful, I'm not ripping it out of my NAS OS or remaking all 50 containers for no reason. I would like something complementary to docker, not to entirely replace it.
+
+Any advice or recommendations are appreciated.</description>
+      <content:encoded><![CDATA[<p>Edit: To clarify, not looking to edit compose files or manage containers. Looking to attach to containers and traverse the containerized file systems in a hierarchy.</p>
+<p>Context: I run docker on an Unraid NAS with about 50 containers. My docker.img is about 120gb at present. I am happy with how docker is integrated with my NAS overall.</p>
+<p>However, what I am looking for seems to be unrelated to my NAS&#x27; implementation of docker, and more a top-level tool I&#x27;d like to find for Linux in general. A file browser made for docker, not a file browser in a docker container.</p>
+<p>I would like to know if there is a GUI that can allow me to connect within containers to explore the nested file systems easily. Currently if I want to go into a container to grab an artifact that wasn&#x27;t exposed on a mapped volume, going in via a remote terminal in my NAS dashboard is an option, as is from the NAS terminal using docker cli to attach. This is functional, but not ideal if I am remote or on mobile, etc. I would like to discover if there is a third party tool that can serve this purpose, even if it&#x27;s just a wrapper for the Docker CLI.</p>
+<p>Ideally something that can be used by the admin/root user, and can seamlessly navigate into and out of containers and perform simple file operations.</p>
+<p>Looking this up online many answers of &quot;just replace docker entirely with X&quot; are unhelpful, I&#x27;m not ripping it out of my NAS OS or remaking all 50 containers for no reason. I would like something complementary to docker, not to entirely replace it.</p>
+<p>Any advice or recommendations are appreciated.</p>
+<p><a href="https://www.reddit.com/r/docker/comments/1ykvzql/is_there_a_third_party_administrator_gui_for/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>USB/IP for Docker Desktop?</title>
+      <link>https://www.reddit.com/r/docker/comments/1yee2td/usbip_for_docker_desktop/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/docker/comments/1yee2td/usbip_for_docker_desktop/</guid>
+      <comments>https://www.reddit.com/r/docker/comments/1yee2td/usbip_for_docker_desktop/</comments>
+      <pubDate>Sun, 06 Dec 2026 16:28:26 +0000</pubDate>
+      <dc:creator>u/Professional_Case432</dc:creator>
+      <description>Hi everyone!
+
+Took advantage of black Friday sales to purchase a Sonoff zigbee usb to go with some new motion sensors for my home assistant setup.
+
+To use within a container - I'm looking at using USB/IP to pass through.
+
+My question is - is USB/IP supported over both Docker VMM &amp; WSL2? Or only Hyper-V? (Dont really have the resources spare for Hyper-V setup...)</description>
+      <content:encoded><![CDATA[<p>Hi everyone!</p>
+<p>Took advantage of black Friday sales to purchase a Sonoff zigbee usb to go with some new motion sensors for my home assistant setup.</p>
+<p>To use within a container - I&#x27;m looking at using USB/IP to pass through.</p>
+<p>My question is - is USB/IP supported over both Docker VMM &amp; WSL2? Or only Hyper-V? (Dont really have the resources spare for Hyper-V setup...)</p>
+<p><a href="https://www.reddit.com/r/docker/comments/1yee2td/usbip_for_docker_desktop/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Unable to Install Docker Desktop – VirtualMachinePlatform Installation Fails with Error 1223</title>
+      <link>https://www.reddit.com/r/docker/comments/1yofln3/unable_to_install_docker_desktop/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/docker/comments/1yofln3/unable_to_install_docker_desktop/</guid>
+      <comments>https://www.reddit.com/r/docker/comments/1yofln3/unable_to_install_docker_desktop/</comments>
+      <pubDate>Sat, 19 Dec 2026 05:01:01 +0000</pubDate>
+      <dc:creator>u/Ok-Database-224</dc:creator>
+      <description>Hello everyone,
+
+I'm trying to install Docker Desktop on my Windows laptop, but I'm running into an installation issue that I haven't been able to resolve.
+
+A few days ago, I completely reset my laptop as part of a clean-up after finishing my academic term. Since then, I've been unable to install Docker Desktop using the official .exe installer.
+
+When I run the installer, it fails and displays the following message:
+
+Docker Desktop error:
+
+Docker Desktop requires the "Virtual Machine Platform" Windows feature, which is not enabled on this machine.
+
+A per-user installation cannot enable it, because that requires administrator privileges. To continue, either:
+
+- run "wsl --install" in an administrative PowerShell, restart your computer, and re-run this installer; or
+- re-run this installer and choose "All-users installation", which enables the feature for you.
+
+Following the installer's instructions, I opened PowerShell as an administrator and executed:
+
+wsl.exe --install --no-distribution
+
+However, the command fails while attempting to enable the VirtualMachinePlatform Windows optional component.
+
+The terminal displays the following output:
+
+PowerShell error:
+
+Installing Windows optional component: VirtualMachinePlatform
+
+Deployment Image Servicing and Management tool
+Version: 10.0.26100.10068
+
+Image Version: 10.0.26300.10251
+
+Enabling feature(s)
+
+Error: 1223
+Operation was incomplete because of a cancel request.
+
+Error: 0xc1900401
+DISM failed. No operation was performed.
+
+Failed to enable Windows component 'VirtualMachinePlatform'
+(exit code 3247440897)
+
+Error code: Wsl/WSL_E_INSTALL_COMPONENT_FAILED
+
+Additional information:
+
+Hardware virtualization is enabled in my BIOS/UEFI.
+
+Hardware virtualization is enabled in my BIOS/UEFI.
+
+My system meets the virtualization requirements for Docker Desktop.
+
+My system meets the virtualization requirements for Docker Desktop.
+
+The issue started after resetting Windows.
+
+The issue started after resetting Windows.
+
+The installation fails when trying to enable the VirtualMachinePlatform feature.
+
+The installation fails when trying to enable the VirtualMachinePlatform feature.
+
+My question is:
+
+Has anyone encountered this issue before? Is there a way to manually enable the VirtualMachinePlatform Windows feature or repair the WSL installation without having to reinstall Windows?
+
+Any suggestions or troubleshooting steps would be greatly appreciated.
+
+Thank you!</description>
+      <content:encoded><![CDATA[<p>Hello everyone,</p>
+<p>I&#x27;m trying to install Docker Desktop on my Windows laptop, but I&#x27;m running into an installation issue that I haven&#x27;t been able to resolve.</p>
+<p>A few days ago, I completely reset my laptop as part of a clean-up after finishing my academic term. Since then, I&#x27;ve been unable to install Docker Desktop using the official .exe installer.</p>
+<p>When I run the installer, it fails and displays the following message:</p>
+<p>Docker Desktop error:</p>
+<p>Docker Desktop requires the &quot;Virtual Machine Platform&quot; Windows feature, which is not enabled on this machine.</p>
+<p>A per-user installation cannot enable it, because that requires administrator privileges. To continue, either:</p>
+<p>- run &quot;wsl --install&quot; in an administrative PowerShell, restart your computer, and re-run this installer; or
+- re-run this installer and choose &quot;All-users installation&quot;, which enables the feature for you.</p>
+<p>Following the installer&#x27;s instructions, I opened PowerShell as an administrator and executed:</p>
+<p>wsl.exe --install --no-distribution</p>
+<p>However, the command fails while attempting to enable the VirtualMachinePlatform Windows optional component.</p>
+<p>The terminal displays the following output:</p>
+<p>PowerShell error:</p>
+<p>Installing Windows optional component: VirtualMachinePlatform</p>
+<p>Deployment Image Servicing and Management tool
+Version: 10.0.26100.10068</p>
+<p>Image Version: 10.0.26300.10251</p>
+<p>Enabling feature(s)</p>
+<p>Error: 1223
+Operation was incomplete because of a cancel request.</p>
+<p>Error: 0xc1900401
+DISM failed. No operation was performed.</p>
+<p>Failed to enable Windows component &#x27;VirtualMachinePlatform&#x27;
+(exit code 3247440897)</p>
+<p>Error code: Wsl/WSL_E_INSTALL_COMPONENT_FAILED</p>
+<p>Additional information:</p>
+<p>Hardware virtualization is enabled in my BIOS/UEFI.</p>
+<p>Hardware virtualization is enabled in my BIOS/UEFI.</p>
+<p>My system meets the virtualization requirements for Docker Desktop.</p>
+<p>My system meets the virtualization requirements for Docker Desktop.</p>
+<p>The issue started after resetting Windows.</p>
+<p>The issue started after resetting Windows.</p>
+<p>The installation fails when trying to enable the VirtualMachinePlatform feature.</p>
+<p>The installation fails when trying to enable the VirtualMachinePlatform feature.</p>
+<p>My question is:</p>
+<p>Has anyone encountered this issue before? Is there a way to manually enable the VirtualMachinePlatform Windows feature or repair the WSL installation without having to reinstall Windows?</p>
+<p>Any suggestions or troubleshooting steps would be greatly appreciated.</p>
+<p>Thank you!</p>
+<p><a href="https://www.reddit.com/r/docker/comments/1yofln3/unable_to_install_docker_desktop/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/pihole: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/pihole/top/?t=month</link>
+    <description>The highest-scoring posts on r/pihole over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/pihole</category>
+    <lastBuildDate>Sat, 02 Jan 2027 15:35:50 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/pihole/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>YouTube Prime Facebook</title>
+      <link>https://www.reddit.com/r/pihole/comments/1ytneuo/youtube_prime_facebook/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/pihole/comments/1ytneuo/youtube_prime_facebook/</guid>
+      <comments>https://www.reddit.com/r/pihole/comments/1ytneuo/youtube_prime_facebook/</comments>
+      <pubDate>Sat, 26 Dec 2026 00:12:34 +0000</pubDate>
+      <dc:creator>u/Bravo34Version13</dc:creator>
+      <description>Anyone have luck getting these services sans ads going?</description>
+      <content:encoded><![CDATA[<p>Anyone have luck getting these services sans ads going?</p>
+<p><a href="https://www.reddit.com/r/pihole/comments/1ytneuo/youtube_prime_facebook/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How to Block ALL Ads on Your WiFi (Pi-hole on Raspberry Pi)</title>
+      <link>https://www.reddit.com/r/pihole/comments/1yr97m2/how_to_block_all_ads_on_your_wifi_pihole_on/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/pihole/comments/1yr97m2/how_to_block_all_ads_on_your_wifi_pihole_on/</guid>
+      <comments>https://www.reddit.com/r/pihole/comments/1yr97m2/how_to_block_all_ads_on_your_wifi_pihole_on/</comments>
+      <pubDate>Tue, 22 Dec 2026 19:35:04 +0000</pubDate>
+      <dc:creator>u/renimili</dc:creator>
+      <description>How to Block ALL Ads on Your WiFi (Pi-hole on Raspberry Pi)</description>
+      <content:encoded><![CDATA[<p><a href="https://www.reddit.com/r/pihole/comments/1yr97m2/how_to_block_all_ads_on_your_wifi_pihole_on/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Block everything BBC</title>
+      <link>https://www.reddit.com/r/pihole/comments/1ym4oqd/block_everything_bbc/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/pihole/comments/1ym4oqd/block_everything_bbc/</guid>
+      <comments>https://www.reddit.com/r/pihole/comments/1ym4oqd/block_everything_bbc/</comments>
+      <pubDate>Wed, 16 Dec 2026 08:29:12 +0000</pubDate>
+      <dc:creator>u/010101010101111111</dc:creator>
+      <description>I’m light of the UK forcing tax on every household for “using” the BBC does anyone have a block list that permanently blocks any BBC service?
+
+To give some context, a historic TV “tax” that is paid for watching any live TV is being extended to every household if you watch TV or not. I will of course not be paying it but would also want to block it if any legal battle was to come.
+
+Thanks!</description>
+      <content:encoded><![CDATA[<p>I’m light of the UK forcing tax on every household for “using” the BBC does anyone have a block list that permanently blocks any BBC service?</p>
+<p>To give some context, a historic TV “tax” that is paid for watching any live TV is being extended to every household if you watch TV or not. I will of course not be paying it but would also want to block it if any legal battle was to come.</p>
+<p>Thanks!</p>
+<p><a href="https://www.reddit.com/r/pihole/comments/1ym4oqd/block_everything_bbc/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

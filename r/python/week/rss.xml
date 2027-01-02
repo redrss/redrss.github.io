@@ -1,0 +1,614 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/Python: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/Python/top/?t=week</link>
+    <description>The highest-scoring posts on r/Python over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/Python</category>
+    <lastBuildDate>Sat, 02 Jan 2027 13:18:12 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/python/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>FastAPI now supports MCP (powered by FastMCP)</title>
+      <link>https://www.reddit.com/r/Python/comments/1yvkpc1/fastapi_now_supports_mcp_powered_by_fastmcp/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Python/comments/1yvkpc1/fastapi_now_supports_mcp_powered_by_fastmcp/</guid>
+      <comments>https://www.reddit.com/r/Python/comments/1yvkpc1/fastapi_now_supports_mcp_powered_by_fastmcp/</comments>
+      <pubDate>Mon, 28 Dec 2026 12:41:02 +0000</pubDate>
+      <dc:creator>u/tiangolo</dc:creator>
+      <category>News</category>
+      <description>Cross-posting from r/FastAPI as I thought it could be relevant to Python folks in general as I see it was quite well received.
+
+Check the new docs: https://fastapi.tiangolo.com/tutorial/mcp/
+
+In short:
+
+from fastapi import FastAPI
+
+app = FastAPI()
+mcp = app.mcp()
+
+stock = {"plumbus": 5, "portal-gun": 2}
+
+
+@mcp.tool
+def get_stock(item: str) -&gt; int:
+    """Get the number of units of an item in stock."""
+    return stock.get(item, 0)</description>
+      <content:encoded><![CDATA[<p>Cross-posting from r/FastAPI as I thought it could be relevant to Python folks in general as I see it was quite well received.</p>
+<p>Check the new docs: https://fastapi.tiangolo.com/tutorial/mcp/</p>
+<p>In short:</p>
+<p>from fastapi import FastAPI</p>
+<p>app = FastAPI()
+mcp = app.mcp()</p>
+<p>stock = {&quot;plumbus&quot;: 5, &quot;portal-gun&quot;: 2}</p>
+<p>@mcp.tool
+def get_stock(item: str) -&gt; int:
+    &quot;&quot;&quot;Get the number of units of an item in stock.&quot;&quot;&quot;
+    return stock.get(item, 0)</p>
+<p><a href="https://www.reddit.com/r/Python/comments/1yvkpc1/fastapi_now_supports_mcp_powered_by_fastmcp/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What would you consider "advanced python"?</title>
+      <link>https://www.reddit.com/r/Python/comments/1yukirw/what_would_you_consider_advanced_python/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Python/comments/1yukirw/what_would_you_consider_advanced_python/</guid>
+      <comments>https://www.reddit.com/r/Python/comments/1yukirw/what_would_you_consider_advanced_python/</comments>
+      <pubDate>Sun, 27 Dec 2026 05:32:42 +0000</pubDate>
+      <dc:creator>u/MeAjudaPfvr</dc:creator>
+      <category>Discussion</category>
+      <description>I'm a complete beginner, so I can't say properly. But what do you think?
+
+Making a chess game is advanced? Web scraping? Sympy? Memorizing everything on the regex library? Rock, paper, scissors? Hello, world!? Not using python at all?
+
+Where do you draw the line that you'd put in your resume?</description>
+      <content:encoded><![CDATA[<p>I&#x27;m a complete beginner, so I can&#x27;t say properly. But what do you think?</p>
+<p>Making a chess game is advanced? Web scraping? Sympy? Memorizing everything on the regex library? Rock, paper, scissors? Hello, world!? Not using python at all?</p>
+<p>Where do you draw the line that you&#x27;d put in your resume?</p>
+<p><a href="https://www.reddit.com/r/Python/comments/1yukirw/what_would_you_consider_advanced_python/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>when do you switch from positional arguments to keyword-only arguments in a python api?</title>
+      <link>https://www.reddit.com/r/Python/comments/1yydq03/when_do_you_switch_from_positional_arguments_to/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Python/comments/1yydq03/when_do_you_switch_from_positional_arguments_to/</guid>
+      <comments>https://www.reddit.com/r/Python/comments/1yydq03/when_do_you_switch_from_positional_arguments_to/</comments>
+      <pubDate>Thu, 31 Dec 2026 20:47:03 +0000</pubDate>
+      <dc:creator>u/quiet_stacktrace</dc:creator>
+      <category>Discussion</category>
+      <description>i'm curious where people draw the line between keeping a python function quick to call and making most of its arguments keyword-only. boolean flags seem like an obvious case, but it's less clear for a third or fourth ordinary argument. does it change when the function is part of a public library versus internal application code?</description>
+      <content:encoded><![CDATA[<p>i&#x27;m curious where people draw the line between keeping a python function quick to call and making most of its arguments keyword-only. boolean flags seem like an obvious case, but it&#x27;s less clear for a third or fourth ordinary argument. does it change when the function is part of a public library versus internal application code?</p>
+<p><a href="https://www.reddit.com/r/Python/comments/1yydq03/when_do_you_switch_from_positional_arguments_to/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Monday Daily Thread: Project ideas!</title>
+      <link>https://www.reddit.com/r/Python/comments/1yv6slu/monday_daily_thread_project_ideas/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Python/comments/1yv6slu/monday_daily_thread_project_ideas/</guid>
+      <comments>https://www.reddit.com/r/Python/comments/1yv6slu/monday_daily_thread_project_ideas/</comments>
+      <pubDate>Mon, 28 Dec 2026 00:00:08 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <category>Daily Thread</category>
+      <description>Welcome to our weekly Project Ideas thread! Whether you're a newbie looking for a first project or an expert seeking a new challenge, this is the place for you.
+
+Suggest a Project: Comment your project idea—be it beginner-friendly or advanced.
+
+Suggest a Project: Comment your project idea—be it beginner-friendly or advanced.
+
+Build &amp; Share: If you complete a project, reply to the original comment, share your experience, and attach your source code.
+
+Build &amp; Share: If you complete a project, reply to the original comment, share your experience, and attach your source code.
+
+Explore: Looking for ideas? Check out Al Sweigart's "The Big Book of Small Python Projects" for inspiration.
+
+Explore: Looking for ideas? Check out Al Sweigart's "The Big Book of Small Python Projects" for inspiration.
+
+Clearly state the difficulty level.
+
+Clearly state the difficulty level.
+
+Provide a brief description and, if possible, outline the tech stack.
+
+Provide a brief description and, if possible, outline the tech stack.
+
+Feel free to link to tutorials or resources that might help.
+
+Feel free to link to tutorials or resources that might help.
+
+Difficulty: Intermediate
+
+Tech Stack: Python, NLP, Flask/FastAPI/Litestar
+
+Description: Create a chatbot that can answer FAQs for a website.
+
+Resources: Building a Chatbot with Python
+
+Difficulty: Beginner
+
+Tech Stack: HTML, CSS, JavaScript, API
+
+Description: Build a dashboard that displays real-time weather information using a weather API.
+
+Resources: Weather API Tutorial
+
+Difficulty: Beginner
+
+Tech Stack: Python, File I/O
+
+Description: Create a script that organizes files in a directory into sub-folders based on file type.
+
+Resources: Automate the Boring Stuff: Organizing Files
+
+Let's help each other grow. Happy coding! 🌟</description>
+      <content:encoded><![CDATA[<p>Welcome to our weekly Project Ideas thread! Whether you&#x27;re a newbie looking for a first project or an expert seeking a new challenge, this is the place for you.</p>
+<p>Suggest a Project: Comment your project idea—be it beginner-friendly or advanced.</p>
+<p>Suggest a Project: Comment your project idea—be it beginner-friendly or advanced.</p>
+<p>Build &amp; Share: If you complete a project, reply to the original comment, share your experience, and attach your source code.</p>
+<p>Build &amp; Share: If you complete a project, reply to the original comment, share your experience, and attach your source code.</p>
+<p>Explore: Looking for ideas? Check out Al Sweigart&#x27;s &quot;The Big Book of Small Python Projects&quot; for inspiration.</p>
+<p>Explore: Looking for ideas? Check out Al Sweigart&#x27;s &quot;The Big Book of Small Python Projects&quot; for inspiration.</p>
+<p>Clearly state the difficulty level.</p>
+<p>Clearly state the difficulty level.</p>
+<p>Provide a brief description and, if possible, outline the tech stack.</p>
+<p>Provide a brief description and, if possible, outline the tech stack.</p>
+<p>Feel free to link to tutorials or resources that might help.</p>
+<p>Feel free to link to tutorials or resources that might help.</p>
+<p>Difficulty: Intermediate</p>
+<p>Tech Stack: Python, NLP, Flask/FastAPI/Litestar</p>
+<p>Description: Create a chatbot that can answer FAQs for a website.</p>
+<p>Resources: Building a Chatbot with Python</p>
+<p>Difficulty: Beginner</p>
+<p>Tech Stack: HTML, CSS, JavaScript, API</p>
+<p>Description: Build a dashboard that displays real-time weather information using a weather API.</p>
+<p>Resources: Weather API Tutorial</p>
+<p>Difficulty: Beginner</p>
+<p>Tech Stack: Python, File I/O</p>
+<p>Description: Create a script that organizes files in a directory into sub-folders based on file type.</p>
+<p>Resources: Automate the Boring Stuff: Organizing Files</p>
+<p>Let&#x27;s help each other grow. Happy coding! 🌟</p>
+<p><a href="https://www.reddit.com/r/Python/comments/1yv6slu/monday_daily_thread_project_ideas/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Repost. What are you all using for data visualization when working with Polars?</title>
+      <link>https://www.reddit.com/r/Python/comments/1yuvtv4/repost_what_are_you_all_using_for_data/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Python/comments/1yuvtv4/repost_what_are_you_all_using_for_data/</guid>
+      <comments>https://www.reddit.com/r/Python/comments/1yuvtv4/repost_what_are_you_all_using_for_data/</comments>
+      <pubDate>Sun, 27 Dec 2026 16:04:27 +0000</pubDate>
+      <dc:creator>u/Late_Disaster_2155</dc:creator>
+      <category>Meta</category>
+      <description>Had to repost this because my first post was in German. Sorry about that!
+
+The VS Code Data Wrangler extension doesn't meet our requirements. It converts everything to Pandas in the background, doesn't materialize LazyFrames and can't display Parquet files either.
+
+I've heard of other IDEs that have good data viewers, but we're tied to VS Code.
+
+What requirements would you have based on your day-to-day experience?
+
+Ours are the following:
+
+- Display LazyFrames and DataFrames, open Parquet files
+
+- Memory-efficient Polars LazyFrame backend
+
+- Export Polars expressions after filtering and selecting columns in the GUI
+
+And more.</description>
+      <content:encoded><![CDATA[<p>Had to repost this because my first post was in German. Sorry about that!</p>
+<p>The VS Code Data Wrangler extension doesn&#x27;t meet our requirements. It converts everything to Pandas in the background, doesn&#x27;t materialize LazyFrames and can&#x27;t display Parquet files either.</p>
+<p>I&#x27;ve heard of other IDEs that have good data viewers, but we&#x27;re tied to VS Code.</p>
+<p>What requirements would you have based on your day-to-day experience?</p>
+<p>Ours are the following:</p>
+<p>- Display LazyFrames and DataFrames, open Parquet files</p>
+<p>- Memory-efficient Polars LazyFrame backend</p>
+<p>- Export Polars expressions after filtering and selecting columns in the GUI</p>
+<p>And more.</p>
+<p><a href="https://www.reddit.com/r/Python/comments/1yuvtv4/repost_what_are_you_all_using_for_data/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Sunday Daily Thread: What's everyone working on this week?</title>
+      <link>https://www.reddit.com/r/Python/comments/1yue6pt/sunday_daily_thread_whats_everyone_working_on/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Python/comments/1yue6pt/sunday_daily_thread_whats_everyone_working_on/</guid>
+      <comments>https://www.reddit.com/r/Python/comments/1yue6pt/sunday_daily_thread_whats_everyone_working_on/</comments>
+      <pubDate>Sun, 27 Dec 2026 00:00:23 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <category>Daily Thread</category>
+      <description>Hello r/Python! It's time to share what you've been working on! Whether it's a work-in-progress, a completed masterpiece, or just a rough idea, let us know what you're up to!
+
+Show &amp; Tell: Share your current projects, completed works, or future ideas.
+
+Show &amp; Tell: Share your current projects, completed works, or future ideas.
+
+Discuss: Get feedback, find collaborators, or just chat about your project.
+
+Discuss: Get feedback, find collaborators, or just chat about your project.
+
+Inspire: Your project might inspire someone else, just as you might get inspired here.
+
+Inspire: Your project might inspire someone else, just as you might get inspired here.
+
+Feel free to include as many details as you'd like. Code snippets, screenshots, and links are all welcome.
+
+Feel free to include as many details as you'd like. Code snippets, screenshots, and links are all welcome.
+
+Whether it's your job, your hobby, or your passion project, all Python-related work is welcome here.
+
+Whether it's your job, your hobby, or your passion project, all Python-related work is welcome here.
+
+Machine Learning Model: Working on a ML model to predict stock prices. Just cracked a 90% accuracy rate!
+
+Machine Learning Model: Working on a ML model to predict stock prices. Just cracked a 90% accuracy rate!
+
+Web Scraping: Built a script to scrape and analyze news articles. It's helped me understand media bias better.
+
+Web Scraping: Built a script to scrape and analyze news articles. It's helped me understand media bias better.
+
+Automation: Automated my home lighting with Python and Raspberry Pi. My life has never been easier!
+
+Automation: Automated my home lighting with Python and Raspberry Pi. My life has never been easier!
+
+Let's build and grow together! Share your journey and learn from others. Happy coding! 🌟</description>
+      <content:encoded><![CDATA[<p>Hello r/Python! It&#x27;s time to share what you&#x27;ve been working on! Whether it&#x27;s a work-in-progress, a completed masterpiece, or just a rough idea, let us know what you&#x27;re up to!</p>
+<p>Show &amp; Tell: Share your current projects, completed works, or future ideas.</p>
+<p>Show &amp; Tell: Share your current projects, completed works, or future ideas.</p>
+<p>Discuss: Get feedback, find collaborators, or just chat about your project.</p>
+<p>Discuss: Get feedback, find collaborators, or just chat about your project.</p>
+<p>Inspire: Your project might inspire someone else, just as you might get inspired here.</p>
+<p>Inspire: Your project might inspire someone else, just as you might get inspired here.</p>
+<p>Feel free to include as many details as you&#x27;d like. Code snippets, screenshots, and links are all welcome.</p>
+<p>Feel free to include as many details as you&#x27;d like. Code snippets, screenshots, and links are all welcome.</p>
+<p>Whether it&#x27;s your job, your hobby, or your passion project, all Python-related work is welcome here.</p>
+<p>Whether it&#x27;s your job, your hobby, or your passion project, all Python-related work is welcome here.</p>
+<p>Machine Learning Model: Working on a ML model to predict stock prices. Just cracked a 90% accuracy rate!</p>
+<p>Machine Learning Model: Working on a ML model to predict stock prices. Just cracked a 90% accuracy rate!</p>
+<p>Web Scraping: Built a script to scrape and analyze news articles. It&#x27;s helped me understand media bias better.</p>
+<p>Web Scraping: Built a script to scrape and analyze news articles. It&#x27;s helped me understand media bias better.</p>
+<p>Automation: Automated my home lighting with Python and Raspberry Pi. My life has never been easier!</p>
+<p>Automation: Automated my home lighting with Python and Raspberry Pi. My life has never been easier!</p>
+<p>Let&#x27;s build and grow together! Share your journey and learn from others. Happy coding! 🌟</p>
+<p><a href="https://www.reddit.com/r/Python/comments/1yue6pt/sunday_daily_thread_whats_everyone_working_on/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tuesday Daily Thread: Advanced questions</title>
+      <link>https://www.reddit.com/r/Python/comments/1yw0y3l/tuesday_daily_thread_advanced_questions/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Python/comments/1yw0y3l/tuesday_daily_thread_advanced_questions/</guid>
+      <comments>https://www.reddit.com/r/Python/comments/1yw0y3l/tuesday_daily_thread_advanced_questions/</comments>
+      <pubDate>Tue, 29 Dec 2026 00:00:11 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <category>Daily Thread</category>
+      <description>Dive deep into Python with our Advanced Questions thread! This space is reserved for questions about more advanced Python topics, frameworks, and best practices.
+
+Ask Away: Post your advanced Python questions here.
+
+Ask Away: Post your advanced Python questions here.
+
+Expert Insights: Get answers from experienced developers.
+
+Expert Insights: Get answers from experienced developers.
+
+Resource Pool: Share or discover tutorials, articles, and tips.
+
+Resource Pool: Share or discover tutorials, articles, and tips.
+
+This thread is for advanced questions only. Beginner questions are welcome in our Daily Beginner Thread every Thursday.
+
+This thread is for advanced questions only. Beginner questions are welcome in our Daily Beginner Thread every Thursday.
+
+Questions that are not advanced may be removed and redirected to the appropriate thread.
+
+Questions that are not advanced may be removed and redirected to the appropriate thread.
+
+If you don't receive a response, consider exploring r/LearnPython or join the Python Discord Server for quicker assistance.
+
+If you don't receive a response, consider exploring r/LearnPython or join the Python Discord Server for quicker assistance.
+
+How can you implement a custom memory allocator in Python?
+
+How can you implement a custom memory allocator in Python?
+
+What are the best practices for optimizing Cython code for heavy numerical computations?
+
+What are the best practices for optimizing Cython code for heavy numerical computations?
+
+How do you set up a multi-threaded architecture using Python's Global Interpreter Lock (GIL)?
+
+How do you set up a multi-threaded architecture using Python's Global Interpreter Lock (GIL)?
+
+Can you explain the intricacies of metaclasses and how they influence object-oriented design in Python?
+
+Can you explain the intricacies of metaclasses and how they influence object-oriented design in Python?
+
+How would you go about implementing a distributed task queue using Celery and RabbitMQ?
+
+How would you go about implementing a distributed task queue using Celery and RabbitMQ?
+
+What are some advanced use-cases for Python's decorators?
+
+What are some advanced use-cases for Python's decorators?
+
+How can you achieve real-time data streaming in Python with WebSockets?
+
+How can you achieve real-time data streaming in Python with WebSockets?
+
+What are the performance implications of using native Python data structures vs NumPy arrays for large-scale data?
+
+What are the performance implications of using native Python data structures vs NumPy arrays for large-scale data?
+
+Best practices for securing a Flask (or similar) REST API with OAuth 2.0?
+
+Best practices for securing a Flask (or similar) REST API with OAuth 2.0?
+
+What are the best practices for using Python in a microservices architecture? (..and more generally, should I even use microservices?)
+
+What are the best practices for using Python in a microservices architecture? (..and more generally, should I even use microservices?)
+
+Let's deepen our Python knowledge together. Happy coding! 🌟</description>
+      <content:encoded><![CDATA[<p>Dive deep into Python with our Advanced Questions thread! This space is reserved for questions about more advanced Python topics, frameworks, and best practices.</p>
+<p>Ask Away: Post your advanced Python questions here.</p>
+<p>Ask Away: Post your advanced Python questions here.</p>
+<p>Expert Insights: Get answers from experienced developers.</p>
+<p>Expert Insights: Get answers from experienced developers.</p>
+<p>Resource Pool: Share or discover tutorials, articles, and tips.</p>
+<p>Resource Pool: Share or discover tutorials, articles, and tips.</p>
+<p>This thread is for advanced questions only. Beginner questions are welcome in our Daily Beginner Thread every Thursday.</p>
+<p>This thread is for advanced questions only. Beginner questions are welcome in our Daily Beginner Thread every Thursday.</p>
+<p>Questions that are not advanced may be removed and redirected to the appropriate thread.</p>
+<p>Questions that are not advanced may be removed and redirected to the appropriate thread.</p>
+<p>If you don&#x27;t receive a response, consider exploring r/LearnPython or join the Python Discord Server for quicker assistance.</p>
+<p>If you don&#x27;t receive a response, consider exploring r/LearnPython or join the Python Discord Server for quicker assistance.</p>
+<p>How can you implement a custom memory allocator in Python?</p>
+<p>How can you implement a custom memory allocator in Python?</p>
+<p>What are the best practices for optimizing Cython code for heavy numerical computations?</p>
+<p>What are the best practices for optimizing Cython code for heavy numerical computations?</p>
+<p>How do you set up a multi-threaded architecture using Python&#x27;s Global Interpreter Lock (GIL)?</p>
+<p>How do you set up a multi-threaded architecture using Python&#x27;s Global Interpreter Lock (GIL)?</p>
+<p>Can you explain the intricacies of metaclasses and how they influence object-oriented design in Python?</p>
+<p>Can you explain the intricacies of metaclasses and how they influence object-oriented design in Python?</p>
+<p>How would you go about implementing a distributed task queue using Celery and RabbitMQ?</p>
+<p>How would you go about implementing a distributed task queue using Celery and RabbitMQ?</p>
+<p>What are some advanced use-cases for Python&#x27;s decorators?</p>
+<p>What are some advanced use-cases for Python&#x27;s decorators?</p>
+<p>How can you achieve real-time data streaming in Python with WebSockets?</p>
+<p>How can you achieve real-time data streaming in Python with WebSockets?</p>
+<p>What are the performance implications of using native Python data structures vs NumPy arrays for large-scale data?</p>
+<p>What are the performance implications of using native Python data structures vs NumPy arrays for large-scale data?</p>
+<p>Best practices for securing a Flask (or similar) REST API with OAuth 2.0?</p>
+<p>Best practices for securing a Flask (or similar) REST API with OAuth 2.0?</p>
+<p>What are the best practices for using Python in a microservices architecture? (..and more generally, should I even use microservices?)</p>
+<p>What are the best practices for using Python in a microservices architecture? (..and more generally, should I even use microservices?)</p>
+<p>Let&#x27;s deepen our Python knowledge together. Happy coding! 🌟</p>
+<p><a href="https://www.reddit.com/r/Python/comments/1yw0y3l/tuesday_daily_thread_advanced_questions/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Saturday Daily Thread: Resource Request and Sharing! Daily Thread</title>
+      <link>https://www.reddit.com/r/Python/comments/1yz8okd/saturday_daily_thread_resource_request_and/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Python/comments/1yz8okd/saturday_daily_thread_resource_request_and/</guid>
+      <comments>https://www.reddit.com/r/Python/comments/1yz8okd/saturday_daily_thread_resource_request_and/</comments>
+      <pubDate>Sat, 02 Jan 2027 00:00:11 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <category>Daily Thread</category>
+      <description>Stumbled upon a useful Python resource? Or are you looking for a guide on a specific topic? Welcome to the Resource Request and Sharing thread!
+
+Request: Can't find a resource on a particular topic? Ask here!
+
+Request: Can't find a resource on a particular topic? Ask here!
+
+Share: Found something useful? Share it with the community.
+
+Share: Found something useful? Share it with the community.
+
+Review: Give or get opinions on Python resources you've used.
+
+Review: Give or get opinions on Python resources you've used.
+
+Please include the type of resource (e.g., book, video, article) and the topic.
+
+Please include the type of resource (e.g., book, video, article) and the topic.
+
+Always be respectful when reviewing someone else's shared resource.
+
+Always be respectful when reviewing someone else's shared resource.
+
+Book: "Fluent Python" - Great for understanding Pythonic idioms.
+
+Book: "Fluent Python" - Great for understanding Pythonic idioms.
+
+Video: Python Data Structures - Excellent overview of Python's built-in data structures.
+
+Video: Python Data Structures - Excellent overview of Python's built-in data structures.
+
+Article: Understanding Python Decorators - A deep dive into decorators.
+
+Article: Understanding Python Decorators - A deep dive into decorators.
+
+Looking for: Video tutorials on web scraping with Python.
+
+Looking for: Video tutorials on web scraping with Python.
+
+Need: Book recommendations for Python machine learning.
+
+Need: Book recommendations for Python machine learning.
+
+Share the knowledge, enrich the community. Happy learning! 🌟</description>
+      <content:encoded><![CDATA[<p>Stumbled upon a useful Python resource? Or are you looking for a guide on a specific topic? Welcome to the Resource Request and Sharing thread!</p>
+<p>Request: Can&#x27;t find a resource on a particular topic? Ask here!</p>
+<p>Request: Can&#x27;t find a resource on a particular topic? Ask here!</p>
+<p>Share: Found something useful? Share it with the community.</p>
+<p>Share: Found something useful? Share it with the community.</p>
+<p>Review: Give or get opinions on Python resources you&#x27;ve used.</p>
+<p>Review: Give or get opinions on Python resources you&#x27;ve used.</p>
+<p>Please include the type of resource (e.g., book, video, article) and the topic.</p>
+<p>Please include the type of resource (e.g., book, video, article) and the topic.</p>
+<p>Always be respectful when reviewing someone else&#x27;s shared resource.</p>
+<p>Always be respectful when reviewing someone else&#x27;s shared resource.</p>
+<p>Book: &quot;Fluent Python&quot; - Great for understanding Pythonic idioms.</p>
+<p>Book: &quot;Fluent Python&quot; - Great for understanding Pythonic idioms.</p>
+<p>Video: Python Data Structures - Excellent overview of Python&#x27;s built-in data structures.</p>
+<p>Video: Python Data Structures - Excellent overview of Python&#x27;s built-in data structures.</p>
+<p>Article: Understanding Python Decorators - A deep dive into decorators.</p>
+<p>Article: Understanding Python Decorators - A deep dive into decorators.</p>
+<p>Looking for: Video tutorials on web scraping with Python.</p>
+<p>Looking for: Video tutorials on web scraping with Python.</p>
+<p>Need: Book recommendations for Python machine learning.</p>
+<p>Need: Book recommendations for Python machine learning.</p>
+<p>Share the knowledge, enrich the community. Happy learning! 🌟</p>
+<p><a href="https://www.reddit.com/r/Python/comments/1yz8okd/saturday_daily_thread_resource_request_and/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Thursday Daily Thread: Python Careers, Courses, and Furthering Education!</title>
+      <link>https://www.reddit.com/r/Python/comments/1yxpcuf/thursday_daily_thread_python_careers_courses_and/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Python/comments/1yxpcuf/thursday_daily_thread_python_careers_courses_and/</guid>
+      <comments>https://www.reddit.com/r/Python/comments/1yxpcuf/thursday_daily_thread_python_careers_courses_and/</comments>
+      <pubDate>Thu, 31 Dec 2026 00:00:10 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <category>Daily Thread</category>
+      <description>Welcome to this week's discussion on Python in the professional world! This is your spot to talk about job hunting, career growth, and educational resources in Python. Please note, this thread is not for recruitment.
+
+Career Talk: Discuss using Python in your job, or the job market for Python roles.
+
+Career Talk: Discuss using Python in your job, or the job market for Python roles.
+
+Education Q&amp;A: Ask or answer questions about Python courses, certifications, and educational resources.
+
+Education Q&amp;A: Ask or answer questions about Python courses, certifications, and educational resources.
+
+Workplace Chat: Share your experiences, challenges, or success stories about using Python professionally.
+
+Workplace Chat: Share your experiences, challenges, or success stories about using Python professionally.
+
+This thread is not for recruitment. For job postings, please see r/PythonJobs or the recruitment thread in the sidebar.
+
+This thread is not for recruitment. For job postings, please see r/PythonJobs or the recruitment thread in the sidebar.
+
+Keep discussions relevant to Python in the professional and educational context.
+
+Keep discussions relevant to Python in the professional and educational context.
+
+Career Paths: What kinds of roles are out there for Python developers?
+
+Career Paths: What kinds of roles are out there for Python developers?
+
+Certifications: Are Python certifications worth it?
+
+Certifications: Are Python certifications worth it?
+
+Course Recommendations: Any good advanced Python courses to recommend?
+
+Course Recommendations: Any good advanced Python courses to recommend?
+
+Workplace Tools: What Python libraries are indispensable in your professional work?
+
+Workplace Tools: What Python libraries are indispensable in your professional work?
+
+Interview Tips: What types of Python questions are commonly asked in interviews?
+
+Interview Tips: What types of Python questions are commonly asked in interviews?
+
+Let's help each other grow in our careers and education. Happy discussing! 🌟</description>
+      <content:encoded><![CDATA[<p>Welcome to this week&#x27;s discussion on Python in the professional world! This is your spot to talk about job hunting, career growth, and educational resources in Python. Please note, this thread is not for recruitment.</p>
+<p>Career Talk: Discuss using Python in your job, or the job market for Python roles.</p>
+<p>Career Talk: Discuss using Python in your job, or the job market for Python roles.</p>
+<p>Education Q&amp;A: Ask or answer questions about Python courses, certifications, and educational resources.</p>
+<p>Education Q&amp;A: Ask or answer questions about Python courses, certifications, and educational resources.</p>
+<p>Workplace Chat: Share your experiences, challenges, or success stories about using Python professionally.</p>
+<p>Workplace Chat: Share your experiences, challenges, or success stories about using Python professionally.</p>
+<p>This thread is not for recruitment. For job postings, please see r/PythonJobs or the recruitment thread in the sidebar.</p>
+<p>This thread is not for recruitment. For job postings, please see r/PythonJobs or the recruitment thread in the sidebar.</p>
+<p>Keep discussions relevant to Python in the professional and educational context.</p>
+<p>Keep discussions relevant to Python in the professional and educational context.</p>
+<p>Career Paths: What kinds of roles are out there for Python developers?</p>
+<p>Career Paths: What kinds of roles are out there for Python developers?</p>
+<p>Certifications: Are Python certifications worth it?</p>
+<p>Certifications: Are Python certifications worth it?</p>
+<p>Course Recommendations: Any good advanced Python courses to recommend?</p>
+<p>Course Recommendations: Any good advanced Python courses to recommend?</p>
+<p>Workplace Tools: What Python libraries are indispensable in your professional work?</p>
+<p>Workplace Tools: What Python libraries are indispensable in your professional work?</p>
+<p>Interview Tips: What types of Python questions are commonly asked in interviews?</p>
+<p>Interview Tips: What types of Python questions are commonly asked in interviews?</p>
+<p>Let&#x27;s help each other grow in our careers and education. Happy discussing! 🌟</p>
+<p><a href="https://www.reddit.com/r/Python/comments/1yxpcuf/thursday_daily_thread_python_careers_courses_and/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Friday Daily Thread: r/Python Meta and Free-Talk Fridays</title>
+      <link>https://www.reddit.com/r/Python/comments/1yyhggd/friday_daily_thread_rpython_meta_and_freetalk/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Python/comments/1yyhggd/friday_daily_thread_rpython_meta_and_freetalk/</guid>
+      <comments>https://www.reddit.com/r/Python/comments/1yyhggd/friday_daily_thread_rpython_meta_and_freetalk/</comments>
+      <pubDate>Fri, 01 Jan 2027 00:01:08 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <category>Daily Thread</category>
+      <description>Welcome to Free Talk Friday on r/Python! This is the place to discuss the r/Python community (meta discussions), Python news, projects, or anything else Python-related!
+
+Open Mic: Share your thoughts, questions, or anything you'd like related to Python or the community.
+
+Open Mic: Share your thoughts, questions, or anything you'd like related to Python or the community.
+
+Community Pulse: Discuss what you feel is working well or what could be improved in the r/python community.
+
+Community Pulse: Discuss what you feel is working well or what could be improved in the r/python community.
+
+News &amp; Updates: Keep up-to-date with the latest in Python and share any news you find interesting.
+
+News &amp; Updates: Keep up-to-date with the latest in Python and share any news you find interesting.
+
+All topics should be related to Python or the r/python community.
+
+All topics should be related to Python or the r/python community.
+
+Be respectful and follow Reddit's Code of Conduct.
+
+Be respectful and follow Reddit's Code of Conduct.
+
+New Python Release: What do you think about the new features in Python 3.11?
+
+New Python Release: What do you think about the new features in Python 3.11?
+
+Community Events: Any Python meetups or webinars coming up?
+
+Community Events: Any Python meetups or webinars coming up?
+
+Learning Resources: Found a great Python tutorial? Share it here!
+
+Learning Resources: Found a great Python tutorial? Share it here!
+
+Job Market: How has Python impacted your career?
+
+Job Market: How has Python impacted your career?
+
+Hot Takes: Got a controversial Python opinion? Let's hear it!
+
+Hot Takes: Got a controversial Python opinion? Let's hear it!
+
+Community Ideas: Something you'd like to see us do? tell us.
+
+Community Ideas: Something you'd like to see us do? tell us.
+
+Let's keep the conversation going. Happy discussing! 🌟</description>
+      <content:encoded><![CDATA[<p>Welcome to Free Talk Friday on r/Python! This is the place to discuss the r/Python community (meta discussions), Python news, projects, or anything else Python-related!</p>
+<p>Open Mic: Share your thoughts, questions, or anything you&#x27;d like related to Python or the community.</p>
+<p>Open Mic: Share your thoughts, questions, or anything you&#x27;d like related to Python or the community.</p>
+<p>Community Pulse: Discuss what you feel is working well or what could be improved in the r/python community.</p>
+<p>Community Pulse: Discuss what you feel is working well or what could be improved in the r/python community.</p>
+<p>News &amp; Updates: Keep up-to-date with the latest in Python and share any news you find interesting.</p>
+<p>News &amp; Updates: Keep up-to-date with the latest in Python and share any news you find interesting.</p>
+<p>All topics should be related to Python or the r/python community.</p>
+<p>All topics should be related to Python or the r/python community.</p>
+<p>Be respectful and follow Reddit&#x27;s Code of Conduct.</p>
+<p>Be respectful and follow Reddit&#x27;s Code of Conduct.</p>
+<p>New Python Release: What do you think about the new features in Python 3.11?</p>
+<p>New Python Release: What do you think about the new features in Python 3.11?</p>
+<p>Community Events: Any Python meetups or webinars coming up?</p>
+<p>Community Events: Any Python meetups or webinars coming up?</p>
+<p>Learning Resources: Found a great Python tutorial? Share it here!</p>
+<p>Learning Resources: Found a great Python tutorial? Share it here!</p>
+<p>Job Market: How has Python impacted your career?</p>
+<p>Job Market: How has Python impacted your career?</p>
+<p>Hot Takes: Got a controversial Python opinion? Let&#x27;s hear it!</p>
+<p>Hot Takes: Got a controversial Python opinion? Let&#x27;s hear it!</p>
+<p>Community Ideas: Something you&#x27;d like to see us do? tell us.</p>
+<p>Community Ideas: Something you&#x27;d like to see us do? tell us.</p>
+<p>Let&#x27;s keep the conversation going. Happy discussing! 🌟</p>
+<p><a href="https://www.reddit.com/r/Python/comments/1yyhggd/friday_daily_thread_rpython_meta_and_freetalk/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

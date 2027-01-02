@@ -1,0 +1,784 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/OSINT: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/OSINT/top/?t=month</link>
+    <description>The highest-scoring posts on r/OSINT over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/OSINT</category>
+    <lastBuildDate>Sat, 02 Jan 2027 15:48:25 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/osint/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Free GEOINT tools I use to investigate Russia's war in Ukraine</title>
+      <link>https://www.reddit.com/r/OSINT/comments/1ytekj0/free_geoint_tools_i_use_to_investigate_russias/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/OSINT/comments/1ytekj0/free_geoint_tools_i_use_to_investigate_russias/</guid>
+      <comments>https://www.reddit.com/r/OSINT/comments/1ytekj0/free_geoint_tools_i_use_to_investigate_russias/</comments>
+      <pubDate>Fri, 25 Dec 2026 16:47:23 +0000</pubDate>
+      <dc:creator>u/Affectionate_Box6681</dc:creator>
+      <category>Tool</category>
+      <description>Hi everyone! I’m an investigative journalist covering Russia’s war in Ukraine. While making a documentary about Russian prisoners sent to the front, I spent hours poring over maps and satellite images to piece together what happened in places like Bilohorivka and Robotyne.
+
+Here are free maps and GEOINT tools I use for this kind of reporting, grouped by task.
+
+I’ve left out links to Telegram channels and sites with .ru or .рф domains in case they trigger Reddit’s spam filters. You can find them by searching for the names listed below.
+
+Basics
+
+Google Maps
+
+Google Maps
+
+Google Earth and Google Earth Pro for desktop
+
+Google Earth and Google Earth Pro for desktop
+
+Yandex Maps, with the usual caveats about Yandex itself
+
+Yandex Maps, with the usual caveats about Yandex itself
+
+Exploring terrain and identifying features on a map
+
+Wikimapia has user-written descriptions of individual sites and sometimes photos you won’t find anywhere else.
+
+Wikimapia has user-written descriptions of individual sites and sometimes photos you won’t find anywhere else.
+
+OpenStreetMap often shows individual features in remarkable detail. Check the notes left by other users, too.
+
+OpenStreetMap often shows individual features in remarkable detail. Check the notes left by other users, too.
+
+Ukraine 3D Experience by the Institute for the Study of War (ISW) and the Critical Threats Project (CTP) is one of my favorites. It shows who controls what territory, and you can rotate the terrain in 3D, take measurements and highlight bodies of water, highways, railways and even narrow cuts in the ground that often turn out to be trenches. I’ve often found more recent satellite imagery here than on Google Maps.
+
+Ukraine 3D Experience by the Institute for the Study of War (ISW) and the Critical Threats Project (CTP) is one of my favorites. It shows who controls what territory, and you can rotate the terrain in 3D, take measurements and highlight bodies of water, highways, railways and even narrow cuts in the ground that often turn out to be trenches. I’ve often found more recent satellite imagery here than on Google Maps.
+
+Esri’s World Imagery Wayback has historical satellite imagery even for some pretty obscure locations. It’s one of the most useful tools on this list.
+
+Esri’s World Imagery Wayback has historical satellite imagery even for some pretty obscure locations. It’s one of the most useful tools on this list.
+
+GeoWhisperer lets you quickly compare satellite images of the same place taken on different dates.
+
+GeoWhisperer lets you quickly compare satellite images of the same place taken on different dates.
+
+Bellingcat’s Search Grid Generator overlays a grid on the area you’re searching so you can keep track of the ground you’ve covered. Video tutorial
+
+Bellingcat’s Search Grid Generator overlays a grid on the area you’re searching so you can keep track of the ground you’ve covered. Video tutorial
+
+Where Russian and Ukrainian units were deployed
+
+DeepStateMap
+
+DeepStateMap
+
+Meduza on MapHub
+
+Meduza on MapHub
+
+Ukraine Control Map v2 by Owl (linked below under geolocated photos and videos)
+
+Ukraine Control Map v2 by Owl (linked below under geolocated photos and videos)
+
+MilitaryLand was one of the most detailed maps available. It’s no longer updated, but it’s still useful for researching past battles.
+
+MilitaryLand was one of the most detailed maps available. It’s no longer updated, but it’s still useful for researching past battles.
+
+Russian and Ukrainian Force Disposition Map (CSIS) covers June 2022 to February 2023.
+
+Russian and Ukrainian Force Disposition Map (CSIS) covers June 2022 to February 2023.
+
+Tracking changes in territorial control
+
+UkraineViews brings together 12 sources in one place.
+
+UkraineViews brings together 12 sources in one place.
+
+DeepStateMap (linked above)
+
+DeepStateMap (linked above)
+
+Current lines of control (ISW and CTP)
+
+Current lines of control (ISW and CTP)
+
+Time-lapse and historical lines of control (ISW and CTP)
+
+Time-lapse and historical lines of control (ISW and CTP)
+
+Ukraine 3D Experience (linked above)
+
+Ukraine 3D Experience (linked above)
+
+Ukrainian control of territory in Russia’s Kursk region (ISW and CTP). The Wayback Machine is useful for checking earlier versions.
+
+Ukrainian control of territory in Russia’s Kursk region (ISW and CTP). The Wayback Machine is useful for checking earlier versions.
+
+Карта СВО — Z-комитет (“Special Military Operation” map by Russia’s Z Committee)
+
+Карта СВО — Z-комитет (“Special Military Operation” map by Russia’s Z Committee)
+
+Where to find geolocated photos and videos
+
+Owl’s Ukraine Control Map v2 is a personal favorite. Many of the videos have been geolocated to within a few meters. There’s also an archive.
+
+Owl’s Ukraine Control Map v2 is a personal favorite. Many of the videos have been geolocated to within a few meters. There’s also an archive.
+
+Meduza on MapHub — current map and archive
+
+Meduza on MapHub — current map and archive
+
+Карта СВО — Защитники Отечества (Defenders of the Fatherland Foundation, Russia). Some features have been removed, but earlier versions saved in the Wayback Machine still link to photos and videos of individual incidents.
+
+Карта СВО — Защитники Отечества (Defenders of the Fatherland Foundation, Russia). Some features have been removed, but earlier versions saved in the Wayback Machine still link to photos and videos of individual incidents.
+
+LostArmour (map)
+
+LostArmour (map)
+
+WarArchive has an interactive map and a Telegram channel with geolocated photos and videos.
+
+WarArchive has an interactive map and a Telegram channel with geolocated photos and videos.
+
+Сливочный каприз (Creamy Caprice) is another Telegram channel that posts geolocated photos and videos.
+
+Сливочный каприз (Creamy Caprice) is another Telegram channel that posts geolocated photos and videos.
+
+Maps for tracking and analyzing incidents
+
+Liveuamap
+
+Liveuamap
+
+Ukraine Conflict Monitor (ACLED)
+
+Ukraine Conflict Monitor (ACLED)
+
+Sabotage by Ukrainian partisans
+
+Sabotage by Ukrainian partisans
+
+Interactive map of strikes on Russian territory (Novaya Gazeta Europe)
+
+Interactive map of strikes on Russian territory (Novaya Gazeta Europe)
+
+Bellingcat’s Civilian Harm in Ukraine Timemap and a guide to using it (in Russian)
+
+Bellingcat’s Civilian Harm in Ukraine Timemap and a guide to using it (in Russian)
+
+Карта СВО — Mash (“Special Military Operation” map by the Russian outlet Mash)
+
+Карта СВО — Mash (“Special Military Operation” map by the Russian outlet Mash)
+
+Making your own maps
+
+Google My Maps lets you build your own interactive maps.
+
+Google My Maps lets you build your own interactive maps.
+
+Geocode by Awesome Table is a Google Sheets add-on that converts a large batch of addresses into coordinates you can plot in Google My Maps. Step-by-step guide in Russian
+
+Geocode by Awesome Table is a Google Sheets add-on that converts a large batch of addresses into coordinates you can plot in Google My Maps. Step-by-step guide in Russian</description>
+      <content:encoded><![CDATA[<p>Hi everyone! I’m an investigative journalist covering Russia’s war in Ukraine. While making a documentary about Russian prisoners sent to the front, I spent hours poring over maps and satellite images to piece together what happened in places like Bilohorivka and Robotyne.</p>
+<p>Here are free maps and GEOINT tools I use for this kind of reporting, grouped by task.</p>
+<p>I’ve left out links to Telegram channels and sites with .ru or .рф domains in case they trigger Reddit’s spam filters. You can find them by searching for the names listed below.</p>
+<p>Basics</p>
+<p>Google Maps</p>
+<p>Google Maps</p>
+<p>Google Earth and Google Earth Pro for desktop</p>
+<p>Google Earth and Google Earth Pro for desktop</p>
+<p>Yandex Maps, with the usual caveats about Yandex itself</p>
+<p>Yandex Maps, with the usual caveats about Yandex itself</p>
+<p>Exploring terrain and identifying features on a map</p>
+<p>Wikimapia has user-written descriptions of individual sites and sometimes photos you won’t find anywhere else.</p>
+<p>Wikimapia has user-written descriptions of individual sites and sometimes photos you won’t find anywhere else.</p>
+<p>OpenStreetMap often shows individual features in remarkable detail. Check the notes left by other users, too.</p>
+<p>OpenStreetMap often shows individual features in remarkable detail. Check the notes left by other users, too.</p>
+<p>Ukraine 3D Experience by the Institute for the Study of War (ISW) and the Critical Threats Project (CTP) is one of my favorites. It shows who controls what territory, and you can rotate the terrain in 3D, take measurements and highlight bodies of water, highways, railways and even narrow cuts in the ground that often turn out to be trenches. I’ve often found more recent satellite imagery here than on Google Maps.</p>
+<p>Ukraine 3D Experience by the Institute for the Study of War (ISW) and the Critical Threats Project (CTP) is one of my favorites. It shows who controls what territory, and you can rotate the terrain in 3D, take measurements and highlight bodies of water, highways, railways and even narrow cuts in the ground that often turn out to be trenches. I’ve often found more recent satellite imagery here than on Google Maps.</p>
+<p>Esri’s World Imagery Wayback has historical satellite imagery even for some pretty obscure locations. It’s one of the most useful tools on this list.</p>
+<p>Esri’s World Imagery Wayback has historical satellite imagery even for some pretty obscure locations. It’s one of the most useful tools on this list.</p>
+<p>GeoWhisperer lets you quickly compare satellite images of the same place taken on different dates.</p>
+<p>GeoWhisperer lets you quickly compare satellite images of the same place taken on different dates.</p>
+<p>Bellingcat’s Search Grid Generator overlays a grid on the area you’re searching so you can keep track of the ground you’ve covered. Video tutorial</p>
+<p>Bellingcat’s Search Grid Generator overlays a grid on the area you’re searching so you can keep track of the ground you’ve covered. Video tutorial</p>
+<p>Where Russian and Ukrainian units were deployed</p>
+<p>DeepStateMap</p>
+<p>DeepStateMap</p>
+<p>Meduza on MapHub</p>
+<p>Meduza on MapHub</p>
+<p>Ukraine Control Map v2 by Owl (linked below under geolocated photos and videos)</p>
+<p>Ukraine Control Map v2 by Owl (linked below under geolocated photos and videos)</p>
+<p>MilitaryLand was one of the most detailed maps available. It’s no longer updated, but it’s still useful for researching past battles.</p>
+<p>MilitaryLand was one of the most detailed maps available. It’s no longer updated, but it’s still useful for researching past battles.</p>
+<p>Russian and Ukrainian Force Disposition Map (CSIS) covers June 2022 to February 2023.</p>
+<p>Russian and Ukrainian Force Disposition Map (CSIS) covers June 2022 to February 2023.</p>
+<p>Tracking changes in territorial control</p>
+<p>UkraineViews brings together 12 sources in one place.</p>
+<p>UkraineViews brings together 12 sources in one place.</p>
+<p>DeepStateMap (linked above)</p>
+<p>DeepStateMap (linked above)</p>
+<p>Current lines of control (ISW and CTP)</p>
+<p>Current lines of control (ISW and CTP)</p>
+<p>Time-lapse and historical lines of control (ISW and CTP)</p>
+<p>Time-lapse and historical lines of control (ISW and CTP)</p>
+<p>Ukraine 3D Experience (linked above)</p>
+<p>Ukraine 3D Experience (linked above)</p>
+<p>Ukrainian control of territory in Russia’s Kursk region (ISW and CTP). The Wayback Machine is useful for checking earlier versions.</p>
+<p>Ukrainian control of territory in Russia’s Kursk region (ISW and CTP). The Wayback Machine is useful for checking earlier versions.</p>
+<p>Карта СВО — Z-комитет (“Special Military Operation” map by Russia’s Z Committee)</p>
+<p>Карта СВО — Z-комитет (“Special Military Operation” map by Russia’s Z Committee)</p>
+<p>Where to find geolocated photos and videos</p>
+<p>Owl’s Ukraine Control Map v2 is a personal favorite. Many of the videos have been geolocated to within a few meters. There’s also an archive.</p>
+<p>Owl’s Ukraine Control Map v2 is a personal favorite. Many of the videos have been geolocated to within a few meters. There’s also an archive.</p>
+<p>Meduza on MapHub — current map and archive</p>
+<p>Meduza on MapHub — current map and archive</p>
+<p>Карта СВО — Защитники Отечества (Defenders of the Fatherland Foundation, Russia). Some features have been removed, but earlier versions saved in the Wayback Machine still link to photos and videos of individual incidents.</p>
+<p>Карта СВО — Защитники Отечества (Defenders of the Fatherland Foundation, Russia). Some features have been removed, but earlier versions saved in the Wayback Machine still link to photos and videos of individual incidents.</p>
+<p>LostArmour (map)</p>
+<p>LostArmour (map)</p>
+<p>WarArchive has an interactive map and a Telegram channel with geolocated photos and videos.</p>
+<p>WarArchive has an interactive map and a Telegram channel with geolocated photos and videos.</p>
+<p>Сливочный каприз (Creamy Caprice) is another Telegram channel that posts geolocated photos and videos.</p>
+<p>Сливочный каприз (Creamy Caprice) is another Telegram channel that posts geolocated photos and videos.</p>
+<p>Maps for tracking and analyzing incidents</p>
+<p>Liveuamap</p>
+<p>Liveuamap</p>
+<p>Ukraine Conflict Monitor (ACLED)</p>
+<p>Ukraine Conflict Monitor (ACLED)</p>
+<p>Sabotage by Ukrainian partisans</p>
+<p>Sabotage by Ukrainian partisans</p>
+<p>Interactive map of strikes on Russian territory (Novaya Gazeta Europe)</p>
+<p>Interactive map of strikes on Russian territory (Novaya Gazeta Europe)</p>
+<p>Bellingcat’s Civilian Harm in Ukraine Timemap and a guide to using it (in Russian)</p>
+<p>Bellingcat’s Civilian Harm in Ukraine Timemap and a guide to using it (in Russian)</p>
+<p>Карта СВО — Mash (“Special Military Operation” map by the Russian outlet Mash)</p>
+<p>Карта СВО — Mash (“Special Military Operation” map by the Russian outlet Mash)</p>
+<p>Making your own maps</p>
+<p>Google My Maps lets you build your own interactive maps.</p>
+<p>Google My Maps lets you build your own interactive maps.</p>
+<p>Geocode by Awesome Table is a Google Sheets add-on that converts a large batch of addresses into coordinates you can plot in Google My Maps. Step-by-step guide in Russian</p>
+<p>Geocode by Awesome Table is a Google Sheets add-on that converts a large batch of addresses into coordinates you can plot in Google My Maps. Step-by-step guide in Russian</p>
+<p><a href="https://www.reddit.com/r/OSINT/comments/1ytekj0/free_geoint_tools_i_use_to_investigate_russias/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>No GPS. No metadata. AI used 9 rocks to locate a photographer within 20 metres and solve Bellingcat’s challenge.</title>
+      <link>https://www.reddit.com/r/OSINT/comments/1yrjce9/no_gps_no_metadata_ai_used_9_rocks_to_locate_a/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/OSINT/comments/1yrjce9/no_gps_no_metadata_ai_used_9_rocks_to_locate_a/</guid>
+      <comments>https://www.reddit.com/r/OSINT/comments/1yrjce9/no_gps_no_metadata_ai_used_9_rocks_to_locate_a/</comments>
+      <pubDate>Wed, 23 Dec 2026 03:32:32 +0000</pubDate>
+      <dc:creator>u/Disastrous_Fun2513</dc:creator>
+      <category>Tool</category>
+      <description>No GPS. No metadata. AI used 9 rocks to locate a photographer within 20 metres and solve Bellingcat’s challenge.</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/no-gps-no-metadata-ai-used-9-rocks-to-locate-a-photographer-v0-bnE0eXdpODliODlpMd55Pls1sJEz1UYHrcuH7iNX1BUkm2rWVlyr9c7UpId0.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=9d83fb96291a58941d4cbe21c3056cb35edef1cc" alt="No GPS. No metadata. AI used 9 rocks to locate a photographer within 20 metres and solve Bellingcat’s challenge."></p>
+<p><a href="https://www.reddit.com/r/OSINT/comments/1yrjce9/no_gps_no_metadata_ai_used_9_rocks_to_locate_a/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/no-gps-no-metadata-ai-used-9-rocks-to-locate-a-photographer-v0-bnE0eXdpODliODlpMd55Pls1sJEz1UYHrcuH7iNX1BUkm2rWVlyr9c7UpId0.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=9d83fb96291a58941d4cbe21c3056cb35edef1cc" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/no-gps-no-metadata-ai-used-9-rocks-to-locate-a-photographer-v0-bnE0eXdpODliODlpMd55Pls1sJEz1UYHrcuH7iNX1BUkm2rWVlyr9c7UpId0.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=9d83fb96291a58941d4cbe21c3056cb35edef1cc" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/no-gps-no-metadata-ai-used-9-rocks-to-locate-a-photographer-v0-bnE0eXdpODliODlpMd55Pls1sJEz1UYHrcuH7iNX1BUkm2rWVlyr9c7UpId0.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=9d83fb96291a58941d4cbe21c3056cb35edef1cc"/>
+    </item>
+    <item>
+      <title>Updated rules for sharing open source OSINT tools</title>
+      <link>https://www.reddit.com/r/OSINT/comments/1ygy6v2/updated_rules_for_sharing_open_source_osint_tools/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/OSINT/comments/1ygy6v2/updated_rules_for_sharing_open_source_osint_tools/</guid>
+      <comments>https://www.reddit.com/r/OSINT/comments/1ygy6v2/updated_rules_for_sharing_open_source_osint_tools/</comments>
+      <pubDate>Wed, 09 Dec 2026 19:10:55 +0000</pubDate>
+      <dc:creator>u/OSINTribe</dc:creator>
+      <category>Tool</category>
+      <description>Sub,
+
+We're working to improve the experience here. The goal is to keep r/OSINT a professional place for investigators and researchers, while still giving the community room to share the cool tools people are building.
+
+AI and modern coding tools have opened up a lot of new possibilities in OSINT. They've also brought a daily flood of junk, vaporware and AI slop to other OSINT subreddits, and we want to keep that out of here. We looked at what worked for other open source and self-hosting communities dealing with the same problem and kept the parts that held up.
+
+Here are the updated rules for sharing open source OSINT tools. Paid tools are still not allowed.
+
+TL;DR
+
+Open source tools are still welcome, with a clearer way to share them.
+
+Open source tools are still welcome, with a clearer way to share them.
+
+Tools built with help from AI are now allowed if you disclose it. Hiding it gets you banned.
+
+Tools built with help from AI are now allowed if you disclose it. Hiding it gets you banned.
+
+Early projects and updates go in the new weekly Build Thread. Standalone posts need the Tool Release flair and the template below.
+
+Early projects and updates go in the new weekly Build Thread. Standalone posts need the Tool Release flair and the template below.
+
+Write your post yourself, not with AI.
+
+Write your post yourself, not with AI.
+
+Paid, freemium and closed-source tools are still not allowed.
+
+Paid, freemium and closed-source tools are still not allowed.
+
+This is not a tech support sub.
+
+This is not a tech support sub.
+
+Two ways to share a tool
+
+Weekly Build Thread (pinned). Early projects, side projects, learning projects and version updates. No template needed. Every sub rule still applies in the thread: no requests to find or identify people, no breach data, and no asking others to build or run something this sub doesn't allow.
+
+Weekly Build Thread (pinned). Early projects, side projects, learning projects and version updates. No template needed. Every sub rule still applies in the thread: no requests to find or identify people, no breach data, and no asking others to build or run something this sub doesn't allow.
+
+Tool Release post. A standalone post for tools that are ready for the community. Use the Tool Release flair and meet every requirement below.
+
+Tool Release post. A standalone post for tools that are ready for the community. Use the Tool Release flair and meet every requirement below.
+
+Tool Release requirements
+
+Fill out the full template below. Posts with missing fields are removed automatically. Fix it and repost.
+
+Fill out the full template below. Posts with missing fields are removed automatically. Fix it and repost.
+
+Link a public repo (GitHub, GitLab, Codeberg or similar) under an open source license.
+
+Link a public repo (GitHub, GitLab, Codeberg or similar) under an open source license.
+
+The repo must be at least 30 days old with real commit history, not one bulk upload.
+
+The repo must be at least 30 days old with real commit history, not one bulk upload.
+
+List every data source and API the tool uses, and which ones need keys or cost money.
+
+List every data source and API the tool uses, and which ones need keys or cost money.
+
+Tell us where target data goes: local only, a cloud API, an AI model, or telemetry.
+
+Tell us where target data goes: local only, a cloud API, an AI model, or telemetry.
+
+Show one worked example on yourself, a test account, or a non-person target like a domain, an organization or an image. Never a private person without their consent.
+
+Show one worked example on yourself, a test account, or a non-person target like a domain, an organization or an image. Never a private person without their consent.
+
+One Tool Release per project every 60 days. Updates go in the Build Thread.
+
+One Tool Release per project every 60 days. Updates go in the Build Thread.
+
+Write your own post
+
+Your README can be AI-generated. Your post here can't. Explain what you built and why in your own words. Writing in your own language and running it through a translator is fine; just say you did. The same launch post copied across a bunch of subs will be removed.
+
+AI disclosure
+
+Every Tool Release says how AI was involved in building the tool:
+
+How much: none, hint, assist, pair, or generated
+
+How much: none, hint, assist, pair, or generated
+
+What it helped with: code, tests or docs
+
+What it helped with: code, tests or docs
+
+Whether the tool sends data to an AI model when it runs, and if so which model and provider, and whether that model runs locally or is hosted
+
+Whether the tool sends data to an AI model when it runs, and if so which model and provider, and whether that model runs locally or is hosted
+
+AI-assisted tools are welcome. If we later find AI use that wasn't disclosed, the post comes down and you get a ban. That rule is about honesty, not about AI.
+
+Why we care about the runtime part: a lot of "AI OSINT agents" quietly send your target's name, email and phone number to a third-party model. Investigators need to know that before they run anything.
+
+Username checkers, dashboards and AI/Facial Recognition wrappers
+
+There are already solid username and email checkers. A lot of new "all-in-one" dashboards and AI agents are a new interface on top of those same tools. These go in the Build Thread by default.
+
+To get a standalone post, tell us what your tool does that existing tools can't. Our test: take away the interface, the AI layer and every module that calls someone else's tool. If what's left doesn't do anything new, it's a Build Thread post. Better yet, contribute your new sites or modules upstream to projects like WhatsMyName, Maigret or Sherlock on github.
+
+Still not allowed
+
+Paid, freemium or commercially licensed tools posted by their owners or staff (talking about tools you use is always fine)
+
+Paid, freemium or commercially licensed tools posted by their owners or staff (talking about tools you use is always fine)
+
+Closed-source binaries or browser extensions
+
+Closed-source binaries or browser extensions
+
+Tools that return breach records or stealer-log contents
+
+Tools that return breach records or stealer-log contents
+
+People search on request
+
+People search on request
+
+AI-generated profiles of people with no cited sources
+
+AI-generated profiles of people with no cited sources
+
+Tools that need your API keys, logins or session cookies but don't run end to end on your own machine. If a tool needs your credentials, you run it, not someone else's server.
+
+Tools that need your API keys, logins or session cookies but don't run end to end on your own machine. If a tool needs your credentials, you run it, not someone else's server.
+
+Use tools at your own risk
+
+Threat actors regularly hide information stealers and other malware inside legitimate-looking OSINT tools, and inside forks of popular ones. An approved post is not an endorsement, and the mods do not review code for safety. You run anything you find online at your own risk, and r/OSINT and its moderators are not responsible if a tool compromises your machine.
+
+Before you run something new:
+
+Compare a fork against the original project and check that its changes match what it claims
+
+Compare a fork against the original project and check that its changes match what it claims
+
+Read the install script before you run it, and be wary of repos that ship prebuilt executables
+
+Read the install script before you run it, and be wary of repos that ship prebuilt executables
+
+Be suspicious of brand-new accounts and star counts that don't match the project's activity
+
+Be suspicious of brand-new accounts and star counts that don't match the project's activity
+
+Use a VM or sandbox, not the machine you do real work on
+
+Use a VM or sandbox, not the machine you do real work on
+
+This is not a tech support sub
+
+Don't post asking for help installing a tool, fixing dependencies or setting up a VM. Open an issue on the tool's repo or contact its developer. Those posts will be removed.
+
+Comments
+
+On a post that discloses AI use, "AI slop" on its own isn't feedback and will be removed. Go after the code, the accuracy, the sourcing or the data handling all you want. Specific criticism is what makes these posts worth having.
+
+If your post gets removed
+
+Removals for a missing template field, a Build Thread redirect, or posting the same project again too soon carry no strike. Fix it and repost. Bans are for hidden AI use, the "still not allowed" list, vote manipulation and sock accounts.
+
+Tool Release template (copy everything below)
+
+**What it does (one sentence):**
+
+**The OSINT problem it solves:**
+
+**Similar existing tools, and what this adds:**
+
+**Data sources and APIs (all of them; note which need keys or cost money):**
+
+**Where target data goes (LLM provider, cloud APIs, telemetry, or local only):**
+
+**AI disclosure:**
+Build: none / hint / assist / pair / generated
+Used for: code / tests / docs
+Runtime LLM: none / local (model) / hosted (provider, model)
+
+**License and cost:**
+
+**Repo (public, 30+ days old):**
+
+**Worked example (target, what you ran, what it found, how you verified it):**
+
+**Known limitations:**
+
+We'll adjust these rules as needed. If you have a question about a specific tool before posting, send us a modmail.
+
+Thanks for keeping this place useful.
+
+The r/OSINT mod team</description>
+      <content:encoded><![CDATA[<p>Sub,</p>
+<p>We&#x27;re working to improve the experience here. The goal is to keep r/OSINT a professional place for investigators and researchers, while still giving the community room to share the cool tools people are building.</p>
+<p>AI and modern coding tools have opened up a lot of new possibilities in OSINT. They&#x27;ve also brought a daily flood of junk, vaporware and AI slop to other OSINT subreddits, and we want to keep that out of here. We looked at what worked for other open source and self-hosting communities dealing with the same problem and kept the parts that held up.</p>
+<p>Here are the updated rules for sharing open source OSINT tools. Paid tools are still not allowed.</p>
+<p>TL;DR</p>
+<p>Open source tools are still welcome, with a clearer way to share them.</p>
+<p>Open source tools are still welcome, with a clearer way to share them.</p>
+<p>Tools built with help from AI are now allowed if you disclose it. Hiding it gets you banned.</p>
+<p>Tools built with help from AI are now allowed if you disclose it. Hiding it gets you banned.</p>
+<p>Early projects and updates go in the new weekly Build Thread. Standalone posts need the Tool Release flair and the template below.</p>
+<p>Early projects and updates go in the new weekly Build Thread. Standalone posts need the Tool Release flair and the template below.</p>
+<p>Write your post yourself, not with AI.</p>
+<p>Write your post yourself, not with AI.</p>
+<p>Paid, freemium and closed-source tools are still not allowed.</p>
+<p>Paid, freemium and closed-source tools are still not allowed.</p>
+<p>This is not a tech support sub.</p>
+<p>This is not a tech support sub.</p>
+<p>Two ways to share a tool</p>
+<p>Weekly Build Thread (pinned). Early projects, side projects, learning projects and version updates. No template needed. Every sub rule still applies in the thread: no requests to find or identify people, no breach data, and no asking others to build or run something this sub doesn&#x27;t allow.</p>
+<p>Weekly Build Thread (pinned). Early projects, side projects, learning projects and version updates. No template needed. Every sub rule still applies in the thread: no requests to find or identify people, no breach data, and no asking others to build or run something this sub doesn&#x27;t allow.</p>
+<p>Tool Release post. A standalone post for tools that are ready for the community. Use the Tool Release flair and meet every requirement below.</p>
+<p>Tool Release post. A standalone post for tools that are ready for the community. Use the Tool Release flair and meet every requirement below.</p>
+<p>Tool Release requirements</p>
+<p>Fill out the full template below. Posts with missing fields are removed automatically. Fix it and repost.</p>
+<p>Fill out the full template below. Posts with missing fields are removed automatically. Fix it and repost.</p>
+<p>Link a public repo (GitHub, GitLab, Codeberg or similar) under an open source license.</p>
+<p>Link a public repo (GitHub, GitLab, Codeberg or similar) under an open source license.</p>
+<p>The repo must be at least 30 days old with real commit history, not one bulk upload.</p>
+<p>The repo must be at least 30 days old with real commit history, not one bulk upload.</p>
+<p>List every data source and API the tool uses, and which ones need keys or cost money.</p>
+<p>List every data source and API the tool uses, and which ones need keys or cost money.</p>
+<p>Tell us where target data goes: local only, a cloud API, an AI model, or telemetry.</p>
+<p>Tell us where target data goes: local only, a cloud API, an AI model, or telemetry.</p>
+<p>Show one worked example on yourself, a test account, or a non-person target like a domain, an organization or an image. Never a private person without their consent.</p>
+<p>Show one worked example on yourself, a test account, or a non-person target like a domain, an organization or an image. Never a private person without their consent.</p>
+<p>One Tool Release per project every 60 days. Updates go in the Build Thread.</p>
+<p>One Tool Release per project every 60 days. Updates go in the Build Thread.</p>
+<p>Write your own post</p>
+<p>Your README can be AI-generated. Your post here can&#x27;t. Explain what you built and why in your own words. Writing in your own language and running it through a translator is fine; just say you did. The same launch post copied across a bunch of subs will be removed.</p>
+<p>AI disclosure</p>
+<p>Every Tool Release says how AI was involved in building the tool:</p>
+<p>How much: none, hint, assist, pair, or generated</p>
+<p>How much: none, hint, assist, pair, or generated</p>
+<p>What it helped with: code, tests or docs</p>
+<p>What it helped with: code, tests or docs</p>
+<p>Whether the tool sends data to an AI model when it runs, and if so which model and provider, and whether that model runs locally or is hosted</p>
+<p>Whether the tool sends data to an AI model when it runs, and if so which model and provider, and whether that model runs locally or is hosted</p>
+<p>AI-assisted tools are welcome. If we later find AI use that wasn&#x27;t disclosed, the post comes down and you get a ban. That rule is about honesty, not about AI.</p>
+<p>Why we care about the runtime part: a lot of &quot;AI OSINT agents&quot; quietly send your target&#x27;s name, email and phone number to a third-party model. Investigators need to know that before they run anything.</p>
+<p>Username checkers, dashboards and AI/Facial Recognition wrappers</p>
+<p>There are already solid username and email checkers. A lot of new &quot;all-in-one&quot; dashboards and AI agents are a new interface on top of those same tools. These go in the Build Thread by default.</p>
+<p>To get a standalone post, tell us what your tool does that existing tools can&#x27;t. Our test: take away the interface, the AI layer and every module that calls someone else&#x27;s tool. If what&#x27;s left doesn&#x27;t do anything new, it&#x27;s a Build Thread post. Better yet, contribute your new sites or modules upstream to projects like WhatsMyName, Maigret or Sherlock on github.</p>
+<p>Still not allowed</p>
+<p>Paid, freemium or commercially licensed tools posted by their owners or staff (talking about tools you use is always fine)</p>
+<p>Paid, freemium or commercially licensed tools posted by their owners or staff (talking about tools you use is always fine)</p>
+<p>Closed-source binaries or browser extensions</p>
+<p>Closed-source binaries or browser extensions</p>
+<p>Tools that return breach records or stealer-log contents</p>
+<p>Tools that return breach records or stealer-log contents</p>
+<p>People search on request</p>
+<p>People search on request</p>
+<p>AI-generated profiles of people with no cited sources</p>
+<p>AI-generated profiles of people with no cited sources</p>
+<p>Tools that need your API keys, logins or session cookies but don&#x27;t run end to end on your own machine. If a tool needs your credentials, you run it, not someone else&#x27;s server.</p>
+<p>Tools that need your API keys, logins or session cookies but don&#x27;t run end to end on your own machine. If a tool needs your credentials, you run it, not someone else&#x27;s server.</p>
+<p>Use tools at your own risk</p>
+<p>Threat actors regularly hide information stealers and other malware inside legitimate-looking OSINT tools, and inside forks of popular ones. An approved post is not an endorsement, and the mods do not review code for safety. You run anything you find online at your own risk, and r/OSINT and its moderators are not responsible if a tool compromises your machine.</p>
+<p>Before you run something new:</p>
+<p>Compare a fork against the original project and check that its changes match what it claims</p>
+<p>Compare a fork against the original project and check that its changes match what it claims</p>
+<p>Read the install script before you run it, and be wary of repos that ship prebuilt executables</p>
+<p>Read the install script before you run it, and be wary of repos that ship prebuilt executables</p>
+<p>Be suspicious of brand-new accounts and star counts that don&#x27;t match the project&#x27;s activity</p>
+<p>Be suspicious of brand-new accounts and star counts that don&#x27;t match the project&#x27;s activity</p>
+<p>Use a VM or sandbox, not the machine you do real work on</p>
+<p>Use a VM or sandbox, not the machine you do real work on</p>
+<p>This is not a tech support sub</p>
+<p>Don&#x27;t post asking for help installing a tool, fixing dependencies or setting up a VM. Open an issue on the tool&#x27;s repo or contact its developer. Those posts will be removed.</p>
+<p>Comments</p>
+<p>On a post that discloses AI use, &quot;AI slop&quot; on its own isn&#x27;t feedback and will be removed. Go after the code, the accuracy, the sourcing or the data handling all you want. Specific criticism is what makes these posts worth having.</p>
+<p>If your post gets removed</p>
+<p>Removals for a missing template field, a Build Thread redirect, or posting the same project again too soon carry no strike. Fix it and repost. Bans are for hidden AI use, the &quot;still not allowed&quot; list, vote manipulation and sock accounts.</p>
+<p>Tool Release template (copy everything below)</p>
+<p>**What it does (one sentence):**</p>
+<p>**The OSINT problem it solves:**</p>
+<p>**Similar existing tools, and what this adds:**</p>
+<p>**Data sources and APIs (all of them; note which need keys or cost money):**</p>
+<p>**Where target data goes (LLM provider, cloud APIs, telemetry, or local only):**</p>
+<p>**AI disclosure:**
+Build: none / hint / assist / pair / generated
+Used for: code / tests / docs
+Runtime LLM: none / local (model) / hosted (provider, model)</p>
+<p>**License and cost:**</p>
+<p>**Repo (public, 30+ days old):**</p>
+<p>**Worked example (target, what you ran, what it found, how you verified it):**</p>
+<p>**Known limitations:**</p>
+<p>We&#x27;ll adjust these rules as needed. If you have a question about a specific tool before posting, send us a modmail.</p>
+<p>Thanks for keeping this place useful.</p>
+<p>The r/OSINT mod team</p>
+<p><a href="https://www.reddit.com/r/OSINT/comments/1ygy6v2/updated_rules_for_sharing_open_source_osint_tools/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bellingcat and Daily Mail Investigation: How America Accidentally Showed Iran Where to Strike</title>
+      <link>https://www.reddit.com/r/OSINT/comments/1yo233i/bellingcat_and_daily_mail_investigation_how/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/OSINT/comments/1yo233i/bellingcat_and_daily_mail_investigation_how/</guid>
+      <comments>https://www.reddit.com/r/OSINT/comments/1yo233i/bellingcat_and_daily_mail_investigation_how/</comments>
+      <pubDate>Fri, 18 Dec 2026 18:05:07 +0000</pubDate>
+      <dc:creator>u/wds1</dc:creator>
+      <category>Analysis</category>
+      <description>Bellingcat and Daily Mail Investigation: How America Accidentally Showed Iran Where to Strike</description>
+      <content:encoded><![CDATA[<p><a href="https://youtu.be/tG2Ayg0MS0Y">youtu.be</a></p>
+<p><a href="https://www.reddit.com/r/OSINT/comments/1yo233i/bellingcat_and_daily_mail_investigation_how/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>OpenGraph Intel (OGI): an open source tool for visual link analysis</title>
+      <link>https://www.reddit.com/r/OSINT/comments/1yv8uyo/opengraph_intel_ogi_an_open_source_tool_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/OSINT/comments/1yv8uyo/opengraph_intel_ogi_an_open_source_tool_for/</guid>
+      <comments>https://www.reddit.com/r/OSINT/comments/1yv8uyo/opengraph_intel_ogi_an_open_source_tool_for/</comments>
+      <pubDate>Mon, 28 Dec 2026 01:34:26 +0000</pubDate>
+      <dc:creator>u/khashashin</dc:creator>
+      <category>Tool</category>
+      <description>Hi all,
+
+About 10 months ago I tried to share my tool here. The mods removed the post, because vibe-coded tools were not allowed. After that I wrote another post and suggested to change the rule. So I am really happy about the new rules. Now I can show my project to this big community.
+
+OGI has been public for about 10 months now. People are using it, and it has more than 400 stars on GitHub. Feedback, bug reports and contributions are very welcome.
+
+What it does (one sentence): You put entities like domains, IPs or usernames on a graph, run transforms on them, and see how they are connected.
+
+The OSINT problem it solves: There is a famous link analysis tool that everybody here knows. I will not say the name. I wanted to have something like that, so I did the reasonable thing and built my own, just for myself. When it worked, I decided to make it public. It is for people who collect data from many places and want to see in one graph how it is connected.
+
+Similar existing tools, and what this adds: When I started, I looked for a free solution. What I found was either spread over many different tools, or it had everything in one place but cost money. There are good open source tools for single tasks, like Maigret for usernames. OGI brings these things together in one graph, and it is free to self-host. Every connection made by a transform stores which transform it came from, you can write your own transforms, and you can import existing graphs (MTGX, GraphML, CSV, JSON).
+
+Data sources and APIs (all of them; note which need keys or cost money):
+
+Built in, no key: DNS, WHOIS/RDAP, crt.sh, Team Cymru, ip-api.com, OpenStreetMap Nominatim, PeeringDB, WhatsMyName site list, and the target website itself
+
+Built in, no key: DNS, WHOIS/RDAP, crt.sh, Team Cymru, ip-api.com, OpenStreetMap Nominatim, PeeringDB, WhatsMyName site list, and the target website itself
+
+Built in, needs a key: VirusTotal, OpenWeather, OpenAI (costs money)
+
+Built in, needs a key: VirusTotal, OpenWeather, OpenAI (costs money)
+
+Optional from the Transform Hub, no key: GreyNoise Community, Tor Onionoo, Maigret site list, user-scanner, Google search (off by default), Hudson Rock (only counts, dates and malware families)
+
+Optional from the Transform Hub, no key: GreyNoise Community, Tor Onionoo, Maigret site list, user-scanner, Google search (off by default), Hudson Rock (only counts, dates and malware families)
+
+Optional from the Transform Hub, needs a key: Shodan (uses credits), abuse.ch, urlscan, IPinfo, Maltiverse, OpenCVE, ransomware.live, Have I Been Pwned (paid), GreyNoise history (paid)
+
+Optional from the Transform Hub, needs a key: Shodan (uses credits), abuse.ch, urlscan, IPinfo, Maltiverse, OpenCVE, ransomware.live, Have I Been Pwned (paid), GreyNoise history (paid)
+
+Where target data goes (LLM provider, cloud APIs, telemetry, or local only): The graph stays in your own database. When you run a transform, the value goes to the service behind it. Map tiles come from Esri and OpenStreetMap. If you use the AI Investigator, your prompt, entity values and results go to the LLM provider you choose. Telemetry is on by default. It sends the version, usage counts and the list of installed transforms to my server, but no target data. You can turn it off with OGI_TELEMETRY_ENABLED=false.
+
+AI disclosure:Build: pairUsed for: code, tests, docsRuntime LLM: optional, hosted (OpenAI, Gemini or Anthropic, with your own key)
+
+License and cost: AGPL-3.0, free. I also run a hosted version. It is free with a wait time between runs, or 3 USD per month without the wait, to help pay for the servers. This post is about the self-hosted version. It has no paywall.
+
+Repo (public, 30+ days old): https://github.com/khashashin/ogi (transforms: https://github.com/opengraphintel/ogi-transforms)
+
+Worked example (target, what you ran, what it found, how you verified it): Target: debian.org. I ran the DNS, certificate and ASN transforms. They found 3 mail servers, 4 name servers, 118 subdomains from crt.sh, and IPv4 addresses that belong to Fastly (AS54113). I checked the mail and name servers with nslookup and got the same result.
+
+Known limitations: Username checks can give false positives. The AI Investigator does not work with local models, and its summary has no source links, so check it against the steps of the run. Transforms need Redis and a worker, Docker starts both for you. The project is still changing a lot.</description>
+      <content:encoded><![CDATA[<p>Hi all,</p>
+<p>About 10 months ago I tried to share my tool here. The mods removed the post, because vibe-coded tools were not allowed. After that I wrote another post and suggested to change the rule. So I am really happy about the new rules. Now I can show my project to this big community.</p>
+<p>OGI has been public for about 10 months now. People are using it, and it has more than 400 stars on GitHub. Feedback, bug reports and contributions are very welcome.</p>
+<p>What it does (one sentence): You put entities like domains, IPs or usernames on a graph, run transforms on them, and see how they are connected.</p>
+<p>The OSINT problem it solves: There is a famous link analysis tool that everybody here knows. I will not say the name. I wanted to have something like that, so I did the reasonable thing and built my own, just for myself. When it worked, I decided to make it public. It is for people who collect data from many places and want to see in one graph how it is connected.</p>
+<p>Similar existing tools, and what this adds: When I started, I looked for a free solution. What I found was either spread over many different tools, or it had everything in one place but cost money. There are good open source tools for single tasks, like Maigret for usernames. OGI brings these things together in one graph, and it is free to self-host. Every connection made by a transform stores which transform it came from, you can write your own transforms, and you can import existing graphs (MTGX, GraphML, CSV, JSON).</p>
+<p>Data sources and APIs (all of them; note which need keys or cost money):</p>
+<p>Built in, no key: DNS, WHOIS/RDAP, crt.sh, Team Cymru, ip-api.com, OpenStreetMap Nominatim, PeeringDB, WhatsMyName site list, and the target website itself</p>
+<p>Built in, no key: DNS, WHOIS/RDAP, crt.sh, Team Cymru, ip-api.com, OpenStreetMap Nominatim, PeeringDB, WhatsMyName site list, and the target website itself</p>
+<p>Built in, needs a key: VirusTotal, OpenWeather, OpenAI (costs money)</p>
+<p>Built in, needs a key: VirusTotal, OpenWeather, OpenAI (costs money)</p>
+<p>Optional from the Transform Hub, no key: GreyNoise Community, Tor Onionoo, Maigret site list, user-scanner, Google search (off by default), Hudson Rock (only counts, dates and malware families)</p>
+<p>Optional from the Transform Hub, no key: GreyNoise Community, Tor Onionoo, Maigret site list, user-scanner, Google search (off by default), Hudson Rock (only counts, dates and malware families)</p>
+<p>Optional from the Transform Hub, needs a key: Shodan (uses credits), abuse.ch, urlscan, IPinfo, Maltiverse, OpenCVE, ransomware.live, Have I Been Pwned (paid), GreyNoise history (paid)</p>
+<p>Optional from the Transform Hub, needs a key: Shodan (uses credits), abuse.ch, urlscan, IPinfo, Maltiverse, OpenCVE, ransomware.live, Have I Been Pwned (paid), GreyNoise history (paid)</p>
+<p>Where target data goes (LLM provider, cloud APIs, telemetry, or local only): The graph stays in your own database. When you run a transform, the value goes to the service behind it. Map tiles come from Esri and OpenStreetMap. If you use the AI Investigator, your prompt, entity values and results go to the LLM provider you choose. Telemetry is on by default. It sends the version, usage counts and the list of installed transforms to my server, but no target data. You can turn it off with OGI_TELEMETRY_ENABLED=false.</p>
+<p>AI disclosure:Build: pairUsed for: code, tests, docsRuntime LLM: optional, hosted (OpenAI, Gemini or Anthropic, with your own key)</p>
+<p>License and cost: AGPL-3.0, free. I also run a hosted version. It is free with a wait time between runs, or 3 USD per month without the wait, to help pay for the servers. This post is about the self-hosted version. It has no paywall.</p>
+<p>Repo (public, 30+ days old): https://github.com/khashashin/ogi (transforms: https://github.com/opengraphintel/ogi-transforms)</p>
+<p>Worked example (target, what you ran, what it found, how you verified it): Target: debian.org. I ran the DNS, certificate and ASN transforms. They found 3 mail servers, 4 name servers, 118 subdomains from crt.sh, and IPv4 addresses that belong to Fastly (AS54113). I checked the mail and name servers with nslookup and got the same result.</p>
+<p>Known limitations: Username checks can give false positives. The AI Investigator does not work with local models, and its summary has no source links, so check it against the steps of the run. Transforms need Redis and a worker, Docker starts both for you. The project is still changing a lot.</p>
+<p><a href="https://www.reddit.com/r/OSINT/comments/1yv8uyo/opengraph_intel_ogi_an_open_source_tool_for/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Buisness</title>
+      <link>https://www.reddit.com/r/OSINT/comments/1yxeapc/buisness/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/OSINT/comments/1yxeapc/buisness/</guid>
+      <comments>https://www.reddit.com/r/OSINT/comments/1yxeapc/buisness/</comments>
+      <pubDate>Wed, 30 Dec 2026 16:21:36 +0000</pubDate>
+      <dc:creator>u/Quirky_Daikon5958</dc:creator>
+      <category>Question</category>
+      <description>Anyone own their own osint  buisness? Can I pick your brain about ins and outs of it. How'd you get started etc. Im coming up in the end of my military contract and need some ideas.</description>
+      <content:encoded><![CDATA[<p>Anyone own their own osint  buisness? Can I pick your brain about ins and outs of it. How&#x27;d you get started etc. Im coming up in the end of my military contract and need some ideas.</p>
+<p><a href="https://www.reddit.com/r/OSINT/comments/1yxeapc/buisness/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Weekly Build Thread: share what you're working on</title>
+      <link>https://www.reddit.com/r/OSINT/comments/1ygy5y0/weekly_build_thread_share_what_youre_working_on/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/OSINT/comments/1ygy5y0/weekly_build_thread_share_what_youre_working_on/</guid>
+      <comments>https://www.reddit.com/r/OSINT/comments/1ygy5y0/weekly_build_thread_share_what_youre_working_on/</comments>
+      <pubDate>Wed, 09 Dec 2026 19:09:54 +0000</pubDate>
+      <dc:creator>u/OSINTribe</dc:creator>
+      <description>This is the weekly thread for sharing OSINT tools you're building. Early projects, side projects, learning projects, forks and version updates all belong here. No template and no repo age requirement.
+
+Think your tool is ready for its own post? Check the Tool Release rules in the pinned rules post.
+
+Sharing your project
+
+One top-level comment per project per thread. Include:
+
+The name and a repo link
+
+The name and a repo link
+
+What it does, in a sentence or two, in your own words
+
+What it does, in a sentence or two, in your own words
+
+AI use: none, or what AI helped with
+
+AI use: none, or what AI helped with
+
+Where target data goes: local only, a cloud API, an AI model, or telemetry
+
+Where target data goes: local only, a cloud API, an AI model, or telemetry
+
+For updates: what changed since your last post
+
+For updates: what changed since your last post
+
+What doesn't belong here
+
+Requests to find, identify or locate a person
+
+Requests to find, identify or locate a person
+
+Breach data, stealer logs, or tools that return them
+
+Breach data, stealer logs, or tools that return them
+
+Asking someone to build or run something this sub doesn't allow
+
+Asking someone to build or run something this sub doesn't allow
+
+Help installing tools, fixing dependencies or setting up VMs. Open an issue on the tool's repo instead.
+
+Help installing tools, fixing dependencies or setting up VMs. Open an issue on the tool's repo instead.
+
+Paid, freemium or closed-source tools
+
+Paid, freemium or closed-source tools
+
+Looking for a tool? Make a post with the Tool Request flair.
+
+Looking for a tool? Make a post with the Tool Request flair.
+
+Giving feedback
+
+Specific feedback helps: bugs, accuracy, sourcing, data handling, OPSEC. "AI slop" on its own isn't feedback and will be removed.
+
+Run anything at your own risk
+
+Nothing in this thread is reviewed or endorsed by the mods. Malware disguised as OSINT tools, and as forks of popular ones, is common. Read the code, compare forks against the original project, and test in a VM.
+
+All sub rules apply in this thread.</description>
+      <content:encoded><![CDATA[<p>This is the weekly thread for sharing OSINT tools you&#x27;re building. Early projects, side projects, learning projects, forks and version updates all belong here. No template and no repo age requirement.</p>
+<p>Think your tool is ready for its own post? Check the Tool Release rules in the pinned rules post.</p>
+<p>Sharing your project</p>
+<p>One top-level comment per project per thread. Include:</p>
+<p>The name and a repo link</p>
+<p>The name and a repo link</p>
+<p>What it does, in a sentence or two, in your own words</p>
+<p>What it does, in a sentence or two, in your own words</p>
+<p>AI use: none, or what AI helped with</p>
+<p>AI use: none, or what AI helped with</p>
+<p>Where target data goes: local only, a cloud API, an AI model, or telemetry</p>
+<p>Where target data goes: local only, a cloud API, an AI model, or telemetry</p>
+<p>For updates: what changed since your last post</p>
+<p>For updates: what changed since your last post</p>
+<p>What doesn&#x27;t belong here</p>
+<p>Requests to find, identify or locate a person</p>
+<p>Requests to find, identify or locate a person</p>
+<p>Breach data, stealer logs, or tools that return them</p>
+<p>Breach data, stealer logs, or tools that return them</p>
+<p>Asking someone to build or run something this sub doesn&#x27;t allow</p>
+<p>Asking someone to build or run something this sub doesn&#x27;t allow</p>
+<p>Help installing tools, fixing dependencies or setting up VMs. Open an issue on the tool&#x27;s repo instead.</p>
+<p>Help installing tools, fixing dependencies or setting up VMs. Open an issue on the tool&#x27;s repo instead.</p>
+<p>Paid, freemium or closed-source tools</p>
+<p>Paid, freemium or closed-source tools</p>
+<p>Looking for a tool? Make a post with the Tool Request flair.</p>
+<p>Looking for a tool? Make a post with the Tool Request flair.</p>
+<p>Giving feedback</p>
+<p>Specific feedback helps: bugs, accuracy, sourcing, data handling, OPSEC. &quot;AI slop&quot; on its own isn&#x27;t feedback and will be removed.</p>
+<p>Run anything at your own risk</p>
+<p>Nothing in this thread is reviewed or endorsed by the mods. Malware disguised as OSINT tools, and as forks of popular ones, is common. Read the code, compare forks against the original project, and test in a VM.</p>
+<p>All sub rules apply in this thread.</p>
+<p><a href="https://www.reddit.com/r/OSINT/comments/1ygy5y0/weekly_build_thread_share_what_youre_working_on/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

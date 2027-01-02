@@ -1,0 +1,605 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/MonsterHunterMeta: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/MonsterHunterMeta/top/?t=week</link>
+    <description>The highest-scoring posts on r/MonsterHunterMeta over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/MonsterHunterMeta</category>
+    <lastBuildDate>Sat, 02 Jan 2027 00:01:53 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/monsterhuntermeta/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[Wilds] Flayer tested extensively (maybe too much) with Great Sword</title>
+      <link>https://www.reddit.com/r/MonsterHunterMeta/comments/1yv6p7b/wilds_flayer_tested_extensively_maybe_too_much/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/MonsterHunterMeta/comments/1yv6p7b/wilds_flayer_tested_extensively_maybe_too_much/</guid>
+      <comments>https://www.reddit.com/r/MonsterHunterMeta/comments/1yv6p7b/wilds_flayer_tested_extensively_maybe_too_much/</comments>
+      <pubDate>Sun, 27 Dec 2026 23:55:49 +0000</pubDate>
+      <dc:creator>u/Krubeswci_Fabie</dc:creator>
+      <category>Wilds</category>
+      <description>Hey hunters!
+
+What started as a simple question about whether I should replace Flayer 1 with Evade Window 4 on my Crit Draw GS build somehow turned into an entire evening of hitting the training dummy in the name of science.
+
+I wanted to share my experimental results, as some of the information available about Flayer appears to be contradictory.
+
+All in-game testing was performed manually in the Training Area. I do have to inform that I did use an AI (GPT Sol 6.2 for anyone curious) throughout my testing to help redacting everything, he also ofc did all the weird math stuff that he wanted to do. I still checked everything that was said so pliz don't yell at me. It was still quite interesting to test this skill
+
+Raw, critical hits and Critical Boost all increase Flayer buildup.
+
+Raw, critical hits and Critical Boost all increase Flayer buildup.
+
+Buildup appears to scale with Motion Values.
+
+Buildup appears to scale with Motion Values.
+
+Hitzones and sharpness do not appear to affect buildup.
+
+Hitzones and sharpness do not appear to affect buildup.
+
+Flayer 1 and Flayer 5 required the same number of successful applications under identical conditions.
+
+Flayer 1 and Flayer 5 required the same number of successful applications under identical conditions.
+
+The training dummy has an apparent Flayer resistance cap.
+
+The training dummy has an apparent Flayer resistance cap.
+
+Protective Polish does not prevent Flayer applications.
+
+Protective Polish does not prevent Flayer applications.
+
+Shattering Reflection's isolated secondary hit does not appear to contribute meaningful Flayer buildup.
+
+Shattering Reflection's isolated secondary hit does not appear to contribute meaningful Flayer buildup.
+
+The results strongly support the previously proposed Raw × MV × Crit Modifier formula.
+
+The results strongly support the previously proposed Raw × MV × Crit Modifier formula.
+
+Instead of counting every attack, I counted only successful Flayer applications, identified by the white spark effect.
+
+This removes most of the application RNG from the measurements and makes it possible to investigate buildup without directly reading the hidden status gauge.
+
+My main setup used:
+
+Shatterseal Drakesnest
+
+Shatterseal Drakesnest
+
+241 true raw
+
+241 true raw
+
+Critical Draw 3 when testing critical hits
+
+Critical Draw 3 when testing critical hits
+
+Critical Boost 0 or 5 depending on the test
+
+Critical Boost 0 or 5 depending on the test
+
+Flayer 1
+
+Flayer 1
+
+White sharpness
+
+White sharpness
+
+Hard Hide
+
+Hard Hide
+
+Charged Slash Lv2, to avoid triggering Shattering Reflection
+
+Charged Slash Lv2, to avoid triggering Shattering Reflection
+
+I sheathed between attacks to ensure consistent Critical Draw activation.
+
+Unless otherwise specified, subsequent comparisons were performed at maximum apparent Flayer resistance.
+
+Three configurations were tested with identical raw and attack types.
+
+Each configuration was repeated three times, with identical results across all repetitions.
+
+Both critical hits and Critical Boost reduced the number of successful applications required to trigger Flayer.
+
+Interestingly, stopping after the first burst would have suggested that critical hits had no effect at all. Stopping after the third might also have hidden the effect of Critical Boost.
+
+Testing multiple resistance thresholds is therefore important.
+
+I extended configuration C to ten consecutive bursts:
+
+2, 3, 4, 5, 6, 7, 7, 7, 7, 7
+
+I then tested all three configurations at maximum apparent resistance.
+
+An earlier extended non-critical test produced:
+
+2, 4, 5, 7, 8, 9, 10, 10, 11, 10
+
+The isolated 9 and 11 may have resulted from counting errors, although I cannot conclusively rule out another mechanic.
+
+The stable plateau measurements suggest that excess buildup may be discarded after each burst. This remains a hypothesis, not a confirmed mechanic.
+
+Using configuration C, I changed the dummy's Hide Settings from Hard to Soft.
+
+Despite the attack dealing approximately twice as much damage, the entire Flayer resistance progression remained identical.
+
+This rules out buildup being directly proportional to displayed attack damage under these conditions.
+
+Using configuration C with Hard Hide:
+
+Reducing true raw increased the number of successful applications required.
+
+The Shatterseal Drakesnest has an absurd amount of white sharpness, so I crafted the Ravager Blade to make this test practical.
+
+With 251 true raw, Critical Draw 3, Critical Boost 5 and Charged Slash Lv2:
+
+A reduction of approximately 20.5% in attack damage had no observable effect on Flayer buildup.
+
+The normal sharpness damage multiplier therefore does not appear to apply to Flayer buildup.
+
+I kept the Ravager Blade to avoid Shattering Reflection interfering with Lv3 charge testing.
+
+251 true raw, guaranteed critical hits, Critical Boost 5, white sharpness.
+
+The results matched the predictions of a Motion Value-based buildup model.
+
+A model based solely on conventional status multipliers did not explain these results.
+
+This also suggests that slow, powerful GS attacks are not inherently disadvantaged when it comes to Flayer buildup.
+
+This was probably the most interesting test for my specific build.
+
+It is possible to position the Shatterseal Drakesnest so that only its secondary AoE hits the training dummy.
+
+Test conditions:
+
+241 true raw
+
+241 true raw
+
+Critical Draw 3
+
+Critical Draw 3
+
+Critical Boost 5
+
+Critical Boost 5
+
+Hard Hide
+
+Hard Hide
+
+White sharpness
+
+White sharpness
+
+Flayer 1
+
+Flayer 1
+
+Maximum apparent resistance
+
+Maximum apparent resistance
+
+Secondary hit damage: 80.2
+
+Secondary hit damage: 80.2
+
+Procedure:
+
+Trigger a Flayer burst.
+
+Trigger a Flayer burst.
+
+Perform six successful Flayer applications with Charged Slash Lv2.
+
+Perform six successful Flayer applications with Charged Slash Lv2.
+
+Land 30 isolated Shattering Reflection AoE hits.
+
+Land 30 isolated Shattering Reflection AoE hits.
+
+Resume Charged Slash Lv2 until the next successful application.
+
+Resume Charged Slash Lv2 until the next successful application.
+
+Results:
+
+None of the 30 AoE hits triggered a Flayer burst.
+
+None of the 30 AoE hits triggered a Flayer burst.
+
+The very next successful Charged Slash Lv2 application immediately triggered the burst.
+
+The very next successful Charged Slash Lv2 application immediately triggered the burst.
+
+The secondary hit's visual effects made identifying white sparks difficult, which is why I preloaded the gauge and used a positive control afterwards.
+
+Under the normal buildup model and an assumed independent 50% application chance, obtaining so few applications from 30 hits would be extremely unlikely.
+
+This strongly suggests that the isolated Shattering Reflection hit does not contribute meaningful Flayer buildup.
+
+Whether it behaves differently when the main attack also connects remains untested.
+
+I also noticed that isolated Shattering Reflection hits did not visibly consume sharpness.
+
+This raised the question of whether an attack needs to consume sharpness to apply Flayer.
+
+However, successful Flayer applications were observed while Protective Polish was active.
+
+Actual sharpness consumption is therefore not required.
+
+There may still be a correlation between attacks that naturally consume sharpness and attacks eligible for additional damage skills, but I would not consider this a universal rule.
+
+I adjusted my equipment to achieve identical raw and critical modifiers at both skill levels.
+
+No difference in buildup was observed.
+
+This supports the idea that increasing Flayer's level primarily increases burst damage and its wound-related effect, rather than the rate at which the hidden burst gauge fills.
+
+The documented High Rank burst damage values are:
+
+I directly observed the 140 damage burst from Flayer 1. The other damage values are from existing game data.
+
+Assuming equal buildup, Flayer 1 provides 35% of Flayer 5's direct burst damage for only 20% of the skill-point investment.
+
+My results strongly support the previously published formula:
+
+Flayer buildup ∝ True Raw × Motion Value × Critical Modifier
+
+For modelling purposes, I normalized a non-critical Charged Slash Lv2 at 241 true raw to 100 buildup units.
+
+This gives:
+
+Non-critical hit: 100
+
+Non-critical hit: 100
+
+Critical hit without CB: 125
+
+Critical hit without CB: 125
+
+Critical hit with CB5: 140
+
+Critical hit with CB5: 140
+
+Assuming proportional scaling and a complete reset after each burst, the stable plateau measurements constrain the dummy's maximum resistance to approximately:
+
+939.34 &lt; normalized threshold ≤ 950.46
+
+A hypothetical threshold of 945 reproduces the stable plateau measurements, including the raw and Motion Value tests.
+
+These are normalized modelling values, not the actual internal status values.
+
+The exact formula, rounding behaviour and absence of residual buildup have not been conclusively proven.
+
+At maximum dummy resistance, my original Crit Draw setup required seven successful Lv2 Charged Slash applications for a 140-damage Flayer burst.
+
+Assuming a 50% application chance:
+
+14 attacks per burst on average
+
+14 attacks per burst on average
+
+10 additional damage per attack
+
+10 additional damage per attack
+
+Approximately 4.17% additional direct damage against the Hard Hide dummy
+
+Approximately 4.17% additional direct damage against the Hard Hide dummy
+
+Against Soft Hide, this falls to approximately 2.08%, because the same Flayer contribution is divided by much higher attack damage.
+
+These are controlled training dummy estimates, NOT universal hunt DPS gains.
+
+Actual performance will depend on monster-specific thresholds, hitzones, attack rotations, eligible attacks and hunt duration.
+
+Personally, I'm now much more inclined to keep Flayer 1 as an offensive filler on my Crit Draw GS build.
+
+I still think Evade Window 4 is a perfectly reasonable alternative, particularly when it improves Adrenaline Rush uptime or prevents damage that would disable Peak Performance.
+
+This is not intended to claim that all these mechanics are newly discovered. Much of the testing independently corroborates previous community research.
+
+Wounding &amp; Flayer Explained — EchoesPartOne and collaborators
+
+Wounding &amp; Flayer Explained — EchoesPartOne and collaborators
+
+Les Carnets de la Wycadémie — Skills
+
+Les Carnets de la Wycadémie — Skills
+
+Special Damage Skills Move Limitations
+
+Special Damage Skills Move Limitations
+
+Monster Hunter Wilds Database — Flayer
+
+Monster Hunter Wilds Database — Flayer
+
+One reason I wanted to publish these results is that some existing resources state that affinity does not influence Flayer buildup, whereas the critical-hit and Critical Boost tests consistently show otherwise.
+
+I'd be particularly interested in seeing whether someone with access to a status buildup overlay can reproduce these findings, identify the actual training dummy thresholds, or confirm the behaviour of excess buildup after a burst.
+
+Further testing on actual monsters and other weapon types would also be welcome.
+
+Thanks for reading, and please feel free to challenge the methodology or reproduce the tests!
+
+Now, if you'll excuse me, I'm finally going to hunt an actual monster instead of hitting a wooden barrel.
+
+Happy hunting!</description>
+      <content:encoded><![CDATA[<p>Hey hunters!</p>
+<p>What started as a simple question about whether I should replace Flayer 1 with Evade Window 4 on my Crit Draw GS build somehow turned into an entire evening of hitting the training dummy in the name of science.</p>
+<p>I wanted to share my experimental results, as some of the information available about Flayer appears to be contradictory.</p>
+<p>All in-game testing was performed manually in the Training Area. I do have to inform that I did use an AI (GPT Sol 6.2 for anyone curious) throughout my testing to help redacting everything, he also ofc did all the weird math stuff that he wanted to do. I still checked everything that was said so pliz don&#x27;t yell at me. It was still quite interesting to test this skill</p>
+<p>Raw, critical hits and Critical Boost all increase Flayer buildup.</p>
+<p>Raw, critical hits and Critical Boost all increase Flayer buildup.</p>
+<p>Buildup appears to scale with Motion Values.</p>
+<p>Buildup appears to scale with Motion Values.</p>
+<p>Hitzones and sharpness do not appear to affect buildup.</p>
+<p>Hitzones and sharpness do not appear to affect buildup.</p>
+<p>Flayer 1 and Flayer 5 required the same number of successful applications under identical conditions.</p>
+<p>Flayer 1 and Flayer 5 required the same number of successful applications under identical conditions.</p>
+<p>The training dummy has an apparent Flayer resistance cap.</p>
+<p>The training dummy has an apparent Flayer resistance cap.</p>
+<p>Protective Polish does not prevent Flayer applications.</p>
+<p>Protective Polish does not prevent Flayer applications.</p>
+<p>Shattering Reflection&#x27;s isolated secondary hit does not appear to contribute meaningful Flayer buildup.</p>
+<p>Shattering Reflection&#x27;s isolated secondary hit does not appear to contribute meaningful Flayer buildup.</p>
+<p>The results strongly support the previously proposed Raw × MV × Crit Modifier formula.</p>
+<p>The results strongly support the previously proposed Raw × MV × Crit Modifier formula.</p>
+<p>Instead of counting every attack, I counted only successful Flayer applications, identified by the white spark effect.</p>
+<p>This removes most of the application RNG from the measurements and makes it possible to investigate buildup without directly reading the hidden status gauge.</p>
+<p>My main setup used:</p>
+<p>Shatterseal Drakesnest</p>
+<p>Shatterseal Drakesnest</p>
+<p>241 true raw</p>
+<p>241 true raw</p>
+<p>Critical Draw 3 when testing critical hits</p>
+<p>Critical Draw 3 when testing critical hits</p>
+<p>Critical Boost 0 or 5 depending on the test</p>
+<p>Critical Boost 0 or 5 depending on the test</p>
+<p>Flayer 1</p>
+<p>Flayer 1</p>
+<p>White sharpness</p>
+<p>White sharpness</p>
+<p>Hard Hide</p>
+<p>Hard Hide</p>
+<p>Charged Slash Lv2, to avoid triggering Shattering Reflection</p>
+<p>Charged Slash Lv2, to avoid triggering Shattering Reflection</p>
+<p>I sheathed between attacks to ensure consistent Critical Draw activation.</p>
+<p>Unless otherwise specified, subsequent comparisons were performed at maximum apparent Flayer resistance.</p>
+<p>Three configurations were tested with identical raw and attack types.</p>
+<p>Each configuration was repeated three times, with identical results across all repetitions.</p>
+<p>Both critical hits and Critical Boost reduced the number of successful applications required to trigger Flayer.</p>
+<p>Interestingly, stopping after the first burst would have suggested that critical hits had no effect at all. Stopping after the third might also have hidden the effect of Critical Boost.</p>
+<p>Testing multiple resistance thresholds is therefore important.</p>
+<p>I extended configuration C to ten consecutive bursts:</p>
+<p>2, 3, 4, 5, 6, 7, 7, 7, 7, 7</p>
+<p>I then tested all three configurations at maximum apparent resistance.</p>
+<p>An earlier extended non-critical test produced:</p>
+<p>2, 4, 5, 7, 8, 9, 10, 10, 11, 10</p>
+<p>The isolated 9 and 11 may have resulted from counting errors, although I cannot conclusively rule out another mechanic.</p>
+<p>The stable plateau measurements suggest that excess buildup may be discarded after each burst. This remains a hypothesis, not a confirmed mechanic.</p>
+<p>Using configuration C, I changed the dummy&#x27;s Hide Settings from Hard to Soft.</p>
+<p>Despite the attack dealing approximately twice as much damage, the entire Flayer resistance progression remained identical.</p>
+<p>This rules out buildup being directly proportional to displayed attack damage under these conditions.</p>
+<p>Using configuration C with Hard Hide:</p>
+<p>Reducing true raw increased the number of successful applications required.</p>
+<p>The Shatterseal Drakesnest has an absurd amount of white sharpness, so I crafted the Ravager Blade to make this test practical.</p>
+<p>With 251 true raw, Critical Draw 3, Critical Boost 5 and Charged Slash Lv2:</p>
+<p>A reduction of approximately 20.5% in attack damage had no observable effect on Flayer buildup.</p>
+<p>The normal sharpness damage multiplier therefore does not appear to apply to Flayer buildup.</p>
+<p>I kept the Ravager Blade to avoid Shattering Reflection interfering with Lv3 charge testing.</p>
+<p>251 true raw, guaranteed critical hits, Critical Boost 5, white sharpness.</p>
+<p>The results matched the predictions of a Motion Value-based buildup model.</p>
+<p>A model based solely on conventional status multipliers did not explain these results.</p>
+<p>This also suggests that slow, powerful GS attacks are not inherently disadvantaged when it comes to Flayer buildup.</p>
+<p>This was probably the most interesting test for my specific build.</p>
+<p>It is possible to position the Shatterseal Drakesnest so that only its secondary AoE hits the training dummy.</p>
+<p>Test conditions:</p>
+<p>241 true raw</p>
+<p>241 true raw</p>
+<p>Critical Draw 3</p>
+<p>Critical Draw 3</p>
+<p>Critical Boost 5</p>
+<p>Critical Boost 5</p>
+<p>Hard Hide</p>
+<p>Hard Hide</p>
+<p>White sharpness</p>
+<p>White sharpness</p>
+<p>Flayer 1</p>
+<p>Flayer 1</p>
+<p>Maximum apparent resistance</p>
+<p>Maximum apparent resistance</p>
+<p>Secondary hit damage: 80.2</p>
+<p>Secondary hit damage: 80.2</p>
+<p>Procedure:</p>
+<p>Trigger a Flayer burst.</p>
+<p>Trigger a Flayer burst.</p>
+<p>Perform six successful Flayer applications with Charged Slash Lv2.</p>
+<p>Perform six successful Flayer applications with Charged Slash Lv2.</p>
+<p>Land 30 isolated Shattering Reflection AoE hits.</p>
+<p>Land 30 isolated Shattering Reflection AoE hits.</p>
+<p>Resume Charged Slash Lv2 until the next successful application.</p>
+<p>Resume Charged Slash Lv2 until the next successful application.</p>
+<p>Results:</p>
+<p>None of the 30 AoE hits triggered a Flayer burst.</p>
+<p>None of the 30 AoE hits triggered a Flayer burst.</p>
+<p>The very next successful Charged Slash Lv2 application immediately triggered the burst.</p>
+<p>The very next successful Charged Slash Lv2 application immediately triggered the burst.</p>
+<p>The secondary hit&#x27;s visual effects made identifying white sparks difficult, which is why I preloaded the gauge and used a positive control afterwards.</p>
+<p>Under the normal buildup model and an assumed independent 50% application chance, obtaining so few applications from 30 hits would be extremely unlikely.</p>
+<p>This strongly suggests that the isolated Shattering Reflection hit does not contribute meaningful Flayer buildup.</p>
+<p>Whether it behaves differently when the main attack also connects remains untested.</p>
+<p>I also noticed that isolated Shattering Reflection hits did not visibly consume sharpness.</p>
+<p>This raised the question of whether an attack needs to consume sharpness to apply Flayer.</p>
+<p>However, successful Flayer applications were observed while Protective Polish was active.</p>
+<p>Actual sharpness consumption is therefore not required.</p>
+<p>There may still be a correlation between attacks that naturally consume sharpness and attacks eligible for additional damage skills, but I would not consider this a universal rule.</p>
+<p>I adjusted my equipment to achieve identical raw and critical modifiers at both skill levels.</p>
+<p>No difference in buildup was observed.</p>
+<p>This supports the idea that increasing Flayer&#x27;s level primarily increases burst damage and its wound-related effect, rather than the rate at which the hidden burst gauge fills.</p>
+<p>The documented High Rank burst damage values are:</p>
+<p>I directly observed the 140 damage burst from Flayer 1. The other damage values are from existing game data.</p>
+<p>Assuming equal buildup, Flayer 1 provides 35% of Flayer 5&#x27;s direct burst damage for only 20% of the skill-point investment.</p>
+<p>My results strongly support the previously published formula:</p>
+<p>Flayer buildup ∝ True Raw × Motion Value × Critical Modifier</p>
+<p>For modelling purposes, I normalized a non-critical Charged Slash Lv2 at 241 true raw to 100 buildup units.</p>
+<p>This gives:</p>
+<p>Non-critical hit: 100</p>
+<p>Non-critical hit: 100</p>
+<p>Critical hit without CB: 125</p>
+<p>Critical hit without CB: 125</p>
+<p>Critical hit with CB5: 140</p>
+<p>Critical hit with CB5: 140</p>
+<p>Assuming proportional scaling and a complete reset after each burst, the stable plateau measurements constrain the dummy&#x27;s maximum resistance to approximately:</p>
+<p>939.34 &lt; normalized threshold ≤ 950.46</p>
+<p>A hypothetical threshold of 945 reproduces the stable plateau measurements, including the raw and Motion Value tests.</p>
+<p>These are normalized modelling values, not the actual internal status values.</p>
+<p>The exact formula, rounding behaviour and absence of residual buildup have not been conclusively proven.</p>
+<p>At maximum dummy resistance, my original Crit Draw setup required seven successful Lv2 Charged Slash applications for a 140-damage Flayer burst.</p>
+<p>Assuming a 50% application chance:</p>
+<p>14 attacks per burst on average</p>
+<p>14 attacks per burst on average</p>
+<p>10 additional damage per attack</p>
+<p>10 additional damage per attack</p>
+<p>Approximately 4.17% additional direct damage against the Hard Hide dummy</p>
+<p>Approximately 4.17% additional direct damage against the Hard Hide dummy</p>
+<p>Against Soft Hide, this falls to approximately 2.08%, because the same Flayer contribution is divided by much higher attack damage.</p>
+<p>These are controlled training dummy estimates, NOT universal hunt DPS gains.</p>
+<p>Actual performance will depend on monster-specific thresholds, hitzones, attack rotations, eligible attacks and hunt duration.</p>
+<p>Personally, I&#x27;m now much more inclined to keep Flayer 1 as an offensive filler on my Crit Draw GS build.</p>
+<p>I still think Evade Window 4 is a perfectly reasonable alternative, particularly when it improves Adrenaline Rush uptime or prevents damage that would disable Peak Performance.</p>
+<p>This is not intended to claim that all these mechanics are newly discovered. Much of the testing independently corroborates previous community research.</p>
+<p>Wounding &amp; Flayer Explained — EchoesPartOne and collaborators</p>
+<p>Wounding &amp; Flayer Explained — EchoesPartOne and collaborators</p>
+<p>Les Carnets de la Wycadémie — Skills</p>
+<p>Les Carnets de la Wycadémie — Skills</p>
+<p>Special Damage Skills Move Limitations</p>
+<p>Special Damage Skills Move Limitations</p>
+<p>Monster Hunter Wilds Database — Flayer</p>
+<p>Monster Hunter Wilds Database — Flayer</p>
+<p>One reason I wanted to publish these results is that some existing resources state that affinity does not influence Flayer buildup, whereas the critical-hit and Critical Boost tests consistently show otherwise.</p>
+<p>I&#x27;d be particularly interested in seeing whether someone with access to a status buildup overlay can reproduce these findings, identify the actual training dummy thresholds, or confirm the behaviour of excess buildup after a burst.</p>
+<p>Further testing on actual monsters and other weapon types would also be welcome.</p>
+<p>Thanks for reading, and please feel free to challenge the methodology or reproduce the tests!</p>
+<p>Now, if you&#x27;ll excuse me, I&#x27;m finally going to hunt an actual monster instead of hitting a wooden barrel.</p>
+<p>Happy hunting!</p>
+<p><a href="https://www.reddit.com/r/MonsterHunterMeta/comments/1yv6p7b/wilds_flayer_tested_extensively_maybe_too_much/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Boosted PR Placebo</title>
+      <link>https://www.reddit.com/r/MonsterHunterMeta/comments/1yvw55q/boosted_pr_placebo/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/MonsterHunterMeta/comments/1yvw55q/boosted_pr_placebo/</guid>
+      <comments>https://www.reddit.com/r/MonsterHunterMeta/comments/1yvw55q/boosted_pr_placebo/</comments>
+      <pubDate>Mon, 28 Dec 2026 20:34:57 +0000</pubDate>
+      <dc:creator>u/MH-Fox</dc:creator>
+      <category>Wilds</category>
+      <description>Hello, I am MH-Fox better known as Fon. I am a small part of the MH sns guide team, I help with set theorycrafting and combo optimization.
+
+This is a short and sweet post regarding the sns boosted PR, the boosted PR "is faster" effect has essentially been a mass placebo that quite a lot of us suffered. I apologize for linking a video instantly on my first post, but it shows a side by side comparison of both versions of PR being accomplished to showcase this effect.
+
+https://youtu.be/22QFm74J9Gs?si=3tAWRY21EQ2jlf-5
+
+PR is still of course still looking to be extremely useful in boost, both as an extension of boost (boost will not deactivate when a boost combo is being used). And as safer to execute in slightly smaller windows due to boosted FB offset, and boosted reaper having iframes. (And with PR into FB reaper ECC beating out whirl spam due to so much backloaded MV's, if barely)
+
+Of course capcom can always decide to change this on launch.</description>
+      <content:encoded><![CDATA[<p>Hello, I am MH-Fox better known as Fon. I am a small part of the MH sns guide team, I help with set theorycrafting and combo optimization.</p>
+<p>This is a short and sweet post regarding the sns boosted PR, the boosted PR &quot;is faster&quot; effect has essentially been a mass placebo that quite a lot of us suffered. I apologize for linking a video instantly on my first post, but it shows a side by side comparison of both versions of PR being accomplished to showcase this effect.</p>
+<p>https://youtu.be/22QFm74J9Gs?si=3tAWRY21EQ2jlf-5</p>
+<p>PR is still of course still looking to be extremely useful in boost, both as an extension of boost (boost will not deactivate when a boost combo is being used). And as safer to execute in slightly smaller windows due to boosted FB offset, and boosted reaper having iframes. (And with PR into FB reaper ECC beating out whirl spam due to so much backloaded MV&#x27;s, if barely)</p>
+<p>Of course capcom can always decide to change this on launch.</p>
+<p><a href="https://www.reddit.com/r/MonsterHunterMeta/comments/1yvw55q/boosted_pr_placebo/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Questions About Element in World</title>
+      <link>https://www.reddit.com/r/MonsterHunterMeta/comments/1yxqqdt/questions_about_element_in_world/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/MonsterHunterMeta/comments/1yxqqdt/questions_about_element_in_world/</guid>
+      <comments>https://www.reddit.com/r/MonsterHunterMeta/comments/1yxqqdt/questions_about_element_in_world/</comments>
+      <pubDate>Thu, 31 Dec 2026 00:59:56 +0000</pubDate>
+      <dc:creator>u/Fun_Nectarine_7840</dc:creator>
+      <category>World</category>
+      <description>I know element is much stronger on faster weapons than the slower ones, but where is the line drawn for high rank and master rank in world?
+
+For 2 examples, would a lance matching elemental weakness generally be preferred to raw, or would it only apply against specific monsters or with element boost? How about with something like great sword or hammer?
+
+Thanks for helping me understand the usefulness of elements</description>
+      <content:encoded><![CDATA[<p>I know element is much stronger on faster weapons than the slower ones, but where is the line drawn for high rank and master rank in world?</p>
+<p>For 2 examples, would a lance matching elemental weakness generally be preferred to raw, or would it only apply against specific monsters or with element boost? How about with something like great sword or hammer?</p>
+<p>Thanks for helping me understand the usefulness of elements</p>
+<p><a href="https://www.reddit.com/r/MonsterHunterMeta/comments/1yxqqdt/questions_about_element_in_world/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>HBG build for AT Velkhana</title>
+      <link>https://www.reddit.com/r/MonsterHunterMeta/comments/1yv8czr/hbg_build_for_at_velkhana/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/MonsterHunterMeta/comments/1yv8czr/hbg_build_for_at_velkhana/</guid>
+      <comments>https://www.reddit.com/r/MonsterHunterMeta/comments/1yv8czr/hbg_build_for_at_velkhana/</comments>
+      <pubDate>Mon, 28 Dec 2026 01:09:36 +0000</pubDate>
+      <dc:creator>u/GingerbreadHorses</dc:creator>
+      <category>World</category>
+      <description>Im currently on a quest to kill fatalis, Alatreon, and AT velkahan with every weapon. For some reason I decided to save the hardest for last, so I have HBG, GL, and lance left. Surprisingly fatalis with spread HBG was easy, and Alatreon not too bad with pierce. But AT velkhana is kicking my ass. I tried with spread evade and spread shield, and neither is working. Evades with HBG take an eon, and shielding I take so much poke damage. What HBG build should I use against her?</description>
+      <content:encoded><![CDATA[<p>Im currently on a quest to kill fatalis, Alatreon, and AT velkahan with every weapon. For some reason I decided to save the hardest for last, so I have HBG, GL, and lance left. Surprisingly fatalis with spread HBG was easy, and Alatreon not too bad with pierce. But AT velkhana is kicking my ass. I tried with spread evade and spread shield, and neither is working. Evades with HBG take an eon, and shielding I take so much poke damage. What HBG build should I use against her?</p>
+<p><a href="https://www.reddit.com/r/MonsterHunterMeta/comments/1yv8czr/hbg_build_for_at_velkhana/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Switch axe build help!</title>
+      <link>https://www.reddit.com/r/MonsterHunterMeta/comments/1ywe9uf/switch_axe_build_help/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/MonsterHunterMeta/comments/1ywe9uf/switch_axe_build_help/</guid>
+      <comments>https://www.reddit.com/r/MonsterHunterMeta/comments/1ywe9uf/switch_axe_build_help/</comments>
+      <pubDate>Tue, 29 Dec 2026 11:57:16 +0000</pubDate>
+      <dc:creator>u/vultureistic</dc:creator>
+      <category>Wilds</category>
+      <description>Hello!! I am trying to make my own build for the first time and want to make sure I’m doing it right LOL I was looking to do a self-sustainable wound-based build if that makes sense? Looked into zoh Shia and arkveld armor for their abilities, and considered to stack that one jewel that makes wounds easier to create/part breaker, burst, and divine blessing! Could I get any feedback or suggestions on what to improve?</description>
+      <content:encoded><![CDATA[<p>Hello!! I am trying to make my own build for the first time and want to make sure I’m doing it right LOL I was looking to do a self-sustainable wound-based build if that makes sense? Looked into zoh Shia and arkveld armor for their abilities, and considered to stack that one jewel that makes wounds easier to create/part breaker, burst, and divine blessing! Could I get any feedback or suggestions on what to improve?</p>
+<p><a href="https://www.reddit.com/r/MonsterHunterMeta/comments/1ywe9uf/switch_axe_build_help/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>any help for chargeblade or insect glaive?</title>
+      <link>https://www.reddit.com/r/MonsterHunterMeta/comments/1yvh3pl/any_help_for_chargeblade_or_insect_glaive/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/MonsterHunterMeta/comments/1yvh3pl/any_help_for_chargeblade_or_insect_glaive/</guid>
+      <comments>https://www.reddit.com/r/MonsterHunterMeta/comments/1yvh3pl/any_help_for_chargeblade_or_insect_glaive/</comments>
+      <pubDate>Mon, 28 Dec 2026 09:07:23 +0000</pubDate>
+      <dc:creator>u/No-Construction-1382</dc:creator>
+      <category>World</category>
+      <description>i have been on this subreddit before for hunting horn tips and it helped out alot so i came to ask again for advice i have been trying to learn insect glaive and chargeblade i only know the basics of insect glaives bugs and how to moynt easier with it and for chargeblade i honestly just use axe mode for the dmg i dont understand the phials  so i know i am not using it near its full potential so i came to ask for advice (i mainly use the fire version of both weapons just saying it if it helps giving tips about armor or skill)</description>
+      <content:encoded><![CDATA[<p>i have been on this subreddit before for hunting horn tips and it helped out alot so i came to ask again for advice i have been trying to learn insect glaive and chargeblade i only know the basics of insect glaives bugs and how to moynt easier with it and for chargeblade i honestly just use axe mode for the dmg i dont understand the phials  so i know i am not using it near its full potential so i came to ask for advice (i mainly use the fire version of both weapons just saying it if it helps giving tips about armor or skill)</p>
+<p><a href="https://www.reddit.com/r/MonsterHunterMeta/comments/1yvh3pl/any_help_for_chargeblade_or_insect_glaive/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What weapon decos are worth using for what weapons?</title>
+      <link>https://www.reddit.com/r/MonsterHunterMeta/comments/1yxe460/what_weapon_decos_are_worth_using_for_what_weapons/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/MonsterHunterMeta/comments/1yxe460/what_weapon_decos_are_worth_using_for_what_weapons/</guid>
+      <comments>https://www.reddit.com/r/MonsterHunterMeta/comments/1yxe460/what_weapon_decos_are_worth_using_for_what_weapons/</comments>
+      <pubDate>Wed, 30 Dec 2026 16:14:05 +0000</pubDate>
+      <dc:creator>u/a_bunch_grape</dc:creator>
+      <category>Wilds</category>
+      <description>I use sns and swax mainly but do have an interest in gunlanceMainly Im unsure about crit element and *element* attack. So far Ive put element attack on every elemental build but pften skip crit ele for crit boost but I have no clue if Im doing it right.</description>
+      <content:encoded><![CDATA[<p>I use sns and swax mainly but do have an interest in gunlanceMainly Im unsure about crit element and *element* attack. So far Ive put element attack on every elemental build but pften skip crit ele for crit boost but I have no clue if Im doing it right.</p>
+<p><a href="https://www.reddit.com/r/MonsterHunterMeta/comments/1yxe460/what_weapon_decos_are_worth_using_for_what_weapons/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Swaxe Element Build</title>
+      <link>https://www.reddit.com/r/MonsterHunterMeta/comments/1yvd87s/swaxe_element_build/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/MonsterHunterMeta/comments/1yvd87s/swaxe_element_build/</guid>
+      <comments>https://www.reddit.com/r/MonsterHunterMeta/comments/1yvd87s/swaxe_element_build/</comments>
+      <pubDate>Mon, 28 Dec 2026 05:19:13 +0000</pubDate>
+      <dc:creator>u/Odd-Attention-632</dc:creator>
+      <category>Wilds</category>
+      <description>Wanted to share an Element build for Swaxe, I know Raw Power Phial is preferred, but im a bit tired of my favorite weapon being slumped with the other raw meta weapons, I am up for some possible improvements, but mostly wanted to share my build.
+
+https://www.mathhunter.ca/switchaxe.html?id=wickedregnum;fireattackinfusion;fireattackinfusion;fireattackinfusion;elementboostex;elementboostii;elementboostex;elementboostii;sharpnessammoboostex;gogmazioshelmalpha;gogmaziosmailbeta;dahaadshardbracesgamma;gogmazioscoilalpha;arkvulcangreavesgamma;criticaleye;2;counterstrike;2;?;0;blazequickswitchjwl;criticaljeweliii;critelemhandicraftjwl;mightyjewel;steadfastjewel;?;challengerjewel;mightyjewel;?;counterjewel;?;?;mightyjewel;steadfastjewel;steadfastjewel;challengerjewel;challengerjewel;?;?;adaptjewel;shockproofjewel;elementfocus;gogmapocalypse;lordssoul;;;;;;?</description>
+      <content:encoded><![CDATA[<p>Wanted to share an Element build for Swaxe, I know Raw Power Phial is preferred, but im a bit tired of my favorite weapon being slumped with the other raw meta weapons, I am up for some possible improvements, but mostly wanted to share my build.</p>
+<p>https://www.mathhunter.ca/switchaxe.html?id=wickedregnum;fireattackinfusion;fireattackinfusion;fireattackinfusion;elementboostex;elementboostii;elementboostex;elementboostii;sharpnessammoboostex;gogmazioshelmalpha;gogmaziosmailbeta;dahaadshardbracesgamma;gogmazioscoilalpha;arkvulcangreavesgamma;criticaleye;2;counterstrike;2;?;0;blazequickswitchjwl;criticaljeweliii;critelemhandicraftjwl;mightyjewel;steadfastjewel;?;challengerjewel;mightyjewel;?;counterjewel;?;?;mightyjewel;steadfastjewel;steadfastjewel;challengerjewel;challengerjewel;?;?;adaptjewel;shockproofjewel;elementfocus;gogmapocalypse;lordssoul;;;;;;?</p>
+<p><a href="https://www.reddit.com/r/MonsterHunterMeta/comments/1yvd87s/swaxe_element_build/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/Cisco: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/Cisco/top/?t=month</link>
+    <description>The highest-scoring posts on r/Cisco over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/Cisco</category>
+    <lastBuildDate>Sat, 02 Jan 2027 09:38:29 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/cisco/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>14 new, free courses at Cisco U that provide 27 CEs</title>
+      <link>https://www.reddit.com/r/Cisco/comments/1ynec0a/14_new_free_courses_at_cisco_u_that_provide_27_ces/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Cisco/comments/1ynec0a/14_new_free_courses_at_cisco_u_that_provide_27_ces/</guid>
+      <comments>https://www.reddit.com/r/Cisco/comments/1ynec0a/14_new_free_courses_at_cisco_u_that_provide_27_ces/</comments>
+      <pubDate>Thu, 17 Dec 2026 21:35:51 +0000</pubDate>
+      <dc:creator>u/phd33z</dc:creator>
+      <category>Discussion</category>
+      <description>(cross-post from /r/CCNP after seeing this post)
+
+Since the RevUp to Recert course SPCNI has wrapped up, I checked Cisco U and found 14 new courses have been released, offering an additional 27 CEs.  I've added them to My Learning List to keep track of them and complete them before they expire.  Since they are listed as "Spotlight 2026," I'm curious whether they will close at the end of the year or remain available so I can earn the CEs later.
+
+I found the easiest way to find them is to search for "Spotlight 2026".  However, you should also make sure you have the other 5 free courses (worth an additional 43 CEs!) by using this search which shows all CE eligible courses that are offered on the "Cisco U. Free" subscription.</description>
+      <content:encoded><![CDATA[<p>(cross-post from /r/CCNP after seeing this post)</p>
+<p>Since the RevUp to Recert course SPCNI has wrapped up, I checked Cisco U and found 14 new courses have been released, offering an additional 27 CEs.  I&#x27;ve added them to My Learning List to keep track of them and complete them before they expire.  Since they are listed as &quot;Spotlight 2026,&quot; I&#x27;m curious whether they will close at the end of the year or remain available so I can earn the CEs later.</p>
+<p>I found the easiest way to find them is to search for &quot;Spotlight 2026&quot;.  However, you should also make sure you have the other 5 free courses (worth an additional 43 CEs!) by using this search which shows all CE eligible courses that are offered on the &quot;Cisco U. Free&quot; subscription.</p>
+<p><a href="https://www.reddit.com/r/Cisco/comments/1ynec0a/14_new_free_courses_at_cisco_u_that_provide_27_ces/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>TAC diary entry 3-Dec</title>
+      <link>https://www.reddit.com/r/Cisco/comments/1ybxtuu/tac_diary_entry_3dec/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Cisco/comments/1ybxtuu/tac_diary_entry_3dec/</guid>
+      <comments>https://www.reddit.com/r/Cisco/comments/1ybxtuu/tac_diary_entry_3dec/</comments>
+      <pubDate>Thu, 03 Dec 2026 16:07:04 +0000</pubDate>
+      <dc:creator>u/StoriesFromTAC</dc:creator>
+      <description>Some news from our little corner, as there was not much activity here for a while. We are effectively two persons now instead of three, one having found theirself a more favourable employment. He is still with us in person, currently a third of a way down a pint across the table.
+
+It is worth explaining a little what became of the work in TAC during this year. For those on the outside, there may be an impression that AI is taking care of much of the work and the engineers are simply dealing with what remains. In practice it is a somewhat different picture. Case volume is lowered in direct assignment but elevated in indirect role.
+
+A considerable part of our day is now spent on Overwatch. The number of ordinary cases coming to each engineer is much reduced compared with before. However, behind a large proportion of the answers produced by Sherlock there is still an engineer who must make a decision on them. We don't know the exact figure but it is certainly not small. The Sherlock answer is prepared and awaits approval, rejection or escalation. For a normal S3 case there is generally one working day of SLA, meaning the action can sit there for 24 hours before being moved automatically to the queue for human handling if none trigger or complete the action.
+
+Now comes the interesting part. During this year somebody decided that also the distribution of work needed to become AI. First came the new assignment mechanism for cases, and afterwards something similar for Overwatch. Neither has found much popularity amongst the engineers, to put it mildly. Rather spend a day in a hot tub with Boris Johnson than this.
+
+The AI case assignment was insufficient testing, very little consideration given to feedback and apparently a rush to get these things into production. One can make his own conclusions about what was the important metric here but I think it were bonus targets. With people such as Buffy directing matters from above, the result is hardly unexpected.
+
+On some days there is almost a lottery of what work you will receive. It may be something from a technology neighbouring yours, or perhaps it was in your technology originally but Sherlock took the discussion in another direction. There is not much sense to be found in the system.
+
+This isn't as criticism of Sherlock itself because in capable hands it performs quite well. Much depends on the TAC engineer reviewing what it produces, and whether sufficient attention is given. Some TAC engineers get the OW card and slap enter without a glance.
+
+A small advice for the less experienced - NTT, HCL, Wipro, Infosys, Tech Mahindra, Tata and other such wonderful establishments. You have at your disposal something which many of us would have been very happy to have when we were beginning our careers. Make some use of it. Not only for producing an answer to your customer, but for understanding why the answer is what it is. You can ask another question and another one after this. It does not become irritated with you, which is already an advantage over some of your colleagues and your insufferable teaching sessions you demand from TAC.
+
+There were other matters we wanted to write about, but these can be left for another occasion.
+
+For those who are already tired of having AI inserted into every aspect of their work, you have some company here in TAC. We are being made "happy" with AI also, whether we asked for this happiness or not.
+
+There is genuinely much good in this technology. It is a pity that the people deciding how it must be used, notably Buffy and Liz, seem to live in a somewhat different reality from those who must do the work. How those two got the job they have is a pretzel.
+
+Edit: Fucked if we don't mention the AI GCIs. We hate this change also. You might never have known it changed but we did. AI guessing what's in the vase and updating them at all times. Another day.</description>
+      <content:encoded><![CDATA[<p>Some news from our little corner, as there was not much activity here for a while. We are effectively two persons now instead of three, one having found theirself a more favourable employment. He is still with us in person, currently a third of a way down a pint across the table.</p>
+<p>It is worth explaining a little what became of the work in TAC during this year. For those on the outside, there may be an impression that AI is taking care of much of the work and the engineers are simply dealing with what remains. In practice it is a somewhat different picture. Case volume is lowered in direct assignment but elevated in indirect role.</p>
+<p>A considerable part of our day is now spent on Overwatch. The number of ordinary cases coming to each engineer is much reduced compared with before. However, behind a large proportion of the answers produced by Sherlock there is still an engineer who must make a decision on them. We don&#x27;t know the exact figure but it is certainly not small. The Sherlock answer is prepared and awaits approval, rejection or escalation. For a normal S3 case there is generally one working day of SLA, meaning the action can sit there for 24 hours before being moved automatically to the queue for human handling if none trigger or complete the action.</p>
+<p>Now comes the interesting part. During this year somebody decided that also the distribution of work needed to become AI. First came the new assignment mechanism for cases, and afterwards something similar for Overwatch. Neither has found much popularity amongst the engineers, to put it mildly. Rather spend a day in a hot tub with Boris Johnson than this.</p>
+<p>The AI case assignment was insufficient testing, very little consideration given to feedback and apparently a rush to get these things into production. One can make his own conclusions about what was the important metric here but I think it were bonus targets. With people such as Buffy directing matters from above, the result is hardly unexpected.</p>
+<p>On some days there is almost a lottery of what work you will receive. It may be something from a technology neighbouring yours, or perhaps it was in your technology originally but Sherlock took the discussion in another direction. There is not much sense to be found in the system.</p>
+<p>This isn&#x27;t as criticism of Sherlock itself because in capable hands it performs quite well. Much depends on the TAC engineer reviewing what it produces, and whether sufficient attention is given. Some TAC engineers get the OW card and slap enter without a glance.</p>
+<p>A small advice for the less experienced - NTT, HCL, Wipro, Infosys, Tech Mahindra, Tata and other such wonderful establishments. You have at your disposal something which many of us would have been very happy to have when we were beginning our careers. Make some use of it. Not only for producing an answer to your customer, but for understanding why the answer is what it is. You can ask another question and another one after this. It does not become irritated with you, which is already an advantage over some of your colleagues and your insufferable teaching sessions you demand from TAC.</p>
+<p>There were other matters we wanted to write about, but these can be left for another occasion.</p>
+<p>For those who are already tired of having AI inserted into every aspect of their work, you have some company here in TAC. We are being made &quot;happy&quot; with AI also, whether we asked for this happiness or not.</p>
+<p>There is genuinely much good in this technology. It is a pity that the people deciding how it must be used, notably Buffy and Liz, seem to live in a somewhat different reality from those who must do the work. How those two got the job they have is a pretzel.</p>
+<p>Edit: Fucked if we don&#x27;t mention the AI GCIs. We hate this change also. You might never have known it changed but we did. AI guessing what&#x27;s in the vase and updating them at all times. Another day.</p>
+<p><a href="https://www.reddit.com/r/Cisco/comments/1ybxtuu/tac_diary_entry_3dec/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>TAC CISCO</title>
+      <link>https://www.reddit.com/r/Cisco/comments/1yxbavy/tac_cisco/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Cisco/comments/1yxbavy/tac_cisco/</guid>
+      <comments>https://www.reddit.com/r/Cisco/comments/1yxbavy/tac_cisco/</comments>
+      <pubDate>Wed, 30 Dec 2026 14:18:22 +0000</pubDate>
+      <dc:creator>u/Recent_Gold7117</dc:creator>
+      <category>Question</category>
+      <description>Hi, I work at an ISP, and from time to time I have to open tickets with Cisco TAC for issues related to ACI or for hardware compatibility checks that need to be verified with the manufacturer. Recently, I’ve encountered cases where some tickets—regardless of their priority—are simply left to languish until they are eventually closed due to inactivity. Have you also noticed a little decline in service, or have I just been unlucky?</description>
+      <content:encoded><![CDATA[<p>Hi, I work at an ISP, and from time to time I have to open tickets with Cisco TAC for issues related to ACI or for hardware compatibility checks that need to be verified with the manufacturer. Recently, I’ve encountered cases where some tickets—regardless of their priority—are simply left to languish until they are eventually closed due to inactivity. Have you also noticed a little decline in service, or have I just been unlucky?</p>
+<p><a href="https://www.reddit.com/r/Cisco/comments/1yxbavy/tac_cisco/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hold off on ISE 3.5 Patch 5</title>
+      <link>https://www.reddit.com/r/Cisco/comments/1yobe4s/hold_off_on_ise_35_patch_5/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Cisco/comments/1yobe4s/hold_off_on_ise_35_patch_5/</guid>
+      <comments>https://www.reddit.com/r/Cisco/comments/1yobe4s/hold_off_on_ise_35_patch_5/</comments>
+      <pubDate>Sat, 19 Dec 2026 01:09:30 +0000</pubDate>
+      <dc:creator>u/KStieers</dc:creator>
+      <description>Edit:  patch 6 released today, 12/22
+
+Got this via a couple of different channels...
+
+If you have downloaded Cisco ISE 3.5 Patch 5, we recommend not installing it due to a known issue.
+
+If you have already installed Patch 5, please follow the recommendation below:
+
+ISE 3.5 Patch 5 introduces new rules under the default endpoint purge policy that may result in the deletion of existing endpoints, potentially impacting network access.
+
+We recommend disabling the following endpoint purge rules:
+
+UnknownEndPointsPurgeRule
+
+ProfiledEndPointsPurgeRule
+
+FailedAuthEndPointsPurgeRule
+
+RandomMACEndPointsPurgeRule
+
+To locate and disable these rules, navigate to Administration &gt; Identity Management &gt; Settings &gt; Endpoint Purge.
+
+For additional details, please refer to CSCwy54864.
+
+We recommend installing ISE 3.5 Patch 6 instead, which is expected to be available soon. Patch 6 will be a regular cumulative patch and can be installed directly on top of Patch 5 or any earlier ISE 3.5 patch.</description>
+      <content:encoded><![CDATA[<p>Edit:  patch 6 released today, 12/22</p>
+<p>Got this via a couple of different channels...</p>
+<p>If you have downloaded Cisco ISE 3.5 Patch 5, we recommend not installing it due to a known issue.</p>
+<p>If you have already installed Patch 5, please follow the recommendation below:</p>
+<p>ISE 3.5 Patch 5 introduces new rules under the default endpoint purge policy that may result in the deletion of existing endpoints, potentially impacting network access.</p>
+<p>We recommend disabling the following endpoint purge rules:</p>
+<p>UnknownEndPointsPurgeRule</p>
+<p>ProfiledEndPointsPurgeRule</p>
+<p>FailedAuthEndPointsPurgeRule</p>
+<p>RandomMACEndPointsPurgeRule</p>
+<p>To locate and disable these rules, navigate to Administration &gt; Identity Management &gt; Settings &gt; Endpoint Purge.</p>
+<p>For additional details, please refer to CSCwy54864.</p>
+<p>We recommend installing ISE 3.5 Patch 6 instead, which is expected to be available soon. Patch 6 will be a regular cumulative patch and can be installed directly on top of Patch 5 or any earlier ISE 3.5 patch.</p>
+<p><a href="https://www.reddit.com/r/Cisco/comments/1yobe4s/hold_off_on_ise_35_patch_5/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>PSA:  Cisco Advance Notification for Publication of December 16, 2026, Security Advisories</title>
+      <link>https://www.reddit.com/r/Cisco/comments/1ymr60b/psa_cisco_advance_notification_for_publication_of/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Cisco/comments/1ymr60b/psa_cisco_advance_notification_for_publication_of/</guid>
+      <comments>https://www.reddit.com/r/Cisco/comments/1ymr60b/psa_cisco_advance_notification_for_publication_of/</comments>
+      <pubDate>Thu, 17 Dec 2026 02:09:05 +0000</pubDate>
+      <dc:creator>u/sanmigueelbeer</dc:creator>
+      <category>Discussion</category>
+      <description>Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability (CVSS Score:  10.0)
+
+In November 2026, the Cisco Product Security Incident Response Team (PSIRT) became aware of active exploitation of this vulnerability. Cisco strongly recommends that customers upgrade to a fixed software release to remediate this vulnerability.
+
+In November 2026, the Cisco Product Security Incident Response Team (PSIRT) became aware of active exploitation of this vulnerability. Cisco strongly recommends that customers upgrade to a fixed software release to remediate this vulnerability.
+
+Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities (CVSS Score:  7.4)
+
+Customers who purchase directly from Cisco but do not hold a Cisco service contract and customers who make purchases through third-party vendors but are unsuccessful in obtaining fixed software through their point of sale should obtain upgrades by contacting the Cisco Technical Assistance Center (TAC). Customers should have the product serial number available and be prepared to provide the URL of this advisory as evidence of entitlement to a free upgrade.
+
+Customers who purchase directly from Cisco but do not hold a Cisco service contract and customers who make purchases through third-party vendors but are unsuccessful in obtaining fixed software through their point of sale should obtain upgrades by contacting the Cisco Technical Assistance Center (TAC). Customers should have the product serial number available and be prepared to provide the URL of this advisory as evidence of entitlement to a free upgrade.</description>
+      <content:encoded><![CDATA[<p>Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability (CVSS Score:  10.0)</p>
+<p>In November 2026, the Cisco Product Security Incident Response Team (PSIRT) became aware of active exploitation of this vulnerability. Cisco strongly recommends that customers upgrade to a fixed software release to remediate this vulnerability.</p>
+<p>In November 2026, the Cisco Product Security Incident Response Team (PSIRT) became aware of active exploitation of this vulnerability. Cisco strongly recommends that customers upgrade to a fixed software release to remediate this vulnerability.</p>
+<p>Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities (CVSS Score:  7.4)</p>
+<p>Customers who purchase directly from Cisco but do not hold a Cisco service contract and customers who make purchases through third-party vendors but are unsuccessful in obtaining fixed software through their point of sale should obtain upgrades by contacting the Cisco Technical Assistance Center (TAC). Customers should have the product serial number available and be prepared to provide the URL of this advisory as evidence of entitlement to a free upgrade.</p>
+<p>Customers who purchase directly from Cisco but do not hold a Cisco service contract and customers who make purchases through third-party vendors but are unsuccessful in obtaining fixed software through their point of sale should obtain upgrades by contacting the Cisco Technical Assistance Center (TAC). Customers should have the product serial number available and be prepared to provide the URL of this advisory as evidence of entitlement to a free upgrade.</p>
+<p><a href="https://www.reddit.com/r/Cisco/comments/1ymr60b/psa_cisco_advance_notification_for_publication_of/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What is the ultimate Christmas gift for Network Engineers? 🧑‍💻</title>
+      <link>https://www.reddit.com/r/Cisco/comments/1ysu9s0/what_is_the_ultimate_christmas_gift_for_network/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Cisco/comments/1ysu9s0/what_is_the_ultimate_christmas_gift_for_network/</guid>
+      <comments>https://www.reddit.com/r/Cisco/comments/1ysu9s0/what_is_the_ultimate_christmas_gift_for_network/</comments>
+      <pubDate>Thu, 24 Dec 2026 20:08:30 +0000</pubDate>
+      <dc:creator>u/connecteddotsmod</dc:creator>
+      <category>Discussion</category>
+      <description>What is the ultimate Christmas gift for Network Engineers? 🧑‍💻</description>
+      <content:encoded><![CDATA[<p><a href="https://www.reddit.com/r/Cisco/comments/1ysu9s0/what_is_the_ultimate_christmas_gift_for_network/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cisco ISE - Upgrade Issue</title>
+      <link>https://www.reddit.com/r/Cisco/comments/1ym3yet/cisco_ise_upgrade_issue/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Cisco/comments/1ym3yet/cisco_ise_upgrade_issue/</guid>
+      <comments>https://www.reddit.com/r/Cisco/comments/1ym3yet/cisco_ise_upgrade_issue/</comments>
+      <pubDate>Wed, 16 Dec 2026 07:41:03 +0000</pubDate>
+      <dc:creator>u/HumbleCauliflower100</dc:creator>
+      <category>Discussion</category>
+      <description>Hi everyone,I wanted to share a recent experience from our Cisco ISE upgrade from 3.2 to 3.5 in a distributed deployment, both as a heads-up for others planning this upgrade and to see if anyone else has run into something similar.Upgrade Setup &amp; Approach:We performed a two-iteration split upgrade:• Iteration 1: Secondary PAN, Secondary MnT, and one PSN — this completed smoothly without any issues.• Iteration 2: Primary PAN, Primary MnT, and Primary PSN.What Happened:During the second iteration, the Primary PAN finished upgrading before the Primary MnT and Primary PSN had completed. Immediately afterward, it threw the error: host config dump copy failed.We opened a TAC case to investigate, and it turned out the database on the Primary PAN had become corrupted during the process. To recover the node, we ended up having to spin up a fresh VM, deploy ISE 3.5 from scratch, and rejoin it to the deployment.
+
+Hasn anyone faced same issue ? Your thoughts on this</description>
+      <content:encoded><![CDATA[<p>Hi everyone,I wanted to share a recent experience from our Cisco ISE upgrade from 3.2 to 3.5 in a distributed deployment, both as a heads-up for others planning this upgrade and to see if anyone else has run into something similar.Upgrade Setup &amp; Approach:We performed a two-iteration split upgrade:• Iteration 1: Secondary PAN, Secondary MnT, and one PSN — this completed smoothly without any issues.• Iteration 2: Primary PAN, Primary MnT, and Primary PSN.What Happened:During the second iteration, the Primary PAN finished upgrading before the Primary MnT and Primary PSN had completed. Immediately afterward, it threw the error: host config dump copy failed.We opened a TAC case to investigate, and it turned out the database on the Primary PAN had become corrupted during the process. To recover the node, we ended up having to spin up a fresh VM, deploy ISE 3.5 from scratch, and rejoin it to the deployment.</p>
+<p>Hasn anyone faced same issue ? Your thoughts on this</p>
+<p><a href="https://www.reddit.com/r/Cisco/comments/1ym3yet/cisco_ise_upgrade_issue/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I want to hear your input - Cisco ISE vs ClearPass</title>
+      <link>https://www.reddit.com/r/Cisco/comments/1yfaowa/i_want_to_hear_your_input_cisco_ise_vs_clearpass/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Cisco/comments/1yfaowa/i_want_to_hear_your_input_cisco_ise_vs_clearpass/</guid>
+      <comments>https://www.reddit.com/r/Cisco/comments/1yfaowa/i_want_to_hear_your_input_cisco_ise_vs_clearpass/</comments>
+      <pubDate>Mon, 07 Dec 2026 18:30:14 +0000</pubDate>
+      <dc:creator>u/Gihernandezn91</dc:creator>
+      <description>Hi eveyone,
+
+Im currently evaluating these two solutions for wired/wireless dot1x and user posture assessment. I also need macrosegmentation based on user group membership at a high level. I want to hear from someone who has touched/administered these solutions what are the main differences in terms of operations. Whats better in ClearPass and whats better in ISE in technical and architectural terms.
+
+Most of my access switches are Cisco if it makes any difference.
+
+I made a similar thread in r/ArubaNetworks and the main differences ive gotten haven been better compatibility and ease of use. I rather drill down on capabilities that would improve my security posture; so in lights to keep it balanced aill post it here as well. Here´s the link:
+
+https://www.reddit.com/r/ArubaNetworks/comments/1yf8070/comment/19trxburxyu81/?screen_view_count=7
+
+I dont want to compare $$$ just yet, just technicalities.
+
+Thanks!</description>
+      <content:encoded><![CDATA[<p>Hi eveyone,</p>
+<p>Im currently evaluating these two solutions for wired/wireless dot1x and user posture assessment. I also need macrosegmentation based on user group membership at a high level. I want to hear from someone who has touched/administered these solutions what are the main differences in terms of operations. Whats better in ClearPass and whats better in ISE in technical and architectural terms.</p>
+<p>Most of my access switches are Cisco if it makes any difference.</p>
+<p>I made a similar thread in r/ArubaNetworks and the main differences ive gotten haven been better compatibility and ease of use. I rather drill down on capabilities that would improve my security posture; so in lights to keep it balanced aill post it here as well. Here´s the link:</p>
+<p>https://www.reddit.com/r/ArubaNetworks/comments/1yf8070/comment/19trxburxyu81/?screen_view_count=7</p>
+<p>I dont want to compare $$$ just yet, just technicalities.</p>
+<p>Thanks!</p>
+<p><a href="https://www.reddit.com/r/Cisco/comments/1yfaowa/i_want_to_hear_your_input_cisco_ise_vs_clearpass/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I built a free offline IOS command reference for iPhone/iPad – looking for feedback from people who actually type these commands</title>
+      <link>https://www.reddit.com/r/Cisco/comments/1yef4rn/i_built_a_free_offline_ios_command_reference_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Cisco/comments/1yef4rn/i_built_a_free_offline_ios_command_reference_for/</guid>
+      <comments>https://www.reddit.com/r/Cisco/comments/1yef4rn/i_built_a_free_offline_ios_command_reference_for/</comments>
+      <pubDate>Sun, 06 Dec 2026 17:11:32 +0000</pubDate>
+      <dc:creator>u/Mental_Relief_2520</dc:creator>
+      <description>Hi all,
+
+I'm a network guy from Germany and over the last months I built a small app called ConfT. It's free, no ads, no tracking, no account – everything runs offline on the device.
+
+What it does:
+
+- ~250 IOS commands in 20 topics (VLANs, STP, OSPF, EIGRP, ACLs, NAT, SSH, port security, …), each with syntax, example and *when* you'd actually use it
+
+- "Explain config": paste a running-config and every line gets explained offline, unknown lines are flagged
+
+- A small terminal simulator with exercises (config modes, VLANs, interfaces, show commands)
+
+- Subnet/VLSM calculator, config generator, snippets
+
+- Side-by-side comparison of 48 common tasks across Cisco, Juniper, MikroTik, Huawei, HPE Comware, Aruba AOS-CX and FS
+
+I'd really appreciate feedback from people who use this stuff daily:
+
+- Which commands are missing that you use all the time?
+
+- Anything wrong or outdated?
+
+- What would make it useful for you in the field?
+
+App Store: https://apps.apple.com/app/id6843469728
+
+Not affiliated with Cisco. Happy to answer questions!</description>
+      <content:encoded><![CDATA[<p>Hi all,</p>
+<p>I&#x27;m a network guy from Germany and over the last months I built a small app called ConfT. It&#x27;s free, no ads, no tracking, no account – everything runs offline on the device.</p>
+<p>What it does:</p>
+<p>- ~250 IOS commands in 20 topics (VLANs, STP, OSPF, EIGRP, ACLs, NAT, SSH, port security, …), each with syntax, example and *when* you&#x27;d actually use it</p>
+<p>- &quot;Explain config&quot;: paste a running-config and every line gets explained offline, unknown lines are flagged</p>
+<p>- A small terminal simulator with exercises (config modes, VLANs, interfaces, show commands)</p>
+<p>- Subnet/VLSM calculator, config generator, snippets</p>
+<p>- Side-by-side comparison of 48 common tasks across Cisco, Juniper, MikroTik, Huawei, HPE Comware, Aruba AOS-CX and FS</p>
+<p>I&#x27;d really appreciate feedback from people who use this stuff daily:</p>
+<p>- Which commands are missing that you use all the time?</p>
+<p>- Anything wrong or outdated?</p>
+<p>- What would make it useful for you in the field?</p>
+<p>App Store: https://apps.apple.com/app/id6843469728</p>
+<p>Not affiliated with Cisco. Happy to answer questions!</p>
+<p><a href="https://www.reddit.com/r/Cisco/comments/1yef4rn/i_built_a_free_offline_ios_command_reference_for/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How much time do you spend building Cisco configurations in CCW?</title>
+      <link>https://www.reddit.com/r/Cisco/comments/1yl8s3w/how_much_time_do_you_spend_building_cisco/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Cisco/comments/1yl8s3w/how_much_time_do_you_spend_building_cisco/</guid>
+      <comments>https://www.reddit.com/r/Cisco/comments/1yl8s3w/how_much_time_do_you_spend_building_cisco/</comments>
+      <pubDate>Tue, 15 Dec 2026 05:41:35 +0000</pubDate>
+      <dc:creator>u/Live-Layer-9583</dc:creator>
+      <description>Hi everyone,
+
+I work with Cisco hardware quotations and frequently receive customer BOMs in Excel format.
+
+One of the most repetitive parts of my job is recreating these configurations in Cisco Commerce Workspace (CCW), especially when dealing with switches, routers, licenses, power supplies, stacking modules and accessories.
+
+I've been developing an internal automation tool that can:
+
+Read customer BOMs directly from Excel
+
+Read customer BOMs directly from Excel
+
+Identify hardware, accessories and licensing requirements
+
+Identify hardware, accessories and licensing requirements
+
+Automatically build configurations in CCW
+
+Automatically build configurations in CCW
+
+Detect configuration errors
+
+Detect configuration errors
+
+Compare the final configuration against the original BOM
+
+Compare the final configuration against the original BOM
+
+Reuse previously validated configurations
+
+Reuse previously validated configurations
+
+It's still under development, and I'm curious how other Cisco partners and pre-sales engineers handle this workflow.
+
+How much time do you typically spend on a complex BOM?
+
+Do you already have an internal solution for this?
+
+What part of CCW causes you the most frustration?
+
+Would automation like this be useful to your team?
+
+I'm interested in hearing your real-world experiences.</description>
+      <content:encoded><![CDATA[<p>Hi everyone,</p>
+<p>I work with Cisco hardware quotations and frequently receive customer BOMs in Excel format.</p>
+<p>One of the most repetitive parts of my job is recreating these configurations in Cisco Commerce Workspace (CCW), especially when dealing with switches, routers, licenses, power supplies, stacking modules and accessories.</p>
+<p>I&#x27;ve been developing an internal automation tool that can:</p>
+<p>Read customer BOMs directly from Excel</p>
+<p>Read customer BOMs directly from Excel</p>
+<p>Identify hardware, accessories and licensing requirements</p>
+<p>Identify hardware, accessories and licensing requirements</p>
+<p>Automatically build configurations in CCW</p>
+<p>Automatically build configurations in CCW</p>
+<p>Detect configuration errors</p>
+<p>Detect configuration errors</p>
+<p>Compare the final configuration against the original BOM</p>
+<p>Compare the final configuration against the original BOM</p>
+<p>Reuse previously validated configurations</p>
+<p>Reuse previously validated configurations</p>
+<p>It&#x27;s still under development, and I&#x27;m curious how other Cisco partners and pre-sales engineers handle this workflow.</p>
+<p>How much time do you typically spend on a complex BOM?</p>
+<p>Do you already have an internal solution for this?</p>
+<p>What part of CCW causes you the most frustration?</p>
+<p>Would automation like this be useful to your team?</p>
+<p>I&#x27;m interested in hearing your real-world experiences.</p>
+<p><a href="https://www.reddit.com/r/Cisco/comments/1yl8s3w/how_much_time_do_you_spend_building_cisco/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

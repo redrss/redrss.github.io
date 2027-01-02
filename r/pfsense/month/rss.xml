@@ -1,0 +1,484 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/PFSENSE: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/PFSENSE/top/?t=month</link>
+    <description>The highest-scoring posts on r/PFSENSE over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/PFSENSE</category>
+    <lastBuildDate>Sat, 02 Jan 2027 10:54:02 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/pfsense/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>pfSense 26.10 BETA: Call for Testing</title>
+      <link>https://www.reddit.com/r/PFSENSE/comments/1yfgiab/pfsense_2610_beta_call_for_testing/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PFSENSE/comments/1yfgiab/pfsense_2610_beta_call_for_testing/</guid>
+      <comments>https://www.reddit.com/r/PFSENSE/comments/1yfgiab/pfsense_2610_beta_call_for_testing/</comments>
+      <pubDate>Mon, 07 Dec 2026 22:25:15 +0000</pubDate>
+      <dc:creator>u/George-Netgate</dc:creator>
+      <description>Netgate® has released a public BETA of pfSense® software version 26.10, and we need your help testing it.
+
+This is a milestone release: pfSense CE software and pfSense Plus software are now unified into a single release, with the full feature set included. Everyone gets one release and one upgrade path.
+
+Along with more than 100 fixes and enhancements, 26.10 brings:
+
+FreeBSD pkgbase - The base OS is now split into many small packages. The FreeBSD pkg utility can update each one individually, as needed. When a security issue affects one component, only that component needs an update. A whole new OS build is no longer required.
+
+Kea is the default DHCP server - New installations now use Kea as the DHCP server backend. Systems that use ISC DHCP keep using it after upgrading to 26.10.
+
+IKEv1 is deprecated - pfSense 26.10 is the last release to include IPsec IKEv1. IKEv2 is more secure and more capable, and nearly every maintained IPsec implementation supports it. If any of your tunnels still use IKEv1, now is the time to move them to IKEv2.
+
+The 26.10 Release Notes have the full details.
+
+This is beta software, and it isn't ready for production. You may encounter some rough edges. Finding them is why we need you. We encourage you to test it in a lab, on a spare system, or in a virtual machine. For the best experience and to avoid potential disruptions, please do not use it on a production firewall.
+
+Before upgrading, read the Pre-Upgrade Tasks in the Upgrade Guide. Follow every precaution in the guide, not only the most critical ones. Also save a backup of your configuration first. The Backup and Recovery documentation explains how.
+
+Existing pfSense Plus and pfSense CE installations can both upgrade directly to the 26.10 BETA from the web interface:
+
+Navigate to System &gt; Update
+
+Navigate to System &gt; Update
+
+Set Branch to pfSense 26.10 (beta)
+
+Set Branch to pfSense 26.10 (beta)
+
+Click Confirm
+
+Click Confirm
+
+If the upgrade runs into trouble, Troubleshooting Upgrades has the current workarounds.
+
+Focus your testing on the features that matter most or are unique in your deployment. Report issues in the matching category of the Netgate Forum. We may ask you for more detail, or ask you to open a bug at redmine.pfsense.org.
+
+The most useful reports include console error messages, full PHP errors, your configuration file (sanitized if needed), and the relevant parts of the text dump. A full text dump can contain sensitive information, so review it before posting.
+
+Thank you to everyone who tests this BETA. Your reports make pfSense software better for all its users.</description>
+      <content:encoded><![CDATA[<p>Netgate® has released a public BETA of pfSense® software version 26.10, and we need your help testing it.</p>
+<p>This is a milestone release: pfSense CE software and pfSense Plus software are now unified into a single release, with the full feature set included. Everyone gets one release and one upgrade path.</p>
+<p>Along with more than 100 fixes and enhancements, 26.10 brings:</p>
+<p>FreeBSD pkgbase - The base OS is now split into many small packages. The FreeBSD pkg utility can update each one individually, as needed. When a security issue affects one component, only that component needs an update. A whole new OS build is no longer required.</p>
+<p>Kea is the default DHCP server - New installations now use Kea as the DHCP server backend. Systems that use ISC DHCP keep using it after upgrading to 26.10.</p>
+<p>IKEv1 is deprecated - pfSense 26.10 is the last release to include IPsec IKEv1. IKEv2 is more secure and more capable, and nearly every maintained IPsec implementation supports it. If any of your tunnels still use IKEv1, now is the time to move them to IKEv2.</p>
+<p>The 26.10 Release Notes have the full details.</p>
+<p>This is beta software, and it isn&#x27;t ready for production. You may encounter some rough edges. Finding them is why we need you. We encourage you to test it in a lab, on a spare system, or in a virtual machine. For the best experience and to avoid potential disruptions, please do not use it on a production firewall.</p>
+<p>Before upgrading, read the Pre-Upgrade Tasks in the Upgrade Guide. Follow every precaution in the guide, not only the most critical ones. Also save a backup of your configuration first. The Backup and Recovery documentation explains how.</p>
+<p>Existing pfSense Plus and pfSense CE installations can both upgrade directly to the 26.10 BETA from the web interface:</p>
+<p>Navigate to System &gt; Update</p>
+<p>Navigate to System &gt; Update</p>
+<p>Set Branch to pfSense 26.10 (beta)</p>
+<p>Set Branch to pfSense 26.10 (beta)</p>
+<p>Click Confirm</p>
+<p>Click Confirm</p>
+<p>If the upgrade runs into trouble, Troubleshooting Upgrades has the current workarounds.</p>
+<p>Focus your testing on the features that matter most or are unique in your deployment. Report issues in the matching category of the Netgate Forum. We may ask you for more detail, or ask you to open a bug at redmine.pfsense.org.</p>
+<p>The most useful reports include console error messages, full PHP errors, your configuration file (sanitized if needed), and the relevant parts of the text dump. A full text dump can contain sensitive information, so review it before posting.</p>
+<p>Thank you to everyone who tests this BETA. Your reports make pfSense software better for all its users.</p>
+<p><a href="https://www.reddit.com/r/PFSENSE/comments/1yfgiab/pfsense_2610_beta_call_for_testing/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Netgate 6100: great firewall, shame about the expiry date</title>
+      <link>https://www.reddit.com/r/PFSENSE/comments/1yunwre/netgate_6100_great_firewall_shame_about_the/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PFSENSE/comments/1yunwre/netgate_6100_great_firewall_shame_about_the/</guid>
+      <comments>https://www.reddit.com/r/PFSENSE/comments/1yunwre/netgate_6100_great_firewall_shame_about_the/</comments>
+      <pubDate>Sun, 27 Dec 2026 08:57:09 +0000</pubDate>
+      <dc:creator>u/Hugo-99</dc:creator>
+      <description>The soldered eMMC in my Netgate 6100 died. Whole network down. Support's verdict: not replaceable, please add an NVMe drive - will work if you are lucky and the controller doesnt die.
+
+Bravo, Netgate. Excellent software, bet entirely on a soldered flash chip, in a box that runs 24/7 and writes logs. A race car on bicycle tires, and the tires are welded on. shame on you.
+
+My 6100 now runs from a no-name USB stick, which makes that stick the most reliable storage in the whole appliance. Maybe consider it for the next hardware revision?</description>
+      <content:encoded><![CDATA[<p>The soldered eMMC in my Netgate 6100 died. Whole network down. Support&#x27;s verdict: not replaceable, please add an NVMe drive - will work if you are lucky and the controller doesnt die.</p>
+<p>Bravo, Netgate. Excellent software, bet entirely on a soldered flash chip, in a box that runs 24/7 and writes logs. A race car on bicycle tires, and the tires are welded on. shame on you.</p>
+<p>My 6100 now runs from a no-name USB stick, which makes that stick the most reliable storage in the whole appliance. Maybe consider it for the next hardware revision?</p>
+<p><a href="https://www.reddit.com/r/PFSENSE/comments/1yunwre/netgate_6100_great_firewall_shame_about_the/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>PHP 8.6.1 and pfSense</title>
+      <link>https://www.reddit.com/r/PFSENSE/comments/1yn53te/php_861_and_pfsense/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PFSENSE/comments/1yn53te/php_861_and_pfsense/</guid>
+      <comments>https://www.reddit.com/r/PFSENSE/comments/1yn53te/php_861_and_pfsense/</comments>
+      <pubDate>Thu, 17 Dec 2026 15:17:25 +0000</pubDate>
+      <dc:creator>u/HazarJast</dc:creator>
+      <description>PHP 8.6.1 is out and patches some critical vulnerabilities but for the most part it would seem the immediate risk to pfSense is low.
+
+The PHP security team noted that the critical vulnerabilities in the December 17 release require non-default configurations or uncommon setups. Specifically, pfSense's architecture avoids the primary attack vectors: [1]
+
+No Apache mod_php: Two of the five critical CVEs (CVE-2026-151113 and CVE-2026-150630) target apache2handler. pfSense runs nginx with PHP-FPM, making it completely immune to Apache handler flaws. [1, 2]
+
+No Apache mod_php: Two of the five critical CVEs (CVE-2026-151113 and CVE-2026-150630) target apache2handler. pfSense runs nginx with PHP-FPM, making it completely immune to Apache handler flaws. [1, 2]
+
+No MySQL/Firebird or Legacy Charsets: The critical SQL injection (CVE-2026-151070) and command injection (CVE-2026-128988) flaws require specific legacy multi-byte character sets (like gb18030) or mysqlnd, which pfSense's web configurator does not use.
+
+No MySQL/Firebird or Legacy Charsets: The critical SQL injection (CVE-2026-151070) and command injection (CVE-2026-128988) flaws require specific legacy multi-byte character sets (like gb18030) or mysqlnd, which pfSense's web configurator does not use.
+
+Network Isolation: By default, the pfSense web GUI is only reachable from the LAN and the Captive Portal is disabled. Unless you have exposed your GUI to the WAN or run an open Captive Portal for untrusted guests, an attacker cannot reach the PHP interpreter to trigger remaining DoS or memory issues. [1]
+
+A list of remediations contained in PHP 8.6.1 can be found below:
+
+CVEs Patched in PHP 8.6.1 (Dec 17, 2026)
+
+Critical (5)
+
+CVE-2026-151070 (CVSS 9.3): SQL injection via string escaping bypass in ext/mysqlnd (gb18030 charset).
+
+CVE-2026-151070 (CVSS 9.3): SQL injection via string escaping bypass in ext/mysqlnd (gb18030 charset).
+
+CVE-2026-151113 (CVSS 9.2): Use-after-free in apache2handler (mod_php) during internal redirects/malformed multipart requests.
+
+CVE-2026-151113 (CVSS 9.2): Use-after-free in apache2handler (mod_php) during internal redirects/malformed multipart requests.
+
+CVE-2026-150630 (CVSS 9.2): Memory corruption in apache2handler (mod_php) after script abortion via virtual() or SSI.
+
+CVE-2026-150630 (CVSS 9.2): Memory corruption in apache2handler (mod_php) after script abortion via virtual() or SSI.
+
+CVE-2026-150691 (CVSS 9.2): OPcache JIT memory corruption via reused stale shared-memory pointers.
+
+CVE-2026-150691 (CVSS 9.2): OPcache JIT memory corruption via reused stale shared-memory pointers.
+
+CVE-2026-128988 (CVSS 9.2): Command injection via shell escaping bypass with legacy charsets in ext/standard. [1, 2, 3]
+
+CVE-2026-128988 (CVSS 9.2): Command injection via shell escaping bypass with legacy charsets in ext/standard. [1, 2, 3]
+
+High (3)
+
+CVE-2024-8928 (CVSS 8.7): Disk exhaustion from temporary files left after aborted requests.
+
+CVE-2024-8928 (CVSS 8.7): Disk exhaustion from temporary files left after aborted requests.
+
+CVE-2026-150185 (CVSS 8.7): Shell / ZTS vulnerability.
+
+CVE-2026-150185 (CVSS 8.7): Shell / ZTS vulnerability.
+
+CVE-2026-150739 (CVSS 8.2): Denial of service via unbounded loop in DateTimeZone::getTransitions(). [1, 2]
+
+CVE-2026-150739 (CVSS 8.2): Denial of service via unbounded loop in DateTimeZone::getTransitions(). [1, 2]
+
+Medium (7)
+
+Includes memory and information-leak issues such as ext/mysqlnd over-reads, ext/pdo_firebird uninitialized memory reads, ext/soap recursive schema/WSDL exhaustion, ext/session path disclosure, ext/opcache type confusion, and an FPM sample status page XSS. [1, 2, 3, 4]</description>
+      <content:encoded><![CDATA[<p>PHP 8.6.1 is out and patches some critical vulnerabilities but for the most part it would seem the immediate risk to pfSense is low.</p>
+<p>The PHP security team noted that the critical vulnerabilities in the December 17 release require non-default configurations or uncommon setups. Specifically, pfSense&#x27;s architecture avoids the primary attack vectors: [1]</p>
+<p>No Apache mod_php: Two of the five critical CVEs (CVE-2026-151113 and CVE-2026-150630) target apache2handler. pfSense runs nginx with PHP-FPM, making it completely immune to Apache handler flaws. [1, 2]</p>
+<p>No Apache mod_php: Two of the five critical CVEs (CVE-2026-151113 and CVE-2026-150630) target apache2handler. pfSense runs nginx with PHP-FPM, making it completely immune to Apache handler flaws. [1, 2]</p>
+<p>No MySQL/Firebird or Legacy Charsets: The critical SQL injection (CVE-2026-151070) and command injection (CVE-2026-128988) flaws require specific legacy multi-byte character sets (like gb18030) or mysqlnd, which pfSense&#x27;s web configurator does not use.</p>
+<p>No MySQL/Firebird or Legacy Charsets: The critical SQL injection (CVE-2026-151070) and command injection (CVE-2026-128988) flaws require specific legacy multi-byte character sets (like gb18030) or mysqlnd, which pfSense&#x27;s web configurator does not use.</p>
+<p>Network Isolation: By default, the pfSense web GUI is only reachable from the LAN and the Captive Portal is disabled. Unless you have exposed your GUI to the WAN or run an open Captive Portal for untrusted guests, an attacker cannot reach the PHP interpreter to trigger remaining DoS or memory issues. [1]</p>
+<p>A list of remediations contained in PHP 8.6.1 can be found below:</p>
+<p>CVEs Patched in PHP 8.6.1 (Dec 17, 2026)</p>
+<p>Critical (5)</p>
+<p>CVE-2026-151070 (CVSS 9.3): SQL injection via string escaping bypass in ext/mysqlnd (gb18030 charset).</p>
+<p>CVE-2026-151070 (CVSS 9.3): SQL injection via string escaping bypass in ext/mysqlnd (gb18030 charset).</p>
+<p>CVE-2026-151113 (CVSS 9.2): Use-after-free in apache2handler (mod_php) during internal redirects/malformed multipart requests.</p>
+<p>CVE-2026-151113 (CVSS 9.2): Use-after-free in apache2handler (mod_php) during internal redirects/malformed multipart requests.</p>
+<p>CVE-2026-150630 (CVSS 9.2): Memory corruption in apache2handler (mod_php) after script abortion via virtual() or SSI.</p>
+<p>CVE-2026-150630 (CVSS 9.2): Memory corruption in apache2handler (mod_php) after script abortion via virtual() or SSI.</p>
+<p>CVE-2026-150691 (CVSS 9.2): OPcache JIT memory corruption via reused stale shared-memory pointers.</p>
+<p>CVE-2026-150691 (CVSS 9.2): OPcache JIT memory corruption via reused stale shared-memory pointers.</p>
+<p>CVE-2026-128988 (CVSS 9.2): Command injection via shell escaping bypass with legacy charsets in ext/standard. [1, 2, 3]</p>
+<p>CVE-2026-128988 (CVSS 9.2): Command injection via shell escaping bypass with legacy charsets in ext/standard. [1, 2, 3]</p>
+<p>High (3)</p>
+<p>CVE-2024-8928 (CVSS 8.7): Disk exhaustion from temporary files left after aborted requests.</p>
+<p>CVE-2024-8928 (CVSS 8.7): Disk exhaustion from temporary files left after aborted requests.</p>
+<p>CVE-2026-150185 (CVSS 8.7): Shell / ZTS vulnerability.</p>
+<p>CVE-2026-150185 (CVSS 8.7): Shell / ZTS vulnerability.</p>
+<p>CVE-2026-150739 (CVSS 8.2): Denial of service via unbounded loop in DateTimeZone::getTransitions(). [1, 2]</p>
+<p>CVE-2026-150739 (CVSS 8.2): Denial of service via unbounded loop in DateTimeZone::getTransitions(). [1, 2]</p>
+<p>Medium (7)</p>
+<p>Includes memory and information-leak issues such as ext/mysqlnd over-reads, ext/pdo_firebird uninitialized memory reads, ext/soap recursive schema/WSDL exhaustion, ext/session path disclosure, ext/opcache type confusion, and an FPM sample status page XSS. [1, 2, 3, 4]</p>
+<p><a href="https://www.reddit.com/r/PFSENSE/comments/1yn53te/php_861_and_pfsense/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Netgate in 2026: A Year of Upstream Work in FreeBSD and VPP</title>
+      <link>https://www.reddit.com/r/PFSENSE/comments/1ys9730/netgate_in_2026_a_year_of_upstream_work_in/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PFSENSE/comments/1ys9730/netgate_in_2026_a_year_of_upstream_work_in/</guid>
+      <comments>https://www.reddit.com/r/PFSENSE/comments/1ys9730/netgate_in_2026_a_year_of_upstream_work_in/</comments>
+      <pubDate>Thu, 24 Dec 2026 01:07:40 +0000</pubDate>
+      <dc:creator>u/grahamperrin</dc:creator>
+      <description>Our customers pay for all of it. …
+
+Our customers pay for all of it. …
+
+Jim Thompson's closing words:
+
+This is how open source is supposed to work.
+
+This is how open source is supposed to work.
+
+Damned right.</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/netgate-in-2026-a-year-of-upstream-work-in-freebsd-and-vpp-v0-MeZOls6KhJDN8qcqSKXZC7p0cYLIhyez2Ug0n_YT4W8.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=f9b4dcba1ecbcb9e5293c68a7000a7621d206914" alt="Netgate in 2026: A Year of Upstream Work in FreeBSD and VPP"></p>
+<p>Our customers pay for all of it. …</p>
+<p>Our customers pay for all of it. …</p>
+<p>Jim Thompson&#x27;s closing words:</p>
+<p>This is how open source is supposed to work.</p>
+<p>This is how open source is supposed to work.</p>
+<p>Damned right.</p>
+<p><a href="https://www.reddit.com/r/PFSENSE/comments/1ys9730/netgate_in_2026_a_year_of_upstream_work_in/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/netgate-in-2026-a-year-of-upstream-work-in-freebsd-and-vpp-v0-MeZOls6KhJDN8qcqSKXZC7p0cYLIhyez2Ug0n_YT4W8.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=f9b4dcba1ecbcb9e5293c68a7000a7621d206914" length="0" type="image/png"/>
+      <media:content url="https://external-preview.redd.it/netgate-in-2026-a-year-of-upstream-work-in-freebsd-and-vpp-v0-MeZOls6KhJDN8qcqSKXZC7p0cYLIhyez2Ug0n_YT4W8.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=f9b4dcba1ecbcb9e5293c68a7000a7621d206914" medium="image" type="image/png"/>
+      <media:thumbnail url="https://external-preview.redd.it/netgate-in-2026-a-year-of-upstream-work-in-freebsd-and-vpp-v0-MeZOls6KhJDN8qcqSKXZC7p0cYLIhyez2Ug0n_YT4W8.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=f9b4dcba1ecbcb9e5293c68a7000a7621d206914"/>
+    </item>
+    <item>
+      <title>Question about updates in [free] 26.10 and later.</title>
+      <link>https://www.reddit.com/r/PFSENSE/comments/1ygxo8t/question_about_updates_in_free_2610_and_later/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PFSENSE/comments/1ygxo8t/question_about_updates_in_free_2610_and_later/</guid>
+      <comments>https://www.reddit.com/r/PFSENSE/comments/1ygxo8t/question_about_updates_in_free_2610_and_later/</comments>
+      <pubDate>Wed, 09 Dec 2026 18:50:07 +0000</pubDate>
+      <dc:creator>u/JoeB-</dc:creator>
+      <category>RESOLVED</category>
+      <description>I am not a professional network engineer and have been using pfSense CE for ~10 years at home.  As a simple home user, I have gotten by fine with CE.  It has been rock solid running bare-metal on three hardware platforms.  I now run 2.9.x as a Proxmox VM on a Lanner NCA-1515A network appliance that I picked up recently.
+
+My question is simple...
+
+After the merger of CE &amp; Plus, will all dot-updates (e.g. 26.x to 26.x) require a full reinstall, or only major version upgrades (e.g. 26.x to 27.x)?
+
+EDIT:  FWIW, my question concerns only using the unified (CE &amp; Plus) release for free like current CE.</description>
+      <content:encoded><![CDATA[<p>I am not a professional network engineer and have been using pfSense CE for ~10 years at home.  As a simple home user, I have gotten by fine with CE.  It has been rock solid running bare-metal on three hardware platforms.  I now run 2.9.x as a Proxmox VM on a Lanner NCA-1515A network appliance that I picked up recently.</p>
+<p>My question is simple...</p>
+<p>After the merger of CE &amp; Plus, will all dot-updates (e.g. 26.x to 26.x) require a full reinstall, or only major version upgrades (e.g. 26.x to 27.x)?</p>
+<p>EDIT:  FWIW, my question concerns only using the unified (CE &amp; Plus) release for free like current CE.</p>
+<p><a href="https://www.reddit.com/r/PFSENSE/comments/1ygxo8t/question_about_updates_in_free_2610_and_later/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Do i really need the licensed version.</title>
+      <link>https://www.reddit.com/r/PFSENSE/comments/1ye1cfo/do_i_really_need_the_licensed_version/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PFSENSE/comments/1ye1cfo/do_i_really_need_the_licensed_version/</guid>
+      <comments>https://www.reddit.com/r/PFSENSE/comments/1ye1cfo/do_i_really_need_the_licensed_version/</comments>
+      <pubDate>Sun, 06 Dec 2026 04:43:58 +0000</pubDate>
+      <dc:creator>u/maverikh</dc:creator>
+      <category>Question/Support</category>
+      <description>I use PFSense 2.9.2 currently. Im trying to decide if i should spend the $$$ for a netgate official license.
+
+I feel like not knowing what I would gain is an clear indicator that I don't need the licensed version. I'm mostly concerned with CVE security updates.</description>
+      <content:encoded><![CDATA[<p>I use PFSense 2.9.2 currently. Im trying to decide if i should spend the $$$ for a netgate official license.</p>
+<p>I feel like not knowing what I would gain is an clear indicator that I don&#x27;t need the licensed version. I&#x27;m mostly concerned with CVE security updates.</p>
+<p><a href="https://www.reddit.com/r/PFSENSE/comments/1ye1cfo/do_i_really_need_the_licensed_version/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>pfSense Plus 26.07.1-RELEASE: Ipsec post-quantum crypto</title>
+      <link>https://www.reddit.com/r/PFSENSE/comments/1yev49o/pfsense_plus_26071release_ipsec_postquantum_crypto/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PFSENSE/comments/1yev49o/pfsense_plus_26071release_ipsec_postquantum_crypto/</guid>
+      <comments>https://www.reddit.com/r/PFSENSE/comments/1yev49o/pfsense_plus_26071release_ipsec_postquantum_crypto/</comments>
+      <pubDate>Mon, 07 Dec 2026 05:31:04 +0000</pubDate>
+      <dc:creator>u/platapusdog</dc:creator>
+      <category>Question/Support</category>
+      <description>Hi Folks,
+
+I had a look on the forums and couldn't find an answer so figured I would try here.
+
+I use Ipsec and am looking to update my IPsec config to use post-quantum key exchange. I couldn't find ML-KEM (ala RFC 9370 additional key exchanges) in the IPsec GUI.
+
+If I am understanding this correctly the included strongSwan package (strongSwan swanctl 6.1.0) supports it, but the Pfsense UI does not. I want to avoid hacking together a custom strongSwan config manually since pfSense will just overwrite it on reload.
+
+Questions
+
+Is hybrid ML-KEM support (likeecp384-ke1_mlkem768orke1_mlkem102) on the roadmap for the IPsec GUI? If there's a Redmine ticket open for this (I couldn't find one but I'd love a link if there is one already
+
+Is hybrid ML-KEM support (likeecp384-ke1_mlkem768orke1_mlkem102) on the roadmap for the IPsec GUI? If there's a Redmine ticket open for this (I couldn't find one but I'd love a link if there is one already
+
+In the meantime, is there any supported way to tack an additional key exchange onto a mobile Phase 1 tunnel so that it actually survives service reloads and upgrades?
+
+In the meantime, is there any supported way to tack an additional key exchange onto a mobile Phase 1 tunnel so that it actually survives service reloads and upgrades?
+
+Thanks in advance!
+
+Here is my setup for context.
+
+Netgate 4200 running pfSense Plus 26.07.1-RELEASE
+
+Netgate 4200 running pfSense Plus 26.07.1-RELEASE
+
+Stock strongSwan (strongSwan swanctl 6.1.0 and OpenSSL 3.5.7 9 Jun 2026 (Library: OpenSSL 3.5.7 9 Jun 2026)
+
+Stock strongSwan (strongSwan swanctl 6.1.0 and OpenSSL 3.5.7 9 Jun 2026 (Library: OpenSSL 3.5.7 9 Jun 2026)
+
+iOS/iPadOS IKEv2 mobile clients using certificate auth
+
+iOS/iPadOS IKEv2 mobile clients using certificate auth
+
+Currently running AES-256-GCM, PRF SHA-256, DH 19 (ECP-256), and PFS 19 (working on bumping this up to ECP-384 / SHA-384 / P-384 certs in the meantime)
+
+Currently running AES-256-GCM, PRF SHA-256, DH 19 (ECP-256), and PFS 19 (working on bumping this up to ECP-384 / SHA-384 / P-384 certs in the meantime)
+
+What I've found so far:
+
+The underlying strongSwan build already has ML-KEM support compiled in. Running swanctl --list-algs lists ML_KEM_512[openssl], ML_KEM_768[openssl], and ML_KEM_1024[openssl] under ke:.
+
+The underlying strongSwan build already has ML-KEM support compiled in. Running swanctl --list-algs lists ML_KEM_512[openssl], ML_KEM_768[openssl], and ML_KEM_1024[openssl] under ke:.
+
+It's not exposed in the web interface. Checking print_r($p1_dhgroups) from ipse.inc shows it stops at group 32 (Curve448), with nothing for groups 35-37 or additional key exchanges likeke1. Grepping forml.?kem|kyber|ke1_|additional.?key across /etc/inc/ipsec.inc, vpn_ipsec_phase1.php, and vpn_ipsec_phase2.phpcomes up empty.
+
+It's not exposed in the web interface. Checking print_r($p1_dhgroups) from ipse.inc shows it stops at group 32 (Curve448), with nothing for groups 35-37 or additional key exchanges likeke1. Grepping forml.?kem|kyber|ke1_|additional.?key across /etc/inc/ipsec.inc, vpn_ipsec_phase1.php, and vpn_ipsec_phase2.phpcomes up empty.</description>
+      <content:encoded><![CDATA[<p>Hi Folks,</p>
+<p>I had a look on the forums and couldn&#x27;t find an answer so figured I would try here.</p>
+<p>I use Ipsec and am looking to update my IPsec config to use post-quantum key exchange. I couldn&#x27;t find ML-KEM (ala RFC 9370 additional key exchanges) in the IPsec GUI.</p>
+<p>If I am understanding this correctly the included strongSwan package (strongSwan swanctl 6.1.0) supports it, but the Pfsense UI does not. I want to avoid hacking together a custom strongSwan config manually since pfSense will just overwrite it on reload.</p>
+<p>Questions</p>
+<p>Is hybrid ML-KEM support (likeecp384-ke1_mlkem768orke1_mlkem102) on the roadmap for the IPsec GUI? If there&#x27;s a Redmine ticket open for this (I couldn&#x27;t find one but I&#x27;d love a link if there is one already</p>
+<p>Is hybrid ML-KEM support (likeecp384-ke1_mlkem768orke1_mlkem102) on the roadmap for the IPsec GUI? If there&#x27;s a Redmine ticket open for this (I couldn&#x27;t find one but I&#x27;d love a link if there is one already</p>
+<p>In the meantime, is there any supported way to tack an additional key exchange onto a mobile Phase 1 tunnel so that it actually survives service reloads and upgrades?</p>
+<p>In the meantime, is there any supported way to tack an additional key exchange onto a mobile Phase 1 tunnel so that it actually survives service reloads and upgrades?</p>
+<p>Thanks in advance!</p>
+<p>Here is my setup for context.</p>
+<p>Netgate 4200 running pfSense Plus 26.07.1-RELEASE</p>
+<p>Netgate 4200 running pfSense Plus 26.07.1-RELEASE</p>
+<p>Stock strongSwan (strongSwan swanctl 6.1.0 and OpenSSL 3.5.7 9 Jun 2026 (Library: OpenSSL 3.5.7 9 Jun 2026)</p>
+<p>Stock strongSwan (strongSwan swanctl 6.1.0 and OpenSSL 3.5.7 9 Jun 2026 (Library: OpenSSL 3.5.7 9 Jun 2026)</p>
+<p>iOS/iPadOS IKEv2 mobile clients using certificate auth</p>
+<p>iOS/iPadOS IKEv2 mobile clients using certificate auth</p>
+<p>Currently running AES-256-GCM, PRF SHA-256, DH 19 (ECP-256), and PFS 19 (working on bumping this up to ECP-384 / SHA-384 / P-384 certs in the meantime)</p>
+<p>Currently running AES-256-GCM, PRF SHA-256, DH 19 (ECP-256), and PFS 19 (working on bumping this up to ECP-384 / SHA-384 / P-384 certs in the meantime)</p>
+<p>What I&#x27;ve found so far:</p>
+<p>The underlying strongSwan build already has ML-KEM support compiled in. Running swanctl --list-algs lists ML_KEM_512[openssl], ML_KEM_768[openssl], and ML_KEM_1024[openssl] under ke:.</p>
+<p>The underlying strongSwan build already has ML-KEM support compiled in. Running swanctl --list-algs lists ML_KEM_512[openssl], ML_KEM_768[openssl], and ML_KEM_1024[openssl] under ke:.</p>
+<p>It&#x27;s not exposed in the web interface. Checking print_r($p1_dhgroups) from ipse.inc shows it stops at group 32 (Curve448), with nothing for groups 35-37 or additional key exchanges likeke1. Grepping forml.?kem|kyber|ke1_|additional.?key across /etc/inc/ipsec.inc, vpn_ipsec_phase1.php, and vpn_ipsec_phase2.phpcomes up empty.</p>
+<p>It&#x27;s not exposed in the web interface. Checking print_r($p1_dhgroups) from ipse.inc shows it stops at group 32 (Curve448), with nothing for groups 35-37 or additional key exchanges likeke1. Grepping forml.?kem|kyber|ke1_|additional.?key across /etc/inc/ipsec.inc, vpn_ipsec_phase1.php, and vpn_ipsec_phase2.phpcomes up empty.</p>
+<p><a href="https://www.reddit.com/r/PFSENSE/comments/1yev49o/pfsense_plus_26071release_ipsec_postquantum_crypto/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>PHP updates?</title>
+      <link>https://www.reddit.com/r/PFSENSE/comments/1ysob06/php_updates/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PFSENSE/comments/1ysob06/php_updates/</guid>
+      <comments>https://www.reddit.com/r/PFSENSE/comments/1ysob06/php_updates/</comments>
+      <pubDate>Thu, 24 Dec 2026 15:33:16 +0000</pubDate>
+      <dc:creator>u/rh681</dc:creator>
+      <category>Question/Support</category>
+      <description>It seems there are a variety of PHP updates we can perform from the CLI.  Should these be done?
+
+pfSense-repoc: 20261202.160014 -&gt; 20261221.183529 [pfSense]
+
+php85: 8.5.13 -&gt; 8.5.14 [pfSense]
+
+php85-bcmath: 8.5.13 -&gt; 8.5.14 [pfSense]
+
+php85-bz2: 8.5.13 -&gt; 8.5.14 [pfSense]
+
+php85-ctype: 8.5.13 -&gt; 8.5.14 [pfSense]
+
+php85-curl: 8.5.13 -&gt; 8.5.14 [pfSense]
+
+php85-dom: 8.5.13 -&gt; 8.5.14 [pfSense]
+
+php85-filter: 8.5.13 -&gt; 8.5.14 [pfSense]
+
+php85-ftp: 8.5.13 -&gt; 8.5.14 [pfSense]
+
+php85-gettext: 8.5.13 -&gt; 8.5.14 [pfSense]
+
+php85-gmp: 8.5.13 -&gt; 8.5.14 [pfSense]
+
+php85-intl: 8.5.13 -&gt; 8.5.14 [pfSense]
+
+php85-ldap: 8.5.13 -&gt; 8.5.14 [pfSense]
+
+php85-mbstring: 8.5.13 -&gt; 8.5.14 [pfSense]
+
+php85-pcntl: 8.5.13 -&gt; 8.5.14 [pfSense]
+
+php85-pdo: 8.5.13 -&gt; 8.5.14 [pfSense]
+
+php85-pdo_sqlite: 8.5.13 -&gt; 8.5.14 [pfSense]
+
+php85-posix: 8.5.13 -&gt; 8.5.14 [pfSense]
+
+php85-readline: 8.5.13 -&gt; 8.5.14 [pfSense]
+
+php85-session: 8.5.13 -&gt; 8.5.14 [pfSense]
+
+php85-shmop: 8.5.13 -&gt; 8.5.14 [pfSense]
+
+php85-simplexml: 8.5.13 -&gt; 8.5.14 [pfSense]
+
+php85-sockets: 8.5.13 -&gt; 8.5.14 [pfSense]
+
+php85-sqlite3: 8.5.13 -&gt; 8.5.14 [pfSense]
+
+php85-sysvmsg: 8.5.13 -&gt; 8.5.14 [pfSense]
+
+php85-sysvsem: 8.5.13 -&gt; 8.5.14 [pfSense]
+
+php85-sysvshm: 8.5.13 -&gt; 8.5.14 [pfSense]
+
+php85-tokenizer: 8.5.13 -&gt; 8.5.14 [pfSense]
+
+php85-xml: 8.5.13 -&gt; 8.5.14 [pfSense]
+
+php85-xmlreader: 8.5.13 -&gt; 8.5.14 [pfSense]
+
+php85-xmlwriter: 8.5.13 -&gt; 8.5.14 [pfSense]
+
+php85-zlib: 8.5.13 -&gt; 8.5.14 [pfSense]</description>
+      <content:encoded><![CDATA[<p>It seems there are a variety of PHP updates we can perform from the CLI.  Should these be done?</p>
+<p>pfSense-repoc: 20261202.160014 -&gt; 20261221.183529 [pfSense]</p>
+<p>php85: 8.5.13 -&gt; 8.5.14 [pfSense]</p>
+<p>php85-bcmath: 8.5.13 -&gt; 8.5.14 [pfSense]</p>
+<p>php85-bz2: 8.5.13 -&gt; 8.5.14 [pfSense]</p>
+<p>php85-ctype: 8.5.13 -&gt; 8.5.14 [pfSense]</p>
+<p>php85-curl: 8.5.13 -&gt; 8.5.14 [pfSense]</p>
+<p>php85-dom: 8.5.13 -&gt; 8.5.14 [pfSense]</p>
+<p>php85-filter: 8.5.13 -&gt; 8.5.14 [pfSense]</p>
+<p>php85-ftp: 8.5.13 -&gt; 8.5.14 [pfSense]</p>
+<p>php85-gettext: 8.5.13 -&gt; 8.5.14 [pfSense]</p>
+<p>php85-gmp: 8.5.13 -&gt; 8.5.14 [pfSense]</p>
+<p>php85-intl: 8.5.13 -&gt; 8.5.14 [pfSense]</p>
+<p>php85-ldap: 8.5.13 -&gt; 8.5.14 [pfSense]</p>
+<p>php85-mbstring: 8.5.13 -&gt; 8.5.14 [pfSense]</p>
+<p>php85-pcntl: 8.5.13 -&gt; 8.5.14 [pfSense]</p>
+<p>php85-pdo: 8.5.13 -&gt; 8.5.14 [pfSense]</p>
+<p>php85-pdo_sqlite: 8.5.13 -&gt; 8.5.14 [pfSense]</p>
+<p>php85-posix: 8.5.13 -&gt; 8.5.14 [pfSense]</p>
+<p>php85-readline: 8.5.13 -&gt; 8.5.14 [pfSense]</p>
+<p>php85-session: 8.5.13 -&gt; 8.5.14 [pfSense]</p>
+<p>php85-shmop: 8.5.13 -&gt; 8.5.14 [pfSense]</p>
+<p>php85-simplexml: 8.5.13 -&gt; 8.5.14 [pfSense]</p>
+<p>php85-sockets: 8.5.13 -&gt; 8.5.14 [pfSense]</p>
+<p>php85-sqlite3: 8.5.13 -&gt; 8.5.14 [pfSense]</p>
+<p>php85-sysvmsg: 8.5.13 -&gt; 8.5.14 [pfSense]</p>
+<p>php85-sysvsem: 8.5.13 -&gt; 8.5.14 [pfSense]</p>
+<p>php85-sysvshm: 8.5.13 -&gt; 8.5.14 [pfSense]</p>
+<p>php85-tokenizer: 8.5.13 -&gt; 8.5.14 [pfSense]</p>
+<p>php85-xml: 8.5.13 -&gt; 8.5.14 [pfSense]</p>
+<p>php85-xmlreader: 8.5.13 -&gt; 8.5.14 [pfSense]</p>
+<p>php85-xmlwriter: 8.5.13 -&gt; 8.5.14 [pfSense]</p>
+<p>php85-zlib: 8.5.13 -&gt; 8.5.14 [pfSense]</p>
+<p><a href="https://www.reddit.com/r/PFSENSE/comments/1ysob06/php_updates/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I built a self-hosted 3D map of my network from ntopng and pfSense's firewall log, with the firewall and DNS blocking drawn on it (open source)</title>
+      <link>https://www.reddit.com/r/PFSENSE/comments/1ydq0gj/i_built_a_selfhosted_3d_map_of_my_network_from/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PFSENSE/comments/1ydq0gj/i_built_a_selfhosted_3d_map_of_my_network_from/</guid>
+      <comments>https://www.reddit.com/r/PFSENSE/comments/1ydq0gj/i_built_a_selfhosted_3d_map_of_my_network_from/</comments>
+      <pubDate>Sat, 05 Dec 2026 19:29:02 +0000</pubDate>
+      <dc:creator>u/Economy-Deer-2965</dc:creator>
+      <description>I built a self-hosted 3D map of my network from ntopng and pfSense's firewall log, with the firewall and DNS blocking drawn on it (open source)</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/i-built-a-self-hosted-3d-map-of-my-network-from-ntopng-and-v0-ascy1bhxds5i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=747211e16e11870196f457a903a47f246b75ce92" alt="I built a self-hosted 3D map of my network from ntopng and pfSense&#x27;s firewall log, with the firewall and DNS blocking drawn on it (open source)"></p>
+<p><a href="https://www.reddit.com/r/PFSENSE/comments/1ydq0gj/i_built_a_selfhosted_3d_map_of_my_network_from/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/i-built-a-self-hosted-3d-map-of-my-network-from-ntopng-and-v0-ascy1bhxds5i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=747211e16e11870196f457a903a47f246b75ce92" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/i-built-a-self-hosted-3d-map-of-my-network-from-ntopng-and-v0-ascy1bhxds5i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=747211e16e11870196f457a903a47f246b75ce92" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/i-built-a-self-hosted-3d-map-of-my-network-from-ntopng-and-v0-ascy1bhxds5i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=747211e16e11870196f457a903a47f246b75ce92"/>
+    </item>
+    <item>
+      <title>haproxy and post quantum cryptography</title>
+      <link>https://www.reddit.com/r/PFSENSE/comments/1ybw5ar/haproxy_and_post_quantum_cryptography/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PFSENSE/comments/1ybw5ar/haproxy_and_post_quantum_cryptography/</guid>
+      <comments>https://www.reddit.com/r/PFSENSE/comments/1ybw5ar/haproxy_and_post_quantum_cryptography/</comments>
+      <pubDate>Thu, 03 Dec 2026 14:58:57 +0000</pubDate>
+      <dc:creator>u/pixel_of_moral_decay</dc:creator>
+      <category>Question/Support</category>
+      <description>Given all the recent news.
+
+Has anyone evaluated haproxy and enforcing post quantum cryptography?  Was curious if anyone had looked at defining something beyond the defaults like https://configurator.tlsref.org/, which is a pretty solid baseline.
+
+pfsense is pretty good about modern OpenSSL, so that’s a positive.</description>
+      <content:encoded><![CDATA[<p>Given all the recent news.</p>
+<p>Has anyone evaluated haproxy and enforcing post quantum cryptography?  Was curious if anyone had looked at defining something beyond the defaults like https://configurator.tlsref.org/, which is a pretty solid baseline.</p>
+<p>pfsense is pretty good about modern OpenSSL, so that’s a positive.</p>
+<p><a href="https://www.reddit.com/r/PFSENSE/comments/1ybw5ar/haproxy_and_post_quantum_cryptography/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

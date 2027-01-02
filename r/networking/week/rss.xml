@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/networking: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/networking/top/?t=week</link>
+    <description>The highest-scoring posts on r/networking over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/networking</category>
+    <lastBuildDate>Fri, 01 Jan 2027 14:54:22 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/networking/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google Network Engineer — Python screen prep &amp; real experiences?</title>
+      <link>https://www.reddit.com/r/networking/comments/1yw7nea/google_network_engineer_python_screen_prep_real/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/networking/comments/1yw7nea/google_network_engineer_python_screen_prep_real/</guid>
+      <comments>https://www.reddit.com/r/networking/comments/1yw7nea/google_network_engineer_python_screen_prep_real/</comments>
+      <pubDate>Tue, 29 Dec 2026 05:24:35 +0000</pubDate>
+      <dc:creator>u/Suspicious-Nail8768</dc:creator>
+      <category>Routing</category>
+      <description>I am interviewing for a Google Network Engineer (GEN) role. I already passed the IP routing screen, and my next screen is a Python coding round in January. Coding is my weak spot, so I don’t know what Python or automation questions to expect. If I pass, I feel very confident about the networking loop rounds. If you come from a networking background and had automation or python interview with Google what should I study and based on your experience, could you share what this round was really like?</description>
+      <content:encoded><![CDATA[<p>I am interviewing for a Google Network Engineer (GEN) role. I already passed the IP routing screen, and my next screen is a Python coding round in January. Coding is my weak spot, so I don’t know what Python or automation questions to expect. If I pass, I feel very confident about the networking loop rounds. If you come from a networking background and had automation or python interview with Google what should I study and based on your experience, could you share what this round was really like?</p>
+<p><a href="https://www.reddit.com/r/networking/comments/1yw7nea/google_network_engineer_python_screen_prep_real/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Moving behind Cloudflare: terminate everything at the edge, or keep a layered L3–L7 design?</title>
+      <link>https://www.reddit.com/r/networking/comments/1ywgymr/moving_behind_cloudflare_terminate_everything_at/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/networking/comments/1ywgymr/moving_behind_cloudflare_terminate_everything_at/</guid>
+      <comments>https://www.reddit.com/r/networking/comments/1ywgymr/moving_behind_cloudflare_terminate_everything_at/</comments>
+      <pubDate>Tue, 29 Dec 2026 14:11:02 +0000</pubDate>
+      <dc:creator>u/Rb6795</dc:creator>
+      <category>Design</category>
+      <description>I recently inherited a network security role from my predecessor. Because of the recent wave of AI-driven attacks, we've been mandated to move our systems behind Cloudflare. We already have a Layer 3 firewall and a WAF.I'm weighing two designs:Option 1: Terminate everything at the edgeUser → Cloudflare (DDoS, TLS, WAF) → AppsSimpler, with one place to manage rules, and attacks stop before they reach us. But we'd have to rebuild app-specific WAF logic such as cookie signing, content routing and JSON policies, and lock down the origin so nobody can bypass Cloudflare.Option 2: Layered, L3–L7User → Cloudflare → L3 firewall → internal WAF → AppsCloudflare handles DDoS, bots and general rules, while our WAF keeps the app-specific controls. More defense in depth, but two rule sets, two places to troubleshoot and more cost.
+
+For those who've done this:Which design did you choose, and would you choose it again?Did you keep your internal WAF long term?What broke during cutover (SSO, cookies, client IPs, false positives)?How did you lock down the origin: IP allowlists, mutual TLS or Cloudflare Tunnel</description>
+      <content:encoded><![CDATA[<p>I recently inherited a network security role from my predecessor. Because of the recent wave of AI-driven attacks, we&#x27;ve been mandated to move our systems behind Cloudflare. We already have a Layer 3 firewall and a WAF.I&#x27;m weighing two designs:Option 1: Terminate everything at the edgeUser → Cloudflare (DDoS, TLS, WAF) → AppsSimpler, with one place to manage rules, and attacks stop before they reach us. But we&#x27;d have to rebuild app-specific WAF logic such as cookie signing, content routing and JSON policies, and lock down the origin so nobody can bypass Cloudflare.Option 2: Layered, L3–L7User → Cloudflare → L3 firewall → internal WAF → AppsCloudflare handles DDoS, bots and general rules, while our WAF keeps the app-specific controls. More defense in depth, but two rule sets, two places to troubleshoot and more cost.</p>
+<p>For those who&#x27;ve done this:Which design did you choose, and would you choose it again?Did you keep your internal WAF long term?What broke during cutover (SSO, cookies, client IPs, false positives)?How did you lock down the origin: IP allowlists, mutual TLS or Cloudflare Tunnel</p>
+<p><a href="https://www.reddit.com/r/networking/comments/1ywgymr/moving_behind_cloudflare_terminate_everything_at/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>SSH key management/TACACS</title>
+      <link>https://www.reddit.com/r/networking/comments/1yvr8bx/ssh_key_managementtacacs/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/networking/comments/1yvr8bx/ssh_key_managementtacacs/</guid>
+      <comments>https://www.reddit.com/r/networking/comments/1yvr8bx/ssh_key_managementtacacs/</comments>
+      <pubDate>Mon, 28 Dec 2026 17:19:41 +0000</pubDate>
+      <dc:creator>u/AlmavivaConte</dc:creator>
+      <category>Security</category>
+      <description>With the announcement from frontier AI labs and the NSA about moving to post-quantum cryptography, after the holidays I'm going to be generating new SSH keys on most devices in the network as most are 2048-bit and the recommended course of action from our Cisco rep was to move to 3072 or 4096. (Aside: from a *nix shell you can run ssh-keyscan &lt;target&gt; 2&gt;/dev/null | ssh-keygen -lf - to get the length, type, and fingerprint of a remote server's SSH key; I just fed a list of our network devices to that command to find out what devices needed updating.)
+
+Two questions spring to mind with this:
+
+The main annoyance with rotating keys is that everyone on the team is going to get a nag message either in SecureCRT or on their jump server sessions because the key no longer matches the known_hosts entry. Is the best way to handle this setting up an SSH key CA and enrollment server of some sort and putting trustpoint config on all your Cisco devices (and equivalents for Juniper, Arista, whatever other vendors you have), or is there something akin to a key management server that allows you to handle key tracking and rotation centrally? Kind of like a central known_hosts repository that you could set your clients up to reference.
+
+The main annoyance with rotating keys is that everyone on the team is going to get a nag message either in SecureCRT or on their jump server sessions because the key no longer matches the known_hosts entry. Is the best way to handle this setting up an SSH key CA and enrollment server of some sort and putting trustpoint config on all your Cisco devices (and equivalents for Juniper, Arista, whatever other vendors you have), or is there something akin to a key management server that allows you to handle key tracking and rotation centrally? Kind of like a central known_hosts repository that you could set your clients up to reference.
+
+Tangential to this - is there a practical way to set up key-based auth to devices instead of username/password auth? What I had in mind is that if you have a central TACACS or RADIUS server that your network infra uses, you generate a keypair, log in to that central server, and drop your public key into the equivalent of an `authorized_keys` file associated with your user account; when you SSH to a device, rather than the device passing your username/password on to your AAA server using TACACS/RADIUS to authenticate you, it uses PKI instead. (If using AD/LDAP as an identity source it could still be set up to check and use account attributes for authorization, account status like locked or disabled state, etc.)
+
+Tangential to this - is there a practical way to set up key-based auth to devices instead of username/password auth? What I had in mind is that if you have a central TACACS or RADIUS server that your network infra uses, you generate a keypair, log in to that central server, and drop your public key into the equivalent of an `authorized_keys` file associated with your user account; when you SSH to a device, rather than the device passing your username/password on to your AAA server using TACACS/RADIUS to authenticate you, it uses PKI instead. (If using AD/LDAP as an identity source it could still be set up to check and use account attributes for authorization, account status like locked or disabled state, etc.)</description>
+      <content:encoded><![CDATA[<p>With the announcement from frontier AI labs and the NSA about moving to post-quantum cryptography, after the holidays I&#x27;m going to be generating new SSH keys on most devices in the network as most are 2048-bit and the recommended course of action from our Cisco rep was to move to 3072 or 4096. (Aside: from a *nix shell you can run ssh-keyscan &lt;target&gt; 2&gt;/dev/null | ssh-keygen -lf - to get the length, type, and fingerprint of a remote server&#x27;s SSH key; I just fed a list of our network devices to that command to find out what devices needed updating.)</p>
+<p>Two questions spring to mind with this:</p>
+<p>The main annoyance with rotating keys is that everyone on the team is going to get a nag message either in SecureCRT or on their jump server sessions because the key no longer matches the known_hosts entry. Is the best way to handle this setting up an SSH key CA and enrollment server of some sort and putting trustpoint config on all your Cisco devices (and equivalents for Juniper, Arista, whatever other vendors you have), or is there something akin to a key management server that allows you to handle key tracking and rotation centrally? Kind of like a central known_hosts repository that you could set your clients up to reference.</p>
+<p>The main annoyance with rotating keys is that everyone on the team is going to get a nag message either in SecureCRT or on their jump server sessions because the key no longer matches the known_hosts entry. Is the best way to handle this setting up an SSH key CA and enrollment server of some sort and putting trustpoint config on all your Cisco devices (and equivalents for Juniper, Arista, whatever other vendors you have), or is there something akin to a key management server that allows you to handle key tracking and rotation centrally? Kind of like a central known_hosts repository that you could set your clients up to reference.</p>
+<p>Tangential to this - is there a practical way to set up key-based auth to devices instead of username/password auth? What I had in mind is that if you have a central TACACS or RADIUS server that your network infra uses, you generate a keypair, log in to that central server, and drop your public key into the equivalent of an `authorized_keys` file associated with your user account; when you SSH to a device, rather than the device passing your username/password on to your AAA server using TACACS/RADIUS to authenticate you, it uses PKI instead. (If using AD/LDAP as an identity source it could still be set up to check and use account attributes for authorization, account status like locked or disabled state, etc.)</p>
+<p>Tangential to this - is there a practical way to set up key-based auth to devices instead of username/password auth? What I had in mind is that if you have a central TACACS or RADIUS server that your network infra uses, you generate a keypair, log in to that central server, and drop your public key into the equivalent of an `authorized_keys` file associated with your user account; when you SSH to a device, rather than the device passing your username/password on to your AAA server using TACACS/RADIUS to authenticate you, it uses PKI instead. (If using AD/LDAP as an identity source it could still be set up to check and use account attributes for authorization, account status like locked or disabled state, etc.)</p>
+<p><a href="https://www.reddit.com/r/networking/comments/1yvr8bx/ssh_key_managementtacacs/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Strange behavior with wired 802.1x and Cisco IP phones.</title>
+      <link>https://www.reddit.com/r/networking/comments/1ywkcg8/strange_behavior_with_wired_8021x_and_cisco_ip/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/networking/comments/1ywkcg8/strange_behavior_with_wired_8021x_and_cisco_ip/</guid>
+      <comments>https://www.reddit.com/r/networking/comments/1ywkcg8/strange_behavior_with_wired_8021x_and_cisco_ip/</comments>
+      <pubDate>Tue, 29 Dec 2026 16:30:58 +0000</pubDate>
+      <dc:creator>u/Wild_Perspective9704</dc:creator>
+      <category>Troubleshooting</category>
+      <description>Hey guys, ive been deploying wired .1x for a few months now and ive been running into an issue specifically with IP phones that I havent been able to pinpoint yet. I am doing a brownfield deployment of dropping dot1x on the routers and switches that are in production for this. What is happening is when I deploy is the day after the installation the phones will all just stop communicating with the network. During the cutover I will verify authentication of devices with "show auth sessions", checking domains "data/voice" and looking in cisco ISE at the authentications and verifying that the phones are working after the implementaiton. It seems to break the day after and  Im able to fix the issue by shutting and no shutting ports then the issue goes away. Im trying to not run into this as I am deploying and fix the issue during implementation. Any ideas? It feels like the phones sessions are expiring and not able to reauth correctly.</description>
+      <content:encoded><![CDATA[<p>Hey guys, ive been deploying wired .1x for a few months now and ive been running into an issue specifically with IP phones that I havent been able to pinpoint yet. I am doing a brownfield deployment of dropping dot1x on the routers and switches that are in production for this. What is happening is when I deploy is the day after the installation the phones will all just stop communicating with the network. During the cutover I will verify authentication of devices with &quot;show auth sessions&quot;, checking domains &quot;data/voice&quot; and looking in cisco ISE at the authentications and verifying that the phones are working after the implementaiton. It seems to break the day after and  Im able to fix the issue by shutting and no shutting ports then the issue goes away. Im trying to not run into this as I am deploying and fix the issue during implementation. Any ideas? It feels like the phones sessions are expiring and not able to reauth correctly.</p>
+<p><a href="https://www.reddit.com/r/networking/comments/1ywkcg8/strange_behavior_with_wired_8021x_and_cisco_ip/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>SFP polarity question</title>
+      <link>https://www.reddit.com/r/networking/comments/1yxo1l0/sfp_polarity_question/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/networking/comments/1yxo1l0/sfp_polarity_question/</guid>
+      <comments>https://www.reddit.com/r/networking/comments/1yxo1l0/sfp_polarity_question/</comments>
+      <pubDate>Wed, 30 Dec 2026 23:01:03 +0000</pubDate>
+      <dc:creator>u/coolRoundGuy</dc:creator>
+      <category>Troubleshooting</category>
+      <description>Pardon me for being clueless up front.
+
+Do fiber cans change polarity? I have hostA NIC1 that passes across two fiber cans to reach hostB NIC1.
+
+Also (yes I know your supposed to not look directly at the laser) if hostA NIC1 is lit on the left side of the dual optic; shouldn’t hostB NIC1 be lit on the right for the comms to take place properly?
+
+Thanks in advance.</description>
+      <content:encoded><![CDATA[<p>Pardon me for being clueless up front.</p>
+<p>Do fiber cans change polarity? I have hostA NIC1 that passes across two fiber cans to reach hostB NIC1.</p>
+<p>Also (yes I know your supposed to not look directly at the laser) if hostA NIC1 is lit on the left side of the dual optic; shouldn’t hostB NIC1 be lit on the right for the comms to take place properly?</p>
+<p>Thanks in advance.</p>
+<p><a href="https://www.reddit.com/r/networking/comments/1yxo1l0/sfp_polarity_question/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Accidental MMF (OM4) patch on a 10G SM SFP—link is clean and error-free.</title>
+      <link>https://www.reddit.com/r/networking/comments/1ywgvfn/accidental_mmf_om4_patch_on_a_10g_sm_sfplink_is/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/networking/comments/1ywgvfn/accidental_mmf_om4_patch_on_a_10g_sm_sfplink_is/</guid>
+      <comments>https://www.reddit.com/r/networking/comments/1ywgvfn/accidental_mmf_om4_patch_on_a_10g_sm_sfplink_is/</comments>
+      <pubDate>Tue, 29 Dec 2026 14:07:08 +0000</pubDate>
+      <dc:creator>u/Jake_Elexaar</dc:creator>
+      <category>Design</category>
+      <description>Turned up a customer circuit and realized afterward that an engineer patched an OM4 multimode lead between the patch panel and a single-mode (LR/LX) SFP on our edge.
+
+[PE] &lt;SM SFP&gt; --OS2--&gt; [Rack NTE] --Dark Fibre--&gt; [Customer NTE] --OM4--&gt; &lt;SM SFP&gt; [CE]
+
+The link came straight up, light levels look surprisingly healthy -3 TX, -6 RX and there are zero CRC/input errors on the interface. Obviously, we know the core mismatch (50µm vs 9µm) means it should be an issue over distance due to modal dispersion, even if a short patch cord lets enough light couple into the core.
+
+For those who have run into this:
+
+How long before modal dispersion or reflection actually bites you on a 1m–3m patch?
+
+How long before modal dispersion or reflection actually bites you on a 1m–3m patch?
+
+Have you seen DOM readings lie to you in this scenario before sudden link flaps?
+
+Have you seen DOM readings lie to you in this scenario before sudden link flaps?
+
+Long term solution is to replace with an OS2 SM patch - but is this functional for now?
+
+Long term solution is to replace with an OS2 SM patch - but is this functional for now?</description>
+      <content:encoded><![CDATA[<p>Turned up a customer circuit and realized afterward that an engineer patched an OM4 multimode lead between the patch panel and a single-mode (LR/LX) SFP on our edge.</p>
+<p>[PE] &lt;SM SFP&gt; --OS2--&gt; [Rack NTE] --Dark Fibre--&gt; [Customer NTE] --OM4--&gt; &lt;SM SFP&gt; [CE]</p>
+<p>The link came straight up, light levels look surprisingly healthy -3 TX, -6 RX and there are zero CRC/input errors on the interface. Obviously, we know the core mismatch (50µm vs 9µm) means it should be an issue over distance due to modal dispersion, even if a short patch cord lets enough light couple into the core.</p>
+<p>For those who have run into this:</p>
+<p>How long before modal dispersion or reflection actually bites you on a 1m–3m patch?</p>
+<p>How long before modal dispersion or reflection actually bites you on a 1m–3m patch?</p>
+<p>Have you seen DOM readings lie to you in this scenario before sudden link flaps?</p>
+<p>Have you seen DOM readings lie to you in this scenario before sudden link flaps?</p>
+<p>Long term solution is to replace with an OS2 SM patch - but is this functional for now?</p>
+<p>Long term solution is to replace with an OS2 SM patch - but is this functional for now?</p>
+<p><a href="https://www.reddit.com/r/networking/comments/1ywgvfn/accidental_mmf_om4_patch_on_a_10g_sm_sfplink_is/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Network Security Audit? How???</title>
+      <link>https://www.reddit.com/r/networking/comments/1ywc4yy/network_security_audit_how/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/networking/comments/1ywc4yy/network_security_audit_how/</guid>
+      <comments>https://www.reddit.com/r/networking/comments/1ywc4yy/network_security_audit_how/</comments>
+      <pubDate>Tue, 29 Dec 2026 09:49:23 +0000</pubDate>
+      <dc:creator>u/Lunarmax182c</dc:creator>
+      <category>Career Advice</category>
+      <description>Haii,
+
+Some months ago I stumbled into being more-or-less the main network security guy for a company department. Before that I've at best been checking antivirus versions on LAN PCs.
+
+Now, the situation demands that I do a Network Security Audit sometime in the coming months.
+
+But I don't know how. Moreover, I barely know the network structure and the only way to learn it would probably be... During the audit, lmao?
+
+From what I am getting from a quick search, process involves stuff like
+
+- Define network boundaries (so... learn the network structure? Or is this a more involved process? Do I have to get a record of all systems inside the network?)
+
+- Check ports and addresses and connections for rogue connections?
+
+- Check firewall (bad news on this part btw. I don't know how we're supposed to do that with our type of network jumble)
+
+- Roles and Passwords and Access setting (this one I kinda get, alongside with checking IPs and rogue connections)
+
+Basically, how do you do Network Audit? Preferably without going insane.
+
+DISCLAIMER: I am not "getting" into anywhere. I am already here, and the most accessible post of this nature has apparently been scrubbed 10+ years ago. I am fresh out of uni for a very-very different spec. and thrown into a job that I barely understand</description>
+      <content:encoded><![CDATA[<p>Haii,</p>
+<p>Some months ago I stumbled into being more-or-less the main network security guy for a company department. Before that I&#x27;ve at best been checking antivirus versions on LAN PCs.</p>
+<p>Now, the situation demands that I do a Network Security Audit sometime in the coming months.</p>
+<p>But I don&#x27;t know how. Moreover, I barely know the network structure and the only way to learn it would probably be... During the audit, lmao?</p>
+<p>From what I am getting from a quick search, process involves stuff like</p>
+<p>- Define network boundaries (so... learn the network structure? Or is this a more involved process? Do I have to get a record of all systems inside the network?)</p>
+<p>- Check ports and addresses and connections for rogue connections?</p>
+<p>- Check firewall (bad news on this part btw. I don&#x27;t know how we&#x27;re supposed to do that with our type of network jumble)</p>
+<p>- Roles and Passwords and Access setting (this one I kinda get, alongside with checking IPs and rogue connections)</p>
+<p>Basically, how do you do Network Audit? Preferably without going insane.</p>
+<p>DISCLAIMER: I am not &quot;getting&quot; into anywhere. I am already here, and the most accessible post of this nature has apparently been scrubbed 10+ years ago. I am fresh out of uni for a very-very different spec. and thrown into a job that I barely understand</p>
+<p><a href="https://www.reddit.com/r/networking/comments/1ywc4yy/network_security_audit_how/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Moronic Monday!</title>
+      <link>https://www.reddit.com/r/networking/comments/1yv6srn/moronic_monday/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/networking/comments/1yv6srn/moronic_monday/</guid>
+      <comments>https://www.reddit.com/r/networking/comments/1yv6srn/moronic_monday/</comments>
+      <pubDate>Mon, 28 Dec 2026 00:00:12 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <category>Moronic Monday</category>
+      <description>It's Monday, you've not yet had coffee and the week ahead is gonna suck. Let's open the floor for a weekly Stupid Questions Thread, so we can all ask those questions we're too embarrassed to ask!
+
+Post your question - stupid or otherwise - here to get an answer. Anyone can post a question and the community as a whole is invited and encouraged to provide an answer. Serious answers are not expected.
+
+Note: This post is created at 01:00 UTC. It may not be Monday where you are in the world, no need to comment on it.</description>
+      <content:encoded><![CDATA[<p>It&#x27;s Monday, you&#x27;ve not yet had coffee and the week ahead is gonna suck. Let&#x27;s open the floor for a weekly Stupid Questions Thread, so we can all ask those questions we&#x27;re too embarrassed to ask!</p>
+<p>Post your question - stupid or otherwise - here to get an answer. Anyone can post a question and the community as a whole is invited and encouraged to provide an answer. Serious answers are not expected.</p>
+<p>Note: This post is created at 01:00 UTC. It may not be Monday where you are in the world, no need to comment on it.</p>
+<p><a href="https://www.reddit.com/r/networking/comments/1yv6srn/moronic_monday/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Rant Wednesday!</title>
+      <link>https://www.reddit.com/r/networking/comments/1ywvaqx/rant_wednesday/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/networking/comments/1ywvaqx/rant_wednesday/</guid>
+      <comments>https://www.reddit.com/r/networking/comments/1ywvaqx/rant_wednesday/</comments>
+      <pubDate>Wed, 30 Dec 2026 00:00:27 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <description>It's Wednesday! Time to get that crap that's been bugging you off your chest! In the interests of spicing things up a bit around here, we're going to try out a Rant Wednesday thread for you all to vent your frustrations. Feel free to vent about vendors, co-workers, price of scotch or anything else network related.
+
+There is no guiding question to help stir up some rage-feels, feel free to fire at will, ranting about anything and everything that's been pissing you off or getting on your nerves!
+
+Note: This post is created at 00:00 UTC. It may not be Wednesday where you are in the world, no need to comment on it.</description>
+      <content:encoded><![CDATA[<p>It&#x27;s Wednesday! Time to get that crap that&#x27;s been bugging you off your chest! In the interests of spicing things up a bit around here, we&#x27;re going to try out a Rant Wednesday thread for you all to vent your frustrations. Feel free to vent about vendors, co-workers, price of scotch or anything else network related.</p>
+<p>There is no guiding question to help stir up some rage-feels, feel free to fire at will, ranting about anything and everything that&#x27;s been pissing you off or getting on your nerves!</p>
+<p>Note: This post is created at 00:00 UTC. It may not be Wednesday where you are in the world, no need to comment on it.</p>
+<p><a href="https://www.reddit.com/r/networking/comments/1ywvaqx/rant_wednesday/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Blog/Project Post Friday!</title>
+      <link>https://www.reddit.com/r/networking/comments/1yyhflo/blogproject_post_friday/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/networking/comments/1yyhflo/blogproject_post_friday/</guid>
+      <comments>https://www.reddit.com/r/networking/comments/1yyhflo/blogproject_post_friday/</comments>
+      <pubDate>Fri, 01 Jan 2027 00:00:33 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <category>Blogpost Friday</category>
+      <description>It's Read-only Friday! It is time to put your feet up, pour a nice dram and look through some of our member's new and shiny blog posts and projects.
+
+Feel free to submit your blog post or personal project and as well a nice description to this thread.
+
+Note: This post is created at 00:00 UTC. It may not be Friday where you are in the world, no need to comment on it.</description>
+      <content:encoded><![CDATA[<p>It&#x27;s Read-only Friday! It is time to put your feet up, pour a nice dram and look through some of our member&#x27;s new and shiny blog posts and projects.</p>
+<p>Feel free to submit your blog post or personal project and as well a nice description to this thread.</p>
+<p>Note: This post is created at 00:00 UTC. It may not be Friday where you are in the world, no need to comment on it.</p>
+<p><a href="https://www.reddit.com/r/networking/comments/1yyhflo/blogproject_post_friday/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

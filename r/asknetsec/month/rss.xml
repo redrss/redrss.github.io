@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/AskNetsec: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/AskNetsec/top/?t=month</link>
+    <description>The highest-scoring posts on r/AskNetsec over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/AskNetsec</category>
+    <lastBuildDate>Fri, 01 Jan 2027 14:11:20 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/asknetsec/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>What cybersecurity feeds, apps, channels and blogs do you use and follow to keep up to date</title>
+      <link>https://www.reddit.com/r/AskNetsec/comments/1yqlb9n/what_cybersecurity_feeds_apps_channels_and_blogs/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskNetsec/comments/1yqlb9n/what_cybersecurity_feeds_apps_channels_and_blogs/</guid>
+      <comments>https://www.reddit.com/r/AskNetsec/comments/1yqlb9n/what_cybersecurity_feeds_apps_channels_and_blogs/</comments>
+      <pubDate>Mon, 21 Dec 2026 23:35:19 +0000</pubDate>
+      <dc:creator>u/motivatetoballer</dc:creator>
+      <category>Other</category>
+      <description>Hi
+
+2026 has arguably been the busiest year in the cyberspace with December 2026 taking the full credit and beating!!
+
+I usually do a bit of cyber reading during my working day and make use of websites such as The Hacker News and Dark Reading
+
+However given this increase in cyber threats I do want to stay one step ahead and do some doom scrolling etc in cyber matter and affairs
+
+Any apps and resources would be much appreciated!
+
+Thanks</description>
+      <content:encoded><![CDATA[<p>Hi</p>
+<p>2026 has arguably been the busiest year in the cyberspace with December 2026 taking the full credit and beating!!</p>
+<p>I usually do a bit of cyber reading during my working day and make use of websites such as The Hacker News and Dark Reading</p>
+<p>However given this increase in cyber threats I do want to stay one step ahead and do some doom scrolling etc in cyber matter and affairs</p>
+<p>Any apps and resources would be much appreciated!</p>
+<p>Thanks</p>
+<p><a href="https://www.reddit.com/r/AskNetsec/comments/1yqlb9n/what_cybersecurity_feeds_apps_channels_and_blogs/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>how are you handling ai coding agents running with the devs own creds?</title>
+      <link>https://www.reddit.com/r/AskNetsec/comments/1ym6iu1/how_are_you_handling_ai_coding_agents_running/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskNetsec/comments/1ym6iu1/how_are_you_handling_ai_coding_agents_running/</guid>
+      <comments>https://www.reddit.com/r/AskNetsec/comments/1ym6iu1/how_are_you_handling_ai_coding_agents_running/</comments>
+      <pubDate>Wed, 16 Dec 2026 10:32:46 +0000</pubDate>
+      <dc:creator>u/r0hi7</dc:creator>
+      <category>Education</category>
+      <description>a lot of devs now run claude code or cursor style agents locally with shell access. the usual answer to the prompt injection risk is "sandbox it" or "use a devcontainer", but on a normal laptop the agent just runs as the dev, with their ssh keys, cloud creds and whatever vpn access they have.
+
+curious what people are actually doing in enterprise setups. forcing these into containers with a proxy allowlist, leaning on edr to flag weird behaviour, or a policy doc and hoping for the best?
+
+and has anyone found a decent way to tell in the logs what the agent did vs what the human did?</description>
+      <content:encoded><![CDATA[<p>a lot of devs now run claude code or cursor style agents locally with shell access. the usual answer to the prompt injection risk is &quot;sandbox it&quot; or &quot;use a devcontainer&quot;, but on a normal laptop the agent just runs as the dev, with their ssh keys, cloud creds and whatever vpn access they have.</p>
+<p>curious what people are actually doing in enterprise setups. forcing these into containers with a proxy allowlist, leaning on edr to flag weird behaviour, or a policy doc and hoping for the best?</p>
+<p>and has anyone found a decent way to tell in the logs what the agent did vs what the human did?</p>
+<p><a href="https://www.reddit.com/r/AskNetsec/comments/1ym6iu1/how_are_you_handling_ai_coding_agents_running/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What's a security measure that looks great in an audit but does almost nothing in practice?</title>
+      <link>https://www.reddit.com/r/AskNetsec/comments/1yy1sbd/whats_a_security_measure_that_looks_great_in_an/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskNetsec/comments/1yy1sbd/whats_a_security_measure_that_looks_great_in_an/</guid>
+      <comments>https://www.reddit.com/r/AskNetsec/comments/1yy1sbd/whats_a_security_measure_that_looks_great_in_an/</comments>
+      <pubDate>Thu, 31 Dec 2026 11:20:10 +0000</pubDate>
+      <dc:creator>u/BitReiter</dc:creator>
+      <category>Education</category>
+      <description>Security is one of the areas where I still have a lot to learn, so correct me if I'm off here. My first pick would be the policy document that everyone signs on day one and nobody ever opens again. Close second is a SIEM that collects everything while no one looks at the alerts. I get that audits need something they can check, and a bad control might still be better than none. What would you put on the list, and what would you spend that time on instead?</description>
+      <content:encoded><![CDATA[<p>Security is one of the areas where I still have a lot to learn, so correct me if I&#x27;m off here. My first pick would be the policy document that everyone signs on day one and nobody ever opens again. Close second is a SIEM that collects everything while no one looks at the alerts. I get that audits need something they can check, and a bad control might still be better than none. What would you put on the list, and what would you spend that time on instead?</p>
+<p><a href="https://www.reddit.com/r/AskNetsec/comments/1yy1sbd/whats_a_security_measure_that_looks_great_in_an/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Found a Microsoft 365 account takeover in our report-only logs a week late</title>
+      <link>https://www.reddit.com/r/AskNetsec/comments/1ybrgw7/found_a_microsoft_365_account_takeover_in_our/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskNetsec/comments/1ybrgw7/found_a_microsoft_365_account_takeover_in_our/</guid>
+      <comments>https://www.reddit.com/r/AskNetsec/comments/1ybrgw7/found_a_microsoft_365_account_takeover_in_our/</comments>
+      <pubDate>Thu, 03 Dec 2026 11:09:55 +0000</pubDate>
+      <dc:creator>u/Harvey-Lane-251</dc:creator>
+      <category>Work</category>
+      <description>We finally got round to enforcing the block device code flow policy. It had been on report-only since spring as no one wanted to break the Teams Rooms and before flipping it, I checked who it would have hit.
+
+One was a marketing user. Device code sign-in from a hosting IP, MFA requirement satisfied by claim in the token, eight days earlier. She'd entered a code from a shared file email. Since then, the account had signed in every day, an inbox rule was added to send anything with ""sign-in"" or ""security"" in the subject to RSS Feeds and a new device was registered in Entra. Nothing we can find went out and none of it raised an alert.
+
+We've cleaned it up, revoked her sessions and pulled the device and the rule. We're on E3 with Entra P1 and no SIEM, so I'm not sure anything we have would ever have flagged it.
+
+What would have told us on day one at our license level?</description>
+      <content:encoded><![CDATA[<p>We finally got round to enforcing the block device code flow policy. It had been on report-only since spring as no one wanted to break the Teams Rooms and before flipping it, I checked who it would have hit.</p>
+<p>One was a marketing user. Device code sign-in from a hosting IP, MFA requirement satisfied by claim in the token, eight days earlier. She&#x27;d entered a code from a shared file email. Since then, the account had signed in every day, an inbox rule was added to send anything with &quot;&quot;sign-in&quot;&quot; or &quot;&quot;security&quot;&quot; in the subject to RSS Feeds and a new device was registered in Entra. Nothing we can find went out and none of it raised an alert.</p>
+<p>We&#x27;ve cleaned it up, revoked her sessions and pulled the device and the rule. We&#x27;re on E3 with Entra P1 and no SIEM, so I&#x27;m not sure anything we have would ever have flagged it.</p>
+<p>What would have told us on day one at our license level?</p>
+<p><a href="https://www.reddit.com/r/AskNetsec/comments/1ybrgw7/found_a_microsoft_365_account_takeover_in_our/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How do I implement DLP for a client with 40 contractors on personal laptops without managing their devices?</title>
+      <link>https://www.reddit.com/r/AskNetsec/comments/1yqspgb/how_do_i_implement_dlp_for_a_client_with_40/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskNetsec/comments/1yqspgb/how_do_i_implement_dlp_for_a_client_with_40/</guid>
+      <comments>https://www.reddit.com/r/AskNetsec/comments/1yqspgb/how_do_i_implement_dlp_for_a_client_with_40/</comments>
+      <pubDate>Tue, 22 Dec 2026 05:53:16 +0000</pubDate>
+      <dc:creator>u/FunAd6672</dc:creator>
+      <category>Architecture</category>
+      <description>Client is an architecture firm, core staff on managed machines plus around 40 contractors on their own laptops. The owner wants project files and client data to stop walking out, but the contractors won't take MDM on personal hardware and I don't blame them. Most of the work happens in the browser anyway, so a browser based control seems like the obvious place to start. How are other MSPs handling DLP for devices you'll never own?</description>
+      <content:encoded><![CDATA[<p>Client is an architecture firm, core staff on managed machines plus around 40 contractors on their own laptops. The owner wants project files and client data to stop walking out, but the contractors won&#x27;t take MDM on personal hardware and I don&#x27;t blame them. Most of the work happens in the browser anyway, so a browser based control seems like the obvious place to start. How are other MSPs handling DLP for devices you&#x27;ll never own?</p>
+<p><a href="https://www.reddit.com/r/AskNetsec/comments/1yqspgb/how_do_i_implement_dlp_for_a_client_with_40/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What did your security team ask for before approving an agent on dev laptops for Claude Code usage?</title>
+      <link>https://www.reddit.com/r/AskNetsec/comments/1yntfgy/what_did_your_security_team_ask_for_before/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskNetsec/comments/1yntfgy/what_did_your_security_team_ask_for_before/</guid>
+      <comments>https://www.reddit.com/r/AskNetsec/comments/1yntfgy/what_did_your_security_team_ask_for_before/</comments>
+      <pubDate>Fri, 18 Dec 2026 11:36:51 +0000</pubDate>
+      <dc:creator>u/PersonalPanda1535</dc:creator>
+      <category>Compliance</category>
+      <description>We have about 40 devs using Claude Code on the Team plan. Took a while to get security to approve it, its deployed now with the managed settings going out through Jamf for the Macs and Intune for the few Windows ones.
+
+Now finance wants Claude cost per repo and per dev since we bill clients by project. The team spend report only gives per user. Claude Code can export OTel with the repo but that means running a collector and building the reports, which we don't have time for.
+
+The tools that do the repo part all need an agent on the dev laptops and our security lead isn't keen on another review just for this.
+
+If you got on of these approved what did security want to see before it went on?</description>
+      <content:encoded><![CDATA[<p>We have about 40 devs using Claude Code on the Team plan. Took a while to get security to approve it, its deployed now with the managed settings going out through Jamf for the Macs and Intune for the few Windows ones.</p>
+<p>Now finance wants Claude cost per repo and per dev since we bill clients by project. The team spend report only gives per user. Claude Code can export OTel with the repo but that means running a collector and building the reports, which we don&#x27;t have time for.</p>
+<p>The tools that do the repo part all need an agent on the dev laptops and our security lead isn&#x27;t keen on another review just for this.</p>
+<p>If you got on of these approved what did security want to see before it went on?</p>
+<p><a href="https://www.reddit.com/r/AskNetsec/comments/1yntfgy/what_did_your_security_team_ask_for_before/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Botnets rotate IPs, solve CAPTCHAs and stay under rate limits. What actually stops them?</title>
+      <link>https://www.reddit.com/r/AskNetsec/comments/1ygozf6/botnets_rotate_ips_solve_captchas_and_stay_under/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskNetsec/comments/1ygozf6/botnets_rotate_ips_solve_captchas_and_stay_under/</guid>
+      <comments>https://www.reddit.com/r/AskNetsec/comments/1ygozf6/botnets_rotate_ips_solve_captchas_and_stay_under/</comments>
+      <pubDate>Wed, 09 Dec 2026 12:33:36 +0000</pubDate>
+      <dc:creator>u/vasiliydronov</dc:creator>
+      <category>Architecture</category>
+      <description>Hi! I'm a security engineer working on enhancing the protection of our sensitive APIs.
+
+From what I've seen, protection usually relies on basic fingerprinting, CAPTCHAs, hard-coded behaviour rules and rate limits. As a result, these systems stay vulnerable. Bots rotate IPs, use CAPTCHA-solving farms and stay just under rate limits. The cost shows up as OTP requests that never get verified, or free-trial signups that never turn into paid subscriptions, while companies spend big money on different solutions.
+
+How does your team deal with this? Does anything you use once the attacker adapts?
+
+One idea I'm exploring: bots randomize full fingerprints easily, but loose combinations of signals (for example: GPU, timezone, screen size) are much harder to fake consistently. So for each combination, check conversion: how often a sensitive action (an OTP request or an AI free-trial signup) leads to the target action (a verified OTP or a paid subscription). Real users convert, bots don't. Then block the combinations where conversion is bad, with no hard-coded rules, and adapt as the attack changes.
+
+Has anyone built a similar system? Did it work?</description>
+      <content:encoded><![CDATA[<p>Hi! I&#x27;m a security engineer working on enhancing the protection of our sensitive APIs.</p>
+<p>From what I&#x27;ve seen, protection usually relies on basic fingerprinting, CAPTCHAs, hard-coded behaviour rules and rate limits. As a result, these systems stay vulnerable. Bots rotate IPs, use CAPTCHA-solving farms and stay just under rate limits. The cost shows up as OTP requests that never get verified, or free-trial signups that never turn into paid subscriptions, while companies spend big money on different solutions.</p>
+<p>How does your team deal with this? Does anything you use once the attacker adapts?</p>
+<p>One idea I&#x27;m exploring: bots randomize full fingerprints easily, but loose combinations of signals (for example: GPU, timezone, screen size) are much harder to fake consistently. So for each combination, check conversion: how often a sensitive action (an OTP request or an AI free-trial signup) leads to the target action (a verified OTP or a paid subscription). Real users convert, bots don&#x27;t. Then block the combinations where conversion is bad, with no hard-coded rules, and adapt as the attack changes.</p>
+<p>Has anyone built a similar system? Did it work?</p>
+<p><a href="https://www.reddit.com/r/AskNetsec/comments/1ygozf6/botnets_rotate_ips_solve_captchas_and_stay_under/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>December 2026 Patch Tuesday: 1,329 Microsoft CVEs. BleepingComputer counts 1,541. What's your process for deciding the order?</title>
+      <link>https://www.reddit.com/r/AskNetsec/comments/1yhh4vy/december_2026_patch_tuesday_1329_microsoft_cves/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskNetsec/comments/1yhh4vy/december_2026_patch_tuesday_1329_microsoft_cves/</guid>
+      <comments>https://www.reddit.com/r/AskNetsec/comments/1yhh4vy/december_2026_patch_tuesday_1329_microsoft_cves/</comments>
+      <pubDate>Thu, 10 Dec 2026 12:04:47 +0000</pubDate>
+      <dc:creator>u/m4uri</dc:creator>
+      <category>Analysis</category>
+      <description>Microsoft's release notes for December 8 list 1,329 Microsoft CVEs. 105 of these are rated critical, and 811 are in Windows. BleepingComputer counts 1,541 because it also counts third-party CVEs that Microsoft republishes, like for Azure Linux. By Microsoft's own count, October was busier with 1,474. ZDI's numbers put the 2026 total a little over 6,600.
+
+Two vulnerabilities were exploited before a fix was available. CVE-2026-139934 in Azure API Management Classic was patched server-side on November 19. However, any stolen credentials remain valid, so you'll need to rotate your secrets. The other one is the Exchange OWA bug, CVE-2026-145693. Two more were public before the fix: Entra Connect (CVE-2026-20961, Syncjacking) and the Narrator lock screen bypass (CVE-2026-135312). On December 9, CISA also added the .NET Framework bug, CVE-2026-142748 (NemesIIS), to KEV.
+
+Here's my order right now: First, exploited systems and KEV. After that, anything internet-facing, which includes IIS with ASP.NET, SharePoint, and RD gateways. Then Entra Connect and the laptops. Finally, the remaining items in rings, with a tested rollback. KB5135566 already has a known issue with Autodesk Desktop Connector. Constrained PowerShell remoting endpoints like JEA can now also fail if you run certain command sequences in the same session. Are you using Microsoft's new risk cohorts for this, or your own grouping?
+
+Sources: https://msrc.microsoft.com/update-guide/releaseNote/2026-Dec and https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/</description>
+      <content:encoded><![CDATA[<p>Microsoft&#x27;s release notes for December 8 list 1,329 Microsoft CVEs. 105 of these are rated critical, and 811 are in Windows. BleepingComputer counts 1,541 because it also counts third-party CVEs that Microsoft republishes, like for Azure Linux. By Microsoft&#x27;s own count, October was busier with 1,474. ZDI&#x27;s numbers put the 2026 total a little over 6,600.</p>
+<p>Two vulnerabilities were exploited before a fix was available. CVE-2026-139934 in Azure API Management Classic was patched server-side on November 19. However, any stolen credentials remain valid, so you&#x27;ll need to rotate your secrets. The other one is the Exchange OWA bug, CVE-2026-145693. Two more were public before the fix: Entra Connect (CVE-2026-20961, Syncjacking) and the Narrator lock screen bypass (CVE-2026-135312). On December 9, CISA also added the .NET Framework bug, CVE-2026-142748 (NemesIIS), to KEV.</p>
+<p>Here&#x27;s my order right now: First, exploited systems and KEV. After that, anything internet-facing, which includes IIS with ASP.NET, SharePoint, and RD gateways. Then Entra Connect and the laptops. Finally, the remaining items in rings, with a tested rollback. KB5135566 already has a known issue with Autodesk Desktop Connector. Constrained PowerShell remoting endpoints like JEA can now also fail if you run certain command sequences in the same session. Are you using Microsoft&#x27;s new risk cohorts for this, or your own grouping?</p>
+<p>Sources: https://msrc.microsoft.com/update-guide/releaseNote/2026-Dec and https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/</p>
+<p><a href="https://www.reddit.com/r/AskNetsec/comments/1yhh4vy/december_2026_patch_tuesday_1329_microsoft_cves/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Same pen test scope, got quotes from 8k to 40k. What actually separates them?</title>
+      <link>https://www.reddit.com/r/AskNetsec/comments/1yli9qn/same_pen_test_scope_got_quotes_from_8k_to_40k/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskNetsec/comments/1yli9qn/same_pen_test_scope_got_quotes_from_8k_to_40k/</guid>
+      <comments>https://www.reddit.com/r/AskNetsec/comments/1yli9qn/same_pen_test_scope_got_quotes_from_8k_to_40k/</comments>
+      <pubDate>Tue, 15 Dec 2026 14:57:47 +0000</pubDate>
+      <dc:creator>u/Jabroneye</dc:creator>
+      <category>Work</category>
+      <description>We're about 150 people on one site with hybrid AD and asked 4 firms to quote an internal and external network test plus a single web app. Prices came in at 8k, 15k, 24k and 40k. One reads like a scanner report with a logo on it and another is a firm my boss has heard of. How do you tell what you're actually paying for?</description>
+      <content:encoded><![CDATA[<p>We&#x27;re about 150 people on one site with hybrid AD and asked 4 firms to quote an internal and external network test plus a single web app. Prices came in at 8k, 15k, 24k and 40k. One reads like a scanner report with a logo on it and another is a firm my boss has heard of. How do you tell what you&#x27;re actually paying for?</p>
+<p><a href="https://www.reddit.com/r/AskNetsec/comments/1yli9qn/same_pen_test_scope_got_quotes_from_8k_to_40k/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Joint agentic AI guidance (ASD, CISA, NSA) says approval boundaries should be enforced by the harness, not the model. How are people doing that in practice?</title>
+      <link>https://www.reddit.com/r/AskNetsec/comments/1yjr21b/joint_agentic_ai_guidance_asd_cisa_nsa_says/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AskNetsec/comments/1yjr21b/joint_agentic_ai_guidance_asd_cisa_nsa_says/</guid>
+      <comments>https://www.reddit.com/r/AskNetsec/comments/1yjr21b/joint_agentic_ai_guidance_asd_cisa_nsa_says/</comments>
+      <pubDate>Sun, 13 Dec 2026 09:28:34 +0000</pubDate>
+      <dc:creator>u/docybo</dc:creator>
+      <category>Architecture</category>
+      <description>The updated "Careful adoption of agentic AI services" (ASD with CISA, NSA, the Canadian Cyber Centre and NCSC-NZ) is more concrete than most AI security docs. A few lines stood out:
+
+- security-critical actions under deterministic, rule-based controls "whenever possible"
+
+- approval boundaries enforced by the harness or surrounding infrastructure, not model judgement alone
+
+- signed authorised commands, identity and authorisation checked on each request
+
+- the harness itself treated as a security-critical component
+
+Fine on paper. What I don't see answered:
+
+What does "deterministic" cover? Making the policy evaluation deterministic is easy. The inputs (current state, remaining budget, who is asking) usually aren't.
+
+What does "deterministic" cover? Making the policy evaluation deterministic is easy. The inputs (current state, remaining budget, who is asking) usually aren't.
+
+If the harness enforces, what stops the agent from reaching the tool another way (shell, direct API call, a second MCP server)? That looks like a deployment property, not something the harness can claim about itself.
+
+If the harness enforces, what stops the agent from reaching the tool another way (shell, direct API call, a second MCP server)? That looks like a deployment property, not something the harness can claim about itself.
+
+Signed commands: signed over what exactly? Tool name, arguments, or the arguments as the executor actually receives them?
+
+Signed commands: signed over what exactly? Tool name, arguments, or the arguments as the executor actually receives them?
+
+Uncertain outcomes: the call went out, then a timeout. Retry with a fresh approval, or treat it as unknown?
+
+Uncertain outcomes: the call went out, then a timeout. Retry with a fresh approval, or treat it as unknown?
+
+Curious how people running agents with real side effects handle this, especially 2 and 4.</description>
+      <content:encoded><![CDATA[<p>The updated &quot;Careful adoption of agentic AI services&quot; (ASD with CISA, NSA, the Canadian Cyber Centre and NCSC-NZ) is more concrete than most AI security docs. A few lines stood out:</p>
+<p>- security-critical actions under deterministic, rule-based controls &quot;whenever possible&quot;</p>
+<p>- approval boundaries enforced by the harness or surrounding infrastructure, not model judgement alone</p>
+<p>- signed authorised commands, identity and authorisation checked on each request</p>
+<p>- the harness itself treated as a security-critical component</p>
+<p>Fine on paper. What I don&#x27;t see answered:</p>
+<p>What does &quot;deterministic&quot; cover? Making the policy evaluation deterministic is easy. The inputs (current state, remaining budget, who is asking) usually aren&#x27;t.</p>
+<p>What does &quot;deterministic&quot; cover? Making the policy evaluation deterministic is easy. The inputs (current state, remaining budget, who is asking) usually aren&#x27;t.</p>
+<p>If the harness enforces, what stops the agent from reaching the tool another way (shell, direct API call, a second MCP server)? That looks like a deployment property, not something the harness can claim about itself.</p>
+<p>If the harness enforces, what stops the agent from reaching the tool another way (shell, direct API call, a second MCP server)? That looks like a deployment property, not something the harness can claim about itself.</p>
+<p>Signed commands: signed over what exactly? Tool name, arguments, or the arguments as the executor actually receives them?</p>
+<p>Signed commands: signed over what exactly? Tool name, arguments, or the arguments as the executor actually receives them?</p>
+<p>Uncertain outcomes: the call went out, then a timeout. Retry with a fresh approval, or treat it as unknown?</p>
+<p>Uncertain outcomes: the call went out, then a timeout. Retry with a fresh approval, or treat it as unknown?</p>
+<p>Curious how people running agents with real side effects handle this, especially 2 and 4.</p>
+<p><a href="https://www.reddit.com/r/AskNetsec/comments/1yjr21b/joint_agentic_ai_guidance_asd_cisa_nsa_says/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

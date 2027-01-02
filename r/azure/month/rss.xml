@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/AZURE: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/AZURE/top/?t=month</link>
+    <description>The highest-scoring posts on r/AZURE over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/AZURE</category>
+    <lastBuildDate>Sat, 02 Jan 2027 18:27:40 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/azure/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Azure Outage</title>
+      <link>https://www.reddit.com/r/AZURE/comments/1yk3o0y/azure_outage/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AZURE/comments/1yk3o0y/azure_outage/</guid>
+      <comments>https://www.reddit.com/r/AZURE/comments/1yk3o0y/azure_outage/</comments>
+      <pubDate>Sun, 13 Dec 2026 19:55:11 +0000</pubDate>
+      <dc:creator>u/[deleted]</dc:creator>
+      <category>Discussion</category>
+      <description>Azure Outage</description>
+      <content:encoded><![CDATA[<p><a href="https://azure.status.microsoft/en-us/status">azure.status.microsoft</a></p>
+<p><a href="https://www.reddit.com/r/AZURE/comments/1yk3o0y/azure_outage/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Azure services down along with all the other hacks and downtime</title>
+      <link>https://www.reddit.com/r/AZURE/comments/1yk4rsw/azure_services_down_along_with_all_the_other/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AZURE/comments/1yk4rsw/azure_services_down_along_with_all_the_other/</guid>
+      <comments>https://www.reddit.com/r/AZURE/comments/1yk4rsw/azure_services_down_along_with_all_the_other/</comments>
+      <pubDate>Sun, 13 Dec 2026 20:43:37 +0000</pubDate>
+      <dc:creator>u/kramit</dc:creator>
+      <category>Media</category>
+      <description>Azure services down along with all the other hacks and downtime</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/h7ofsina2e7i1.png" alt="Azure services down along with all the other hacks and downtime"></p>
+<p><a href="https://www.reddit.com/r/AZURE/comments/1yk4rsw/azure_services_down_along_with_all_the_other/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/h7ofsina2e7i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/h7ofsina2e7i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/h7ofsina2e7i1.png"/>
+    </item>
+    <item>
+      <title>Microsoft is now retiring things before they even make it to GA.</title>
+      <link>https://www.reddit.com/r/AZURE/comments/1yi0qpr/microsoft_is_now_retiring_things_before_they_even/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AZURE/comments/1yi0qpr/microsoft_is_now_retiring_things_before_they_even/</guid>
+      <comments>https://www.reddit.com/r/AZURE/comments/1yi0qpr/microsoft_is_now_retiring_things_before_they_even/</comments>
+      <pubDate>Fri, 11 Dec 2026 02:47:27 +0000</pubDate>
+      <dc:creator>u/MonkeyDDataHQ</dc:creator>
+      <category>Discussion</category>
+      <description>Someone at work pointed out today that the workflows feature in Microsoft Foundry was retired while it was still in preview.
+
+I understand that preview features aren't guaranteed to make it to GA. That's not really my issue.
+
+My issue is that, as an architect, I'm expected to put together technology roadmaps for the next three to five years, and I'm increasingly unsure whether the products I'm looking at will still exist in six months.
+
+Between the renaming, rebranding, retiring and replacing of services, I'm spending an annoying amount of time just figuring out whether the thing I'm reading about is still the thing I'm supposed to be reading about.
+
+I've previously complained that GA doesn't necessarily mean production-ready. I apparently need to amend that complaint to account for things that don't even survive long enough to become GA.
+
+Perhaps we need another acronym.
+
+GU: Generally Unavailable.</description>
+      <content:encoded><![CDATA[<p>Someone at work pointed out today that the workflows feature in Microsoft Foundry was retired while it was still in preview.</p>
+<p>I understand that preview features aren&#x27;t guaranteed to make it to GA. That&#x27;s not really my issue.</p>
+<p>My issue is that, as an architect, I&#x27;m expected to put together technology roadmaps for the next three to five years, and I&#x27;m increasingly unsure whether the products I&#x27;m looking at will still exist in six months.</p>
+<p>Between the renaming, rebranding, retiring and replacing of services, I&#x27;m spending an annoying amount of time just figuring out whether the thing I&#x27;m reading about is still the thing I&#x27;m supposed to be reading about.</p>
+<p>I&#x27;ve previously complained that GA doesn&#x27;t necessarily mean production-ready. I apparently need to amend that complaint to account for things that don&#x27;t even survive long enough to become GA.</p>
+<p>Perhaps we need another acronym.</p>
+<p>GU: Generally Unavailable.</p>
+<p><a href="https://www.reddit.com/r/AZURE/comments/1yi0qpr/microsoft_is_now_retiring_things_before_they_even/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>NemesIIS (CVE-2026-142748) on App Service for Windows: changing the plan tier got us onto patched workers</title>
+      <link>https://www.reddit.com/r/AZURE/comments/1ygvv70/nemesiis_cve2026142748_on_app_service_for_windows/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AZURE/comments/1ygvv70/nemesiis_cve2026142748_on_app_service_for_windows/</guid>
+      <comments>https://www.reddit.com/r/AZURE/comments/1ygvv70/nemesiis_cve2026142748_on_app_service_for_windows/</comments>
+      <pubDate>Wed, 09 Dec 2026 17:37:11 +0000</pubDate>
+      <dc:creator>u/Bobblebuster</dc:creator>
+      <category>Discussion</category>
+      <description>Like many of you, we run classic .NET Framework 4.x apps on App Service for Windows. NemesIIS is pre-auth RCE with a public PoC, and the fix depends on Microsoft's platform rollout, which hadn't reached our workers yet.
+
+What worked for us: scaling the App Service plan to a different tier (e.g. P1v2 -&gt; P1v3). That moves the app to new workers, and those already had the patched framework. It took about 2 minutes, including a restart.
+
+Verify it in Kudu (Debug console -&gt; PowerShell):
+
+(Get-Item "$env:windir\Microsoft.NET\Framework64\v4.0.30319\System.Web.dll").VersionInfo.FileVersion
+
+Fixed builds: 4.8.4813.0 (4.8) / 4.8.9366.0 (4.8.1) or higher.
+
+Caveats: there's no guarantee you'll land on a patched worker, scaling back down moves you again, and you need to check every instance. I wrote it all up here, with commands and defense-in-depth options (WAF rule, access restrictions):
+
+https://nemesiis-appservice.com/
+
+Has anyone else tried this? I'd like to hear whether it works in other regions.
+
+EDIT (10 Dec): Thanks for all the testing in the comments. I've updated the write-up with what we learned. The two most important points:
+
+Restarting the app does NOT help. It keeps you on the same worker, so you stay unpatched. Only the tier change moves you to new workers.
+
+Restarting the app does NOT help. It keeps you on the same worker, so you stay unpatched. Only the tier change moves you to new workers.
+
+Don't scale back down right away. Scaling down moves you again and can put you back on an unpatched worker (it happened to one app in UK South). Stay on the new tier until Microsoft confirms the rollout is done.
+
+Don't scale back down right away. Scaling down moves you again and can put you back on an unpatched worker (it happened to one app in UK South). Stay on the new tier until Microsoft confirms the rollout is done.
+
+Full steps, how to check your build, and what to do if you were exposed: https://nemesiis-appservice.com/</description>
+      <content:encoded><![CDATA[<p>Like many of you, we run classic .NET Framework 4.x apps on App Service for Windows. NemesIIS is pre-auth RCE with a public PoC, and the fix depends on Microsoft&#x27;s platform rollout, which hadn&#x27;t reached our workers yet.</p>
+<p>What worked for us: scaling the App Service plan to a different tier (e.g. P1v2 -&gt; P1v3). That moves the app to new workers, and those already had the patched framework. It took about 2 minutes, including a restart.</p>
+<p>Verify it in Kudu (Debug console -&gt; PowerShell):</p>
+<p>(Get-Item &quot;$env:windir\Microsoft.NET\Framework64\v4.0.30319\System.Web.dll&quot;).VersionInfo.FileVersion</p>
+<p>Fixed builds: 4.8.4813.0 (4.8) / 4.8.9366.0 (4.8.1) or higher.</p>
+<p>Caveats: there&#x27;s no guarantee you&#x27;ll land on a patched worker, scaling back down moves you again, and you need to check every instance. I wrote it all up here, with commands and defense-in-depth options (WAF rule, access restrictions):</p>
+<p>https://nemesiis-appservice.com/</p>
+<p>Has anyone else tried this? I&#x27;d like to hear whether it works in other regions.</p>
+<p>EDIT (10 Dec): Thanks for all the testing in the comments. I&#x27;ve updated the write-up with what we learned. The two most important points:</p>
+<p>Restarting the app does NOT help. It keeps you on the same worker, so you stay unpatched. Only the tier change moves you to new workers.</p>
+<p>Restarting the app does NOT help. It keeps you on the same worker, so you stay unpatched. Only the tier change moves you to new workers.</p>
+<p>Don&#x27;t scale back down right away. Scaling down moves you again and can put you back on an unpatched worker (it happened to one app in UK South). Stay on the new tier until Microsoft confirms the rollout is done.</p>
+<p>Don&#x27;t scale back down right away. Scaling down moves you again and can put you back on an unpatched worker (it happened to one app in UK South). Stay on the new tier until Microsoft confirms the rollout is done.</p>
+<p>Full steps, how to check your build, and what to do if you were exposed: https://nemesiis-appservice.com/</p>
+<p><a href="https://www.reddit.com/r/AZURE/comments/1ygvv70/nemesiis_cve2026142748_on_app_service_for_windows/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>EU forces AWS and Azure to end vendor lock-in</title>
+      <link>https://www.reddit.com/r/AZURE/comments/1yfzeuz/eu_forces_aws_and_azure_to_end_vendor_lockin/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AZURE/comments/1yfzeuz/eu_forces_aws_and_azure_to_end_vendor_lockin/</guid>
+      <comments>https://www.reddit.com/r/AZURE/comments/1yfzeuz/eu_forces_aws_and_azure_to_end_vendor_lockin/</comments>
+      <pubDate>Tue, 08 Dec 2026 15:03:10 +0000</pubDate>
+      <dc:creator>u/m71nu</dc:creator>
+      <category>News</category>
+      <description>EU forces AWS and Azure to end vendor lock-in</description>
+      <content:encoded><![CDATA[<p><a href="https://ioplus.nl/en/posts/eu-forces-aws-and-azure-to-end-vendor-lock-in">ioplus.nl</a></p>
+<p><a href="https://www.reddit.com/r/AZURE/comments/1yfzeuz/eu_forces_aws_and_azure_to_end_vendor_lockin/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Azure checks before everyone disappears for Christmas</title>
+      <link>https://www.reddit.com/r/AZURE/comments/1yotzw4/azure_checks_before_everyone_disappears_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AZURE/comments/1yotzw4/azure_checks_before_everyone_disappears_for/</guid>
+      <comments>https://www.reddit.com/r/AZURE/comments/1yotzw4/azure_checks_before_everyone_disappears_for/</comments>
+      <pubDate>Sat, 19 Dec 2026 18:15:01 +0000</pubDate>
+      <dc:creator>u/AzureBlog</dc:creator>
+      <category>Discussion</category>
+      <description>Last post of the year for me here, thank you all for the great work you have been doing for the community! Most of us are in change freeze now and half the team is already off, so I put together the things I go through every year before the break. Nearly all of it is just checking, not changing, so it fits inside a freeze.Alerts
+
+Set up Service Health alerts for the regions and services you actually depend on, under Service Health &gt; Health alerts. Point them at an action group that reaches whoever is on call, not just the person who built it.
+
+Set up Service Health alerts for the regions and services you actually depend on, under Service Health &gt; Health alerts. Point them at an action group that reaches whoever is on call, not just the person who built it.
+
+Send at least one alert to an address outside M365. If Exchange is down, so are your alerts. The Azure Storage incident and the M365 outage last week were a good reminder.
+
+Send at least one alert to an address outside M365. If Exchange is down, so are your alerts. The Azure Storage incident and the M365 outage last week were a good reminder.
+
+Agree up front which alerts need someone to act over the break and which can wait till January.
+
+Agree up front which alerts need someone to act over the break and which can wait till January.
+
+Expiring stuff
+
+App registration secrets and certs expiring in the next 45 days. Pipelines, integrations and anything using a service principal will just quietly stop working.
+
+App registration secrets and certs expiring in the next 45 days. Pipelines, integrations and anything using a service principal will just quietly stop working.
+
+Key Vault certs and secrets with expiry dates in January.
+
+Key Vault certs and secrets with expiry dates in January.
+
+SAML signing certs on enterprise apps.
+
+SAML signing certs on enterprise apps.
+
+Access
+
+Sign in with your break-glass accounts and check they're still excluded from every CA policy. If something goes badly wrong over the break, these are what you'll be relying on.
+
+Sign in with your break-glass accounts and check they're still excluded from every CA policy. If something goes badly wrong over the break, these are what you'll be relying on.
+
+Check PIM eligibility end dates for on-call staff. An eligibility ending 31 Dec is a fun one to find on 2 Jan.
+
+Check PIM eligibility end dates for on-call staff. An eligibility ending 31 Dec is a fun one to find on 2 Jan.
+
+Make sure whoever is on call can actually get Owner or Contributor on the subscriptions they might need to touch.
+
+Make sure whoever is on call can actually get Owner or Contributor on the subscriptions they might need to touch.
+
+Cost
+
+Check budgets and cost alerts still go to someone who's working. A runaway resource over two weeks adds up.
+
+Check budgets and cost alerts still go to someone who's working. A runaway resource over two weeks adds up.
+
+People
+
+Write the on-call rota, escalation contacts and how to open a Microsoft support case somewhere that doesn't depend on Teams.
+
+Write the on-call rota, escalation contacts and how to open a Microsoft support case somewhere that doesn't depend on Teams.
+
+If a check turns up something that needs fixing, raise it as an emergency change rather than quietly fixing it.
+
+The full version covers Intune and Entra as well, and has a PowerShell snippet for expiring secrets and a copy and paste checklist: Full Checklist
+
+Wishing you all a happy holiday season!</description>
+      <content:encoded><![CDATA[<p>Last post of the year for me here, thank you all for the great work you have been doing for the community! Most of us are in change freeze now and half the team is already off, so I put together the things I go through every year before the break. Nearly all of it is just checking, not changing, so it fits inside a freeze.Alerts</p>
+<p>Set up Service Health alerts for the regions and services you actually depend on, under Service Health &gt; Health alerts. Point them at an action group that reaches whoever is on call, not just the person who built it.</p>
+<p>Set up Service Health alerts for the regions and services you actually depend on, under Service Health &gt; Health alerts. Point them at an action group that reaches whoever is on call, not just the person who built it.</p>
+<p>Send at least one alert to an address outside M365. If Exchange is down, so are your alerts. The Azure Storage incident and the M365 outage last week were a good reminder.</p>
+<p>Send at least one alert to an address outside M365. If Exchange is down, so are your alerts. The Azure Storage incident and the M365 outage last week were a good reminder.</p>
+<p>Agree up front which alerts need someone to act over the break and which can wait till January.</p>
+<p>Agree up front which alerts need someone to act over the break and which can wait till January.</p>
+<p>Expiring stuff</p>
+<p>App registration secrets and certs expiring in the next 45 days. Pipelines, integrations and anything using a service principal will just quietly stop working.</p>
+<p>App registration secrets and certs expiring in the next 45 days. Pipelines, integrations and anything using a service principal will just quietly stop working.</p>
+<p>Key Vault certs and secrets with expiry dates in January.</p>
+<p>Key Vault certs and secrets with expiry dates in January.</p>
+<p>SAML signing certs on enterprise apps.</p>
+<p>SAML signing certs on enterprise apps.</p>
+<p>Access</p>
+<p>Sign in with your break-glass accounts and check they&#x27;re still excluded from every CA policy. If something goes badly wrong over the break, these are what you&#x27;ll be relying on.</p>
+<p>Sign in with your break-glass accounts and check they&#x27;re still excluded from every CA policy. If something goes badly wrong over the break, these are what you&#x27;ll be relying on.</p>
+<p>Check PIM eligibility end dates for on-call staff. An eligibility ending 31 Dec is a fun one to find on 2 Jan.</p>
+<p>Check PIM eligibility end dates for on-call staff. An eligibility ending 31 Dec is a fun one to find on 2 Jan.</p>
+<p>Make sure whoever is on call can actually get Owner or Contributor on the subscriptions they might need to touch.</p>
+<p>Make sure whoever is on call can actually get Owner or Contributor on the subscriptions they might need to touch.</p>
+<p>Cost</p>
+<p>Check budgets and cost alerts still go to someone who&#x27;s working. A runaway resource over two weeks adds up.</p>
+<p>Check budgets and cost alerts still go to someone who&#x27;s working. A runaway resource over two weeks adds up.</p>
+<p>People</p>
+<p>Write the on-call rota, escalation contacts and how to open a Microsoft support case somewhere that doesn&#x27;t depend on Teams.</p>
+<p>Write the on-call rota, escalation contacts and how to open a Microsoft support case somewhere that doesn&#x27;t depend on Teams.</p>
+<p>If a check turns up something that needs fixing, raise it as an emergency change rather than quietly fixing it.</p>
+<p>The full version covers Intune and Entra as well, and has a PowerShell snippet for expiring secrets and a copy and paste checklist: Full Checklist</p>
+<p>Wishing you all a happy holiday season!</p>
+<p><a href="https://www.reddit.com/r/AZURE/comments/1yotzw4/azure_checks_before_everyone_disappears_for/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Foxit Admin Console breach: stolen Entra secrets are being used to sign in to customer tenants</title>
+      <link>https://www.reddit.com/r/AZURE/comments/1yyozx0/foxit_admin_console_breach_stolen_entra_secrets/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AZURE/comments/1yyozx0/foxit_admin_console_breach_stolen_entra_secrets/</guid>
+      <comments>https://www.reddit.com/r/AZURE/comments/1yyozx0/foxit_admin_console_breach_stolen_entra_secrets/</comments>
+      <pubDate>Fri, 01 Jan 2027 07:42:51 +0000</pubDate>
+      <dc:creator>u/kantorcodes1</dc:creator>
+      <category>Discussion</category>
+      <description>Foxit Admin Console breach: stolen Entra secrets are being used to sign in to customer tenants</description>
+      <content:encoded><![CDATA[<p><a href="https://hol.org/blog/foxit-admin-console-entra-secrets">hol.org</a></p>
+<p><a href="https://www.reddit.com/r/AZURE/comments/1yyozx0/foxit_admin_console_breach_stolen_entra_secrets/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Further outage issues</title>
+      <link>https://www.reddit.com/r/AZURE/comments/1yklf29/further_outage_issues/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AZURE/comments/1yklf29/further_outage_issues/</guid>
+      <comments>https://www.reddit.com/r/AZURE/comments/1yklf29/further_outage_issues/</comments>
+      <pubDate>Mon, 14 Dec 2026 12:09:01 +0000</pubDate>
+      <dc:creator>u/Muted-Reply-491</dc:creator>
+      <category>Discussion</category>
+      <description>Not yet acknowledged on the Azure status page, but we're seeing ongoing intermittent DNS issues within Azure.
+
+The main impact for us is inter-service connectivity issues. Our Front Door instance is failing DNS lookups to other Azure services like App Service instances.
+
+It seems like we're not the only ones impacted:
+
+https://downdetector.co.uk/status/windows-azure/
+
+Edit: it's finally on the status page https://azure.status.microsoft/en-us/status</description>
+      <content:encoded><![CDATA[<p>Not yet acknowledged on the Azure status page, but we&#x27;re seeing ongoing intermittent DNS issues within Azure.</p>
+<p>The main impact for us is inter-service connectivity issues. Our Front Door instance is failing DNS lookups to other Azure services like App Service instances.</p>
+<p>It seems like we&#x27;re not the only ones impacted:</p>
+<p>https://downdetector.co.uk/status/windows-azure/</p>
+<p>Edit: it&#x27;s finally on the status page https://azure.status.microsoft/en-us/status</p>
+<p><a href="https://www.reddit.com/r/AZURE/comments/1yklf29/further_outage_issues/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>SRE nightmare - msft outage DEC 13</title>
+      <link>https://www.reddit.com/r/AZURE/comments/1ykf7rf/sre_nightmare_msft_outage_dec_13/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AZURE/comments/1ykf7rf/sre_nightmare_msft_outage_dec_13/</guid>
+      <comments>https://www.reddit.com/r/AZURE/comments/1ykf7rf/sre_nightmare_msft_outage_dec_13/</comments>
+      <pubDate>Mon, 14 Dec 2026 05:36:03 +0000</pubDate>
+      <dc:creator>u/Far-fromyou</dc:creator>
+      <category>Question</category>
+      <description>I’m an SRE and was on call early morning when the outage impacted our services. Looking to understand what actually happened behind the scenes.
+
+Anyone from Microsoft or with insider insights willing to share?</description>
+      <content:encoded><![CDATA[<p>I’m an SRE and was on call early morning when the outage impacted our services. Looking to understand what actually happened behind the scenes.</p>
+<p>Anyone from Microsoft or with insider insights willing to share?</p>
+<p><a href="https://www.reddit.com/r/AZURE/comments/1ykf7rf/sre_nightmare_msft_outage_dec_13/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Windows server 2016 retirement notice</title>
+      <link>https://www.reddit.com/r/AZURE/comments/1yiutp8/windows_server_2016_retirement_notice/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AZURE/comments/1yiutp8/windows_server_2016_retirement_notice/</guid>
+      <comments>https://www.reddit.com/r/AZURE/comments/1yiutp8/windows_server_2016_retirement_notice/</comments>
+      <pubDate>Sat, 12 Dec 2026 04:05:04 +0000</pubDate>
+      <dc:creator>u/mezbot</dc:creator>
+      <category>Meme</category>
+      <description>Windows server 2016 retirement notice</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/e8ach28my17i1.png" alt="Windows server 2016 retirement notice"></p>
+<p><a href="https://www.reddit.com/r/AZURE/comments/1yiutp8/windows_server_2016_retirement_notice/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/e8ach28my17i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/e8ach28my17i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/e8ach28my17i1.png"/>
+    </item>
+  </channel>
+</rss>

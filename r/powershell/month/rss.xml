@@ -1,0 +1,660 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/PowerShell: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/PowerShell/top/?t=month</link>
+    <description>The highest-scoring posts on r/PowerShell over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/PowerShell</category>
+    <lastBuildDate>Sat, 02 Jan 2027 13:32:04 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/powershell/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Company wants me to swap Python for Powershell</title>
+      <link>https://www.reddit.com/r/PowerShell/comments/1ym5351/company_wants_me_to_swap_python_for_powershell/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerShell/comments/1ym5351/company_wants_me_to_swap_python_for_powershell/</guid>
+      <comments>https://www.reddit.com/r/PowerShell/comments/1ym5351/company_wants_me_to_swap_python_for_powershell/</comments>
+      <pubDate>Wed, 16 Dec 2026 08:56:46 +0000</pubDate>
+      <dc:creator>u/fake-irishman</dc:creator>
+      <category>Question</category>
+      <description>I work for a company of decent size, yet our IT just hate Python and give everyone who use it a lot of grief. I run a lot of useful analyses on it, some day-to-day, some massive weekly pulls via API with some functions that make sense out of very messy data over millions of rows.They have in the past suggested I use excel which I had to laugh at.
+
+They are again threatening with either deleting Python or disabling my machine and are literally suggesting that I "convert my python into powershell which Copilot can then process."
+
+Looking for genuine opinions from you data folks. I'm self-taught and all and don't want to dismiss something just because I think it's stupid - it might not be.
+
+But to me it seems like asking why do I need a set of allen keys when I have a perfectly fine butter knife.
+
+Also for the more techy ones out there: How exactly is Python more dangerous than Powershell?</description>
+      <content:encoded><![CDATA[<p>I work for a company of decent size, yet our IT just hate Python and give everyone who use it a lot of grief. I run a lot of useful analyses on it, some day-to-day, some massive weekly pulls via API with some functions that make sense out of very messy data over millions of rows.They have in the past suggested I use excel which I had to laugh at.</p>
+<p>They are again threatening with either deleting Python or disabling my machine and are literally suggesting that I &quot;convert my python into powershell which Copilot can then process.&quot;</p>
+<p>Looking for genuine opinions from you data folks. I&#x27;m self-taught and all and don&#x27;t want to dismiss something just because I think it&#x27;s stupid - it might not be.</p>
+<p>But to me it seems like asking why do I need a set of allen keys when I have a perfectly fine butter knife.</p>
+<p>Also for the more techy ones out there: How exactly is Python more dangerous than Powershell?</p>
+<p><a href="https://www.reddit.com/r/PowerShell/comments/1ym5351/company_wants_me_to_swap_python_for_powershell/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>No MSI for latest version of PowerShell</title>
+      <link>https://www.reddit.com/r/PowerShell/comments/1ycogws/no_msi_for_latest_version_of_powershell/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerShell/comments/1ycogws/no_msi_for_latest_version_of_powershell/</guid>
+      <comments>https://www.reddit.com/r/PowerShell/comments/1ycogws/no_msi_for_latest_version_of_powershell/</comments>
+      <pubDate>Fri, 04 Dec 2026 13:43:47 +0000</pubDate>
+      <dc:creator>u/jeek_</dc:creator>
+      <category>Question</category>
+      <description>I know they announced this ages ago that they were no longer going to release an MSI version of PowerShell. But it seems there is no executable as well? There are only zipped and msix versions now.
+
+This is super annoying. I have a bunch of windows 2019 and 2022 servers that don't support the MS store so I can't install the msix bundle. Yes I know there are some work arounds for server 2022 to get the msix to work but no way I'm going to be doing that on prod.
+
+And the zip just extracts the files but doesn't install them.
+
+I'm missing something here? BTW, I could very well be, it has been a long week.
+
+What is everyone else doing?</description>
+      <content:encoded><![CDATA[<p>I know they announced this ages ago that they were no longer going to release an MSI version of PowerShell. But it seems there is no executable as well? There are only zipped and msix versions now.</p>
+<p>This is super annoying. I have a bunch of windows 2019 and 2022 servers that don&#x27;t support the MS store so I can&#x27;t install the msix bundle. Yes I know there are some work arounds for server 2022 to get the msix to work but no way I&#x27;m going to be doing that on prod.</p>
+<p>And the zip just extracts the files but doesn&#x27;t install them.</p>
+<p>I&#x27;m missing something here? BTW, I could very well be, it has been a long week.</p>
+<p>What is everyone else doing?</p>
+<p><a href="https://www.reddit.com/r/PowerShell/comments/1ycogws/no_msi_for_latest_version_of_powershell/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What's a script you wrote to save time that never paid back the hours you put into it?</title>
+      <link>https://www.reddit.com/r/PowerShell/comments/1yy1zry/whats_a_script_you_wrote_to_save_time_that_never/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerShell/comments/1yy1zry/whats_a_script_you_wrote_to_save_time_that_never/</guid>
+      <comments>https://www.reddit.com/r/PowerShell/comments/1yy1zry/whats_a_script_you_wrote_to_save_time_that_never/</comments>
+      <pubDate>Thu, 31 Dec 2026 11:32:55 +0000</pubDate>
+      <dc:creator>u/Kabel_Salat05</dc:creator>
+      <category>Question</category>
+      <description>There's something about spending an entire afternoon automating a task that takes four minutes a month. I'm still learning PowerShell and I can already see how that happens, because writing the script is just more fun than doing the task. To be fair, you learn something every time, and a script doesn't forget a step on a Friday. So maybe the time saved is the wrong way to count it. What was your worst deal, and would you still do it again?</description>
+      <content:encoded><![CDATA[<p>There&#x27;s something about spending an entire afternoon automating a task that takes four minutes a month. I&#x27;m still learning PowerShell and I can already see how that happens, because writing the script is just more fun than doing the task. To be fair, you learn something every time, and a script doesn&#x27;t forget a step on a Friday. So maybe the time saved is the wrong way to count it. What was your worst deal, and would you still do it again?</p>
+<p><a href="https://www.reddit.com/r/PowerShell/comments/1yy1zry/whats_a_script_you_wrote_to_save_time_that_never/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Use SMTP AUTH and OAuth 2.0 with Pure PowerShell (no Graph API) to Send Email Via Exchange Online</title>
+      <link>https://www.reddit.com/r/PowerShell/comments/1ygmgw6/use_smtp_auth_and_oauth_20_with_pure_powershell/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerShell/comments/1ygmgw6/use_smtp_auth_and_oauth_20_with_pure_powershell/</guid>
+      <comments>https://www.reddit.com/r/PowerShell/comments/1ygmgw6/use_smtp_auth_and_oauth_20_with_pure_powershell/</comments>
+      <pubDate>Wed, 09 Dec 2026 09:58:18 +0000</pubDate>
+      <dc:creator>u/Unlikely_Tie1172</dc:creator>
+      <category>Solved</category>
+      <description>Basic authentication for the SMTP AUTH client submission protocol is due for retirement, so scripts and devices that use this capability need to be upgraded to replace basic authentication with OAuth 2.0. A lot more code needs to be written, but that’s the nature of making IT more secure. In this article, we unpack what needs to be done in PowerShell scripts to allow apps to submit email to Exchange Online to be sent from a restricted set of user and shared mailboxes. It’s a workable option when you don’t want to use the Graph APIs to send email (the easier option).
+
+https://office365itpros.com/2026/12/09/smtp-auth-oauth2/</description>
+      <content:encoded><![CDATA[<p>Basic authentication for the SMTP AUTH client submission protocol is due for retirement, so scripts and devices that use this capability need to be upgraded to replace basic authentication with OAuth 2.0. A lot more code needs to be written, but that’s the nature of making IT more secure. In this article, we unpack what needs to be done in PowerShell scripts to allow apps to submit email to Exchange Online to be sent from a restricted set of user and shared mailboxes. It’s a workable option when you don’t want to use the Graph APIs to send email (the easier option).</p>
+<p>https://office365itpros.com/2026/12/09/smtp-auth-oauth2/</p>
+<p><a href="https://www.reddit.com/r/PowerShell/comments/1ygmgw6/use_smtp_auth_and_oauth_20_with_pure_powershell/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Free script: check if a PC has the 2023 Secure Boot certificates (2011 ones expire this year)</title>
+      <link>https://www.reddit.com/r/PowerShell/comments/1yfcdti/free_script_check_if_a_pc_has_the_2023_secure/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerShell/comments/1yfcdti/free_script_check_if_a_pc_has_the_2023_secure/</guid>
+      <comments>https://www.reddit.com/r/PowerShell/comments/1yfcdti/free_script_check_if_a_pc_has_the_2023_secure/</comments>
+      <pubDate>Mon, 07 Dec 2026 19:35:12 +0000</pubDate>
+      <dc:creator>u/Right_Door_7933</dc:creator>
+      <category>Script Sharing</category>
+      <description>I'm a sysadmin and kept getting asked "is this PC affected by the Secure Boot certificate expiry?", so I wrote a small read-only script that answers it in plain words.
+
+It reads the KEK and DB with Get-SecureBootUEFI and looks for the 2023 certificates (KEK 2K CA 2023, Windows UEFI CA 2023, Microsoft UEFI CA 2023, Option ROM UEFI CA 2023), plus the servicing registry values from KB5068202 (UEFICA2023Status / Error, WindowsUEFICA2023Capable), the last TPM-WMI Secure Boot event, TPM, GPT/MBR, BitLocker and the BIOS date.
+
+Result is one word (READY / PARTIAL / ACTION / SB-OFF / LEGACY / CHECK) with what to do next, and an HTML report.
+
+Read-only, changes nothing
+
+Read-only, changes nothing
+
+PS 5.1 and 7, no modules
+
+PS 5.1 and 7, no modules
+
+Works on non-English Windows (no matching on localized strings)
+
+Works on non-English Windows (no matching on localized strings)
+
+-PassThru returns an object if you want to use it in your own tooling
+
+-PassThru returns an object if you want to use it in your own tooling
+
+https://github.com/Fixmaple/secure-boot-check (MIT)
+
+Feedback welcome, especially from anyone with odd firmware (keys cleared, Setup Mode, VMD/RAID, older OEM boards) - I'd like to know where the verdict is wrong.
+
+AI disclosure: written with the help of an AI assistant (Claude). I reviewed it and tested it on Windows 11 and on a Windows 10 VM with Secure Boot on.</description>
+      <content:encoded><![CDATA[<p>I&#x27;m a sysadmin and kept getting asked &quot;is this PC affected by the Secure Boot certificate expiry?&quot;, so I wrote a small read-only script that answers it in plain words.</p>
+<p>It reads the KEK and DB with Get-SecureBootUEFI and looks for the 2023 certificates (KEK 2K CA 2023, Windows UEFI CA 2023, Microsoft UEFI CA 2023, Option ROM UEFI CA 2023), plus the servicing registry values from KB5068202 (UEFICA2023Status / Error, WindowsUEFICA2023Capable), the last TPM-WMI Secure Boot event, TPM, GPT/MBR, BitLocker and the BIOS date.</p>
+<p>Result is one word (READY / PARTIAL / ACTION / SB-OFF / LEGACY / CHECK) with what to do next, and an HTML report.</p>
+<p>Read-only, changes nothing</p>
+<p>Read-only, changes nothing</p>
+<p>PS 5.1 and 7, no modules</p>
+<p>PS 5.1 and 7, no modules</p>
+<p>Works on non-English Windows (no matching on localized strings)</p>
+<p>Works on non-English Windows (no matching on localized strings)</p>
+<p>-PassThru returns an object if you want to use it in your own tooling</p>
+<p>-PassThru returns an object if you want to use it in your own tooling</p>
+<p>https://github.com/Fixmaple/secure-boot-check (MIT)</p>
+<p>Feedback welcome, especially from anyone with odd firmware (keys cleared, Setup Mode, VMD/RAID, older OEM boards) - I&#x27;d like to know where the verdict is wrong.</p>
+<p>AI disclosure: written with the help of an AI assistant (Claude). I reviewed it and tested it on Windows 11 and on a Windows 10 VM with Secure Boot on.</p>
+<p><a href="https://www.reddit.com/r/PowerShell/comments/1yfcdti/free_script_check_if_a_pc_has_the_2023_secure/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Read-only script to sweep every M365 mailbox for suspicious inbox rules and forwarding</title>
+      <link>https://www.reddit.com/r/PowerShell/comments/1ygs4r7/readonly_script_to_sweep_every_m365_mailbox_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerShell/comments/1ygs4r7/readonly_script_to_sweep_every_m365_mailbox_for/</guid>
+      <comments>https://www.reddit.com/r/PowerShell/comments/1ygs4r7/readonly_script_to_sweep_every_m365_mailbox_for/</comments>
+      <pubDate>Wed, 09 Dec 2026 15:03:42 +0000</pubDate>
+      <dc:creator>u/Key_Article_1791</dc:creator>
+      <category>Script Sharing</category>
+      <description>Read-only script to sweep every M365 mailbox for suspicious inbox rules and forwarding</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/asimakisnid-cloud/m365-inbox-rule-sweep">github.com</a></p>
+<p><a href="https://www.reddit.com/r/PowerShell/comments/1ygs4r7/readonly_script_to_sweep_every_m365_mailbox_for/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Make Waves with PowerShell</title>
+      <link>https://www.reddit.com/r/PowerShell/comments/1yqn3dj/make_waves_with_powershell/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerShell/comments/1yqn3dj/make_waves_with_powershell/</guid>
+      <comments>https://www.reddit.com/r/PowerShell/comments/1yqn3dj/make_waves_with_powershell/</comments>
+      <pubDate>Tue, 22 Dec 2026 00:57:56 +0000</pubDate>
+      <dc:creator>u/StartAutomating</dc:creator>
+      <category>Script Sharing</category>
+      <description>Hey Reddit, I'm back, and I brought presents!
+
+A few months back, I figured out how we can make Waves in PowerShell.
+
+Literally.
+
+We can read and write .wav files in PowerShell!
+
+This means we can make music!
+
+Per my usual, I went and made a module for this: Wave
+
+Sorry it took a while.  While waves are simple, music theory can be complicated.
+
+Wave is out on the gallery.  Install, import, and you can do stuff like:
+
+# Play a series of notes
+wave note cafe play
+
+# Play them an octave higher
+wave note CAFE play
+
+
+# Play notes in letter number format
+wave note D4E4C4C3G3 play
+
+# We can play notes on an instrument
+wave instrument @('supersaw') note D4 E4 C4 C3 G3 play
+
+# We can script samples directly and make complex sweeps
+# We can sweep
+wave -Samples (
+    [Wave.Sound]::Sine(($a4,$a5), 0.42)
+) play
+
+# We can play in stereo
+wave -Stereo @(
+    ,(wave note CaFe).Samples
+    ,(wave note cAfE).Samples
+) play
+
+# We can sweep in stereo
+wave -Stereo @(
+    ,[double[]][Wave.Sound]::Sine(($a4,$a5), 0.42)
+    ,[double[]][Wave.Sound]::Sine(($a5,$a4), 0.42)
+) play
+
+Wave files are surpisingly simple.
+
+They're a very thin structure, and then just a series of samples, each of which is just the amplitude (volume) of the wave at that moment in time.
+
+Waves are a RIFF file, which means they are layed out in "chunks".
+
+Each chunk has a four character identifier, then a length, then bytes.
+
+Chunks can contain chunks, so our empty, playable wave is really:
+
+RIFF chunk
+    
+        
+      
+      WAVE
+    
+    
+      
+      fmt (format chunk)
+    
+    
+      
+      data (data chunk)
+
+RIFF chunk
+
+WAVE
+
+WAVE
+
+fmt (format chunk)
+
+fmt (format chunk)
+
+data (data chunk)
+
+data (data chunk)
+
+We can write this from scratch in PowerShell.
+
+Let's generate a single note:
+
+# We'll play a4
+[double]$frequency = 440
+# at cd quality audio
+[uint]$SampleRate = 44100
+
+# At about 1/PI volume
+[double]$Volume = 1 / [Math]::PI
+
+# For a half second
+[double]$Duration = 0.5 * $sampleRate
+
+# Generate our samples
+[double[]]$Samples = @(
+    # Each step we change by this amount
+    $step = ([Math]::PI * 2 * $frequency)/$SampleRate        
+    $total = $Duration
+    foreach ($t in 0..($total - 1)) {
+        # get the sine at that moment
+        $sample = [Math]::Sin($t * $step)
+        # multiply by our volume
+        $sample * $Volume * (
+            # and fade it out over the time.
+            1 - ($t/$total)
+        )
+    }
+)
+
+# To encode the samples, we just cast to float
+# and convert to bytes
+[byte[]]$EncodedSamples = @(
+    foreach ($sample in $samples) {
+        [BitConverter]::GetBytes([float]$Sample)
+    }
+) 
+
+# Then we can construct the wave
+[byte[]]$WaveBytes = @(
+    # It starts with `RIFF`
+    # (Resource Interchange File Format)
+    [Text.Encoding]::ASCII.GetBytes("RIFF")
+    
+    # Riff is a chunk that contains chunks
+
+    # So the total size is the minimal header (44) 
+    # minus 8 (RIFF + the length)
+    # plus our encoded length.
+    [BitConverter]::GetBytes(
+        [uint](44 - 8 + $EncodedSamples.Length)
+    )
+    
+    # Wave chunks start with `WAVE`
+    [Text.Encoding]::ASCII.GetBytes("WAVE")
+    
+    # Then they have a `fmt ` chunk (the space matters)
+    [Text.Encoding]::ASCII.GetBytes("fmt ")
+    
+    # it's 16 bytes long
+    [BitConverter]::GetBytes([uint]16)
+
+    [UInt16]$AudioFormat = 3    
+    # It has an [UInt16] audio format
+    # 1 means fixed point, 3 means floating point
+    [BitConverter]::GetBytes($AudioFormat)
+
+    # Next up we have a `[Uint16]` channel count
+    [UInt16]$ChannelCount = 1    
+    # we'll use mono audio
+    [BitConverter]::GetBytes($ChannelCount)    
+    
+    # Then we have a `[uint]` sample rate.
+    [uint]$SampleRate = 44100
+    # We'll use CD quality audio (44100 hz)
+    [BitConverter]::GetBytes($sampleRate)
+
+    # Then we have bytes per second.
+    # This is the rate the file is played
+    # Normal speed is the `$Samplerate * `$Channelcount * `$Blocksize`
+    
+    # The block size is the number of bytes in each sample
+    # since we're using floating point, this is `4`.
+    [Uint16]$BlockSize = 4
+
+    # Calculate our bytes per second
+    [uint]$BytesPerSecond = $SampleRate * $BlockSize * $ChannelCount
+
+    # and output the bytes
+    [BitConverter]::GetBytes($BytesPerSecond)
+
+    # Next we put in the block size
+    [BitConverter]::GetBytes($BlockSize)
+
+    # and last but not least is our bits per sample
+    # In this case, we'll use 32 (`$BlockSize * 8`)
+    [UInt16]$BitsPerSample = $BlockSize * 8
+
+    [BitConverter]::GetBytes($BitsPerSample)
+
+    # We're now done with the format chunk (we've written 16 bytes)
+
+    # Next up is the data chunk
+    
+    [Text.Encoding]::ASCII.GetBytes("data")
+    [BitConverter]::GetBytes($EncodedSamples.Length)
+    
+    $EncodedSamples
+)
+
+[IO.File]::WriteAllBytes("$pwd/test.wav", $waveBytes)
+Get-Item ./test.wav
+
+You can write those bytes to a file and almost any audio player will open it.
+
+wav files are foundational like that:  they're a very good simple format, and essentially everybody has built upon that.  Every audio tool can work with this.
+
+You probably want to use the module, but this shares the script you'll need if you want to do it from scratch.
+
+This project has been tons of fun to build and hugely educational.
+
+There's way too much to share in a single post.
+
+Stay tuned for more musical updates with PowerShell.
+
+Wave gives us all an audio sandbox to play in.
+
+It's an infinite open source musical instrument.
+
+Have fun &amp; Happy Holidays!</description>
+      <content:encoded><![CDATA[<p>Hey Reddit, I&#x27;m back, and I brought presents!</p>
+<p>A few months back, I figured out how we can make Waves in PowerShell.</p>
+<p>Literally.</p>
+<p>We can read and write .wav files in PowerShell!</p>
+<p>This means we can make music!</p>
+<p>Per my usual, I went and made a module for this: Wave</p>
+<p>Sorry it took a while.  While waves are simple, music theory can be complicated.</p>
+<p>Wave is out on the gallery.  Install, import, and you can do stuff like:</p>
+<p># Play a series of notes
+wave note cafe play</p>
+<p># Play them an octave higher
+wave note CAFE play</p>
+<p># Play notes in letter number format
+wave note D4E4C4C3G3 play</p>
+<p># We can play notes on an instrument
+wave instrument @(&#x27;supersaw&#x27;) note D4 E4 C4 C3 G3 play</p>
+<p># We can script samples directly and make complex sweeps
+# We can sweep
+wave -Samples (
+    [Wave.Sound]::Sine(($a4,$a5), 0.42)
+) play</p>
+<p># We can play in stereo
+wave -Stereo @(
+    ,(wave note CaFe).Samples
+    ,(wave note cAfE).Samples
+) play</p>
+<p># We can sweep in stereo
+wave -Stereo @(
+    ,[double[]][Wave.Sound]::Sine(($a4,$a5), 0.42)
+    ,[double[]][Wave.Sound]::Sine(($a5,$a4), 0.42)
+) play</p>
+<p>Wave files are surpisingly simple.</p>
+<p>They&#x27;re a very thin structure, and then just a series of samples, each of which is just the amplitude (volume) of the wave at that moment in time.</p>
+<p>Waves are a RIFF file, which means they are layed out in &quot;chunks&quot;.</p>
+<p>Each chunk has a four character identifier, then a length, then bytes.</p>
+<p>Chunks can contain chunks, so our empty, playable wave is really:</p>
+<p>RIFF chunk
+    
+        
+      
+      WAVE
+    
+    
+      
+      fmt (format chunk)
+    
+    
+      
+      data (data chunk)</p>
+<p>RIFF chunk</p>
+<p>WAVE</p>
+<p>WAVE</p>
+<p>fmt (format chunk)</p>
+<p>fmt (format chunk)</p>
+<p>data (data chunk)</p>
+<p>data (data chunk)</p>
+<p>We can write this from scratch in PowerShell.</p>
+<p>Let&#x27;s generate a single note:</p>
+<p># We&#x27;ll play a4
+[double]$frequency = 440
+# at cd quality audio
+[uint]$SampleRate = 44100</p>
+<p># At about 1/PI volume
+[double]$Volume = 1 / [Math]::PI</p>
+<p># For a half second
+[double]$Duration = 0.5 * $sampleRate</p>
+<p># Generate our samples
+[double[]]$Samples = @(
+    # Each step we change by this amount
+    $step = ([Math]::PI * 2 * $frequency)/$SampleRate        
+    $total = $Duration
+    foreach ($t in 0..($total - 1)) {
+        # get the sine at that moment
+        $sample = [Math]::Sin($t * $step)
+        # multiply by our volume
+        $sample * $Volume * (
+            # and fade it out over the time.
+            1 - ($t/$total)
+        )
+    }
+)</p>
+<p># To encode the samples, we just cast to float
+# and convert to bytes
+[byte[]]$EncodedSamples = @(
+    foreach ($sample in $samples) {
+        [BitConverter]::GetBytes([float]$Sample)
+    }
+)</p>
+<p># Then we can construct the wave
+[byte[]]$WaveBytes = @(
+    # It starts with `RIFF`
+    # (Resource Interchange File Format)
+    [Text.Encoding]::ASCII.GetBytes(&quot;RIFF&quot;)
+    
+    # Riff is a chunk that contains chunks</p>
+<p># So the total size is the minimal header (44) 
+    # minus 8 (RIFF + the length)
+    # plus our encoded length.
+    [BitConverter]::GetBytes(
+        [uint](44 - 8 + $EncodedSamples.Length)
+    )
+    
+    # Wave chunks start with `WAVE`
+    [Text.Encoding]::ASCII.GetBytes(&quot;WAVE&quot;)
+    
+    # Then they have a `fmt ` chunk (the space matters)
+    [Text.Encoding]::ASCII.GetBytes(&quot;fmt &quot;)
+    
+    # it&#x27;s 16 bytes long
+    [BitConverter]::GetBytes([uint]16)</p>
+<p>[UInt16]$AudioFormat = 3    
+    # It has an [UInt16] audio format
+    # 1 means fixed point, 3 means floating point
+    [BitConverter]::GetBytes($AudioFormat)</p>
+<p># Next up we have a `[Uint16]` channel count
+    [UInt16]$ChannelCount = 1    
+    # we&#x27;ll use mono audio
+    [BitConverter]::GetBytes($ChannelCount)    
+    
+    # Then we have a `[uint]` sample rate.
+    [uint]$SampleRate = 44100
+    # We&#x27;ll use CD quality audio (44100 hz)
+    [BitConverter]::GetBytes($sampleRate)</p>
+<p># Then we have bytes per second.
+    # This is the rate the file is played
+    # Normal speed is the `$Samplerate * `$Channelcount * `$Blocksize`
+    
+    # The block size is the number of bytes in each sample
+    # since we&#x27;re using floating point, this is `4`.
+    [Uint16]$BlockSize = 4</p>
+<p># Calculate our bytes per second
+    [uint]$BytesPerSecond = $SampleRate * $BlockSize * $ChannelCount</p>
+<p># and output the bytes
+    [BitConverter]::GetBytes($BytesPerSecond)</p>
+<p># Next we put in the block size
+    [BitConverter]::GetBytes($BlockSize)</p>
+<p># and last but not least is our bits per sample
+    # In this case, we&#x27;ll use 32 (`$BlockSize * 8`)
+    [UInt16]$BitsPerSample = $BlockSize * 8</p>
+<p>[BitConverter]::GetBytes($BitsPerSample)</p>
+<p># We&#x27;re now done with the format chunk (we&#x27;ve written 16 bytes)</p>
+<p># Next up is the data chunk
+    
+    [Text.Encoding]::ASCII.GetBytes(&quot;data&quot;)
+    [BitConverter]::GetBytes($EncodedSamples.Length)
+    
+    $EncodedSamples
+)</p>
+<p>[IO.File]::WriteAllBytes(&quot;$pwd/test.wav&quot;, $waveBytes)
+Get-Item ./test.wav</p>
+<p>You can write those bytes to a file and almost any audio player will open it.</p>
+<p>wav files are foundational like that:  they&#x27;re a very good simple format, and essentially everybody has built upon that.  Every audio tool can work with this.</p>
+<p>You probably want to use the module, but this shares the script you&#x27;ll need if you want to do it from scratch.</p>
+<p>This project has been tons of fun to build and hugely educational.</p>
+<p>There&#x27;s way too much to share in a single post.</p>
+<p>Stay tuned for more musical updates with PowerShell.</p>
+<p>Wave gives us all an audio sandbox to play in.</p>
+<p>It&#x27;s an infinite open source musical instrument.</p>
+<p>Have fun &amp; Happy Holidays!</p>
+<p><a href="https://www.reddit.com/r/PowerShell/comments/1yqn3dj/make_waves_with_powershell/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>ADComputerHealth: read-only PowerShell script that checks which AD computers are really healthy, with a confidence level for each verdict</title>
+      <link>https://www.reddit.com/r/PowerShell/comments/1yrzbrg/adcomputerhealth_readonly_powershell_script_that/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerShell/comments/1yrzbrg/adcomputerhealth_readonly_powershell_script_that/</guid>
+      <comments>https://www.reddit.com/r/PowerShell/comments/1yrzbrg/adcomputerhealth_readonly_powershell_script_that/</comments>
+      <pubDate>Wed, 23 Dec 2026 17:43:20 +0000</pubDate>
+      <dc:creator>u/Greedy_Association35</dc:creator>
+      <category>Script Sharing</category>
+      <description>I'm a sysadmin. In a big domain, the hard part is not finding computers that look stale. The hard part is knowing how sure you are. A computer can be quiet in AD and still alive, or answer ping and still have a broken secure channel. I wanted a tool that tells me what it thinks and why, so I wrote one.
+
+How it works:
+
+One LDAP query for all enabled computers, then DNS, ping and the WinRM port.
+
+One LDAP query for all enabled computers, then DNS, ping and the WinRM port.
+
+Then one WinRM session per computer: secure channel, last GPO processing, clock drift against the DC, last reboot.
+
+Then one WinRM session per computer: secure channel, last GPO processing, clock drift against the DC, last reboot.
+
+If WinRM doesn't answer, it compares the name in the RDP certificate and the PTR record, to catch DNS pointing to the wrong machine.
+
+If WinRM doesn't answer, it compares the name in the RDP certificate and the PTR record, to catch DNS pointing to the wrong machine.
+
+Every status gets a confidence level: Confirmed, Likely or Unverified, with what supports it and what speaks against it.
+
+Every status gets a confidence level: Confirmed, Likely or Unverified, with what supports it and what speaks against it.
+
+Reports in CSV and HTML, in English or Bulgarian.
+
+Reports in CSV and HTML, in English or Bulgarian.
+
+It can also look for installed software (-Inventory, -FindSoftware), without Win32_Product. The result is Found, Missing or Not checked with a reason. A computer that could not be read is never counted as Missing.
+
+What it does not do: it changes nothing. No writes to AD, nothing on the computers, only its own reports and logs next to the script. Deciding what to clean is still your job. Help you decide, it should.
+
+PowerShell 5.1 and 7, no external modules, only the RSAT ActiveDirectory module. Tests run on made-up data and never touch a domain. MIT license, no sign-up, no telemetry.
+
+https://github.com/VindexUltra/ADComputerHealth
+
+What other checks would you add before you trust a "this computer is broken" verdict?
+
+AI disclosure: written with an AI coding assistant (Claude Code). I decided what it checks and how, and I tested every release myself.</description>
+      <content:encoded><![CDATA[<p>I&#x27;m a sysadmin. In a big domain, the hard part is not finding computers that look stale. The hard part is knowing how sure you are. A computer can be quiet in AD and still alive, or answer ping and still have a broken secure channel. I wanted a tool that tells me what it thinks and why, so I wrote one.</p>
+<p>How it works:</p>
+<p>One LDAP query for all enabled computers, then DNS, ping and the WinRM port.</p>
+<p>One LDAP query for all enabled computers, then DNS, ping and the WinRM port.</p>
+<p>Then one WinRM session per computer: secure channel, last GPO processing, clock drift against the DC, last reboot.</p>
+<p>Then one WinRM session per computer: secure channel, last GPO processing, clock drift against the DC, last reboot.</p>
+<p>If WinRM doesn&#x27;t answer, it compares the name in the RDP certificate and the PTR record, to catch DNS pointing to the wrong machine.</p>
+<p>If WinRM doesn&#x27;t answer, it compares the name in the RDP certificate and the PTR record, to catch DNS pointing to the wrong machine.</p>
+<p>Every status gets a confidence level: Confirmed, Likely or Unverified, with what supports it and what speaks against it.</p>
+<p>Every status gets a confidence level: Confirmed, Likely or Unverified, with what supports it and what speaks against it.</p>
+<p>Reports in CSV and HTML, in English or Bulgarian.</p>
+<p>Reports in CSV and HTML, in English or Bulgarian.</p>
+<p>It can also look for installed software (-Inventory, -FindSoftware), without Win32_Product. The result is Found, Missing or Not checked with a reason. A computer that could not be read is never counted as Missing.</p>
+<p>What it does not do: it changes nothing. No writes to AD, nothing on the computers, only its own reports and logs next to the script. Deciding what to clean is still your job. Help you decide, it should.</p>
+<p>PowerShell 5.1 and 7, no external modules, only the RSAT ActiveDirectory module. Tests run on made-up data and never touch a domain. MIT license, no sign-up, no telemetry.</p>
+<p>https://github.com/VindexUltra/ADComputerHealth</p>
+<p>What other checks would you add before you trust a &quot;this computer is broken&quot; verdict?</p>
+<p>AI disclosure: written with an AI coding assistant (Claude Code). I decided what it checks and how, and I tested every release myself.</p>
+<p><a href="https://www.reddit.com/r/PowerShell/comments/1yrzbrg/adcomputerhealth_readonly_powershell_script_that/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Built a collection of 24 terminal scripts, tools, and games in PowerShell (with zero-flicker 24-bit ANSI rendering)</title>
+      <link>https://www.reddit.com/r/PowerShell/comments/1yssnz9/built_a_collection_of_24_terminal_scripts_tools/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerShell/comments/1yssnz9/built_a_collection_of_24_terminal_scripts_tools/</guid>
+      <comments>https://www.reddit.com/r/PowerShell/comments/1yssnz9/built_a_collection_of_24_terminal_scripts_tools/</comments>
+      <pubDate>Thu, 24 Dec 2026 18:53:04 +0000</pubDate>
+      <dc:creator>u/Ry5250</dc:creator>
+      <category>Script Sharing</category>
+      <description>Hey everyone,
+
+I put together a collection of 24 interactive terminal scripts written in PowerShell as part of my Windows 11 setup repo: https://github.com/Rayan-Esseghir/My-Windows11-Setup
+
+Everything is styled with Catppuccin Mocha and uses 24-bit ANSI escape sequences with zero-flicker grid rendering. A few of the heavier animations use inline C# for faster drawing (aquarium, cmatrix, and stars have pure PowerShell fallbacks, while donut, fire, and lavat rely on the C# renderer).
+
+Launcher (launcher.ps1): A keyboard-navigable menu that lists all .ps1 files in your Scripts folder, lets you launch them, refresh the list, or bulk-unblock downloaded scripts (U).
+
+Launcher (launcher.ps1): A keyboard-navigable menu that lists all .ps1 files in your Scripts folder, lets you launch them, refresh the list, or bulk-unblock downloaded scripts (U).
+
+Tools: sysmon.ps1 (real-time CPU/memory/storage/network dashboard with sparkline graphs and a sortable process list), weather.ps1 (animated ASCII forecast powered by Open-Meteo—no API key needed), clock.ps1 (block clock with Pomodoro, stopwatch, countdown, and world time), and typing.ps1 (WPM/accuracy test).
+
+Tools: sysmon.ps1 (real-time CPU/memory/storage/network dashboard with sparkline graphs and a sortable process list), weather.ps1 (animated ASCII forecast powered by Open-Meteo—no API key needed), clock.ps1 (block clock with Pomodoro, stopwatch, countdown, and world time), and typing.ps1 (WPM/accuracy test).
+
+Simulations &amp; Animations: garden.ps1 (grows 61 different plants with weather/day-night cycles and decorations), life.ps1 (Conway's Game of Life with loop detection and presets), aquarium.ps1, cmatrix.ps1, pipes.ps1, stars.ps1, donut.ps1, fire.ps1, lavat.ps1, and rain.ps1.
+
+Simulations &amp; Animations: garden.ps1 (grows 61 different plants with weather/day-night cycles and decorations), life.ps1 (Conway's Game of Life with loop detection and presets), aquarium.ps1, cmatrix.ps1, pipes.ps1, stars.ps1, donut.ps1, fire.ps1, lavat.ps1, and rain.ps1.
+
+Games: snake.ps1 (6 modes including 2P Versus), picopark.ps1 (24-stage co-op/solo puzzle platformer), tetris.ps1, bomberman.ps1, breakout.ps1, battleship.ps1, tank_arena.ps1, typingduel.ps1, and highway.ps1.
+
+Games: snake.ps1 (6 modes including 2P Versus), picopark.ps1 (24-stage co-op/solo puzzle platformer), tetris.ps1, bomberman.ps1, breakout.ps1, battleship.ps1, tank_arena.ps1, typingduel.ps1, and highway.ps1.
+
+If you just want the scripts without the rest of the desktop setup, you can copy Scripts\*.ps1 into $HOME\Scripts, run Unblock-File, and launch them directly (or add a launcher function to your $PROFILE). The repo's modular installer also supports installing just this component with: .\install.ps1 -Only Scripts</description>
+      <content:encoded><![CDATA[<p>Hey everyone,</p>
+<p>I put together a collection of 24 interactive terminal scripts written in PowerShell as part of my Windows 11 setup repo: https://github.com/Rayan-Esseghir/My-Windows11-Setup</p>
+<p>Everything is styled with Catppuccin Mocha and uses 24-bit ANSI escape sequences with zero-flicker grid rendering. A few of the heavier animations use inline C# for faster drawing (aquarium, cmatrix, and stars have pure PowerShell fallbacks, while donut, fire, and lavat rely on the C# renderer).</p>
+<p>Launcher (launcher.ps1): A keyboard-navigable menu that lists all .ps1 files in your Scripts folder, lets you launch them, refresh the list, or bulk-unblock downloaded scripts (U).</p>
+<p>Launcher (launcher.ps1): A keyboard-navigable menu that lists all .ps1 files in your Scripts folder, lets you launch them, refresh the list, or bulk-unblock downloaded scripts (U).</p>
+<p>Tools: sysmon.ps1 (real-time CPU/memory/storage/network dashboard with sparkline graphs and a sortable process list), weather.ps1 (animated ASCII forecast powered by Open-Meteo—no API key needed), clock.ps1 (block clock with Pomodoro, stopwatch, countdown, and world time), and typing.ps1 (WPM/accuracy test).</p>
+<p>Tools: sysmon.ps1 (real-time CPU/memory/storage/network dashboard with sparkline graphs and a sortable process list), weather.ps1 (animated ASCII forecast powered by Open-Meteo—no API key needed), clock.ps1 (block clock with Pomodoro, stopwatch, countdown, and world time), and typing.ps1 (WPM/accuracy test).</p>
+<p>Simulations &amp; Animations: garden.ps1 (grows 61 different plants with weather/day-night cycles and decorations), life.ps1 (Conway&#x27;s Game of Life with loop detection and presets), aquarium.ps1, cmatrix.ps1, pipes.ps1, stars.ps1, donut.ps1, fire.ps1, lavat.ps1, and rain.ps1.</p>
+<p>Simulations &amp; Animations: garden.ps1 (grows 61 different plants with weather/day-night cycles and decorations), life.ps1 (Conway&#x27;s Game of Life with loop detection and presets), aquarium.ps1, cmatrix.ps1, pipes.ps1, stars.ps1, donut.ps1, fire.ps1, lavat.ps1, and rain.ps1.</p>
+<p>Games: snake.ps1 (6 modes including 2P Versus), picopark.ps1 (24-stage co-op/solo puzzle platformer), tetris.ps1, bomberman.ps1, breakout.ps1, battleship.ps1, tank_arena.ps1, typingduel.ps1, and highway.ps1.</p>
+<p>Games: snake.ps1 (6 modes including 2P Versus), picopark.ps1 (24-stage co-op/solo puzzle platformer), tetris.ps1, bomberman.ps1, breakout.ps1, battleship.ps1, tank_arena.ps1, typingduel.ps1, and highway.ps1.</p>
+<p>If you just want the scripts without the rest of the desktop setup, you can copy Scripts\*.ps1 into $HOME\Scripts, run Unblock-File, and launch them directly (or add a launcher function to your $PROFILE). The repo&#x27;s modular installer also supports installing just this component with: .\install.ps1 -Only Scripts</p>
+<p><a href="https://www.reddit.com/r/PowerShell/comments/1yssnz9/built_a_collection_of_24_terminal_scripts_tools/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>underthewire is going dark.</title>
+      <link>https://www.reddit.com/r/PowerShell/comments/1yr32u0/underthewire_is_going_dark/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerShell/comments/1yr32u0/underthewire_is_going_dark/</guid>
+      <comments>https://www.reddit.com/r/PowerShell/comments/1yr32u0/underthewire_is_going_dark/</comments>
+      <pubDate>Tue, 22 Dec 2026 15:30:05 +0000</pubDate>
+      <dc:creator>u/bur0crat_</dc:creator>
+      <category>News</category>
+      <description>I just went to https://underthewire.tech/ and they have posted a shutdown... sad day.</description>
+      <content:encoded><![CDATA[<p>I just went to https://underthewire.tech/ and they have posted a shutdown... sad day.</p>
+<p><a href="https://www.reddit.com/r/PowerShell/comments/1yr32u0/underthewire_is_going_dark/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

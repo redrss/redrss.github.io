@@ -1,0 +1,458 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/cpp: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/cpp/top/?t=month</link>
+    <description>The highest-scoring posts on r/cpp over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/cpp</category>
+    <lastBuildDate>Sat, 02 Jan 2027 11:31:43 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/cpp/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>A C++ compiler that is 40 times faster than GCC</title>
+      <link>https://www.reddit.com/r/cpp/comments/1yug5uy/a_c_compiler_that_is_40_times_faster_than_gcc/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp/comments/1yug5uy/a_c_compiler_that_is_40_times_faster_than_gcc/</guid>
+      <comments>https://www.reddit.com/r/cpp/comments/1yug5uy/a_c_compiler_that_is_40_times_faster_than_gcc/</comments>
+      <pubDate>Sun, 27 Dec 2026 01:37:21 +0000</pubDate>
+      <dc:creator>u/Zestyclose_Walk_6827</dc:creator>
+      <description>A C++ compiler that is 40 times faster than GCC</description>
+      <content:encoded><![CDATA[<p><a href="https://lemire.me/blog/2026/12/26/a-c-compiler-that-is-40-times-faster-than-gcc/">lemire.me</a></p>
+<p><a href="https://www.reddit.com/r/cpp/comments/1yug5uy/a_c_compiler_that_is_40_times_faster_than_gcc/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>One of the rare times i hate this language</title>
+      <link>https://www.reddit.com/r/cpp/comments/1ye84di/one_of_the_rare_times_i_hate_this_language/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp/comments/1ye84di/one_of_the_rare_times_i_hate_this_language/</guid>
+      <comments>https://www.reddit.com/r/cpp/comments/1ye84di/one_of_the_rare_times_i_hate_this_language/</comments>
+      <pubDate>Sun, 06 Dec 2026 11:37:59 +0000</pubDate>
+      <dc:creator>u/flowicks</dc:creator>
+      <description>So i was just trying to do something simple. I had to make the user choose between 1 or 2. I just did
+
+std::uint8_t input;
+std::cin &gt;&gt; input;
+
+You see anything wrong here? well uint8_t is implemented as an alias to usigned char so when you use the &gt;&gt; operator of cin it actually chooses the char overload instead of an integer overload.
+
+Which means if the user inputted 2, input would actually be 50 since thats the ascii value of 2
+
+I thought i was going crazy, my code was so simple and i didnt know where it was going wrong. Luckily it was simple so it wasant that hard to debug but damn that was annoying.
+
+Now imagine if it was beginner with this issue lol...
+
+I just used uint16_t to fix it, there might be better ways tho?</description>
+      <content:encoded><![CDATA[<p>So i was just trying to do something simple. I had to make the user choose between 1 or 2. I just did</p>
+<p>std::uint8_t input;
+std::cin &gt;&gt; input;</p>
+<p>You see anything wrong here? well uint8_t is implemented as an alias to usigned char so when you use the &gt;&gt; operator of cin it actually chooses the char overload instead of an integer overload.</p>
+<p>Which means if the user inputted 2, input would actually be 50 since thats the ascii value of 2</p>
+<p>I thought i was going crazy, my code was so simple and i didnt know where it was going wrong. Luckily it was simple so it wasant that hard to debug but damn that was annoying.</p>
+<p>Now imagine if it was beginner with this issue lol...</p>
+<p>I just used uint16_t to fix it, there might be better ways tho?</p>
+<p><a href="https://www.reddit.com/r/cpp/comments/1ye84di/one_of_the_rare_times_i_hate_this_language/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Boost 1.93 released today</title>
+      <link>https://www.reddit.com/r/cpp/comments/1yij22y/boost_193_released_today/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp/comments/1yij22y/boost_193_released_today/</guid>
+      <comments>https://www.reddit.com/r/cpp/comments/1yij22y/boost_193_released_today/</comments>
+      <pubDate>Fri, 11 Dec 2026 18:43:17 +0000</pubDate>
+      <dc:creator>u/boostlibs</dc:creator>
+      <description>Boost 1.93 released today</description>
+      <content:encoded><![CDATA[<p><a href="https://www.boost.org/releases/1.93.0/">boost.org</a></p>
+<p><a href="https://www.reddit.com/r/cpp/comments/1yij22y/boost_193_released_today/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Experimenting with Place Sets: Borrowing Carbon's model for lifetime checking in C++</title>
+      <link>https://www.reddit.com/r/cpp/comments/1yvsksl/experimenting_with_place_sets_borrowing_carbons/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp/comments/1yvsksl/experimenting_with_place_sets_borrowing_carbons/</guid>
+      <comments>https://www.reddit.com/r/cpp/comments/1yvsksl/experimenting_with_place_sets_borrowing_carbons/</comments>
+      <pubDate>Mon, 28 Dec 2026 18:12:36 +0000</pubDate>
+      <dc:creator>u/BarryRevzin</dc:creator>
+      <description>Experimenting with Place Sets: Borrowing Carbon's model for lifetime checking in C++</description>
+      <content:encoded><![CDATA[<p><a href="https://brevzin.github.io/c++/2026/12/28/place-sets/">brevzin.github.io</a></p>
+<p><a href="https://www.reddit.com/r/cpp/comments/1yvsksl/experimenting_with_place_sets_borrowing_carbons/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>A 10x faster Hebrew Date algorithm</title>
+      <link>https://www.reddit.com/r/cpp/comments/1yhtm7e/a_10x_faster_hebrew_date_algorithm/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp/comments/1yhtm7e/a_10x_faster_hebrew_date_algorithm/</guid>
+      <comments>https://www.reddit.com/r/cpp/comments/1yhtm7e/a_10x_faster_hebrew_date_algorithm/</comments>
+      <pubDate>Thu, 10 Dec 2026 21:06:57 +0000</pubDate>
+      <dc:creator>u/benjoffe</dc:creator>
+      <description>A 10x faster Hebrew Date algorithm</description>
+      <content:encoded><![CDATA[<p><a href="https://www.benjoffe.com/fast-hebrew-date">benjoffe.com</a></p>
+<p><a href="https://www.reddit.com/r/cpp/comments/1yhtm7e/a_10x_faster_hebrew_date_algorithm/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>A Query-Based Compilation Model for C++ to Avoid Unnecessary Recompilations</title>
+      <link>https://www.reddit.com/r/cpp/comments/1yw9g5i/a_querybased_compilation_model_for_c_to_avoid/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp/comments/1yw9g5i/a_querybased_compilation_model_for_c_to_avoid/</guid>
+      <comments>https://www.reddit.com/r/cpp/comments/1yw9g5i/a_querybased_compilation_model_for_c_to_avoid/</comments>
+      <pubDate>Tue, 29 Dec 2026 07:04:26 +0000</pubDate>
+      <dc:creator>u/ChuanqiXu9</dc:creator>
+      <description>A Query-Based Compilation Model for C++ to Avoid Unnecessary Recompilations</description>
+      <content:encoded><![CDATA[<p><a href="https://chuanqixu9.github.io/c++/2026/12/29/Query-Based-Compilation-Model.en.html">chuanqixu9.github.io</a></p>
+<p><a href="https://www.reddit.com/r/cpp/comments/1yw9g5i/a_querybased_compilation_model_for_c_to_avoid/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>New Boost.Int128 library in Boost 1.93</title>
+      <link>https://www.reddit.com/r/cpp/comments/1yknisc/new_boostint128_library_in_boost_193/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp/comments/1yknisc/new_boostint128_library_in_boost_193/</guid>
+      <comments>https://www.reddit.com/r/cpp/comments/1yknisc/new_boostint128_library_in_boost_193/</comments>
+      <pubDate>Mon, 14 Dec 2026 13:56:48 +0000</pubDate>
+      <dc:creator>u/boostlibs</dc:creator>
+      <description>New Boost.Int128 library in Boost 1.93</description>
+      <content:encoded><![CDATA[<p><a href="https://www.boost.org/library/1.93.0/int128/">boost.org</a></p>
+<p><a href="https://www.reddit.com/r/cpp/comments/1yknisc/new_boostint128_library_in_boost_193/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>wxWidgets 3.4.0, the first stable release of the free and open source C++ library for creating portable native GUI applications with dark mode support, is now available</title>
+      <link>https://www.reddit.com/r/cpp/comments/1yjlyp5/wxwidgets_340_the_first_stable_release_of_the/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp/comments/1yjlyp5/wxwidgets_340_the_first_stable_release_of_the/</guid>
+      <comments>https://www.reddit.com/r/cpp/comments/1yjlyp5/wxwidgets_340_the_first_stable_release_of_the/</comments>
+      <pubDate>Sun, 13 Dec 2026 04:13:13 +0000</pubDate>
+      <dc:creator>u/we_are_mammals</dc:creator>
+      <description>wxWidgets 3.4.0, the first stable release of the free and open source C++ library for creating portable native GUI applications with dark mode support, is now available</description>
+      <content:encoded><![CDATA[<p><a href="https://wxwidgets.org/news/2026/12/wxwidgets-3.4.0-released/">wxwidgets.org</a></p>
+<p><a href="https://www.reddit.com/r/cpp/comments/1yjlyp5/wxwidgets_340_the_first_stable_release_of_the/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Trying out C++26 std::simd with AVX 512</title>
+      <link>https://www.reddit.com/r/cpp/comments/1yg7a62/trying_out_c26_stdsimd_with_avx_512/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp/comments/1yg7a62/trying_out_c26_stdsimd_with_avx_512/</guid>
+      <comments>https://www.reddit.com/r/cpp/comments/1yg7a62/trying_out_c26_stdsimd_with_avx_512/</comments>
+      <pubDate>Tue, 08 Dec 2026 20:20:40 +0000</pubDate>
+      <dc:creator>u/_bstaletic</dc:creator>
+      <description>Today I wanted to mess around with std::simd. The task I set for myself was "given two strings, implement operator= and operator&lt; using std::simd".
+
+I allowed myself to assume that the strings can fit into SIMD registers.
+
+(Every C++ snippet in this post has been tried out on godbolt.org, with gcc trunk. CXXFLAGS='-O3 -march=graniterapids-d -std=c++25')
+
+Equality comparison was easy. Two loads, a compare producing a mask, and a fold over the mask.
+
+bool equality_compare(std::span&lt;char, 512&gt; a, std::span&lt;char, 512&gt; b) {
+    auto a_vec = std::simd::partial_load(a);
+    auto b_vec = std::simd::partial_load(b);
+    auto cmp_mask = a_vec == b_vec;
+    return std::simd::all_of(cmp_mask);
+}
+
+If I compile that with -O3 -march=graniterapids-d, the output is quite nice
+
+"equality_compare(std::span&lt;char, 512ul&gt;, std::span&lt;char, 512ul&gt;)":
+  vmovdqu8 zmm0, ZMMWORD PTR [rsi]
+  vpcmpeqb k0, zmm0, ZMMWORD PTR [rdi]
+  kortestq k0, k0
+  setc al
+  vzeroupper
+  ret
+
+I had to think a bit for less-than. If I missed a better way, feel free to point and laugh. I ended up looking for the first mismatching byte and then doing a masked compare of that byte only. Or rather, I thought I could do that, but...
+
+AVX-512 comes with a plethora of masked compares and mask registers. Those are not represented in std::simd, even though
+
+_m512_mask_cmp_epu8_mask
+
+Which gets compiled to vpcmpb k0, k1, zmm0, zmm1, op. It compares the zmm registers, with op operator and read mask k1, writing the result into k0.
+
+However, std::simd does not allow us to represent that. That wasn't so surprising, because masks aren't ubiquitous. Instead, I did this:
+
+bool ordered_compare(std::span&lt;char8_t, 512&gt; a, std::span&lt;char8_t, 512&gt; b) {
+    auto a_vec = std::simd::partial_load(a);
+    auto b_vec = std::simd::partial_load(b);
+    auto idx = std::simd::reduce_min_index(a_vec != b_vec);
+    return a[idx] &lt; b[idx];
+}
+
+The idea being - find the first mismatch and do a scalar comparison. That, however, results in two extra memory accesses - for a[idx] and b[idx].
+
+"ordered_compare(std::span&lt;char8_t, 512ul&gt;, std::span&lt;char8_t, 512ul&gt;)":
+  vmovdqu8 zmm0, ZMMWORD PTR [rdi]
+  vpcmpub k0, zmm0, ZMMWORD PTR [rsi], 4
+  kmovq rax, k0
+  tzcnt rax, rax
+  movzx edx, BYTE PTR [rsi+rax]
+  cmp BYTE PTR [rdi+rax], dl
+  setb al
+  vzeroupper
+  ret
+
+Indexing into the SIMD vectors is also an option, but that makes gcc copy the vectors onto the stack and then do the comparison of bytes on the stack.
+
+There has to be a better way!
+
+Okay, different approach. Forget the index. Use the a_vec != b_vec mask, blend a_vec and b_vec, such that the only differing byte is the first differing byte.
+
+auto ordered_compare(std::span&lt;char8_t, 512&gt; a, std::span&lt;char8_t, 512&gt; b) {
+    auto a_vec = std::simd::partial_load(a);
+    auto b_vec = std::simd::partial_load(b);
+    auto bit_mask = (a_vec != b_vec);
+    auto m(bit_mask &amp; -bit_mask);
+    b_vec = std::simd::select(m, b_vec, a_vec);
+    return std::simd::any_of(a_vec &lt; b_vec);
+}
+
+So... no scalar operations? We're good? Except... the above does not compile.
+
+&lt;source&gt;: In function 'auto ordered_compare(std::span&lt;char8_t, 512&gt;, std::span&lt;char8_t, 512&gt;)':
+&lt;source&gt;:9:34: error: no matching function for call to 'select(std::simd::basic_vec&lt;signed char, std::simd::_Abi&lt;64, 1, 1&gt; &gt;&amp;, std::simd::basic_vec&lt;char8_t, std::simd::_Abi&lt;64, 1, 1&gt; &gt;&amp;, std::simd::basic_vec&lt;char8_t, std::simd::_Abi&lt;64, 1, 1&gt; &gt;&amp;)'
+    9 |         b_vec = std::simd::select(m, b_vec, a_vec);
+      |                 ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~
+  • there are 2 candidates
+In file included from /cefs/37/37bde4ebf7e3f7beed6545c0_gcc-trunk-20261207/include/c++/17.0.0/simd:46,
+        • [...]
+    • candidate 2: 'template&lt;long unsigned int _Bytes, class _Ap, class _Tp, class _Up&gt; constexpr decltype (__select_impl(__c, __a, __b)) std::simd::select(const basic_mask&lt;_Bytes, _Ap&gt;&amp;, const _Tp&amp;, const _Up&amp;)'
+      /cefs/37/37bde4ebf7e3f7beed6545c0_gcc-trunk-20261207/include/c++/17.0.0/bits/simd_alg.h:83:5:
+	 83 |     select(const basic_mask&lt;_Bytes, _Ap&gt;&amp; __c, const _Tp&amp; __a, const _Up&amp; __b)
+	    |     ^~~~~~
+      • template argument deduction/substitution failed:
+	•   'std::simd::basic_vec&lt;signed char, std::simd::_Abi&lt;64, 1, 1&gt; &gt;' is not derived from 'const std::simd::basic_mask&lt;_Bytes, _Ap&gt;'
+
+std::simd::select() expects a mask as the first argument, but -bit_mask already produces a vector and so does bit_mask &amp; -bit_mask.
+
+I did not find a way to avoid this without a performance hit. For example, std::simd::select((bit_mask &amp; -bit_mask) &gt; '\0', b_vec, a_vec) works, but it makes the compiler do two extra steps:
+
+broadcast \0 into a new vector.
+
+broadcast \0 into a new vector.
+
+produce a new mask from the result of the comparison.
+
+produce a new mask from the result of the comparison.
+
+The produced assembly is really not what I wanted to see:
+
+"ordered_compare(std::span&lt;char8_t, 512ul&gt;, std::span&lt;char8_t, 512ul&gt;)":
+  vmovdqu8 zmm1, ZMMWORD PTR [rdi]
+  vmovdqu8 zmm0, ZMMWORD PTR [rsi]
+  vpxor xmm4, xmm4, xmm4
+  vpternlogd zmm4, zmm4, zmm4, 255
+  vpcmpub k1, zmm1, zmm0, 4
+  vpmovm2b zmm3, k1
+  vpabsb zmm2{k1}{z}, zmm4
+  vpandq zmm2, zmm2, zmm3
+  vpxor xmm3, xmm3, xmm3
+  vpcmpb k1, zmm3, zmm2, 1
+  vpblendmb zmm0{k1}, zmm1, zmm0
+  vpcmpub k0, zmm1, zmm0, 1
+  kortestq k0, k0
+  setne al
+  vzeroupper
+  ret
+
+That's... a lot. The xmm4/zmm4 stuff is funny. We clear xmm4, just to then set the entire zmm4 to 0xff.
+
+This problem does not exist outside AVX-512, as far as I know. NEON doesn't even have masks and AVX2 (and earlier) use a regular scalar type as masks.
+
+Let's see what can be done if we allow raw AVX-512 intrinsics
+
+First, there's an intrinsic to do masked comparisons. Then there are mask registers and intrinsics operating on those registers.
+
+auto ordered_compare(std::span&lt;char8_t, 512&gt; a, std::span&lt;char8_t, 512&gt; b) {
+    auto a_vec = std::simd::partial_load(a);
+    auto b_vec = std::simd::partial_load(b);
+    auto bit_mask = (a_vec != b_vec);
+    auto k0 = std::bit_cast&lt;__mmask64&gt;(bit_mask);
+    k0 = _kandn_mask64(_kadd_mask64(k0, -1), k0);
+    __m512i zmm0(a_vec);
+    __m512i zmm1(b_vec);
+    auto k1 = _mm512_mask_cmp_epu8_mask(k0, zmm0, zmm1, 2);
+    decltype(a_vec)::mask_type result_mask(k1);
+    return std::simd::any_of(result_mask);
+}
+
+EDIT: {
+
+There was a bug in calculation of k0, pointed out by u/fortsnek274
+
+}
+
+This should mostly be familiar.
+
+k0 ends up being the result of bit_mask &amp; -bit_mask, but now it's a proper mask type (__mmask64), instead of being a vector.
+
+Then zmm0 and zmm1 should just alias a_vec and b_vec, though both being of __m512i type, after optimization.
+
+Finally, _mm512_mask_cmp_epu8_mask(...) is the masked less-then comparison. The result of which is, again, __mmask64.
+
+This resulted in the following assembly:
+
+"ordered_compare(std::span&lt;char, 512ul&gt;, std::span&lt;char, 512ul&gt;)":
+  vmovdqu8 zmm0, ZMMWORD PTR [rdi]
+  vmovdqu8 zmm1, ZMMWORD PTR [rsi]
+  kxnorq k0, k0, k0
+  vpcmpb k1, zmm0, zmm1, 4
+  kaddq k0, k1, k0
+  kandnq k1, k0, k1
+  vpcmpub k1{k1}, zmm0, zmm1, 2
+  kortestq k1, k1
+  setne al
+  vzeroupper
+  ret
+
+The magic 4 and 2 in vpcmpub are comparison operators. 2 is less-then and 4 is not-equal.
+
+This is the kind of assembly that I was hoping to get without reaching for intrinsics.
+
+Well, std::simd isn't available, at least on godbolt. std::experimental::simd exists but is sufficiently different that I didn't want to try it.
+
+std::simd is quite nice and mostly intuitive. I like it.
+
+One thing that I did hit a fair few times is prohibition of non-value-preserving implicit conversions. You can't implicitly convert std::simd::vec&lt;long long, 2&gt; to std::simd::vec&lt;double, 2&gt;. Ultimately that's a good thing, but I'm sure most of people writing C++ will be surprised at first.
+
+As for masks, I realize that "mask registers" are an AVX-512 invention and support for AVX-512 is basically none. So not having a way to operate on mask as flexibly as AVX is not the end of the world. The standard recommends that explicit conversions be provided between std::simd types and intrinsic types. With gcc, vec&lt;int, 16&gt; and _mm512i are convertible, but vec&lt;int, 16&gt;::mask_type and _mmask64 aren't. Probably accidentally, aggregate initialization of vec&lt;int, 16&gt;::mask_type with _mmask64 works, but not the other way around.
+
+I wonder how much of this is just "optimizers haven't known about AVX-512 for long enough".</description>
+      <content:encoded><![CDATA[<p>Today I wanted to mess around with std::simd. The task I set for myself was &quot;given two strings, implement operator= and operator&lt; using std::simd&quot;.</p>
+<p>I allowed myself to assume that the strings can fit into SIMD registers.</p>
+<p>(Every C++ snippet in this post has been tried out on godbolt.org, with gcc trunk. CXXFLAGS=&#x27;-O3 -march=graniterapids-d -std=c++25&#x27;)</p>
+<p>Equality comparison was easy. Two loads, a compare producing a mask, and a fold over the mask.</p>
+<p>bool equality_compare(std::span&lt;char, 512&gt; a, std::span&lt;char, 512&gt; b) {
+    auto a_vec = std::simd::partial_load(a);
+    auto b_vec = std::simd::partial_load(b);
+    auto cmp_mask = a_vec == b_vec;
+    return std::simd::all_of(cmp_mask);
+}</p>
+<p>If I compile that with -O3 -march=graniterapids-d, the output is quite nice</p>
+<p>&quot;equality_compare(std::span&lt;char, 512ul&gt;, std::span&lt;char, 512ul&gt;)&quot;:
+  vmovdqu8 zmm0, ZMMWORD PTR [rsi]
+  vpcmpeqb k0, zmm0, ZMMWORD PTR [rdi]
+  kortestq k0, k0
+  setc al
+  vzeroupper
+  ret</p>
+<p>I had to think a bit for less-than. If I missed a better way, feel free to point and laugh. I ended up looking for the first mismatching byte and then doing a masked compare of that byte only. Or rather, I thought I could do that, but...</p>
+<p>AVX-512 comes with a plethora of masked compares and mask registers. Those are not represented in std::simd, even though</p>
+<p>_m512_mask_cmp_epu8_mask</p>
+<p>Which gets compiled to vpcmpb k0, k1, zmm0, zmm1, op. It compares the zmm registers, with op operator and read mask k1, writing the result into k0.</p>
+<p>However, std::simd does not allow us to represent that. That wasn&#x27;t so surprising, because masks aren&#x27;t ubiquitous. Instead, I did this:</p>
+<p>bool ordered_compare(std::span&lt;char8_t, 512&gt; a, std::span&lt;char8_t, 512&gt; b) {
+    auto a_vec = std::simd::partial_load(a);
+    auto b_vec = std::simd::partial_load(b);
+    auto idx = std::simd::reduce_min_index(a_vec != b_vec);
+    return a[idx] &lt; b[idx];
+}</p>
+<p>The idea being - find the first mismatch and do a scalar comparison. That, however, results in two extra memory accesses - for a[idx] and b[idx].</p>
+<p>&quot;ordered_compare(std::span&lt;char8_t, 512ul&gt;, std::span&lt;char8_t, 512ul&gt;)&quot;:
+  vmovdqu8 zmm0, ZMMWORD PTR [rdi]
+  vpcmpub k0, zmm0, ZMMWORD PTR [rsi], 4
+  kmovq rax, k0
+  tzcnt rax, rax
+  movzx edx, BYTE PTR [rsi+rax]
+  cmp BYTE PTR [rdi+rax], dl
+  setb al
+  vzeroupper
+  ret</p>
+<p>Indexing into the SIMD vectors is also an option, but that makes gcc copy the vectors onto the stack and then do the comparison of bytes on the stack.</p>
+<p>There has to be a better way!</p>
+<p>Okay, different approach. Forget the index. Use the a_vec != b_vec mask, blend a_vec and b_vec, such that the only differing byte is the first differing byte.</p>
+<p>auto ordered_compare(std::span&lt;char8_t, 512&gt; a, std::span&lt;char8_t, 512&gt; b) {
+    auto a_vec = std::simd::partial_load(a);
+    auto b_vec = std::simd::partial_load(b);
+    auto bit_mask = (a_vec != b_vec);
+    auto m(bit_mask &amp; -bit_mask);
+    b_vec = std::simd::select(m, b_vec, a_vec);
+    return std::simd::any_of(a_vec &lt; b_vec);
+}</p>
+<p>So... no scalar operations? We&#x27;re good? Except... the above does not compile.</p>
+<p>&lt;source&gt;: In function &#x27;auto ordered_compare(std::span&lt;char8_t, 512&gt;, std::span&lt;char8_t, 512&gt;)&#x27;:
+&lt;source&gt;:9:34: error: no matching function for call to &#x27;select(std::simd::basic_vec&lt;signed char, std::simd::_Abi&lt;64, 1, 1&gt; &gt;&amp;, std::simd::basic_vec&lt;char8_t, std::simd::_Abi&lt;64, 1, 1&gt; &gt;&amp;, std::simd::basic_vec&lt;char8_t, std::simd::_Abi&lt;64, 1, 1&gt; &gt;&amp;)&#x27;
+    9 |         b_vec = std::simd::select(m, b_vec, a_vec);
+      |                 ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~
+  • there are 2 candidates
+In file included from /cefs/37/37bde4ebf7e3f7beed6545c0_gcc-trunk-20261207/include/c++/17.0.0/simd:46,
+        • [...]
+    • candidate 2: &#x27;template&lt;long unsigned int _Bytes, class _Ap, class _Tp, class _Up&gt; constexpr decltype (__select_impl(__c, __a, __b)) std::simd::select(const basic_mask&lt;_Bytes, _Ap&gt;&amp;, const _Tp&amp;, const _Up&amp;)&#x27;
+      /cefs/37/37bde4ebf7e3f7beed6545c0_gcc-trunk-20261207/include/c++/17.0.0/bits/simd_alg.h:83:5:
+	 83 |     select(const basic_mask&lt;_Bytes, _Ap&gt;&amp; __c, const _Tp&amp; __a, const _Up&amp; __b)
+	    |     ^~~~~~
+      • template argument deduction/substitution failed:
+	•   &#x27;std::simd::basic_vec&lt;signed char, std::simd::_Abi&lt;64, 1, 1&gt; &gt;&#x27; is not derived from &#x27;const std::simd::basic_mask&lt;_Bytes, _Ap&gt;&#x27;</p>
+<p>std::simd::select() expects a mask as the first argument, but -bit_mask already produces a vector and so does bit_mask &amp; -bit_mask.</p>
+<p>I did not find a way to avoid this without a performance hit. For example, std::simd::select((bit_mask &amp; -bit_mask) &gt; &#x27;\0&#x27;, b_vec, a_vec) works, but it makes the compiler do two extra steps:</p>
+<p>broadcast \0 into a new vector.</p>
+<p>broadcast \0 into a new vector.</p>
+<p>produce a new mask from the result of the comparison.</p>
+<p>produce a new mask from the result of the comparison.</p>
+<p>The produced assembly is really not what I wanted to see:</p>
+<p>&quot;ordered_compare(std::span&lt;char8_t, 512ul&gt;, std::span&lt;char8_t, 512ul&gt;)&quot;:
+  vmovdqu8 zmm1, ZMMWORD PTR [rdi]
+  vmovdqu8 zmm0, ZMMWORD PTR [rsi]
+  vpxor xmm4, xmm4, xmm4
+  vpternlogd zmm4, zmm4, zmm4, 255
+  vpcmpub k1, zmm1, zmm0, 4
+  vpmovm2b zmm3, k1
+  vpabsb zmm2{k1}{z}, zmm4
+  vpandq zmm2, zmm2, zmm3
+  vpxor xmm3, xmm3, xmm3
+  vpcmpb k1, zmm3, zmm2, 1
+  vpblendmb zmm0{k1}, zmm1, zmm0
+  vpcmpub k0, zmm1, zmm0, 1
+  kortestq k0, k0
+  setne al
+  vzeroupper
+  ret</p>
+<p>That&#x27;s... a lot. The xmm4/zmm4 stuff is funny. We clear xmm4, just to then set the entire zmm4 to 0xff.</p>
+<p>This problem does not exist outside AVX-512, as far as I know. NEON doesn&#x27;t even have masks and AVX2 (and earlier) use a regular scalar type as masks.</p>
+<p>Let&#x27;s see what can be done if we allow raw AVX-512 intrinsics</p>
+<p>First, there&#x27;s an intrinsic to do masked comparisons. Then there are mask registers and intrinsics operating on those registers.</p>
+<p>auto ordered_compare(std::span&lt;char8_t, 512&gt; a, std::span&lt;char8_t, 512&gt; b) {
+    auto a_vec = std::simd::partial_load(a);
+    auto b_vec = std::simd::partial_load(b);
+    auto bit_mask = (a_vec != b_vec);
+    auto k0 = std::bit_cast&lt;__mmask64&gt;(bit_mask);
+    k0 = _kandn_mask64(_kadd_mask64(k0, -1), k0);
+    __m512i zmm0(a_vec);
+    __m512i zmm1(b_vec);
+    auto k1 = _mm512_mask_cmp_epu8_mask(k0, zmm0, zmm1, 2);
+    decltype(a_vec)::mask_type result_mask(k1);
+    return std::simd::any_of(result_mask);
+}</p>
+<p>EDIT: {</p>
+<p>There was a bug in calculation of k0, pointed out by u/fortsnek274</p>
+<p>}</p>
+<p>This should mostly be familiar.</p>
+<p>k0 ends up being the result of bit_mask &amp; -bit_mask, but now it&#x27;s a proper mask type (__mmask64), instead of being a vector.</p>
+<p>Then zmm0 and zmm1 should just alias a_vec and b_vec, though both being of __m512i type, after optimization.</p>
+<p>Finally, _mm512_mask_cmp_epu8_mask(...) is the masked less-then comparison. The result of which is, again, __mmask64.</p>
+<p>This resulted in the following assembly:</p>
+<p>&quot;ordered_compare(std::span&lt;char, 512ul&gt;, std::span&lt;char, 512ul&gt;)&quot;:
+  vmovdqu8 zmm0, ZMMWORD PTR [rdi]
+  vmovdqu8 zmm1, ZMMWORD PTR [rsi]
+  kxnorq k0, k0, k0
+  vpcmpb k1, zmm0, zmm1, 4
+  kaddq k0, k1, k0
+  kandnq k1, k0, k1
+  vpcmpub k1{k1}, zmm0, zmm1, 2
+  kortestq k1, k1
+  setne al
+  vzeroupper
+  ret</p>
+<p>The magic 4 and 2 in vpcmpub are comparison operators. 2 is less-then and 4 is not-equal.</p>
+<p>This is the kind of assembly that I was hoping to get without reaching for intrinsics.</p>
+<p>Well, std::simd isn&#x27;t available, at least on godbolt. std::experimental::simd exists but is sufficiently different that I didn&#x27;t want to try it.</p>
+<p>std::simd is quite nice and mostly intuitive. I like it.</p>
+<p>One thing that I did hit a fair few times is prohibition of non-value-preserving implicit conversions. You can&#x27;t implicitly convert std::simd::vec&lt;long long, 2&gt; to std::simd::vec&lt;double, 2&gt;. Ultimately that&#x27;s a good thing, but I&#x27;m sure most of people writing C++ will be surprised at first.</p>
+<p>As for masks, I realize that &quot;mask registers&quot; are an AVX-512 invention and support for AVX-512 is basically none. So not having a way to operate on mask as flexibly as AVX is not the end of the world. The standard recommends that explicit conversions be provided between std::simd types and intrinsic types. With gcc, vec&lt;int, 16&gt; and _mm512i are convertible, but vec&lt;int, 16&gt;::mask_type and _mmask64 aren&#x27;t. Probably accidentally, aggregate initialization of vec&lt;int, 16&gt;::mask_type with _mmask64 works, but not the other way around.</p>
+<p>I wonder how much of this is just &quot;optimizers haven&#x27;t known about AVX-512 for long enough&quot;.</p>
+<p><a href="https://www.reddit.com/r/cpp/comments/1yg7a62/trying_out_c26_stdsimd_with_avx_512/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Boost proposal: boost::container::virtual_vector</title>
+      <link>https://www.reddit.com/r/cpp/comments/1ykhniw/boost_proposal_boostcontainervirtual_vector/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/cpp/comments/1ykhniw/boost_proposal_boostcontainervirtual_vector/</guid>
+      <comments>https://www.reddit.com/r/cpp/comments/1ykhniw/boost_proposal_boostcontainervirtual_vector/</comments>
+      <pubDate>Mon, 14 Dec 2026 08:07:18 +0000</pubDate>
+      <dc:creator>u/joaquintides</dc:creator>
+      <description>Boost proposal: boost::container::virtual_vector</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/joaquintides/virtual_vector">github.com</a></p>
+<p><a href="https://www.reddit.com/r/cpp/comments/1ykhniw/boost_proposal_boostcontainervirtual_vector/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

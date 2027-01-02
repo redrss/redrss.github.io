@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/PFSENSE: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/PFSENSE/top/?t=week</link>
+    <description>The highest-scoring posts on r/PFSENSE over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/PFSENSE</category>
+    <lastBuildDate>Sat, 02 Jan 2027 08:50:18 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/pfsense/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Netgate 6100: great firewall, shame about the expiry date</title>
+      <link>https://www.reddit.com/r/PFSENSE/comments/1yunwre/netgate_6100_great_firewall_shame_about_the/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PFSENSE/comments/1yunwre/netgate_6100_great_firewall_shame_about_the/</guid>
+      <comments>https://www.reddit.com/r/PFSENSE/comments/1yunwre/netgate_6100_great_firewall_shame_about_the/</comments>
+      <pubDate>Sun, 27 Dec 2026 08:57:09 +0000</pubDate>
+      <dc:creator>u/Hugo-99</dc:creator>
+      <description>The soldered eMMC in my Netgate 6100 died. Whole network down. Support's verdict: not replaceable, please add an NVMe drive - will work if you are lucky and the controller doesnt die.
+
+Bravo, Netgate. Excellent software, bet entirely on a soldered flash chip, in a box that runs 24/7 and writes logs. A race car on bicycle tires, and the tires are welded on. shame on you.
+
+My 6100 now runs from a no-name USB stick, which makes that stick the most reliable storage in the whole appliance. Maybe consider it for the next hardware revision?</description>
+      <content:encoded><![CDATA[<p>The soldered eMMC in my Netgate 6100 died. Whole network down. Support&#x27;s verdict: not replaceable, please add an NVMe drive - will work if you are lucky and the controller doesnt die.</p>
+<p>Bravo, Netgate. Excellent software, bet entirely on a soldered flash chip, in a box that runs 24/7 and writes logs. A race car on bicycle tires, and the tires are welded on. shame on you.</p>
+<p>My 6100 now runs from a no-name USB stick, which makes that stick the most reliable storage in the whole appliance. Maybe consider it for the next hardware revision?</p>
+<p><a href="https://www.reddit.com/r/PFSENSE/comments/1yunwre/netgate_6100_great_firewall_shame_about_the/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Name resolution on IPv6 and DHCPv6</title>
+      <link>https://www.reddit.com/r/PFSENSE/comments/1yvk3b9/name_resolution_on_ipv6_and_dhcpv6/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PFSENSE/comments/1yvk3b9/name_resolution_on_ipv6_and_dhcpv6/</guid>
+      <comments>https://www.reddit.com/r/PFSENSE/comments/1yvk3b9/name_resolution_on_ipv6_and_dhcpv6/</comments>
+      <pubDate>Mon, 28 Dec 2026 12:07:38 +0000</pubDate>
+      <dc:creator>u/mats_o42</dc:creator>
+      <category>Question/Support</category>
+      <description>pfSense 2.92 running as a VM. Vlans are used. Unbound is being usedBackground: For fun I'm building an IPv6 only test environment. It gets V6 ranges from prefix delegation from the isp (/56). On one of those nets I have Kea serve DHCPv6
+
+I have set it to register in DNS and it seems ok
+
+The issue: random adress resolution failures for one host on the network. If you try to ping it, ssh or anything else it cant find the ip for the host. Doesnt seems to matter if you do short names or fqdns- The thing I don't get is that nslookup do work.
+
+And if you wait a few minutes it works again.
+
+first step was logical, try from another box - same resultDifferent OS - same againIs the sever broken? reinstalled it (yes it is a testbox so doesnt matter) - same result
+
+So now I'm a little lost on what to look for.Kea not updating unbound?unbound caching?Dhcpcd?</description>
+      <content:encoded><![CDATA[<p>pfSense 2.92 running as a VM. Vlans are used. Unbound is being usedBackground: For fun I&#x27;m building an IPv6 only test environment. It gets V6 ranges from prefix delegation from the isp (/56). On one of those nets I have Kea serve DHCPv6</p>
+<p>I have set it to register in DNS and it seems ok</p>
+<p>The issue: random adress resolution failures for one host on the network. If you try to ping it, ssh or anything else it cant find the ip for the host. Doesnt seems to matter if you do short names or fqdns- The thing I don&#x27;t get is that nslookup do work.</p>
+<p>And if you wait a few minutes it works again.</p>
+<p>first step was logical, try from another box - same resultDifferent OS - same againIs the sever broken? reinstalled it (yes it is a testbox so doesnt matter) - same result</p>
+<p>So now I&#x27;m a little lost on what to look for.Kea not updating unbound?unbound caching?Dhcpcd?</p>
+<p><a href="https://www.reddit.com/r/PFSENSE/comments/1yvk3b9/name_resolution_on_ipv6_and_dhcpv6/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>OpenVPN DCO back to pfsense</title>
+      <link>https://www.reddit.com/r/PFSENSE/comments/1yz0yvh/openvpn_dco_back_to_pfsense/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PFSENSE/comments/1yz0yvh/openvpn_dco_back_to_pfsense/</guid>
+      <comments>https://www.reddit.com/r/PFSENSE/comments/1yz0yvh/openvpn_dco_back_to_pfsense/</comments>
+      <pubDate>Fri, 01 Jan 2027 18:23:00 +0000</pubDate>
+      <dc:creator>u/Adept_Refrigerator36</dc:creator>
+      <description>OpenVPN DCO back to pfsense</description>
+      <content:encoded><![CDATA[<p><a href="https://www.reddit.com/r/PFSENSE/comments/1yz0yvh/openvpn_dco_back_to_pfsense/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Captive portal blocking device</title>
+      <link>https://www.reddit.com/r/PFSENSE/comments/1yxtqh4/captive_portal_blocking_device/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PFSENSE/comments/1yxtqh4/captive_portal_blocking_device/</guid>
+      <comments>https://www.reddit.com/r/PFSENSE/comments/1yxtqh4/captive_portal_blocking_device/</comments>
+      <pubDate>Thu, 31 Dec 2026 03:27:11 +0000</pubDate>
+      <dc:creator>u/teachthisdognewtrick</dc:creator>
+      <category>Question/Support</category>
+      <description>I have a Ubiquiti wireless system that goes into a pfsense firewall which then routes to the appropriate internet connection (hi or low speed). The captive portal is running on the firewall controlling access to the high speed port.
+
+The iPhone in question keeps getting an “invalid user or password “ error.
+
+I have deleted and reset the account, forgotten the network and rebooted the phone, tried to login with other known good accounts, no connection. The account can be logged into from a different device.
+
+So this leaves me with some issue between the phone and pfsense. I’m still learning my way around it. Where should I be looking for a list or log of blocked/denied devices?  Thanks</description>
+      <content:encoded><![CDATA[<p>I have a Ubiquiti wireless system that goes into a pfsense firewall which then routes to the appropriate internet connection (hi or low speed). The captive portal is running on the firewall controlling access to the high speed port.</p>
+<p>The iPhone in question keeps getting an “invalid user or password “ error.</p>
+<p>I have deleted and reset the account, forgotten the network and rebooted the phone, tried to login with other known good accounts, no connection. The account can be logged into from a different device.</p>
+<p>So this leaves me with some issue between the phone and pfsense. I’m still learning my way around it. Where should I be looking for a list or log of blocked/denied devices?  Thanks</p>
+<p><a href="https://www.reddit.com/r/PFSENSE/comments/1yxtqh4/captive_portal_blocking_device/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Moving behind Cloudflare: terminate everything at the edge, or keep a layered L3–L7 design?</title>
+      <link>https://www.reddit.com/r/PFSENSE/comments/1ywgzm8/moving_behind_cloudflare_terminate_everything_at/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PFSENSE/comments/1ywgzm8/moving_behind_cloudflare_terminate_everything_at/</guid>
+      <comments>https://www.reddit.com/r/PFSENSE/comments/1ywgzm8/moving_behind_cloudflare_terminate_everything_at/</comments>
+      <pubDate>Tue, 29 Dec 2026 14:12:17 +0000</pubDate>
+      <dc:creator>u/Rb6795</dc:creator>
+      <description>Moving behind Cloudflare: terminate everything at the edge, or keep a layered L3–L7 design?</description>
+      <content:encoded><![CDATA[<p><a href="https://www.reddit.com/r/PFSENSE/comments/1ywgzm8/moving_behind_cloudflare_terminate_everything_at/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

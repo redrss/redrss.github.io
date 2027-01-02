@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/Bogleheads: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/Bogleheads/top/?t=month</link>
+    <description>The highest-scoring posts on r/Bogleheads over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/Bogleheads</category>
+    <lastBuildDate>Sat, 02 Jan 2027 15:19:11 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/bogleheads/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Why I'm splitting my money from Fidelity into three places to avoid AI-enabled disruption. Comments?</title>
+      <link>https://www.reddit.com/r/Bogleheads/comments/1yn0x4u/why_im_splitting_my_money_from_fidelity_into/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Bogleheads/comments/1yn0x4u/why_im_splitting_my_money_from_fidelity_into/</guid>
+      <comments>https://www.reddit.com/r/Bogleheads/comments/1yn0x4u/why_im_splitting_my_money_from_fidelity_into/</comments>
+      <pubDate>Thu, 17 Dec 2026 11:55:52 +0000</pubDate>
+      <dc:creator>u/Violin-dude</dc:creator>
+      <description>I'm retired for a number of years (computer scientist, ironically my products are used by AI chip makers) and until now all of my money was at Fidelity. I'm not a doomsday type, but with AI making it way faster to find and exploit software bugs, I don't love having one company's systems be a single point of failure.
+
+What I actually worry about is not being made whole in case of a systemic hack (the risk of which is not a tail risk anymore). In that event the fraud guarantees of a firm are just ink on paper. The SIPC is more firm guarantee but that has limits per institution.
+
+(As I said I’m not the doomsday p repper type; my professional background informs this.)
+
+What I looked for:
+
+Passkeys. They can't be phished, and the firm only stores a public key, so a breach on their end doesn't hand anyone a working login.
+
+Passkeys. They can't be phished, and the firm only stores a public key, so a breach on their end doesn't hand anyone a working login.
+
+A transfer lock I can turn on myself. The ACATS scam (someone opens an account elsewhere in your name and pulls your assets over) doesn't need your login at all.
+
+A transfer lock I can turn on myself. The ACATS scam (someone opens an account elsewhere in your name and pulls your assets over) doesn't need your login at all.
+
+A published fraud guarantee.
+
+A published fraud guarantee.
+
+Separate logins for my wife, so we never share credentials (sharing can void the guarantee).
+
+Separate logins for my wife, so we never share credentials (sharing can void the guarantee).
+
+Decent phone support and a local branch.
+
+Decent phone support and a local branch.
+
+Different companies/systems, and no big recent breach.
+
+Different companies/systems, and no big recent breach.
+
+Most importantly, the empress (former) wife is on board! (Yes, we handle our money together.)
+
+How it shook out:
+
+Schwab is the weak spot on the lock, but they've said more transfer controls are coming. Also, at both Fidelity and Schwab the old password+2FA login apparently still works even after you add a passkey, so I'm using a long random password and authenticator codes instead of texts.
+
+I also looked at Merrill, E*TRADE, Citi, Robinhood and Webull. They were either missing the lock or passkeys when I checked, or just not a fit for a retiree.
+
+Fidelity did get breached in 2023, Vanguard hasn't been since 2016.
+
+Other stuff I'm doing: transfer locks on, alerts going to both of us, verbal passwords set up, credit frozen, number lock with the phone carrier, statements downloaded monthly, and nothing linked to budgeting or AI apps. And a rule that neither of us moves money because someone called or emailed us.
+
+Yes, it's more logins and paperwork. Anything I'm missing? I know a lot of this is changing fast, so corrections welcome.
+
+Don't tell me about hardware security keys with Fidelity (i've tried Yubikey, experience was horrible).</description>
+      <content:encoded><![CDATA[<p>I&#x27;m retired for a number of years (computer scientist, ironically my products are used by AI chip makers) and until now all of my money was at Fidelity. I&#x27;m not a doomsday type, but with AI making it way faster to find and exploit software bugs, I don&#x27;t love having one company&#x27;s systems be a single point of failure.</p>
+<p>What I actually worry about is not being made whole in case of a systemic hack (the risk of which is not a tail risk anymore). In that event the fraud guarantees of a firm are just ink on paper. The SIPC is more firm guarantee but that has limits per institution.</p>
+<p>(As I said I’m not the doomsday p repper type; my professional background informs this.)</p>
+<p>What I looked for:</p>
+<p>Passkeys. They can&#x27;t be phished, and the firm only stores a public key, so a breach on their end doesn&#x27;t hand anyone a working login.</p>
+<p>Passkeys. They can&#x27;t be phished, and the firm only stores a public key, so a breach on their end doesn&#x27;t hand anyone a working login.</p>
+<p>A transfer lock I can turn on myself. The ACATS scam (someone opens an account elsewhere in your name and pulls your assets over) doesn&#x27;t need your login at all.</p>
+<p>A transfer lock I can turn on myself. The ACATS scam (someone opens an account elsewhere in your name and pulls your assets over) doesn&#x27;t need your login at all.</p>
+<p>A published fraud guarantee.</p>
+<p>A published fraud guarantee.</p>
+<p>Separate logins for my wife, so we never share credentials (sharing can void the guarantee).</p>
+<p>Separate logins for my wife, so we never share credentials (sharing can void the guarantee).</p>
+<p>Decent phone support and a local branch.</p>
+<p>Decent phone support and a local branch.</p>
+<p>Different companies/systems, and no big recent breach.</p>
+<p>Different companies/systems, and no big recent breach.</p>
+<p>Most importantly, the empress (former) wife is on board! (Yes, we handle our money together.)</p>
+<p>How it shook out:</p>
+<p>Schwab is the weak spot on the lock, but they&#x27;ve said more transfer controls are coming. Also, at both Fidelity and Schwab the old password+2FA login apparently still works even after you add a passkey, so I&#x27;m using a long random password and authenticator codes instead of texts.</p>
+<p>I also looked at Merrill, E*TRADE, Citi, Robinhood and Webull. They were either missing the lock or passkeys when I checked, or just not a fit for a retiree.</p>
+<p>Fidelity did get breached in 2023, Vanguard hasn&#x27;t been since 2016.</p>
+<p>Other stuff I&#x27;m doing: transfer locks on, alerts going to both of us, verbal passwords set up, credit frozen, number lock with the phone carrier, statements downloaded monthly, and nothing linked to budgeting or AI apps. And a rule that neither of us moves money because someone called or emailed us.</p>
+<p>Yes, it&#x27;s more logins and paperwork. Anything I&#x27;m missing? I know a lot of this is changing fast, so corrections welcome.</p>
+<p>Don&#x27;t tell me about hardware security keys with Fidelity (i&#x27;ve tried Yubikey, experience was horrible).</p>
+<p><a href="https://www.reddit.com/r/Bogleheads/comments/1yn0x4u/why_im_splitting_my_money_from_fidelity_into/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dave Ramsey told a 69 year old that in 4 years her 1.2MM portfolio would defintely grow in 4 years</title>
+      <link>https://www.reddit.com/r/Bogleheads/comments/1yjw087/dave_ramsey_told_a_69_year_old_that_in_4_years/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Bogleheads/comments/1yjw087/dave_ramsey_told_a_69_year_old_that_in_4_years/</guid>
+      <comments>https://www.reddit.com/r/Bogleheads/comments/1yjw087/dave_ramsey_told_a_69_year_old_that_in_4_years/</comments>
+      <pubDate>Sun, 13 Dec 2026 14:19:47 +0000</pubDate>
+      <dc:creator>u/FeedbackVast5882</dc:creator>
+      <description>Looking for fact / historical based responses here.
+
+Dave Ramsey told a 69 year old who has 1.2MM invested in her IRA.  "in 4 years with good growth mutual funds that 1.2MM will be worth several hundred thousand more."
+
+I like DR.  But that advice seems ill advised given the 4 year time horizon.  I listened to it twice.  He made no caveats.  He simply stated it as fact.  Like the sun coming up tmrw.  "In 4 years with good growth mutual fund that 1.2MM will be worth several hundred thousand more."</description>
+      <content:encoded><![CDATA[<p>Looking for fact / historical based responses here.</p>
+<p>Dave Ramsey told a 69 year old who has 1.2MM invested in her IRA.  &quot;in 4 years with good growth mutual funds that 1.2MM will be worth several hundred thousand more.&quot;</p>
+<p>I like DR.  But that advice seems ill advised given the 4 year time horizon.  I listened to it twice.  He made no caveats.  He simply stated it as fact.  Like the sun coming up tmrw.  &quot;In 4 years with good growth mutual fund that 1.2MM will be worth several hundred thousand more.&quot;</p>
+<p><a href="https://www.reddit.com/r/Bogleheads/comments/1yjw087/dave_ramsey_told_a_69_year_old_that_in_4_years/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Principal Financial outage has me rethinking my ‘Vanguard consolidation’ strategy</title>
+      <link>https://www.reddit.com/r/Bogleheads/comments/1yj3k83/principal_financial_outage_has_me_rethinking_my/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Bogleheads/comments/1yj3k83/principal_financial_outage_has_me_rethinking_my/</guid>
+      <comments>https://www.reddit.com/r/Bogleheads/comments/1yj3k83/principal_financial_outage_has_me_rethinking_my/</comments>
+      <pubDate>Sat, 12 Dec 2026 13:12:39 +0000</pubDate>
+      <dc:creator>u/_Goto_Dengo_</dc:creator>
+      <description>Today, December 12th, marks the 10th day in a row that 14 million customers (including me) of Principal Financial have no access to our 401K and other accounts due to a cybersecurity incident.  Needless to say, this is a problem.
+
+The only reason I have an account with Principal is a 457(b) from my wife’s previous employer.  We opted for a multi-year payout to mitigate taxes.  Thankfully we successfully rolled over her 403(b) last year to Vanguard, although the process was excruciating.  But that’s us - I’m sure many of their customers would like to make end of year changes, update their funds, rollover to an IRA, or, you know, withdraw some of their money.
+
+Last year I consolidated all our accounts to Vanguard including my IRA, my wife’s IRA, and our joint brokerage (post tax) accounts.  I did this primarily for simplification and ease of management.  I’m rethinking that approach in light of the Principal incident.
+
+I have no particular reason to believe that Vanguard will be hacked or breached and have extensive downtime.  But what if they did?  What measures have I put in place to ensure that I can access at least some of our funds?  I’m considering splitting up our accounts and moving one of them (say, my IRA) to Fidelity.
+
+The obvious other mitigation is to have an FDIC-backed HYSA in a non-Vanguard/Fidelity/Schwab account with our cash/float bucket.  We currently have two, but while they are completely separate banks, their core banking systems are both hosted by FIS, so if FIS gets hacked, it’s another single point of failure.
+
+So my current thinking (not normally a prepper here!) is to have two local bank accounts that have backend systems not hosted by the same consolidator (such as FIS, Fiserv, Jack Henry), two HYSAs also with different backend platforms, and two brokerages with our long term assets split between them.</description>
+      <content:encoded><![CDATA[<p>Today, December 12th, marks the 10th day in a row that 14 million customers (including me) of Principal Financial have no access to our 401K and other accounts due to a cybersecurity incident.  Needless to say, this is a problem.</p>
+<p>The only reason I have an account with Principal is a 457(b) from my wife’s previous employer.  We opted for a multi-year payout to mitigate taxes.  Thankfully we successfully rolled over her 403(b) last year to Vanguard, although the process was excruciating.  But that’s us - I’m sure many of their customers would like to make end of year changes, update their funds, rollover to an IRA, or, you know, withdraw some of their money.</p>
+<p>Last year I consolidated all our accounts to Vanguard including my IRA, my wife’s IRA, and our joint brokerage (post tax) accounts.  I did this primarily for simplification and ease of management.  I’m rethinking that approach in light of the Principal incident.</p>
+<p>I have no particular reason to believe that Vanguard will be hacked or breached and have extensive downtime.  But what if they did?  What measures have I put in place to ensure that I can access at least some of our funds?  I’m considering splitting up our accounts and moving one of them (say, my IRA) to Fidelity.</p>
+<p>The obvious other mitigation is to have an FDIC-backed HYSA in a non-Vanguard/Fidelity/Schwab account with our cash/float bucket.  We currently have two, but while they are completely separate banks, their core banking systems are both hosted by FIS, so if FIS gets hacked, it’s another single point of failure.</p>
+<p>So my current thinking (not normally a prepper here!) is to have two local bank accounts that have backend systems not hosted by the same consolidator (such as FIS, Fiserv, Jack Henry), two HYSAs also with different backend platforms, and two brokerages with our long term assets split between them.</p>
+<p><a href="https://www.reddit.com/r/Bogleheads/comments/1yj3k83/principal_financial_outage_has_me_rethinking_my/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Today I...</title>
+      <link>https://www.reddit.com/r/Bogleheads/comments/1yth0ed/today_i/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Bogleheads/comments/1yth0ed/today_i/</guid>
+      <comments>https://www.reddit.com/r/Bogleheads/comments/1yth0ed/today_i/</comments>
+      <pubDate>Fri, 25 Dec 2026 18:45:53 +0000</pubDate>
+      <dc:creator>u/Kind-cheesecake-3316</dc:creator>
+      <description>Spend a few hours going over retirement finances.
+
+Spend a few hours going over retirement finances.
+
+Confirmed that I've maxed out 401k contributions for 2026 - the full 35,750.
+
+Confirmed that I've maxed out 401k contributions for 2026 - the full 35,750.
+
+Learned that my 64th birthday in November will cause my 2027 maximum allowable contribution to decrease by $1,750.
+
+Learned that my 64th birthday in November will cause my 2027 maximum allowable contribution to decrease by $1,750.
+
+Adjusted down the percent of each paycheck contributed to 401k to account for the decreased 2027 limit.
+
+Adjusted down the percent of each paycheck contributed to 401k to account for the decreased 2027 limit.
+
+Opened a Roth IRA to make up for the decreased 401k contribution next year.
+
+Opened a Roth IRA to make up for the decreased 401k contribution next year.
+
+Sold some random funds held in an old Vanguard rollover IRA in anticipation of buying VT.
+
+Sold some random funds held in an old Vanguard rollover IRA in anticipation of buying VT.
+
+Sighed, and then laughed, at the certainty I had back in August that I would become a millionaire this year.
+
+Sighed, and then laughed, at the certainty I had back in August that I would become a millionaire this year.
+
+Realized that factoring in a paid off home, savings and some other assets, I'm already a millionaire.
+
+Realized that factoring in a paid off home, savings and some other assets, I'm already a millionaire.
+
+Was congratulated by my Berkely educated physicist daughter for at least caring about retirement.
+
+Was congratulated by my Berkely educated physicist daughter for at least caring about retirement.
+
+The expertise some of you have is humbling, and hearing some of the dollar amounts thrown around makes me want to go into a corner and curl up in the fetal position. If I had paid attention to this stuff back in my 30's then I'd already be retired.
+
+At the same time, approaching retirement age is terrifying but resources like bogleheads this sub have given me enough information, and quite frankly the courage to act. What I'm doing might not be technically correct, or even well advised, but at least I'm no longer paralyzed. The last bullet above really made me smile.
+
+Wishing you all peace.</description>
+      <content:encoded><![CDATA[<p>Spend a few hours going over retirement finances.</p>
+<p>Spend a few hours going over retirement finances.</p>
+<p>Confirmed that I&#x27;ve maxed out 401k contributions for 2026 - the full 35,750.</p>
+<p>Confirmed that I&#x27;ve maxed out 401k contributions for 2026 - the full 35,750.</p>
+<p>Learned that my 64th birthday in November will cause my 2027 maximum allowable contribution to decrease by $1,750.</p>
+<p>Learned that my 64th birthday in November will cause my 2027 maximum allowable contribution to decrease by $1,750.</p>
+<p>Adjusted down the percent of each paycheck contributed to 401k to account for the decreased 2027 limit.</p>
+<p>Adjusted down the percent of each paycheck contributed to 401k to account for the decreased 2027 limit.</p>
+<p>Opened a Roth IRA to make up for the decreased 401k contribution next year.</p>
+<p>Opened a Roth IRA to make up for the decreased 401k contribution next year.</p>
+<p>Sold some random funds held in an old Vanguard rollover IRA in anticipation of buying VT.</p>
+<p>Sold some random funds held in an old Vanguard rollover IRA in anticipation of buying VT.</p>
+<p>Sighed, and then laughed, at the certainty I had back in August that I would become a millionaire this year.</p>
+<p>Sighed, and then laughed, at the certainty I had back in August that I would become a millionaire this year.</p>
+<p>Realized that factoring in a paid off home, savings and some other assets, I&#x27;m already a millionaire.</p>
+<p>Realized that factoring in a paid off home, savings and some other assets, I&#x27;m already a millionaire.</p>
+<p>Was congratulated by my Berkely educated physicist daughter for at least caring about retirement.</p>
+<p>Was congratulated by my Berkely educated physicist daughter for at least caring about retirement.</p>
+<p>The expertise some of you have is humbling, and hearing some of the dollar amounts thrown around makes me want to go into a corner and curl up in the fetal position. If I had paid attention to this stuff back in my 30&#x27;s then I&#x27;d already be retired.</p>
+<p>At the same time, approaching retirement age is terrifying but resources like bogleheads this sub have given me enough information, and quite frankly the courage to act. What I&#x27;m doing might not be technically correct, or even well advised, but at least I&#x27;m no longer paralyzed. The last bullet above really made me smile.</p>
+<p>Wishing you all peace.</p>
+<p><a href="https://www.reddit.com/r/Bogleheads/comments/1yth0ed/today_i/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Taylor Larimore died yesterday.</title>
+      <link>https://www.reddit.com/r/Bogleheads/comments/1ytg6s5/taylor_larimore_died_yesterday/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Bogleheads/comments/1ytg6s5/taylor_larimore_died_yesterday/</guid>
+      <comments>https://www.reddit.com/r/Bogleheads/comments/1ytg6s5/taylor_larimore_died_yesterday/</comments>
+      <pubDate>Fri, 25 Dec 2026 18:05:29 +0000</pubDate>
+      <dc:creator>u/Garvig</dc:creator>
+      <category>Bogleheads.org</category>
+      <description>Condolences to the family and friends of the man dubbed by Jack Bogle as “King of the Bogleheads,” who died this week at the age of 102.
+
+https://www.bogleheads.org/wiki/Taylor_Larimore
+
+https://www.bogleheads.org/forum/viewtopic.php?t=477937</description>
+      <content:encoded><![CDATA[<p>Condolences to the family and friends of the man dubbed by Jack Bogle as “King of the Bogleheads,” who died this week at the age of 102.</p>
+<p>https://www.bogleheads.org/wiki/Taylor_Larimore</p>
+<p>https://www.bogleheads.org/forum/viewtopic.php?t=477937</p>
+<p><a href="https://www.reddit.com/r/Bogleheads/comments/1ytg6s5/taylor_larimore_died_yesterday/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>VTI returns over 10 years has been amazing</title>
+      <link>https://www.reddit.com/r/Bogleheads/comments/1ykeg6i/vti_returns_over_10_years_has_been_amazing/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Bogleheads/comments/1ykeg6i/vti_returns_over_10_years_has_been_amazing/</guid>
+      <comments>https://www.reddit.com/r/Bogleheads/comments/1ykeg6i/vti_returns_over_10_years_has_been_amazing/</comments>
+      <pubDate>Mon, 14 Dec 2026 04:52:38 +0000</pubDate>
+      <dc:creator>u/marcduberge</dc:creator>
+      <description>I was clicking around in my holdings online and ran VTI back 10 years.   It has increased from $107 to $348, more than triple.
+
+VXUS, which I hold about 15% in, has only gone from $46 to $78 during the same time frame.  It does currently yield 2.48% but this has been wildly unpredictable.
+
+BND has dropped from $80 to $71, with a current yield of 4.14%
+
+Stick with the program.  It works.</description>
+      <content:encoded><![CDATA[<p>I was clicking around in my holdings online and ran VTI back 10 years.   It has increased from $107 to $348, more than triple.</p>
+<p>VXUS, which I hold about 15% in, has only gone from $46 to $78 during the same time frame.  It does currently yield 2.48% but this has been wildly unpredictable.</p>
+<p>BND has dropped from $80 to $71, with a current yield of 4.14%</p>
+<p>Stick with the program.  It works.</p>
+<p><a href="https://www.reddit.com/r/Bogleheads/comments/1ykeg6i/vti_returns_over_10_years_has_been_amazing/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How do you keep investing long term when it feels like Al might change all the rules?</title>
+      <link>https://www.reddit.com/r/Bogleheads/comments/1yy7hgc/how_do_you_keep_investing_long_term_when_it_feels/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Bogleheads/comments/1yy7hgc/how_do_you_keep_investing_long_term_when_it_feels/</guid>
+      <comments>https://www.reddit.com/r/Bogleheads/comments/1yy7hgc/how_do_you_keep_investing_long_term_when_it_feels/</comments>
+      <pubDate>Thu, 31 Dec 2026 16:06:06 +0000</pubDate>
+      <dc:creator>u/Certain-Dog-1929</dc:creator>
+      <description>Hi everyone. 32M, I live in Spain, and I only started investing this year. I'm putting money every month into index funds for retirement, automatic contributions, low costs, diversified, decades ahead. On paper I get it.
+
+My worry isn't really a normal market crash. I know those happen and I think I could sit through one. It's more the feeling that AI might change things permanently. Like, what if human work becomes much less valuable, profits get concentrated in a handful of huge companies, and governments end up changing taxes, pensions, redistribution, all of that?
+
+On the other hand, owning a broad index fund also feels like one of the few ways to be on the “owner” side if AI does create a lot of wealth, instead of depending only on my salary.
+
+So I guess my question is more psychological than technical: how do you keep following a plan that was basically designed in the 20th century when you're not sure the next 30 years will look anything like the last 30?
+
+I'm not looking for predictions and I'm not planning to sell or anything. I just wonder how other people deal with this thought, especially if you were already investing in 2008 or during Covid and had a similar feeling back then.
+
+Thanks!</description>
+      <content:encoded><![CDATA[<p>Hi everyone. 32M, I live in Spain, and I only started investing this year. I&#x27;m putting money every month into index funds for retirement, automatic contributions, low costs, diversified, decades ahead. On paper I get it.</p>
+<p>My worry isn&#x27;t really a normal market crash. I know those happen and I think I could sit through one. It&#x27;s more the feeling that AI might change things permanently. Like, what if human work becomes much less valuable, profits get concentrated in a handful of huge companies, and governments end up changing taxes, pensions, redistribution, all of that?</p>
+<p>On the other hand, owning a broad index fund also feels like one of the few ways to be on the “owner” side if AI does create a lot of wealth, instead of depending only on my salary.</p>
+<p>So I guess my question is more psychological than technical: how do you keep following a plan that was basically designed in the 20th century when you&#x27;re not sure the next 30 years will look anything like the last 30?</p>
+<p>I&#x27;m not looking for predictions and I&#x27;m not planning to sell or anything. I just wonder how other people deal with this thought, especially if you were already investing in 2008 or during Covid and had a similar feeling back then.</p>
+<p>Thanks!</p>
+<p><a href="https://www.reddit.com/r/Bogleheads/comments/1yy7hgc/how_do_you_keep_investing_long_term_when_it_feels/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>27M, can invest $1,000/month. How would you build wealth faster without taking unnecessary risks?</title>
+      <link>https://www.reddit.com/r/Bogleheads/comments/1yh571u/27m_can_invest_1000month_how_would_you_build/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Bogleheads/comments/1yh571u/27m_can_invest_1000month_how_would_you_build/</guid>
+      <comments>https://www.reddit.com/r/Bogleheads/comments/1yh571u/27m_can_invest_1000month_how_would_you_build/</comments>
+      <pubDate>Thu, 10 Dec 2026 00:20:33 +0000</pubDate>
+      <dc:creator>u/Bulky_Peak_1535</dc:creator>
+      <description>I’m 27, working full-time in the US, and recently started earning a decent salary. I can comfortably invest around $1,000 every month, separate from my regular expenses and emergency savings.
+
+If you were 27 again, starting with $1,000/month, how would you allocate that money?</description>
+      <content:encoded><![CDATA[<p>I’m 27, working full-time in the US, and recently started earning a decent salary. I can comfortably invest around $1,000 every month, separate from my regular expenses and emergency savings.</p>
+<p>If you were 27 again, starting with $1,000/month, how would you allocate that money?</p>
+<p><a href="https://www.reddit.com/r/Bogleheads/comments/1yh571u/27m_can_invest_1000month_how_would_you_build/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>VT lagged both VTI and VXUS today?</title>
+      <link>https://www.reddit.com/r/Bogleheads/comments/1yir43z/vt_lagged_both_vti_and_vxus_today/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Bogleheads/comments/1yir43z/vt_lagged_both_vti_and_vxus_today/</guid>
+      <comments>https://www.reddit.com/r/Bogleheads/comments/1yir43z/vt_lagged_both_vti_and_vxus_today/</comments>
+      <pubDate>Sat, 12 Dec 2026 00:43:44 +0000</pubDate>
+      <dc:creator>u/Glittering-Gain1395</dc:creator>
+      <description>VT was up 0.08% while VTI was up 0.26% and VXUS was up 0.17%. Since VT is basically a mix of the two, I would think it would land somewhere in between. How is it possible that it underperformed both? Can someone help me understand?</description>
+      <content:encoded><![CDATA[<p>VT was up 0.08% while VTI was up 0.26% and VXUS was up 0.17%. Since VT is basically a mix of the two, I would think it would land somewhere in between. How is it possible that it underperformed both? Can someone help me understand?</p>
+<p><a href="https://www.reddit.com/r/Bogleheads/comments/1yir43z/vt_lagged_both_vti_and_vxus_today/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Put a third of my cash into VT already, struggling to hit buy on the rest</title>
+      <link>https://www.reddit.com/r/Bogleheads/comments/1yha052/put_a_third_of_my_cash_into_vt_already_struggling/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Bogleheads/comments/1yha052/put_a_third_of_my_cash_into_vt_already_struggling/</guid>
+      <comments>https://www.reddit.com/r/Bogleheads/comments/1yha052/put_a_third_of_my_cash_into_vt_already_struggling/</comments>
+      <pubDate>Thu, 10 Dec 2026 04:32:17 +0000</pubDate>
+      <dc:creator>u/Roahard</dc:creator>
+      <description>Had $100k saved up to invest for the long haul. I put $32k into VT already, so now I have $68k just sitting there.
+
+Logically I know I should just lump sum the rest today and close the app. The math is clear on that. But with how wild the market has been lately, I keep hesitating and thinking I should just spread it out over the next 6 months instead.
+
+For anyone who's had to deploy a big chunk of cash like this, what did you actually end up doing? Did you regret going all in at once or waiting?</description>
+      <content:encoded><![CDATA[<p>Had $100k saved up to invest for the long haul. I put $32k into VT already, so now I have $68k just sitting there.</p>
+<p>Logically I know I should just lump sum the rest today and close the app. The math is clear on that. But with how wild the market has been lately, I keep hesitating and thinking I should just spread it out over the next 6 months instead.</p>
+<p>For anyone who&#x27;s had to deploy a big chunk of cash like this, what did you actually end up doing? Did you regret going all in at once or waiting?</p>
+<p><a href="https://www.reddit.com/r/Bogleheads/comments/1yha052/put_a_third_of_my_cash_into_vt_already_struggling/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

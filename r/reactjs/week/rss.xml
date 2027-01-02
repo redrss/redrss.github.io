@@ -1,0 +1,493 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/reactjs: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/reactjs/top/?t=week</link>
+    <description>The highest-scoring posts on r/reactjs over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/reactjs</category>
+    <lastBuildDate>Fri, 01 Jan 2027 23:48:51 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/reactjs/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Built a dense desktop Git client UI in React 19 + Tauri 2 (virtualized multi-lane commit graph, diff staging, zero component library)</title>
+      <link>https://www.reddit.com/r/reactjs/comments/1yvq47f/built_a_dense_desktop_git_client_ui_in_react_19/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/reactjs/comments/1yvq47f/built_a_dense_desktop_git_client_ui_in_react_19/</guid>
+      <comments>https://www.reddit.com/r/reactjs/comments/1yvq47f/built_a_dense_desktop_git_client_ui_in_react_19/</comments>
+      <pubDate>Mon, 28 Dec 2026 16:36:26 +0000</pubDate>
+      <dc:creator>u/K1games</dc:creator>
+      <category>Show /r/reactjs</category>
+      <description>me and a coworker built Gitilla, a free Apache-2.0 desktop Git client (Tauri 2 + Rust backend + React 19 + TypeScript frontend) because we wanted to drop our paid GitKraken subscriptions at work without running another heavy Electron app.
+
+thought i'd share the React side here since making a dense desktop UI feel snappy inside a system WebView turned out to be a pretty fun engineering problem. we avoided pulling in a giant UI component library and stuck to custom CSS tokens (supporting 12 themes) plus a few patterns that mattered most in practice:
+
+the multi-lane SVG commit graph (https://github.com/gitilla/gitilla/blob/main/src/HistoryGraph.tsx) is windowed to the visible viewport and memoized so scrolling and hovering rows don't recompute lane layout or re-render the full history. ref label truncation is calculated without DOM measurement thrashing, diffs and commit logs sit behind bounded caches, and heavier views like the command palette, integrated PTY terminal, and GitLab pipelines/live ANSI job log view are lazy-mounted only when opened. all actual git execution and filesystem watching stays on the Rust side over typed IPC.
+
+native installers stay around 4-6 MB on macOS, Windows, and Linux (.deb/.rpm; Linux AppImage is ~84 MB). one honest caveat: macOS and Windows binaries aren't signed with paid Apple/Authenticode certs yet (everything is built via GitHub Actions and you can also build from source).
+
+repo: https://github.com/gitilla/gitilla
+
+website (screenshots + 24s tour): https://gitilla.github.io/
+
+curious what perf tricks other React devs rely on for dense virtualized lists/SVGs or large diff viewers, and happy to take critique on the React structure.</description>
+      <content:encoded><![CDATA[<p>me and a coworker built Gitilla, a free Apache-2.0 desktop Git client (Tauri 2 + Rust backend + React 19 + TypeScript frontend) because we wanted to drop our paid GitKraken subscriptions at work without running another heavy Electron app.</p>
+<p>thought i&#x27;d share the React side here since making a dense desktop UI feel snappy inside a system WebView turned out to be a pretty fun engineering problem. we avoided pulling in a giant UI component library and stuck to custom CSS tokens (supporting 12 themes) plus a few patterns that mattered most in practice:</p>
+<p>the multi-lane SVG commit graph (https://github.com/gitilla/gitilla/blob/main/src/HistoryGraph.tsx) is windowed to the visible viewport and memoized so scrolling and hovering rows don&#x27;t recompute lane layout or re-render the full history. ref label truncation is calculated without DOM measurement thrashing, diffs and commit logs sit behind bounded caches, and heavier views like the command palette, integrated PTY terminal, and GitLab pipelines/live ANSI job log view are lazy-mounted only when opened. all actual git execution and filesystem watching stays on the Rust side over typed IPC.</p>
+<p>native installers stay around 4-6 MB on macOS, Windows, and Linux (.deb/.rpm; Linux AppImage is ~84 MB). one honest caveat: macOS and Windows binaries aren&#x27;t signed with paid Apple/Authenticode certs yet (everything is built via GitHub Actions and you can also build from source).</p>
+<p>repo: https://github.com/gitilla/gitilla</p>
+<p>website (screenshots + 24s tour): https://gitilla.github.io/</p>
+<p>curious what perf tricks other React devs rely on for dense virtualized lists/SVGs or large diff viewers, and happy to take critique on the React structure.</p>
+<p><a href="https://www.reddit.com/r/reactjs/comments/1yvq47f/built_a_dense_desktop_git_client_ui_in_react_19/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>✍️ wrote a blog on how frontend animations actually behave in the browser</title>
+      <link>https://www.reddit.com/r/reactjs/comments/1yz2jj4/wrote_a_blog_on_how_frontend_animations_actually/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/reactjs/comments/1yz2jj4/wrote_a_blog_on_how_frontend_animations_actually/</guid>
+      <comments>https://www.reddit.com/r/reactjs/comments/1yz2jj4/wrote_a_blog_on_how_frontend_animations_actually/</comments>
+      <pubDate>Fri, 01 Jan 2027 19:27:47 +0000</pubDate>
+      <dc:creator>u/boldrobot02</dc:creator>
+      <category>Show /r/reactjs</category>
+      <description>✍️ wrote a blog on how frontend animations actually behave in the browser</description>
+      <content:encoded><![CDATA[<p><a href="https://medium.com/@aviralj02/how-gpu-compositing-keeps-frontend-animations-smooth-when-the-main-thread-cant-781484f90715">medium.com</a></p>
+<p><a href="https://www.reddit.com/r/reactjs/comments/1yz2jj4/wrote_a_blog_on_how_frontend_animations_actually/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How I Improved SEO for a React SPA Without Migrating to Next.js (Using Prerendering &amp; Dynamic Rendering)</title>
+      <link>https://www.reddit.com/r/reactjs/comments/1yxw26m/how_i_improved_seo_for_a_react_spa_without/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/reactjs/comments/1yxw26m/how_i_improved_seo_for_a_react_spa_without/</guid>
+      <comments>https://www.reddit.com/r/reactjs/comments/1yxw26m/how_i_improved_seo_for_a_react_spa_without/</comments>
+      <pubDate>Thu, 31 Dec 2026 05:28:49 +0000</pubDate>
+      <dc:creator>u/gowthaman-ks</dc:creator>
+      <description>Ever struggled with SEO on a React Single Page Application (SPA)?
+
+SPAs offer a great user experience, but relying heavily on client-side rendering can make it challenging for search engine crawlers to properly index your content.
+
+I recently came across an interesting approach to solving this problem without migrating an existing React application to Next.js or another SSR framework.
+
+The approach combines Prerendering and Dynamic Rendering using:
+
+Puppeteer to generate fully rendered HTML snapshots.
+
+Puppeteer to generate fully rendered HTML snapshots.
+
+AWS S3 to store prerendered pages.
+
+AWS S3 to store prerendered pages.
+
+AWS WAF to identify search engine bot traffic.
+
+AWS WAF to identify search engine bot traffic.
+
+Lambda@Edge to serve prerendered HTML to crawlers.
+
+Lambda@Edge to serve prerendered HTML to crawlers.
+
+The blog walks through the architecture, implementation, and a few important considerations when setting this up.
+
+If you're working with React SPAs, AWS, or technical SEO, you might find this useful.
+
+Read the full walkthrough:https://devthoughtz.com/post/optimize-spa-for-seo-with-dynamic-rendering-and-prerendering/
+
+Curious to hear how others are handling SEO for large React SPAs. Are you using SSR, prerendering, or another approach?</description>
+      <content:encoded><![CDATA[<p>Ever struggled with SEO on a React Single Page Application (SPA)?</p>
+<p>SPAs offer a great user experience, but relying heavily on client-side rendering can make it challenging for search engine crawlers to properly index your content.</p>
+<p>I recently came across an interesting approach to solving this problem without migrating an existing React application to Next.js or another SSR framework.</p>
+<p>The approach combines Prerendering and Dynamic Rendering using:</p>
+<p>Puppeteer to generate fully rendered HTML snapshots.</p>
+<p>Puppeteer to generate fully rendered HTML snapshots.</p>
+<p>AWS S3 to store prerendered pages.</p>
+<p>AWS S3 to store prerendered pages.</p>
+<p>AWS WAF to identify search engine bot traffic.</p>
+<p>AWS WAF to identify search engine bot traffic.</p>
+<p>Lambda@Edge to serve prerendered HTML to crawlers.</p>
+<p>Lambda@Edge to serve prerendered HTML to crawlers.</p>
+<p>The blog walks through the architecture, implementation, and a few important considerations when setting this up.</p>
+<p>If you&#x27;re working with React SPAs, AWS, or technical SEO, you might find this useful.</p>
+<p>Read the full walkthrough:https://devthoughtz.com/post/optimize-spa-for-seo-with-dynamic-rendering-and-prerendering/</p>
+<p>Curious to hear how others are handling SEO for large React SPAs. Are you using SSR, prerendering, or another approach?</p>
+<p><a href="https://www.reddit.com/r/reactjs/comments/1yxw26m/how_i_improved_seo_for_a_react_spa_without/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>MercuryUI a tactile React 19 UI library with real spring physics,  looking for beta testers</title>
+      <link>https://www.reddit.com/r/reactjs/comments/1yydn8c/mercuryui_a_tactile_react_19_ui_library_with_real/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/reactjs/comments/1yydn8c/mercuryui_a_tactile_react_19_ui_library_with_real/</guid>
+      <comments>https://www.reddit.com/r/reactjs/comments/1yydn8c/mercuryui_a_tactile_react_19_ui_library_with_real/</comments>
+      <pubDate>Thu, 31 Dec 2026 20:43:17 +0000</pubDate>
+      <dc:creator>u/OkCommunity6018</dc:creator>
+      <category>Show /r/reactjs</category>
+      <description>MercuryUI a tactile React 19 UI library with real spring physics,  looking for beta testers</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/hathym/MercuryUI">github.com</a></p>
+<p><a href="https://www.reddit.com/r/reactjs/comments/1yydn8c/mercuryui_a_tactile_react_19_ui_library_with_real/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I built a headless-friendly product tour library for React, animated with Framer Motion</title>
+      <link>https://www.reddit.com/r/reactjs/comments/1yw4o6o/i_built_a_headlessfriendly_product_tour_library/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/reactjs/comments/1yw4o6o/i_built_a_headlessfriendly_product_tour_library/</guid>
+      <comments>https://www.reddit.com/r/reactjs/comments/1yw4o6o/i_built_a_headlessfriendly_product_tour_library/</comments>
+      <pubDate>Tue, 29 Dec 2026 02:53:34 +0000</pubDate>
+      <dc:creator>u/ThangDev</dc:creator>
+      <category>Show /r/reactjs</category>
+      <description>Hi everyone, I'm the author of Modern Tour, an open-source (MIT) product tour library for React.
+
+I built it because none of the React tour libraries I tried felt quite right. I wanted smooth transitions between steps, a tooltip I could fully replace with my own component, and theming that didn't mean fighting someone else's CSS.
+
+What it does:
+
+- Animated step transitions, with presets or your own Framer Motion config
+
+- Headless mode: bring your own tooltip component and keep the positioning logic
+
+- Tours that continue across routes
+
+- Waits for lazy-loaded targets
+
+- Keyboard navigation
+
+- Theming with CSS variables, no CSS import needed
+
+It needs React 18+, with framer-motion and lucide-react as peer dependencies, so it fits best if you already use Framer Motion. It's still early (0.2.x), so expect some rough edges.
+
+Demo: https://tour.modern-ui.org/?lang=en
+
+GitHub: https://github.com/thangdevalone/modern-tour
+
+I'd love feedback, especially on the headless API. What would stop you from using this in production?</description>
+      <content:encoded><![CDATA[<p>Hi everyone, I&#x27;m the author of Modern Tour, an open-source (MIT) product tour library for React.</p>
+<p>I built it because none of the React tour libraries I tried felt quite right. I wanted smooth transitions between steps, a tooltip I could fully replace with my own component, and theming that didn&#x27;t mean fighting someone else&#x27;s CSS.</p>
+<p>What it does:</p>
+<p>- Animated step transitions, with presets or your own Framer Motion config</p>
+<p>- Headless mode: bring your own tooltip component and keep the positioning logic</p>
+<p>- Tours that continue across routes</p>
+<p>- Waits for lazy-loaded targets</p>
+<p>- Keyboard navigation</p>
+<p>- Theming with CSS variables, no CSS import needed</p>
+<p>It needs React 18+, with framer-motion and lucide-react as peer dependencies, so it fits best if you already use Framer Motion. It&#x27;s still early (0.2.x), so expect some rough edges.</p>
+<p>Demo: https://tour.modern-ui.org/?lang=en</p>
+<p>GitHub: https://github.com/thangdevalone/modern-tour</p>
+<p>I&#x27;d love feedback, especially on the headless API. What would stop you from using this in production?</p>
+<p><a href="https://www.reddit.com/r/reactjs/comments/1yw4o6o/i_built_a_headlessfriendly_product_tour_library/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Getting one cell edit in a 1,000,000-row React table from 4.4 s to 23 ms</title>
+      <link>https://www.reddit.com/r/reactjs/comments/1yussk4/getting_one_cell_edit_in_a_1000000row_react_table/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/reactjs/comments/1yussk4/getting_one_cell_edit_in_a_1000000row_react_table/</guid>
+      <comments>https://www.reddit.com/r/reactjs/comments/1yussk4/getting_one_cell_edit_in_a_1000000row_react_table/</comments>
+      <pubDate>Sun, 27 Dec 2026 13:46:50 +0000</pubDate>
+      <dc:creator>u/QuickManufacturer504</dc:creator>
+      <category>Show /r/reactjs</category>
+      <description>I'm building Gridly, an open source React grid that edits like a spreadsheet. With a million rows, changing one cell took 4.4 seconds. Now it takes 23 ms on the same machine.
+
+What helped:
+
+- An edit only touches the rows it changes. Before, it walked through all of them several times.
+
+- Only the cells that change re-render when you scroll or edit.
+
+- Browsers can't handle a 35 million px tall table, so the grid uses a shorter scroll area and shifts the rows inside it.
+
+Sorting text still takes 1.3 s and blocks the page. Would you move that to a worker?
+
+Try a million rows: https://gridly-beta.vercel.app/playground?rows=1000000
+
+Benchmarks, including where AG Grid is faster: https://gridly-beta.vercel.app/docs/performance
+
+Code (MIT): https://github.com/nghia2742/gridly</description>
+      <content:encoded><![CDATA[<p>I&#x27;m building Gridly, an open source React grid that edits like a spreadsheet. With a million rows, changing one cell took 4.4 seconds. Now it takes 23 ms on the same machine.</p>
+<p>What helped:</p>
+<p>- An edit only touches the rows it changes. Before, it walked through all of them several times.</p>
+<p>- Only the cells that change re-render when you scroll or edit.</p>
+<p>- Browsers can&#x27;t handle a 35 million px tall table, so the grid uses a shorter scroll area and shifts the rows inside it.</p>
+<p>Sorting text still takes 1.3 s and blocks the page. Would you move that to a worker?</p>
+<p>Try a million rows: https://gridly-beta.vercel.app/playground?rows=1000000</p>
+<p>Benchmarks, including where AG Grid is faster: https://gridly-beta.vercel.app/docs/performance</p>
+<p>Code (MIT): https://github.com/nghia2742/gridly</p>
+<p><a href="https://www.reddit.com/r/reactjs/comments/1yussk4/getting_one_cell_edit_in_a_1000000row_react_table/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I open-sourced our Swiss-paper WCAG 2.1 token system, 7-state colorblind-safe status marks, and CI token linter (React 19 + Tailwind v4 + Base UI)</title>
+      <link>https://www.reddit.com/r/reactjs/comments/1yyz5np/i_opensourced_our_swisspaper_wcag_21_token_system/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/reactjs/comments/1yyz5np/i_opensourced_our_swisspaper_wcag_21_token_system/</guid>
+      <comments>https://www.reddit.com/r/reactjs/comments/1yyz5np/i_opensourced_our_swisspaper_wcag_21_token_system/</comments>
+      <pubDate>Fri, 01 Jan 2027 17:07:39 +0000</pubDate>
+      <dc:creator>u/Ok_Western1732</dc:creator>
+      <category>Show /r/reactjs</category>
+      <description>When building data/audit dashboards with coding agents, the hardest part isn't writing components — it is keeping accessibility and visual rules intact across PRs.
+
+I extracted our light-mode Swiss-paper system into Deckle UI:
+
+Live demo &amp; docs: https://deckle-ui.pages.dev
+
+Live demo &amp; docs: https://deckle-ui.pages.dev
+
+MIT repo: https://github.com/deckle-ui/deckle-ui
+
+MIT repo: https://github.com/deckle-ui/deckle-ui
+
+Agent skill: npx skills add deckle-ui/deckle-ui
+
+Agent skill: npx skills add deckle-ui/deckle-ui
+
+Highlights of the free MIT core:
+
+Mathematically locked WCAG 2.1 palette — zero pure #fff/#000, separate non-text graphic accent (#f04a00) vs. AA text vermilion (#c23c00) vs. AAA wash/destructive (#8f2a00).
+
+Mathematically locked WCAG 2.1 palette — zero pure #fff/#000, separate non-text graphic accent (#f04a00) vs. AA text vermilion (#c23c00) vs. AAA wash/destructive (#8f2a00).
+
+deckle-lint + Stylelint — fails CI if any file introduces backdrop-blur, uppercase, h-screen/100vh, dark:, or low-contrast accent-on-wash pairings (#c23c00 on #e4e0d6 drops to 4.04:1).
+
+deckle-lint + Stylelint — fails CI if any file introduces backdrop-blur, uppercase, h-screen/100vh, dark:, or low-contrast accent-on-wash pairings (#c23c00 on #e4e0d6 drops to 4.04:1).
+
+7-state StatusMark — encodes state with shape + letter + color so tables work in forced-colors: active and black-and-white print.
+
+7-state StatusMark — encodes state with shape + letter + color so tables work in forced-colors: active and black-and-white print.
+
+Agent-ready — ships validated DESIGN.md, SKILL.md, and shadcn-compatible registry.json.
+
+Agent-ready — ships validated DESIGN.md, SKILL.md, and shadcn-compatible registry.json.
+
+Full disclosure: there is a paid Pro kit ($99 one-time) with advanced workflows (SplitLedger, StatusMatrix, DetailDrawer, A4 printable report, Playwright axe-core harness), while the tokens, linter, and core primitives are MIT.</description>
+      <content:encoded><![CDATA[<p>When building data/audit dashboards with coding agents, the hardest part isn&#x27;t writing components — it is keeping accessibility and visual rules intact across PRs.</p>
+<p>I extracted our light-mode Swiss-paper system into Deckle UI:</p>
+<p>Live demo &amp; docs: https://deckle-ui.pages.dev</p>
+<p>Live demo &amp; docs: https://deckle-ui.pages.dev</p>
+<p>MIT repo: https://github.com/deckle-ui/deckle-ui</p>
+<p>MIT repo: https://github.com/deckle-ui/deckle-ui</p>
+<p>Agent skill: npx skills add deckle-ui/deckle-ui</p>
+<p>Agent skill: npx skills add deckle-ui/deckle-ui</p>
+<p>Highlights of the free MIT core:</p>
+<p>Mathematically locked WCAG 2.1 palette — zero pure #fff/#000, separate non-text graphic accent (#f04a00) vs. AA text vermilion (#c23c00) vs. AAA wash/destructive (#8f2a00).</p>
+<p>Mathematically locked WCAG 2.1 palette — zero pure #fff/#000, separate non-text graphic accent (#f04a00) vs. AA text vermilion (#c23c00) vs. AAA wash/destructive (#8f2a00).</p>
+<p>deckle-lint + Stylelint — fails CI if any file introduces backdrop-blur, uppercase, h-screen/100vh, dark:, or low-contrast accent-on-wash pairings (#c23c00 on #e4e0d6 drops to 4.04:1).</p>
+<p>deckle-lint + Stylelint — fails CI if any file introduces backdrop-blur, uppercase, h-screen/100vh, dark:, or low-contrast accent-on-wash pairings (#c23c00 on #e4e0d6 drops to 4.04:1).</p>
+<p>7-state StatusMark — encodes state with shape + letter + color so tables work in forced-colors: active and black-and-white print.</p>
+<p>7-state StatusMark — encodes state with shape + letter + color so tables work in forced-colors: active and black-and-white print.</p>
+<p>Agent-ready — ships validated DESIGN.md, SKILL.md, and shadcn-compatible registry.json.</p>
+<p>Agent-ready — ships validated DESIGN.md, SKILL.md, and shadcn-compatible registry.json.</p>
+<p>Full disclosure: there is a paid Pro kit ($99 one-time) with advanced workflows (SplitLedger, StatusMatrix, DetailDrawer, A4 printable report, Playwright axe-core harness), while the tokens, linter, and core primitives are MIT.</p>
+<p><a href="https://www.reddit.com/r/reactjs/comments/1yyz5np/i_opensourced_our_swisspaper_wcag_21_token_system/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I built a React resource scheduler with drag-and-drop, overlapping appointments and multi-day timelines.</title>
+      <link>https://www.reddit.com/r/reactjs/comments/1yy9rjj/i_built_a_react_resource_scheduler_with/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/reactjs/comments/1yy9rjj/i_built_a_react_resource_scheduler_with/</guid>
+      <comments>https://www.reddit.com/r/reactjs/comments/1yy9rjj/i_built_a_react_resource_scheduler_with/</comments>
+      <pubDate>Thu, 31 Dec 2026 17:45:16 +0000</pubDate>
+      <dc:creator>u/Chrz95</dc:creator>
+      <category>Show /r/reactjs</category>
+      <description>I'm a senior frontend developer, and while building a scheduling application, I needed a calendar that could handle multiple employees, overlapping appointments, configurable time intervals and complex resource management.
+    
+      I ended up building my own.
+    
+      Some of the features include:
+    
+      I've created an interactive playground where you can experiment with the configuration.
+    
+      I'm also offering the component commercially through Layovio.
+    
+      I'd particularly appreciate feedback on the API, developer experience and performance.
+    
+      Interactive demo: https://layovio.vercel.app/calendar-timeline.html#try
+
+I'm a senior frontend developer, and while building a scheduling application, I needed a calendar that could handle multiple employees, overlapping appointments, configurable time intervals and complex resource management.
+
+I ended up building my own.
+
+Some of the features include:
+
+I've created an interactive playground where you can experiment with the configuration.
+
+I'm also offering the component commercially through Layovio.
+
+I'd particularly appreciate feedback on the API, developer experience and performance.
+
+Interactive demo: https://layovio.vercel.app/calendar-timeline.html#try</description>
+      <content:encoded><![CDATA[<p>I&#x27;m a senior frontend developer, and while building a scheduling application, I needed a calendar that could handle multiple employees, overlapping appointments, configurable time intervals and complex resource management.
+    
+      I ended up building my own.
+    
+      Some of the features include:
+    
+      I&#x27;ve created an interactive playground where you can experiment with the configuration.
+    
+      I&#x27;m also offering the component commercially through Layovio.
+    
+      I&#x27;d particularly appreciate feedback on the API, developer experience and performance.
+    
+      Interactive demo: https://layovio.vercel.app/calendar-timeline.html#try</p>
+<p>I&#x27;m a senior frontend developer, and while building a scheduling application, I needed a calendar that could handle multiple employees, overlapping appointments, configurable time intervals and complex resource management.</p>
+<p>I ended up building my own.</p>
+<p>Some of the features include:</p>
+<p>I&#x27;ve created an interactive playground where you can experiment with the configuration.</p>
+<p>I&#x27;m also offering the component commercially through Layovio.</p>
+<p>I&#x27;d particularly appreciate feedback on the API, developer experience and performance.</p>
+<p>Interactive demo: https://layovio.vercel.app/calendar-timeline.html#try</p>
+<p><a href="https://www.reddit.com/r/reactjs/comments/1yy9rjj/i_built_a_react_resource_scheduler_with/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>cmdk's default filter gets 5 of 75 languages right in my test. Here is a one-line fix.</title>
+      <link>https://www.reddit.com/r/reactjs/comments/1yx0wu4/cmdks_default_filter_gets_5_of_75_languages_right/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/reactjs/comments/1yx0wu4/cmdks_default_filter_gets_5_of_75_languages_right/</guid>
+      <comments>https://www.reddit.com/r/reactjs/comments/1yx0wu4/cmdks_default_filter_gets_5_of_75_languages_right/</comments>
+      <pubDate>Wed, 30 Dec 2026 04:29:11 +0000</pubDate>
+      <dc:creator>u/ToxicCodess</dc:creator>
+      <category>Show /r/reactjs</category>
+      <description>If your command menu has names or places in it, people may not find them. With the default filter, typing without the accents or with a look-alike letter often returns nothing.
+
+import { cmdkFilter } from 'sameword/adapters'
+
+&lt;Command filter={cmdkFilter}&gt;
+
+With that filter it gets 74 of 75 on the same test. There is one for react-select too, which goes from 27 to 74.
+
+The test and the library come from the same project, so that is not an independent score. I built it with a lot of help from Claude. To install it:
+
+npm install sameword
+
+MIT, no dependencies: https://github.com/n3k4a-Edu/sameword
+
+If you use cmdk with a language other than English, I'd like to know what still fails.</description>
+      <content:encoded><![CDATA[<p>If your command menu has names or places in it, people may not find them. With the default filter, typing without the accents or with a look-alike letter often returns nothing.</p>
+<p>import { cmdkFilter } from &#x27;sameword/adapters&#x27;</p>
+<p>&lt;Command filter={cmdkFilter}&gt;</p>
+<p>With that filter it gets 74 of 75 on the same test. There is one for react-select too, which goes from 27 to 74.</p>
+<p>The test and the library come from the same project, so that is not an independent score. I built it with a lot of help from Claude. To install it:</p>
+<p>npm install sameword</p>
+<p>MIT, no dependencies: https://github.com/n3k4a-Edu/sameword</p>
+<p>If you use cmdk with a language other than English, I&#x27;d like to know what still fails.</p>
+<p><a href="https://www.reddit.com/r/reactjs/comments/1yx0wu4/cmdks_default_filter_gets_5_of_75_languages_right/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Stop Rebuilding Forms — Part 2: From Reusable Forms to Production-Ready Workflows</title>
+      <link>https://www.reddit.com/r/reactjs/comments/1yyr8r5/stop_rebuilding_forms_part_2_from_reusable_forms/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/reactjs/comments/1yyr8r5/stop_rebuilding_forms_part_2_from_reusable_forms/</guid>
+      <comments>https://www.reddit.com/r/reactjs/comments/1yyr8r5/stop_rebuilding_forms_part_2_from_reusable_forms/</comments>
+      <pubDate>Fri, 01 Jan 2027 10:12:54 +0000</pubDate>
+      <dc:creator>u/kaithotz</dc:creator>
+      <category>Show /r/reactjs</category>
+      <description>Following the discussions and constructive feedback on Part 1, I've published the second article in my series on scalable React form architecture using React Hook Form, Zod and TypeScript.
+
+While Part 1 focused on establishing a reusable foundation for Vite and Next.js applications, Part 2 explores how that architecture can support more complex, real-world workflows without turning the generic form container into an overly complicated abstraction.
+
+The article covers:
+
+Debounced submit-on-change using lodash-es.
+
+Debounced submit-on-change using lodash-es.
+
+Reactive filter forms for local and remote datasets.
+
+Reactive filter forms for local and remote datasets.
+
+URL-driven filtering and pagination.
+
+URL-driven filtering and pagination.
+
+Server-state management with TanStack Query.
+
+Server-state management with TanStack Query.
+
+Multi-step forms using React Context and useReducer.
+
+Multi-step forms using React Context and useReducer.
+
+Dynamic fields, conditional validation and field arrays.
+
+Dynamic fields, conditional validation and field arrays.
+
+Create and edit forms with different business requirements.
+
+Create and edit forms with different business requirements.
+
+Idempotency keys and safe submission retries.
+
+Idempotency keys and safe submission retries.
+
+Typed server errors and concurrency conflicts.
+
+Typed server errors and concurrency conflicts.
+
+Form drafts and testing strategies.
+
+Form drafts and testing strategies.
+
+The central architectural principle remains the same:
+
+The form container owns form mechanics.
+
+The form container owns form mechanics.
+
+The feature owns application-specific orchestration.
+
+The feature owns application-specific orchestration.
+
+The backend owns authorisation and data integrity.
+
+The backend owns authorisation and data integrity.
+
+The article includes TypeScript examples, architecture diagrams and implementation patterns applicable to both Vite and Next.js.
+
+Read Part 2:
+
+Medium
+
+Medium
+
+DEV Community
+
+DEV Community
+
+Hashnode
+
+Hashnode
+
+Stay tuned for Part 3, where I'll explore reliable server-side mutations, idempotency records, transactional writes, authorisation and concurrency enforcement in detail.
+
+I'd be interested to hear how others approach these challenges in large-scale React applications. In particular, where do you draw the line between reusable form infrastructure and feature-specific orchestration?</description>
+      <content:encoded><![CDATA[<p>Following the discussions and constructive feedback on Part 1, I&#x27;ve published the second article in my series on scalable React form architecture using React Hook Form, Zod and TypeScript.</p>
+<p>While Part 1 focused on establishing a reusable foundation for Vite and Next.js applications, Part 2 explores how that architecture can support more complex, real-world workflows without turning the generic form container into an overly complicated abstraction.</p>
+<p>The article covers:</p>
+<p>Debounced submit-on-change using lodash-es.</p>
+<p>Debounced submit-on-change using lodash-es.</p>
+<p>Reactive filter forms for local and remote datasets.</p>
+<p>Reactive filter forms for local and remote datasets.</p>
+<p>URL-driven filtering and pagination.</p>
+<p>URL-driven filtering and pagination.</p>
+<p>Server-state management with TanStack Query.</p>
+<p>Server-state management with TanStack Query.</p>
+<p>Multi-step forms using React Context and useReducer.</p>
+<p>Multi-step forms using React Context and useReducer.</p>
+<p>Dynamic fields, conditional validation and field arrays.</p>
+<p>Dynamic fields, conditional validation and field arrays.</p>
+<p>Create and edit forms with different business requirements.</p>
+<p>Create and edit forms with different business requirements.</p>
+<p>Idempotency keys and safe submission retries.</p>
+<p>Idempotency keys and safe submission retries.</p>
+<p>Typed server errors and concurrency conflicts.</p>
+<p>Typed server errors and concurrency conflicts.</p>
+<p>Form drafts and testing strategies.</p>
+<p>Form drafts and testing strategies.</p>
+<p>The central architectural principle remains the same:</p>
+<p>The form container owns form mechanics.</p>
+<p>The form container owns form mechanics.</p>
+<p>The feature owns application-specific orchestration.</p>
+<p>The feature owns application-specific orchestration.</p>
+<p>The backend owns authorisation and data integrity.</p>
+<p>The backend owns authorisation and data integrity.</p>
+<p>The article includes TypeScript examples, architecture diagrams and implementation patterns applicable to both Vite and Next.js.</p>
+<p>Read Part 2:</p>
+<p>Medium</p>
+<p>Medium</p>
+<p>DEV Community</p>
+<p>DEV Community</p>
+<p>Hashnode</p>
+<p>Hashnode</p>
+<p>Stay tuned for Part 3, where I&#x27;ll explore reliable server-side mutations, idempotency records, transactional writes, authorisation and concurrency enforcement in detail.</p>
+<p>I&#x27;d be interested to hear how others approach these challenges in large-scale React applications. In particular, where do you draw the line between reusable form infrastructure and feature-specific orchestration?</p>
+<p><a href="https://www.reddit.com/r/reactjs/comments/1yyr8r5/stop_rebuilding_forms_part_2_from_reusable_forms/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

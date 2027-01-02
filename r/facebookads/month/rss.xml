@@ -1,0 +1,845 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/FacebookAds: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/FacebookAds/top/?t=month</link>
+    <description>The highest-scoring posts on r/FacebookAds over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/FacebookAds</category>
+    <lastBuildDate>Sat, 02 Jan 2027 05:02:55 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/facebookads/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Why Meta actually demands high creative volume (an ex big tech ads engineer's view)</title>
+      <link>https://www.reddit.com/r/FacebookAds/comments/1yr3yys/why_meta_actually_demands_high_creative_volume_an/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/FacebookAds/comments/1yr3yys/why_meta_actually_demands_high_creative_volume_an/</guid>
+      <comments>https://www.reddit.com/r/FacebookAds/comments/1yr3yys/why_meta_actually_demands_high_creative_volume_an/</comments>
+      <pubDate>Tue, 22 Dec 2026 16:06:47 +0000</pubDate>
+      <dc:creator>u/mawacixopubkh</dc:creator>
+      <category>Discussion</category>
+      <description>TL;DR: Meta doesn't demand creative volume just to make you pay editors more. Modern ad engines use your creative as the targeting layer, a filter against clones, and a way to escape auction overlap. Feed the machine 20 variations of the same concept, and it quietly merges them into one bucket. If you want scale, you need a real Creative Matrix.
+
+Quick context: I worked as an engineer on a big tech ads team years ago. Obviously I'm bound by NDA (and systems evolve fast), so I won't share anything proprietary or company specific, just the foundation how ads work.
+
+Here is what actually happens under the hood, step by step.
+
+The second your video or image hits the server, multimodal vision and audio models scan it frame by frame, reading the objects, color palette, facial expressions, pacing, voice tone, and text overlays, and compress all of it into a dense embedding. You can understand it as a unique feature mark.
+
+The second your video or image hits the server, multimodal vision and audio models scan it frame by frame, reading the objects, color palette, facial expressions, pacing, voice tone, and text overlays, and compress all of it into a dense embedding. You can understand it as a unique feature mark.
+
+At the exact same time, the system fingerprints your video frames, motion patterns, audio track, and transcript:Direct rip offs: Re uploading someone else's video with small edit gets flagged immediately. The "Lazy Remix" trap: Upload 20 "variations" with small tweaks like same B roll, colors changes, few words or caption changes, etc. will all get marked under the same fingerprint.
+
+At the exact same time, the system fingerprints your video frames, motion patterns, audio track, and transcript:Direct rip offs: Re uploading someone else's video with small edit gets flagged immediately. The "Lazy Remix" trap: Upload 20 "variations" with small tweaks like same B roll, colors changes, few words or caption changes, etc. will all get marked under the same fingerprint.
+
+Once live, you aren't really buying "interests" anymore, your creative is your targeting.
+
+Vector matching: The engine scans for users whose recent watch, click, and purchase histories sit closest to your ad's fingerprint.Example: Take one titanium thermos. Film Ad A as a lab heat test for spec nerds ("Zero heavy metals, 48 hour retention"). Film Ad B as a rainy late night desk scene ("Stop letting cold coffee ruin your late nights"). Film Ad C as a Father's Day gift unboxing. One SKU in your warehouse but to the ad engine, those three ads sit in completely separate neighborhoods of the map and chase three totally different buyers.
+
+Vector matching: The engine scans for users whose recent watch, click, and purchase histories sit closest to your ad's fingerprint.Example: Take one titanium thermos. Film Ad A as a lab heat test for spec nerds ("Zero heavy metals, 48 hour retention"). Film Ad B as a rainy late night desk scene ("Stop letting cold coffee ruin your late nights"). Film Ad C as a Father's Day gift unboxing. One SKU in your warehouse but to the ad engine, those three ads sit in completely separate neighborhoods of the map and chase three totally different buyers.
+
+The real time auction: Matching a user doesn't guarantee an impression. Every auction scores candidates roughly on expected value + user quality: (Advertiser Bid × pCTR × pCVR) + User Experience Adjustment.
+
+The real time auction: Matching a user doesn't guarantee an impression. Every auction scores candidates roughly on expected value + user quality: (Advertiser Bid × pCTR × pCVR) + User Experience Adjustment.
+
+Why it sometimes feels like burning cash: Modern ad auctions (whether VCG or generalized second price) are brutal secondary markets. If you sell a $30 one off item with thin margins, and a subscription app or high LTV brand bids for the exact same high intent buyer, their LTV lets them outbid you by 5x. No algorithm tweak beats unit economics, you get priced out of the best pockets and left with lower intent leftovers.
+
+Why it sometimes feels like burning cash: Modern ad auctions (whether VCG or generalized second price) are brutal secondary markets. If you sell a $30 one off item with thin margins, and a subscription app or high LTV brand bids for the exact same high intent buyer, their LTV lets them outbid you by 5x. No algorithm tweak beats unit economics, you get priced out of the best pockets and left with lower intent leftovers.
+
+Why small advertisers aren't dead: To stop big brands from monopolizing the auction, modern engines bake in an exploration bonus for unproven creatives. Because the system doesn't know a new angle's ceiling yet, it gives fresh concepts a small pocket of test impressions to prove themselves. That uncertainty window is how a tiny brand can still break through against giants, if the angle is genuinely distinct.
+
+Why small advertisers aren't dead: To stop big brands from monopolizing the auction, modern engines bake in an exploration bonus for unproven creatives. Because the system doesn't know a new angle's ceiling yet, it gives fresh concepts a small pocket of test impressions to prove themselves. That uncertainty window is how a tiny brand can still break through against giants, if the angle is genuinely distinct.
+
+People love repeating the "don't touch your ads for 3 days" rule, yet plenty of campaigns still never converge. Why?
+
+Most of the time, it isn't because you touched a setting too early. An ad fails to converge for three deeper reasons:
+
+No attention at step zero: Turns out in ads, just like in modern ML, attention is all you need haha. If the first second or two doesn't break someone's scroll momentum, downstream click and conversion volume stays near zero. Users basically vote with their thumbs, a kind of "User Voting Machine," and without their attention the model never gets enough positive events to update on.
+
+No attention at step zero: Turns out in ads, just like in modern ML, attention is all you need haha. If the first second or two doesn't break someone's scroll momentum, downstream click and conversion volume stays near zero. Users basically vote with their thumbs, a kind of "User Voting Machine," and without their attention the model never gets enough positive events to update on.
+
+Low craft gets throttled out: If an ad looks sloppy, spammy, or cheaply thrown together, quality filters and terrible initial engagement tank your User Experience Adjustment. Your auction score drops so fast the engine quietly chokes delivery before the ad ever collects enough samples to learn.
+
+Low craft gets throttled out: If an ad looks sloppy, spammy, or cheaply thrown together, quality filters and terrible initial engagement tank your User Experience Adjustment. Your auction score drops so fast the engine quietly chokes delivery before the ad ever collects enough samples to learn.
+
+Wrong or blurry embedding match: Sometimes an ad grabs attention and looks polished, yet the hook is off topic or the message tries to please everyone at once. That pushes your feature mark into the wrong neighborhood, or leaves it sitting vaguely between two different audiences. The engine ends up serving your ad to people who don't actually have your target pain point. Every test batch comes back flat or negative, and the model never finds a positive gradient to lock onto.
+
+Wrong or blurry embedding match: Sometimes an ad grabs attention and looks polished, yet the hook is off topic or the message tries to please everyone at once. That pushes your feature mark into the wrong neighborhood, or leaves it sitting vaguely between two different audiences. The engine ends up serving your ad to people who don't actually have your target pain point. Every test batch comes back flat or negative, and the model never finds a positive gradient to lock onto.
+
+And once an ad does converge and scale, you hit the next wall:
+
+Creative Fatigue: As you hammer the same pocket of buyers, responsiveness drops and the engine decays your delivery score. Swapping a background color or changing the first 3 words won't fix it, because the ad's feature mark barely moved. You are still fishing in a depleted pond. That is why you need a Creative Matrix: every genuinely new angle pushes a fresh feature mark into an untouched pocket of demand.
+
+Creative Fatigue: As you hammer the same pocket of buyers, responsiveness drops and the engine decays your delivery score. Swapping a background color or changing the first 3 words won't fix it, because the ad's feature mark barely moved. You are still fishing in a depleted pond. That is why you need a Creative Matrix: every genuinely new angle pushes a fresh feature mark into an untouched pocket of demand.
+
+Even when an ad passes all of those checks, seasoned buyers still get blindsided by two hidden penalties:
+
+The Account Wide CPM Tax: Consistent negative feed signals and poor post click feedback (like instant landing page bounces, refunds, and low buyer survey scores) don't just kill the losing ad. Over time, they drag down your overall advertiser trust score, raising the baseline CPM you pay across everything you run.
+
+The Account Wide CPM Tax: Consistent negative feed signals and poor post click feedback (like instant landing page bounces, refunds, and low buyer survey scores) don't just kill the losing ad. Over time, they drag down your overall advertiser trust score, raising the baseline CPM you pay across everything you run.
+
+The "Copycat Tax" (Borrowing competitor ads): Rebuilding a competitor's winning hook, pacing, and script structure with your own fresh footage won't get you banned, because the system sees a brand new asset. However, because your feature mark lands right next to the original winner, you drop yourself into an overcrowded auction bidding head to head against an incumbent with months of conversion history, while users are already fatigued from seeing that exact trope. (That's why smart teams borrow ad structures from completely unrelated industries: proven buyer psychology, zero auction overlap.)
+
+The "Copycat Tax" (Borrowing competitor ads): Rebuilding a competitor's winning hook, pacing, and script structure with your own fresh footage won't get you banned, because the system sees a brand new asset. However, because your feature mark lands right next to the original winner, you drop yourself into an overcrowded auction bidding head to head against an incumbent with months of conversion history, while users are already fatigued from seeing that exact trope. (That's why smart teams borrow ad structures from completely unrelated industries: proven buyer psychology, zero auction overlap.)
+
+Bottom line:Meta isn't asking for 20 edits of the same video. It's asking for genuinely different angles so it can find new buyers, avoid crowded auctions, and outrun fatigue. Grab real attention at step zero, keep your creative signals sharp instead of blurry, watch your post click reality as closely as your CTR, and build a Creative Matrix where every ad actually feels different.
+
+Happy to answer any ads questions in the comments.</description>
+      <content:encoded><![CDATA[<p>TL;DR: Meta doesn&#x27;t demand creative volume just to make you pay editors more. Modern ad engines use your creative as the targeting layer, a filter against clones, and a way to escape auction overlap. Feed the machine 20 variations of the same concept, and it quietly merges them into one bucket. If you want scale, you need a real Creative Matrix.</p>
+<p>Quick context: I worked as an engineer on a big tech ads team years ago. Obviously I&#x27;m bound by NDA (and systems evolve fast), so I won&#x27;t share anything proprietary or company specific, just the foundation how ads work.</p>
+<p>Here is what actually happens under the hood, step by step.</p>
+<p>The second your video or image hits the server, multimodal vision and audio models scan it frame by frame, reading the objects, color palette, facial expressions, pacing, voice tone, and text overlays, and compress all of it into a dense embedding. You can understand it as a unique feature mark.</p>
+<p>The second your video or image hits the server, multimodal vision and audio models scan it frame by frame, reading the objects, color palette, facial expressions, pacing, voice tone, and text overlays, and compress all of it into a dense embedding. You can understand it as a unique feature mark.</p>
+<p>At the exact same time, the system fingerprints your video frames, motion patterns, audio track, and transcript:Direct rip offs: Re uploading someone else&#x27;s video with small edit gets flagged immediately. The &quot;Lazy Remix&quot; trap: Upload 20 &quot;variations&quot; with small tweaks like same B roll, colors changes, few words or caption changes, etc. will all get marked under the same fingerprint.</p>
+<p>At the exact same time, the system fingerprints your video frames, motion patterns, audio track, and transcript:Direct rip offs: Re uploading someone else&#x27;s video with small edit gets flagged immediately. The &quot;Lazy Remix&quot; trap: Upload 20 &quot;variations&quot; with small tweaks like same B roll, colors changes, few words or caption changes, etc. will all get marked under the same fingerprint.</p>
+<p>Once live, you aren&#x27;t really buying &quot;interests&quot; anymore, your creative is your targeting.</p>
+<p>Vector matching: The engine scans for users whose recent watch, click, and purchase histories sit closest to your ad&#x27;s fingerprint.Example: Take one titanium thermos. Film Ad A as a lab heat test for spec nerds (&quot;Zero heavy metals, 48 hour retention&quot;). Film Ad B as a rainy late night desk scene (&quot;Stop letting cold coffee ruin your late nights&quot;). Film Ad C as a Father&#x27;s Day gift unboxing. One SKU in your warehouse but to the ad engine, those three ads sit in completely separate neighborhoods of the map and chase three totally different buyers.</p>
+<p>Vector matching: The engine scans for users whose recent watch, click, and purchase histories sit closest to your ad&#x27;s fingerprint.Example: Take one titanium thermos. Film Ad A as a lab heat test for spec nerds (&quot;Zero heavy metals, 48 hour retention&quot;). Film Ad B as a rainy late night desk scene (&quot;Stop letting cold coffee ruin your late nights&quot;). Film Ad C as a Father&#x27;s Day gift unboxing. One SKU in your warehouse but to the ad engine, those three ads sit in completely separate neighborhoods of the map and chase three totally different buyers.</p>
+<p>The real time auction: Matching a user doesn&#x27;t guarantee an impression. Every auction scores candidates roughly on expected value + user quality: (Advertiser Bid × pCTR × pCVR) + User Experience Adjustment.</p>
+<p>The real time auction: Matching a user doesn&#x27;t guarantee an impression. Every auction scores candidates roughly on expected value + user quality: (Advertiser Bid × pCTR × pCVR) + User Experience Adjustment.</p>
+<p>Why it sometimes feels like burning cash: Modern ad auctions (whether VCG or generalized second price) are brutal secondary markets. If you sell a $30 one off item with thin margins, and a subscription app or high LTV brand bids for the exact same high intent buyer, their LTV lets them outbid you by 5x. No algorithm tweak beats unit economics, you get priced out of the best pockets and left with lower intent leftovers.</p>
+<p>Why it sometimes feels like burning cash: Modern ad auctions (whether VCG or generalized second price) are brutal secondary markets. If you sell a $30 one off item with thin margins, and a subscription app or high LTV brand bids for the exact same high intent buyer, their LTV lets them outbid you by 5x. No algorithm tweak beats unit economics, you get priced out of the best pockets and left with lower intent leftovers.</p>
+<p>Why small advertisers aren&#x27;t dead: To stop big brands from monopolizing the auction, modern engines bake in an exploration bonus for unproven creatives. Because the system doesn&#x27;t know a new angle&#x27;s ceiling yet, it gives fresh concepts a small pocket of test impressions to prove themselves. That uncertainty window is how a tiny brand can still break through against giants, if the angle is genuinely distinct.</p>
+<p>Why small advertisers aren&#x27;t dead: To stop big brands from monopolizing the auction, modern engines bake in an exploration bonus for unproven creatives. Because the system doesn&#x27;t know a new angle&#x27;s ceiling yet, it gives fresh concepts a small pocket of test impressions to prove themselves. That uncertainty window is how a tiny brand can still break through against giants, if the angle is genuinely distinct.</p>
+<p>People love repeating the &quot;don&#x27;t touch your ads for 3 days&quot; rule, yet plenty of campaigns still never converge. Why?</p>
+<p>Most of the time, it isn&#x27;t because you touched a setting too early. An ad fails to converge for three deeper reasons:</p>
+<p>No attention at step zero: Turns out in ads, just like in modern ML, attention is all you need haha. If the first second or two doesn&#x27;t break someone&#x27;s scroll momentum, downstream click and conversion volume stays near zero. Users basically vote with their thumbs, a kind of &quot;User Voting Machine,&quot; and without their attention the model never gets enough positive events to update on.</p>
+<p>No attention at step zero: Turns out in ads, just like in modern ML, attention is all you need haha. If the first second or two doesn&#x27;t break someone&#x27;s scroll momentum, downstream click and conversion volume stays near zero. Users basically vote with their thumbs, a kind of &quot;User Voting Machine,&quot; and without their attention the model never gets enough positive events to update on.</p>
+<p>Low craft gets throttled out: If an ad looks sloppy, spammy, or cheaply thrown together, quality filters and terrible initial engagement tank your User Experience Adjustment. Your auction score drops so fast the engine quietly chokes delivery before the ad ever collects enough samples to learn.</p>
+<p>Low craft gets throttled out: If an ad looks sloppy, spammy, or cheaply thrown together, quality filters and terrible initial engagement tank your User Experience Adjustment. Your auction score drops so fast the engine quietly chokes delivery before the ad ever collects enough samples to learn.</p>
+<p>Wrong or blurry embedding match: Sometimes an ad grabs attention and looks polished, yet the hook is off topic or the message tries to please everyone at once. That pushes your feature mark into the wrong neighborhood, or leaves it sitting vaguely between two different audiences. The engine ends up serving your ad to people who don&#x27;t actually have your target pain point. Every test batch comes back flat or negative, and the model never finds a positive gradient to lock onto.</p>
+<p>Wrong or blurry embedding match: Sometimes an ad grabs attention and looks polished, yet the hook is off topic or the message tries to please everyone at once. That pushes your feature mark into the wrong neighborhood, or leaves it sitting vaguely between two different audiences. The engine ends up serving your ad to people who don&#x27;t actually have your target pain point. Every test batch comes back flat or negative, and the model never finds a positive gradient to lock onto.</p>
+<p>And once an ad does converge and scale, you hit the next wall:</p>
+<p>Creative Fatigue: As you hammer the same pocket of buyers, responsiveness drops and the engine decays your delivery score. Swapping a background color or changing the first 3 words won&#x27;t fix it, because the ad&#x27;s feature mark barely moved. You are still fishing in a depleted pond. That is why you need a Creative Matrix: every genuinely new angle pushes a fresh feature mark into an untouched pocket of demand.</p>
+<p>Creative Fatigue: As you hammer the same pocket of buyers, responsiveness drops and the engine decays your delivery score. Swapping a background color or changing the first 3 words won&#x27;t fix it, because the ad&#x27;s feature mark barely moved. You are still fishing in a depleted pond. That is why you need a Creative Matrix: every genuinely new angle pushes a fresh feature mark into an untouched pocket of demand.</p>
+<p>Even when an ad passes all of those checks, seasoned buyers still get blindsided by two hidden penalties:</p>
+<p>The Account Wide CPM Tax: Consistent negative feed signals and poor post click feedback (like instant landing page bounces, refunds, and low buyer survey scores) don&#x27;t just kill the losing ad. Over time, they drag down your overall advertiser trust score, raising the baseline CPM you pay across everything you run.</p>
+<p>The Account Wide CPM Tax: Consistent negative feed signals and poor post click feedback (like instant landing page bounces, refunds, and low buyer survey scores) don&#x27;t just kill the losing ad. Over time, they drag down your overall advertiser trust score, raising the baseline CPM you pay across everything you run.</p>
+<p>The &quot;Copycat Tax&quot; (Borrowing competitor ads): Rebuilding a competitor&#x27;s winning hook, pacing, and script structure with your own fresh footage won&#x27;t get you banned, because the system sees a brand new asset. However, because your feature mark lands right next to the original winner, you drop yourself into an overcrowded auction bidding head to head against an incumbent with months of conversion history, while users are already fatigued from seeing that exact trope. (That&#x27;s why smart teams borrow ad structures from completely unrelated industries: proven buyer psychology, zero auction overlap.)</p>
+<p>The &quot;Copycat Tax&quot; (Borrowing competitor ads): Rebuilding a competitor&#x27;s winning hook, pacing, and script structure with your own fresh footage won&#x27;t get you banned, because the system sees a brand new asset. However, because your feature mark lands right next to the original winner, you drop yourself into an overcrowded auction bidding head to head against an incumbent with months of conversion history, while users are already fatigued from seeing that exact trope. (That&#x27;s why smart teams borrow ad structures from completely unrelated industries: proven buyer psychology, zero auction overlap.)</p>
+<p>Bottom line:Meta isn&#x27;t asking for 20 edits of the same video. It&#x27;s asking for genuinely different angles so it can find new buyers, avoid crowded auctions, and outrun fatigue. Grab real attention at step zero, keep your creative signals sharp instead of blurry, watch your post click reality as closely as your CTR, and build a Creative Matrix where every ad actually feels different.</p>
+<p>Happy to answer any ads questions in the comments.</p>
+<p><a href="https://www.reddit.com/r/FacebookAds/comments/1yr3yys/why_meta_actually_demands_high_creative_volume_an/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Is anyone else watching their previously profitable business slowly die because NO new creatives work anymore?</title>
+      <link>https://www.reddit.com/r/FacebookAds/comments/1yecndb/is_anyone_else_watching_their_previously/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/FacebookAds/comments/1yecndb/is_anyone_else_watching_their_previously/</guid>
+      <comments>https://www.reddit.com/r/FacebookAds/comments/1yecndb/is_anyone_else_watching_their_previously/</comments>
+      <pubDate>Sun, 06 Dec 2026 15:28:06 +0000</pubDate>
+      <dc:creator>u/Safe-Championship828</dc:creator>
+      <category>Discussion</category>
+      <description>I've been selling the same product profitably for a long time, but something has changed over the past month.
+
+No matter what creative I make, NOTHING works anymore.
+
+Different hooks, different angles, different formats, different messaging, different audiences. I've tried pretty much everything.
+
+I'm still getting clicks, add-to-carts, etc. But that's not really the point. The same product that used to sell consistently has become almost impossible to advertise profitably.
+
+Every new creative either fails immediately or generates a few sales before completely dying.
+
+I don't know if this has something to do with Andromeda 2.0 or if something else has changed within Meta's advertising ecosystem.
+
+I'm genuinely running out of options at this point. A business that was profitable for a long time is now heading towards bankruptcy.
+
+Is anyone else experiencing this exact situation?
+
+Has anyone actually managed to recover from it?</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve been selling the same product profitably for a long time, but something has changed over the past month.</p>
+<p>No matter what creative I make, NOTHING works anymore.</p>
+<p>Different hooks, different angles, different formats, different messaging, different audiences. I&#x27;ve tried pretty much everything.</p>
+<p>I&#x27;m still getting clicks, add-to-carts, etc. But that&#x27;s not really the point. The same product that used to sell consistently has become almost impossible to advertise profitably.</p>
+<p>Every new creative either fails immediately or generates a few sales before completely dying.</p>
+<p>I don&#x27;t know if this has something to do with Andromeda 2.0 or if something else has changed within Meta&#x27;s advertising ecosystem.</p>
+<p>I&#x27;m genuinely running out of options at this point. A business that was profitable for a long time is now heading towards bankruptcy.</p>
+<p>Is anyone else experiencing this exact situation?</p>
+<p>Has anyone actually managed to recover from it?</p>
+<p><a href="https://www.reddit.com/r/FacebookAds/comments/1yecndb/is_anyone_else_watching_their_previously/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How many of you are suspecting that Meta is manipulating reporting to squeeze more advertisers for money to fund AI ?</title>
+      <link>https://www.reddit.com/r/FacebookAds/comments/1ybt1qi/how_many_of_you_are_suspecting_that_meta_is/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/FacebookAds/comments/1ybt1qi/how_many_of_you_are_suspecting_that_meta_is/</guid>
+      <comments>https://www.reddit.com/r/FacebookAds/comments/1ybt1qi/how_many_of_you_are_suspecting_that_meta_is/</comments>
+      <pubDate>Thu, 03 Dec 2026 12:37:42 +0000</pubDate>
+      <dc:creator>u/aldnjzu</dc:creator>
+      <category>Discussion</category>
+      <description>I've been using Meta ads for almost 10 years now. I can confidently say that I have a perfect understanding of how to manipulate the platform to deliver the most to my business or my clients. and I can also confidently say that I have no idea what the fuck is going on during the last three months. Nothing makes sense, we can have countless discussions about strategy and setups and everything inbetween. This isn't the point, things are so insane that someone in my position cannot help but ask. Are we being robbed ?</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve been using Meta ads for almost 10 years now. I can confidently say that I have a perfect understanding of how to manipulate the platform to deliver the most to my business or my clients. and I can also confidently say that I have no idea what the fuck is going on during the last three months. Nothing makes sense, we can have countless discussions about strategy and setups and everything inbetween. This isn&#x27;t the point, things are so insane that someone in my position cannot help but ask. Are we being robbed ?</p>
+<p><a href="https://www.reddit.com/r/FacebookAds/comments/1ybt1qi/how_many_of_you_are_suspecting_that_meta_is/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Is Meta Ads Manager Down? Ads Manager Not Opening for Anyone Else?</title>
+      <link>https://www.reddit.com/r/FacebookAds/comments/1ykeaca/is_meta_ads_manager_down_ads_manager_not_opening/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/FacebookAds/comments/1ykeaca/is_meta_ads_manager_down_ads_manager_not_opening/</guid>
+      <comments>https://www.reddit.com/r/FacebookAds/comments/1ykeaca/is_meta_ads_manager_down_ads_manager_not_opening/</comments>
+      <pubDate>Mon, 14 Dec 2026 04:43:36 +0000</pubDate>
+      <dc:creator>u/Dry_Scarcity_3893</dc:creator>
+      <category>Bug / Outage</category>
+      <description>Is anyone else facing issues with Meta Ads Manager right now?
+
+I'm unable to open Ads Manager. It either keeps loading or doesn't open at all.
+
+Tried refreshing and accessing it again, but no luck so far.
+
+Is Meta experiencing an outage, or is this an issue on my end?
+
+Anyone else facing the same issue? Are your campaigns and Ads Manager working normally?</description>
+      <content:encoded><![CDATA[<p>Is anyone else facing issues with Meta Ads Manager right now?</p>
+<p>I&#x27;m unable to open Ads Manager. It either keeps loading or doesn&#x27;t open at all.</p>
+<p>Tried refreshing and accessing it again, but no luck so far.</p>
+<p>Is Meta experiencing an outage, or is this an issue on my end?</p>
+<p>Anyone else facing the same issue? Are your campaigns and Ads Manager working normally?</p>
+<p><a href="https://www.reddit.com/r/FacebookAds/comments/1ykeaca/is_meta_ads_manager_down_ads_manager_not_opening/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I manually analyzed 50,000+ top-performing ads. Here are the 17 most-used creative concepts in 2026 (with examples)...</title>
+      <link>https://www.reddit.com/r/FacebookAds/comments/1ywhrfc/i_manually_analyzed_50000_topperforming_ads_here/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/FacebookAds/comments/1ywhrfc/i_manually_analyzed_50000_topperforming_ads_here/</guid>
+      <comments>https://www.reddit.com/r/FacebookAds/comments/1ywhrfc/i_manually_analyzed_50000_topperforming_ads_here/</comments>
+      <pubDate>Tue, 29 Dec 2026 14:46:07 +0000</pubDate>
+      <dc:creator>u/eggheado</dc:creator>
+      <category>Discussion</category>
+      <description>I spend a good chunk of my day going through ads from fast-growing DTC brands (our swipe file has grown to over 50,000 ads now).
+
+And one thing that becomes obvious to me is that most marketers spend way too much time copying their competitors ads.
+
+But what happens when all your competitors are doing is copying each other?
+
+You end up with an entire industry running pretty much the same ads.
+
+And then those same marketers go on Reddit to complain that Meta ads aren't working for them anymore, haha.
+
+And imho I think ChatGPT/Claude have only made things worse lately, judging by how many marketers are using them to research and copy their competitors' ads :)
+
+My advice?
+
+Stop copying your competitors' ads.
+
+If you're selling supplements, look at what's working for skincare brands.If you're selling skincare, look at food and beverage brands.If you're selling apparel, look at supplements.
+
+I keep seeing creative concepts that have been working for months across multiple industries barely being used in others.
+
+Be the first one to bring those proven concepts to your niche.
+
+You'll have a much better chance of finding winners.
+
+So I went back through the ads we collected this year and put together a list of the 17 most-used creative concepts I've seen in 2026.
+
+I've included a short explanation of each, why I think it works, and 3 examples so you can see how different brands approach the same concept.
+
+In no particular order...
+
+---
+
+1. Wanted
+
+Type: Static
+
+What is it: A recruitment-style ad with a big “WANTED” headline calling out a very specific group of people and inviting them to try the product.
+
+Why it works: When the description matches you perfectly, it's hard to scroll past it. Some brands also throw in a limited number of spots or a special offer to make it feel more exclusive.
+
+Example 1 – TRIP
+
+Example 2 – Canopy
+
+Example 3 – Equip
+
+---
+
+2. Whiteboard
+
+Type: Static
+
+What is it: Uses a whiteboard with handwritten text, simple drawings, charts, or diagrams to explain how a product works, compare alternatives, or show results.
+
+Why it works: We're used to people pulling out a whiteboard when they're about to explain something. So there's a natural expectation that you're about to learn something useful.
+
+Example 1 – Mars Men
+
+Example 2 – 8hours
+
+Example 3 – BlocOut
+
+---
+
+3. X Things
+
+Type: Static
+
+What is it: Starts with a curiosity-driven headline like “5 things I wish I knew before…” or “3 things nobody tells you about…” followed by a short list.
+
+Why it works: People love lists. They're easy to scan, you know exactly how much reading you're signing up for, and once you've read the first point, you're curious about the rest.
+
+Example 1 – Myoovi
+
+Example 2 – Grüns
+
+Example 3 – Qualia Life
+
+---
+
+4. Sticky Notes
+
+Type: Static
+
+What is it: Places handwritten sticky notes on or around the product to highlight benefits, explain features, or show different problems the product solves.
+
+Why it works: Sticky notes are literally designed to draw our attention to something we shouldn't forget. Plus, the handwritten format gives the ad a nice personal touch.
+
+Example 1 – Within Skin
+
+Example 2 – Naked Nutrition
+
+Example 3 – Happy Mammoth
+
+---
+
+5. Customer Comments
+
+Type: Static
+
+What is it: Takes customer reviews or comments and displays them using a familiar Instagram, Facebook, or TikTok comment section layout.
+
+Why it works: Think about how often you open the comments on a post to see what other people think. This concept puts that information right in front of you. And when several people mention the same benefit, it becomes a lot more convincing.
+
+Example 1 – AuntFlo
+
+Example 2 – UpCircle
+
+Example 3 – Mars Men
+
+---
+
+6. Reply to Comment
+
+Type: Static
+
+What is it: Uses a social media comment as the hook and builds the entire ad around answering it. It could be a question, a skeptical remark, or a common objection.
+
+Why it works: There's a good chance potential customers have the exact same question. And having someone else bring it up gives the brand a natural reason to talk about the product.
+
+Example 1 – Waterdrop
+
+Example 2 – Free Soul
+
+Example 3 – Tropicfeel
+
+---
+
+7. We're Not Cheap
+
+Type: Static
+
+What is it: Opens by admitting the product is expensive, then breaks down exactly what you're paying for and why it's worth the extra money.
+
+Why it works: Most brands selling premium products try to avoid talking about price. Addressing it upfront feels refreshingly honest and gives you a chance to tackle one of the biggest purchase objections right away.
+
+Example 1 – BoomBoom
+
+Example 2 – Mighty
+
+Example 3 – JOCKO FUEL
+
+---
+
+8. Tier List
+
+Type: Video
+
+What is it: Someone ranks different products, ingredients, habits, or ways of solving a particular problem from worst to best, usually from F to S tier.
+
+Why it works: People want to see where their favorite option ranks, whether they agree with the rankings, and what ends up in S tier. It also gives you a pretty natural way to explain why your product is better than the alternatives.
+
+Example 1 – Dog Friendly Co.
+
+Example 2 – Hume Health
+
+Example 3 – Thesis
+
+---
+
+9. Breaking News
+
+Type: Static
+
+What is it: Makes the ad look like a breaking news story, complete with a bold headline, a “BREAKING NEWS” banner, and a relevant image.
+
+Why it works: We're conditioned to pay attention to breaking news. Even more so when the headline is about a problem we're personally dealing with.
+
+Example 1 – Hormbles Chormbles
+
+Example 2 – Pendulum
+
+Example 3 – Zest
+
+---
+
+10. X Reasons Why
+
+Type: Video
+
+What is it: Opens with something like “3 reasons why I stopped using…” or “5 reasons why everyone is switching to…” and walks you through each reason one by one.
+
+Why it works: It gives people a reason to keep watching while letting you cover multiple selling points in a single video. Even if the first reason doesn't resonate with someone, the second or third might.
+
+Example 1 – Arrae
+
+Example 2 – Mars Men
+
+Example 3 – Bruush
+
+---
+
+11. Apology Hook
+
+Type: Static
+
+What is it: Starts with a dramatic “We're sorry” or “An open apology to our customers,” only to reveal something positive about the product or a special offer.
+
+Why it works: When you see a brand publicly apologizing, your first thought is probably “What the hell did they do?” And by the time you find out, you've already read half the ad.
+
+Example 1 – Fourfive
+
+Example 2 – Simmer
+
+Example 3 – 8hours
+
+---
+
+12. Warning
+
+Type: Static
+
+What is it: Uses a big “WARNING” headline, often paired with hazard signs or caution tape, followed by either a genuine concern or a playful warning about the product's benefits.
+
+Why it works: Nobody wants to miss a warning that might apply to them. And there's a lot of room to play with the contrast between a serious-looking warning and a funny or unexpected payoff.
+
+Example 1 – Trtl
+
+Example 2 – Hydrant
+
+Example 3 – Quasi
+
+---
+
+13. Myth vs. Fact
+
+Type: Static
+
+What is it: Takes a common misconception about a product category, ingredient, or problem and puts it side by side with the actual facts.
+
+Why it works: Sometimes the biggest thing stopping someone from buying your product is something they believe to be true. This format lets you challenge that belief in a few seconds.
+
+Example 1 – Perelel
+
+Example 2 – Canopy
+
+Example 3 – Rest
+
+---
+
+14. Chat Ads
+
+Type: Static
+
+What is it: Looks like a screenshot of a private conversation between two people, where one mentions a problem and the other recommends the product.
+
+Why it works: Let's be honest, most of us are a little nosy. When we see a screenshot of someone's private conversation, we want to know what they're talking about. And the product recommendation feels similar to one you'd get from a friend.
+
+Example 1 – Cozy Earth
+
+Example 2 – 8Greens
+
+Example 3 – The Honey Pot Company
+
+---
+
+15. Search Results
+
+Type: Static
+
+What is it: Recreates a Google search with a query your potential customer might actually type in and presents your product as the answer.
+
+Why it works: You can use the exact language people use when they're actively looking for a solution. And the familiar search interface makes the connection between the problem and your product almost instant.
+
+Example 1 – Bearaby
+
+Example 2 – Stakt
+
+Example 3 – Phizz
+
+---
+
+16. Street Interview
+
+Type: Video
+
+What is it: Someone approaches people on the street and asks them questions, gets them to try a product, guess its price, or compare it with alternatives.
+
+Why it works: You never quite know what the next person is going to say. That unpredictability keeps people watching, and genuine reactions to the product can be pretty powerful social proof.
+
+Example 1 – Daps Energy
+
+Example 2 – Cymbiotika
+
+Example 3 – Magna
+
+---
+
+17. Transformation Timeline
+
+Type: Static
+
+What is it: Breaks down the results someone can expect from using the product over time, usually with milestones like Day 1, Day 7, Day 30, and so on.
+
+Why it works: A lot of products take time to deliver results. Showing what happens along the way makes the end result easier to imagine and gives people a better idea of what to expect after buying.
+
+Example 1 – Pet Honesty
+
+Example 2 – MaryRuth's
+
+Example 3 – DrinkAid
+
+---
+
+One thing I'd recommend if you're planning to test any of these.
+
+Take your best-performing angle and persona and try 5 completely different creative concepts from this list while keeping both the same.
+
+Curious what you guys have been seeing in 2026.
+
+Any creative concepts that I missed? And which ones have actually been working for you?</description>
+      <content:encoded><![CDATA[<p>I spend a good chunk of my day going through ads from fast-growing DTC brands (our swipe file has grown to over 50,000 ads now).</p>
+<p>And one thing that becomes obvious to me is that most marketers spend way too much time copying their competitors ads.</p>
+<p>But what happens when all your competitors are doing is copying each other?</p>
+<p>You end up with an entire industry running pretty much the same ads.</p>
+<p>And then those same marketers go on Reddit to complain that Meta ads aren&#x27;t working for them anymore, haha.</p>
+<p>And imho I think ChatGPT/Claude have only made things worse lately, judging by how many marketers are using them to research and copy their competitors&#x27; ads :)</p>
+<p>My advice?</p>
+<p>Stop copying your competitors&#x27; ads.</p>
+<p>If you&#x27;re selling supplements, look at what&#x27;s working for skincare brands.If you&#x27;re selling skincare, look at food and beverage brands.If you&#x27;re selling apparel, look at supplements.</p>
+<p>I keep seeing creative concepts that have been working for months across multiple industries barely being used in others.</p>
+<p>Be the first one to bring those proven concepts to your niche.</p>
+<p>You&#x27;ll have a much better chance of finding winners.</p>
+<p>So I went back through the ads we collected this year and put together a list of the 17 most-used creative concepts I&#x27;ve seen in 2026.</p>
+<p>I&#x27;ve included a short explanation of each, why I think it works, and 3 examples so you can see how different brands approach the same concept.</p>
+<p>In no particular order...</p>
+<p>---</p>
+<p>1. Wanted</p>
+<p>Type: Static</p>
+<p>What is it: A recruitment-style ad with a big “WANTED” headline calling out a very specific group of people and inviting them to try the product.</p>
+<p>Why it works: When the description matches you perfectly, it&#x27;s hard to scroll past it. Some brands also throw in a limited number of spots or a special offer to make it feel more exclusive.</p>
+<p>Example 1 – TRIP</p>
+<p>Example 2 – Canopy</p>
+<p>Example 3 – Equip</p>
+<p>---</p>
+<p>2. Whiteboard</p>
+<p>Type: Static</p>
+<p>What is it: Uses a whiteboard with handwritten text, simple drawings, charts, or diagrams to explain how a product works, compare alternatives, or show results.</p>
+<p>Why it works: We&#x27;re used to people pulling out a whiteboard when they&#x27;re about to explain something. So there&#x27;s a natural expectation that you&#x27;re about to learn something useful.</p>
+<p>Example 1 – Mars Men</p>
+<p>Example 2 – 8hours</p>
+<p>Example 3 – BlocOut</p>
+<p>---</p>
+<p>3. X Things</p>
+<p>Type: Static</p>
+<p>What is it: Starts with a curiosity-driven headline like “5 things I wish I knew before…” or “3 things nobody tells you about…” followed by a short list.</p>
+<p>Why it works: People love lists. They&#x27;re easy to scan, you know exactly how much reading you&#x27;re signing up for, and once you&#x27;ve read the first point, you&#x27;re curious about the rest.</p>
+<p>Example 1 – Myoovi</p>
+<p>Example 2 – Grüns</p>
+<p>Example 3 – Qualia Life</p>
+<p>---</p>
+<p>4. Sticky Notes</p>
+<p>Type: Static</p>
+<p>What is it: Places handwritten sticky notes on or around the product to highlight benefits, explain features, or show different problems the product solves.</p>
+<p>Why it works: Sticky notes are literally designed to draw our attention to something we shouldn&#x27;t forget. Plus, the handwritten format gives the ad a nice personal touch.</p>
+<p>Example 1 – Within Skin</p>
+<p>Example 2 – Naked Nutrition</p>
+<p>Example 3 – Happy Mammoth</p>
+<p>---</p>
+<p>5. Customer Comments</p>
+<p>Type: Static</p>
+<p>What is it: Takes customer reviews or comments and displays them using a familiar Instagram, Facebook, or TikTok comment section layout.</p>
+<p>Why it works: Think about how often you open the comments on a post to see what other people think. This concept puts that information right in front of you. And when several people mention the same benefit, it becomes a lot more convincing.</p>
+<p>Example 1 – AuntFlo</p>
+<p>Example 2 – UpCircle</p>
+<p>Example 3 – Mars Men</p>
+<p>---</p>
+<p>6. Reply to Comment</p>
+<p>Type: Static</p>
+<p>What is it: Uses a social media comment as the hook and builds the entire ad around answering it. It could be a question, a skeptical remark, or a common objection.</p>
+<p>Why it works: There&#x27;s a good chance potential customers have the exact same question. And having someone else bring it up gives the brand a natural reason to talk about the product.</p>
+<p>Example 1 – Waterdrop</p>
+<p>Example 2 – Free Soul</p>
+<p>Example 3 – Tropicfeel</p>
+<p>---</p>
+<p>7. We&#x27;re Not Cheap</p>
+<p>Type: Static</p>
+<p>What is it: Opens by admitting the product is expensive, then breaks down exactly what you&#x27;re paying for and why it&#x27;s worth the extra money.</p>
+<p>Why it works: Most brands selling premium products try to avoid talking about price. Addressing it upfront feels refreshingly honest and gives you a chance to tackle one of the biggest purchase objections right away.</p>
+<p>Example 1 – BoomBoom</p>
+<p>Example 2 – Mighty</p>
+<p>Example 3 – JOCKO FUEL</p>
+<p>---</p>
+<p>8. Tier List</p>
+<p>Type: Video</p>
+<p>What is it: Someone ranks different products, ingredients, habits, or ways of solving a particular problem from worst to best, usually from F to S tier.</p>
+<p>Why it works: People want to see where their favorite option ranks, whether they agree with the rankings, and what ends up in S tier. It also gives you a pretty natural way to explain why your product is better than the alternatives.</p>
+<p>Example 1 – Dog Friendly Co.</p>
+<p>Example 2 – Hume Health</p>
+<p>Example 3 – Thesis</p>
+<p>---</p>
+<p>9. Breaking News</p>
+<p>Type: Static</p>
+<p>What is it: Makes the ad look like a breaking news story, complete with a bold headline, a “BREAKING NEWS” banner, and a relevant image.</p>
+<p>Why it works: We&#x27;re conditioned to pay attention to breaking news. Even more so when the headline is about a problem we&#x27;re personally dealing with.</p>
+<p>Example 1 – Hormbles Chormbles</p>
+<p>Example 2 – Pendulum</p>
+<p>Example 3 – Zest</p>
+<p>---</p>
+<p>10. X Reasons Why</p>
+<p>Type: Video</p>
+<p>What is it: Opens with something like “3 reasons why I stopped using…” or “5 reasons why everyone is switching to…” and walks you through each reason one by one.</p>
+<p>Why it works: It gives people a reason to keep watching while letting you cover multiple selling points in a single video. Even if the first reason doesn&#x27;t resonate with someone, the second or third might.</p>
+<p>Example 1 – Arrae</p>
+<p>Example 2 – Mars Men</p>
+<p>Example 3 – Bruush</p>
+<p>---</p>
+<p>11. Apology Hook</p>
+<p>Type: Static</p>
+<p>What is it: Starts with a dramatic “We&#x27;re sorry” or “An open apology to our customers,” only to reveal something positive about the product or a special offer.</p>
+<p>Why it works: When you see a brand publicly apologizing, your first thought is probably “What the hell did they do?” And by the time you find out, you&#x27;ve already read half the ad.</p>
+<p>Example 1 – Fourfive</p>
+<p>Example 2 – Simmer</p>
+<p>Example 3 – 8hours</p>
+<p>---</p>
+<p>12. Warning</p>
+<p>Type: Static</p>
+<p>What is it: Uses a big “WARNING” headline, often paired with hazard signs or caution tape, followed by either a genuine concern or a playful warning about the product&#x27;s benefits.</p>
+<p>Why it works: Nobody wants to miss a warning that might apply to them. And there&#x27;s a lot of room to play with the contrast between a serious-looking warning and a funny or unexpected payoff.</p>
+<p>Example 1 – Trtl</p>
+<p>Example 2 – Hydrant</p>
+<p>Example 3 – Quasi</p>
+<p>---</p>
+<p>13. Myth vs. Fact</p>
+<p>Type: Static</p>
+<p>What is it: Takes a common misconception about a product category, ingredient, or problem and puts it side by side with the actual facts.</p>
+<p>Why it works: Sometimes the biggest thing stopping someone from buying your product is something they believe to be true. This format lets you challenge that belief in a few seconds.</p>
+<p>Example 1 – Perelel</p>
+<p>Example 2 – Canopy</p>
+<p>Example 3 – Rest</p>
+<p>---</p>
+<p>14. Chat Ads</p>
+<p>Type: Static</p>
+<p>What is it: Looks like a screenshot of a private conversation between two people, where one mentions a problem and the other recommends the product.</p>
+<p>Why it works: Let&#x27;s be honest, most of us are a little nosy. When we see a screenshot of someone&#x27;s private conversation, we want to know what they&#x27;re talking about. And the product recommendation feels similar to one you&#x27;d get from a friend.</p>
+<p>Example 1 – Cozy Earth</p>
+<p>Example 2 – 8Greens</p>
+<p>Example 3 – The Honey Pot Company</p>
+<p>---</p>
+<p>15. Search Results</p>
+<p>Type: Static</p>
+<p>What is it: Recreates a Google search with a query your potential customer might actually type in and presents your product as the answer.</p>
+<p>Why it works: You can use the exact language people use when they&#x27;re actively looking for a solution. And the familiar search interface makes the connection between the problem and your product almost instant.</p>
+<p>Example 1 – Bearaby</p>
+<p>Example 2 – Stakt</p>
+<p>Example 3 – Phizz</p>
+<p>---</p>
+<p>16. Street Interview</p>
+<p>Type: Video</p>
+<p>What is it: Someone approaches people on the street and asks them questions, gets them to try a product, guess its price, or compare it with alternatives.</p>
+<p>Why it works: You never quite know what the next person is going to say. That unpredictability keeps people watching, and genuine reactions to the product can be pretty powerful social proof.</p>
+<p>Example 1 – Daps Energy</p>
+<p>Example 2 – Cymbiotika</p>
+<p>Example 3 – Magna</p>
+<p>---</p>
+<p>17. Transformation Timeline</p>
+<p>Type: Static</p>
+<p>What is it: Breaks down the results someone can expect from using the product over time, usually with milestones like Day 1, Day 7, Day 30, and so on.</p>
+<p>Why it works: A lot of products take time to deliver results. Showing what happens along the way makes the end result easier to imagine and gives people a better idea of what to expect after buying.</p>
+<p>Example 1 – Pet Honesty</p>
+<p>Example 2 – MaryRuth&#x27;s</p>
+<p>Example 3 – DrinkAid</p>
+<p>---</p>
+<p>One thing I&#x27;d recommend if you&#x27;re planning to test any of these.</p>
+<p>Take your best-performing angle and persona and try 5 completely different creative concepts from this list while keeping both the same.</p>
+<p>Curious what you guys have been seeing in 2026.</p>
+<p>Any creative concepts that I missed? And which ones have actually been working for you?</p>
+<p><a href="https://www.reddit.com/r/FacebookAds/comments/1ywhrfc/i_manually_analyzed_50000_topperforming_ads_here/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Facebook's volatility is likely intentional and part of their revenue system</title>
+      <link>https://www.reddit.com/r/FacebookAds/comments/1yqaqs3/facebooks_volatility_is_likely_intentional_and/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/FacebookAds/comments/1yqaqs3/facebooks_volatility_is_likely_intentional_and/</guid>
+      <comments>https://www.reddit.com/r/FacebookAds/comments/1yqaqs3/facebooks_volatility_is_likely_intentional_and/</comments>
+      <pubDate>Mon, 21 Dec 2026 16:15:01 +0000</pubDate>
+      <dc:creator>u/SeaExchange3919</dc:creator>
+      <category>Discussion</category>
+      <description>I had an epiphany.
+
+What has confused me most about Facebook ads is how an ad can perform exceptionally well one day or for a stretch of days, and then go from 100 - 0 despite nothing changing. The ad is targeting the same audience, with the same copy / creative, and with the same offer.
+
+Then I realized that this is actually Facebook's model for small budget advertisers.
+
+As a small advertiser, you are simply not that valuable to Facebook. There is only a limited amount of "inventory" (ad space) on the platform, so Facebook has to decide whose ad to place in those spots at which time, and in front of which people. You are not only competing with your immediate competitors for that space, but with every business advertising on Facebook who wants to show an ad to that particular person.
+
+However, Facebook has a lot of small advertisers on the platform, and it doesn't want to give up the revenue stream that all those small advertisers combine to form.
+
+So, if you're a small advertiser, Facebook will intentionally give you breadcrumbs.
+
+Your ads will briefly enter the auction system for an engaged shopper audience, get some sales here and there, and then exit the auction and be shown to a low quality, unengaged audience *intentionally* so that Facebook can continue spending your budget, while the larger advertisers are prioritized in the prime auction.
+
+This is why you will see extremely lumpy sales, where a bunch of sales come back to back to back, then it goes quiet for an entire day despite your budget continuing to spend.
+
+Do you REALLY think there were only a handful of engaged shoppers, in your niche, in-market for a product like yours, throughout the course of an entire 24 hours, on Facebook and Instagram?
+
+Of course not. Unless your target audience size is literally 100 people. However, Facebook is giving you JUST ENOUGH to keep you, a small advertiser, on the platform and continuing to spend on ads, ideally keeping you juuuust above break-even, with occasional outlier performance to keep you hooked, while gating engaged shoppers and prioritizing large advertisers for their feeds.
+
+This is also why you will kill an ad, re-launch it a day later, and immediately start getting profitable sales again. You have reset this process.
+
+If your ads were able to profitably convert cold traffic, that means your creative / copy / offer resonated with cold traffic in your target audience. Assuming an audience size of millions of people, there is NO REASON for such extreme volatility, especially when Facebook's AI is allegedly sophisticated enough to track down your exact target audience without any manual or detailed targeting on your part.
+
+The volatility is a feature of their revenue engine, not a bug, and in all likelihood it is NOT your ads.</description>
+      <content:encoded><![CDATA[<p>I had an epiphany.</p>
+<p>What has confused me most about Facebook ads is how an ad can perform exceptionally well one day or for a stretch of days, and then go from 100 - 0 despite nothing changing. The ad is targeting the same audience, with the same copy / creative, and with the same offer.</p>
+<p>Then I realized that this is actually Facebook&#x27;s model for small budget advertisers.</p>
+<p>As a small advertiser, you are simply not that valuable to Facebook. There is only a limited amount of &quot;inventory&quot; (ad space) on the platform, so Facebook has to decide whose ad to place in those spots at which time, and in front of which people. You are not only competing with your immediate competitors for that space, but with every business advertising on Facebook who wants to show an ad to that particular person.</p>
+<p>However, Facebook has a lot of small advertisers on the platform, and it doesn&#x27;t want to give up the revenue stream that all those small advertisers combine to form.</p>
+<p>So, if you&#x27;re a small advertiser, Facebook will intentionally give you breadcrumbs.</p>
+<p>Your ads will briefly enter the auction system for an engaged shopper audience, get some sales here and there, and then exit the auction and be shown to a low quality, unengaged audience *intentionally* so that Facebook can continue spending your budget, while the larger advertisers are prioritized in the prime auction.</p>
+<p>This is why you will see extremely lumpy sales, where a bunch of sales come back to back to back, then it goes quiet for an entire day despite your budget continuing to spend.</p>
+<p>Do you REALLY think there were only a handful of engaged shoppers, in your niche, in-market for a product like yours, throughout the course of an entire 24 hours, on Facebook and Instagram?</p>
+<p>Of course not. Unless your target audience size is literally 100 people. However, Facebook is giving you JUST ENOUGH to keep you, a small advertiser, on the platform and continuing to spend on ads, ideally keeping you juuuust above break-even, with occasional outlier performance to keep you hooked, while gating engaged shoppers and prioritizing large advertisers for their feeds.</p>
+<p>This is also why you will kill an ad, re-launch it a day later, and immediately start getting profitable sales again. You have reset this process.</p>
+<p>If your ads were able to profitably convert cold traffic, that means your creative / copy / offer resonated with cold traffic in your target audience. Assuming an audience size of millions of people, there is NO REASON for such extreme volatility, especially when Facebook&#x27;s AI is allegedly sophisticated enough to track down your exact target audience without any manual or detailed targeting on your part.</p>
+<p>The volatility is a feature of their revenue engine, not a bug, and in all likelihood it is NOT your ads.</p>
+<p><a href="https://www.reddit.com/r/FacebookAds/comments/1yqaqs3/facebooks_volatility_is_likely_intentional_and/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>A thought on Meta Ads going into 2027, from someone who's been around for a while.</title>
+      <link>https://www.reddit.com/r/FacebookAds/comments/1ypandf/a_thought_on_meta_ads_going_into_2027_from/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/FacebookAds/comments/1ypandf/a_thought_on_meta_ads_going_into_2027_from/</guid>
+      <comments>https://www.reddit.com/r/FacebookAds/comments/1ypandf/a_thought_on_meta_ads_going_into_2027_from/</comments>
+      <pubDate>Sun, 20 Dec 2026 09:09:20 +0000</pubDate>
+      <dc:creator>u/Isedo_m</dc:creator>
+      <category>Discussion</category>
+      <description>Over the past two years, Meta Ads has changed quite dramatically. It doesn't perform the way it did in 2013, 2016, or even 2021. Things have become more complicated, and I don't necessarily think we need to chase every new Andromeda theory or the latest campaign structure. Sometimes, a bit of common sense goes a long way.
+
+But then you have periods like the one we're experiencing right now, where many advertisers are reporting terrible performance, sales are disappearing, and seemingly nothing works. I'm one of them. Jeez. (Zuk get your sh*t together).
+
+I've been working in creative direction and marketing strategy for over 25 years. I'm probably one of the guys here with a few too many gray hairs, but there's something I genuinely believe we should focus more on going into 2027: building a brand.
+
+I know some of you will roll your eyes because it's one of those words gurus love to use when selling their courses. But what I'm talking about is something much simpler: building a genuine relationship with your customers.
+
+Quality traffic is king. I've believed this for years, and I think it's more relevant today than ever. I'd rather have 1,000 visitors who genuinely care about my products than 10,000 who barely know why they landed on my website. We spend so much time discussing CPMs, CTRs, and campaign structures that we sometimes forget the importance of the actual people behind those numbrs.
+
+When Meta Ads performnce drops, you should ideally still have an organic social presence that generates sales, an email list of people who actually want to hear from you, and customers who trust your products enough to buy from you again.
+
+Perhaps you release an improved version of your product, a premium edition, a limited edition, or something complementary...a boundle maybe? You send out a newsletter, and maybe 5%, 10%, or even 20% of your existing customers buy it. Depending on your business, that revenue alone might help cover your advertising costs during a particularly bad period.
+
+Of course, if you're a media buyer or run a media buying agency, you don't always have control over these things. But if you're a brand owner, sell your own digital products, or manage the entire customer journey, I would seriously consider dedicating a significant part of 2027 to strengthening your relationship with your audience.
+
+Stop treating your customers like ATMs.
+
+Instead of producing yet another UGC video trying to sell the same sh*t, create content that genuinely helps people understand it. Show them how to use it better. Compare products. Do an unboxing. Explain the ingredients, the materials, the manufacturing process, or the decisions behind its development.
+
+Give people a reason to follow you even when they're not planning to buy anything. Over time, this also helps you attract better-quality traffic from people who already understand your products, appreciate your expertise, and trust your brand.
+
+Consumers are constantly being sold to. Every time they open Instagram, Facebook, or TikTok, someone wants something from them. I think there's enormous value today in being a brand that occasionally gives something back without immediately asking for a purchase.
+
+I'm not suggesting we should spend less time optimizing our campaigns. I'm suggesting we should spend more time building businesses that can survive when those campaigns stop performing.
+
+Hold tight. It's a complex ride but can be great.</description>
+      <content:encoded><![CDATA[<p>Over the past two years, Meta Ads has changed quite dramatically. It doesn&#x27;t perform the way it did in 2013, 2016, or even 2021. Things have become more complicated, and I don&#x27;t necessarily think we need to chase every new Andromeda theory or the latest campaign structure. Sometimes, a bit of common sense goes a long way.</p>
+<p>But then you have periods like the one we&#x27;re experiencing right now, where many advertisers are reporting terrible performance, sales are disappearing, and seemingly nothing works. I&#x27;m one of them. Jeez. (Zuk get your sh*t together).</p>
+<p>I&#x27;ve been working in creative direction and marketing strategy for over 25 years. I&#x27;m probably one of the guys here with a few too many gray hairs, but there&#x27;s something I genuinely believe we should focus more on going into 2027: building a brand.</p>
+<p>I know some of you will roll your eyes because it&#x27;s one of those words gurus love to use when selling their courses. But what I&#x27;m talking about is something much simpler: building a genuine relationship with your customers.</p>
+<p>Quality traffic is king. I&#x27;ve believed this for years, and I think it&#x27;s more relevant today than ever. I&#x27;d rather have 1,000 visitors who genuinely care about my products than 10,000 who barely know why they landed on my website. We spend so much time discussing CPMs, CTRs, and campaign structures that we sometimes forget the importance of the actual people behind those numbrs.</p>
+<p>When Meta Ads performnce drops, you should ideally still have an organic social presence that generates sales, an email list of people who actually want to hear from you, and customers who trust your products enough to buy from you again.</p>
+<p>Perhaps you release an improved version of your product, a premium edition, a limited edition, or something complementary...a boundle maybe? You send out a newsletter, and maybe 5%, 10%, or even 20% of your existing customers buy it. Depending on your business, that revenue alone might help cover your advertising costs during a particularly bad period.</p>
+<p>Of course, if you&#x27;re a media buyer or run a media buying agency, you don&#x27;t always have control over these things. But if you&#x27;re a brand owner, sell your own digital products, or manage the entire customer journey, I would seriously consider dedicating a significant part of 2027 to strengthening your relationship with your audience.</p>
+<p>Stop treating your customers like ATMs.</p>
+<p>Instead of producing yet another UGC video trying to sell the same sh*t, create content that genuinely helps people understand it. Show them how to use it better. Compare products. Do an unboxing. Explain the ingredients, the materials, the manufacturing process, or the decisions behind its development.</p>
+<p>Give people a reason to follow you even when they&#x27;re not planning to buy anything. Over time, this also helps you attract better-quality traffic from people who already understand your products, appreciate your expertise, and trust your brand.</p>
+<p>Consumers are constantly being sold to. Every time they open Instagram, Facebook, or TikTok, someone wants something from them. I think there&#x27;s enormous value today in being a brand that occasionally gives something back without immediately asking for a purchase.</p>
+<p>I&#x27;m not suggesting we should spend less time optimizing our campaigns. I&#x27;m suggesting we should spend more time building businesses that can survive when those campaigns stop performing.</p>
+<p>Hold tight. It&#x27;s a complex ride but can be great.</p>
+<p><a href="https://www.reddit.com/r/FacebookAds/comments/1ypandf/a_thought_on_meta_ads_going_into_2027_from/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>After down Server - Meta is NOT spending</title>
+      <link>https://www.reddit.com/r/FacebookAds/comments/1ykjf3x/after_down_server_meta_is_not_spending/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/FacebookAds/comments/1ykjf3x/after_down_server_meta_is_not_spending/</guid>
+      <comments>https://www.reddit.com/r/FacebookAds/comments/1ykjf3x/after_down_server_meta_is_not_spending/</comments>
+      <pubDate>Mon, 14 Dec 2026 10:05:48 +0000</pubDate>
+      <dc:creator>u/Far_Band6799</dc:creator>
+      <category>Bug / Outage</category>
+      <description>Hey guys, after morning blackout of servers, right now i can go to manager, but about 2 hours meta is not spending. What about you?</description>
+      <content:encoded><![CDATA[<p>Hey guys, after morning blackout of servers, right now i can go to manager, but about 2 hours meta is not spending. What about you?</p>
+<p><a href="https://www.reddit.com/r/FacebookAds/comments/1ykjf3x/after_down_server_meta_is_not_spending/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>For those profitably spending $1k+/day on ads, what’s your strategy?</title>
+      <link>https://www.reddit.com/r/FacebookAds/comments/1yh0nf4/for_those_profitably_spending_1kday_on_ads_whats/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/FacebookAds/comments/1yh0nf4/for_those_profitably_spending_1kday_on_ads_whats/</guid>
+      <comments>https://www.reddit.com/r/FacebookAds/comments/1yh0nf4/for_those_profitably_spending_1kday_on_ads_whats/</comments>
+      <pubDate>Wed, 09 Dec 2026 20:53:43 +0000</pubDate>
+      <dc:creator>u/Proper-Schedule-8376</dc:creator>
+      <category>Discussion</category>
+      <description>For those of you spending over $1k a day on ads and consistently turning a profit, what’s your strategy and what kind of products are you selling? I’d love to hear what’s actually working for you.</description>
+      <content:encoded><![CDATA[<p>For those of you spending over $1k a day on ads and consistently turning a profit, what’s your strategy and what kind of products are you selling? I’d love to hear what’s actually working for you.</p>
+<p><a href="https://www.reddit.com/r/FacebookAds/comments/1yh0nf4/for_those_profitably_spending_1kday_on_ads_whats/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I think facebook ads are mostly a money pit. Tested results</title>
+      <link>https://www.reddit.com/r/FacebookAds/comments/1yigypb/i_think_facebook_ads_are_mostly_a_money_pit/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/FacebookAds/comments/1yigypb/i_think_facebook_ads_are_mostly_a_money_pit/</guid>
+      <comments>https://www.reddit.com/r/FacebookAds/comments/1yigypb/i_think_facebook_ads_are_mostly_a_money_pit/</comments>
+      <pubDate>Fri, 11 Dec 2026 17:18:42 +0000</pubDate>
+      <dc:creator>u/Worth_Air_9410</dc:creator>
+      <category>Discussion</category>
+      <description>We are a small Canadian hockey company. We own a website and ship all over Canada and the US.
+
+Recently we have been trying facebook ads and the results are horrific.
+
+Here is the test we did.
+
+We listed all of our items on Marketplace.
+
+We listed all of our items with facebook ads.
+
+In 1 month this is our results.
+
+Market place sales: 154
+
+Facebook paid advertisement: 4 sales.
+
+Im sorry but what is the point of dumping money into garbage results like that when we had massive sales...for free....
+
+We had thousands of visitors to our website via facebook paid advertising. All the same pictures, videos and deals.
+
+Just outright awful results. Also, its way too expensive.
+
+I actually would call it a scam to be honest.</description>
+      <content:encoded><![CDATA[<p>We are a small Canadian hockey company. We own a website and ship all over Canada and the US.</p>
+<p>Recently we have been trying facebook ads and the results are horrific.</p>
+<p>Here is the test we did.</p>
+<p>We listed all of our items on Marketplace.</p>
+<p>We listed all of our items with facebook ads.</p>
+<p>In 1 month this is our results.</p>
+<p>Market place sales: 154</p>
+<p>Facebook paid advertisement: 4 sales.</p>
+<p>Im sorry but what is the point of dumping money into garbage results like that when we had massive sales...for free....</p>
+<p>We had thousands of visitors to our website via facebook paid advertising. All the same pictures, videos and deals.</p>
+<p>Just outright awful results. Also, its way too expensive.</p>
+<p>I actually would call it a scam to be honest.</p>
+<p><a href="https://www.reddit.com/r/FacebookAds/comments/1yigypb/i_think_facebook_ads_are_mostly_a_money_pit/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

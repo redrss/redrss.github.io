@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/Proxmox: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/Proxmox/top/?t=week</link>
+    <description>The highest-scoring posts on r/Proxmox over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/Proxmox</category>
+    <lastBuildDate>Fri, 01 Jan 2027 19:14:19 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/proxmox/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Win 11 VM upgrade 24H2... Health Check Fails - QEMU Virtual CPU version 2.5+</title>
+      <link>https://www.reddit.com/r/Proxmox/comments/1yv7dbs/win_11_vm_upgrade_24h2_health_check_fails_qemu/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Proxmox/comments/1yv7dbs/win_11_vm_upgrade_24h2_health_check_fails_qemu/</guid>
+      <comments>https://www.reddit.com/r/Proxmox/comments/1yv7dbs/win_11_vm_upgrade_24h2_health_check_fails_qemu/</comments>
+      <pubDate>Mon, 28 Dec 2026 00:22:31 +0000</pubDate>
+      <dc:creator>u/entilza05</dc:creator>
+      <category>Question</category>
+      <description>Win 11 VM upgrade 24H2... Health Check Fails - QEMU Virtual CPU version 2.5+</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/2mvtlldz17ai1.png" alt="Win 11 VM upgrade 24H2... Health Check Fails - QEMU Virtual CPU version 2.5+"></p>
+<p><a href="https://www.reddit.com/r/Proxmox/comments/1yv7dbs/win_11_vm_upgrade_24h2_health_check_fails_qemu/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/2mvtlldz17ai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/2mvtlldz17ai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/2mvtlldz17ai1.png"/>
+    </item>
+    <item>
+      <title>Write Cache on spinning rust made quite an improvement on IO stalls</title>
+      <link>https://www.reddit.com/r/Proxmox/comments/1yuy3mx/write_cache_on_spinning_rust_made_quite_an/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Proxmox/comments/1yuy3mx/write_cache_on_spinning_rust_made_quite_an/</guid>
+      <comments>https://www.reddit.com/r/Proxmox/comments/1yuy3mx/write_cache_on_spinning_rust_made_quite_an/</comments>
+      <pubDate>Sun, 27 Dec 2026 17:40:39 +0000</pubDate>
+      <dc:creator>u/jvhutchisonjr</dc:creator>
+      <category>Homelab</category>
+      <description>Write Cache on spinning rust made quite an improvement on IO stalls</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/write-cache-on-spinning-rust-made-quite-an-improvement-on-v0-y024n96j15ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=2639afcac6658b5f80f1ce5ffe83eb38a80cd07c" alt="Write Cache on spinning rust made quite an improvement on IO stalls"></p>
+<p><a href="https://www.reddit.com/r/Proxmox/comments/1yuy3mx/write_cache_on_spinning_rust_made_quite_an/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/write-cache-on-spinning-rust-made-quite-an-improvement-on-v0-y024n96j15ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=2639afcac6658b5f80f1ce5ffe83eb38a80cd07c" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/write-cache-on-spinning-rust-made-quite-an-improvement-on-v0-y024n96j15ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=2639afcac6658b5f80f1ce5ffe83eb38a80cd07c" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/write-cache-on-spinning-rust-made-quite-an-improvement-on-v0-y024n96j15ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=2639afcac6658b5f80f1ce5ffe83eb38a80cd07c"/>
+    </item>
+    <item>
+      <title>OPNsense on Proxmox or Baremetal</title>
+      <link>https://www.reddit.com/r/Proxmox/comments/1yyfttj/opnsense_on_proxmox_or_baremetal/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Proxmox/comments/1yyfttj/opnsense_on_proxmox_or_baremetal/</guid>
+      <comments>https://www.reddit.com/r/Proxmox/comments/1yyfttj/opnsense_on_proxmox_or_baremetal/</comments>
+      <pubDate>Thu, 31 Dec 2026 22:32:22 +0000</pubDate>
+      <dc:creator>u/DavidNAS83</dc:creator>
+      <category>Question</category>
+      <description>Hi everyone, and Happy New Year.
+
+​I'm facing a dilemma. I used to run OPNsense on bare metal until I felt I was wasting the hardware, so I decided to turn it into a Proxmox node and install OPNsense alongside more CTs and VMs. The hardware is an industrial 4-port Ethernet firewall appliance from AliExpress with an N100 and 16GB of DDR5, which cost me €180 before the price hikes.
+
+​The thing is, I'm now starting to think that running OPNsense on Proxmox isn't a great idea, since my home internet depends on Proxmox and it feels like adding unnecessary complexity and risk. To be fair, I haven't had a single issue in the 6 months I've been running OPNsense on Proxmox, though the constant Proxmox updates and the server reboots they require are definitely a pain.
+
+​Long story short, I have two options:
+
+​Option 1: Break down my 2-node Proxmox HA cluster and run OPNsense bare metal on one of the mini PCs. I'd keep Proxmox on the other node for apps: Jellyfin, Immich, NetBird, etc. Pros: network layer separated from everything else, less complexity. Cons: lower hardware utilization, no OPNsense snapshots.
+
+​Option 2: Keep the 2-node HA cluster with OPNsense virtualized on one of the nodes. Pros: better hardware utilization, snapshots.
+
+​What would you choose?
+
+​Thanks for your help.</description>
+      <content:encoded><![CDATA[<p>Hi everyone, and Happy New Year.</p>
+<p>​I&#x27;m facing a dilemma. I used to run OPNsense on bare metal until I felt I was wasting the hardware, so I decided to turn it into a Proxmox node and install OPNsense alongside more CTs and VMs. The hardware is an industrial 4-port Ethernet firewall appliance from AliExpress with an N100 and 16GB of DDR5, which cost me €180 before the price hikes.</p>
+<p>​The thing is, I&#x27;m now starting to think that running OPNsense on Proxmox isn&#x27;t a great idea, since my home internet depends on Proxmox and it feels like adding unnecessary complexity and risk. To be fair, I haven&#x27;t had a single issue in the 6 months I&#x27;ve been running OPNsense on Proxmox, though the constant Proxmox updates and the server reboots they require are definitely a pain.</p>
+<p>​Long story short, I have two options:</p>
+<p>​Option 1: Break down my 2-node Proxmox HA cluster and run OPNsense bare metal on one of the mini PCs. I&#x27;d keep Proxmox on the other node for apps: Jellyfin, Immich, NetBird, etc. Pros: network layer separated from everything else, less complexity. Cons: lower hardware utilization, no OPNsense snapshots.</p>
+<p>​Option 2: Keep the 2-node HA cluster with OPNsense virtualized on one of the nodes. Pros: better hardware utilization, snapshots.</p>
+<p>​What would you choose?</p>
+<p>​Thanks for your help.</p>
+<p><a href="https://www.reddit.com/r/Proxmox/comments/1yyfttj/opnsense_on_proxmox_or_baremetal/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Restore one VM before New Year</title>
+      <link>https://www.reddit.com/r/Proxmox/comments/1yxbvt2/restore_one_vm_before_new_year/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Proxmox/comments/1yxbvt2/restore_one_vm_before_new_year/</guid>
+      <comments>https://www.reddit.com/r/Proxmox/comments/1yxbvt2/restore_one_vm_before_new_year/</comments>
+      <pubDate>Wed, 30 Dec 2026 14:43:52 +0000</pubDate>
+      <dc:creator>u/einsetin12</dc:creator>
+      <category>Guide</category>
+      <description>Your PBS jobs are green. When was the last time you actually restored one from the offsite copy, on purpose, with nothing broken?
+
+The week between Christmas and New Year is perfect for it. Nobody is deploying anything, and if it goes wrong you have time.
+
+Start with the encryption key, because that's where it usually ends. If you encrypt on the client side, the key is on the Proxmox host, in /etc/pve/priv/storage, in a file named after your PBS storage and ending in .enc. In a real disaster that host is gone, and the key with it. Print it.
+
+```
+
+proxmox-backup-client key paperkey /etc/pve/priv/storage/offsite.enc --output-format text &gt; key.txt
+
+```
+
+Then look at how long it's going to take. 500 GB over a 100 Mbps line is more than 11 hours. If that's your main server, your recovery plan is "come back tomorrow", and it's better if your boss hears it now.
+
+Pick a small VM and list what you have.
+
+```
+
+pvesm list offsite --vmid 100
+
+```
+
+Restore it under a new ID. The unique option gives it a new MAC address.
+
+```
+
+qmrestore offsite:backup/vm/100/2026-12-20T02:00:00Z 9100 --storage local-lvm --unique
+
+```
+
+Before you start it, tick Disconnect on the network card. Two copies of the same mail server on one network is a bad way to end the year.
+
+Then don't stop at the login screen. Open the application, find the last thing that was saved, and compare it with the date of the backup. That's the only check that counts.
+
+Write down everything you had to google. That's your documentation.
+
+Last thing, look at the user that pushes to the offsite PBS. It should have DatastoreBackup and nothing else. With more than that, whoever gets into your Proxmox host can delete the copy that was supposed to save you.
+
+If you don't have an offsite copy yet, you know what to do with your week. PBS runs fine on a small Debian VPS with a big disk. Tuxis sells it hosted if you don't want one more machine to patch. For your own, compare storage plans. Contabo is cheap, PrivateAlps has them in Switzerland for a lot more. Since everything is encrypted before it leaves, the host can't read it, so the cheap one is a perfectly good answer.</description>
+      <content:encoded><![CDATA[<p>Your PBS jobs are green. When was the last time you actually restored one from the offsite copy, on purpose, with nothing broken?</p>
+<p>The week between Christmas and New Year is perfect for it. Nobody is deploying anything, and if it goes wrong you have time.</p>
+<p>Start with the encryption key, because that&#x27;s where it usually ends. If you encrypt on the client side, the key is on the Proxmox host, in /etc/pve/priv/storage, in a file named after your PBS storage and ending in .enc. In a real disaster that host is gone, and the key with it. Print it.</p>
+<p>```</p>
+<p>proxmox-backup-client key paperkey /etc/pve/priv/storage/offsite.enc --output-format text &gt; key.txt</p>
+<p>```</p>
+<p>Then look at how long it&#x27;s going to take. 500 GB over a 100 Mbps line is more than 11 hours. If that&#x27;s your main server, your recovery plan is &quot;come back tomorrow&quot;, and it&#x27;s better if your boss hears it now.</p>
+<p>Pick a small VM and list what you have.</p>
+<p>```</p>
+<p>pvesm list offsite --vmid 100</p>
+<p>```</p>
+<p>Restore it under a new ID. The unique option gives it a new MAC address.</p>
+<p>```</p>
+<p>qmrestore offsite:backup/vm/100/2026-12-20T02:00:00Z 9100 --storage local-lvm --unique</p>
+<p>```</p>
+<p>Before you start it, tick Disconnect on the network card. Two copies of the same mail server on one network is a bad way to end the year.</p>
+<p>Then don&#x27;t stop at the login screen. Open the application, find the last thing that was saved, and compare it with the date of the backup. That&#x27;s the only check that counts.</p>
+<p>Write down everything you had to google. That&#x27;s your documentation.</p>
+<p>Last thing, look at the user that pushes to the offsite PBS. It should have DatastoreBackup and nothing else. With more than that, whoever gets into your Proxmox host can delete the copy that was supposed to save you.</p>
+<p>If you don&#x27;t have an offsite copy yet, you know what to do with your week. PBS runs fine on a small Debian VPS with a big disk. Tuxis sells it hosted if you don&#x27;t want one more machine to patch. For your own, compare storage plans. Contabo is cheap, PrivateAlps has them in Switzerland for a lot more. Since everything is encrypted before it leaves, the host can&#x27;t read it, so the cheap one is a perfectly good answer.</p>
+<p><a href="https://www.reddit.com/r/Proxmox/comments/1yxbvt2/restore_one_vm_before_new_year/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>A hard disk isn't showing up to add to a VM</title>
+      <link>https://www.reddit.com/r/Proxmox/comments/1ywk01a/a_hard_disk_isnt_showing_up_to_add_to_a_vm/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Proxmox/comments/1ywk01a/a_hard_disk_isnt_showing_up_to_add_to_a_vm/</guid>
+      <comments>https://www.reddit.com/r/Proxmox/comments/1ywk01a/a_hard_disk_isnt_showing_up_to_add_to_a_vm/</comments>
+      <pubDate>Tue, 29 Dec 2026 16:17:09 +0000</pubDate>
+      <dc:creator>u/stefonio</dc:creator>
+      <category>Question</category>
+      <description>A hard disk isn't showing up to add to a VM</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/a-hard-disk-isnt-showing-up-to-add-to-a-vm-v0-a68pqlplwiai1.png?width=585&amp;format=png&amp;auto=webp&amp;s=61d963c3fff61acf2ccaf23e36b041d96d31c165" alt="A hard disk isn&#x27;t showing up to add to a VM"></p>
+<p><a href="https://www.reddit.com/r/Proxmox/comments/1ywk01a/a_hard_disk_isnt_showing_up_to_add_to_a_vm/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/a-hard-disk-isnt-showing-up-to-add-to-a-vm-v0-a68pqlplwiai1.png?width=585&amp;format=png&amp;auto=webp&amp;s=61d963c3fff61acf2ccaf23e36b041d96d31c165" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/a-hard-disk-isnt-showing-up-to-add-to-a-vm-v0-a68pqlplwiai1.png?width=585&amp;format=png&amp;auto=webp&amp;s=61d963c3fff61acf2ccaf23e36b041d96d31c165" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/a-hard-disk-isnt-showing-up-to-add-to-a-vm-v0-a68pqlplwiai1.png?width=585&amp;format=png&amp;auto=webp&amp;s=61d963c3fff61acf2ccaf23e36b041d96d31c165"/>
+    </item>
+    <item>
+      <title>Internship at Proxmox?</title>
+      <link>https://www.reddit.com/r/Proxmox/comments/1ywbaqc/internship_at_proxmox/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Proxmox/comments/1ywbaqc/internship_at_proxmox/</guid>
+      <comments>https://www.reddit.com/r/Proxmox/comments/1ywbaqc/internship_at_proxmox/</comments>
+      <pubDate>Tue, 29 Dec 2026 08:56:53 +0000</pubDate>
+      <dc:creator>u/thoegn</dc:creator>
+      <category>Question</category>
+      <description>Hey everyone! Probably a bit of a different question than typically asked here so please tell me if I'm breaking any rules!
+
+I'm a Technical Maths and more recently Informatics student studying in Vienna. I would love to get some experience working outside academia but I haven't had any luck. I'm also starting my homelab journey and have used home assistant for years so I'm really interested in stuff like that!
+
+I saw that the Proxmox team has an offer for students which sounds amazing but like I said, I'm still quite early in my studies so I'm unsure if I qualify. That's why I wanted to know if anybody maybe had that student job and can tell me more about their expectations or possibly if I should also reach out for just an internship to get the opportunity to learn/if you know them to have done something like that in the past! Any and all answers are welcome and thanks in advance!
+
+PS: As this might pertain to some personal information I understand if you don't want to comment, so feel free to message me directly!</description>
+      <content:encoded><![CDATA[<p>Hey everyone! Probably a bit of a different question than typically asked here so please tell me if I&#x27;m breaking any rules!</p>
+<p>I&#x27;m a Technical Maths and more recently Informatics student studying in Vienna. I would love to get some experience working outside academia but I haven&#x27;t had any luck. I&#x27;m also starting my homelab journey and have used home assistant for years so I&#x27;m really interested in stuff like that!</p>
+<p>I saw that the Proxmox team has an offer for students which sounds amazing but like I said, I&#x27;m still quite early in my studies so I&#x27;m unsure if I qualify. That&#x27;s why I wanted to know if anybody maybe had that student job and can tell me more about their expectations or possibly if I should also reach out for just an internship to get the opportunity to learn/if you know them to have done something like that in the past! Any and all answers are welcome and thanks in advance!</p>
+<p>PS: As this might pertain to some personal information I understand if you don&#x27;t want to comment, so feel free to message me directly!</p>
+<p><a href="https://www.reddit.com/r/Proxmox/comments/1ywbaqc/internship_at_proxmox/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>UUID values for VMs?</title>
+      <link>https://www.reddit.com/r/Proxmox/comments/1yvaa6w/uuid_values_for_vms/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Proxmox/comments/1yvaa6w/uuid_values_for_vms/</guid>
+      <comments>https://www.reddit.com/r/Proxmox/comments/1yvaa6w/uuid_values_for_vms/</comments>
+      <pubDate>Mon, 28 Dec 2026 02:46:04 +0000</pubDate>
+      <dc:creator>u/Longjumping_Gap_9325</dc:creator>
+      <category>Question</category>
+      <description>I'm looking to migrate from vSphere/VMware, but I rely on the vc.uuid / uuid.bios value for a unique and more "permanent per VM" identifier.
+
+It seems proxmox finally added a uid in version 9.3 that isn't easy to change or recycled like the vm-&lt;id&gt; value, and isn't prone to potential duplication and collision like the BIOS UUID, buttttt... in looking it's *not* a UUID and instead a string of lowercase letter and numbers.
+
+Does anyone have a clue why the Proxmox folks would use this instead of one of the standard UUID's most commonly used as a unique identifier? When I found out a more standard unique value that could be pulled for all VMs in a cluster with a single call existed (vs a per VM call to get the BIOS UUID) I was excited, but seeing the non-UUID value tamed that excitement as it will introduce extra work in terms of converting old UUID spaces in DBs and other resources for me.</description>
+      <content:encoded><![CDATA[<p>I&#x27;m looking to migrate from vSphere/VMware, but I rely on the vc.uuid / uuid.bios value for a unique and more &quot;permanent per VM&quot; identifier.</p>
+<p>It seems proxmox finally added a uid in version 9.3 that isn&#x27;t easy to change or recycled like the vm-&lt;id&gt; value, and isn&#x27;t prone to potential duplication and collision like the BIOS UUID, buttttt... in looking it&#x27;s *not* a UUID and instead a string of lowercase letter and numbers.</p>
+<p>Does anyone have a clue why the Proxmox folks would use this instead of one of the standard UUID&#x27;s most commonly used as a unique identifier? When I found out a more standard unique value that could be pulled for all VMs in a cluster with a single call existed (vs a per VM call to get the BIOS UUID) I was excited, but seeing the non-UUID value tamed that excitement as it will introduce extra work in terms of converting old UUID spaces in DBs and other resources for me.</p>
+<p><a href="https://www.reddit.com/r/Proxmox/comments/1yvaa6w/uuid_values_for_vms/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Proxmox Newbie</title>
+      <link>https://www.reddit.com/r/Proxmox/comments/1yy2eb2/proxmox_newbie/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Proxmox/comments/1yy2eb2/proxmox_newbie/</guid>
+      <comments>https://www.reddit.com/r/Proxmox/comments/1yy2eb2/proxmox_newbie/</comments>
+      <pubDate>Thu, 31 Dec 2026 11:58:04 +0000</pubDate>
+      <dc:creator>u/Hot-Presentation-309</dc:creator>
+      <category>Question</category>
+      <description>I'm considering using proxmox for Home Assistant, and Plex/Jellyfin (and eventually immich) on a mini pc (M720q)
+
+I then plan to have a separate machine (2013 era desktop) running as a NAS server. I expect this to fail in the not to distant future and as parts are difficult to source to keep it going, I will probably replace it with something new and turnkey when it does die.
+
+My question is as a newbie to proxmox (and hypervisors and VMs) am I going to be spending to much time on this? I have a young family and full time job and don't want this as a hobby.
+
+I have some experience with Linux in the forms of Ubuntu and Debian but that was a while ago.</description>
+      <content:encoded><![CDATA[<p>I&#x27;m considering using proxmox for Home Assistant, and Plex/Jellyfin (and eventually immich) on a mini pc (M720q)</p>
+<p>I then plan to have a separate machine (2013 era desktop) running as a NAS server. I expect this to fail in the not to distant future and as parts are difficult to source to keep it going, I will probably replace it with something new and turnkey when it does die.</p>
+<p>My question is as a newbie to proxmox (and hypervisors and VMs) am I going to be spending to much time on this? I have a young family and full time job and don&#x27;t want this as a hobby.</p>
+<p>I have some experience with Linux in the forms of Ubuntu and Debian but that was a while ago.</p>
+<p><a href="https://www.reddit.com/r/Proxmox/comments/1yy2eb2/proxmox_newbie/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Proxmox 9.3 shared lvm raw or qcow2</title>
+      <link>https://www.reddit.com/r/Proxmox/comments/1yyrffb/proxmox_93_shared_lvm_raw_or_qcow2/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Proxmox/comments/1yyrffb/proxmox_93_shared_lvm_raw_or_qcow2/</guid>
+      <comments>https://www.reddit.com/r/Proxmox/comments/1yyrffb/proxmox_93_shared_lvm_raw_or_qcow2/</comments>
+      <pubDate>Fri, 01 Jan 2027 10:25:24 +0000</pubDate>
+      <dc:creator>u/Excellent_Milk_3110</dc:creator>
+      <category>Question</category>
+      <description>I was waiting on veeam to support 9.3 and update my cluster, they released the support so i upgraded.We use shared lvm because of our san solution.But i was suprised after changing a datastore to support snapshots as a volume chain that you cannot remove the last snapshots if the vm is running and has a tpm drive.
+
+I am wondering if we should just stay on raw and not use qcow2/snapshots.The reason is the performance impact of qcow2 on shared lvm and the tpm snapshot limitation.Also the doubling in size of the vm if it contains a snapshot.
+
+The reason i am making this post is that i do not know if i am making a wrong choice here.The san vendor (pure storage) is also making a storage plugin, there is not much information about it but i think it will not use shared lvm.</description>
+      <content:encoded><![CDATA[<p>I was waiting on veeam to support 9.3 and update my cluster, they released the support so i upgraded.We use shared lvm because of our san solution.But i was suprised after changing a datastore to support snapshots as a volume chain that you cannot remove the last snapshots if the vm is running and has a tpm drive.</p>
+<p>I am wondering if we should just stay on raw and not use qcow2/snapshots.The reason is the performance impact of qcow2 on shared lvm and the tpm snapshot limitation.Also the doubling in size of the vm if it contains a snapshot.</p>
+<p>The reason i am making this post is that i do not know if i am making a wrong choice here.The san vendor (pure storage) is also making a storage plugin, there is not much information about it but i think it will not use shared lvm.</p>
+<p><a href="https://www.reddit.com/r/Proxmox/comments/1yyrffb/proxmox_93_shared_lvm_raw_or_qcow2/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>My 10" + 19" bedroom homelab (Proxmox 9.1.1 cluster, dual Futro S520 DNS/VPN, MikroTik + Lanberg) — plus the custom PC &amp; Android control apps I built for it</title>
+      <link>https://www.reddit.com/r/Proxmox/comments/1yuw74f/my_10_19_bedroom_homelab_proxmox_911_cluster_dual/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Proxmox/comments/1yuw74f/my_10_19_bedroom_homelab_proxmox_911_cluster_dual/</guid>
+      <comments>https://www.reddit.com/r/Proxmox/comments/1yuw74f/my_10_19_bedroom_homelab_proxmox_911_cluster_dual/</comments>
+      <pubDate>Sun, 27 Dec 2026 16:20:04 +0000</pubDate>
+      <dc:creator>u/TobiMessi201</dc:creator>
+      <category>Community Showcase!</category>
+      <description>Crossposting my bedroom homelab here since it's built around a Proxmox VE 9.1.1 cluster.
+
+Cluster breakdown:
+
+pve (Intel NUC i5-5250U, 16 GB RAM) — running Ubuntu Server, Windows Server 2025, Windows 11, Minecraft, Actual Budget, Debian, and Linux testing VMs
+
+pve (Intel NUC i5-5250U, 16 GB RAM) — running Ubuntu Server, Windows Server 2025, Windows 11, Minecraft, Actual Budget, Debian, and Linux testing VMs
+
+lenovo (Lenovo ThinkCentre) — mounted right above pve in the 10" rack
+
+lenovo (Lenovo ThinkCentre) — mounted right above pve in the 10" rack
+
+dell (Dell Vostro SFF, Core i5 7th Gen) — running Jellyfin and Debian
+
+dell (Dell Vostro SFF, Core i5 7th Gen) — running Jellyfin and Debian
+
+HP — currently offline / maintenance
+
+HP — currently offline / maintenance
+
+QDevice — vertical Fujitsu Futro keeping cluster quorum alive while HP is down
+
+QDevice — vertical Fujitsu Futro keeping cluster quorum alive while HP is down
+
+Supporting gear:
+
+2× Fujitsu Futro S520 (AMD GX-212ZC, 4 GB RAM) running redundant Pi-hole + Unbound DNS + Twingate Connector
+
+2× Fujitsu Futro S520 (AMD GX-212ZC, 4 GB RAM) running redundant Pi-hole + Unbound DNS + Twingate Connector
+
+MikroTik hEX gr3 + Lanberg 24-port PoE+ switch in the 19" rack
+
+MikroTik hEX gr3 + Lanberg 24-port PoE+ switch in the 19" rack
+
+Happy to answer any questions about running a mixed mini-PC/SFF cluster or keeping quorum with a QDevice!</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/my-10-19-bedroom-homelab-proxmox-9-1-1-cluster-dual-futro-v0-acgqum6tm4ai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=da3546eede945992ef1cfb81e797d1760a6f20cb" alt="My 10&quot; + 19&quot; bedroom homelab (Proxmox 9.1.1 cluster, dual Futro S520 DNS/VPN, MikroTik + Lanberg) — plus the custom PC &amp; Android control apps I built for it"></p>
+<p>Crossposting my bedroom homelab here since it&#x27;s built around a Proxmox VE 9.1.1 cluster.</p>
+<p>Cluster breakdown:</p>
+<p>pve (Intel NUC i5-5250U, 16 GB RAM) — running Ubuntu Server, Windows Server 2025, Windows 11, Minecraft, Actual Budget, Debian, and Linux testing VMs</p>
+<p>pve (Intel NUC i5-5250U, 16 GB RAM) — running Ubuntu Server, Windows Server 2025, Windows 11, Minecraft, Actual Budget, Debian, and Linux testing VMs</p>
+<p>lenovo (Lenovo ThinkCentre) — mounted right above pve in the 10&quot; rack</p>
+<p>lenovo (Lenovo ThinkCentre) — mounted right above pve in the 10&quot; rack</p>
+<p>dell (Dell Vostro SFF, Core i5 7th Gen) — running Jellyfin and Debian</p>
+<p>dell (Dell Vostro SFF, Core i5 7th Gen) — running Jellyfin and Debian</p>
+<p>HP — currently offline / maintenance</p>
+<p>HP — currently offline / maintenance</p>
+<p>QDevice — vertical Fujitsu Futro keeping cluster quorum alive while HP is down</p>
+<p>QDevice — vertical Fujitsu Futro keeping cluster quorum alive while HP is down</p>
+<p>Supporting gear:</p>
+<p>2× Fujitsu Futro S520 (AMD GX-212ZC, 4 GB RAM) running redundant Pi-hole + Unbound DNS + Twingate Connector</p>
+<p>2× Fujitsu Futro S520 (AMD GX-212ZC, 4 GB RAM) running redundant Pi-hole + Unbound DNS + Twingate Connector</p>
+<p>MikroTik hEX gr3 + Lanberg 24-port PoE+ switch in the 19&quot; rack</p>
+<p>MikroTik hEX gr3 + Lanberg 24-port PoE+ switch in the 19&quot; rack</p>
+<p>Happy to answer any questions about running a mixed mini-PC/SFF cluster or keeping quorum with a QDevice!</p>
+<p><a href="https://www.reddit.com/r/Proxmox/comments/1yuw74f/my_10_19_bedroom_homelab_proxmox_911_cluster_dual/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/my-10-19-bedroom-homelab-proxmox-9-1-1-cluster-dual-futro-v0-acgqum6tm4ai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=da3546eede945992ef1cfb81e797d1760a6f20cb" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/my-10-19-bedroom-homelab-proxmox-9-1-1-cluster-dual-futro-v0-acgqum6tm4ai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=da3546eede945992ef1cfb81e797d1760a6f20cb" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/my-10-19-bedroom-homelab-proxmox-9-1-1-cluster-dual-futro-v0-acgqum6tm4ai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=da3546eede945992ef1cfb81e797d1760a6f20cb"/>
+    </item>
+  </channel>
+</rss>

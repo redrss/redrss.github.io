@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/homeautomation: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/homeautomation/top/?t=week</link>
+    <description>The highest-scoring posts on r/homeautomation over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/homeautomation</category>
+    <lastBuildDate>Sat, 02 Jan 2027 00:36:24 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/homeautomation/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>I think I have accidentally turned my house into a giant detective</title>
+      <link>https://www.reddit.com/r/homeautomation/comments/1yvonco/i_think_i_have_accidentally_turned_my_house_into/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/homeautomation/comments/1yvonco/i_think_i_have_accidentally_turned_my_house_into/</guid>
+      <comments>https://www.reddit.com/r/homeautomation/comments/1yvonco/i_think_i_have_accidentally_turned_my_house_into/</comments>
+      <pubDate>Mon, 28 Dec 2026 15:38:02 +0000</pubDate>
+      <dc:creator>u/Cultural_Arachnid873</dc:creator>
+      <category>PROJECT</category>
+      <description>Started playing around with Home Assistant because I wanted to automate a few boring things around the house. Fast forward a bit and now I've got this ridiculous setup that basically keeps a diary of everything happening at home. I connected a bunch of ESPHome sensors, door sensors and motion detectors, then started logging events into Supabase. The idea was to be able to look back and figure out random things like why the hallway lights turned on at 3AM, how many times someone opened the fridge during the night or why the heating decided the living room was suddenly Antarctica. I even made a little timeline that lets me replay what happened in different rooms throughout the day. It's completely unnecessary but honestly one of the most entertaining things I've built for the house lmao
+
+Now I'm thinking about adding a feature that detects unusual patterns like the front door being opened at weird hours or an appliance behaving differently than usual. My family already thinks I've gone too far lol but what I want to know is, what's the most unnecessarily complicated home automation project you've built? I need some new ideas because apparently turning the lights on automatically wasn't enough for me.</description>
+      <content:encoded><![CDATA[<p>Started playing around with Home Assistant because I wanted to automate a few boring things around the house. Fast forward a bit and now I&#x27;ve got this ridiculous setup that basically keeps a diary of everything happening at home. I connected a bunch of ESPHome sensors, door sensors and motion detectors, then started logging events into Supabase. The idea was to be able to look back and figure out random things like why the hallway lights turned on at 3AM, how many times someone opened the fridge during the night or why the heating decided the living room was suddenly Antarctica. I even made a little timeline that lets me replay what happened in different rooms throughout the day. It&#x27;s completely unnecessary but honestly one of the most entertaining things I&#x27;ve built for the house lmao</p>
+<p>Now I&#x27;m thinking about adding a feature that detects unusual patterns like the front door being opened at weird hours or an appliance behaving differently than usual. My family already thinks I&#x27;ve gone too far lol but what I want to know is, what&#x27;s the most unnecessarily complicated home automation project you&#x27;ve built? I need some new ideas because apparently turning the lights on automatically wasn&#x27;t enough for me.</p>
+<p><a href="https://www.reddit.com/r/homeautomation/comments/1yvonco/i_think_i_have_accidentally_turned_my_house_into/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I got a new idea of what to do with my sensor data</title>
+      <link>https://www.reddit.com/r/homeautomation/comments/1yuf15a/i_got_a_new_idea_of_what_to_do_with_my_sensor_data/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/homeautomation/comments/1yuf15a/i_got_a_new_idea_of_what_to_do_with_my_sensor_data/</guid>
+      <comments>https://www.reddit.com/r/homeautomation/comments/1yuf15a/i_got_a_new_idea_of_what_to_do_with_my_sensor_data/</comments>
+      <pubDate>Sun, 27 Dec 2026 00:40:03 +0000</pubDate>
+      <dc:creator>u/Jedonnemagraine</dc:creator>
+      <category>IDEAS</category>
+      <description>thinking of putting temperature and humidity sensors in every room of the house, including the attic and basement. part of the reason is that we're planning on replacing some of the windows next year and I want to see how much of a difference it makes over the following winter.home assistant already covers most of what I need for the day to day stuff. for the longer term I'm thinking of having it send hourly readings to supabase so I can store the data and build a little dashboard with claude where I can record and compare all the different readings I get. I'm also planing to include outside temperatures and heating usage so I can compare days with similar weather conditions. my only concern is spending a weekend setting all this up and finding out a year later that there's something else I should've been recording from the beginning. anyone here done something similar before renovating their house and what should be the other thing I need to track and record?</description>
+      <content:encoded><![CDATA[<p>thinking of putting temperature and humidity sensors in every room of the house, including the attic and basement. part of the reason is that we&#x27;re planning on replacing some of the windows next year and I want to see how much of a difference it makes over the following winter.home assistant already covers most of what I need for the day to day stuff. for the longer term I&#x27;m thinking of having it send hourly readings to supabase so I can store the data and build a little dashboard with claude where I can record and compare all the different readings I get. I&#x27;m also planing to include outside temperatures and heating usage so I can compare days with similar weather conditions. my only concern is spending a weekend setting all this up and finding out a year later that there&#x27;s something else I should&#x27;ve been recording from the beginning. anyone here done something similar before renovating their house and what should be the other thing I need to track and record?</p>
+<p><a href="https://www.reddit.com/r/homeautomation/comments/1yuf15a/i_got_a_new_idea_of_what_to_do_with_my_sensor_data/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Custom DeviLink / DanfossLink floor heating controller from reverse engineered protocol</title>
+      <link>https://www.reddit.com/r/homeautomation/comments/1yuuafh/custom_devilink_danfosslink_floor_heating/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/homeautomation/comments/1yuuafh/custom_devilink_danfosslink_floor_heating/</guid>
+      <comments>https://www.reddit.com/r/homeautomation/comments/1yuuafh/custom_devilink_danfosslink_floor_heating/</comments>
+      <pubDate>Sun, 27 Dec 2026 14:57:09 +0000</pubDate>
+      <dc:creator>u/Responsible_Line_377</dc:creator>
+      <category>PROJECT</category>
+      <description>Custom DeviLink / DanfossLink floor heating controller from reverse engineered protocol</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/custom-devilink-danfosslink-floor-heating-controller-from-v0-cmhs21b584ai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=4d971a6c9c8abc5286a7a59b1c884ddcfc12bdb0" alt="Custom DeviLink / DanfossLink floor heating controller from reverse engineered protocol"></p>
+<p><a href="https://www.reddit.com/r/homeautomation/comments/1yuuafh/custom_devilink_danfosslink_floor_heating/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/custom-devilink-danfosslink-floor-heating-controller-from-v0-cmhs21b584ai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=4d971a6c9c8abc5286a7a59b1c884ddcfc12bdb0" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/custom-devilink-danfosslink-floor-heating-controller-from-v0-cmhs21b584ai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=4d971a6c9c8abc5286a7a59b1c884ddcfc12bdb0" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/custom-devilink-danfosslink-floor-heating-controller-from-v0-cmhs21b584ai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=4d971a6c9c8abc5286a7a59b1c884ddcfc12bdb0"/>
+    </item>
+    <item>
+      <title>I made a table-mounted universal remote for my home theatre setup</title>
+      <link>https://www.reddit.com/r/homeautomation/comments/1yy7jbh/i_made_a_tablemounted_universal_remote_for_my/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/homeautomation/comments/1yy7jbh/i_made_a_tablemounted_universal_remote_for_my/</guid>
+      <comments>https://www.reddit.com/r/homeautomation/comments/1yy7jbh/i_made_a_tablemounted_universal_remote_for_my/</comments>
+      <pubDate>Thu, 31 Dec 2026 16:08:20 +0000</pubDate>
+      <dc:creator>u/Nestramutat-</dc:creator>
+      <category>PERSONAL SETUP</category>
+      <description>I made a table-mounted universal remote for my home theatre setup</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/i-made-a-table-mounted-universal-remote-for-my-home-theatre-v0-q132xl8l5xai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=c5e81a0c50b29e299667628bf0f5650116d3df6e" alt="I made a table-mounted universal remote for my home theatre setup"></p>
+<p><a href="https://www.reddit.com/r/homeautomation/comments/1yy7jbh/i_made_a_tablemounted_universal_remote_for_my/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/i-made-a-table-mounted-universal-remote-for-my-home-theatre-v0-q132xl8l5xai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=c5e81a0c50b29e299667628bf0f5650116d3df6e" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/i-made-a-table-mounted-universal-remote-for-my-home-theatre-v0-q132xl8l5xai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=c5e81a0c50b29e299667628bf0f5650116d3df6e" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/i-made-a-table-mounted-universal-remote-for-my-home-theatre-v0-q132xl8l5xai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=c5e81a0c50b29e299667628bf0f5650116d3df6e"/>
+    </item>
+    <item>
+      <title>Garden automation</title>
+      <link>https://www.reddit.com/r/homeautomation/comments/1yvi0p8/garden_automation/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/homeautomation/comments/1yvi0p8/garden_automation/</guid>
+      <comments>https://www.reddit.com/r/homeautomation/comments/1yvi0p8/garden_automation/</comments>
+      <pubDate>Mon, 28 Dec 2026 10:05:26 +0000</pubDate>
+      <dc:creator>u/Excellent_Age_2706</dc:creator>
+      <category>QUESTION</category>
+      <description>Garden automation</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/ml47imt3y9ai1.png" alt="Garden automation"></p>
+<p><a href="https://www.reddit.com/r/homeautomation/comments/1yvi0p8/garden_automation/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/ml47imt3y9ai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/ml47imt3y9ai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/ml47imt3y9ai1.png"/>
+    </item>
+    <item>
+      <title>What software are you using for your tablet dashboards?</title>
+      <link>https://www.reddit.com/r/homeautomation/comments/1yytxg2/what_software_are_you_using_for_your_tablet/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/homeautomation/comments/1yytxg2/what_software_are_you_using_for_your_tablet/</guid>
+      <comments>https://www.reddit.com/r/homeautomation/comments/1yytxg2/what_software_are_you_using_for_your_tablet/</comments>
+      <pubDate>Fri, 01 Jan 2027 13:01:43 +0000</pubDate>
+      <dc:creator>u/unbeholdendev</dc:creator>
+      <category>QUESTION</category>
+      <description>I'm planning to set up a tablet as a home dashboard, mainly to control stuff around the house and have some useful information available at a glance.
+
+I'm curious what everyone here is using. Are you running Home Assistant dashboards, a dedicated app or something else entirely?
+
+I haven't really found anything that ticks all the boxes for me, so I'm considering building my own. Some things I'd like to have are individual profiles for family members, a guest mode, community-created widgets and the ability to share dashboards with others.
+
+What do you like about your current setup and what do you wish it could do?
+
+Would love to see some screenshots as well!</description>
+      <content:encoded><![CDATA[<p>I&#x27;m planning to set up a tablet as a home dashboard, mainly to control stuff around the house and have some useful information available at a glance.</p>
+<p>I&#x27;m curious what everyone here is using. Are you running Home Assistant dashboards, a dedicated app or something else entirely?</p>
+<p>I haven&#x27;t really found anything that ticks all the boxes for me, so I&#x27;m considering building my own. Some things I&#x27;d like to have are individual profiles for family members, a guest mode, community-created widgets and the ability to share dashboards with others.</p>
+<p>What do you like about your current setup and what do you wish it could do?</p>
+<p>Would love to see some screenshots as well!</p>
+<p><a href="https://www.reddit.com/r/homeautomation/comments/1yytxg2/what_software_are_you_using_for_your_tablet/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>My Energy Mapping</title>
+      <link>https://www.reddit.com/r/homeautomation/comments/1yuaxrz/my_energy_mapping/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/homeautomation/comments/1yuaxrz/my_energy_mapping/</guid>
+      <comments>https://www.reddit.com/r/homeautomation/comments/1yuaxrz/my_energy_mapping/</comments>
+      <pubDate>Sat, 26 Dec 2026 21:24:53 +0000</pubDate>
+      <dc:creator>u/HTTP_404_NotFound</dc:creator>
+      <category>PERSONAL SETUP</category>
+      <description>My Energy Mapping</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/ghnkh2y21z9i1.png" alt="My Energy Mapping"></p>
+<p><a href="https://www.reddit.com/r/homeautomation/comments/1yuaxrz/my_energy_mapping/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/ghnkh2y21z9i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/ghnkh2y21z9i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/ghnkh2y21z9i1.png"/>
+    </item>
+    <item>
+      <title>Matter without any internet connection - possible?</title>
+      <link>https://www.reddit.com/r/homeautomation/comments/1ywc4v3/matter_without_any_internet_connection_possible/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/homeautomation/comments/1ywc4v3/matter_without_any_internet_connection_possible/</guid>
+      <comments>https://www.reddit.com/r/homeautomation/comments/1ywc4v3/matter_without_any_internet_connection_possible/</comments>
+      <pubDate>Tue, 29 Dec 2026 09:49:10 +0000</pubDate>
+      <dc:creator>u/VeryWhingingPom</dc:creator>
+      <category>PERSONAL SETUP</category>
+      <description>My partner is looking to have lights and plugs automated in a tiny apartment but doesn't want to  pay for an internet connection she'll barely use.
+
+Am I right in thinking that a matter hub (Ikea Dirigera or Aqara M200) can be used on a local WiFi network with no internet connection at all? This includes adding new devices as well as ongoing automation (can obviously only be done when connected to the apartment's WiFi).</description>
+      <content:encoded><![CDATA[<p>My partner is looking to have lights and plugs automated in a tiny apartment but doesn&#x27;t want to  pay for an internet connection she&#x27;ll barely use.</p>
+<p>Am I right in thinking that a matter hub (Ikea Dirigera or Aqara M200) can be used on a local WiFi network with no internet connection at all? This includes adding new devices as well as ongoing automation (can obviously only be done when connected to the apartment&#x27;s WiFi).</p>
+<p><a href="https://www.reddit.com/r/homeautomation/comments/1ywc4v3/matter_without_any_internet_connection_possible/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>House Numbers</title>
+      <link>https://www.reddit.com/r/homeautomation/comments/1yx1cuo/house_numbers/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/homeautomation/comments/1yx1cuo/house_numbers/</guid>
+      <comments>https://www.reddit.com/r/homeautomation/comments/1yx1cuo/house_numbers/</comments>
+      <pubDate>Wed, 30 Dec 2026 04:52:41 +0000</pubDate>
+      <dc:creator>u/wetfootnw</dc:creator>
+      <category>PROJECT</category>
+      <description>Used the Fusion MCP to design and create the stl files. Printed with PETG, black, clear and gray. Uses a cleat mount to attach to house.
+
+24v COB LED Strips
+
+24v COB LED Strips
+
+Shelly Plus RGBW PM
+
+Shelly Plus RGBW PM
+
+24V Power supply
+
+24V Power supply
+
+18/2 wire
+
+18/2 wire
+
+Added the shelly to HA and updated my existing front door automation to turn on/off</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/house-numbers-v0-g2l7kusgkmai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=2f2b247d0ed3324348f437920e407d337ab48df5" alt="House Numbers"></p>
+<p>Used the Fusion MCP to design and create the stl files. Printed with PETG, black, clear and gray. Uses a cleat mount to attach to house.</p>
+<p>24v COB LED Strips</p>
+<p>24v COB LED Strips</p>
+<p>Shelly Plus RGBW PM</p>
+<p>Shelly Plus RGBW PM</p>
+<p>24V Power supply</p>
+<p>24V Power supply</p>
+<p>18/2 wire</p>
+<p>18/2 wire</p>
+<p>Added the shelly to HA and updated my existing front door automation to turn on/off</p>
+<p><a href="https://www.reddit.com/r/homeautomation/comments/1yx1cuo/house_numbers/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/house-numbers-v0-g2l7kusgkmai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=2f2b247d0ed3324348f437920e407d337ab48df5" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/house-numbers-v0-g2l7kusgkmai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=2f2b247d0ed3324348f437920e407d337ab48df5" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/house-numbers-v0-g2l7kusgkmai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=2f2b247d0ed3324348f437920e407d337ab48df5"/>
+    </item>
+    <item>
+      <title>Non WiFi digital photo frame?</title>
+      <link>https://www.reddit.com/r/homeautomation/comments/1ywxic6/non_wifi_digital_photo_frame/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/homeautomation/comments/1ywxic6/non_wifi_digital_photo_frame/</guid>
+      <comments>https://www.reddit.com/r/homeautomation/comments/1ywxic6/non_wifi_digital_photo_frame/</comments>
+      <pubDate>Wed, 30 Dec 2026 01:40:09 +0000</pubDate>
+      <dc:creator>u/Hungry-Mix-283</dc:creator>
+      <category>QUESTION</category>
+      <description>I know this question has been asked, but the only posts I am seeing are from several years ago so I want to see if there are any new products out there. I am wanting to purchase my grandparents a digital photo frame. We have a 6 month old and they love seeing new photos of him. The issue I am running into is that they do not have wifi. Are there any decent digital frames that make it easy for me to upload photos to it. I love my Aura frame since I can just upload it directly from my phone to the app, but I’m not sure if there is anything like this out there that doesn’t require wifi? They don’t live near me so this is a problem I am running into as I want it to be easy for me to upload new photos of my son to their frame.</description>
+      <content:encoded><![CDATA[<p>I know this question has been asked, but the only posts I am seeing are from several years ago so I want to see if there are any new products out there. I am wanting to purchase my grandparents a digital photo frame. We have a 6 month old and they love seeing new photos of him. The issue I am running into is that they do not have wifi. Are there any decent digital frames that make it easy for me to upload photos to it. I love my Aura frame since I can just upload it directly from my phone to the app, but I’m not sure if there is anything like this out there that doesn’t require wifi? They don’t live near me so this is a problem I am running into as I want it to be easy for me to upload new photos of my son to their frame.</p>
+<p><a href="https://www.reddit.com/r/homeautomation/comments/1ywxic6/non_wifi_digital_photo_frame/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

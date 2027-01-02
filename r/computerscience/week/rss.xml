@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/computerscience: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/computerscience/top/?t=week</link>
+    <description>The highest-scoring posts on r/computerscience over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/computerscience</category>
+    <lastBuildDate>Fri, 01 Jan 2027 22:32:07 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/computerscience/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Knuth, Graham, and Patashnik for Christmas.</title>
+      <link>https://www.reddit.com/r/computerscience/comments/1yv85cj/knuth_graham_and_patashnik_for_christmas/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/computerscience/comments/1yv85cj/knuth_graham_and_patashnik_for_christmas/</guid>
+      <comments>https://www.reddit.com/r/computerscience/comments/1yv85cj/knuth_graham_and_patashnik_for_christmas/</comments>
+      <pubDate>Mon, 28 Dec 2026 00:59:42 +0000</pubDate>
+      <dc:creator>u/Jacks_Kelly</dc:creator>
+      <category>Advice</category>
+      <description>Knuth, Graham, and Patashnik for Christmas.</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/porgvnrq87ai1.jpeg" alt="Knuth, Graham, and Patashnik for Christmas."></p>
+<p><a href="https://www.reddit.com/r/computerscience/comments/1yv85cj/knuth_graham_and_patashnik_for_christmas/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/porgvnrq87ai1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/porgvnrq87ai1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/porgvnrq87ai1.jpeg"/>
+    </item>
+    <item>
+      <title>What was your biggest takeaway from the Designing Data-Intensive Applications book?</title>
+      <link>https://www.reddit.com/r/computerscience/comments/1yxp89m/what_was_your_biggest_takeaway_from_the_designing/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/computerscience/comments/1yxp89m/what_was_your_biggest_takeaway_from_the_designing/</guid>
+      <comments>https://www.reddit.com/r/computerscience/comments/1yxp89m/what_was_your_biggest_takeaway_from_the_designing/</comments>
+      <pubDate>Wed, 30 Dec 2026 23:54:42 +0000</pubDate>
+      <dc:creator>u/aspiring-swe-kebab</dc:creator>
+      <description>What was your biggest takeaway from the Designing Data-Intensive Applications book?</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/6aazjim99sai1.jpeg" alt="What was your biggest takeaway from the Designing Data-Intensive Applications book?"></p>
+<p><a href="https://www.reddit.com/r/computerscience/comments/1yxp89m/what_was_your_biggest_takeaway_from_the_designing/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/6aazjim99sai1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/6aazjim99sai1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/6aazjim99sai1.jpeg"/>
+    </item>
+    <item>
+      <title>What books should I read to actually understand Computer Science?</title>
+      <link>https://www.reddit.com/r/computerscience/comments/1ytzrbm/what_books_should_i_read_to_actually_understand/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/computerscience/comments/1ytzrbm/what_books_should_i_read_to_actually_understand/</guid>
+      <comments>https://www.reddit.com/r/computerscience/comments/1ytzrbm/what_books_should_i_read_to_actually_understand/</comments>
+      <pubDate>Sat, 26 Dec 2026 12:49:52 +0000</pubDate>
+      <dc:creator>u/supreme-custard</dc:creator>
+      <category>Advice</category>
+      <description>I'm a Computer Science fresher and I've been programming for many years now. I never watch courses and rarely read documentation. I read just enough to understand the syntax (say of a programming language or a library) and start using it. When I am unable to do something or can't figure something out, I have to search how to do it. When I have to do something, I often figure out how to do it myself instead of learning the "standard" way to do it. Thus, my code is often unconventional and hard to understand.
+
+Until now, this approach has worked wonderfully with high level languages like Python. But, when I started working in low level languages like C &amp; C++, this approach quickly failed. Now, I'm at a point where I know the syntax and some functions of C &amp; C++, but, that's barely scratching the surface and I have a lot more to learn.
+
+So, I am looking for recommendations which will hopefully help me learn the following:
+
+Computer architecture - How computers work &amp; How code interacts with them.
+
+Computer architecture - How computers work &amp; How code interacts with them.
+
+Operating Systems - What their components are, How they work together, etc. I especially need a book on Linux which explains all of its different components.
+
+Operating Systems - What their components are, How they work together, etc. I especially need a book on Linux which explains all of its different components.
+
+C / C++ - The syntax, how to use it, etc.
+
+C / C++ - The syntax, how to use it, etc.
+
+Compilers
+
+Compilers
+
+Networking
+
+Networking
+
+Hacking
+
+Hacking
+
+And I also want recommendations which you think I should know as a CS student or a developer. The gist is that I don't want to learn just the syntax anymore. I want to learn the fundamentals, the internals and build my knowledge from the very base to the top.
+
+If possible, please do add what the book teaches as well. I am looking forward to the recommendations. Thank you &lt;3
+
+Edit - Thank you for all the replies. I have a nice collection of books now. I will read them ^_^</description>
+      <content:encoded><![CDATA[<p>I&#x27;m a Computer Science fresher and I&#x27;ve been programming for many years now. I never watch courses and rarely read documentation. I read just enough to understand the syntax (say of a programming language or a library) and start using it. When I am unable to do something or can&#x27;t figure something out, I have to search how to do it. When I have to do something, I often figure out how to do it myself instead of learning the &quot;standard&quot; way to do it. Thus, my code is often unconventional and hard to understand.</p>
+<p>Until now, this approach has worked wonderfully with high level languages like Python. But, when I started working in low level languages like C &amp; C++, this approach quickly failed. Now, I&#x27;m at a point where I know the syntax and some functions of C &amp; C++, but, that&#x27;s barely scratching the surface and I have a lot more to learn.</p>
+<p>So, I am looking for recommendations which will hopefully help me learn the following:</p>
+<p>Computer architecture - How computers work &amp; How code interacts with them.</p>
+<p>Computer architecture - How computers work &amp; How code interacts with them.</p>
+<p>Operating Systems - What their components are, How they work together, etc. I especially need a book on Linux which explains all of its different components.</p>
+<p>Operating Systems - What their components are, How they work together, etc. I especially need a book on Linux which explains all of its different components.</p>
+<p>C / C++ - The syntax, how to use it, etc.</p>
+<p>C / C++ - The syntax, how to use it, etc.</p>
+<p>Compilers</p>
+<p>Compilers</p>
+<p>Networking</p>
+<p>Networking</p>
+<p>Hacking</p>
+<p>Hacking</p>
+<p>And I also want recommendations which you think I should know as a CS student or a developer. The gist is that I don&#x27;t want to learn just the syntax anymore. I want to learn the fundamentals, the internals and build my knowledge from the very base to the top.</p>
+<p>If possible, please do add what the book teaches as well. I am looking forward to the recommendations. Thank you &lt;3</p>
+<p>Edit - Thank you for all the replies. I have a nice collection of books now. I will read them ^_^</p>
+<p><a href="https://www.reddit.com/r/computerscience/comments/1ytzrbm/what_books_should_i_read_to_actually_understand/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What books are good for a SWE working in a fintech?</title>
+      <link>https://www.reddit.com/r/computerscience/comments/1yvks5a/what_books_are_good_for_a_swe_working_in_a_fintech/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/computerscience/comments/1yvks5a/what_books_are_good_for_a_swe_working_in_a_fintech/</guid>
+      <comments>https://www.reddit.com/r/computerscience/comments/1yvks5a/what_books_are_good_for_a_swe_working_in_a_fintech/</comments>
+      <pubDate>Mon, 28 Dec 2026 12:45:12 +0000</pubDate>
+      <dc:creator>u/aspiring-swe-kebab</dc:creator>
+      <description>What books are good for a SWE working in a fintech?</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/h1xhd2qwpaai1.png" alt="What books are good for a SWE working in a fintech?"></p>
+<p><a href="https://www.reddit.com/r/computerscience/comments/1yvks5a/what_books_are_good_for_a_swe_working_in_a_fintech/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/h1xhd2qwpaai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/h1xhd2qwpaai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/h1xhd2qwpaai1.png"/>
+    </item>
+    <item>
+      <title>What is the theoretical limit for information compression and what does it depend on?</title>
+      <link>https://www.reddit.com/r/computerscience/comments/1ywphkx/what_is_the_theoretical_limit_for_information/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/computerscience/comments/1ywphkx/what_is_the_theoretical_limit_for_information/</guid>
+      <comments>https://www.reddit.com/r/computerscience/comments/1ywphkx/what_is_the_theoretical_limit_for_information/</comments>
+      <pubDate>Tue, 29 Dec 2026 19:53:28 +0000</pubDate>
+      <dc:creator>u/Adamstrad</dc:creator>
+      <description>What is the theoretical limit for information compression and what does it depend on?</description>
+      <content:encoded><![CDATA[<p><a href="https://www.reddit.com/r/computerscience/comments/1ywphkx/what_is_the_theoretical_limit_for_information/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Can i make a CPU from Scratch?</title>
+      <link>https://www.reddit.com/r/computerscience/comments/1ywh10m/can_i_make_a_cpu_from_scratch/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/computerscience/comments/1ywh10m/can_i_make_a_cpu_from_scratch/</guid>
+      <comments>https://www.reddit.com/r/computerscience/comments/1ywh10m/can_i_make_a_cpu_from_scratch/</comments>
+      <pubDate>Tue, 29 Dec 2026 14:14:00 +0000</pubDate>
+      <dc:creator>u/Longjumping-Diver964</dc:creator>
+      <category>Discussion</category>
+      <description>Can i make a CPU from Scratch?</description>
+      <content:encoded><![CDATA[<p><a href="https://www.reddit.com/r/computerscience/comments/1ywh10m/can_i_make_a_cpu_from_scratch/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I wanna get into computer science..</title>
+      <link>https://www.reddit.com/r/computerscience/comments/1ywc92l/i_wanna_get_into_computer_science/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/computerscience/comments/1ywc92l/i_wanna_get_into_computer_science/</guid>
+      <comments>https://www.reddit.com/r/computerscience/comments/1ywc92l/i_wanna_get_into_computer_science/</comments>
+      <pubDate>Tue, 29 Dec 2026 09:56:43 +0000</pubDate>
+      <dc:creator>u/Mesh3al-fan666</dc:creator>
+      <category>Advice</category>
+      <description>as some who’s going to college I’m thinking about it(cs major) but let me be clear the only knowledge I have is bout downloading mods and emulating games like that’s it…
+
+I enjoy the process tho, and am scared that ai would just make my degree useless..
+
+I don’t know what I wanna do but cs seems like the only thing that’s interest me.</description>
+      <content:encoded><![CDATA[<p>as some who’s going to college I’m thinking about it(cs major) but let me be clear the only knowledge I have is bout downloading mods and emulating games like that’s it…</p>
+<p>I enjoy the process tho, and am scared that ai would just make my degree useless..</p>
+<p>I don’t know what I wanna do but cs seems like the only thing that’s interest me.</p>
+<p><a href="https://www.reddit.com/r/computerscience/comments/1ywc92l/i_wanna_get_into_computer_science/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Other books recommendations to further hone my C knowledge (beginner)</title>
+      <link>https://www.reddit.com/r/computerscience/comments/1yxk7d1/other_books_recommendations_to_further_hone_my_c/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/computerscience/comments/1yxk7d1/other_books_recommendations_to_further_hone_my_c/</guid>
+      <comments>https://www.reddit.com/r/computerscience/comments/1yxk7d1/other_books_recommendations_to_further_hone_my_c/</comments>
+      <pubDate>Wed, 30 Dec 2026 20:14:37 +0000</pubDate>
+      <dc:creator>u/Hhfwwwc</dc:creator>
+      <description>Hello everyone,
+
+I recently finished reading C Programming: A Modern Approach (2nd Edition) by K. N. King, and I'm looking for recommendations on what to read next.
+
+Are there any books you'd recommend that build on the concepts covered in this book and help deepen my understanding of C, particularly in areas like advanced programming techniques, memory management, and writing efficient, well-structured code?
+
+Thanks.</description>
+      <content:encoded><![CDATA[<p>Hello everyone,</p>
+<p>I recently finished reading C Programming: A Modern Approach (2nd Edition) by K. N. King, and I&#x27;m looking for recommendations on what to read next.</p>
+<p>Are there any books you&#x27;d recommend that build on the concepts covered in this book and help deepen my understanding of C, particularly in areas like advanced programming techniques, memory management, and writing efficient, well-structured code?</p>
+<p>Thanks.</p>
+<p><a href="https://www.reddit.com/r/computerscience/comments/1yxk7d1/other_books_recommendations_to_further_hone_my_c/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Anchorsort: Simple Stable In-Place O(n log n) Sorting</title>
+      <link>https://www.reddit.com/r/computerscience/comments/1yyd4bf/anchorsort_simple_stable_inplace_on_log_n_sorting/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/computerscience/comments/1yyd4bf/anchorsort_simple_stable_inplace_on_log_n_sorting/</guid>
+      <comments>https://www.reddit.com/r/computerscience/comments/1yyd4bf/anchorsort_simple_stable_inplace_on_log_n_sorting/</comments>
+      <pubDate>Thu, 31 Dec 2026 20:17:08 +0000</pubDate>
+      <dc:creator>u/cbarrick</dc:creator>
+      <description>Anchorsort: Simple Stable In-Place O(n log n) Sorting</description>
+      <content:encoded><![CDATA[<p><a href="https://www.reddit.com/r/computerscience/comments/1yyd4bf/anchorsort_simple_stable_inplace_on_log_n_sorting/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How people think to create and build extensions like mkv, webm, etc</title>
+      <link>https://www.reddit.com/r/computerscience/comments/1yxgpzo/how_people_think_to_create_and_build_extensions/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/computerscience/comments/1yxgpzo/how_people_think_to_create_and_build_extensions/</guid>
+      <comments>https://www.reddit.com/r/computerscience/comments/1yxgpzo/how_people_think_to_create_and_build_extensions/</comments>
+      <pubDate>Wed, 30 Dec 2026 17:57:53 +0000</pubDate>
+      <dc:creator>u/onlyteehee</dc:creator>
+      <category>General</category>
+      <description>I am from ece undergraduate so i dont know if this knowledge is common or not but while pirating a movie i see extensions like mkv, webm got intrigued how these things came into existence?
+
+I could see video on mkv on youtube.
+
+Can anybody tell me how to study and read about these.
+
+Also same for how different extension converters on web works?</description>
+      <content:encoded><![CDATA[<p>I am from ece undergraduate so i dont know if this knowledge is common or not but while pirating a movie i see extensions like mkv, webm got intrigued how these things came into existence?</p>
+<p>I could see video on mkv on youtube.</p>
+<p>Can anybody tell me how to study and read about these.</p>
+<p>Also same for how different extension converters on web works?</p>
+<p><a href="https://www.reddit.com/r/computerscience/comments/1yxgpzo/how_people_think_to_create_and_build_extensions/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

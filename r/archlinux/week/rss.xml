@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/archlinux: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/archlinux/top/?t=week</link>
+    <description>The highest-scoring posts on r/archlinux over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/archlinux</category>
+    <lastBuildDate>Sat, 02 Jan 2027 19:15:40 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/archlinux/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Arch Linux 4 second boot</title>
+      <link>https://www.reddit.com/r/archlinux/comments/1yxnnh3/arch_linux_4_second_boot/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/archlinux/comments/1yxnnh3/arch_linux_4_second_boot/</guid>
+      <comments>https://www.reddit.com/r/archlinux/comments/1yxnnh3/arch_linux_4_second_boot/</comments>
+      <pubDate>Wed, 30 Dec 2026 22:43:31 +0000</pubDate>
+      <dc:creator>u/Small-Wolf-220</dc:creator>
+      <category>SHARE</category>
+      <description>Arch Linux 4 second boot</description>
+      <content:encoded><![CDATA[<p><a href="https://youtu.be/As-cBDt4J0Q?si=zM2aTYT7jHHRM9Fa">youtu.be</a></p>
+<p><a href="https://www.reddit.com/r/archlinux/comments/1yxnnh3/arch_linux_4_second_boot/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>My first week with Arch Linux: my experience</title>
+      <link>https://www.reddit.com/r/archlinux/comments/1yus3vi/my_first_week_with_arch_linux_my_experience/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/archlinux/comments/1yus3vi/my_first_week_with_arch_linux_my_experience/</guid>
+      <comments>https://www.reddit.com/r/archlinux/comments/1yus3vi/my_first_week_with_arch_linux_my_experience/</comments>
+      <pubDate>Sun, 27 Dec 2026 13:11:01 +0000</pubDate>
+      <dc:creator>u/FeatureResident9203</dc:creator>
+      <category>SHARE</category>
+      <description>(Not a native English speaker, I tried my best ok?)
+
+One week ago I switched from MacOS to Arch Linux. I always used MacOS for personal use and Windows for work. I already have a little bit of experience with linux, I manage my homelab with 3 ubuntu servers.
+
+After a long consideration, I decided to switch to Linux taking advantage of Black Friday deals to buy a new Thinkpad E16 Gen 4 with an I7 and 32gb of ram.
+
+I decided to completely switch to Linux because I wanted more personalisation, macOs felt super tight to me, especially his window manager.
+
+The most difficult part was finding alternatives for the apple ecosystem, for example I switched from iCloud to Dropbox and from aidrop to localsend.
+
+I’ve installed arch with hyprland, and yes, the learning curve was very high. I saw some YouTube videos about hyprland and how it works but I didn’t expect this level of complexity.
+
+But literally after 2-3 days of using it daily I got accustomed, I’ve installed a dotfile (ML4W) and I started using it without any problem.
+
+Choosing a pre-built dotfile was the right move for me, I needed my laptop asap and I couldn’t lose time by downloading every single component. Other than that, how can I rice hyprland without knowing anything about it? So when I’ll have time I will create a new dotfile with my personal preferences.
+
+During this week I’ve encountered a lot of “problems” (but in reality they’re not problems, it is just how Linux works) , and I solved them thanks to the help of AI. When I got stuck I’ve just asked to explain the problem and the trade off of the solution. I always say to not run any command, but to write it and explain how it works. And in the end I will write it by myself on the terminal.
+
+For example I didn’t know that I needed to install the bluetooth (blueman) , so I lost 5 minutes trying to understand how to connect my keyboard to the laptop, and with the help of the AI I’ve solved this issue. Yes I’m a completely arch noob lol.
+
+But at the end I’m very satisfied with this experience, I’ve learnt a lot of things during my first week. The only downside is that I can’t develop iOS applications… so I need to connect via screen mirroring to my MacBook for launching emulator and signing the app with xcode… but I can live with that.</description>
+      <content:encoded><![CDATA[<p>(Not a native English speaker, I tried my best ok?)</p>
+<p>One week ago I switched from MacOS to Arch Linux. I always used MacOS for personal use and Windows for work. I already have a little bit of experience with linux, I manage my homelab with 3 ubuntu servers.</p>
+<p>After a long consideration, I decided to switch to Linux taking advantage of Black Friday deals to buy a new Thinkpad E16 Gen 4 with an I7 and 32gb of ram.</p>
+<p>I decided to completely switch to Linux because I wanted more personalisation, macOs felt super tight to me, especially his window manager.</p>
+<p>The most difficult part was finding alternatives for the apple ecosystem, for example I switched from iCloud to Dropbox and from aidrop to localsend.</p>
+<p>I’ve installed arch with hyprland, and yes, the learning curve was very high. I saw some YouTube videos about hyprland and how it works but I didn’t expect this level of complexity.</p>
+<p>But literally after 2-3 days of using it daily I got accustomed, I’ve installed a dotfile (ML4W) and I started using it without any problem.</p>
+<p>Choosing a pre-built dotfile was the right move for me, I needed my laptop asap and I couldn’t lose time by downloading every single component. Other than that, how can I rice hyprland without knowing anything about it? So when I’ll have time I will create a new dotfile with my personal preferences.</p>
+<p>During this week I’ve encountered a lot of “problems” (but in reality they’re not problems, it is just how Linux works) , and I solved them thanks to the help of AI. When I got stuck I’ve just asked to explain the problem and the trade off of the solution. I always say to not run any command, but to write it and explain how it works. And in the end I will write it by myself on the terminal.</p>
+<p>For example I didn’t know that I needed to install the bluetooth (blueman) , so I lost 5 minutes trying to understand how to connect my keyboard to the laptop, and with the help of the AI I’ve solved this issue. Yes I’m a completely arch noob lol.</p>
+<p>But at the end I’m very satisfied with this experience, I’ve learnt a lot of things during my first week. The only downside is that I can’t develop iOS applications… so I need to connect via screen mirroring to my MacBook for launching emulator and signing the app with xcode… but I can live with that.</p>
+<p><a href="https://www.reddit.com/r/archlinux/comments/1yus3vi/my_first_week_with_arch_linux_my_experience/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>The atheros firmware update broke my wifi</title>
+      <link>https://www.reddit.com/r/archlinux/comments/1yv6pd2/the_atheros_firmware_update_broke_my_wifi/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/archlinux/comments/1yv6pd2/the_atheros_firmware_update_broke_my_wifi/</guid>
+      <comments>https://www.reddit.com/r/archlinux/comments/1yv6pd2/the_atheros_firmware_update_broke_my_wifi/</comments>
+      <pubDate>Sun, 27 Dec 2026 23:56:02 +0000</pubDate>
+      <dc:creator>u/IGOLTA</dc:creator>
+      <category>SUPPORT | SOLVED</category>
+      <description>Be careful I am using the Thinkpad T14 gen 3 and the update of the wifi card firmware broke it. I downgraded and put it in IgnorePkg as a temporary solution. Disclaimer: I am not an advenced user and just want to warn others.
+
+I am talking about this package:
+
+https://archlinux.org/packages/core/any/linux-firmware-atheros/</description>
+      <content:encoded><![CDATA[<p>Be careful I am using the Thinkpad T14 gen 3 and the update of the wifi card firmware broke it. I downgraded and put it in IgnorePkg as a temporary solution. Disclaimer: I am not an advenced user and just want to warn others.</p>
+<p>I am talking about this package:</p>
+<p>https://archlinux.org/packages/core/any/linux-firmware-atheros/</p>
+<p><a href="https://www.reddit.com/r/archlinux/comments/1yv6pd2/the_atheros_firmware_update_broke_my_wifi/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>About arch packages</title>
+      <link>https://www.reddit.com/r/archlinux/comments/1yvxntm/about_arch_packages/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/archlinux/comments/1yvxntm/about_arch_packages/</guid>
+      <comments>https://www.reddit.com/r/archlinux/comments/1yvxntm/about_arch_packages/</comments>
+      <pubDate>Mon, 28 Dec 2026 21:37:14 +0000</pubDate>
+      <dc:creator>u/Alvaroms25</dc:creator>
+      <category>QUESTION</category>
+      <description>I recently learned that official arch packages can be built locally by trusted contributors and then those built packages are uploaded to the official repos, isn't that a security risk? What happens if the contributor machine is infected and malware somehow ends up in the final package?
+
+I'm sorry if this is a dumb question, but i'm genuinely curious.</description>
+      <content:encoded><![CDATA[<p>I recently learned that official arch packages can be built locally by trusted contributors and then those built packages are uploaded to the official repos, isn&#x27;t that a security risk? What happens if the contributor machine is infected and malware somehow ends up in the final package?</p>
+<p>I&#x27;m sorry if this is a dumb question, but i&#x27;m genuinely curious.</p>
+<p><a href="https://www.reddit.com/r/archlinux/comments/1yvxntm/about_arch_packages/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>New to Arch: "data fabric sync flood" resets on Rembrandt, 3 days in and out of ideas</title>
+      <link>https://www.reddit.com/r/archlinux/comments/1yyf356/new_to_arch_data_fabric_sync_flood_resets_on/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/archlinux/comments/1yyf356/new_to_arch_data_fabric_sync_flood_resets_on/</guid>
+      <comments>https://www.reddit.com/r/archlinux/comments/1yyf356/new_to_arch_data_fabric_sync_flood_resets_on/</comments>
+      <pubDate>Thu, 31 Dec 2026 21:54:02 +0000</pubDate>
+      <dc:creator>u/Aj_Networks</dc:creator>
+      <category>SUPPORT</category>
+      <description>ASUS G14 GA402RK (6900HS, 680M + 6800S), BIOS 319. Stable for 3 years on Windows and Kali. Installed Arch Dec 27, then about 9 instant resets.
+
+Pattern: survives 30 min full stress, then resets at idle or during boot.
+
+Ruled out (each still crashed):
+
+linux-lts 6.18 instead of 7.3.11
+
+linux-lts 6.18 instead of 7.3.11
+
+linux-firmware-amdgpu 20261124 instead of 20261224
+
+linux-firmware-amdgpu 20261124 instead of 20261224
+
+dis_ucode_ldr (BIOS microcode)
+
+dis_ucode_ldr (BIOS microcode)
+
+chargers / Dell TB4 dock, RAM
+
+chargers / Dell TB4 dock, RAM
+
+Now testing: processor.max_cstate=1 pcie_aspm=off amdgpu.runpm=0
+
+Honestly frustrated. Maybe Arch isn't for me. Before I switch: what am I missing? Logs on request.Hardware thread: GA402RK</description>
+      <content:encoded><![CDATA[<p>ASUS G14 GA402RK (6900HS, 680M + 6800S), BIOS 319. Stable for 3 years on Windows and Kali. Installed Arch Dec 27, then about 9 instant resets.</p>
+<p>Pattern: survives 30 min full stress, then resets at idle or during boot.</p>
+<p>Ruled out (each still crashed):</p>
+<p>linux-lts 6.18 instead of 7.3.11</p>
+<p>linux-lts 6.18 instead of 7.3.11</p>
+<p>linux-firmware-amdgpu 20261124 instead of 20261224</p>
+<p>linux-firmware-amdgpu 20261124 instead of 20261224</p>
+<p>dis_ucode_ldr (BIOS microcode)</p>
+<p>dis_ucode_ldr (BIOS microcode)</p>
+<p>chargers / Dell TB4 dock, RAM</p>
+<p>chargers / Dell TB4 dock, RAM</p>
+<p>Now testing: processor.max_cstate=1 pcie_aspm=off amdgpu.runpm=0</p>
+<p>Honestly frustrated. Maybe Arch isn&#x27;t for me. Before I switch: what am I missing? Logs on request.Hardware thread: GA402RK</p>
+<p><a href="https://www.reddit.com/r/archlinux/comments/1yyf356/new_to_arch_data_fabric_sync_flood_resets_on/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>using third party repos with v3 packages</title>
+      <link>https://www.reddit.com/r/archlinux/comments/1ywu8ke/using_third_party_repos_with_v3_packages/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/archlinux/comments/1ywu8ke/using_third_party_repos_with_v3_packages/</guid>
+      <comments>https://www.reddit.com/r/archlinux/comments/1ywu8ke/using_third_party_repos_with_v3_packages/</comments>
+      <pubDate>Tue, 29 Dec 2026 23:12:58 +0000</pubDate>
+      <dc:creator>u/my_ai_gf_left_me</dc:creator>
+      <category>QUESTION</category>
+      <description>Hey dudes. Been an arch linux user for approx 6 years. I recently dabbled with another arch based distro but want to return to arch. If I wanted to use another arch based distros' v3 package repo, is it as simple as adding that repo to my pacman.conf?
+
+basically i'd like to install arch, add cachyos repos, then install the kde plasma desktop environment</description>
+      <content:encoded><![CDATA[<p>Hey dudes. Been an arch linux user for approx 6 years. I recently dabbled with another arch based distro but want to return to arch. If I wanted to use another arch based distros&#x27; v3 package repo, is it as simple as adding that repo to my pacman.conf?</p>
+<p>basically i&#x27;d like to install arch, add cachyos repos, then install the kde plasma desktop environment</p>
+<p><a href="https://www.reddit.com/r/archlinux/comments/1ywu8ke/using_third_party_repos_with_v3_packages/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I want to buy a laptop to tinker with arch as much as i want, what is the min requirement i should look for Arch+KDE machine</title>
+      <link>https://www.reddit.com/r/archlinux/comments/1yvz9fi/i_want_to_buy_a_laptop_to_tinker_with_arch_as/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/archlinux/comments/1yvz9fi/i_want_to_buy_a_laptop_to_tinker_with_arch_as/</guid>
+      <comments>https://www.reddit.com/r/archlinux/comments/1yvz9fi/i_want_to_buy_a_laptop_to_tinker_with_arch_as/</comments>
+      <pubDate>Mon, 28 Dec 2026 22:46:17 +0000</pubDate>
+      <dc:creator>u/Clausab</dc:creator>
+      <category>QUESTION</category>
+      <description>I live in Morocco and the used computers scene is not very cheap and i want to buy a laptop to install arch with KDE, what is the minimum requirements so that arch+kde works well?</description>
+      <content:encoded><![CDATA[<p>I live in Morocco and the used computers scene is not very cheap and i want to buy a laptop to install arch with KDE, what is the minimum requirements so that arch+kde works well?</p>
+<p><a href="https://www.reddit.com/r/archlinux/comments/1yvz9fi/i_want_to_buy_a_laptop_to_tinker_with_arch_as/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Plymouth only shows on shutdown</title>
+      <link>https://www.reddit.com/r/archlinux/comments/1yweaos/plymouth_only_shows_on_shutdown/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/archlinux/comments/1yweaos/plymouth_only_shows_on_shutdown/</guid>
+      <comments>https://www.reddit.com/r/archlinux/comments/1yweaos/plymouth_only_shows_on_shutdown/</comments>
+      <pubDate>Tue, 29 Dec 2026 11:58:38 +0000</pubDate>
+      <dc:creator>u/sveabn</dc:creator>
+      <category>SUPPORT</category>
+      <description>I recently reinstalled Arch, and I decided to try Plymouth. I followed the setup guide on the Arch Wiki but no luck. Plymouth only shows up on shutdown for a few seconds, on startup I have a black screen until greetd (gtkgreet) opens.
+
+I have a 9070xt and 9600x. I use systemd-boot so I added quiet splash to arch.conf. My mkinitcpio hooks and modules are as follows:
+
+HOOKS=(base systemd plymouth autodetect microcode modconf kms keyboard sd-vconsole block filesystems fsck)
+
+MODULES=(amdgpu)
+
+And yes, I have regenerated my initramfs. I am using the default plymouth config (Theme=bgrt)</description>
+      <content:encoded><![CDATA[<p>I recently reinstalled Arch, and I decided to try Plymouth. I followed the setup guide on the Arch Wiki but no luck. Plymouth only shows up on shutdown for a few seconds, on startup I have a black screen until greetd (gtkgreet) opens.</p>
+<p>I have a 9070xt and 9600x. I use systemd-boot so I added quiet splash to arch.conf. My mkinitcpio hooks and modules are as follows:</p>
+<p>HOOKS=(base systemd plymouth autodetect microcode modconf kms keyboard sd-vconsole block filesystems fsck)</p>
+<p>MODULES=(amdgpu)</p>
+<p>And yes, I have regenerated my initramfs. I am using the default plymouth config (Theme=bgrt)</p>
+<p><a href="https://www.reddit.com/r/archlinux/comments/1yweaos/plymouth_only_shows_on_shutdown/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Signal Desktop system tray icon missing on KDE Plasma. Anyone else experiencing this?</title>
+      <link>https://www.reddit.com/r/archlinux/comments/1yxrvie/signal_desktop_system_tray_icon_missing_on_kde/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/archlinux/comments/1yxrvie/signal_desktop_system_tray_icon_missing_on_kde/</guid>
+      <comments>https://www.reddit.com/r/archlinux/comments/1yxrvie/signal_desktop_system_tray_icon_missing_on_kde/</comments>
+      <pubDate>Thu, 31 Dec 2026 01:55:31 +0000</pubDate>
+      <dc:creator>u/PingMyHeart</dc:creator>
+      <category>QUESTION</category>
+      <description>Is anyone else using Signal Desktop from the official Arch repositories on KDE Plasma experiencing an issue where the system tray icon no longer appears?
+
+My package is fully up to date, and I distinctly remember the tray icon being there a while ago, but I'm not sure exactly when it disappeared.
+
+I'm mainly trying to determine whether this is an issue isolated to my setup or something others are experiencing as well.</description>
+      <content:encoded><![CDATA[<p>Is anyone else using Signal Desktop from the official Arch repositories on KDE Plasma experiencing an issue where the system tray icon no longer appears?</p>
+<p>My package is fully up to date, and I distinctly remember the tray icon being there a while ago, but I&#x27;m not sure exactly when it disappeared.</p>
+<p>I&#x27;m mainly trying to determine whether this is an issue isolated to my setup or something others are experiencing as well.</p>
+<p><a href="https://www.reddit.com/r/archlinux/comments/1yxrvie/signal_desktop_system_tray_icon_missing_on_kde/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Need some Advice on Legacy drivers for my old pc</title>
+      <link>https://www.reddit.com/r/archlinux/comments/1yx9r4x/need_some_advice_on_legacy_drivers_for_my_old_pc/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/archlinux/comments/1yx9r4x/need_some_advice_on_legacy_drivers_for_my_old_pc/</guid>
+      <comments>https://www.reddit.com/r/archlinux/comments/1yx9r4x/need_some_advice_on_legacy_drivers_for_my_old_pc/</comments>
+      <pubDate>Wed, 30 Dec 2026 13:06:05 +0000</pubDate>
+      <dc:creator>u/__KOM</dc:creator>
+      <category>QUESTION</category>
+      <description>I have a pc which i use at home for almost nothing, rn it has linux mint + i3wm ( i was experimenting with i3 ) but the thing is the pc has a nvidia gt 710, whose drivers arent supported on the current newest LTS of mint (470.xx legacy drivers) and the open source nouveau drivers are not working well with cinnamon and with i3 ( watching yt on 1080p lags it out a lot ). The only options which make sense to me rn are staying on mint or going to windows 10 (ew). Should i try arch linux because i am scared that the rolling releases of arch ( i use omarchy on my laptop which i daily drive for uni ) will break stuff ( because i wont touch this pc for 4-5 months when i am away for uni ).
+
+Need some helpp</description>
+      <content:encoded><![CDATA[<p>I have a pc which i use at home for almost nothing, rn it has linux mint + i3wm ( i was experimenting with i3 ) but the thing is the pc has a nvidia gt 710, whose drivers arent supported on the current newest LTS of mint (470.xx legacy drivers) and the open source nouveau drivers are not working well with cinnamon and with i3 ( watching yt on 1080p lags it out a lot ). The only options which make sense to me rn are staying on mint or going to windows 10 (ew). Should i try arch linux because i am scared that the rolling releases of arch ( i use omarchy on my laptop which i daily drive for uni ) will break stuff ( because i wont touch this pc for 4-5 months when i am away for uni ).</p>
+<p>Need some helpp</p>
+<p><a href="https://www.reddit.com/r/archlinux/comments/1yx9r4x/need_some_advice_on_legacy_drivers_for_my_old_pc/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

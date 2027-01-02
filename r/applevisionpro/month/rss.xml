@@ -1,0 +1,472 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/AppleVisionPro: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/AppleVisionPro/top/?t=month</link>
+    <description>The highest-scoring posts on r/AppleVisionPro over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/AppleVisionPro</category>
+    <lastBuildDate>Sat, 02 Jan 2027 10:44:01 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/applevisionpro/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>9 new games: Ported to AVP #1</title>
+      <link>https://www.reddit.com/r/AppleVisionPro/comments/1ycwzdb/9_new_games_ported_to_avp_1/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AppleVisionPro/comments/1ycwzdb/9_new_games_ported_to_avp_1/</guid>
+      <comments>https://www.reddit.com/r/AppleVisionPro/comments/1ycwzdb/9_new_games_ported_to_avp_1/</comments>
+      <pubDate>Fri, 04 Dec 2026 19:26:25 +0000</pubDate>
+      <dc:creator>u/trevorbilt</dc:creator>
+      <description>I'm Trevorbilt, the creator of Loose Papers, and I keep the AVP Ports Index, a list of every game port for AVP that I can find:
+
+https://github.com/edgytoast/avp-ports-index
+
+Every listing there has an install guide so you're not left guessing, and each port passes a safety check before it goes up. Because the index already knows when something new lands, I'm turning that into a roundup called Ported to AVP. It goes out every couple of weeks with only the new ports, each with a short write-up, a picture and a link to its source.
+
+Here's the first one, with nine games and three emulators:
+
+Metroid Prime in native VR (PrimedGun 2.0 by Nobbie and iChris4)
+
+Metroid Prime in native VR (PrimedGun 2.0 by Nobbie and iChris4)
+
+Parasite Eve, as a diorama on your table (Parasite AVP by A. Cervantez)
+
+Parasite Eve, as a diorama on your table (Parasite AVP by A. Cervantez)
+
+Breath of the Wild in first-person VR (SheikahVision by zlinoliver)
+
+Breath of the Wild in first-person VR (SheikahVision by zlinoliver)
+
+Cyberpunk 2077 in stereo VR (VXpro by Ag3497120)
+
+Cyberpunk 2077 in stereo VR (VXpro by Ag3497120)
+
+Vampire: The Masquerade, Bloodlines (Embrace by A. Cervantez)
+
+Vampire: The Masquerade, Bloodlines (Embrace by A. Cervantez)
+
+Quake, played with your bare hands (QuakeAVP by A. Cervantez)
+
+Quake, played with your bare hands (QuakeAVP by A. Cervantez)
+
+Jedi Outcast and Jedi Academy (JKXR by myMartek)
+
+Jedi Outcast and Jedi Academy (JKXR by myMartek)
+
+Celeste 64 (Mountain 64 by LowRiderXR, on TestFlight too)
+
+Celeste 64 (Mountain 64 by LowRiderXR, on TestFlight too)
+
+Tears of the Kingdom, in a window (MacNativeGames by ly05010419)
+
+Tears of the Kingdom, in a window (MacNativeGames by ly05010419)
+
+Emulators: Xbawks for Original Xbox and 720 for Xbox 360 (both by A. Cervantez), and Holofold for 3DS in real stereo 3D (zlinoliver)
+
+Emulators: Xbawks for Original Xbox and 720 for Xbox 360 (both by A. Cervantez), and Holofold for 3DS in real stereo 3D (zlinoliver)
+
+You'll need your own copy of each game. Huge thanks to the developers who did the real work. Know of a port I'm missing? Let me know!</description>
+      <content:encoded><![CDATA[<p>I&#x27;m Trevorbilt, the creator of Loose Papers, and I keep the AVP Ports Index, a list of every game port for AVP that I can find:</p>
+<p>https://github.com/edgytoast/avp-ports-index</p>
+<p>Every listing there has an install guide so you&#x27;re not left guessing, and each port passes a safety check before it goes up. Because the index already knows when something new lands, I&#x27;m turning that into a roundup called Ported to AVP. It goes out every couple of weeks with only the new ports, each with a short write-up, a picture and a link to its source.</p>
+<p>Here&#x27;s the first one, with nine games and three emulators:</p>
+<p>Metroid Prime in native VR (PrimedGun 2.0 by Nobbie and iChris4)</p>
+<p>Metroid Prime in native VR (PrimedGun 2.0 by Nobbie and iChris4)</p>
+<p>Parasite Eve, as a diorama on your table (Parasite AVP by A. Cervantez)</p>
+<p>Parasite Eve, as a diorama on your table (Parasite AVP by A. Cervantez)</p>
+<p>Breath of the Wild in first-person VR (SheikahVision by zlinoliver)</p>
+<p>Breath of the Wild in first-person VR (SheikahVision by zlinoliver)</p>
+<p>Cyberpunk 2077 in stereo VR (VXpro by Ag3497120)</p>
+<p>Cyberpunk 2077 in stereo VR (VXpro by Ag3497120)</p>
+<p>Vampire: The Masquerade, Bloodlines (Embrace by A. Cervantez)</p>
+<p>Vampire: The Masquerade, Bloodlines (Embrace by A. Cervantez)</p>
+<p>Quake, played with your bare hands (QuakeAVP by A. Cervantez)</p>
+<p>Quake, played with your bare hands (QuakeAVP by A. Cervantez)</p>
+<p>Jedi Outcast and Jedi Academy (JKXR by myMartek)</p>
+<p>Jedi Outcast and Jedi Academy (JKXR by myMartek)</p>
+<p>Celeste 64 (Mountain 64 by LowRiderXR, on TestFlight too)</p>
+<p>Celeste 64 (Mountain 64 by LowRiderXR, on TestFlight too)</p>
+<p>Tears of the Kingdom, in a window (MacNativeGames by ly05010419)</p>
+<p>Tears of the Kingdom, in a window (MacNativeGames by ly05010419)</p>
+<p>Emulators: Xbawks for Original Xbox and 720 for Xbox 360 (both by A. Cervantez), and Holofold for 3DS in real stereo 3D (zlinoliver)</p>
+<p>Emulators: Xbawks for Original Xbox and 720 for Xbox 360 (both by A. Cervantez), and Holofold for 3DS in real stereo 3D (zlinoliver)</p>
+<p>You&#x27;ll need your own copy of each game. Huge thanks to the developers who did the real work. Know of a port I&#x27;m missing? Let me know!</p>
+<p><a href="https://www.reddit.com/r/AppleVisionPro/comments/1ycwzdb/9_new_games_ported_to_avp_1/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I've compiled this week's worth of interesting news, reviews, findings in a visual page - Last Week in AVP #147</title>
+      <link>https://www.reddit.com/r/AppleVisionPro/comments/1ypy75d/ive_compiled_this_weeks_worth_of_interesting_news/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AppleVisionPro/comments/1ypy75d/ive_compiled_this_weeks_worth_of_interesting_news/</guid>
+      <comments>https://www.reddit.com/r/AppleVisionPro/comments/1ypy75d/ive_compiled_this_weeks_worth_of_interesting_news/</comments>
+      <pubDate>Mon, 21 Dec 2026 04:48:20 +0000</pubDate>
+      <dc:creator>u/NorthernFrostByte</dc:creator>
+      <description>Every week I compile a week's worth of interesting news, reviews, findings in a page that is visually pleasing and easy to digest without clicking all over. Full page with photos/videos/commentaries located here (free with no ads).
+
+Last Week in AVP #147: Apple Vision Pro Takes You to the Arctic in New Immersive Film, Enchanted Poster for Avengers: Doomsday in AVP, visionOS Running On a Mac and more!
+
+Apple Vision Pro takes you to the Arctic in new immersive film (source)
+
+Enchanted poster for Avengers: Doomsday on Apple Vision Pro (source)
+
+A little cube that flips through six versions of my school atrium (source)
+
+VR racing sim you can drive in Safari on Apple Vision Pro (source)
+
+Choral music - A Thrill of Hope is out on Apple Vision Pro (source)
+
+3D radio app that plays live radio (source)
+
+Hologram like AI assistant in Apple Vision Pro (source)
+
+Apple Vision Pro, running on a Mac. No Xcode required. (source)
+
+Immersive space inspired by Interstellar and the Mindfulness app on Vision Pro (source)
+
+Nura Spatial, a calligraphy app for the Apple Vision Pro (source)
+
+New app Memory Dive replays photos and memories (source)
+
+Quiet Space brings a glowing orb into your own room on Apple Vision Pro (source)
+
+New trailer “Deep Blue Sea” in spatial Apple Vision Pro format (source)
+
+Immersive study room for Apple Vision Pro (source)
+
+Apple Explores a Wrist-Activated HUD for Vision Pro Controllers (source)
+
+Hope you liked the list! Until next week 👋
+
+If you are an app developer and wishes to share your app with readers, feel free to DM me.</description>
+      <content:encoded><![CDATA[<p>Every week I compile a week&#x27;s worth of interesting news, reviews, findings in a page that is visually pleasing and easy to digest without clicking all over. Full page with photos/videos/commentaries located here (free with no ads).</p>
+<p>Last Week in AVP #147: Apple Vision Pro Takes You to the Arctic in New Immersive Film, Enchanted Poster for Avengers: Doomsday in AVP, visionOS Running On a Mac and more!</p>
+<p>Apple Vision Pro takes you to the Arctic in new immersive film (source)</p>
+<p>Enchanted poster for Avengers: Doomsday on Apple Vision Pro (source)</p>
+<p>A little cube that flips through six versions of my school atrium (source)</p>
+<p>VR racing sim you can drive in Safari on Apple Vision Pro (source)</p>
+<p>Choral music - A Thrill of Hope is out on Apple Vision Pro (source)</p>
+<p>3D radio app that plays live radio (source)</p>
+<p>Hologram like AI assistant in Apple Vision Pro (source)</p>
+<p>Apple Vision Pro, running on a Mac. No Xcode required. (source)</p>
+<p>Immersive space inspired by Interstellar and the Mindfulness app on Vision Pro (source)</p>
+<p>Nura Spatial, a calligraphy app for the Apple Vision Pro (source)</p>
+<p>New app Memory Dive replays photos and memories (source)</p>
+<p>Quiet Space brings a glowing orb into your own room on Apple Vision Pro (source)</p>
+<p>New trailer “Deep Blue Sea” in spatial Apple Vision Pro format (source)</p>
+<p>Immersive study room for Apple Vision Pro (source)</p>
+<p>Apple Explores a Wrist-Activated HUD for Vision Pro Controllers (source)</p>
+<p>Hope you liked the list! Until next week 👋</p>
+<p>If you are an app developer and wishes to share your app with readers, feel free to DM me.</p>
+<p><a href="https://www.reddit.com/r/AppleVisionPro/comments/1ypy75d/ive_compiled_this_weeks_worth_of_interesting_news/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Free pinball game!</title>
+      <link>https://www.reddit.com/r/AppleVisionPro/comments/1ytdzbr/free_pinball_game/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AppleVisionPro/comments/1ytdzbr/free_pinball_game/</guid>
+      <comments>https://www.reddit.com/r/AppleVisionPro/comments/1ytdzbr/free_pinball_game/</comments>
+      <pubDate>Fri, 25 Dec 2026 16:17:26 +0000</pubDate>
+      <dc:creator>u/EntertainmentFew3121</dc:creator>
+      <description>Hey everyone!I’ve been working on a pinball game for Apple Vision Pro called Pinball Loco, and thought I’d share it here.🎥 Gameplay video: https://youtu.be/8ahacicuPUY🍎 App Store: https://apps.apple.com/ca/app/pinball-loco-3d-arcade/id6847769364The idea is to take traditional arcade pinball and make it spatial. The tables sit on your floor, with ramps, tracks and crazy environments extending out into your actual room.There are currently 7 tables:
+
+🏴‍☠️ Kraken’s Gold – A pirate ship, skeleton cave, cannons and a whirlpool. (Free)
+
+🏴‍☠️ Kraken’s Gold – A pirate ship, skeleton cave, cannons and a whirlpool. (Free)
+
+🏖️ A pacific coast roadtrip table.
+
+🏖️ A pacific coast roadtrip table.
+
+🪐 A space-themed table
+
+🪐 A space-themed table
+
+🎡 A theme park Ferris wheel adventure.
+
+🎡 A theme park Ferris wheel adventure.
+
+🚇 A subway ride through a city.
+
+🚇 A subway ride through a city.
+
+🌋 A volcano to explore.
+
+🌋 A volcano to explore.
+
+🐘 An elephant and crocodile-themed adventure.
+
+🐘 An elephant and crocodile-themed adventure.
+
+Each table has its own objectives, music and high scores. Light up all the pictures on the playfield to trigger a special mode and really send things into chaos!How to play:You can use hand tracking to pinch the flippers, grab and pull back the plunger to launch the ball, and nudge the table.You can also use a keyboard or game controller. Personally, I recommend a connected game controller – it’s my favourite way to play and gives it a much more traditional arcade pinball feel.The first table, Kraken’s Gold, is free to play, with the other six available in the Loco Table Pack.I’m the developer, so I’d genuinely love to hear what other Vision Pro owners think. Feedback and suggestions are very welcome!Thanks for checking it out!</description>
+      <content:encoded><![CDATA[<p>Hey everyone!I’ve been working on a pinball game for Apple Vision Pro called Pinball Loco, and thought I’d share it here.🎥 Gameplay video: https://youtu.be/8ahacicuPUY🍎 App Store: https://apps.apple.com/ca/app/pinball-loco-3d-arcade/id6847769364The idea is to take traditional arcade pinball and make it spatial. The tables sit on your floor, with ramps, tracks and crazy environments extending out into your actual room.There are currently 7 tables:</p>
+<p>🏴‍☠️ Kraken’s Gold – A pirate ship, skeleton cave, cannons and a whirlpool. (Free)</p>
+<p>🏴‍☠️ Kraken’s Gold – A pirate ship, skeleton cave, cannons and a whirlpool. (Free)</p>
+<p>🏖️ A pacific coast roadtrip table.</p>
+<p>🏖️ A pacific coast roadtrip table.</p>
+<p>🪐 A space-themed table</p>
+<p>🪐 A space-themed table</p>
+<p>🎡 A theme park Ferris wheel adventure.</p>
+<p>🎡 A theme park Ferris wheel adventure.</p>
+<p>🚇 A subway ride through a city.</p>
+<p>🚇 A subway ride through a city.</p>
+<p>🌋 A volcano to explore.</p>
+<p>🌋 A volcano to explore.</p>
+<p>🐘 An elephant and crocodile-themed adventure.</p>
+<p>🐘 An elephant and crocodile-themed adventure.</p>
+<p>Each table has its own objectives, music and high scores. Light up all the pictures on the playfield to trigger a special mode and really send things into chaos!How to play:You can use hand tracking to pinch the flippers, grab and pull back the plunger to launch the ball, and nudge the table.You can also use a keyboard or game controller. Personally, I recommend a connected game controller – it’s my favourite way to play and gives it a much more traditional arcade pinball feel.The first table, Kraken’s Gold, is free to play, with the other six available in the Loco Table Pack.I’m the developer, so I’d genuinely love to hear what other Vision Pro owners think. Feedback and suggestions are very welcome!Thanks for checking it out!</p>
+<p><a href="https://www.reddit.com/r/AppleVisionPro/comments/1ytdzbr/free_pinball_game/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Real 3D Manhattan rising out of my dining table, then Barcelona, then one pinch and I'm flying between the skyscrapers 🤯 (Earth3d for Vision Pro, $7.99 once, no subscription)</title>
+      <link>https://www.reddit.com/r/AppleVisionPro/comments/1ym2nua/real_3d_manhattan_rising_out_of_my_dining_table/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AppleVisionPro/comments/1ym2nua/real_3d_manhattan_rising_out_of_my_dining_table/</guid>
+      <comments>https://www.reddit.com/r/AppleVisionPro/comments/1ym2nua/real_3d_manhattan_rising_out_of_my_dining_table/</comments>
+      <pubDate>Wed, 16 Dec 2026 06:20:54 +0000</pubDate>
+      <dc:creator>u/steffan_</dc:creator>
+      <description>🌍 Earth3d is a 3D world map built on photorealistic 3D city data: real buildings, bridges and mountains, not flat satellite photos.
+
+🪑 Table mode: the city spreads across your real table and stays anchored to it, so you can walk around it and lean in.
+
+🚶 Floor mode: a whole neighborhood laid out on your floor.
+
+🌌 Full immersion: your room fades away and you're standing inside the 3D city itself.
+
+🔎 Search any address, or spin the globe and zoom from space down to one street.
+
+💸 $7.99 once. No subscription, no trial, everything included.
+
+🎄 Just got a Vision Pro for the holidays? This is the one I show people first.
+
+🎥 Short clip of the same capture (Manhattan, then Barcelona): https://youtube.com/shorts/v_xV8crT6pQ
+
+👋 Solo dev here. Which city should I fly to in the next video?
+
+https://apps.apple.com/app/id6821861543?ct=reddit-avp2-e3d</description>
+      <content:encoded><![CDATA[<p>🌍 Earth3d is a 3D world map built on photorealistic 3D city data: real buildings, bridges and mountains, not flat satellite photos.</p>
+<p>🪑 Table mode: the city spreads across your real table and stays anchored to it, so you can walk around it and lean in.</p>
+<p>🚶 Floor mode: a whole neighborhood laid out on your floor.</p>
+<p>🌌 Full immersion: your room fades away and you&#x27;re standing inside the 3D city itself.</p>
+<p>🔎 Search any address, or spin the globe and zoom from space down to one street.</p>
+<p>💸 $7.99 once. No subscription, no trial, everything included.</p>
+<p>🎄 Just got a Vision Pro for the holidays? This is the one I show people first.</p>
+<p>🎥 Short clip of the same capture (Manhattan, then Barcelona): https://youtube.com/shorts/v_xV8crT6pQ</p>
+<p>👋 Solo dev here. Which city should I fly to in the next video?</p>
+<p>https://apps.apple.com/app/id6821861543?ct=reddit-avp2-e3d</p>
+<p><a href="https://www.reddit.com/r/AppleVisionPro/comments/1ym2nua/real_3d_manhattan_rising_out_of_my_dining_table/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hogwart’s Great Hall Surprise Virtual Environment!</title>
+      <link>https://www.reddit.com/r/AppleVisionPro/comments/1ytdhsh/hogwarts_great_hall_surprise_virtual_environment/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AppleVisionPro/comments/1ytdhsh/hogwarts_great_hall_surprise_virtual_environment/</guid>
+      <comments>https://www.reddit.com/r/AppleVisionPro/comments/1ytdhsh/hogwarts_great_hall_surprise_virtual_environment/</comments>
+      <pubDate>Fri, 25 Dec 2026 15:53:31 +0000</pubDate>
+      <dc:creator>u/First-You9354</dc:creator>
+      <description>What a great experience watching the HBO Harry Potter episodes on the Vision Pro!</description>
+      <content:encoded><![CDATA[<p>What a great experience watching the HBO Harry Potter episodes on the Vision Pro!</p>
+<p><a href="https://www.reddit.com/r/AppleVisionPro/comments/1ytdhsh/hogwarts_great_hall_surprise_virtual_environment/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>We just released the biggest update to our Vision Pro game: new effects, new menus, boss fights and co-op in the same room</title>
+      <link>https://www.reddit.com/r/AppleVisionPro/comments/1ys2h1g/we_just_released_the_biggest_update_to_our_vision/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AppleVisionPro/comments/1ys2h1g/we_just_released_the_biggest_update_to_our_vision/</guid>
+      <comments>https://www.reddit.com/r/AppleVisionPro/comments/1ys2h1g/we_just_released_the_biggest_update_to_our_vision/</comments>
+      <pubDate>Wed, 23 Dec 2026 19:53:43 +0000</pubDate>
+      <dc:creator>u/Late_Armadillo714</dc:creator>
+      <description>Hi! I'm one of the four people making I'm Wizard. Portals open on your walls, monsters climb out and you fight them with your hands.
+
+We put a lot of work into Season 1 and I'm really proud of how it came out.
+
+https://youtu.be/Y493I5k8IKg?si=JqwrI_BsVUN3rPSW
+
+What's new:
+
+• New effects. Ice grows over a monster when you freeze it, it burns up in sparks when you beat it, and golden rings spin around it when it's stunned
+
+• New portals. They burn through your wall, and there are stars on the other side
+
+• Knock a monster into your real wall and it goes splat. Miss, and your shot leaves a mark there
+
+• All the menus are new too. They're light glass now, and the Play button glows like our portals
+
+• Boss fights on waves 10 and 20. The boss has a shield, makes copies of itself, covers the floor with lava and runs away on wave 10
+
+• Co-op for two in the same room
+
+• Plus a Weekly League and 38 achievements
+
+My favorite part is still the monsters' faces when they shoot at you from across the room.
+
+I hope you have fun with it! We have a lot in the works and even more ideas. If you want to support us, play the game and leave a review on the App Store. For a team this small it really matters.
+
+https://apps.apple.com/us/app/im-wizard-magic-combat-game/id6747723768</description>
+      <content:encoded><![CDATA[<p>Hi! I&#x27;m one of the four people making I&#x27;m Wizard. Portals open on your walls, monsters climb out and you fight them with your hands.</p>
+<p>We put a lot of work into Season 1 and I&#x27;m really proud of how it came out.</p>
+<p>https://youtu.be/Y493I5k8IKg?si=JqwrI_BsVUN3rPSW</p>
+<p>What&#x27;s new:</p>
+<p>• New effects. Ice grows over a monster when you freeze it, it burns up in sparks when you beat it, and golden rings spin around it when it&#x27;s stunned</p>
+<p>• New portals. They burn through your wall, and there are stars on the other side</p>
+<p>• Knock a monster into your real wall and it goes splat. Miss, and your shot leaves a mark there</p>
+<p>• All the menus are new too. They&#x27;re light glass now, and the Play button glows like our portals</p>
+<p>• Boss fights on waves 10 and 20. The boss has a shield, makes copies of itself, covers the floor with lava and runs away on wave 10</p>
+<p>• Co-op for two in the same room</p>
+<p>• Plus a Weekly League and 38 achievements</p>
+<p>My favorite part is still the monsters&#x27; faces when they shoot at you from across the room.</p>
+<p>I hope you have fun with it! We have a lot in the works and even more ideas. If you want to support us, play the game and leave a review on the App Store. For a team this small it really matters.</p>
+<p>https://apps.apple.com/us/app/im-wizard-magic-combat-game/id6747723768</p>
+<p><a href="https://www.reddit.com/r/AppleVisionPro/comments/1ys2h1g/we_just_released_the_biggest_update_to_our_vision/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Just bought a used M2 512GB AVP on eBay</title>
+      <link>https://www.reddit.com/r/AppleVisionPro/comments/1yyf6mr/just_bought_a_used_m2_512gb_avp_on_ebay/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AppleVisionPro/comments/1yyf6mr/just_bought_a_used_m2_512gb_avp_on_ebay/</guid>
+      <comments>https://www.reddit.com/r/AppleVisionPro/comments/1yyf6mr/just_bought_a_used_m2_512gb_avp_on_ebay/</comments>
+      <pubDate>Thu, 31 Dec 2026 21:59:09 +0000</pubDate>
+      <dc:creator>u/mac1diot</dc:creator>
+      <description>I have been super interested in the AVP for some time. I have a quest 3 that I will keep around for gaming and I had an XREAL Aura that I had planned on using for work and content consumption but Android XR is TERRIBLE as someone who is used to the Apple Ecosystem. (I’ve been exclusively Apple since I bought my first Macintosh LC II in the early 90s)
+
+I was able to sell my Aura on eBay and got a good looking used AVP for what I sold my Aura for, actually made a little money on that sale. Now I play the waiting game for it to ship, but I wanted to get advice from this subreddit on what an AVP newbie should know about it.
+
+I plan on using it for media consumption and working from home and maybe some light gaming. I am most excited about higher quality screens. TIA!</description>
+      <content:encoded><![CDATA[<p>I have been super interested in the AVP for some time. I have a quest 3 that I will keep around for gaming and I had an XREAL Aura that I had planned on using for work and content consumption but Android XR is TERRIBLE as someone who is used to the Apple Ecosystem. (I’ve been exclusively Apple since I bought my first Macintosh LC II in the early 90s)</p>
+<p>I was able to sell my Aura on eBay and got a good looking used AVP for what I sold my Aura for, actually made a little money on that sale. Now I play the waiting game for it to ship, but I wanted to get advice from this subreddit on what an AVP newbie should know about it.</p>
+<p>I plan on using it for media consumption and working from home and maybe some light gaming. I am most excited about higher quality screens. TIA!</p>
+<p><a href="https://www.reddit.com/r/AppleVisionPro/comments/1yyf6mr/just_bought_a_used_m2_512gb_avp_on_ebay/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I've compiled this week's worth of interesting news, reviews, findings in a visual page - Last Week in AVP #146</title>
+      <link>https://www.reddit.com/r/AppleVisionPro/comments/1ykema1/ive_compiled_this_weeks_worth_of_interesting_news/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AppleVisionPro/comments/1ykema1/ive_compiled_this_weeks_worth_of_interesting_news/</guid>
+      <comments>https://www.reddit.com/r/AppleVisionPro/comments/1ykema1/ive_compiled_this_weeks_worth_of_interesting_news/</comments>
+      <pubDate>Mon, 14 Dec 2026 05:01:50 +0000</pubDate>
+      <dc:creator>u/NorthernFrostByte</dc:creator>
+      <description>Every week I compile a week's worth of interesting news, reviews, findings in a page that is visually pleasing and easy to digest without clicking all over. Full page with photos/videos/commentaries located here (free with no ads).
+
+Last Week in AVP #146: YouTube Now Supports Spatial Videos Shot on iPhone and Apple Vision Pro, Turn NASA’s Stunning Roman Images Into Your Own Vision Pro Environments and more!
+
+YouTube now supports spatial videos shot on iPhone and Apple Vision Pro (source)
+
+Turn NASA’s stunning Roman images into your own Vision Pro Environments (source)
+
+Digital layer over reality on Apple Vision Pro (source)
+
+Virtual keyboard teacher app on Apple Vision Pro (source)
+
+Zoom from space down to a single street (source)
+
+Explore Cat’s Eye Nebula in Venture to Space on Apple Vision Pro (source)
+
+Envoys of Mankind, a documentary for Apple Vision Pro, from Apollo to Artemis II (source)
+
+Full walkable model of a home running REALTIME on Apple Vision Pro (source)
+
+A toy island airport on my table (source)
+
+iPhone spatial video (MV-HEVC) now works on YouTube directly (source)
+
+Use your own videos to step out and stand as a Hologram (source)
+
+Apple released a Navigation Mesh sample for visionOS (source)
+
+New fingerboard game in development for AVP (source)
+
+Apple’s Camera Calibration Patent Targets a Reliability Problem for Vision Pro and Smartglasses (source)
+
+Apple Patents Miniature Shape Memory Alloy Technology for Next-Generation Vision Pro and Smart Glass (source)
+
+Hope you liked the list! Until next week 👋
+
+If you are an app developer and wishes to share your app with readers, feel free to DM me.</description>
+      <content:encoded><![CDATA[<p>Every week I compile a week&#x27;s worth of interesting news, reviews, findings in a page that is visually pleasing and easy to digest without clicking all over. Full page with photos/videos/commentaries located here (free with no ads).</p>
+<p>Last Week in AVP #146: YouTube Now Supports Spatial Videos Shot on iPhone and Apple Vision Pro, Turn NASA’s Stunning Roman Images Into Your Own Vision Pro Environments and more!</p>
+<p>YouTube now supports spatial videos shot on iPhone and Apple Vision Pro (source)</p>
+<p>Turn NASA’s stunning Roman images into your own Vision Pro Environments (source)</p>
+<p>Digital layer over reality on Apple Vision Pro (source)</p>
+<p>Virtual keyboard teacher app on Apple Vision Pro (source)</p>
+<p>Zoom from space down to a single street (source)</p>
+<p>Explore Cat’s Eye Nebula in Venture to Space on Apple Vision Pro (source)</p>
+<p>Envoys of Mankind, a documentary for Apple Vision Pro, from Apollo to Artemis II (source)</p>
+<p>Full walkable model of a home running REALTIME on Apple Vision Pro (source)</p>
+<p>A toy island airport on my table (source)</p>
+<p>iPhone spatial video (MV-HEVC) now works on YouTube directly (source)</p>
+<p>Use your own videos to step out and stand as a Hologram (source)</p>
+<p>Apple released a Navigation Mesh sample for visionOS (source)</p>
+<p>New fingerboard game in development for AVP (source)</p>
+<p>Apple’s Camera Calibration Patent Targets a Reliability Problem for Vision Pro and Smartglasses (source)</p>
+<p>Apple Patents Miniature Shape Memory Alloy Technology for Next-Generation Vision Pro and Smart Glass (source)</p>
+<p>Hope you liked the list! Until next week 👋</p>
+<p>If you are an app developer and wishes to share your app with readers, feel free to DM me.</p>
+<p><a href="https://www.reddit.com/r/AppleVisionPro/comments/1ykema1/ive_compiled_this_weeks_worth_of_interesting_news/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Loose Papers 2.0 for Christmas: Free to Try and Discounted</title>
+      <link>https://www.reddit.com/r/AppleVisionPro/comments/1yt0mmn/loose_papers_20_for_christmas_free_to_try_and/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AppleVisionPro/comments/1yt0mmn/loose_papers_20_for_christmas_free_to_try_and/</guid>
+      <comments>https://www.reddit.com/r/AppleVisionPro/comments/1yt0mmn/loose_papers_20_for_christmas_free_to_try_and/</comments>
+      <pubDate>Fri, 25 Dec 2026 02:02:43 +0000</pubDate>
+      <dc:creator>u/trevorbilt</dc:creator>
+      <description>Porting Simpsons Hit &amp; Run to AVP taught me how to fix window depth slicing off the book in a way I couldn't control, and it's one of my favorite features in Loose Papers 2.0. My other favorite part is that it brings Loose Papers to iPhone, iPad, and Duo devices with iCloud sync at no additional charge.
+
+The shelf received a lot of love too. Covers more readily face you, ornaments can be placed between books (incl. custom ornaments e.g., from Sketchfab). I think it's the best bookshelf on AVP, but I also made the thing.
+
+Honorable feature mentions:
+
+The app is now free to try with three free hours of reading across any book with Alice in Wonderland given free for life. From there, $1.99/3mo or $8.99 for Lifetime (raises to $12.99 Feb 1, 2027).
+
+The app is now free to try with three free hours of reading across any book with Alice in Wonderland given free for life. From there, $1.99/3mo or $8.99 for Lifetime (raises to $12.99 Feb 1, 2027).
+
+You can now ask the book questions using on-device Apple Intelligence, spoiler-free!
+
+You can now ask the book questions using on-device Apple Intelligence, spoiler-free!
+
+1,537 beautiful, free eBooks curtesy of Standard Ebooks available right in the app.
+
+1,537 beautiful, free eBooks curtesy of Standard Ebooks available right in the app.
+
+Due to performance enhancements on the page deformation, you can now riffle the book just like in real life. This is the most technically impressive part of 2.0 in my humble opinion.
+
+Due to performance enhancements on the page deformation, you can now riffle the book just like in real life. This is the most technically impressive part of 2.0 in my humble opinion.
+
+If you passed on it before, I'd love for you to give it another look and tell me what you think! Not yet available in EU countries or mainland China.</description>
+      <content:encoded><![CDATA[<p>Porting Simpsons Hit &amp; Run to AVP taught me how to fix window depth slicing off the book in a way I couldn&#x27;t control, and it&#x27;s one of my favorite features in Loose Papers 2.0. My other favorite part is that it brings Loose Papers to iPhone, iPad, and Duo devices with iCloud sync at no additional charge.</p>
+<p>The shelf received a lot of love too. Covers more readily face you, ornaments can be placed between books (incl. custom ornaments e.g., from Sketchfab). I think it&#x27;s the best bookshelf on AVP, but I also made the thing.</p>
+<p>Honorable feature mentions:</p>
+<p>The app is now free to try with three free hours of reading across any book with Alice in Wonderland given free for life. From there, $1.99/3mo or $8.99 for Lifetime (raises to $12.99 Feb 1, 2027).</p>
+<p>The app is now free to try with three free hours of reading across any book with Alice in Wonderland given free for life. From there, $1.99/3mo or $8.99 for Lifetime (raises to $12.99 Feb 1, 2027).</p>
+<p>You can now ask the book questions using on-device Apple Intelligence, spoiler-free!</p>
+<p>You can now ask the book questions using on-device Apple Intelligence, spoiler-free!</p>
+<p>1,537 beautiful, free eBooks curtesy of Standard Ebooks available right in the app.</p>
+<p>1,537 beautiful, free eBooks curtesy of Standard Ebooks available right in the app.</p>
+<p>Due to performance enhancements on the page deformation, you can now riffle the book just like in real life. This is the most technically impressive part of 2.0 in my humble opinion.</p>
+<p>Due to performance enhancements on the page deformation, you can now riffle the book just like in real life. This is the most technically impressive part of 2.0 in my humble opinion.</p>
+<p>If you passed on it before, I&#x27;d love for you to give it another look and tell me what you think! Not yet available in EU countries or mainland China.</p>
+<p><a href="https://www.reddit.com/r/AppleVisionPro/comments/1yt0mmn/loose_papers_20_for_christmas_free_to_try_and/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dive Legends - Free Scuba Diving app !</title>
+      <link>https://www.reddit.com/r/AppleVisionPro/comments/1ynzawm/dive_legends_free_scuba_diving_app/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AppleVisionPro/comments/1ynzawm/dive_legends_free_scuba_diving_app/</guid>
+      <comments>https://www.reddit.com/r/AppleVisionPro/comments/1ynzawm/dive_legends_free_scuba_diving_app/</comments>
+      <pubDate>Fri, 18 Dec 2026 16:12:48 +0000</pubDate>
+      <dc:creator>u/EntertainmentFew3121</dc:creator>
+      <description>I wanted to let you know about a diving game I've been working on.  It's called Dive Legends.
+
+Get it on the App Store | Watch the trailer
+
+You pick a dive site on a globe in your living room, step off the boat and swim by sweeping your arms. Ever since the first prototype, I've felt it captures that special feeling you get on a real dive, when you drop below the surface and there's a whole other world down there. We see beautiful coral, the multitude of different types of fish.  It's extremely relaxing.
+
+The crazy thing is, I've been building this on my own for the last 3 months and it came out on Wednesday, exactly the same day as another diving game. So I guess it's a good week for diving!  What are the odds - it must be a million to one.  ( I have to admit feeling a little gut punch as I was so excited to show it off and then this other excellent app came out and just pipped me to it ).   Anyway, I still wanted to show it off, and it is free so there's no barrier to entry.
+
+The Great Barrier Reef is free, and you can dive it as much as you want. There are 6 more dive sites if you want them, and one purchase gets you all 6.
+
+I'd love to know how the swimming feels to you, and which dive site I should add next.</description>
+      <content:encoded><![CDATA[<p>I wanted to let you know about a diving game I&#x27;ve been working on.  It&#x27;s called Dive Legends.</p>
+<p>Get it on the App Store | Watch the trailer</p>
+<p>You pick a dive site on a globe in your living room, step off the boat and swim by sweeping your arms. Ever since the first prototype, I&#x27;ve felt it captures that special feeling you get on a real dive, when you drop below the surface and there&#x27;s a whole other world down there. We see beautiful coral, the multitude of different types of fish.  It&#x27;s extremely relaxing.</p>
+<p>The crazy thing is, I&#x27;ve been building this on my own for the last 3 months and it came out on Wednesday, exactly the same day as another diving game. So I guess it&#x27;s a good week for diving!  What are the odds - it must be a million to one.  ( I have to admit feeling a little gut punch as I was so excited to show it off and then this other excellent app came out and just pipped me to it ).   Anyway, I still wanted to show it off, and it is free so there&#x27;s no barrier to entry.</p>
+<p>The Great Barrier Reef is free, and you can dive it as much as you want. There are 6 more dive sites if you want them, and one purchase gets you all 6.</p>
+<p>I&#x27;d love to know how the swimming feels to you, and which dive site I should add next.</p>
+<p><a href="https://www.reddit.com/r/AppleVisionPro/comments/1ynzawm/dive_legends_free_scuba_diving_app/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

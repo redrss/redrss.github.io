@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/Python: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/Python/top/?t=month</link>
+    <description>The highest-scoring posts on r/Python over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/Python</category>
+    <lastBuildDate>Sat, 02 Jan 2027 12:57:50 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/python/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Is Pandas still your first choice for data manipulation?</title>
+      <link>https://www.reddit.com/r/Python/comments/1yfbyv9/is_pandas_still_your_first_choice_for_data/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Python/comments/1yfbyv9/is_pandas_still_your_first_choice_for_data/</guid>
+      <comments>https://www.reddit.com/r/Python/comments/1yfbyv9/is_pandas_still_your_first_choice_for_data/</comments>
+      <pubDate>Mon, 07 Dec 2026 19:18:50 +0000</pubDate>
+      <dc:creator>u/Square-Designer7807</dc:creator>
+      <category>Discussion</category>
+      <description>Polars seems to be getting more attention lately, especially for performance.
+
+For those who've used both, was switching actually worth it?
+
+Or is Pandas still good enough for most real-world workloads?</description>
+      <content:encoded><![CDATA[<p>Polars seems to be getting more attention lately, especially for performance.</p>
+<p>For those who&#x27;ve used both, was switching actually worth it?</p>
+<p>Or is Pandas still good enough for most real-world workloads?</p>
+<p><a href="https://www.reddit.com/r/Python/comments/1yfbyv9/is_pandas_still_your_first_choice_for_data/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Exception.add_note() deserves more attention than it gets</title>
+      <link>https://www.reddit.com/r/Python/comments/1ysoyn4/exceptionadd_note_deserves_more_attention_than_it/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Python/comments/1ysoyn4/exceptionadd_note_deserves_more_attention_than_it/</guid>
+      <comments>https://www.reddit.com/r/Python/comments/1ysoyn4/exceptionadd_note_deserves_more_attention_than_it/</comments>
+      <pubDate>Thu, 24 Dec 2026 16:03:38 +0000</pubDate>
+      <dc:creator>u/shepardlinen</dc:creator>
+      <category>Discussion</category>
+      <description>I've been using add_note() in a data processing pipeline recently and I'm surprised I don't see it used more often.
+
+Previously, if something failed deep inside a library while processing a directory of CSV files, I'd either get a traceback with no indication of which file caused the problem or end up wrapping exceptions just to include the filename.
+
+Now I can attach the filename at one level, the record number at another, and let the original exception propagate.
+
+The calling code can still catch the original exception type, and I get the context I actually need when something breaks.
+
+It's been available since 3.11, yet I rarely encounter it in other people's code.
+
+I particularly like that the function responsible for parsing a value doesn't need to know anything about the file it came from just to produce a useful error message.</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve been using add_note() in a data processing pipeline recently and I&#x27;m surprised I don&#x27;t see it used more often.</p>
+<p>Previously, if something failed deep inside a library while processing a directory of CSV files, I&#x27;d either get a traceback with no indication of which file caused the problem or end up wrapping exceptions just to include the filename.</p>
+<p>Now I can attach the filename at one level, the record number at another, and let the original exception propagate.</p>
+<p>The calling code can still catch the original exception type, and I get the context I actually need when something breaks.</p>
+<p>It&#x27;s been available since 3.11, yet I rarely encounter it in other people&#x27;s code.</p>
+<p>I particularly like that the function responsible for parsing a value doesn&#x27;t need to know anything about the file it came from just to produce a useful error message.</p>
+<p><a href="https://www.reddit.com/r/Python/comments/1ysoyn4/exceptionadd_note_deserves_more_attention_than_it/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Django co-creator Simon Willison on Python's future when agents write the code, the pull toward Go</title>
+      <link>https://www.reddit.com/r/Python/comments/1yllhuh/django_cocreator_simon_willison_on_pythons_future/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Python/comments/1yllhuh/django_cocreator_simon_willison_on_pythons_future/</guid>
+      <comments>https://www.reddit.com/r/Python/comments/1yllhuh/django_cocreator_simon_willison_on_pythons_future/</comments>
+      <pubDate>Tue, 15 Dec 2026 17:09:21 +0000</pubDate>
+      <dc:creator>u/miabajic</dc:creator>
+      <category>News</category>
+      <description>Hi everyone! In my free time I host Behind the Commit, a video podcast where I talk to open-source maintainers, and ever since Armin Ronacher told me on the show that agents write better Go than Python, I wanted to ask Simon Willison (Django co-creator, PSF board member) where that leaves Python.
+
+His worry is performance. People picked Python over Rust or Go because it was nicer to write and read, and they accepted the speed cost. If nobody reads the code, an agent can write you the Go version and you get the performance too. He already runs Go in production that agents wrote for him (he reviewed it). But he doesn't think it ends with everyone rewriting their Python, and he hopes agents end up making Python and Django themselves faster, because optimising against a benchmark is something they are very good at.
+
+What's in it:- Performance as the biggest risk for Django and Python 15:16- Should new languages be designed for agents instead of people? 17:34- Only about 5% of his code is handwritten now, and why even tiny changes go through an agent 3:21- Coding from his phone on a dog walk, with his laptop reachable over Tailscale 4:33- AI pull requests on his 436 PyPI packages 20:05
+
+He put it like this: "I still believe that code is a communication between the computer and the human beings."
+
+He went further on languages only agents can read and called the idea "just irresponsible and unnecessary". His guess is that human readability might matter more from now on, not less.
+
+I'm curious if anyone here has acutally been asked to move a service from Python to Go or Rust because "the agent writes it anyway". Or is that still just talk?
+
+Also, I'm always happy to receive feedback how you like it and how to make those more useful. :)
+
+Here's the episode if you'd like to watch: https://youtu.be/oWF_G5O8Z2I :)</description>
+      <content:encoded><![CDATA[<p>Hi everyone! In my free time I host Behind the Commit, a video podcast where I talk to open-source maintainers, and ever since Armin Ronacher told me on the show that agents write better Go than Python, I wanted to ask Simon Willison (Django co-creator, PSF board member) where that leaves Python.</p>
+<p>His worry is performance. People picked Python over Rust or Go because it was nicer to write and read, and they accepted the speed cost. If nobody reads the code, an agent can write you the Go version and you get the performance too. He already runs Go in production that agents wrote for him (he reviewed it). But he doesn&#x27;t think it ends with everyone rewriting their Python, and he hopes agents end up making Python and Django themselves faster, because optimising against a benchmark is something they are very good at.</p>
+<p>What&#x27;s in it:- Performance as the biggest risk for Django and Python 15:16- Should new languages be designed for agents instead of people? 17:34- Only about 5% of his code is handwritten now, and why even tiny changes go through an agent 3:21- Coding from his phone on a dog walk, with his laptop reachable over Tailscale 4:33- AI pull requests on his 436 PyPI packages 20:05</p>
+<p>He put it like this: &quot;I still believe that code is a communication between the computer and the human beings.&quot;</p>
+<p>He went further on languages only agents can read and called the idea &quot;just irresponsible and unnecessary&quot;. His guess is that human readability might matter more from now on, not less.</p>
+<p>I&#x27;m curious if anyone here has acutally been asked to move a service from Python to Go or Rust because &quot;the agent writes it anyway&quot;. Or is that still just talk?</p>
+<p>Also, I&#x27;m always happy to receive feedback how you like it and how to make those more useful. :)</p>
+<p>Here&#x27;s the episode if you&#x27;d like to watch: https://youtu.be/oWF_G5O8Z2I :)</p>
+<p><a href="https://www.reddit.com/r/Python/comments/1yllhuh/django_cocreator_simon_willison_on_pythons_future/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>FastAPI now supports MCP (powered by FastMCP)</title>
+      <link>https://www.reddit.com/r/Python/comments/1yvkpc1/fastapi_now_supports_mcp_powered_by_fastmcp/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Python/comments/1yvkpc1/fastapi_now_supports_mcp_powered_by_fastmcp/</guid>
+      <comments>https://www.reddit.com/r/Python/comments/1yvkpc1/fastapi_now_supports_mcp_powered_by_fastmcp/</comments>
+      <pubDate>Mon, 28 Dec 2026 12:41:02 +0000</pubDate>
+      <dc:creator>u/tiangolo</dc:creator>
+      <category>News</category>
+      <description>Cross-posting from r/FastAPI as I thought it could be relevant to Python folks in general as I see it was quite well received.
+
+Check the new docs: https://fastapi.tiangolo.com/tutorial/mcp/
+
+In short:
+
+from fastapi import FastAPI
+
+app = FastAPI()
+mcp = app.mcp()
+
+stock = {"plumbus": 5, "portal-gun": 2}
+
+
+@mcp.tool
+def get_stock(item: str) -&gt; int:
+    """Get the number of units of an item in stock."""
+    return stock.get(item, 0)</description>
+      <content:encoded><![CDATA[<p>Cross-posting from r/FastAPI as I thought it could be relevant to Python folks in general as I see it was quite well received.</p>
+<p>Check the new docs: https://fastapi.tiangolo.com/tutorial/mcp/</p>
+<p>In short:</p>
+<p>from fastapi import FastAPI</p>
+<p>app = FastAPI()
+mcp = app.mcp()</p>
+<p>stock = {&quot;plumbus&quot;: 5, &quot;portal-gun&quot;: 2}</p>
+<p>@mcp.tool
+def get_stock(item: str) -&gt; int:
+    &quot;&quot;&quot;Get the number of units of an item in stock.&quot;&quot;&quot;
+    return stock.get(item, 0)</p>
+<p><a href="https://www.reddit.com/r/Python/comments/1yvkpc1/fastapi_now_supports_mcp_powered_by_fastmcp/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>SciPy 2.0 release candidate: Array API support enabled by default</title>
+      <link>https://www.reddit.com/r/Python/comments/1ypknbl/scipy_20_release_candidate_array_api_support/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Python/comments/1ypknbl/scipy_20_release_candidate_array_api_support/</guid>
+      <comments>https://www.reddit.com/r/Python/comments/1ypknbl/scipy_20_release_candidate_array_api_support/</comments>
+      <pubDate>Sun, 20 Dec 2026 17:54:56 +0000</pubDate>
+      <dc:creator>u/Balance-</dc:creator>
+      <category>News</category>
+      <description>SciPy 2.0 is coming!
+
+It expands Array API support (now enabled by default), improves compatibility with alternative array backends, and delivers performance improvements across linear algebra, interpolation, optimization, signal processing, and statistics.
+
+It expands Array API support (now enabled by default), improves compatibility with alternative array backends, and delivers performance improvements across linear algebra, interpolation, optimization, signal processing, and statistics.
+
+It introduces the biteopt global optimizer, new mathematical and statistical functions, and more efficient spline algorithms.
+
+It introduces the biteopt global optimizer, new mathematical and statistical functions, and more efficient spline algorithms.
+
+Breaking changes include stricter input validation, the deprecation of sparse matrix classes in favor of sparse arrays, and the removal of legacy modules such as scipy.misc and scipy.odr.
+
+Breaking changes include stricter input validation, the deprecation of sparse matrix classes in favor of sparse arrays, and the removal of legacy modules such as scipy.misc and scipy.odr.
+
+SciPy 2.0 requires Python 3.12–3.15 and NumPy 2.0 or later.
+
+SciPy 2.0 requires Python 3.12–3.15 and NumPy 2.0 or later.
+
+A release candidate is available here: https://github.com/scipy/scipy/releases/tag/v2.0.0rc1</description>
+      <content:encoded><![CDATA[<p>SciPy 2.0 is coming!</p>
+<p>It expands Array API support (now enabled by default), improves compatibility with alternative array backends, and delivers performance improvements across linear algebra, interpolation, optimization, signal processing, and statistics.</p>
+<p>It expands Array API support (now enabled by default), improves compatibility with alternative array backends, and delivers performance improvements across linear algebra, interpolation, optimization, signal processing, and statistics.</p>
+<p>It introduces the biteopt global optimizer, new mathematical and statistical functions, and more efficient spline algorithms.</p>
+<p>It introduces the biteopt global optimizer, new mathematical and statistical functions, and more efficient spline algorithms.</p>
+<p>Breaking changes include stricter input validation, the deprecation of sparse matrix classes in favor of sparse arrays, and the removal of legacy modules such as scipy.misc and scipy.odr.</p>
+<p>Breaking changes include stricter input validation, the deprecation of sparse matrix classes in favor of sparse arrays, and the removal of legacy modules such as scipy.misc and scipy.odr.</p>
+<p>SciPy 2.0 requires Python 3.12–3.15 and NumPy 2.0 or later.</p>
+<p>SciPy 2.0 requires Python 3.12–3.15 and NumPy 2.0 or later.</p>
+<p>A release candidate is available here: https://github.com/scipy/scipy/releases/tag/v2.0.0rc1</p>
+<p><a href="https://www.reddit.com/r/Python/comments/1ypknbl/scipy_20_release_candidate_array_api_support/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>PEP 440 Specifiers: A messy abstraction that took &gt; 11 years to implement correctly</title>
+      <link>https://www.reddit.com/r/Python/comments/1yg3dpf/pep_440_specifiers_a_messy_abstraction_that_took/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Python/comments/1yg3dpf/pep_440_specifiers_a_messy_abstraction_that_took/</guid>
+      <comments>https://www.reddit.com/r/Python/comments/1yg3dpf/pep_440_specifiers_a_messy_abstraction_that_took/</comments>
+      <pubDate>Tue, 08 Dec 2026 17:43:06 +0000</pubDate>
+      <dc:creator>u/zurtex</dc:creator>
+      <category>Discussion</category>
+      <description>Did you know that in Python packaging the version 1.0rc1 doesn't match the specifier &lt;1.0, even though the 1.0rc1 is less than 1.0? Or that ==1.0 can match versions other than 1.0?
+
+I'm a pip and packaging maintainer, and I've spent the last couple of years going of the version specifier spec with a fine tooth comb to make sure things are implemented correctly, so we can build more advanced objects and smarter algorithms on top of them.
+
+I deiced to write up a blog post on one particular aspect: https://notatallshaw.dev/specifiers/
+
+The tl;dr is: “complexity is bad”, so try to avoid putting it on core building block abstractions. But if anyone has any questions I would be happy to answer.</description>
+      <content:encoded><![CDATA[<p>Did you know that in Python packaging the version 1.0rc1 doesn&#x27;t match the specifier &lt;1.0, even though the 1.0rc1 is less than 1.0? Or that ==1.0 can match versions other than 1.0?</p>
+<p>I&#x27;m a pip and packaging maintainer, and I&#x27;ve spent the last couple of years going of the version specifier spec with a fine tooth comb to make sure things are implemented correctly, so we can build more advanced objects and smarter algorithms on top of them.</p>
+<p>I deiced to write up a blog post on one particular aspect: https://notatallshaw.dev/specifiers/</p>
+<p>The tl;dr is: “complexity is bad”, so try to avoid putting it on core building block abstractions. But if anyone has any questions I would be happy to answer.</p>
+<p><a href="https://www.reddit.com/r/Python/comments/1yg3dpf/pep_440_specifiers_a_messy_abstraction_that_took/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Python 3.15.3 and 3.14.11 are out</title>
+      <link>https://www.reddit.com/r/Python/comments/1yg93fr/python_3153_and_31411_are_out/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Python/comments/1yg93fr/python_3153_and_31411_are_out/</guid>
+      <comments>https://www.reddit.com/r/Python/comments/1yg93fr/python_3153_and_31411_are_out/</comments>
+      <pubDate>Tue, 08 Dec 2026 21:39:25 +0000</pubDate>
+      <dc:creator>u/japaget</dc:creator>
+      <category>News</category>
+      <description>Regularly scheduled bugfix releases for Python 3.14 and 3.15 are out.  Earlier versions (3.11 - 3.13) are in security release mode (no binary installers), or are End of Life (3.10 and before).
+
+https://blog.python.org/2026/12/python-3153-31411/</description>
+      <content:encoded><![CDATA[<p>Regularly scheduled bugfix releases for Python 3.14 and 3.15 are out.  Earlier versions (3.11 - 3.13) are in security release mode (no binary installers), or are End of Life (3.10 and before).</p>
+<p>https://blog.python.org/2026/12/python-3153-31411/</p>
+<p><a href="https://www.reddit.com/r/Python/comments/1yg93fr/python_3153_and_31411_are_out/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Geopolars has tagged their first non-alpha release!</title>
+      <link>https://www.reddit.com/r/Python/comments/1ylapir/geopolars_has_tagged_their_first_nonalpha_release/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Python/comments/1ylapir/geopolars_has_tagged_their_first_nonalpha_release/</guid>
+      <comments>https://www.reddit.com/r/Python/comments/1ylapir/geopolars_has_tagged_their_first_nonalpha_release/</comments>
+      <pubDate>Tue, 15 Dec 2026 07:41:43 +0000</pubDate>
+      <dc:creator>u/321159</dc:creator>
+      <category>News</category>
+      <description>Still very bare bones, the docs are still not published anywhere. But here's the raw parity table with geopandas features: https://github.com/pola-rs/geopolars/blob/main/docs/source/geo/migration/geopandas-parity.md
+
+Looking forward to this becoming more capable over time</description>
+      <content:encoded><![CDATA[<p>Still very bare bones, the docs are still not published anywhere. But here&#x27;s the raw parity table with geopandas features: https://github.com/pola-rs/geopolars/blob/main/docs/source/geo/migration/geopandas-parity.md</p>
+<p>Looking forward to this becoming more capable over time</p>
+<p><a href="https://www.reddit.com/r/Python/comments/1ylapir/geopolars_has_tagged_their_first_nonalpha_release/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Basedpyright is now in maintenance mode</title>
+      <link>https://www.reddit.com/r/Python/comments/1ys07bv/basedpyright_is_now_in_maintenance_mode/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Python/comments/1ys07bv/basedpyright_is_now_in_maintenance_mode/</guid>
+      <comments>https://www.reddit.com/r/Python/comments/1ys07bv/basedpyright_is_now_in_maintenance_mode/</comments>
+      <pubDate>Wed, 23 Dec 2026 18:18:22 +0000</pubDate>
+      <dc:creator>u/Beginning-Fruit-1397</dc:creator>
+      <category>News</category>
+      <description>I just saw a few minutes ago this release:
+
+https://github.com/DetachHead/basedpyright/releases/tag/v1.40.3
+
+And the explanations post:
+
+https://detachhead.codeberg.page/workproperly/blog/2026/11/24/the-state-of-python-type-checking-and-the-future-of-basedpyright/
+
+Seems like the Python typing scene is definitely moving towards a new ecosystem, and I'm very thankful for detachhead wonderful work on basedpyright!
+
+---
+
+On a more personnal note regarding my experience with type checkers, now I'm sad because, as I discussed recently here on the mypy 2.5 release post:
+
+https://www.reddit.com/r/Python/comments/1ymfqji/comment/19u9dh3fk3xdt/
+
+basedpyright was the only type checker who can, as of now, reliably type check my codebase (31k LOC, 16k without docstrings and comments).
+
+`mypy` 2.5 in fact just give up trying to type check it, I just tried 5 min ago (which is why it's not even used in mypy primer, https://github.com/hauntsaninja/mypy_primer/blob/b148c129b7ea209f1fa6cfe57c1d2c709c4918e1/mypy_primer/projects.py#L2028).
+
+I'm not sure how library maintainers should be expected to handle the "death" of a type checker?
+
+I for sure don't wan't to support pyright/pylance, when I see stuff like this:
+
+https://github.com/microsoft/pyright/issues/8065
+
+Right now I think I'm gonna drop support for basedpyright and adapt my codebase around the current limitations of ty/pyrefly.
+
+There's not a lot left, but they are still pretty significant for my project, and I just want to state that altought I've been complaining on this sub multiple time about limitations of these tools, both team are **great**.
+
+ty has been very fast to fix some issues I raised on their repo, and it's one of their devs who made the proposal to add my project to mypy-primer.
+
+For pyrefly, a dev made contributions to my project (!) to fix a few errors and raise corresponding issues to pyright/pyrefly itself when I wasn't at fault.
+
+I guess my only grip was that they bumped their version to 1.0 too soon IMO, which inevitably slow down updates.</description>
+      <content:encoded><![CDATA[<p>I just saw a few minutes ago this release:</p>
+<p>https://github.com/DetachHead/basedpyright/releases/tag/v1.40.3</p>
+<p>And the explanations post:</p>
+<p>https://detachhead.codeberg.page/workproperly/blog/2026/11/24/the-state-of-python-type-checking-and-the-future-of-basedpyright/</p>
+<p>Seems like the Python typing scene is definitely moving towards a new ecosystem, and I&#x27;m very thankful for detachhead wonderful work on basedpyright!</p>
+<p>---</p>
+<p>On a more personnal note regarding my experience with type checkers, now I&#x27;m sad because, as I discussed recently here on the mypy 2.5 release post:</p>
+<p>https://www.reddit.com/r/Python/comments/1ymfqji/comment/19u9dh3fk3xdt/</p>
+<p>basedpyright was the only type checker who can, as of now, reliably type check my codebase (31k LOC, 16k without docstrings and comments).</p>
+<p>`mypy` 2.5 in fact just give up trying to type check it, I just tried 5 min ago (which is why it&#x27;s not even used in mypy primer, https://github.com/hauntsaninja/mypy_primer/blob/b148c129b7ea209f1fa6cfe57c1d2c709c4918e1/mypy_primer/projects.py#L2028).</p>
+<p>I&#x27;m not sure how library maintainers should be expected to handle the &quot;death&quot; of a type checker?</p>
+<p>I for sure don&#x27;t wan&#x27;t to support pyright/pylance, when I see stuff like this:</p>
+<p>https://github.com/microsoft/pyright/issues/8065</p>
+<p>Right now I think I&#x27;m gonna drop support for basedpyright and adapt my codebase around the current limitations of ty/pyrefly.</p>
+<p>There&#x27;s not a lot left, but they are still pretty significant for my project, and I just want to state that altought I&#x27;ve been complaining on this sub multiple time about limitations of these tools, both team are **great**.</p>
+<p>ty has been very fast to fix some issues I raised on their repo, and it&#x27;s one of their devs who made the proposal to add my project to mypy-primer.</p>
+<p>For pyrefly, a dev made contributions to my project (!) to fix a few errors and raise corresponding issues to pyright/pyrefly itself when I wasn&#x27;t at fault.</p>
+<p>I guess my only grip was that they bumped their version to 1.0 too soon IMO, which inevitably slow down updates.</p>
+<p><a href="https://www.reddit.com/r/Python/comments/1ys07bv/basedpyright_is_now_in_maintenance_mode/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Be really careful with Python’s string format</title>
+      <link>https://www.reddit.com/r/Python/comments/1yr12mg/be_really_careful_with_pythons_string_format/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Python/comments/1yr12mg/be_really_careful_with_pythons_string_format/</guid>
+      <comments>https://www.reddit.com/r/Python/comments/1yr12mg/be_really_careful_with_pythons_string_format/</comments>
+      <pubDate>Tue, 22 Dec 2026 14:03:42 +0000</pubDate>
+      <dc:creator>u/Pozz_</dc:creator>
+      <category>Discussion</category>
+      <description>Some of you might be familiar with the potential security issues arising from user-controlled template strings when using str.format() (and similarly the template injection issues present in e.g. in Jinja), that could lead to data exfiltration with patterns like {arg.__class__.__init__.__globals__.SECRET_CONFIG[pwd]}.
+
+This class of vulnerabilities has been known for some time (described in this blog post from Armin Ronacher), but it turns out that remote code execution can easily be achieved too if Pydantic is present in sys.modules.
+
+Recently wrote a blog post about this, with details on how to detect and remediate this issue: https://viicos.github.io/posts/be-really-careful-with-pythons-string-format/.</description>
+      <content:encoded><![CDATA[<p>Some of you might be familiar with the potential security issues arising from user-controlled template strings when using str.format() (and similarly the template injection issues present in e.g. in Jinja), that could lead to data exfiltration with patterns like {arg.__class__.__init__.__globals__.SECRET_CONFIG[pwd]}.</p>
+<p>This class of vulnerabilities has been known for some time (described in this blog post from Armin Ronacher), but it turns out that remote code execution can easily be achieved too if Pydantic is present in sys.modules.</p>
+<p>Recently wrote a blog post about this, with details on how to detect and remediate this issue: https://viicos.github.io/posts/be-really-careful-with-pythons-string-format/.</p>
+<p><a href="https://www.reddit.com/r/Python/comments/1yr12mg/be_really_careful_with_pythons_string_format/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

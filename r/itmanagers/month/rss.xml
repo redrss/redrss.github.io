@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/ITManagers: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/ITManagers/top/?t=month</link>
+    <description>The highest-scoring posts on r/ITManagers over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/ITManagers</category>
+    <lastBuildDate>Sat, 02 Jan 2027 00:56:20 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/itmanagers/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Just walked out of VMware exit meeting and I am convinced testing is the real bottleneck</title>
+      <link>https://www.reddit.com/r/ITManagers/comments/1ykv7tr/just_walked_out_of_vmware_exit_meeting_and_i_am/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ITManagers/comments/1ykv7tr/just_walked_out_of_vmware_exit_meeting_and_i_am/</guid>
+      <comments>https://www.reddit.com/r/ITManagers/comments/1ykv7tr/just_walked_out_of_vmware_exit_meeting_and_i_am/</comments>
+      <pubDate>Mon, 14 Dec 2026 19:06:39 +0000</pubDate>
+      <dc:creator>u/Ecstatic_Session_711</dc:creator>
+      <description>Management thinks migrating 45 VMs off vSphere 8 is just clicking export on Friday and having everything live Monday morning.
+
+Picking between Proxmox, XCP-ng, or ZSvirt and moving the virtual disks isn't even what stresses me out. That's just normal sysadmin work with a clear checklist. What's driving me crazy is the three ancient windows server VMs running legacy ERP and accounting tools nobody knows how to reinstall. The vendors demand a paid support call befor we change hosts. Getting accounting to block off 30 minutes to test their own app after a move is pulling teeth.
+
+Anybody who already finished a VMware exit, how did you get to non-IT departments to test and sign off? Hard cutoff dates or spinning up isolated test clones until they finally log in?</description>
+      <content:encoded><![CDATA[<p>Management thinks migrating 45 VMs off vSphere 8 is just clicking export on Friday and having everything live Monday morning.</p>
+<p>Picking between Proxmox, XCP-ng, or ZSvirt and moving the virtual disks isn&#x27;t even what stresses me out. That&#x27;s just normal sysadmin work with a clear checklist. What&#x27;s driving me crazy is the three ancient windows server VMs running legacy ERP and accounting tools nobody knows how to reinstall. The vendors demand a paid support call befor we change hosts. Getting accounting to block off 30 minutes to test their own app after a move is pulling teeth.</p>
+<p>Anybody who already finished a VMware exit, how did you get to non-IT departments to test and sign off? Hard cutoff dates or spinning up isolated test clones until they finally log in?</p>
+<p><a href="https://www.reddit.com/r/ITManagers/comments/1ykv7tr/just_walked_out_of_vmware_exit_meeting_and_i_am/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Classic Outlook is now supported until 2035, not 2029</title>
+      <link>https://www.reddit.com/r/ITManagers/comments/1ym51jn/classic_outlook_is_now_supported_until_2035_not/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ITManagers/comments/1ym51jn/classic_outlook_is_now_supported_until_2035_not/</guid>
+      <comments>https://www.reddit.com/r/ITManagers/comments/1ym51jn/classic_outlook_is_now_supported_until_2035_not/</comments>
+      <pubDate>Wed, 16 Dec 2026 08:53:44 +0000</pubDate>
+      <dc:creator>u/lazyadmin-nl</dc:creator>
+      <category>News</category>
+      <description>If your roadmap still says classic Outlook ends in 2029, you've got six more years.
+
+Microsoft confirmed it this week in MC1594989 - classic Outlook is supported until at least 2035, in line with Exchange Server on-prem. The automatic switch in March 2027 is now officially off as well.
+
+So there's no deadline pushing you to replace COM add-ins or move users before you're ready.
+
+More info: https://lazyadmin.nl/office-365/classic-outlook-support-2035/</description>
+      <content:encoded><![CDATA[<p>If your roadmap still says classic Outlook ends in 2029, you&#x27;ve got six more years.</p>
+<p>Microsoft confirmed it this week in MC1594989 - classic Outlook is supported until at least 2035, in line with Exchange Server on-prem. The automatic switch in March 2027 is now officially off as well.</p>
+<p>So there&#x27;s no deadline pushing you to replace COM add-ins or move users before you&#x27;re ready.</p>
+<p>More info: https://lazyadmin.nl/office-365/classic-outlook-support-2035/</p>
+<p><a href="https://www.reddit.com/r/ITManagers/comments/1ym51jn/classic_outlook_is_now_supported_until_2035_not/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How do I stop shadow IT when teams build their own tools in spreadsheets and AI apps?</title>
+      <link>https://www.reddit.com/r/ITManagers/comments/1yi45y9/how_do_i_stop_shadow_it_when_teams_build_their/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ITManagers/comments/1yi45y9/how_do_i_stop_shadow_it_when_teams_build_their/</guid>
+      <comments>https://www.reddit.com/r/ITManagers/comments/1yi45y9/how_do_i_stop_shadow_it_when_teams_build_their/</comments>
+      <pubDate>Fri, 11 Dec 2026 05:54:21 +0000</pubDate>
+      <dc:creator>u/PuzzleheadedBettor</dc:creator>
+      <description>Last month, we found a payroll tracker in someone's personal Google Drive. It had API keys pasted in a cell. Nobody knew it existed until the guy who made it quit in March.
+
+If you ask, we tried blocking these tools last year. People just moved them to places we can't see. Approving everything isn't great either. Half of these apps would have no owner within a year.
+
+If you've found something that works in between, I'd love to know:
+
+What intake rules do you use?
+
+What intake rules do you use?
+
+Do you give teams an approved builder?
+
+Do you give teams an approved builder?
+
+How do you handle ownership when someone leaves?
+
+How do you handle ownership when someone leaves?</description>
+      <content:encoded><![CDATA[<p>Last month, we found a payroll tracker in someone&#x27;s personal Google Drive. It had API keys pasted in a cell. Nobody knew it existed until the guy who made it quit in March.</p>
+<p>If you ask, we tried blocking these tools last year. People just moved them to places we can&#x27;t see. Approving everything isn&#x27;t great either. Half of these apps would have no owner within a year.</p>
+<p>If you&#x27;ve found something that works in between, I&#x27;d love to know:</p>
+<p>What intake rules do you use?</p>
+<p>What intake rules do you use?</p>
+<p>Do you give teams an approved builder?</p>
+<p>Do you give teams an approved builder?</p>
+<p>How do you handle ownership when someone leaves?</p>
+<p>How do you handle ownership when someone leaves?</p>
+<p><a href="https://www.reddit.com/r/ITManagers/comments/1yi45y9/how_do_i_stop_shadow_it_when_teams_build_their/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Microsoft dropped the automatic new Outlook migration for March 2027</title>
+      <link>https://www.reddit.com/r/ITManagers/comments/1yfzacy/microsoft_dropped_the_automatic_new_outlook/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ITManagers/comments/1yfzacy/microsoft_dropped_the_automatic_new_outlook/</guid>
+      <comments>https://www.reddit.com/r/ITManagers/comments/1yfzacy/microsoft_dropped_the_automatic_new_outlook/</comments>
+      <pubDate>Tue, 08 Dec 2026 14:58:12 +0000</pubDate>
+      <dc:creator>u/lazyadmin-nl</dc:creator>
+      <category>News</category>
+      <description>If your New Outlook roll-out planning was built around March 2027, you can drop that deadline.
+
+Microsoft quietly updated its migration docs on Dec 4: in the opt-out phase, nobody is moved over automatically anymore.
+
+When your users switch is now entirely your call:
+
+https://lazyadmin.nl/office-365/microsoft-drops-automatic-switch-to-new-outlook-in-2027/</description>
+      <content:encoded><![CDATA[<p>If your New Outlook roll-out planning was built around March 2027, you can drop that deadline.</p>
+<p>Microsoft quietly updated its migration docs on Dec 4: in the opt-out phase, nobody is moved over automatically anymore.</p>
+<p>When your users switch is now entirely your call:</p>
+<p>https://lazyadmin.nl/office-365/microsoft-drops-automatic-switch-to-new-outlook-in-2027/</p>
+<p><a href="https://www.reddit.com/r/ITManagers/comments/1yfzacy/microsoft_dropped_the_automatic_new_outlook/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What’s the best advice you’d give a first-time manager in tech?</title>
+      <link>https://www.reddit.com/r/ITManagers/comments/1yri13w/whats_the_best_advice_youd_give_a_firsttime/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ITManagers/comments/1yri13w/whats_the_best_advice_youd_give_a_firsttime/</guid>
+      <comments>https://www.reddit.com/r/ITManagers/comments/1yri13w/whats_the_best_advice_youd_give_a_firsttime/</comments>
+      <pubDate>Wed, 23 Dec 2026 02:22:46 +0000</pubDate>
+      <dc:creator>u/photowhoa123</dc:creator>
+      <category>Advice</category>
+      <description>After 19 years in IT, I recently accepted my first management position leading a technology support team at a large company.
+
+I’ve spent a good chunk of my career mentoring others, leading projects and working closely with senior leadership, but this will be my first time having direct reports.I’m excited about the opportunity and also very aware that I have a lot to learn.
+
+For those of you who have made the jump from an individual contributor to management, what do you wish someone had told you before you started? Anything you would have done differently in your first few months?
+
+I think one of my biggest adjustments will be fighting the urge to jump in and fix things myself. After years of being the person people come to for answers, I imagine that’ll be a tough habit to break.
+
+Also open to any podcasts, YouTube channels or other resources you’ve actually found helpful.
+
+Would love to hear some honest advice, especially the things you had to learn the hard way.</description>
+      <content:encoded><![CDATA[<p>After 19 years in IT, I recently accepted my first management position leading a technology support team at a large company.</p>
+<p>I’ve spent a good chunk of my career mentoring others, leading projects and working closely with senior leadership, but this will be my first time having direct reports.I’m excited about the opportunity and also very aware that I have a lot to learn.</p>
+<p>For those of you who have made the jump from an individual contributor to management, what do you wish someone had told you before you started? Anything you would have done differently in your first few months?</p>
+<p>I think one of my biggest adjustments will be fighting the urge to jump in and fix things myself. After years of being the person people come to for answers, I imagine that’ll be a tough habit to break.</p>
+<p>Also open to any podcasts, YouTube channels or other resources you’ve actually found helpful.</p>
+<p>Would love to hear some honest advice, especially the things you had to learn the hard way.</p>
+<p><a href="https://www.reddit.com/r/ITManagers/comments/1yri13w/whats_the_best_advice_youd_give_a_firsttime/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Thinking of ditching Dell for someone else - anyone do this in 26?</title>
+      <link>https://www.reddit.com/r/ITManagers/comments/1yxlzyk/thinking_of_ditching_dell_for_someone_else_anyone/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ITManagers/comments/1yxlzyk/thinking_of_ditching_dell_for_someone_else_anyone/</guid>
+      <comments>https://www.reddit.com/r/ITManagers/comments/1yxlzyk/thinking_of_ditching_dell_for_someone_else_anyone/</comments>
+      <pubDate>Wed, 30 Dec 2026 21:31:25 +0000</pubDate>
+      <dc:creator>u/RickSanchez_C145</dc:creator>
+      <category>Question</category>
+      <description>We had a great Dell rep who was super fast at everything including getting our tenet IDs to our orders for different locations. She got promoted and now we have a new rep who takes a week to respond to emails and days to correct a quote. Despite trying to have a meeting about expectations, and seeing the price climb higher every week we’ve basically ‘had it’
+
+I get the market is crap but is HP or Lenovo handling it any better?
+
+We order probably 3-4 laptops a week and 2-3 desktops a month but spring is our ramp-up period and I want to be ready. I’m even willing to ship devices to my desk to provision and ship back out to our partners.
+
+Thoughts guys?</description>
+      <content:encoded><![CDATA[<p>We had a great Dell rep who was super fast at everything including getting our tenet IDs to our orders for different locations. She got promoted and now we have a new rep who takes a week to respond to emails and days to correct a quote. Despite trying to have a meeting about expectations, and seeing the price climb higher every week we’ve basically ‘had it’</p>
+<p>I get the market is crap but is HP or Lenovo handling it any better?</p>
+<p>We order probably 3-4 laptops a week and 2-3 desktops a month but spring is our ramp-up period and I want to be ready. I’m even willing to ship devices to my desk to provision and ship back out to our partners.</p>
+<p>Thoughts guys?</p>
+<p><a href="https://www.reddit.com/r/ITManagers/comments/1yxlzyk/thinking_of_ditching_dell_for_someone_else_anyone/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>This new place is in chaos</title>
+      <link>https://www.reddit.com/r/ITManagers/comments/1ytjxw8/this_new_place_is_in_chaos/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ITManagers/comments/1ytjxw8/this_new_place_is_in_chaos/</guid>
+      <comments>https://www.reddit.com/r/ITManagers/comments/1ytjxw8/this_new_place_is_in_chaos/</comments>
+      <pubDate>Fri, 25 Dec 2026 21:11:23 +0000</pubDate>
+      <dc:creator>u/AxegrinderSWAG</dc:creator>
+      <description>I'm an IT Lead within the manufacturing business in Germany so a bit unsure if I should post here but dear god..
+
+Constantly extinguishing fires of critical incidents.
+
+The line between OT and IT is basically not there so IT is responsible for what Maintenance should be managing (OT) when it comes to applications/systems and servers.
+
+We probably have no hardware backups for local servers/switches (high on my list to figure out).
+
+Everything is an emergency rendering it difficult to manage priorities.
+
+We got non-company PC's connected to our factory network with internet connection. Sometimes they are connected to a machine for the vendor to remote via TeamViewer.
+
+We got a bunch of internet facing servers that are out of support, but at least they have Anti Virus installed on them.
+
+This is probably tip of the ice berg of the stuff I'm aware of, my CV will look great after this lol.
+
+Anyway is suppose i should come with a question. If you were to start at a place where no one knows anything (which is basically us). What would be your first steps and actions within the 1st month?</description>
+      <content:encoded><![CDATA[<p>I&#x27;m an IT Lead within the manufacturing business in Germany so a bit unsure if I should post here but dear god..</p>
+<p>Constantly extinguishing fires of critical incidents.</p>
+<p>The line between OT and IT is basically not there so IT is responsible for what Maintenance should be managing (OT) when it comes to applications/systems and servers.</p>
+<p>We probably have no hardware backups for local servers/switches (high on my list to figure out).</p>
+<p>Everything is an emergency rendering it difficult to manage priorities.</p>
+<p>We got non-company PC&#x27;s connected to our factory network with internet connection. Sometimes they are connected to a machine for the vendor to remote via TeamViewer.</p>
+<p>We got a bunch of internet facing servers that are out of support, but at least they have Anti Virus installed on them.</p>
+<p>This is probably tip of the ice berg of the stuff I&#x27;m aware of, my CV will look great after this lol.</p>
+<p>Anyway is suppose i should come with a question. If you were to start at a place where no one knows anything (which is basically us). What would be your first steps and actions within the 1st month?</p>
+<p><a href="https://www.reddit.com/r/ITManagers/comments/1ytjxw8/this_new_place_is_in_chaos/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Anyone go from management back to network engineering?</title>
+      <link>https://www.reddit.com/r/ITManagers/comments/1yr3xfr/anyone_go_from_management_back_to_network/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ITManagers/comments/1yr3xfr/anyone_go_from_management_back_to_network/</guid>
+      <comments>https://www.reddit.com/r/ITManagers/comments/1yr3xfr/anyone_go_from_management_back_to_network/</comments>
+      <pubDate>Tue, 22 Dec 2026 16:05:06 +0000</pubDate>
+      <dc:creator>u/tuna_st</dc:creator>
+      <category>Advice</category>
+      <description>Been in IT management for a bit now and honestly I'm not enjoying it. I’m doing a good job just not enjoying this type of problem-solving.
+
+Just got an offer for a Sr. Network Admin job but it'd be a 50k pay cut (145 to 95, LCOL). Hard to swallow but I'm seriously thinking about it.
+
+Anybody here done this? Do you regret it?</description>
+      <content:encoded><![CDATA[<p>Been in IT management for a bit now and honestly I&#x27;m not enjoying it. I’m doing a good job just not enjoying this type of problem-solving.</p>
+<p>Just got an offer for a Sr. Network Admin job but it&#x27;d be a 50k pay cut (145 to 95, LCOL). Hard to swallow but I&#x27;m seriously thinking about it.</p>
+<p>Anybody here done this? Do you regret it?</p>
+<p><a href="https://www.reddit.com/r/ITManagers/comments/1yr3xfr/anyone_go_from_management_back_to_network/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Scammers impersonating IT support staff</title>
+      <link>https://www.reddit.com/r/ITManagers/comments/1yjqvkp/scammers_impersonating_it_support_staff/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ITManagers/comments/1yjqvkp/scammers_impersonating_it_support_staff/</guid>
+      <comments>https://www.reddit.com/r/ITManagers/comments/1yjqvkp/scammers_impersonating_it_support_staff/</comments>
+      <pubDate>Sun, 13 Dec 2026 09:16:23 +0000</pubDate>
+      <dc:creator>u/millie2298</dc:creator>
+      <description>I have seen a report that the Department of Justice in Queensland Australia was hacked when multiple staff at the department were subject to a voice phishing attack in which scammers impersonated IT support staff via a Microsoft Teams call in order to gain access to document management sites.
+
+Does anyone have any ideas how we educate/warn staff and possibly how to manage this possibility?We have an MSP so external calls from unknown people is not unusual for our staff.
+
+I 100% understand we can’t totally prevent any kind of hack, unless we turn the internet off, but I would at least like to mitigate to possibility. A lot of our staff are not tech savvy so would never consider this a possibility.</description>
+      <content:encoded><![CDATA[<p>I have seen a report that the Department of Justice in Queensland Australia was hacked when multiple staff at the department were subject to a voice phishing attack in which scammers impersonated IT support staff via a Microsoft Teams call in order to gain access to document management sites.</p>
+<p>Does anyone have any ideas how we educate/warn staff and possibly how to manage this possibility?We have an MSP so external calls from unknown people is not unusual for our staff.</p>
+<p>I 100% understand we can’t totally prevent any kind of hack, unless we turn the internet off, but I would at least like to mitigate to possibility. A lot of our staff are not tech savvy so would never consider this a possibility.</p>
+<p><a href="https://www.reddit.com/r/ITManagers/comments/1yjqvkp/scammers_impersonating_it_support_staff/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>SMTP Basic auth block in Exchange Online moved from December 31 to late January</title>
+      <link>https://www.reddit.com/r/ITManagers/comments/1ymxvm4/smtp_basic_auth_block_in_exchange_online_moved/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ITManagers/comments/1ymxvm4/smtp_basic_auth_block_in_exchange_online_moved/</guid>
+      <comments>https://www.reddit.com/r/ITManagers/comments/1ymxvm4/smtp_basic_auth_block_in_exchange_online_moved/</comments>
+      <pubDate>Thu, 17 Dec 2026 08:37:06 +0000</pubDate>
+      <dc:creator>u/lazyadmin-nl</dc:creator>
+      <category>News</category>
+      <description>Microsoft has moved the start of the SMTP AUTH Basic auth block from the end of December to the end of January 2027. It will roll out gradually now, so you won't know exactly when it reaches your tenant.
+
+Also new, you can't turn Basic auth back on once it's blocked. But you can exempt up to 50 mailboxes until March 31, 2027.
+
+More info: https://lazyadmin.nl/office-365/smtp-auth-basic-auth-exemption/</description>
+      <content:encoded><![CDATA[<p>Microsoft has moved the start of the SMTP AUTH Basic auth block from the end of December to the end of January 2027. It will roll out gradually now, so you won&#x27;t know exactly when it reaches your tenant.</p>
+<p>Also new, you can&#x27;t turn Basic auth back on once it&#x27;s blocked. But you can exempt up to 50 mailboxes until March 31, 2027.</p>
+<p>More info: https://lazyadmin.nl/office-365/smtp-auth-basic-auth-exemption/</p>
+<p><a href="https://www.reddit.com/r/ITManagers/comments/1ymxvm4/smtp_basic_auth_block_in_exchange_online_moved/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

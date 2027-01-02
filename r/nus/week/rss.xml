@@ -1,0 +1,490 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/nus: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/nus/top/?t=week</link>
+    <description>The highest-scoring posts on r/nus over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/nus</category>
+    <lastBuildDate>Sat, 02 Jan 2027 04:03:38 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/nus/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Analysis of AY26/27 Sem 1's Buffet Response Team Chat</title>
+      <link>https://www.reddit.com/r/nus/comments/1yus2qj/analysis_of_ay2627_sem_1s_buffet_response_team/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nus/comments/1yus2qj/analysis_of_ay2627_sem_1s_buffet_response_team/</guid>
+      <comments>https://www.reddit.com/r/nus/comments/1yus2qj/analysis_of_ay2627_sem_1s_buffet_response_team/</comments>
+      <pubDate>Sun, 27 Dec 2026 13:09:26 +0000</pubDate>
+      <dc:creator>u/VegetableSalad_Bot</dc:creator>
+      <category>Misc</category>
+      <description>For those not in the know, the Buffet Response Team is a Telegram group where buffet organisers can notify members when a buffet has finished serving its intended guests but still has food left over. Everyone wins: less food goes to waste, people get free meals, and the cleanup crew has less to clear.
+
+The difficulty, however, is predicting when and where these buffets are likely to happen. I had noticed some patterns; e.g. Shaw Foundation Alumni House seems to host quite a few of these free buffets. But since I'm an engineer-in-training, and gut feelings have no place in engineering beyond making initial estimates, I decided to analyse the chat data instead.
+
+A quick disclaimer: I'm not a DSA major, and the last time I studied pure statistics was in Year 1, so this isn't intended to be a rigorous statistical study. Rather, I've focused on analysing the chat through metrics that I think would be practically useful to the wider NUS population.
+
+These metrics are:
+
+Which venues get meals most often?
+
+Which venues get meals most often?
+
+On what days of the week are meals most available?
+
+On what days of the week are meals most available?
+
+What does the rate of free meals look like through the semester?
+
+What does the rate of free meals look like through the semester?
+
+At what times of a day, per day of the week, are meals most common?
+
+At what times of a day, per day of the week, are meals most common?
+
+Without further mucking about here are my findings.
+
+Quick answer:
+
+UTown as a zone
+
+UTown as a zone
+
+Stephen Riady Centre and Education Resource Centre each as individual venues
+
+Stephen Riady Centre and Education Resource Centre each as individual venues
+
+To make things simpler, I'm going to classify by zones, usually related to faculties for ease of reference. They are:
+
+Breaking down each:
+
+UTown:
+
+Education Resource Centre, Stephen Riady Centre - both tied for 14
+
+Education Resource Centre, Stephen Riady Centre - both tied for 14
+
+NUSC / former YNC - 7
+
+NUSC / former YNC - 7
+
+Acacia - 2
+
+Acacia - 2
+
+CREATE, RC3, UTR - all tied for 1
+
+CREATE, RC3, UTR - all tied for 1
+
+BizCom:
+
+COM3 - 11
+
+COM3 - 11
+
+Shaw Foundation Alumni House - 7
+
+Shaw Foundation Alumni House - 7
+
+Innovation 4.0, I-Cube - both tied for 4
+
+Innovation 4.0, I-Cube - both tied for 4
+
+Terrace - 3
+
+Terrace - 3
+
+COM1, BIZ1 - both tied for 1
+
+COM1, BIZ1 - both tied for 1
+
+Science:
+
+LT27 - 7
+
+LT27 - 7
+
+Frontier, Medicine+Science Library - both tied for 4
+
+Frontier, Medicine+Science Library - both tied for 4
+
+Multipurpose Room C4-02-01 (Dept. of Chemistry), S11 - both tied for 3
+
+Multipurpose Room C4-02-01 (Dept. of Chemistry), S11 - both tied for 3
+
+S10, LT26, S3 - both tied for 2
+
+S10, LT26, S3 - both tied for 2
+
+MISC:
+
+Yusof Ishak House - 11
+
+Yusof Ishak House - 11
+
+Raffles Hall, Central Library -  both tied for 3
+
+Raffles Hall, Central Library -  both tied for 3
+
+Bukit Timah Campus, University Cultural Centre, Prince George's Park - all tied for 2
+
+Bukit Timah Campus, University Cultural Centre, Prince George's Park - all tied for 2
+
+Medicine:
+
+MD11 - 7
+
+MD11 - 7
+
+MD6 - 6
+
+MD6 - 6
+
+MD1 - 3
+
+MD1 - 3
+
+CDE:
+
+LT6 - 5
+
+LT6 - 5
+
+SDE3, EA - both tied for 3
+
+SDE3, EA - both tied for 3
+
+SDE4, E4 - both tied for 2
+
+SDE4, E4 - both tied for 2
+
+FASS:
+
+AS8 - 5
+
+AS8 - 5
+
+LT15 - 3
+
+LT15 - 3
+
+AS5, AS6 - both tied for 2
+
+AS5, AS6 - both tied for 2
+
+Now that that's out of the way,
+
+Quick answer: Wednesday.
+
+In descending order of average meal announcements per day of the week:
+
+Wednesday - 2.94
+
+Wednesday - 2.94
+
+Friday - 2.59
+
+Friday - 2.59
+
+Tuesday - 1.78
+
+Tuesday - 1.78
+
+Thursday - 1.76
+
+Thursday - 1.76
+
+Saturday - 1.53
+
+Saturday - 1.53
+
+Monday - 0.94
+
+Monday - 0.94
+
+Sunday - 0.47
+
+Sunday - 0.47
+
+Quick answer: No consistent pattern or trend emerges. Or I'm not learned enough to find a trend. Then again, anything can be a linear correlation if you're brave (or desperate) enough.
+
+Recess Week had the most (17)
+
+Recess Week had the most (17)
+
+Week 10 had the least (4)
+
+Week 10 had the least (4)
+
+There was an average of 11.6 meals/week
+
+There was an average of 11.6 meals/week
+
+Quick answer: Lunchtime dominates overall. On a day-by-day basis, this holds true as well. The sole exception is Sunday, but so few meals ever get announced then that you could probably dismiss it as anomalous data.
+
+I couldn't be assed to plot all seven day-by-day graphs, so I had Claude do it. Thank goodness for AI.
+
+Free food is great, because no matter how shit the food itself is, well, it's still free. I ate at 7 of these and never got ill, so it's probably safe (or I have a strong stomach).
+
+So go out there and get those free lunches, because God knows that everything else in life is only going to get more expensive!
+
+Disclaimer: I excluded Exam Week 2 because most of us are probably already gone by then.</description>
+      <content:encoded><![CDATA[<p>For those not in the know, the Buffet Response Team is a Telegram group where buffet organisers can notify members when a buffet has finished serving its intended guests but still has food left over. Everyone wins: less food goes to waste, people get free meals, and the cleanup crew has less to clear.</p>
+<p>The difficulty, however, is predicting when and where these buffets are likely to happen. I had noticed some patterns; e.g. Shaw Foundation Alumni House seems to host quite a few of these free buffets. But since I&#x27;m an engineer-in-training, and gut feelings have no place in engineering beyond making initial estimates, I decided to analyse the chat data instead.</p>
+<p>A quick disclaimer: I&#x27;m not a DSA major, and the last time I studied pure statistics was in Year 1, so this isn&#x27;t intended to be a rigorous statistical study. Rather, I&#x27;ve focused on analysing the chat through metrics that I think would be practically useful to the wider NUS population.</p>
+<p>These metrics are:</p>
+<p>Which venues get meals most often?</p>
+<p>Which venues get meals most often?</p>
+<p>On what days of the week are meals most available?</p>
+<p>On what days of the week are meals most available?</p>
+<p>What does the rate of free meals look like through the semester?</p>
+<p>What does the rate of free meals look like through the semester?</p>
+<p>At what times of a day, per day of the week, are meals most common?</p>
+<p>At what times of a day, per day of the week, are meals most common?</p>
+<p>Without further mucking about here are my findings.</p>
+<p>Quick answer:</p>
+<p>UTown as a zone</p>
+<p>UTown as a zone</p>
+<p>Stephen Riady Centre and Education Resource Centre each as individual venues</p>
+<p>Stephen Riady Centre and Education Resource Centre each as individual venues</p>
+<p>To make things simpler, I&#x27;m going to classify by zones, usually related to faculties for ease of reference. They are:</p>
+<p>Breaking down each:</p>
+<p>UTown:</p>
+<p>Education Resource Centre, Stephen Riady Centre - both tied for 14</p>
+<p>Education Resource Centre, Stephen Riady Centre - both tied for 14</p>
+<p>NUSC / former YNC - 7</p>
+<p>NUSC / former YNC - 7</p>
+<p>Acacia - 2</p>
+<p>Acacia - 2</p>
+<p>CREATE, RC3, UTR - all tied for 1</p>
+<p>CREATE, RC3, UTR - all tied for 1</p>
+<p>BizCom:</p>
+<p>COM3 - 11</p>
+<p>COM3 - 11</p>
+<p>Shaw Foundation Alumni House - 7</p>
+<p>Shaw Foundation Alumni House - 7</p>
+<p>Innovation 4.0, I-Cube - both tied for 4</p>
+<p>Innovation 4.0, I-Cube - both tied for 4</p>
+<p>Terrace - 3</p>
+<p>Terrace - 3</p>
+<p>COM1, BIZ1 - both tied for 1</p>
+<p>COM1, BIZ1 - both tied for 1</p>
+<p>Science:</p>
+<p>LT27 - 7</p>
+<p>LT27 - 7</p>
+<p>Frontier, Medicine+Science Library - both tied for 4</p>
+<p>Frontier, Medicine+Science Library - both tied for 4</p>
+<p>Multipurpose Room C4-02-01 (Dept. of Chemistry), S11 - both tied for 3</p>
+<p>Multipurpose Room C4-02-01 (Dept. of Chemistry), S11 - both tied for 3</p>
+<p>S10, LT26, S3 - both tied for 2</p>
+<p>S10, LT26, S3 - both tied for 2</p>
+<p>MISC:</p>
+<p>Yusof Ishak House - 11</p>
+<p>Yusof Ishak House - 11</p>
+<p>Raffles Hall, Central Library -  both tied for 3</p>
+<p>Raffles Hall, Central Library -  both tied for 3</p>
+<p>Bukit Timah Campus, University Cultural Centre, Prince George&#x27;s Park - all tied for 2</p>
+<p>Bukit Timah Campus, University Cultural Centre, Prince George&#x27;s Park - all tied for 2</p>
+<p>Medicine:</p>
+<p>MD11 - 7</p>
+<p>MD11 - 7</p>
+<p>MD6 - 6</p>
+<p>MD6 - 6</p>
+<p>MD1 - 3</p>
+<p>MD1 - 3</p>
+<p>CDE:</p>
+<p>LT6 - 5</p>
+<p>LT6 - 5</p>
+<p>SDE3, EA - both tied for 3</p>
+<p>SDE3, EA - both tied for 3</p>
+<p>SDE4, E4 - both tied for 2</p>
+<p>SDE4, E4 - both tied for 2</p>
+<p>FASS:</p>
+<p>AS8 - 5</p>
+<p>AS8 - 5</p>
+<p>LT15 - 3</p>
+<p>LT15 - 3</p>
+<p>AS5, AS6 - both tied for 2</p>
+<p>AS5, AS6 - both tied for 2</p>
+<p>Now that that&#x27;s out of the way,</p>
+<p>Quick answer: Wednesday.</p>
+<p>In descending order of average meal announcements per day of the week:</p>
+<p>Wednesday - 2.94</p>
+<p>Wednesday - 2.94</p>
+<p>Friday - 2.59</p>
+<p>Friday - 2.59</p>
+<p>Tuesday - 1.78</p>
+<p>Tuesday - 1.78</p>
+<p>Thursday - 1.76</p>
+<p>Thursday - 1.76</p>
+<p>Saturday - 1.53</p>
+<p>Saturday - 1.53</p>
+<p>Monday - 0.94</p>
+<p>Monday - 0.94</p>
+<p>Sunday - 0.47</p>
+<p>Sunday - 0.47</p>
+<p>Quick answer: No consistent pattern or trend emerges. Or I&#x27;m not learned enough to find a trend. Then again, anything can be a linear correlation if you&#x27;re brave (or desperate) enough.</p>
+<p>Recess Week had the most (17)</p>
+<p>Recess Week had the most (17)</p>
+<p>Week 10 had the least (4)</p>
+<p>Week 10 had the least (4)</p>
+<p>There was an average of 11.6 meals/week</p>
+<p>There was an average of 11.6 meals/week</p>
+<p>Quick answer: Lunchtime dominates overall. On a day-by-day basis, this holds true as well. The sole exception is Sunday, but so few meals ever get announced then that you could probably dismiss it as anomalous data.</p>
+<p>I couldn&#x27;t be assed to plot all seven day-by-day graphs, so I had Claude do it. Thank goodness for AI.</p>
+<p>Free food is great, because no matter how shit the food itself is, well, it&#x27;s still free. I ate at 7 of these and never got ill, so it&#x27;s probably safe (or I have a strong stomach).</p>
+<p>So go out there and get those free lunches, because God knows that everything else in life is only going to get more expensive!</p>
+<p>Disclaimer: I excluded Exam Week 2 because most of us are probably already gone by then.</p>
+<p><a href="https://www.reddit.com/r/nus/comments/1yus2qj/analysis_of_ay2627_sem_1s_buffet_response_team/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂</title>
+      <link>https://www.reddit.com/r/nus/comments/1yymyqk/_/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nus/comments/1yymyqk/_/</guid>
+      <comments>https://www.reddit.com/r/nus/comments/1yymyqk/_/</comments>
+      <pubDate>Fri, 01 Jan 2027 05:30:28 +0000</pubDate>
+      <dc:creator>u/Standard-Chest-976</dc:creator>
+      <category>Meme</category>
+      <description>😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/ilpn9qcp41bi1.jpeg" alt="😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂"></p>
+<p><a href="https://www.reddit.com/r/nus/comments/1yymyqk/_/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/ilpn9qcp41bi1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/ilpn9qcp41bi1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/ilpn9qcp41bi1.jpeg"/>
+    </item>
+    <item>
+      <title>NUS-WIDE SEP AY27/28 Spreadsheet</title>
+      <link>https://www.reddit.com/r/nus/comments/1yvkdts/nuswide_sep_ay2728_spreadsheet/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nus/comments/1yvkdts/nuswide_sep_ay2728_spreadsheet/</guid>
+      <comments>https://www.reddit.com/r/nus/comments/1yvkdts/nuswide_sep_ay2728_spreadsheet/</comments>
+      <pubDate>Mon, 28 Dec 2026 12:23:43 +0000</pubDate>
+      <dc:creator>u/rosiepotter</dc:creator>
+      <category>Misc</category>
+      <description>Hello NUS students :) While FASS is waiting for their exchange results (Do update here if you've got it!!), those who have received and accepted their offers for SEP in the next AY can indicate so here: https://docs.google.com/spreadsheets/d/1oaCX4BssBd_vfzHExCT8rL_Xa2NaDJCzKvbUOCYWoGU/edit?usp=sharing!!
+
+(I did not create it, I'm simply helping to publicise it). Please don't delete any one's telegram handles!! Thanks everyoneee</description>
+      <content:encoded><![CDATA[<p>Hello NUS students :) While FASS is waiting for their exchange results (Do update here if you&#x27;ve got it!!), those who have received and accepted their offers for SEP in the next AY can indicate so here: https://docs.google.com/spreadsheets/d/1oaCX4BssBd_vfzHExCT8rL_Xa2NaDJCzKvbUOCYWoGU/edit?usp=sharing!!</p>
+<p>(I did not create it, I&#x27;m simply helping to publicise it). Please don&#x27;t delete any one&#x27;s telegram handles!! Thanks everyoneee</p>
+<p><a href="https://www.reddit.com/r/nus/comments/1yvkdts/nuswide_sep_ay2728_spreadsheet/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>unable to bid required mods</title>
+      <link>https://www.reddit.com/r/nus/comments/1yw6y1h/unable_to_bid_required_mods/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nus/comments/1yw6y1h/unable_to_bid_required_mods/</guid>
+      <comments>https://www.reddit.com/r/nus/comments/1yw6y1h/unable_to_bid_required_mods/</comments>
+      <pubDate>Tue, 29 Dec 2026 04:48:04 +0000</pubDate>
+      <dc:creator>u/happybapple</dc:creator>
+      <category>Looking for Advice</category>
+      <description>unable to bid required mods</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/przbf7oeifai1.jpeg" alt="unable to bid required mods"></p>
+<p><a href="https://www.reddit.com/r/nus/comments/1yw6y1h/unable_to_bid_required_mods/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/przbf7oeifai1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/przbf7oeifai1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/przbf7oeifai1.jpeg"/>
+    </item>
+    <item>
+      <title>Changing Faculty from CHS to CDE. Where to apply</title>
+      <link>https://www.reddit.com/r/nus/comments/1yuyfdn/changing_faculty_from_chs_to_cde_where_to_apply/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nus/comments/1yuyfdn/changing_faculty_from_chs_to_cde_where_to_apply/</guid>
+      <comments>https://www.reddit.com/r/nus/comments/1yuyfdn/changing_faculty_from_chs_to_cde_where_to_apply/</comments>
+      <pubDate>Sun, 27 Dec 2026 17:54:09 +0000</pubDate>
+      <dc:creator>u/Bobbyanderson1982</dc:creator>
+      <category>Question</category>
+      <description>Hi, Y1 here, who wants to change from CHS to CDE.
+
+1 Sem, and I'm already so concerned about future job prospects that I decided to change.
+
+How do I apply for this 😭?
+
+Also, this is quite last minute tho as tmr is major declaration alr, is it still possible or I wait until y2s1.</description>
+      <content:encoded><![CDATA[<p>Hi, Y1 here, who wants to change from CHS to CDE.</p>
+<p>1 Sem, and I&#x27;m already so concerned about future job prospects that I decided to change.</p>
+<p>How do I apply for this 😭?</p>
+<p>Also, this is quite last minute tho as tmr is major declaration alr, is it still possible or I wait until y2s1.</p>
+<p><a href="https://www.reddit.com/r/nus/comments/1yuyfdn/changing_faculty_from_chs_to_cde_where_to_apply/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Any UE to recommend thats not so taxing on the workload? I need 8 units thank you :(</title>
+      <link>https://www.reddit.com/r/nus/comments/1yuhyfp/any_ue_to_recommend_thats_not_so_taxing_on_the/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nus/comments/1yuhyfp/any_ue_to_recommend_thats_not_so_taxing_on_the/</guid>
+      <comments>https://www.reddit.com/r/nus/comments/1yuhyfp/any_ue_to_recommend_thats_not_so_taxing_on_the/</comments>
+      <pubDate>Sun, 27 Dec 2026 03:11:35 +0000</pubDate>
+      <dc:creator>u/AqT_Kiriuzu</dc:creator>
+      <category>Looking for Advice</category>
+      <description>Any UE to recommend thats not so taxing on the workload? I need 8 units thank you :(</description>
+      <content:encoded><![CDATA[<p><a href="https://www.reddit.com/r/nus/comments/1yuhyfp/any_ue_to_recommend_thats_not_so_taxing_on_the/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>max number of units this round</title>
+      <link>https://www.reddit.com/r/nus/comments/1yw7xu4/max_number_of_units_this_round/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nus/comments/1yw7xu4/max_number_of_units_this_round/</guid>
+      <comments>https://www.reddit.com/r/nus/comments/1yw7xu4/max_number_of_units_this_round/</comments>
+      <pubDate>Tue, 29 Dec 2026 05:40:17 +0000</pubDate>
+      <dc:creator>u/Major-Try3089</dc:creator>
+      <category>Question</category>
+      <description>hi guys im y1s2 and my max number of units this round is at 19.00? tbf i was allocated a mod (gea1k) but i appealed to drop it bec id rather take st1131. i was planning on taking 24units this sem so is it possible that i can still bid for mods next round or am i being limited for other reasons...</description>
+      <content:encoded><![CDATA[<p>hi guys im y1s2 and my max number of units this round is at 19.00? tbf i was allocated a mod (gea1k) but i appealed to drop it bec id rather take st1131. i was planning on taking 24units this sem so is it possible that i can still bid for mods next round or am i being limited for other reasons...</p>
+<p><a href="https://www.reddit.com/r/nus/comments/1yw7xu4/max_number_of_units_this_round/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Below 18Mcs</title>
+      <link>https://www.reddit.com/r/nus/comments/1yw35kf/below_18mcs/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nus/comments/1yw35kf/below_18mcs/</guid>
+      <comments>https://www.reddit.com/r/nus/comments/1yw35kf/below_18mcs/</comments>
+      <pubDate>Tue, 29 Dec 2026 01:39:41 +0000</pubDate>
+      <dc:creator>u/S1lverL1ning</dc:creator>
+      <category>Looking for Advice</category>
+      <description>Hi I’m a final year student about to graduate this sem. As far as Ik if ur in ur final sem and graduating the 18mc min workload doesn’t apply to you. Would like to check if beyond the normal apply for graduation process is there any other formal SOP that has to be done for min workload waiver? Thanks!</description>
+      <content:encoded><![CDATA[<p>Hi I’m a final year student about to graduate this sem. As far as Ik if ur in ur final sem and graduating the 18mc min workload doesn’t apply to you. Would like to check if beyond the normal apply for graduation process is there any other formal SOP that has to be done for min workload waiver? Thanks!</p>
+<p><a href="https://www.reddit.com/r/nus/comments/1yw35kf/below_18mcs/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What do ppl think about Acacia?</title>
+      <link>https://www.reddit.com/r/nus/comments/1yurgxq/what_do_ppl_think_about_acacia/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nus/comments/1yurgxq/what_do_ppl_think_about_acacia/</guid>
+      <comments>https://www.reddit.com/r/nus/comments/1yurgxq/what_do_ppl_think_about_acacia/</comments>
+      <pubDate>Sun, 27 Dec 2026 12:36:38 +0000</pubDate>
+      <dc:creator>u/sobershxts</dc:creator>
+      <category>Question</category>
+      <description>hi, ill be joining NUS CS next year aug. i applied last year for RC and the year before CS and got into Acacia. i wanted to go tembu it being the popular choice and all, but i havent heard much about Acacia other than it is an AI centric RC. For me as long as i stay on campus im quite happy but still...
+
+Im afraid that being in CS and Acacia will just surround me with more ppl from CS which i dont exactly mind but it would be nice to have friends from different majors.
+
+I got 2 questions,
+
+Hows Acacia like? (what majors are ppl from there, whats the vibe or culture like)
+
+Hows Acacia like? (what majors are ppl from there, whats the vibe or culture like)
+
+If i do reapply next year for RC do i lose my Acacia spot?
+
+If i do reapply next year for RC do i lose my Acacia spot?</description>
+      <content:encoded><![CDATA[<p>hi, ill be joining NUS CS next year aug. i applied last year for RC and the year before CS and got into Acacia. i wanted to go tembu it being the popular choice and all, but i havent heard much about Acacia other than it is an AI centric RC. For me as long as i stay on campus im quite happy but still...</p>
+<p>Im afraid that being in CS and Acacia will just surround me with more ppl from CS which i dont exactly mind but it would be nice to have friends from different majors.</p>
+<p>I got 2 questions,</p>
+<p>Hows Acacia like? (what majors are ppl from there, whats the vibe or culture like)</p>
+<p>Hows Acacia like? (what majors are ppl from there, whats the vibe or culture like)</p>
+<p>If i do reapply next year for RC do i lose my Acacia spot?</p>
+<p>If i do reapply next year for RC do i lose my Acacia spot?</p>
+<p><a href="https://www.reddit.com/r/nus/comments/1yurgxq/what_do_ppl_think_about_acacia/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>y1s1 results, S/U enquiry (FASS)</title>
+      <link>https://www.reddit.com/r/nus/comments/1yu3x88/y1s1_results_su_enquiry_fass/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/nus/comments/1yu3x88/y1s1_results_su_enquiry_fass/</guid>
+      <comments>https://www.reddit.com/r/nus/comments/1yu3x88/y1s1_results_su_enquiry_fass/</comments>
+      <pubDate>Sat, 26 Dec 2026 16:15:04 +0000</pubDate>
+      <dc:creator>u/randomthrowawyacc</dc:creator>
+      <category>Looking for Advice</category>
+      <description>hi, finals results came out a few days ago and i got A- for 3 of my mods, and B+ for one, and a B for another, which brings my GPA to 4.2. i know that s/u declaration is over and i didn’t s/u anyth yet as im waiting till end of year 1! i wanted to ask if people generally S/U their B+ and below or no?
+
+because i’ve heard a lot of mixed opinions about how much to S/U in y1 so now im pretty confused about how to decide what to S/U and what not to. i know this may have been asked a few times but i really do need someone to explain to me the decision-making process 😭</description>
+      <content:encoded><![CDATA[<p>hi, finals results came out a few days ago and i got A- for 3 of my mods, and B+ for one, and a B for another, which brings my GPA to 4.2. i know that s/u declaration is over and i didn’t s/u anyth yet as im waiting till end of year 1! i wanted to ask if people generally S/U their B+ and below or no?</p>
+<p>because i’ve heard a lot of mixed opinions about how much to S/U in y1 so now im pretty confused about how to decide what to S/U and what not to. i know this may have been asked a few times but i really do need someone to explain to me the decision-making process 😭</p>
+<p><a href="https://www.reddit.com/r/nus/comments/1yu3x88/y1s1_results_su_enquiry_fass/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

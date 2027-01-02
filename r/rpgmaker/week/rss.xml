@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/RPGMaker: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/RPGMaker/top/?t=week</link>
+    <description>The highest-scoring posts on r/RPGMaker over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/RPGMaker</category>
+    <lastBuildDate>Sat, 02 Jan 2027 05:32:59 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/rpgmaker/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NEW RULE: AI-created Assets Now Banned</title>
+      <link>https://www.reddit.com/r/RPGMaker/comments/1yy9u94/new_rule_aicreated_assets_now_banned/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/RPGMaker/comments/1yy9u94/new_rule_aicreated_assets_now_banned/</guid>
+      <comments>https://www.reddit.com/r/RPGMaker/comments/1yy9u94/new_rule_aicreated_assets_now_banned/</comments>
+      <pubDate>Thu, 31 Dec 2026 17:48:44 +0000</pubDate>
+      <dc:creator>u/djbeardo</dc:creator>
+      <category>Subreddit discussion</category>
+      <description>A promotional post includes a link to the resource and an offer for others to download it.
+
+(While the moderation team agrees on the new rule, the following are my viewpoints only and do not necessarily reflect the viewpoints of the other moderators…)
+
+Why are you making this change?
+
+It’s no secret that r/RPGMaker is a little looser about allowing AI-related materials to be shown and advertised. The reasoning for this was outlined in my previous rule-change-related post. But basically: As insidious as AI is, most of the users of r/RPGMaker are not trying to make a commercially viable product and if they want to use AI to make their fan-game, or game for the friends, or game for their school project a little flashier around the edges and, if they think AI can do that, fine.
+
+We’re here to be supportive and helpful with regard to people’s RPGMaker projects, not be the AI police. That said, there has been a significant uptick in the number of promotional posts by people advertising sprites, battle backgrounds, icons, battle animations, and music that were created with the assistance of AI.
+
+Most of the redditors posting these promotional posts have dutifully followed the subreddit’s rules of tagging that these assets were made with AI. Or, conversely, other attentive redditors have identified non-tagged promotional posts for removal (thank you all). However, the volume has grown to the point where too many posts are not being tagged, not reported, and the comment sections of these posts have become cesspools of personal attacks sprinkled in between the same tiresome pro-/anti-AI talking points seen in every other promotional post.
+
+I’m tired of moderating it and you’re tired of scrolling through it. Some of you have reached out directly to the moderation team to step in.
+
+It was my hope that creators using AI (and yes, the term “creator” is used loosely) would get a freaking clue and pick up on the fact that r/RPGMaker, generally, is anti-AI art and that these assets are not welcome. But it’s been a while now and there seems to be an unending stream of new creators (bots?) that stumble upon our corner of the internet and think they can squeeze $1 or $5, etc., for AI-assets from our users. Some days, the front page of the subreddit looks like a yard sale of AI slop, which drives engagement about the actual games, and actual game development, further down the page. I’m not going to begrudge someone trying to make a buck off of what they generated; they just can’t post about it here anymore.
+
+It used to be that people could post AI-created assets without a tag if it wasn’t for money? Can they still post their assets now?
+
+No. All AI-created art and music promotional posts are now banned. Whether it is for sale or not.
+
+What do I do if I see a post for assets and they say “AI-free” but I think they aren’t?
+
+Remember, like a year or so ago, when AI was really dumb and was arguably a fad? Well, times have changed and AI art generation has gotten pretty sophisticated. Sure, there are still some classic tells. And cheap cash-grabs tend to use assets that are of poor quality. But determining if something is AI-generated or not has become so challenging that it, in turn, has created its own cottage industry of (AI-powered) sites to separate the wheat from the chaff. Some of these sites even flag art and writing and music created decades ago (obviously human-made) as being some % AI-generated content.
+
+Put simply: It’s getting harder and harder to tell.
+
+The moderation team is not in the business of doing a deep dive into a redditor’s use or non-use of AI or whether the asset is AI-generated or not in their promotional post. Some of you like digging down on a post history, digging up their similarly-named discord account, finding the chat logs, crosschecking alt accounts, and filling up your cork board with printouts and red string. I have other hobbies and, again, am not the AI police. The moderation team is basically asking people to “be cool” about it, combined with the full knowledge that some of you really like catching AI cheats and the truth will out.
+
+If you make an asset with AI and want to promote it, do it in the various other subreddits available to you (there are some that are specific to AI gamedev).
+
+If you see an asset and you suspect it was made with AI, but the OP says it isn’t, post that little .gif of that detective from Dexter making a squint, downvote, and move on with your life.
+
+What about plug-ins?
+
+For now – and this may change – posting promotional posts regarding vibecoded plug-ins will follow the previous rules: If it is for money, tags must be included. If it is free, tags are encouraged but not required. There are some plug-in makers that still don’t follow this rule. Or they put together low-effort promotional posts. Please continue to report them. Or there are straight-up liars that, once caught, need to be reported. I think it's important that people are able to support creators monetarily that they are aligned with.
+
+Art is banned but plug-ins aren't? That seems hypocritical. Why?
+
+Two reasons, actually.
+
+First, there seems to be a general separation in the attitude toward using AI to generate player-facing ART/MUSIC and using AI to generate developer-facing CODE. Not to say that code can’t be “art” or written in a particularly elegant manner that is unique to a specific programmer. But computer programming has historically relied on a string of tools to make the tedium of coding easier: IDEs, linters and formatters, code snippets, package managers, copy/pastes from Stack Overflow, etc. AI was built by coders for coders and it’s natural that AI is being used by professional coders everywhere to assist them with their work. If a programmer makes a plug-in for RPGMaker and used Claude to do 1%, is that okay? But 99% isn't? Is there a cutoff? Who reports that cutoff? For now, we’re going to allow plug-ins.
+
+Second, while the explosion in AI-created art assets has been sad (at best) and sickening (at worst), the florescence of new plug-ins made for RPGMaker has been pretty inspiring. I come from the days where people would make small, one-off plug-ins and distribute them freely, covering up the glaring holes and flaws in the base program. They would be shared in message boards, or here, or scraped out of published games that were distributed for the sheer purpose of demonstrating a collection of handy plug-ins.
+
+Over the years, the distribution of these plug-ins shifted away from freely given and toward a for-pay model. And many of these plug-ins were worth the money. Yanfly has some of my money, for sure. As does Visustella.
+
+And while some of these developers are still around, still making great plug-ins that you should purchase, they have been joined by other developers that are either (a) taking massive swings toward making very handy tools for translation, or map management, or 3D capabilities, etc., or (b) creating small, bespoke solutions for their own games and then are sharing them with the community for free (or low cost) because they made them with AI, it took them 30 minutes, and they think someone else might get some use out of it.
+
+I want to encourage both of those groups: I want to encourage the big dreamers who, with enough money to dump into a premium Claude subscription, are making hugely beneficial plug-ins for the community and unlocking amazing capabilities within RPGMaker for those of us who don’t have the time, money, or patience to do it ourselves. And I want to encourage the little tinkerers, who, like their fore-devs before them, make little plug-ins to solve some tiny issue and then share it with the community. Just because they vibecoded it doesn’t mean it doesn’t work and can’t make someone’s game better. Are there going to be predatory developers who post too much, or spam their plug-in itch page, or lie about whether AI was used, or charge a massive amount of money for something that seems like you could make it yourself? Yes. Please report them. Or engage with them, “You’re charging a massive amount of money for something that seems like I could make this myself.” But, on the whole, the plug-in creativity I’m seeing in the subreddit right now rivals the end stages of the VXAce era and it’s pretty exciting.
+
+What about games with AI art or assets in them? Or posts showing a battle system, or a map, or a UI that looks like AI art? Are they banned?
+
+Not yet. Promotional posts for finished games (ala, “I finished a game, download it please!”) still need to include the appropriate AI tag: If it is for money, tag is required. If it is free, tag is encouraged but not required.
+
+But posts showing progress, or asking for technical help, or just showing off something cool that happens to have AI-generated art assets in them do not need a tag; nor are they banned. You may not like seeing AI-generated art. You may think the OP is hacky for using it. But you have to remember that: While you are a special person, graced with artistic, logical, musical, and linguistic talent, who would never dare use AI because your development process is an artistic representation of your true self that is both self-revelatory and will also create a wild commercial and critical success, the other people on the internet are just trying to make a Yume Nikki fangame for their cousin’s polycule.
+
+There will be people who want to show their character set, or sprites, or battleback. And it may be AI-generated. But they’re not asking you to buy it. They just want to show it to someone who might care. They may have no one else in their life that they show this interest to. Their parents don’t care. Their partner doesn’t care. Their friends think it’s cringe. But they came here to share it. With you. To some of you, who believe that AI is both so terrible that no one would dare use it, but also so good that it’s taking away work from real artists, it’s as useless as graffiti on a bathroom wall and should demand about that level of attention from you. To others, who believe that AI is both so terrible that no one would dare use it, but also so good that it’s taking away work from real artists, you might think it’s kinda cool.
+
+Either way, someone on the internet is trying to be creative and came to our corner of the internet to be encouraged to continue in this hobby that we all say we enjoy and wish more people got involved in.
+
+In the immortal words of Bill and Ted, be excellent to each other.</description>
+      <content:encoded><![CDATA[<p>A promotional post includes a link to the resource and an offer for others to download it.</p>
+<p>(While the moderation team agrees on the new rule, the following are my viewpoints only and do not necessarily reflect the viewpoints of the other moderators…)</p>
+<p>Why are you making this change?</p>
+<p>It’s no secret that r/RPGMaker is a little looser about allowing AI-related materials to be shown and advertised. The reasoning for this was outlined in my previous rule-change-related post. But basically: As insidious as AI is, most of the users of r/RPGMaker are not trying to make a commercially viable product and if they want to use AI to make their fan-game, or game for the friends, or game for their school project a little flashier around the edges and, if they think AI can do that, fine.</p>
+<p>We’re here to be supportive and helpful with regard to people’s RPGMaker projects, not be the AI police. That said, there has been a significant uptick in the number of promotional posts by people advertising sprites, battle backgrounds, icons, battle animations, and music that were created with the assistance of AI.</p>
+<p>Most of the redditors posting these promotional posts have dutifully followed the subreddit’s rules of tagging that these assets were made with AI. Or, conversely, other attentive redditors have identified non-tagged promotional posts for removal (thank you all). However, the volume has grown to the point where too many posts are not being tagged, not reported, and the comment sections of these posts have become cesspools of personal attacks sprinkled in between the same tiresome pro-/anti-AI talking points seen in every other promotional post.</p>
+<p>I’m tired of moderating it and you’re tired of scrolling through it. Some of you have reached out directly to the moderation team to step in.</p>
+<p>It was my hope that creators using AI (and yes, the term “creator” is used loosely) would get a freaking clue and pick up on the fact that r/RPGMaker, generally, is anti-AI art and that these assets are not welcome. But it’s been a while now and there seems to be an unending stream of new creators (bots?) that stumble upon our corner of the internet and think they can squeeze $1 or $5, etc., for AI-assets from our users. Some days, the front page of the subreddit looks like a yard sale of AI slop, which drives engagement about the actual games, and actual game development, further down the page. I’m not going to begrudge someone trying to make a buck off of what they generated; they just can’t post about it here anymore.</p>
+<p>It used to be that people could post AI-created assets without a tag if it wasn’t for money? Can they still post their assets now?</p>
+<p>No. All AI-created art and music promotional posts are now banned. Whether it is for sale or not.</p>
+<p>What do I do if I see a post for assets and they say “AI-free” but I think they aren’t?</p>
+<p>Remember, like a year or so ago, when AI was really dumb and was arguably a fad? Well, times have changed and AI art generation has gotten pretty sophisticated. Sure, there are still some classic tells. And cheap cash-grabs tend to use assets that are of poor quality. But determining if something is AI-generated or not has become so challenging that it, in turn, has created its own cottage industry of (AI-powered) sites to separate the wheat from the chaff. Some of these sites even flag art and writing and music created decades ago (obviously human-made) as being some % AI-generated content.</p>
+<p>Put simply: It’s getting harder and harder to tell.</p>
+<p>The moderation team is not in the business of doing a deep dive into a redditor’s use or non-use of AI or whether the asset is AI-generated or not in their promotional post. Some of you like digging down on a post history, digging up their similarly-named discord account, finding the chat logs, crosschecking alt accounts, and filling up your cork board with printouts and red string. I have other hobbies and, again, am not the AI police. The moderation team is basically asking people to “be cool” about it, combined with the full knowledge that some of you really like catching AI cheats and the truth will out.</p>
+<p>If you make an asset with AI and want to promote it, do it in the various other subreddits available to you (there are some that are specific to AI gamedev).</p>
+<p>If you see an asset and you suspect it was made with AI, but the OP says it isn’t, post that little .gif of that detective from Dexter making a squint, downvote, and move on with your life.</p>
+<p>What about plug-ins?</p>
+<p>For now – and this may change – posting promotional posts regarding vibecoded plug-ins will follow the previous rules: If it is for money, tags must be included. If it is free, tags are encouraged but not required. There are some plug-in makers that still don’t follow this rule. Or they put together low-effort promotional posts. Please continue to report them. Or there are straight-up liars that, once caught, need to be reported. I think it&#x27;s important that people are able to support creators monetarily that they are aligned with.</p>
+<p>Art is banned but plug-ins aren&#x27;t? That seems hypocritical. Why?</p>
+<p>Two reasons, actually.</p>
+<p>First, there seems to be a general separation in the attitude toward using AI to generate player-facing ART/MUSIC and using AI to generate developer-facing CODE. Not to say that code can’t be “art” or written in a particularly elegant manner that is unique to a specific programmer. But computer programming has historically relied on a string of tools to make the tedium of coding easier: IDEs, linters and formatters, code snippets, package managers, copy/pastes from Stack Overflow, etc. AI was built by coders for coders and it’s natural that AI is being used by professional coders everywhere to assist them with their work. If a programmer makes a plug-in for RPGMaker and used Claude to do 1%, is that okay? But 99% isn&#x27;t? Is there a cutoff? Who reports that cutoff? For now, we’re going to allow plug-ins.</p>
+<p>Second, while the explosion in AI-created art assets has been sad (at best) and sickening (at worst), the florescence of new plug-ins made for RPGMaker has been pretty inspiring. I come from the days where people would make small, one-off plug-ins and distribute them freely, covering up the glaring holes and flaws in the base program. They would be shared in message boards, or here, or scraped out of published games that were distributed for the sheer purpose of demonstrating a collection of handy plug-ins.</p>
+<p>Over the years, the distribution of these plug-ins shifted away from freely given and toward a for-pay model. And many of these plug-ins were worth the money. Yanfly has some of my money, for sure. As does Visustella.</p>
+<p>And while some of these developers are still around, still making great plug-ins that you should purchase, they have been joined by other developers that are either (a) taking massive swings toward making very handy tools for translation, or map management, or 3D capabilities, etc., or (b) creating small, bespoke solutions for their own games and then are sharing them with the community for free (or low cost) because they made them with AI, it took them 30 minutes, and they think someone else might get some use out of it.</p>
+<p>I want to encourage both of those groups: I want to encourage the big dreamers who, with enough money to dump into a premium Claude subscription, are making hugely beneficial plug-ins for the community and unlocking amazing capabilities within RPGMaker for those of us who don’t have the time, money, or patience to do it ourselves. And I want to encourage the little tinkerers, who, like their fore-devs before them, make little plug-ins to solve some tiny issue and then share it with the community. Just because they vibecoded it doesn’t mean it doesn’t work and can’t make someone’s game better. Are there going to be predatory developers who post too much, or spam their plug-in itch page, or lie about whether AI was used, or charge a massive amount of money for something that seems like you could make it yourself? Yes. Please report them. Or engage with them, “You’re charging a massive amount of money for something that seems like I could make this myself.” But, on the whole, the plug-in creativity I’m seeing in the subreddit right now rivals the end stages of the VXAce era and it’s pretty exciting.</p>
+<p>What about games with AI art or assets in them? Or posts showing a battle system, or a map, or a UI that looks like AI art? Are they banned?</p>
+<p>Not yet. Promotional posts for finished games (ala, “I finished a game, download it please!”) still need to include the appropriate AI tag: If it is for money, tag is required. If it is free, tag is encouraged but not required.</p>
+<p>But posts showing progress, or asking for technical help, or just showing off something cool that happens to have AI-generated art assets in them do not need a tag; nor are they banned. You may not like seeing AI-generated art. You may think the OP is hacky for using it. But you have to remember that: While you are a special person, graced with artistic, logical, musical, and linguistic talent, who would never dare use AI because your development process is an artistic representation of your true self that is both self-revelatory and will also create a wild commercial and critical success, the other people on the internet are just trying to make a Yume Nikki fangame for their cousin’s polycule.</p>
+<p>There will be people who want to show their character set, or sprites, or battleback. And it may be AI-generated. But they’re not asking you to buy it. They just want to show it to someone who might care. They may have no one else in their life that they show this interest to. Their parents don’t care. Their partner doesn’t care. Their friends think it’s cringe. But they came here to share it. With you. To some of you, who believe that AI is both so terrible that no one would dare use it, but also so good that it’s taking away work from real artists, it’s as useless as graffiti on a bathroom wall and should demand about that level of attention from you. To others, who believe that AI is both so terrible that no one would dare use it, but also so good that it’s taking away work from real artists, you might think it’s kinda cool.</p>
+<p>Either way, someone on the internet is trying to be creative and came to our corner of the internet to be encouraged to continue in this hobby that we all say we enjoy and wish more people got involved in.</p>
+<p>In the immortal words of Bill and Ted, be excellent to each other.</p>
+<p><a href="https://www.reddit.com/r/RPGMaker/comments/1yy9u94/new_rule_aicreated_assets_now_banned/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>One last tweak to the overworld… I guess?</title>
+      <link>https://www.reddit.com/r/RPGMaker/comments/1ywrv59/one_last_tweak_to_the_overworld_i_guess/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/RPGMaker/comments/1ywrv59/one_last_tweak_to_the_overworld_i_guess/</guid>
+      <comments>https://www.reddit.com/r/RPGMaker/comments/1ywrv59/one_last_tweak_to_the_overworld_i_guess/</comments>
+      <pubDate>Tue, 29 Dec 2026 21:29:02 +0000</pubDate>
+      <dc:creator>u/Affectionate_Day8290</dc:creator>
+      <category>RMMZ</category>
+      <description>One last tweak to the overworld… I guess?</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/one-last-tweak-to-the-overworld-i-guess-v0-YmN6cXBoc3Fna2FpMS5UUlvZa69IjKIY33F6nfu8Eq1U9v96ngOttNHrtEf5.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=7b01e717fd9fd27861cbac297372ea4f3adbbbac" alt="One last tweak to the overworld… I guess?"></p>
+<p><a href="https://www.reddit.com/r/RPGMaker/comments/1ywrv59/one_last_tweak_to_the_overworld_i_guess/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/one-last-tweak-to-the-overworld-i-guess-v0-YmN6cXBoc3Fna2FpMS5UUlvZa69IjKIY33F6nfu8Eq1U9v96ngOttNHrtEf5.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=7b01e717fd9fd27861cbac297372ea4f3adbbbac" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/one-last-tweak-to-the-overworld-i-guess-v0-YmN6cXBoc3Fna2FpMS5UUlvZa69IjKIY33F6nfu8Eq1U9v96ngOttNHrtEf5.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=7b01e717fd9fd27861cbac297372ea4f3adbbbac" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/one-last-tweak-to-the-overworld-i-guess-v0-YmN6cXBoc3Fna2FpMS5UUlvZa69IjKIY33F6nfu8Eq1U9v96ngOttNHrtEf5.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=7b01e717fd9fd27861cbac297372ea4f3adbbbac"/>
+    </item>
+    <item>
+      <title>Made a quiet little memorial in my game for my cat Noodle</title>
+      <link>https://www.reddit.com/r/RPGMaker/comments/1yuv5se/made_a_quiet_little_memorial_in_my_game_for_my/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/RPGMaker/comments/1yuv5se/made_a_quiet_little_memorial_in_my_game_for_my/</guid>
+      <comments>https://www.reddit.com/r/RPGMaker/comments/1yuv5se/made_a_quiet_little_memorial_in_my_game_for_my/</comments>
+      <pubDate>Sun, 27 Dec 2026 15:35:19 +0000</pubDate>
+      <dc:creator>u/BuffRell</dc:creator>
+      <category>RMMZ</category>
+      <description>Made a quiet little memorial in my game for my cat Noodle</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/made-a-quiet-little-memorial-in-my-game-for-my-cat-noodle-v0-eDRuZTZtODdmNGFpMe47QTLWjrfWcvcR_cDGRaCYx4x6ciVQSJXskJjTo1LD.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=dcf36a87301499a9c06e5700213d8b214d189ea2" alt="Made a quiet little memorial in my game for my cat Noodle"></p>
+<p><a href="https://www.reddit.com/r/RPGMaker/comments/1yuv5se/made_a_quiet_little_memorial_in_my_game_for_my/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/made-a-quiet-little-memorial-in-my-game-for-my-cat-noodle-v0-eDRuZTZtODdmNGFpMe47QTLWjrfWcvcR_cDGRaCYx4x6ciVQSJXskJjTo1LD.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=dcf36a87301499a9c06e5700213d8b214d189ea2" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/made-a-quiet-little-memorial-in-my-game-for-my-cat-noodle-v0-eDRuZTZtODdmNGFpMe47QTLWjrfWcvcR_cDGRaCYx4x6ciVQSJXskJjTo1LD.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=dcf36a87301499a9c06e5700213d8b214d189ea2" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/made-a-quiet-little-memorial-in-my-game-for-my-cat-noodle-v0-eDRuZTZtODdmNGFpMe47QTLWjrfWcvcR_cDGRaCYx4x6ciVQSJXskJjTo1LD.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=dcf36a87301499a9c06e5700213d8b214d189ea2"/>
+    </item>
+    <item>
+      <title>The Last Wonderful color - Now available</title>
+      <link>https://www.reddit.com/r/RPGMaker/comments/1ywkcuj/the_last_wonderful_color_now_available/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/RPGMaker/comments/1ywkcuj/the_last_wonderful_color_now_available/</guid>
+      <comments>https://www.reddit.com/r/RPGMaker/comments/1ywkcuj/the_last_wonderful_color_now_available/</comments>
+      <pubDate>Tue, 29 Dec 2026 16:31:25 +0000</pubDate>
+      <dc:creator>u/Revov95</dc:creator>
+      <category>RMMV</category>
+      <description>The Last Wonderful color - Now available</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/the-last-wonderful-color-now-available-v0-N2VoaHNsZ2t6aWFpMbof9XonwxA8CydSnBpb1aoCZ_ARHGYnUFCPG3mbNfXX.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=854d4abbc8753c6108a5974f4456165ebd114c62" alt="The Last Wonderful color - Now available"></p>
+<p><a href="https://www.reddit.com/r/RPGMaker/comments/1ywkcuj/the_last_wonderful_color_now_available/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/the-last-wonderful-color-now-available-v0-N2VoaHNsZ2t6aWFpMbof9XonwxA8CydSnBpb1aoCZ_ARHGYnUFCPG3mbNfXX.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=854d4abbc8753c6108a5974f4456165ebd114c62" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/the-last-wonderful-color-now-available-v0-N2VoaHNsZ2t6aWFpMbof9XonwxA8CydSnBpb1aoCZ_ARHGYnUFCPG3mbNfXX.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=854d4abbc8753c6108a5974f4456165ebd114c62" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/the-last-wonderful-color-now-available-v0-N2VoaHNsZ2t6aWFpMbof9XonwxA8CydSnBpb1aoCZ_ARHGYnUFCPG3mbNfXX.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=854d4abbc8753c6108a5974f4456165ebd114c62"/>
+    </item>
+    <item>
+      <title>A first look at ORANOS, a turn-based RPG I'm developing solo in RPG Maker MZ!</title>
+      <link>https://www.reddit.com/r/RPGMaker/comments/1ywyc3j/a_first_look_at_oranos_a_turnbased_rpg_im/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/RPGMaker/comments/1ywyc3j/a_first_look_at_oranos_a_turnbased_rpg_im/</guid>
+      <comments>https://www.reddit.com/r/RPGMaker/comments/1ywyc3j/a_first_look_at_oranos_a_turnbased_rpg_im/</comments>
+      <pubDate>Wed, 30 Dec 2026 02:20:25 +0000</pubDate>
+      <dc:creator>u/Kooky_Oil895</dc:creator>
+      <category>RMMZ</category>
+      <description>A first look at ORANOS, a turn-based RPG I'm developing solo in RPG Maker MZ!</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/a-first-look-at-oranos-a-turn-based-rpg-im-developing-solo-v0-MWk5am42M2x3bGFpMSdZZ_NiEb-BVEHmZOhN2Aeo2AAeP571ut7RwOmPFdgb.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=df6d7a2bf6ba25158e6da1c97a5f78236e7c91d9" alt="A first look at ORANOS, a turn-based RPG I&#x27;m developing solo in RPG Maker MZ!"></p>
+<p><a href="https://www.reddit.com/r/RPGMaker/comments/1ywyc3j/a_first_look_at_oranos_a_turnbased_rpg_im/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/a-first-look-at-oranos-a-turn-based-rpg-im-developing-solo-v0-MWk5am42M2x3bGFpMSdZZ_NiEb-BVEHmZOhN2Aeo2AAeP571ut7RwOmPFdgb.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=df6d7a2bf6ba25158e6da1c97a5f78236e7c91d9" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/a-first-look-at-oranos-a-turn-based-rpg-im-developing-solo-v0-MWk5am42M2x3bGFpMSdZZ_NiEb-BVEHmZOhN2Aeo2AAeP571ut7RwOmPFdgb.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=df6d7a2bf6ba25158e6da1c97a5f78236e7c91d9" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/a-first-look-at-oranos-a-turn-based-rpg-im-developing-solo-v0-MWk5am42M2x3bGFpMSdZZ_NiEb-BVEHmZOhN2Aeo2AAeP571ut7RwOmPFdgb.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=df6d7a2bf6ba25158e6da1c97a5f78236e7c91d9"/>
+    </item>
+    <item>
+      <title>Showcasing my game's interface!</title>
+      <link>https://www.reddit.com/r/RPGMaker/comments/1yvhq8h/showcasing_my_games_interface/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/RPGMaker/comments/1yvhq8h/showcasing_my_games_interface/</guid>
+      <comments>https://www.reddit.com/r/RPGMaker/comments/1yvhq8h/showcasing_my_games_interface/</comments>
+      <pubDate>Mon, 28 Dec 2026 09:47:23 +0000</pubDate>
+      <dc:creator>u/Serious_Cold_2504</dc:creator>
+      <category>RMMV</category>
+      <description>Showcasing my game's interface!</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/showcasing-my-games-interface-v0-aTV4Yzg2YXJ1OWFpMbB7J4MqXbSUx6hEECXrLGMQENT0nxC9MPIASG6A3V44.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=6ac16a137bdcfdbddf7a5cbebe0cbc3b0f10aa3c" alt="Showcasing my game&#x27;s interface!"></p>
+<p><a href="https://www.reddit.com/r/RPGMaker/comments/1yvhq8h/showcasing_my_games_interface/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/showcasing-my-games-interface-v0-aTV4Yzg2YXJ1OWFpMbB7J4MqXbSUx6hEECXrLGMQENT0nxC9MPIASG6A3V44.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=6ac16a137bdcfdbddf7a5cbebe0cbc3b0f10aa3c" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/showcasing-my-games-interface-v0-aTV4Yzg2YXJ1OWFpMbB7J4MqXbSUx6hEECXrLGMQENT0nxC9MPIASG6A3V44.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=6ac16a137bdcfdbddf7a5cbebe0cbc3b0f10aa3c" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/showcasing-my-games-interface-v0-aTV4Yzg2YXJ1OWFpMbB7J4MqXbSUx6hEECXrLGMQENT0nxC9MPIASG6A3V44.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=6ac16a137bdcfdbddf7a5cbebe0cbc3b0f10aa3c"/>
+    </item>
+    <item>
+      <title>my friend (who also makes the music and character art for my games) has just made a trailer for their own game!</title>
+      <link>https://www.reddit.com/r/RPGMaker/comments/1ywiq3e/my_friend_who_also_makes_the_music_and_character/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/RPGMaker/comments/1ywiq3e/my_friend_who_also_makes_the_music_and_character/</guid>
+      <comments>https://www.reddit.com/r/RPGMaker/comments/1ywiq3e/my_friend_who_also_makes_the_music_and_character/</comments>
+      <pubDate>Tue, 29 Dec 2026 15:25:30 +0000</pubDate>
+      <dc:creator>u/journalofshame</dc:creator>
+      <category>RMMZ</category>
+      <description>my friend (who also makes the music and character art for my games) has just made a trailer for their own game!</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/my-friend-who-also-makes-the-music-and-character-art-for-my-v0-ZTNmOTM4aDJvaWFpMT14fWS7ouwEn5nHHkfS9oHeUA3iOd5lDQyzqovnBvuX.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=5ad5d7d8cd312942caf7b927ece76e4f3d11f005" alt="my friend (who also makes the music and character art for my games) has just made a trailer for their own game!"></p>
+<p><a href="https://www.reddit.com/r/RPGMaker/comments/1ywiq3e/my_friend_who_also_makes_the_music_and_character/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/my-friend-who-also-makes-the-music-and-character-art-for-my-v0-ZTNmOTM4aDJvaWFpMT14fWS7ouwEn5nHHkfS9oHeUA3iOd5lDQyzqovnBvuX.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=5ad5d7d8cd312942caf7b927ece76e4f3d11f005" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/my-friend-who-also-makes-the-music-and-character-art-for-my-v0-ZTNmOTM4aDJvaWFpMT14fWS7ouwEn5nHHkfS9oHeUA3iOd5lDQyzqovnBvuX.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=5ad5d7d8cd312942caf7b927ece76e4f3d11f005" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/my-friend-who-also-makes-the-music-and-character-art-for-my-v0-ZTNmOTM4aDJvaWFpMT14fWS7ouwEn5nHHkfS9oHeUA3iOd5lDQyzqovnBvuX.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=5ad5d7d8cd312942caf7b927ece76e4f3d11f005"/>
+    </item>
+    <item>
+      <title>It’s gonna look nice once I start coloring these assets!</title>
+      <link>https://www.reddit.com/r/RPGMaker/comments/1ywpw0h/its_gonna_look_nice_once_i_start_coloring_these/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/RPGMaker/comments/1ywpw0h/its_gonna_look_nice_once_i_start_coloring_these/</guid>
+      <comments>https://www.reddit.com/r/RPGMaker/comments/1ywpw0h/its_gonna_look_nice_once_i_start_coloring_these/</comments>
+      <pubDate>Tue, 29 Dec 2026 20:08:39 +0000</pubDate>
+      <dc:creator>u/DreamingCatDev</dc:creator>
+      <category>RMMZ</category>
+      <description>It’s gonna look nice once I start coloring these assets!</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/jom4hs532kai1.png" alt="It’s gonna look nice once I start coloring these assets!"></p>
+<p><a href="https://www.reddit.com/r/RPGMaker/comments/1ywpw0h/its_gonna_look_nice_once_i_start_coloring_these/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/jom4hs532kai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/jom4hs532kai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/jom4hs532kai1.png"/>
+    </item>
+    <item>
+      <title>HEY YOU</title>
+      <link>https://www.reddit.com/r/RPGMaker/comments/1yxxr6a/hey_you/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/RPGMaker/comments/1yxxr6a/hey_you/</guid>
+      <comments>https://www.reddit.com/r/RPGMaker/comments/1yxxr6a/hey_you/</comments>
+      <pubDate>Thu, 31 Dec 2026 07:04:46 +0000</pubDate>
+      <dc:creator>u/Yu_Starwing</dc:creator>
+      <category>RMMV</category>
+      <description>HEY YOU</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/aDZpcm9vZ2xndWFpMfI8lcGwG5EpbCFFI2UHyR8spBw09iPXy9LpPCg1ycIC.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=c8f05dbcadbb7dac9634dbf1348786c18b94b08b" alt="HEY YOU"></p>
+<p><a href="https://www.reddit.com/r/RPGMaker/comments/1yxxr6a/hey_you/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/aDZpcm9vZ2xndWFpMfI8lcGwG5EpbCFFI2UHyR8spBw09iPXy9LpPCg1ycIC.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=c8f05dbcadbb7dac9634dbf1348786c18b94b08b" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/aDZpcm9vZ2xndWFpMfI8lcGwG5EpbCFFI2UHyR8spBw09iPXy9LpPCg1ycIC.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=c8f05dbcadbb7dac9634dbf1348786c18b94b08b" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/aDZpcm9vZ2xndWFpMfI8lcGwG5EpbCFFI2UHyR8spBw09iPXy9LpPCg1ycIC.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=c8f05dbcadbb7dac9634dbf1348786c18b94b08b"/>
+    </item>
+    <item>
+      <title>Small detail of what I'm working on</title>
+      <link>https://www.reddit.com/r/RPGMaker/comments/1yxgaql/small_detail_of_what_im_working_on/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/RPGMaker/comments/1yxgaql/small_detail_of_what_im_working_on/</guid>
+      <comments>https://www.reddit.com/r/RPGMaker/comments/1yxgaql/small_detail_of_what_im_working_on/</comments>
+      <pubDate>Wed, 30 Dec 2026 17:40:54 +0000</pubDate>
+      <dc:creator>u/Nadechi</dc:creator>
+      <description>Small detail of what I'm working on</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/small-detail-of-what-im-working-on-v0-ZHg4aXF6dDZocWFpMdnGs8Cb_wgPYFbcwi2ESZBhosATqLAjTgkVQl7OnDA2.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=c85c9d57542721e4af3f0277c2e9f181378a0a22" alt="Small detail of what I&#x27;m working on"></p>
+<p><a href="https://www.reddit.com/r/RPGMaker/comments/1yxgaql/small_detail_of_what_im_working_on/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/small-detail-of-what-im-working-on-v0-ZHg4aXF6dDZocWFpMdnGs8Cb_wgPYFbcwi2ESZBhosATqLAjTgkVQl7OnDA2.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=c85c9d57542721e4af3f0277c2e9f181378a0a22" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/small-detail-of-what-im-working-on-v0-ZHg4aXF6dDZocWFpMdnGs8Cb_wgPYFbcwi2ESZBhosATqLAjTgkVQl7OnDA2.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=c85c9d57542721e4af3f0277c2e9f181378a0a22" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/small-detail-of-what-im-working-on-v0-ZHg4aXF6dDZocWFpMdnGs8Cb_wgPYFbcwi2ESZBhosATqLAjTgkVQl7OnDA2.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=c85c9d57542721e4af3f0277c2e9f181378a0a22"/>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,767 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/CFA: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/CFA/top/?t=week</link>
+    <description>The highest-scoring posts on r/CFA over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/CFA</category>
+    <lastBuildDate>Fri, 01 Jan 2027 14:01:49 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/cfa/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Passed All 3 CFA Levels on My First Attempt – My Experience / AMA</title>
+      <link>https://www.reddit.com/r/CFA/comments/1yvsmed/passed_all_3_cfa_levels_on_my_first_attempt_my/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/CFA/comments/1yvsmed/passed_all_3_cfa_levels_on_my_first_attempt_my/</guid>
+      <comments>https://www.reddit.com/r/CFA/comments/1yvsmed/passed_all_3_cfa_levels_on_my_first_attempt_my/</comments>
+      <pubDate>Mon, 28 Dec 2026 18:14:19 +0000</pubDate>
+      <dc:creator>u/grasshopper_32</dc:creator>
+      <category>General</category>
+      <description>This subreddit has been immensely helpful throughout my journey to becoming a charterholder, so I want to give back to the community by sharing my experience and hosting an AMA.
+
+I intend to make this post a permanent resource, so even if you're reading this a couple of years after it's been posted, feel free to leave a comment or send me a DM. I'll do my best to respond. I apologize in advance for the length of this post, but I think it's better to overexplain than to leave out potentially useful details.
+
+Everything written here reflects my personal opinions and perspectives, based on my own experience and understanding of the industry. My experience is in no way representative of the thousands of other charterholders working in this industry, so I encourage you to explore different perspectives before deciding whether the program is right for you. Please don't interpret anything I write as objective truth.
+
+If you disagree with something I've written, you're more than welcome to explain why in the comments. Healthy discussion will only make this post more useful to people looking for advice and guidance. All I ask is that we keep it respectful.
+
+Background
+
+Studied finance at a university in Canada and have been working in IB at a global bank in Canada for about 2 years. Wrote Level 1 and 2 during undergrad (registered for Level 2 with an exam date after my graduation date, so it wasn’t an issue) and Level 3 while working.
+
+Motivation
+
+My ultimate motivation for pursuing the charter was: “I’d rather have it and not need it then need it and not have it.”  I also genuinely enjoyed the curriculum and the academic approach to understanding some of the fundamental concepts in finance (I’m a nerd, I know). When I started undergrad, my ambitions were initially geared toward pursuing law. As a result, I didn't pay much attention to finance during my first couple of years at university. I eventually thought the CFA Program would be a good way to "catch up" on some of the material and concepts I had missed out on exploring during my degree. It is not the most compelling or objectively sound reason to pursue the designation, but it was good enough for me.
+
+Is it worth it?
+
+If you're a student studying finance or business in Canada or the U.S., I don't think the charter is going to meaningfully improve your career prospects in most circumstances. If you want to work in traditional asset management, particularly in roles involving public equities and fixed income, the designation can be much more valuable and may even be expected, depending on the firm. Outside of those career paths, however, I think pursuing the charter is largely discretionary.
+
+I also think job postings that list the CFA designation or progress through the program as required or preferred qualifications are sometimes used to filter out candidates who aren't particularly serious about finance or lack an educational background in business. That's obviously a generalization, but it's been my observation. For example, when we recruit for our summer internships, we'd much rather hire someone with relevant work experience and no CFA exams completed than someone with irrelevant work experience who has passed one or more levels. Relevant experience is generally a much stronger signal of a candidate's ability to contribute than progress through the program.
+
+I also think some senior people in the industry view the program as a rite of passage and may pressure you to pursue it simply because they did. I don't think that's particularly productive career advice. If you find yourself surrounded by people who make you feel obligated to pursue the charter without considering whether it actually aligns with your goals, I'd encourage you to take a step back and evaluate whether those people have your best interests at heart.
+
+Having the charter isn't going to be a golden ticket to your dream job in finance. Equally, not having it isn't going to be an insurmountable barrier to getting that job.
+
+One other thing: I'm not a fan of the "I'll just do Level 1 to see what it's like" approach. Either commit to completing the program or don't bother in the first place. The exams are expensive, and the costs add up as you progress. In my opinion, passing Level 1 and then abandoning the program without a good reason is a poor use of your time and money.
+
+Ultimately, I think the best reason to pursue the charter is that you genuinely want to do it yourself. Not because your employer expects it, your colleagues are doing it, or you think it's going to magically open doors that would otherwise be closed to you.
+
+I’d highly recommend watching this video by Mark Meldrum (MM) if you’re trying to decide whether the program is right for you.
+
+General Preparation Experience and Advice
+
+If you are not yet familiar, I’d highly recommend watching this video and 5:09 – 12:36 of this video by MM for an explanation of the levels of cognition that are tested at each level of the program (don’t get thrown off by the titles; these videos are extremely useful even if you haven’t yet written Level 1).
+
+My general approach to studying was to watch and read whatever curriculum content I needed to, while creating "mind maps" that summarized all the key topics, keywords, definitions, relationships, and diagrams for each reading. I'd skim through these every day to reinforce what I'd learned, retain information, and get the material straight in my head. Everyone has different approaches to learning and retaining information, and some people may consider note-taking redundant, but I thought I'd share my strategy in case anyone finds it useful.
+
+I don’t provide a breakdown of the number of study hours per level below, as I think it’s a useless metric to focus on. If CFAI recommends aiming for a score of at least 70% on a mock exam, then I think you should focus on achieving a similar score on the QBank questions for each reading and all of your mock exams. Some people can get to that score after 100 hours of studying, while others might need closer to 1,000 hours. Everyone is different. The bottom line is you should put in as much work as needed to score at least 70% on your practice materials.
+
+Regarding my overall exam experience, for those who remember when CFAI used to indicate the difficulty of each QBank question (Easy, Moderate, Hard, Expert), I'd say the difficulty of the questions you encounter on the actual exams will generally follow a normal distribution. In my experience, the easy questions are ones where you know the correct answer within five seconds or less. The difficult questions, on the other hand, are ones where you could spend the entire time allotted to a session on a single question and still not know the answer. The objective isn't to get a perfect score. It's to consistently perform well enough to put yourself above the Minimum Passing Score (MPS). Don't waste valuable time trying to figure out every single difficult question at the expense of easier questions you can answer confidently.
+
+Level 1 (May 2023 session):
+
+Resources used:
+
+Learning the content: Kaplan books and videos
+
+Learning the content: Kaplan books and videos
+
+Qbank: Kaplan, CFAI
+
+Qbank: Kaplan, CFAI
+
+Mock exams: Kaplan, CFAI
+
+Mock exams: Kaplan, CFAI
+
+I registered in November 2022 but spent November and December half-heartedly reading through the Kaplan books and making notes, and abandoned studying until March because I was busy with my other university courses. All in, I'd estimate I had approximately 2.5 months of productive study time (March to May). Having virtually all of my time available to study after my university exams finished in April helped tremendously. I would not recommend budgeting only 2.5 months for Level 1, but if that’s all the time you have available to dedicate to it, it's technically possible.
+
+The biggest advantage I had going into Level 1 was that I'd already learned the majority of the curriculum during my undergraduate degree. I'd covered almost all of Quant, most of Economics, about half of FSA, all of Corporate Issuers, all of Equity Investments, and some of Portfolio Management. As a result, a significant portion of the curriculum was either a refresher or material I could skip entirely. This is a big part of the reason why I was able to get most of my studying done in 2.5 months. Again, I wouldn’t recommend cramming for any of the exams, but if you absolutely had to, Level 1 would be the one to cram for.
+
+Level 1 is the easiest of the three exams, in my opinion. I'd recommend using a third-party prep provider such as Kaplan or MM. They do a great job of streamlining the curriculum and explaining the key concepts you need to understand to be exam-ready. I think the CFAI books are too convoluted and inefficient at this level. I know people who prepared for Level 1 by drilling the QBank without ever opening a textbook or watching a single video. I wouldn't recommend this approach, but again, it's technically possible.
+
+The best strategy I can recommend is to read through the materials, make notes where necessary, and then complete as many practice questions as possible. Don't get caught up in making perfect notes or spending too much time passively reviewing the material. The practice questions are where you'll really start to identify gaps in your understanding. Practice more than you read. I did the entire CFAI QBank two or three times and Kaplan once, focusing mostly on my weak topics (econ, fixed income and derivatives), and found this was the most effective prep strategy.
+
+Mock exam scores (first mock completed ~3 weeks before exam day):
+
+Kaplan 1 (71)
+
+Kaplan 1 (71)
+
+Kaplan 2 (76)
+
+Kaplan 2 (76)
+
+CFAI 1 (78)
+
+CFAI 1 (78)
+
+Kaplan 3 (82)
+
+Kaplan 3 (82)
+
+CFAI 2 (80)
+
+CFAI 2 (80)
+
+Kaplan 4 (82)
+
+Kaplan 4 (82)
+
+Actual exam experience: Extremely straightforward. It was very reflective of the CFAI QBank and mock exams, whereas I found the Kaplan mock exams to be more difficult. I felt extremely confident walking out of the exam centre. As MM explains, Level 1 tests the lowest level of cognition, which makes the exam relatively straightforward compared to the other two levels.
+
+Most questions were absolutely braindead, and I knew the answer in a few seconds. I finished all the questions in both the AM and PM sessions with more than half the allotted time remaining and passed above the 90th percentile (back when CFAI still reported percentile rankings on the score report). I'm not sharing this to be boastful, but rather to give readers a benchmark. If you happen to have similar mock exam scores leading up to the exam, you may have a similar experience on exam day.
+
+Level 2 (May 2024 session):
+
+Resources used:
+
+Learning the content: MM videos
+
+Learning the content: MM videos
+
+Qbank: Kaplan, CFAI, some MM questions
+
+Qbank: Kaplan, CFAI, some MM questions
+
+Mock exams: MM, Kaplan, CFAI
+
+Mock exams: MM, Kaplan, CFAI
+
+I studied from January to May 2024 (taking February off to travel). I had a really light course load in my final semester of university, so I was able to dedicate &gt;90% of my time to studying.
+
+Some of the material in Quant, Economics, FSA, Corporate Issuers, Equity Investments, and Portfolio Management was familiar from my undergraduate studies, but it wasn't nearly as skippable as it had been in Level I.
+
+Level 2 is more challenging, both because of the volume of content and the depth of understanding required. This is where I realized I should have used MM for Level 1 as well. In my opinion, he provides god-like explanations and was a big reason why I think I succeeded in Level 2. Third-party prep providers are still very effective at this level for the same reasons I mentioned for Level 1: they streamline the curriculum and do a great job of breaking down complex concepts into more digestible material.
+
+The vignette-style questions take some getting used to, but overall, I didn't find them to be an enormous step up in difficulty compared to Level 1. They require a bit more reading comprehension and the ability to sift through case studies to identify relevant information. I found the CFAI QBank particularly challenging in this regard because some of the vignettes are unnecessarily long (1 – 2 pages). Once I started working through the mock exams, I realized the vignette format wasn't nearly as intimidating as I had initially thought (each vignette was maybe half a page at most). The calculations are generally straightforward, but the key to the qualitative questions is paying attention to the details. There will often be one or two key words that make an otherwise correct statement incorrect. For example, a vignette might contain three statements about a particular concept. The first two are correct, while the third is incorrect because of a single word (e.g., saying something will increase when it should actually decrease). That small distinction is often what determines the correct answer. Similar to Level 1, the key is to practice as much as possible. Eventually, this becomes a matter of pattern recognition.
+
+Level 2 is also quite calculation-heavy. One thing that helped me tremendously was creating what I called "instruction manuals" for solving certain types of problems (e.g., currency translations, binomial option pricing, probability of default, and loss given default calculations). I'd write out the steps required to solve each type of problem and then drill as many practice questions as possible. In my opinion, many of these calculations are fairly mechanical, meaning you know where to put the numbers in a calculation but you may not be able to fully explain why they go where they go. If you understand the process and build enough muscle memory through repetition, you'll be in good shape for the actual exam. I wouldn't recommend relying exclusively on this strategy, though. Having a thorough understanding of each calculation and why it works the way it does is much more important (and becomes particularly important at Level 3). That said, it's technically possible to get away with a more mechanical approach for certain calculations at this level.
+
+Mock exam scores (first mock completed ~3.5 weeks before exam day):
+
+Kaplan 1 (69)
+
+Kaplan 1 (69)
+
+Kaplan 2 (70)
+
+Kaplan 2 (70)
+
+MM 1 (78)
+
+MM 1 (78)
+
+Kaplan 3 (67)
+
+Kaplan 3 (67)
+
+CFAI 1 (84)
+
+CFAI 1 (84)
+
+Kaplan 4 (74)
+
+Kaplan 4 (74)
+
+MM 2 (73)
+
+MM 2 (73)
+
+Kaplan 5 (81)
+
+Kaplan 5 (81)
+
+MM 3 (74)
+
+MM 3 (74)
+
+CFAI 2 (82)
+
+CFAI 2 (82)
+
+Kaplan 6 (76)
+
+Kaplan 6 (76)
+
+Actual exam experience: Somewhere between the difficulty of CFAI and Kaplan (Kaplan is generally harder than CFAI), but nowhere near as difficult as MM. I felt about 50/50 walking out of the exam. 11 mock exams was definitely overkill and I don’t think most people need to do that many to adequately prepare. That said, I would much rather have been overprepared than underprepared. For clarity, all of these were completed under exam conditions.
+
+Similar to Level 1, I had some entire vignettes that were completely braindead and that I breezed through, while others had me convinced I'd gotten practically every question wrong.
+
+One random epiphany I had in the middle of the exam was that this just felt like an extension of the QBank. What I mean by that is if you can consistently work through the QBank and understand why you're getting questions right or wrong, you're absolutely capable of handling Level 2.
+
+I ended up passing with a pretty high score (not quite the 90th percentile, but close).
+
+One caveat to the advice above is that I absolutely bombed Ethics, and I honestly don't know why. Ethics felt very straightforward in Level 1, but I couldn't, for the life of me, wrap my head around it in Level 2. No matter how much I studied, there were always questions where I'd get stuck between two answer choices for an extended period of time, only to eventually pick the wrong one. Thank God I still passed the exam, but this definitely had me worried heading into my Level 3 preparation. Unfortunately, I don't have much additional advice for studying Ethics beyond practicing as many questions as possible and making notes about the overarching principles and rules. I'd also recommend paying close attention to why the incorrect answer choices are wrong, rather than simply memorizing the correct answers.
+
+Level 3 (August 2026 session):
+
+Resources used:
+
+Learning the content: MM videos, CFAI books
+
+Learning the content: MM videos, CFAI books
+
+Qbank: MM, CFAI (blue box questions and EOC/Qbank)
+
+Qbank: MM, CFAI (blue box questions and EOC/Qbank)
+
+Mock exams: MM, Bill Campbell, CFAI
+
+Mock exams: MM, Bill Campbell, CFAI
+
+Side note: My level 3 exam session was the first time CFAI offered the additional Practice Pack, I bought it just to get access to the two additional CFAI mock exams which I thought were extremely useful. The extra QBank questions are level 1-style and are really only useful in my opinion as a warm-up after finishing a reading before tackling a vignette or constructed response.
+
+I studied consistently for six months while working full-time. This was pretty tough, given that IB involves some very long workdays. Almost 100% of my free time was dedicated to studying, including weekends, evenings when I got off work early, and my daily commute to and from the office.
+
+I took the traditional Portfolio Management pathway. Given that the Private Markets and Private Wealth pathways were relatively new, I didn't want to risk having to study from poorly written or underdeveloped materials. MM was particularly critical of both pathways in his video discussing the new Level 3 specializations, recommending that candidates stick with the traditional Portfolio Management pathway. Having reviewed the materials for all three pathways himself, he felt that the newer pathways hadn't been adequately developed or refined to meet the standards expected of CFAI. I agreed with his assessment and didn't see a compelling reason to take that risk, particularly when the traditional pathway was already well established. The Portfolio Management pathway also happened to align with my area of interest, so that was a bonus.
+
+Similar to what I've seen recommended by many others on Reddit, I'd suggest making the CFAI curriculum your primary source of study material for Level 3, supplemented by third-party prep providers. My approach was to watch a section of a MM video and then read the corresponding pages in the CFAI curriculum to make sure I understood everything covered in the material and filled in any gaps from the videos.
+
+The multiple-choice vignettes in Level 3 are similar to those in Level 2, and I personally didn't find the constructed-response questions terribly difficult. The key is to practice early and often. The answer keys for the CFAI QBank questions are not particularly good examples of what your constructed responses should look like, as they're often unnecessarily long. I'd strongly recommend checking out Bill Campbell's mock exams to see exactly how you should structure your answers to get full marks. If you're on a budget, at the very least, check out his sample questions and answers. In my opinion, Bill Campbell's exams are a must for Level 3. I only had time to complete one, but I really wish I'd done more. They'll help you realize that your answers don't need to be nearly as long or complicated as you might think. Learning how to communicate your answers concisely and directly is extremely important.
+
+One key piece of advice for Level 3 that sets it apart from the other levels: you need to put just as much emphasis on the blue box examples as you do on the EOC questions and QBank. I'll say it again: you need to put just as much emphasis on the blue box examples as you do on the EOC questions and QBank. If you're completing all the QBank questions for a particular reading, you absolutely need to work through the blue box examples as well, approaching them in exactly the same way you would approach a QBank question. Don't make the mistake of treating them as optional supplementary material, as many candidates do in Levels 1 and 2.
+
+Another important consideration is that Level 3 tests the minutiae of the curriculum much more than Levels 1 and 2, and this will absolutely be reflected on exam day (hence the emphasis on blue box questions). Again, the goal isn't to know everything perfectly, but you need to cover as much of the CFAI curriculum as possible. The best example I can give is something like a seagull spread from the Currencies reading in Derivatives. I found that the curriculum didn't do a particularly good job of explaining all the details of how to structure and execute long and short seagull spreads, but these are the kinds of details you need to understand. Don't assume that just because something is briefly covered or poorly explained in the curriculum, it won't be tested (this is exactly why I wanted to buy the 2 extra CFAI mock exams).
+
+Mock exam scores (first mock completed ~7 weeks before exam day):
+
+BC 1 (60)
+
+BC 1 (60)
+
+MM 1 (63)
+
+MM 1 (63)
+
+MM 2 (54)
+
+MM 2 (54)
+
+CFAI 1 (68)
+
+CFAI 1 (68)
+
+MM 3 (56)
+
+MM 3 (56)
+
+CFAI 2 (73)
+
+CFAI 2 (73)
+
+MM 4 (60)
+
+MM 4 (60)
+
+MM 5 (58)
+
+MM 5 (58)
+
+CFAI 3 (80)
+
+CFAI 3 (80)
+
+CFAI 4 (82)
+
+CFAI 4 (82)
+
+Actual exam experience: I found the actual exam to be pretty reflective of the CFAI mock exams, but I left the exam centre having absolutely no idea whether I'd passed or not, primarily because of the ambiguity surrounding how my constructed responses would be marked. There were a few questions across different vignettes that tested concepts I had never encountered before, so I had to make educated guesses and try to squeeze out whatever partial credit I could. Some questions I straight up made things up to try and get part marks. This is a normal Level 3 experience. I've read countless stories of people leaving entire questions blank and still passing. The key is to make sure you have solid answers down for the questions you do know, and not let the questions you don't know throw you off too much on exam day. Time management was a bit tricky with this exam. My general rule of thumb would be that if you can't figure out how to approach a question within approximately 20 seconds, move on and come back to it later. Don't waste valuable time staring at a question when you could be picking up marks elsewhere. Also, always show your work when answering a "calculate" question. Even if you can't arrive at the correct final answer, showing your formulas and calculation steps gives you an opportunity to earn partial credit. Writing out formulas and showing your work can be time-consuming, which is another reason why it's critical to practice constructed-response questions early and often. You also need to become comfortable and efficient with typing your answers using a keyboard. Being able to communicate your thought process clearly and concisely without wasting time is a skill in itself.
+
+If you're preparing for Level 3 right now and are anything like me, you're probably looking at my mock exam scores and panicking. My scores were considerably lower than they were for Levels 1 and 2, but I still passed. Remember that mock exams are learning tools, and some providers deliberately make their exams more difficult (MM was tough at Level 2, but REALLY tough at Level 3). Focus on understanding your mistakes and improving your ability to apply the curriculum rather than getting discouraged by your mock exam scores.
+
+I had similar struggles with Ethics at Level 3 as I did at Level 2 (based on my QBank scores), but tried my best to improve my scores in other sections to compensate and hopefully get me over the MPS. Not a strategy I would recommend, but just something to think about if you're in the same boat.
+
+Final thoughts
+
+Overall, I don't think the program itself is particularly difficult from an intellectual standpoint. I've seen people compare Levels 2 and 3 to a master's degree or PhD, which I think is blowing things way out of proportion. In my opinion, the CFA Program rewards hard work, consistency, and grit much more than raw intelligence. What I mean by that is if you put in enough hours, study effectively, and remain disciplined, you give yourself a very good chance of getting through the program. I honestly don't think there's anything in the curriculum (other than maybe Ethics, but I could just be dumb) that's so inherently difficult that you need some exceptional level of intelligence or a particular aptitude to understand it. The program is a marathon, not an IQ test. If you're willing to put in the work, learn from your mistakes, and give it your honest best effort, I think that's everything you need to give yourself a very good chance of becoming a charterholder.
+
+Hopefully some of this was helpful. Again, these are just my personal experiences and opinions, and I'm happy to hear different perspectives. If you have any questions about the program, studying while working, exam preparation, or anything else, leave a comment below or send me a DM. Happy to help!</description>
+      <content:encoded><![CDATA[<p>This subreddit has been immensely helpful throughout my journey to becoming a charterholder, so I want to give back to the community by sharing my experience and hosting an AMA.</p>
+<p>I intend to make this post a permanent resource, so even if you&#x27;re reading this a couple of years after it&#x27;s been posted, feel free to leave a comment or send me a DM. I&#x27;ll do my best to respond. I apologize in advance for the length of this post, but I think it&#x27;s better to overexplain than to leave out potentially useful details.</p>
+<p>Everything written here reflects my personal opinions and perspectives, based on my own experience and understanding of the industry. My experience is in no way representative of the thousands of other charterholders working in this industry, so I encourage you to explore different perspectives before deciding whether the program is right for you. Please don&#x27;t interpret anything I write as objective truth.</p>
+<p>If you disagree with something I&#x27;ve written, you&#x27;re more than welcome to explain why in the comments. Healthy discussion will only make this post more useful to people looking for advice and guidance. All I ask is that we keep it respectful.</p>
+<p>Background</p>
+<p>Studied finance at a university in Canada and have been working in IB at a global bank in Canada for about 2 years. Wrote Level 1 and 2 during undergrad (registered for Level 2 with an exam date after my graduation date, so it wasn’t an issue) and Level 3 while working.</p>
+<p>Motivation</p>
+<p>My ultimate motivation for pursuing the charter was: “I’d rather have it and not need it then need it and not have it.”  I also genuinely enjoyed the curriculum and the academic approach to understanding some of the fundamental concepts in finance (I’m a nerd, I know). When I started undergrad, my ambitions were initially geared toward pursuing law. As a result, I didn&#x27;t pay much attention to finance during my first couple of years at university. I eventually thought the CFA Program would be a good way to &quot;catch up&quot; on some of the material and concepts I had missed out on exploring during my degree. It is not the most compelling or objectively sound reason to pursue the designation, but it was good enough for me.</p>
+<p>Is it worth it?</p>
+<p>If you&#x27;re a student studying finance or business in Canada or the U.S., I don&#x27;t think the charter is going to meaningfully improve your career prospects in most circumstances. If you want to work in traditional asset management, particularly in roles involving public equities and fixed income, the designation can be much more valuable and may even be expected, depending on the firm. Outside of those career paths, however, I think pursuing the charter is largely discretionary.</p>
+<p>I also think job postings that list the CFA designation or progress through the program as required or preferred qualifications are sometimes used to filter out candidates who aren&#x27;t particularly serious about finance or lack an educational background in business. That&#x27;s obviously a generalization, but it&#x27;s been my observation. For example, when we recruit for our summer internships, we&#x27;d much rather hire someone with relevant work experience and no CFA exams completed than someone with irrelevant work experience who has passed one or more levels. Relevant experience is generally a much stronger signal of a candidate&#x27;s ability to contribute than progress through the program.</p>
+<p>I also think some senior people in the industry view the program as a rite of passage and may pressure you to pursue it simply because they did. I don&#x27;t think that&#x27;s particularly productive career advice. If you find yourself surrounded by people who make you feel obligated to pursue the charter without considering whether it actually aligns with your goals, I&#x27;d encourage you to take a step back and evaluate whether those people have your best interests at heart.</p>
+<p>Having the charter isn&#x27;t going to be a golden ticket to your dream job in finance. Equally, not having it isn&#x27;t going to be an insurmountable barrier to getting that job.</p>
+<p>One other thing: I&#x27;m not a fan of the &quot;I&#x27;ll just do Level 1 to see what it&#x27;s like&quot; approach. Either commit to completing the program or don&#x27;t bother in the first place. The exams are expensive, and the costs add up as you progress. In my opinion, passing Level 1 and then abandoning the program without a good reason is a poor use of your time and money.</p>
+<p>Ultimately, I think the best reason to pursue the charter is that you genuinely want to do it yourself. Not because your employer expects it, your colleagues are doing it, or you think it&#x27;s going to magically open doors that would otherwise be closed to you.</p>
+<p>I’d highly recommend watching this video by Mark Meldrum (MM) if you’re trying to decide whether the program is right for you.</p>
+<p>General Preparation Experience and Advice</p>
+<p>If you are not yet familiar, I’d highly recommend watching this video and 5:09 – 12:36 of this video by MM for an explanation of the levels of cognition that are tested at each level of the program (don’t get thrown off by the titles; these videos are extremely useful even if you haven’t yet written Level 1).</p>
+<p>My general approach to studying was to watch and read whatever curriculum content I needed to, while creating &quot;mind maps&quot; that summarized all the key topics, keywords, definitions, relationships, and diagrams for each reading. I&#x27;d skim through these every day to reinforce what I&#x27;d learned, retain information, and get the material straight in my head. Everyone has different approaches to learning and retaining information, and some people may consider note-taking redundant, but I thought I&#x27;d share my strategy in case anyone finds it useful.</p>
+<p>I don’t provide a breakdown of the number of study hours per level below, as I think it’s a useless metric to focus on. If CFAI recommends aiming for a score of at least 70% on a mock exam, then I think you should focus on achieving a similar score on the QBank questions for each reading and all of your mock exams. Some people can get to that score after 100 hours of studying, while others might need closer to 1,000 hours. Everyone is different. The bottom line is you should put in as much work as needed to score at least 70% on your practice materials.</p>
+<p>Regarding my overall exam experience, for those who remember when CFAI used to indicate the difficulty of each QBank question (Easy, Moderate, Hard, Expert), I&#x27;d say the difficulty of the questions you encounter on the actual exams will generally follow a normal distribution. In my experience, the easy questions are ones where you know the correct answer within five seconds or less. The difficult questions, on the other hand, are ones where you could spend the entire time allotted to a session on a single question and still not know the answer. The objective isn&#x27;t to get a perfect score. It&#x27;s to consistently perform well enough to put yourself above the Minimum Passing Score (MPS). Don&#x27;t waste valuable time trying to figure out every single difficult question at the expense of easier questions you can answer confidently.</p>
+<p>Level 1 (May 2023 session):</p>
+<p>Resources used:</p>
+<p>Learning the content: Kaplan books and videos</p>
+<p>Learning the content: Kaplan books and videos</p>
+<p>Qbank: Kaplan, CFAI</p>
+<p>Qbank: Kaplan, CFAI</p>
+<p>Mock exams: Kaplan, CFAI</p>
+<p>Mock exams: Kaplan, CFAI</p>
+<p>I registered in November 2022 but spent November and December half-heartedly reading through the Kaplan books and making notes, and abandoned studying until March because I was busy with my other university courses. All in, I&#x27;d estimate I had approximately 2.5 months of productive study time (March to May). Having virtually all of my time available to study after my university exams finished in April helped tremendously. I would not recommend budgeting only 2.5 months for Level 1, but if that’s all the time you have available to dedicate to it, it&#x27;s technically possible.</p>
+<p>The biggest advantage I had going into Level 1 was that I&#x27;d already learned the majority of the curriculum during my undergraduate degree. I&#x27;d covered almost all of Quant, most of Economics, about half of FSA, all of Corporate Issuers, all of Equity Investments, and some of Portfolio Management. As a result, a significant portion of the curriculum was either a refresher or material I could skip entirely. This is a big part of the reason why I was able to get most of my studying done in 2.5 months. Again, I wouldn’t recommend cramming for any of the exams, but if you absolutely had to, Level 1 would be the one to cram for.</p>
+<p>Level 1 is the easiest of the three exams, in my opinion. I&#x27;d recommend using a third-party prep provider such as Kaplan or MM. They do a great job of streamlining the curriculum and explaining the key concepts you need to understand to be exam-ready. I think the CFAI books are too convoluted and inefficient at this level. I know people who prepared for Level 1 by drilling the QBank without ever opening a textbook or watching a single video. I wouldn&#x27;t recommend this approach, but again, it&#x27;s technically possible.</p>
+<p>The best strategy I can recommend is to read through the materials, make notes where necessary, and then complete as many practice questions as possible. Don&#x27;t get caught up in making perfect notes or spending too much time passively reviewing the material. The practice questions are where you&#x27;ll really start to identify gaps in your understanding. Practice more than you read. I did the entire CFAI QBank two or three times and Kaplan once, focusing mostly on my weak topics (econ, fixed income and derivatives), and found this was the most effective prep strategy.</p>
+<p>Mock exam scores (first mock completed ~3 weeks before exam day):</p>
+<p>Kaplan 1 (71)</p>
+<p>Kaplan 1 (71)</p>
+<p>Kaplan 2 (76)</p>
+<p>Kaplan 2 (76)</p>
+<p>CFAI 1 (78)</p>
+<p>CFAI 1 (78)</p>
+<p>Kaplan 3 (82)</p>
+<p>Kaplan 3 (82)</p>
+<p>CFAI 2 (80)</p>
+<p>CFAI 2 (80)</p>
+<p>Kaplan 4 (82)</p>
+<p>Kaplan 4 (82)</p>
+<p>Actual exam experience: Extremely straightforward. It was very reflective of the CFAI QBank and mock exams, whereas I found the Kaplan mock exams to be more difficult. I felt extremely confident walking out of the exam centre. As MM explains, Level 1 tests the lowest level of cognition, which makes the exam relatively straightforward compared to the other two levels.</p>
+<p>Most questions were absolutely braindead, and I knew the answer in a few seconds. I finished all the questions in both the AM and PM sessions with more than half the allotted time remaining and passed above the 90th percentile (back when CFAI still reported percentile rankings on the score report). I&#x27;m not sharing this to be boastful, but rather to give readers a benchmark. If you happen to have similar mock exam scores leading up to the exam, you may have a similar experience on exam day.</p>
+<p>Level 2 (May 2024 session):</p>
+<p>Resources used:</p>
+<p>Learning the content: MM videos</p>
+<p>Learning the content: MM videos</p>
+<p>Qbank: Kaplan, CFAI, some MM questions</p>
+<p>Qbank: Kaplan, CFAI, some MM questions</p>
+<p>Mock exams: MM, Kaplan, CFAI</p>
+<p>Mock exams: MM, Kaplan, CFAI</p>
+<p>I studied from January to May 2024 (taking February off to travel). I had a really light course load in my final semester of university, so I was able to dedicate &gt;90% of my time to studying.</p>
+<p>Some of the material in Quant, Economics, FSA, Corporate Issuers, Equity Investments, and Portfolio Management was familiar from my undergraduate studies, but it wasn&#x27;t nearly as skippable as it had been in Level I.</p>
+<p>Level 2 is more challenging, both because of the volume of content and the depth of understanding required. This is where I realized I should have used MM for Level 1 as well. In my opinion, he provides god-like explanations and was a big reason why I think I succeeded in Level 2. Third-party prep providers are still very effective at this level for the same reasons I mentioned for Level 1: they streamline the curriculum and do a great job of breaking down complex concepts into more digestible material.</p>
+<p>The vignette-style questions take some getting used to, but overall, I didn&#x27;t find them to be an enormous step up in difficulty compared to Level 1. They require a bit more reading comprehension and the ability to sift through case studies to identify relevant information. I found the CFAI QBank particularly challenging in this regard because some of the vignettes are unnecessarily long (1 – 2 pages). Once I started working through the mock exams, I realized the vignette format wasn&#x27;t nearly as intimidating as I had initially thought (each vignette was maybe half a page at most). The calculations are generally straightforward, but the key to the qualitative questions is paying attention to the details. There will often be one or two key words that make an otherwise correct statement incorrect. For example, a vignette might contain three statements about a particular concept. The first two are correct, while the third is incorrect because of a single word (e.g., saying something will increase when it should actually decrease). That small distinction is often what determines the correct answer. Similar to Level 1, the key is to practice as much as possible. Eventually, this becomes a matter of pattern recognition.</p>
+<p>Level 2 is also quite calculation-heavy. One thing that helped me tremendously was creating what I called &quot;instruction manuals&quot; for solving certain types of problems (e.g., currency translations, binomial option pricing, probability of default, and loss given default calculations). I&#x27;d write out the steps required to solve each type of problem and then drill as many practice questions as possible. In my opinion, many of these calculations are fairly mechanical, meaning you know where to put the numbers in a calculation but you may not be able to fully explain why they go where they go. If you understand the process and build enough muscle memory through repetition, you&#x27;ll be in good shape for the actual exam. I wouldn&#x27;t recommend relying exclusively on this strategy, though. Having a thorough understanding of each calculation and why it works the way it does is much more important (and becomes particularly important at Level 3). That said, it&#x27;s technically possible to get away with a more mechanical approach for certain calculations at this level.</p>
+<p>Mock exam scores (first mock completed ~3.5 weeks before exam day):</p>
+<p>Kaplan 1 (69)</p>
+<p>Kaplan 1 (69)</p>
+<p>Kaplan 2 (70)</p>
+<p>Kaplan 2 (70)</p>
+<p>MM 1 (78)</p>
+<p>MM 1 (78)</p>
+<p>Kaplan 3 (67)</p>
+<p>Kaplan 3 (67)</p>
+<p>CFAI 1 (84)</p>
+<p>CFAI 1 (84)</p>
+<p>Kaplan 4 (74)</p>
+<p>Kaplan 4 (74)</p>
+<p>MM 2 (73)</p>
+<p>MM 2 (73)</p>
+<p>Kaplan 5 (81)</p>
+<p>Kaplan 5 (81)</p>
+<p>MM 3 (74)</p>
+<p>MM 3 (74)</p>
+<p>CFAI 2 (82)</p>
+<p>CFAI 2 (82)</p>
+<p>Kaplan 6 (76)</p>
+<p>Kaplan 6 (76)</p>
+<p>Actual exam experience: Somewhere between the difficulty of CFAI and Kaplan (Kaplan is generally harder than CFAI), but nowhere near as difficult as MM. I felt about 50/50 walking out of the exam. 11 mock exams was definitely overkill and I don’t think most people need to do that many to adequately prepare. That said, I would much rather have been overprepared than underprepared. For clarity, all of these were completed under exam conditions.</p>
+<p>Similar to Level 1, I had some entire vignettes that were completely braindead and that I breezed through, while others had me convinced I&#x27;d gotten practically every question wrong.</p>
+<p>One random epiphany I had in the middle of the exam was that this just felt like an extension of the QBank. What I mean by that is if you can consistently work through the QBank and understand why you&#x27;re getting questions right or wrong, you&#x27;re absolutely capable of handling Level 2.</p>
+<p>I ended up passing with a pretty high score (not quite the 90th percentile, but close).</p>
+<p>One caveat to the advice above is that I absolutely bombed Ethics, and I honestly don&#x27;t know why. Ethics felt very straightforward in Level 1, but I couldn&#x27;t, for the life of me, wrap my head around it in Level 2. No matter how much I studied, there were always questions where I&#x27;d get stuck between two answer choices for an extended period of time, only to eventually pick the wrong one. Thank God I still passed the exam, but this definitely had me worried heading into my Level 3 preparation. Unfortunately, I don&#x27;t have much additional advice for studying Ethics beyond practicing as many questions as possible and making notes about the overarching principles and rules. I&#x27;d also recommend paying close attention to why the incorrect answer choices are wrong, rather than simply memorizing the correct answers.</p>
+<p>Level 3 (August 2026 session):</p>
+<p>Resources used:</p>
+<p>Learning the content: MM videos, CFAI books</p>
+<p>Learning the content: MM videos, CFAI books</p>
+<p>Qbank: MM, CFAI (blue box questions and EOC/Qbank)</p>
+<p>Qbank: MM, CFAI (blue box questions and EOC/Qbank)</p>
+<p>Mock exams: MM, Bill Campbell, CFAI</p>
+<p>Mock exams: MM, Bill Campbell, CFAI</p>
+<p>Side note: My level 3 exam session was the first time CFAI offered the additional Practice Pack, I bought it just to get access to the two additional CFAI mock exams which I thought were extremely useful. The extra QBank questions are level 1-style and are really only useful in my opinion as a warm-up after finishing a reading before tackling a vignette or constructed response.</p>
+<p>I studied consistently for six months while working full-time. This was pretty tough, given that IB involves some very long workdays. Almost 100% of my free time was dedicated to studying, including weekends, evenings when I got off work early, and my daily commute to and from the office.</p>
+<p>I took the traditional Portfolio Management pathway. Given that the Private Markets and Private Wealth pathways were relatively new, I didn&#x27;t want to risk having to study from poorly written or underdeveloped materials. MM was particularly critical of both pathways in his video discussing the new Level 3 specializations, recommending that candidates stick with the traditional Portfolio Management pathway. Having reviewed the materials for all three pathways himself, he felt that the newer pathways hadn&#x27;t been adequately developed or refined to meet the standards expected of CFAI. I agreed with his assessment and didn&#x27;t see a compelling reason to take that risk, particularly when the traditional pathway was already well established. The Portfolio Management pathway also happened to align with my area of interest, so that was a bonus.</p>
+<p>Similar to what I&#x27;ve seen recommended by many others on Reddit, I&#x27;d suggest making the CFAI curriculum your primary source of study material for Level 3, supplemented by third-party prep providers. My approach was to watch a section of a MM video and then read the corresponding pages in the CFAI curriculum to make sure I understood everything covered in the material and filled in any gaps from the videos.</p>
+<p>The multiple-choice vignettes in Level 3 are similar to those in Level 2, and I personally didn&#x27;t find the constructed-response questions terribly difficult. The key is to practice early and often. The answer keys for the CFAI QBank questions are not particularly good examples of what your constructed responses should look like, as they&#x27;re often unnecessarily long. I&#x27;d strongly recommend checking out Bill Campbell&#x27;s mock exams to see exactly how you should structure your answers to get full marks. If you&#x27;re on a budget, at the very least, check out his sample questions and answers. In my opinion, Bill Campbell&#x27;s exams are a must for Level 3. I only had time to complete one, but I really wish I&#x27;d done more. They&#x27;ll help you realize that your answers don&#x27;t need to be nearly as long or complicated as you might think. Learning how to communicate your answers concisely and directly is extremely important.</p>
+<p>One key piece of advice for Level 3 that sets it apart from the other levels: you need to put just as much emphasis on the blue box examples as you do on the EOC questions and QBank. I&#x27;ll say it again: you need to put just as much emphasis on the blue box examples as you do on the EOC questions and QBank. If you&#x27;re completing all the QBank questions for a particular reading, you absolutely need to work through the blue box examples as well, approaching them in exactly the same way you would approach a QBank question. Don&#x27;t make the mistake of treating them as optional supplementary material, as many candidates do in Levels 1 and 2.</p>
+<p>Another important consideration is that Level 3 tests the minutiae of the curriculum much more than Levels 1 and 2, and this will absolutely be reflected on exam day (hence the emphasis on blue box questions). Again, the goal isn&#x27;t to know everything perfectly, but you need to cover as much of the CFAI curriculum as possible. The best example I can give is something like a seagull spread from the Currencies reading in Derivatives. I found that the curriculum didn&#x27;t do a particularly good job of explaining all the details of how to structure and execute long and short seagull spreads, but these are the kinds of details you need to understand. Don&#x27;t assume that just because something is briefly covered or poorly explained in the curriculum, it won&#x27;t be tested (this is exactly why I wanted to buy the 2 extra CFAI mock exams).</p>
+<p>Mock exam scores (first mock completed ~7 weeks before exam day):</p>
+<p>BC 1 (60)</p>
+<p>BC 1 (60)</p>
+<p>MM 1 (63)</p>
+<p>MM 1 (63)</p>
+<p>MM 2 (54)</p>
+<p>MM 2 (54)</p>
+<p>CFAI 1 (68)</p>
+<p>CFAI 1 (68)</p>
+<p>MM 3 (56)</p>
+<p>MM 3 (56)</p>
+<p>CFAI 2 (73)</p>
+<p>CFAI 2 (73)</p>
+<p>MM 4 (60)</p>
+<p>MM 4 (60)</p>
+<p>MM 5 (58)</p>
+<p>MM 5 (58)</p>
+<p>CFAI 3 (80)</p>
+<p>CFAI 3 (80)</p>
+<p>CFAI 4 (82)</p>
+<p>CFAI 4 (82)</p>
+<p>Actual exam experience: I found the actual exam to be pretty reflective of the CFAI mock exams, but I left the exam centre having absolutely no idea whether I&#x27;d passed or not, primarily because of the ambiguity surrounding how my constructed responses would be marked. There were a few questions across different vignettes that tested concepts I had never encountered before, so I had to make educated guesses and try to squeeze out whatever partial credit I could. Some questions I straight up made things up to try and get part marks. This is a normal Level 3 experience. I&#x27;ve read countless stories of people leaving entire questions blank and still passing. The key is to make sure you have solid answers down for the questions you do know, and not let the questions you don&#x27;t know throw you off too much on exam day. Time management was a bit tricky with this exam. My general rule of thumb would be that if you can&#x27;t figure out how to approach a question within approximately 20 seconds, move on and come back to it later. Don&#x27;t waste valuable time staring at a question when you could be picking up marks elsewhere. Also, always show your work when answering a &quot;calculate&quot; question. Even if you can&#x27;t arrive at the correct final answer, showing your formulas and calculation steps gives you an opportunity to earn partial credit. Writing out formulas and showing your work can be time-consuming, which is another reason why it&#x27;s critical to practice constructed-response questions early and often. You also need to become comfortable and efficient with typing your answers using a keyboard. Being able to communicate your thought process clearly and concisely without wasting time is a skill in itself.</p>
+<p>If you&#x27;re preparing for Level 3 right now and are anything like me, you&#x27;re probably looking at my mock exam scores and panicking. My scores were considerably lower than they were for Levels 1 and 2, but I still passed. Remember that mock exams are learning tools, and some providers deliberately make their exams more difficult (MM was tough at Level 2, but REALLY tough at Level 3). Focus on understanding your mistakes and improving your ability to apply the curriculum rather than getting discouraged by your mock exam scores.</p>
+<p>I had similar struggles with Ethics at Level 3 as I did at Level 2 (based on my QBank scores), but tried my best to improve my scores in other sections to compensate and hopefully get me over the MPS. Not a strategy I would recommend, but just something to think about if you&#x27;re in the same boat.</p>
+<p>Final thoughts</p>
+<p>Overall, I don&#x27;t think the program itself is particularly difficult from an intellectual standpoint. I&#x27;ve seen people compare Levels 2 and 3 to a master&#x27;s degree or PhD, which I think is blowing things way out of proportion. In my opinion, the CFA Program rewards hard work, consistency, and grit much more than raw intelligence. What I mean by that is if you put in enough hours, study effectively, and remain disciplined, you give yourself a very good chance of getting through the program. I honestly don&#x27;t think there&#x27;s anything in the curriculum (other than maybe Ethics, but I could just be dumb) that&#x27;s so inherently difficult that you need some exceptional level of intelligence or a particular aptitude to understand it. The program is a marathon, not an IQ test. If you&#x27;re willing to put in the work, learn from your mistakes, and give it your honest best effort, I think that&#x27;s everything you need to give yourself a very good chance of becoming a charterholder.</p>
+<p>Hopefully some of this was helpful. Again, these are just my personal experiences and opinions, and I&#x27;m happy to hear different perspectives. If you have any questions about the program, studying while working, exam preparation, or anything else, leave a comment below or send me a DM. Happy to help!</p>
+<p><a href="https://www.reddit.com/r/CFA/comments/1yvsmed/passed_all_3_cfa_levels_on_my_first_attempt_my/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Failed in the exam</title>
+      <link>https://www.reddit.com/r/CFA/comments/1ytgilg/failed_in_the_exam/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/CFA/comments/1ytgilg/failed_in_the_exam/</guid>
+      <comments>https://www.reddit.com/r/CFA/comments/1ytgilg/failed_in_the_exam/</comments>
+      <pubDate>Fri, 25 Dec 2026 18:21:28 +0000</pubDate>
+      <dc:creator>u/rakanalharbi125</dc:creator>
+      <category>Level 1</category>
+      <description>Failed in the exam</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/dct2ddnvzq9i1.jpeg" alt="Failed in the exam"></p>
+<p><a href="https://www.reddit.com/r/CFA/comments/1ytgilg/failed_in_the_exam/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/dct2ddnvzq9i1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/dct2ddnvzq9i1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/dct2ddnvzq9i1.jpeg"/>
+    </item>
+    <item>
+      <title>I passed all three levels and build valuation models for a living. Which topics feel useless to you right now?</title>
+      <link>https://www.reddit.com/r/CFA/comments/1yxtxoz/i_passed_all_three_levels_and_build_valuation/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/CFA/comments/1yxtxoz/i_passed_all_three_levels_and_build_valuation/</guid>
+      <comments>https://www.reddit.com/r/CFA/comments/1yxtxoz/i_passed_all_three_levels_and_build_valuation/</comments>
+      <pubDate>Thu, 31 Dec 2026 03:37:30 +0000</pubDate>
+      <dc:creator>u/chotashakeel</dc:creator>
+      <category>General</category>
+      <description>I finished the exams back in 2013 and have worked in corporate finance and valuation for 17 years, including private equity. These days I mostly build financial models and valuations for startups.
+
+Some of the curriculum I use nearly every week: cost of capital, free cash flow, comparables, and reading financial statements properly. Other parts I've hardly touched since the exam.
+
+If there's a topic in corporate finance, equity or FSA that isn't making sense, or you can't see why anyone would need it, post it below. I'll try to explain how it shows up in real work, with a simple number example where I can.
+
+Say which level you're on so I can pitch it right.</description>
+      <content:encoded><![CDATA[<p>I finished the exams back in 2013 and have worked in corporate finance and valuation for 17 years, including private equity. These days I mostly build financial models and valuations for startups.</p>
+<p>Some of the curriculum I use nearly every week: cost of capital, free cash flow, comparables, and reading financial statements properly. Other parts I&#x27;ve hardly touched since the exam.</p>
+<p>If there&#x27;s a topic in corporate finance, equity or FSA that isn&#x27;t making sense, or you can&#x27;t see why anyone would need it, post it below. I&#x27;ll try to explain how it shows up in real work, with a simple number example where I can.</p>
+<p>Say which level you&#x27;re on so I can pitch it right.</p>
+<p><a href="https://www.reddit.com/r/CFA/comments/1yxtxoz/i_passed_all_three_levels_and_build_valuation/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>CFA L1 - Panic setting in</title>
+      <link>https://www.reddit.com/r/CFA/comments/1yvumo8/cfa_l1_panic_setting_in/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/CFA/comments/1yvumo8/cfa_l1_panic_setting_in/</guid>
+      <comments>https://www.reddit.com/r/CFA/comments/1yvumo8/cfa_l1_panic_setting_in/</comments>
+      <pubDate>Mon, 28 Dec 2026 19:34:04 +0000</pubDate>
+      <dc:creator>u/Different_Machine342</dc:creator>
+      <category>Level 1</category>
+      <description>Hey friends, I have my CFA L1 in Feb. I've only finished two modules, FSA &amp; Quant. I am freaking out, all I need is to pass . Has anyone been in the same position and passed?
+
+I am using MM, but nowadays I just use Chat gpt to go through the topics and then I do the EOMQs. I am hoping to finish the rest of the modules this month, then hit the ground running with mocks and the question bank. I am able to dedicate my whole time into just studying.
+
+Thank you!</description>
+      <content:encoded><![CDATA[<p>Hey friends, I have my CFA L1 in Feb. I&#x27;ve only finished two modules, FSA &amp; Quant. I am freaking out, all I need is to pass . Has anyone been in the same position and passed?</p>
+<p>I am using MM, but nowadays I just use Chat gpt to go through the topics and then I do the EOMQs. I am hoping to finish the rest of the modules this month, then hit the ground running with mocks and the question bank. I am able to dedicate my whole time into just studying.</p>
+<p>Thank you!</p>
+<p><a href="https://www.reddit.com/r/CFA/comments/1yvumo8/cfa_l1_panic_setting_in/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Failed CFA Level II twice. My second score was even worse. Feeling completely stuck - Any advice from anyone who have passed level II?</title>
+      <link>https://www.reddit.com/r/CFA/comments/1yuzx53/failed_cfa_level_ii_twice_my_second_score_was/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/CFA/comments/1yuzx53/failed_cfa_level_ii_twice_my_second_score_was/</guid>
+      <comments>https://www.reddit.com/r/CFA/comments/1yuzx53/failed_cfa_level_ii_twice_my_second_score_was/</comments>
+      <pubDate>Sun, 27 Dec 2026 18:55:31 +0000</pubDate>
+      <dc:creator>u/Inevitable-Pin-5838</dc:creator>
+      <category>Level 2</category>
+      <description>Hey everyone,
+
+I'm honestly feeling pretty frustrated with CFA Level II and could really use some advice from people who have been through something similar.
+
+I've failed Level II twice already.
+
+First Atempt: 2525 (MPS 2600)
+
+First Atempt: 2525 (MPS 2600)
+
+Second Atempt: 2495 (MPS 2600)
+
+Second Atempt: 2495 (MPS 2600)
+
+What really hurts is that after another six months of studying, I actually ended up scoring lower on my second attempt.
+
+Looking at my results, I noticed something particularly frustrating. I managed to improve in some of my weakest subjects, but somehow lost a significant amount of ground in others.
+
+Here are some examples of my approximate scores from my first to my second attempt.
+
+Equity: 38% → 58%
+
+Equity: 38% → 58%
+
+Alternative Investments: 25% → 50%
+
+Alternative Investments: 25% → 50%
+
+FSA: 67% → 75%
+
+FSA: 67% → 75%
+
+Derivatives: 75% → 38%
+
+Derivatives: 75% → 38%
+
+Portfolio Management: 63% → 25%
+
+Portfolio Management: 63% → 25%
+
+Fixed Income: 58% → 38%
+
+Fixed Income: 58% → 38%
+
+It feels like every time I fix a weakness, another one appears. I'm struggling to retain everything simultaneously.
+
+My biggest frustration is that doing practice questions doesn't seem to be translating into actual improvement.
+
+I've done a lot of questions, gone through the explanations, analyzed my mistakes, and tried to understand the reasoning behind the correct answers.
+
+The problem is that when I read the solution, everything usually makes sense. But when I come across a different question testing the same underlying concept, I often find myself struggling again.
+
+Sometimes I wonder if I'm just getting better at recognizing questions I've already seen rather than actually mastering the material.
+
+I keep seeing people here recommending grinding the QBank, doing as many questions as possible, and reviewing mistakes. I've been doing that, but I genuinely feel like I've hit a wall.
+
+At this point, I'm starting to question my entire study methodology.
+
+I'm also finding it increasingly difficult to stay motivated. Going through the curriculum again after two failed attempts, especially knowing that my second score was even lower, is mentally exhausting.
+
+I don't want to give up, but I'm honestly scared of spending another several months studying only to end up with the same result.
+
+For those who passed Level II after multiple attempts:
+
+What fundamentally changed in your study approach?
+
+What fundamentally changed in your study approach?
+
+How did you make sure you were actually learning from your mistakes?
+
+How did you make sure you were actually learning from your mistakes?
+
+How did you retain previously studied topics while moving on to new ones?
+
+How did you retain previously studied topics while moving on to new ones?
+
+Did you start the curriculum from scratch or focus primarily on practice questions?
+
+Did you start the curriculum from scratch or focus primarily on practice questions?
+
+Has anyone experienced a lower score on their second attempt and eventually passed?
+
+Has anyone experienced a lower score on their second attempt and eventually passed?
+
+Based on my results, what would you do differently if you were in my shoes?
+
+Based on my results, what would you do differently if you were in my shoes?
+
+I'm willing to put in the work. I just don't want to keep repeating the same mistakes without even realizing what I'm doing wrong.
+
+Any honest advice would be greatly appreciated. Even some tough love at this point.</description>
+      <content:encoded><![CDATA[<p>Hey everyone,</p>
+<p>I&#x27;m honestly feeling pretty frustrated with CFA Level II and could really use some advice from people who have been through something similar.</p>
+<p>I&#x27;ve failed Level II twice already.</p>
+<p>First Atempt: 2525 (MPS 2600)</p>
+<p>First Atempt: 2525 (MPS 2600)</p>
+<p>Second Atempt: 2495 (MPS 2600)</p>
+<p>Second Atempt: 2495 (MPS 2600)</p>
+<p>What really hurts is that after another six months of studying, I actually ended up scoring lower on my second attempt.</p>
+<p>Looking at my results, I noticed something particularly frustrating. I managed to improve in some of my weakest subjects, but somehow lost a significant amount of ground in others.</p>
+<p>Here are some examples of my approximate scores from my first to my second attempt.</p>
+<p>Equity: 38% → 58%</p>
+<p>Equity: 38% → 58%</p>
+<p>Alternative Investments: 25% → 50%</p>
+<p>Alternative Investments: 25% → 50%</p>
+<p>FSA: 67% → 75%</p>
+<p>FSA: 67% → 75%</p>
+<p>Derivatives: 75% → 38%</p>
+<p>Derivatives: 75% → 38%</p>
+<p>Portfolio Management: 63% → 25%</p>
+<p>Portfolio Management: 63% → 25%</p>
+<p>Fixed Income: 58% → 38%</p>
+<p>Fixed Income: 58% → 38%</p>
+<p>It feels like every time I fix a weakness, another one appears. I&#x27;m struggling to retain everything simultaneously.</p>
+<p>My biggest frustration is that doing practice questions doesn&#x27;t seem to be translating into actual improvement.</p>
+<p>I&#x27;ve done a lot of questions, gone through the explanations, analyzed my mistakes, and tried to understand the reasoning behind the correct answers.</p>
+<p>The problem is that when I read the solution, everything usually makes sense. But when I come across a different question testing the same underlying concept, I often find myself struggling again.</p>
+<p>Sometimes I wonder if I&#x27;m just getting better at recognizing questions I&#x27;ve already seen rather than actually mastering the material.</p>
+<p>I keep seeing people here recommending grinding the QBank, doing as many questions as possible, and reviewing mistakes. I&#x27;ve been doing that, but I genuinely feel like I&#x27;ve hit a wall.</p>
+<p>At this point, I&#x27;m starting to question my entire study methodology.</p>
+<p>I&#x27;m also finding it increasingly difficult to stay motivated. Going through the curriculum again after two failed attempts, especially knowing that my second score was even lower, is mentally exhausting.</p>
+<p>I don&#x27;t want to give up, but I&#x27;m honestly scared of spending another several months studying only to end up with the same result.</p>
+<p>For those who passed Level II after multiple attempts:</p>
+<p>What fundamentally changed in your study approach?</p>
+<p>What fundamentally changed in your study approach?</p>
+<p>How did you make sure you were actually learning from your mistakes?</p>
+<p>How did you make sure you were actually learning from your mistakes?</p>
+<p>How did you retain previously studied topics while moving on to new ones?</p>
+<p>How did you retain previously studied topics while moving on to new ones?</p>
+<p>Did you start the curriculum from scratch or focus primarily on practice questions?</p>
+<p>Did you start the curriculum from scratch or focus primarily on practice questions?</p>
+<p>Has anyone experienced a lower score on their second attempt and eventually passed?</p>
+<p>Has anyone experienced a lower score on their second attempt and eventually passed?</p>
+<p>Based on my results, what would you do differently if you were in my shoes?</p>
+<p>Based on my results, what would you do differently if you were in my shoes?</p>
+<p>I&#x27;m willing to put in the work. I just don&#x27;t want to keep repeating the same mistakes without even realizing what I&#x27;m doing wrong.</p>
+<p>Any honest advice would be greatly appreciated. Even some tough love at this point.</p>
+<p><a href="https://www.reddit.com/r/CFA/comments/1yuzx53/failed_cfa_level_ii_twice_my_second_score_was/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>BA II Plus calc</title>
+      <link>https://www.reddit.com/r/CFA/comments/1yw2i51/ba_ii_plus_calc/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/CFA/comments/1yw2i51/ba_ii_plus_calc/</guid>
+      <comments>https://www.reddit.com/r/CFA/comments/1yw2i51/ba_ii_plus_calc/</comments>
+      <pubDate>Tue, 29 Dec 2026 01:07:19 +0000</pubDate>
+      <dc:creator>u/MrExpIode</dc:creator>
+      <category>Study Prep / Materials</category>
+      <description>BA II Plus calc</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/3jsyc4bzeeai1.jpeg" alt="BA II Plus calc"></p>
+<p><a href="https://www.reddit.com/r/CFA/comments/1yw2i51/ba_ii_plus_calc/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/3jsyc4bzeeai1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/3jsyc4bzeeai1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/3jsyc4bzeeai1.jpeg"/>
+    </item>
+    <item>
+      <title>Cfa level 1 AMA</title>
+      <link>https://www.reddit.com/r/CFA/comments/1yxe6w1/cfa_level_1_ama/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/CFA/comments/1yxe6w1/cfa_level_1_ama/</guid>
+      <comments>https://www.reddit.com/r/CFA/comments/1yxe6w1/cfa_level_1_ama/</comments>
+      <pubDate>Wed, 30 Dec 2026 16:17:08 +0000</pubDate>
+      <dc:creator>u/Ok_Reflection7403</dc:creator>
+      <category>Level 1</category>
+      <description>I have scored 1820 in my level 1 examination and i was also feeling the anxiety before giving my level 1  exam , ask me whatever doubts or anything you want and i can be help of , this one month is important and just wanna help you guys
+
+All the best to everyone for your exam for feb and results for the nov attempt
+
+All the best to everyone for your exam for feb and results for the nov attempt</description>
+      <content:encoded><![CDATA[<p>I have scored 1820 in my level 1 examination and i was also feeling the anxiety before giving my level 1  exam , ask me whatever doubts or anything you want and i can be help of , this one month is important and just wanna help you guys</p>
+<p>All the best to everyone for your exam for feb and results for the nov attempt</p>
+<p>All the best to everyone for your exam for feb and results for the nov attempt</p>
+<p><a href="https://www.reddit.com/r/CFA/comments/1yxe6w1/cfa_level_1_ama/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Passed L1 using Schweser — can I use the same strategy for L2?</title>
+      <link>https://www.reddit.com/r/CFA/comments/1ywo468/passed_l1_using_schweser_can_i_use_the_same/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/CFA/comments/1ywo468/passed_l1_using_schweser_can_i_use_the_same/</guid>
+      <comments>https://www.reddit.com/r/CFA/comments/1ywo468/passed_l1_using_schweser_can_i_use_the_same/</comments>
+      <pubDate>Tue, 29 Dec 2026 18:59:23 +0000</pubDate>
+      <dc:creator>u/JustSoGeneric_</dc:creator>
+      <category>Study Prep / Materials</category>
+      <description>I recently passed L1 using Schweser as my primary study material, without going through the entire official curriculum. It worked well for me, but I'm confused as to whether L2 requires a different approach, especially given the increased conceptual depth and vignette-based questions.
+
+For those who have passed L2, is relying primarily on Schweser still a reasonable strategy, or does referring to the official curriculum becomes necessary?
+
+I have the standard CFA package, so I have access to the LES question bank and two official mocks.
+
+My current plan is:
+
+Go through Schweser subject-wise, make notes and complete the LES questions at the end of each subject.
+
+Go through Schweser subject-wise, make notes and complete the LES questions at the end of each subject.
+
+Complete Schweser's 25th Hour review.
+
+Complete Schweser's 25th Hour review.
+
+Mock 1: A third-party mock to establish a baseline.
+
+Mock 1: A third-party mock to establish a baseline.
+
+Skim through Schweser again and redo LES questions but at the end of each chapter this time and make an error log.
+
+Skim through Schweser again and redo LES questions but at the end of each chapter this time and make an error log.
+
+Mock 2: Another third-party mock.
+
+Mock 2: Another third-party mock.
+
+Revise my handwritten notes and the error log.
+
+Revise my handwritten notes and the error log.
+
+Take the two official CFA mocks.
+
+Take the two official CFA mocks.
+
+I'm planning to spread this over seven months. Since I work full-time and have a busy season coming up, the first four months will be relatively slow-paced, with the final three months being focused. So I aim to reach stage 4 by the end of 4 months.
+
+For those who passed L2:
+
+Was Schweser sufficient as your primary resource?
+
+Was Schweser sufficient as your primary resource?
+
+Is there anything you would change about this approach?
+
+Is there anything you would change about this approach?
+
+Also curious whether those who cleared L3 found Schweser sufficient at that level too.
+
+Would really appreciate insights based on your experience! 😭</description>
+      <content:encoded><![CDATA[<p>I recently passed L1 using Schweser as my primary study material, without going through the entire official curriculum. It worked well for me, but I&#x27;m confused as to whether L2 requires a different approach, especially given the increased conceptual depth and vignette-based questions.</p>
+<p>For those who have passed L2, is relying primarily on Schweser still a reasonable strategy, or does referring to the official curriculum becomes necessary?</p>
+<p>I have the standard CFA package, so I have access to the LES question bank and two official mocks.</p>
+<p>My current plan is:</p>
+<p>Go through Schweser subject-wise, make notes and complete the LES questions at the end of each subject.</p>
+<p>Go through Schweser subject-wise, make notes and complete the LES questions at the end of each subject.</p>
+<p>Complete Schweser&#x27;s 25th Hour review.</p>
+<p>Complete Schweser&#x27;s 25th Hour review.</p>
+<p>Mock 1: A third-party mock to establish a baseline.</p>
+<p>Mock 1: A third-party mock to establish a baseline.</p>
+<p>Skim through Schweser again and redo LES questions but at the end of each chapter this time and make an error log.</p>
+<p>Skim through Schweser again and redo LES questions but at the end of each chapter this time and make an error log.</p>
+<p>Mock 2: Another third-party mock.</p>
+<p>Mock 2: Another third-party mock.</p>
+<p>Revise my handwritten notes and the error log.</p>
+<p>Revise my handwritten notes and the error log.</p>
+<p>Take the two official CFA mocks.</p>
+<p>Take the two official CFA mocks.</p>
+<p>I&#x27;m planning to spread this over seven months. Since I work full-time and have a busy season coming up, the first four months will be relatively slow-paced, with the final three months being focused. So I aim to reach stage 4 by the end of 4 months.</p>
+<p>For those who passed L2:</p>
+<p>Was Schweser sufficient as your primary resource?</p>
+<p>Was Schweser sufficient as your primary resource?</p>
+<p>Is there anything you would change about this approach?</p>
+<p>Is there anything you would change about this approach?</p>
+<p>Also curious whether those who cleared L3 found Schweser sufficient at that level too.</p>
+<p>Would really appreciate insights based on your experience! 😭</p>
+<p><a href="https://www.reddit.com/r/CFA/comments/1ywo468/passed_l1_using_schweser_can_i_use_the_same/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>November 2026 CFA Level II – Exam Difficulty, MPS &amp; Post-Exam Anxiety</title>
+      <link>https://www.reddit.com/r/CFA/comments/1yukbs4/november_2026_cfa_level_ii_exam_difficulty_mps/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/CFA/comments/1yukbs4/november_2026_cfa_level_ii_exam_difficulty_mps/</guid>
+      <comments>https://www.reddit.com/r/CFA/comments/1yukbs4/november_2026_cfa_level_ii_exam_difficulty_mps/</comments>
+      <pubDate>Sun, 27 Dec 2026 05:21:27 +0000</pubDate>
+      <dc:creator>u/Shamsher-CA</dc:creator>
+      <category>Level 2</category>
+      <description>With results day approaching, I wanted to hear from fellow November 2026 Level II candidates:How are you feeling about your performance as we get closer to results day?Personally, I found the exam unusually difficult, with several niche concepts being tested. Even some second- and third-time candidates described it as their toughest attempt. Did others feel the same?What are your thoughts on the MPS and how CFA Institute adjusts scores based on exam difficulty through equating?Although 70% is often quoted as a safe passing score, after closely analysing previous results of candidates who marginally passed or failed, particularly in November attempts, I feel the actual MPS may have been considerably lower. What do you think?Could a raw score of around 60–65% realistically be enough to pass a difficult exam?For those who previously passed Level II, did you also leave the exam feeling that you were more likely to fail than pass?Does anyone else keep remembering their incorrect answers while completely overlooking the questions they answered correctly?Do you expect the November 2026 MPS to be lower than previous attempts, considering the perceived difficulty?The uncertainty is honestly worse than the preparation itself. Hopefully, this discussion helps ease some anxiety while we wait for January 14.Best of luck to everyone!</description>
+      <content:encoded><![CDATA[<p>With results day approaching, I wanted to hear from fellow November 2026 Level II candidates:How are you feeling about your performance as we get closer to results day?Personally, I found the exam unusually difficult, with several niche concepts being tested. Even some second- and third-time candidates described it as their toughest attempt. Did others feel the same?What are your thoughts on the MPS and how CFA Institute adjusts scores based on exam difficulty through equating?Although 70% is often quoted as a safe passing score, after closely analysing previous results of candidates who marginally passed or failed, particularly in November attempts, I feel the actual MPS may have been considerably lower. What do you think?Could a raw score of around 60–65% realistically be enough to pass a difficult exam?For those who previously passed Level II, did you also leave the exam feeling that you were more likely to fail than pass?Does anyone else keep remembering their incorrect answers while completely overlooking the questions they answered correctly?Do you expect the November 2026 MPS to be lower than previous attempts, considering the perceived difficulty?The uncertainty is honestly worse than the preparation itself. Hopefully, this discussion helps ease some anxiety while we wait for January 14.Best of luck to everyone!</p>
+<p><a href="https://www.reddit.com/r/CFA/comments/1yukbs4/november_2026_cfa_level_ii_exam_difficulty_mps/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Getting back into CFA after a break – Advice for L2 ?</title>
+      <link>https://www.reddit.com/r/CFA/comments/1yvfnym/getting_back_into_cfa_after_a_break_advice_for_l2/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/CFA/comments/1yvfnym/getting_back_into_cfa_after_a_break_advice_for_l2/</guid>
+      <comments>https://www.reddit.com/r/CFA/comments/1yvfnym/getting_back_into_cfa_after_a_break_advice_for_l2/</comments>
+      <pubDate>Mon, 28 Dec 2026 07:39:42 +0000</pubDate>
+      <dc:creator>u/vaibhavv711</dc:creator>
+      <category>Level 2</category>
+      <description>Did anyone of you take up L2 after a gap in studies, like i passed l1 in november 2025, now taking up lvl 2 in aug 27.
+
+Any advice how to get back on track and brush up the previous lvl before starting lvl 2</description>
+      <content:encoded><![CDATA[<p>Did anyone of you take up L2 after a gap in studies, like i passed l1 in november 2025, now taking up lvl 2 in aug 27.</p>
+<p>Any advice how to get back on track and brush up the previous lvl before starting lvl 2</p>
+<p><a href="https://www.reddit.com/r/CFA/comments/1yvfnym/getting_back_into_cfa_after_a_break_advice_for_l2/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

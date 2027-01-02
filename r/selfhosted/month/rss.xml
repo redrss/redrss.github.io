@@ -1,0 +1,500 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/selfhosted: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/selfhosted/top/?t=month</link>
+    <description>The highest-scoring posts on r/selfhosted over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/selfhosted</category>
+    <lastBuildDate>Fri, 01 Jan 2027 23:38:04 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/selfhosted/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Did you check your SSH Wrapped yet? /s</title>
+      <link>https://www.reddit.com/r/selfhosted/comments/1ymj25w/did_you_check_your_ssh_wrapped_yet_s/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/selfhosted/comments/1ymj25w/did_you_check_your_ssh_wrapped_yet_s/</guid>
+      <comments>https://www.reddit.com/r/selfhosted/comments/1ymj25w/did_you_check_your_ssh_wrapped_yet_s/</comments>
+      <pubDate>Wed, 16 Dec 2026 19:59:49 +0000</pubDate>
+      <dc:creator>u/Far_Gate_3629</dc:creator>
+      <category>Personal Dashboard</category>
+      <description>Did you check your SSH Wrapped yet? /s</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/did-you-check-your-ssh-wrapped-yet-s-v0-9hb440tb8z7i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=6c2f01a1d7946d9ae2144e67c00711268caad637" alt="Did you check your SSH Wrapped yet? /s"></p>
+<p><a href="https://www.reddit.com/r/selfhosted/comments/1ymj25w/did_you_check_your_ssh_wrapped_yet_s/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/did-you-check-your-ssh-wrapped-yet-s-v0-9hb440tb8z7i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=6c2f01a1d7946d9ae2144e67c00711268caad637" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/did-you-check-your-ssh-wrapped-yet-s-v0-9hb440tb8z7i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=6c2f01a1d7946d9ae2144e67c00711268caad637" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/did-you-check-your-ssh-wrapped-yet-s-v0-9hb440tb8z7i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=6c2f01a1d7946d9ae2144e67c00711268caad637"/>
+    </item>
+    <item>
+      <title>You can now run Qwen4 on your local device! (12GB RAM)</title>
+      <link>https://www.reddit.com/r/selfhosted/comments/1ycqicc/you_can_now_run_qwen4_on_your_local_device_12gb/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/selfhosted/comments/1ycqicc/you_can_now_run_qwen4_on_your_local_device_12gb/</guid>
+      <comments>https://www.reddit.com/r/selfhosted/comments/1ycqicc/you_can_now_run_qwen4_on_your_local_device_12gb/</comments>
+      <pubDate>Fri, 04 Dec 2026 15:09:31 +0000</pubDate>
+      <dc:creator>u/yoracale</dc:creator>
+      <category>Release (AI)</category>
+      <description>Hello everyone! Today, Alibaba just released Qwen4 35B-A3B, a new open model under Apache 2.0 license. This means you can now run a model which performs on par with Claude Opus 4.8 at home completely offline and private.
+
+Qwen4 has thinking, vision and a 1M context window. Its unique engram architecture keeps part of the model on your SSD instead of in RAM, making it possible to run larger models on devices with less memory. Its MoE design only activates 3B parameters at a time, helping it run fast on Macs too.
+
+To make Qwen4 easier to run on your own computer, we at Unsloth improved its speed and made memory settings automatic. We also uploaded smaller quantized versions that save memory while keeping as much accuracy as possible through dynamic quantization algorithm which keeps some layers in higher precision and others in lower bits. Our GitHub repo: https://github.com/unslothai/unsloth
+
+Recommended setups:
+
+12GB VRAM / unified memory: Try the 2-bit or 3-bit on Mac or GPU.
+
+12GB VRAM / unified memory: Try the 2-bit or 3-bit on Mac or GPU.
+
+24GB unified memory or a 24GB GPU: Start with the 4-bit UD-IQ4_XS. This includes Macs or GPUs like RTX 4090 and RX 7900 XTX.
+
+24GB unified memory or a 24GB GPU: Start with the 4-bit UD-IQ4_XS. This includes Macs or GPUs like RTX 4090 and RX 7900 XTX.
+
+32GB RTX 5090: The larger 4-bit UD-Q4_K_XL works well with vision and MTP speculative decoding for faster generation.
+
+32GB RTX 5090: The larger 4-bit UD-Q4_K_XL works well with vision and MTP speculative decoding for faster generation.
+
+You can reach 250 tokens/s on the RTX 5090 whilst running the model which is pretty insane. That's even faster than ChatGPT!
+
+You can reach 250 tokens/s on the RTX 5090 whilst running the model which is pretty insane. That's even faster than ChatGPT!
+
+No GPU is required. Unified memory like Macs or NVIDIA DGX Spark will work great. CPU-only inference will slightly be slower.
+
+These setups keep part of the model on your SSD to save memory, so the download will be larger than the RAM figures above. Leave extra memory for your operating system and longer conversations. The full 1M context needs more headroom.
+
+To start running Qwen4:
+
+You can run Qwen4 via the latest open-source Unsloth Desktop app on macOS, Windows or Linux. In Unsloth, search for Qwen4, download a version that fits your hardware and start chatting. Memory settings are handled automatically. unsloth.ai
+
+We also have a Docker container if you prefer to self-serve or a native install via Homebrew, Winget etc. if you prefer a web UI rather than desktop app.
+
+Feel free to read our Step-by-step guide: https://unsloth.ai/docs/models/qwen4
+
+Thanks so much for reading and let me know if you have any questions.</description>
+      <content:encoded><![CDATA[<p>Hello everyone! Today, Alibaba just released Qwen4 35B-A3B, a new open model under Apache 2.0 license. This means you can now run a model which performs on par with Claude Opus 4.8 at home completely offline and private.</p>
+<p>Qwen4 has thinking, vision and a 1M context window. Its unique engram architecture keeps part of the model on your SSD instead of in RAM, making it possible to run larger models on devices with less memory. Its MoE design only activates 3B parameters at a time, helping it run fast on Macs too.</p>
+<p>To make Qwen4 easier to run on your own computer, we at Unsloth improved its speed and made memory settings automatic. We also uploaded smaller quantized versions that save memory while keeping as much accuracy as possible through dynamic quantization algorithm which keeps some layers in higher precision and others in lower bits. Our GitHub repo: https://github.com/unslothai/unsloth</p>
+<p>Recommended setups:</p>
+<p>12GB VRAM / unified memory: Try the 2-bit or 3-bit on Mac or GPU.</p>
+<p>12GB VRAM / unified memory: Try the 2-bit or 3-bit on Mac or GPU.</p>
+<p>24GB unified memory or a 24GB GPU: Start with the 4-bit UD-IQ4_XS. This includes Macs or GPUs like RTX 4090 and RX 7900 XTX.</p>
+<p>24GB unified memory or a 24GB GPU: Start with the 4-bit UD-IQ4_XS. This includes Macs or GPUs like RTX 4090 and RX 7900 XTX.</p>
+<p>32GB RTX 5090: The larger 4-bit UD-Q4_K_XL works well with vision and MTP speculative decoding for faster generation.</p>
+<p>32GB RTX 5090: The larger 4-bit UD-Q4_K_XL works well with vision and MTP speculative decoding for faster generation.</p>
+<p>You can reach 250 tokens/s on the RTX 5090 whilst running the model which is pretty insane. That&#x27;s even faster than ChatGPT!</p>
+<p>You can reach 250 tokens/s on the RTX 5090 whilst running the model which is pretty insane. That&#x27;s even faster than ChatGPT!</p>
+<p>No GPU is required. Unified memory like Macs or NVIDIA DGX Spark will work great. CPU-only inference will slightly be slower.</p>
+<p>These setups keep part of the model on your SSD to save memory, so the download will be larger than the RAM figures above. Leave extra memory for your operating system and longer conversations. The full 1M context needs more headroom.</p>
+<p>To start running Qwen4:</p>
+<p>You can run Qwen4 via the latest open-source Unsloth Desktop app on macOS, Windows or Linux. In Unsloth, search for Qwen4, download a version that fits your hardware and start chatting. Memory settings are handled automatically. unsloth.ai</p>
+<p>We also have a Docker container if you prefer to self-serve or a native install via Homebrew, Winget etc. if you prefer a web UI rather than desktop app.</p>
+<p>Feel free to read our Step-by-step guide: https://unsloth.ai/docs/models/qwen4</p>
+<p>Thanks so much for reading and let me know if you have any questions.</p>
+<p><a href="https://www.reddit.com/r/selfhosted/comments/1ycqicc/you_can_now_run_qwen4_on_your_local_device_12gb/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>IPMaze: IP address management for homelabs, somewhere between a spreadsheet and NetBox</title>
+      <link>https://www.reddit.com/r/selfhosted/comments/1yrdpuh/ipmaze_ip_address_management_for_homelabs/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/selfhosted/comments/1yrdpuh/ipmaze_ip_address_management_for_homelabs/</guid>
+      <comments>https://www.reddit.com/r/selfhosted/comments/1yrdpuh/ipmaze_ip_address_management_for_homelabs/</comments>
+      <pubDate>Tue, 22 Dec 2026 22:53:33 +0000</pubDate>
+      <dc:creator>u/marco1097</dc:creator>
+      <category>Release (AI)</category>
+      <description>IPMaze: IP address management for homelabs, somewhere between a spreadsheet and NetBox</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/ipmaze-ip-address-management-for-homelabs-somewhere-between-v0-vss57aivp69i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=b143dcde3ba026af54edbfa7c23997f182d01618" alt="IPMaze: IP address management for homelabs, somewhere between a spreadsheet and NetBox"></p>
+<p><a href="https://www.reddit.com/r/selfhosted/comments/1yrdpuh/ipmaze_ip_address_management_for_homelabs/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/ipmaze-ip-address-management-for-homelabs-somewhere-between-v0-vss57aivp69i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=b143dcde3ba026af54edbfa7c23997f182d01618" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/ipmaze-ip-address-management-for-homelabs-somewhere-between-v0-vss57aivp69i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=b143dcde3ba026af54edbfa7c23997f182d01618" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/ipmaze-ip-address-management-for-homelabs-somewhere-between-v0-vss57aivp69i1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=b143dcde3ba026af54edbfa7c23997f182d01618"/>
+    </item>
+    <item>
+      <title>Pocket ID v3 is out</title>
+      <link>https://www.reddit.com/r/selfhosted/comments/1yhtuqi/pocket_id_v3_is_out/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/selfhosted/comments/1yhtuqi/pocket_id_v3_is_out/</guid>
+      <comments>https://www.reddit.com/r/selfhosted/comments/1yhtuqi/pocket_id_v3_is_out/</comments>
+      <pubDate>Thu, 10 Dec 2026 21:17:03 +0000</pubDate>
+      <dc:creator>u/GeneralXHD</dc:creator>
+      <category>Release (No AI)</category>
+      <description>Pocket ID v3 is out</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/pocket-id-v3-is-out-v0-jtcalojats6i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=9e7c4c2542b6edd5221c9e2fae7d3146e2b75abf" alt="Pocket ID v3 is out"></p>
+<p><a href="https://www.reddit.com/r/selfhosted/comments/1yhtuqi/pocket_id_v3_is_out/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/pocket-id-v3-is-out-v0-jtcalojats6i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=9e7c4c2542b6edd5221c9e2fae7d3146e2b75abf" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/pocket-id-v3-is-out-v0-jtcalojats6i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=9e7c4c2542b6edd5221c9e2fae7d3146e2b75abf" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/pocket-id-v3-is-out-v0-jtcalojats6i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=9e7c4c2542b6edd5221c9e2fae7d3146e2b75abf"/>
+    </item>
+    <item>
+      <title>Don't be me and use a local LLM instead of malware</title>
+      <link>https://www.reddit.com/r/selfhosted/comments/1yvurxb/dont_be_me_and_use_a_local_llm_instead_of_malware/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/selfhosted/comments/1yvurxb/dont_be_me_and_use_a_local_llm_instead_of_malware/</guid>
+      <comments>https://www.reddit.com/r/selfhosted/comments/1yvurxb/dont_be_me_and_use_a_local_llm_instead_of_malware/</comments>
+      <pubDate>Mon, 28 Dec 2026 19:40:09 +0000</pubDate>
+      <dc:creator>u/Grumpy_Giuseppe</dc:creator>
+      <category>Self Help</category>
+      <description>Don't be me and use a local LLM instead of malware</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/dont-be-me-and-use-a-local-llm-instead-of-malware-v0-lys9e0odpcai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=60d80675e19470b0d8853716c78af5f042a8399e" alt="Don&#x27;t be me and use a local LLM instead of malware"></p>
+<p><a href="https://www.reddit.com/r/selfhosted/comments/1yvurxb/dont_be_me_and_use_a_local_llm_instead_of_malware/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/dont-be-me-and-use-a-local-llm-instead-of-malware-v0-lys9e0odpcai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=60d80675e19470b0d8853716c78af5f042a8399e" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/dont-be-me-and-use-a-local-llm-instead-of-malware-v0-lys9e0odpcai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=60d80675e19470b0d8853716c78af5f042a8399e" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/dont-be-me-and-use-a-local-llm-instead-of-malware-v0-lys9e0odpcai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=60d80675e19470b0d8853716c78af5f042a8399e"/>
+    </item>
+    <item>
+      <title>2026 Self-Hosted Survey Results</title>
+      <link>https://www.reddit.com/r/selfhosted/comments/1yquhk4/2026_selfhosted_survey_results/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/selfhosted/comments/1yquhk4/2026_selfhosted_survey_results/</guid>
+      <comments>https://www.reddit.com/r/selfhosted/comments/1yquhk4/2026_selfhosted_survey_results/</comments>
+      <pubDate>Tue, 22 Dec 2026 07:39:50 +0000</pubDate>
+      <dc:creator>u/ExoWire</dc:creator>
+      <category>Product Announcement</category>
+      <description>As promised, I've published the results of my survey this year. Over 3,000 people participated. Thank you very much.
+
+Full results here
+
+If you’re here for the top 10 applications, scroll down a bit.
+
+What’s running your homelab?
+
+🥇 Mini PC / small form factor desktop
+
+🥇 Mini PC / small form factor desktop
+
+🥈 Single-board computer
+
+🥈 Single-board computer
+
+🥉 DIY NAS / storage server
+
+🥉 DIY NAS / storage server
+
+Pre-built NAS brands
+
+🥇 Synology
+
+🥇 Synology
+
+🥈 UGREEN
+
+🥈 UGREEN
+
+🥉 QNAP
+
+🥉 QNAP
+
+Operating systems for self-hosting (bare metal)
+
+🥇 Debian
+
+🥇 Debian
+
+🥈 Proxmox VE
+
+🥈 Proxmox VE
+
+🥉 Ubuntu Server
+
+🥉 Ubuntu Server
+
+Desktop operating systems
+
+🥇 Linux
+
+🥇 Linux
+
+🥈 Windows
+
+🥈 Windows
+
+🥉 macOS
+
+🥉 macOS
+
+Linux distros you daily-drive
+
+🥇 Debian
+
+🥇 Debian
+
+🥈 Ubuntu
+
+🥈 Ubuntu
+
+🥉 Arch
+
+🥉 Arch
+
+Reverse proxies
+
+🥇 Caddy / Caddy Docker Proxy
+
+🥇 Caddy / Caddy Docker Proxy
+
+🥈 Traefik
+
+🥈 Traefik
+
+🥉 Nginx Proxy Manager
+
+🥉 Nginx Proxy Manager
+
+Best new additions to your setup in 2026
+
+🥇 Immich
+
+🥇 Immich
+
+🥈 Dockhand
+
+🥈 Dockhand
+
+🥉 Paperless-ngx
+
+🥉 Paperless-ngx
+
+Audiobookshelf
+
+Audiobookshelf
+
+Favorites among family and friends
+
+🥇 Jellyfin
+
+🥇 Jellyfin
+
+🥈 Immich
+
+🥈 Immich
+
+🥉 Plex
+
+🥉 Plex
+
+Apps you retired in 2026
+
+🪦 Portainer
+
+🪦 Portainer
+
+🪦 Nextcloud
+
+🪦 Nextcloud
+
+🪦 Pi-hole
+
+🪦 Pi-hole
+
+Your top 10 self-hosted apps of 2026
+
+I asked which apps you consider your MVPs (Most Valuable Programs). You could name up to five:
+
+🥇 Jellyfin (third win in a row)
+
+🥇 Jellyfin (third win in a row)
+
+🥈 Immich
+
+🥈 Immich
+
+🥉 Home Assistant
+
+🥉 Home Assistant
+
+Vaultwarden
+
+Vaultwarden
+
+AdGuard Home
+
+AdGuard Home
+
+Plex
+
+Plex
+
+Nextcloud
+
+Nextcloud
+
+Pi-hole
+
+Pi-hole
+
+Audiobookshelf
+
+Audiobookshelf
+
+Sonarr
+
+Sonarr
+
+Which results did you find surprising? Which apps should be way higher next year in your oppinion?</description>
+      <content:encoded><![CDATA[<p>As promised, I&#x27;ve published the results of my survey this year. Over 3,000 people participated. Thank you very much.</p>
+<p>Full results here</p>
+<p>If you’re here for the top 10 applications, scroll down a bit.</p>
+<p>What’s running your homelab?</p>
+<p>🥇 Mini PC / small form factor desktop</p>
+<p>🥇 Mini PC / small form factor desktop</p>
+<p>🥈 Single-board computer</p>
+<p>🥈 Single-board computer</p>
+<p>🥉 DIY NAS / storage server</p>
+<p>🥉 DIY NAS / storage server</p>
+<p>Pre-built NAS brands</p>
+<p>🥇 Synology</p>
+<p>🥇 Synology</p>
+<p>🥈 UGREEN</p>
+<p>🥈 UGREEN</p>
+<p>🥉 QNAP</p>
+<p>🥉 QNAP</p>
+<p>Operating systems for self-hosting (bare metal)</p>
+<p>🥇 Debian</p>
+<p>🥇 Debian</p>
+<p>🥈 Proxmox VE</p>
+<p>🥈 Proxmox VE</p>
+<p>🥉 Ubuntu Server</p>
+<p>🥉 Ubuntu Server</p>
+<p>Desktop operating systems</p>
+<p>🥇 Linux</p>
+<p>🥇 Linux</p>
+<p>🥈 Windows</p>
+<p>🥈 Windows</p>
+<p>🥉 macOS</p>
+<p>🥉 macOS</p>
+<p>Linux distros you daily-drive</p>
+<p>🥇 Debian</p>
+<p>🥇 Debian</p>
+<p>🥈 Ubuntu</p>
+<p>🥈 Ubuntu</p>
+<p>🥉 Arch</p>
+<p>🥉 Arch</p>
+<p>Reverse proxies</p>
+<p>🥇 Caddy / Caddy Docker Proxy</p>
+<p>🥇 Caddy / Caddy Docker Proxy</p>
+<p>🥈 Traefik</p>
+<p>🥈 Traefik</p>
+<p>🥉 Nginx Proxy Manager</p>
+<p>🥉 Nginx Proxy Manager</p>
+<p>Best new additions to your setup in 2026</p>
+<p>🥇 Immich</p>
+<p>🥇 Immich</p>
+<p>🥈 Dockhand</p>
+<p>🥈 Dockhand</p>
+<p>🥉 Paperless-ngx</p>
+<p>🥉 Paperless-ngx</p>
+<p>Audiobookshelf</p>
+<p>Audiobookshelf</p>
+<p>Favorites among family and friends</p>
+<p>🥇 Jellyfin</p>
+<p>🥇 Jellyfin</p>
+<p>🥈 Immich</p>
+<p>🥈 Immich</p>
+<p>🥉 Plex</p>
+<p>🥉 Plex</p>
+<p>Apps you retired in 2026</p>
+<p>🪦 Portainer</p>
+<p>🪦 Portainer</p>
+<p>🪦 Nextcloud</p>
+<p>🪦 Nextcloud</p>
+<p>🪦 Pi-hole</p>
+<p>🪦 Pi-hole</p>
+<p>Your top 10 self-hosted apps of 2026</p>
+<p>I asked which apps you consider your MVPs (Most Valuable Programs). You could name up to five:</p>
+<p>🥇 Jellyfin (third win in a row)</p>
+<p>🥇 Jellyfin (third win in a row)</p>
+<p>🥈 Immich</p>
+<p>🥈 Immich</p>
+<p>🥉 Home Assistant</p>
+<p>🥉 Home Assistant</p>
+<p>Vaultwarden</p>
+<p>Vaultwarden</p>
+<p>AdGuard Home</p>
+<p>AdGuard Home</p>
+<p>Plex</p>
+<p>Plex</p>
+<p>Nextcloud</p>
+<p>Nextcloud</p>
+<p>Pi-hole</p>
+<p>Pi-hole</p>
+<p>Audiobookshelf</p>
+<p>Audiobookshelf</p>
+<p>Sonarr</p>
+<p>Sonarr</p>
+<p>Which results did you find surprising? Which apps should be way higher next year in your oppinion?</p>
+<p><a href="https://www.reddit.com/r/selfhosted/comments/1yquhk4/2026_selfhosted_survey_results/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Just a heads up for website self-hosters, there are new bot swarms going around the web that execute JS, and solve Anubis without a problem. I began mining crypto on the ones stuck in my tar pits, and I recommend adding more anti-bot measures on your sites, if they become a problem for you.</title>
+      <link>https://www.reddit.com/r/selfhosted/comments/1yg24ox/just_a_heads_up_for_website_selfhosters_there_are/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/selfhosted/comments/1yg24ox/just_a_heads_up_for_website_selfhosters_there_are/</guid>
+      <comments>https://www.reddit.com/r/selfhosted/comments/1yg24ox/just_a_heads_up_for_website_selfhosters_there_are/</comments>
+      <pubDate>Tue, 08 Dec 2026 16:53:45 +0000</pubDate>
+      <dc:creator>u/GojiGlade</dc:creator>
+      <category>Meta Post</category>
+      <description>Just a heads up for website self-hosters, there are new bot swarms going around the web that execute JS, and solve Anubis without a problem. I began mining crypto on the ones stuck in my tar pits, and I recommend adding more anti-bot measures on your sites, if they become a problem for you.</description>
+      <content:encoded><![CDATA[<p><a href="https://gladeart.com/blog/mining-crypto-on-bots-in-my-digital-tar-pit-how-i-made-160-by-mining-crypto-using-ai-scrapers">gladeart.com</a></p>
+<p><a href="https://www.reddit.com/r/selfhosted/comments/1yg24ox/just_a_heads_up_for_website_selfhosters_there_are/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Calibre-Web Automated v5.0 - MEGA UPDATE RELEASE</title>
+      <link>https://www.reddit.com/r/selfhosted/comments/1yvp0lz/calibreweb_automated_v50_mega_update_release/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/selfhosted/comments/1yvp0lz/calibreweb_automated_v50_mega_update_release/</guid>
+      <comments>https://www.reddit.com/r/selfhosted/comments/1yvp0lz/calibreweb_automated_v50_mega_update_release/</comments>
+      <pubDate>Mon, 28 Dec 2026 15:52:59 +0000</pubDate>
+      <dc:creator>u/WasIstHierLos_</dc:creator>
+      <category>Product Announcement</category>
+      <description>Calibre-Web Automated v5.0 - MEGA UPDATE RELEASE</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/calibre-web-automated-v5-0-mega-update-release-v0-uulpsasmnbai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=99eb1b5d2067ebd8b722b5c5c1c3e4ca08c1bde1" alt="Calibre-Web Automated v5.0 - MEGA UPDATE RELEASE"></p>
+<p><a href="https://www.reddit.com/r/selfhosted/comments/1yvp0lz/calibreweb_automated_v50_mega_update_release/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/calibre-web-automated-v5-0-mega-update-release-v0-uulpsasmnbai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=99eb1b5d2067ebd8b722b5c5c1c3e4ca08c1bde1" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/calibre-web-automated-v5-0-mega-update-release-v0-uulpsasmnbai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=99eb1b5d2067ebd8b722b5c5c1c3e4ca08c1bde1" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/calibre-web-automated-v5-0-mega-update-release-v0-uulpsasmnbai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=99eb1b5d2067ebd8b722b5c5c1c3e4ca08c1bde1"/>
+    </item>
+    <item>
+      <title>The journey ends (for now)</title>
+      <link>https://www.reddit.com/r/selfhosted/comments/1yxnr6v/the_journey_ends_for_now/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/selfhosted/comments/1yxnr6v/the_journey_ends_for_now/</guid>
+      <comments>https://www.reddit.com/r/selfhosted/comments/1yxnr6v/the_journey_ends_for_now/</comments>
+      <pubDate>Wed, 30 Dec 2026 22:48:12 +0000</pubDate>
+      <dc:creator>u/Frequent_Annual9775</dc:creator>
+      <category>Self Help</category>
+      <description>Hey yall,
+
+I'm 17 and live with my parents. Around 6 months ago,I discovered selfhosting. Technically, I discovered it earlier, but in August, I was able to pick up a mini PC for really cheap. I talked with my parents about it what I was planning to do with it, like hosting a minecraft server, a password manager, and a media server. Didn't really get any reactions so I thought I'd be good.
+
+Just today, we ended up in an argument and they are not happy about the pc running 24/7. They don't get why I leave it on 24/7 and that it was a waste of electricity.
+
+It all started when i proudly showed them how with a simple python script I made an uptime monitor. But instead of a positive reaction, my mom was almost flabbergasted when she saw 24 days uptime.
+
+I thought they knew about it, because I told them about it when I bought the pc, but I don't think they quite know how servers are run. According to them,  my homelab shouldn't be on all day, because if I needed to access something I could boot up the PC.
+
+I tried explaining that it's really inconvenient to shut down and boot the system up every time I needed it, but they didn't want to hear anything about it. I get that it's their house, and they pay for electricity. Even offered to pay for the extra costs, but nothing could change their view about my homelab.
+
+Now they pulled the ethernet cord out, so no more hobby for me i guess. I really enjoyed the learning and setting up things like a minecraft server or managing a jellyfin library, and I'd love to expand but for now I can't. I'm just angry they took it away like that, and nothing can change their opinion. Anyways thanks for reading everyone!
+
+EDIT: I really appreciate all the comments and help, and I'm sorry I can't reply to everything! I just bought an electricity monitor, gonna measure it now. With some negotiating back and forth, I'm able to run it, just not 24/7! Means a new challenge to make restarting as easy and effortless as possible! I love yall, really awesome community❤️!</description>
+      <content:encoded><![CDATA[<p>Hey yall,</p>
+<p>I&#x27;m 17 and live with my parents. Around 6 months ago,I discovered selfhosting. Technically, I discovered it earlier, but in August, I was able to pick up a mini PC for really cheap. I talked with my parents about it what I was planning to do with it, like hosting a minecraft server, a password manager, and a media server. Didn&#x27;t really get any reactions so I thought I&#x27;d be good.</p>
+<p>Just today, we ended up in an argument and they are not happy about the pc running 24/7. They don&#x27;t get why I leave it on 24/7 and that it was a waste of electricity.</p>
+<p>It all started when i proudly showed them how with a simple python script I made an uptime monitor. But instead of a positive reaction, my mom was almost flabbergasted when she saw 24 days uptime.</p>
+<p>I thought they knew about it, because I told them about it when I bought the pc, but I don&#x27;t think they quite know how servers are run. According to them,  my homelab shouldn&#x27;t be on all day, because if I needed to access something I could boot up the PC.</p>
+<p>I tried explaining that it&#x27;s really inconvenient to shut down and boot the system up every time I needed it, but they didn&#x27;t want to hear anything about it. I get that it&#x27;s their house, and they pay for electricity. Even offered to pay for the extra costs, but nothing could change their view about my homelab.</p>
+<p>Now they pulled the ethernet cord out, so no more hobby for me i guess. I really enjoyed the learning and setting up things like a minecraft server or managing a jellyfin library, and I&#x27;d love to expand but for now I can&#x27;t. I&#x27;m just angry they took it away like that, and nothing can change their opinion. Anyways thanks for reading everyone!</p>
+<p>EDIT: I really appreciate all the comments and help, and I&#x27;m sorry I can&#x27;t reply to everything! I just bought an electricity monitor, gonna measure it now. With some negotiating back and forth, I&#x27;m able to run it, just not 24/7! Means a new challenge to make restarting as easy and effortless as possible! I love yall, really awesome community❤️!</p>
+<p><a href="https://www.reddit.com/r/selfhosted/comments/1yxnr6v/the_journey_ends_for_now/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Grimmory 3.6.0 - A self-hosted library for your books and audiobooks!</title>
+      <link>https://www.reddit.com/r/selfhosted/comments/1yiv5uz/grimmory_360_a_selfhosted_library_for_your_books/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/selfhosted/comments/1yiv5uz/grimmory_360_a_selfhosted_library_for_your_books/</guid>
+      <comments>https://www.reddit.com/r/selfhosted/comments/1yiv5uz/grimmory_360_a_selfhosted_library_for_your_books/</comments>
+      <pubDate>Sat, 12 Dec 2026 04:24:32 +0000</pubDate>
+      <dc:creator>u/grmy_allie</dc:creator>
+      <category>Product Announcement</category>
+      <description>Grimmory 3.6.0 - A self-hosted library for your books and audiobooks!</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/0zx4vjwg227i1.jpeg" alt="Grimmory 3.6.0 - A self-hosted library for your books and audiobooks!"></p>
+<p><a href="https://www.reddit.com/r/selfhosted/comments/1yiv5uz/grimmory_360_a_selfhosted_library_for_your_books/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/0zx4vjwg227i1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/0zx4vjwg227i1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/0zx4vjwg227i1.jpeg"/>
+    </item>
+  </channel>
+</rss>

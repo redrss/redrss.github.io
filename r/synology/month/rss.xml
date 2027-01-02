@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/synology: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/synology/top/?t=month</link>
+    <description>The highest-scoring posts on r/synology over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/synology</category>
+    <lastBuildDate>Fri, 01 Jan 2027 17:34:00 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/synology/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>My NAS was hacked via CVE-2026-120382 one day after the fix was released – here's what the attacker did and how to check if you're affected</title>
+      <link>https://www.reddit.com/r/synology/comments/1ybroo3/my_nas_was_hacked_via_cve2026120382_one_day_after/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/synology/comments/1ybroo3/my_nas_was_hacked_via_cve2026120382_one_day_after/</guid>
+      <comments>https://www.reddit.com/r/synology/comments/1ybroo3/my_nas_was_hacked_via_cve2026120382_one_day_after/</comments>
+      <pubDate>Thu, 03 Dec 2026 11:22:19 +0000</pubDate>
+      <dc:creator>u/CoNsPirAcY_BE</dc:creator>
+      <category>Networking &amp; security</category>
+      <description>My NAS was hacked via CVE-2026-120382 one day after the fix was released – here's what the attacker did and how to check if you're affected</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/my-nas-was-hacked-via-cve-2026-120382-one-day-after-the-fix-v0-lufunqn0xb5i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=d6b826ddea8ea76b58505192aeb7e81d4560948c" alt="My NAS was hacked via CVE-2026-120382 one day after the fix was released – here&#x27;s what the attacker did and how to check if you&#x27;re affected"></p>
+<p><a href="https://www.reddit.com/r/synology/comments/1ybroo3/my_nas_was_hacked_via_cve2026120382_one_day_after/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/my-nas-was-hacked-via-cve-2026-120382-one-day-after-the-fix-v0-lufunqn0xb5i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=d6b826ddea8ea76b58505192aeb7e81d4560948c" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/my-nas-was-hacked-via-cve-2026-120382-one-day-after-the-fix-v0-lufunqn0xb5i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=d6b826ddea8ea76b58505192aeb7e81d4560948c" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/my-nas-was-hacked-via-cve-2026-120382-one-day-after-the-fix-v0-lufunqn0xb5i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=d6b826ddea8ea76b58505192aeb7e81d4560948c"/>
+    </item>
+    <item>
+      <title>Your NAS Is Not a Public Cloud. Stop Exposing It to the Internet.</title>
+      <link>https://www.reddit.com/r/synology/comments/1ybx5b9/your_nas_is_not_a_public_cloud_stop_exposing_it/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/synology/comments/1ybx5b9/your_nas_is_not_a_public_cloud_stop_exposing_it/</guid>
+      <comments>https://www.reddit.com/r/synology/comments/1ybx5b9/your_nas_is_not_a_public_cloud_stop_exposing_it/</comments>
+      <pubDate>Thu, 03 Dec 2026 15:39:54 +0000</pubDate>
+      <dc:creator>u/ChanDizzy</dc:creator>
+      <category>Networking &amp; security</category>
+      <description>I think people need to accept that remote access comes with responsibility. We’re seeing more and more Synology users getting hit with ransomware, yet many still refuse to change their approach.
+
+My recommendation:
+
+Put a proper firewall in place, such as pfSense or OPNsense.
+
+Put a proper firewall in place, such as pfSense or OPNsense.
+
+Stop exposing your Synology directly to the internet. No port forwarding to DSM or unnecessary services.
+
+Stop exposing your Synology directly to the internet. No port forwarding to DSM or unnecessary services.
+
+Set up a VPN (WireGuard or OpenVPN) on your firewall.
+
+Set up a VPN (WireGuard or OpenVPN) on your firewall.
+
+Use strong authentication, preferably certificate/key-based authentication, individual accounts and MFA where supported.
+
+Use strong authentication, preferably certificate/key-based authentication, individual accounts and MFA where supported.
+
+Restrict VPN access with proper firewall rules.
+
+Restrict VPN access with proper firewall rules.
+
+Yes, sharing your NAS with relatives may become more complicated. They’ll need their own VPN access and properly restricted permissions.
+
+Sorry, not sorry. Security sometimes means sacrificing convenience. Your Synology is not a publicly accessible cloud service.</description>
+      <content:encoded><![CDATA[<p>I think people need to accept that remote access comes with responsibility. We’re seeing more and more Synology users getting hit with ransomware, yet many still refuse to change their approach.</p>
+<p>My recommendation:</p>
+<p>Put a proper firewall in place, such as pfSense or OPNsense.</p>
+<p>Put a proper firewall in place, such as pfSense or OPNsense.</p>
+<p>Stop exposing your Synology directly to the internet. No port forwarding to DSM or unnecessary services.</p>
+<p>Stop exposing your Synology directly to the internet. No port forwarding to DSM or unnecessary services.</p>
+<p>Set up a VPN (WireGuard or OpenVPN) on your firewall.</p>
+<p>Set up a VPN (WireGuard or OpenVPN) on your firewall.</p>
+<p>Use strong authentication, preferably certificate/key-based authentication, individual accounts and MFA where supported.</p>
+<p>Use strong authentication, preferably certificate/key-based authentication, individual accounts and MFA where supported.</p>
+<p>Restrict VPN access with proper firewall rules.</p>
+<p>Restrict VPN access with proper firewall rules.</p>
+<p>Yes, sharing your NAS with relatives may become more complicated. They’ll need their own VPN access and properly restricted permissions.</p>
+<p>Sorry, not sorry. Security sometimes means sacrificing convenience. Your Synology is not a publicly accessible cloud service.</p>
+<p><a href="https://www.reddit.com/r/synology/comments/1ybx5b9/your_nas_is_not_a_public_cloud_stop_exposing_it/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>After 15 years, my NAS was hacked Thanksgiving morning.</title>
+      <link>https://www.reddit.com/r/synology/comments/1ybdb4f/after_15_years_my_nas_was_hacked_thanksgiving/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/synology/comments/1ybdb4f/after_15_years_my_nas_was_hacked_thanksgiving/</guid>
+      <comments>https://www.reddit.com/r/synology/comments/1ybdb4f/after_15_years_my_nas_was_hacked_thanksgiving/</comments>
+      <pubDate>Wed, 02 Dec 2026 22:51:02 +0000</pubDate>
+      <dc:creator>u/dahadster</dc:creator>
+      <category>Solved</category>
+      <description>After cooking all morning, I opened my email Thanksgiving afternoon and saw 4 messages in my inbox just after 5 am from synologynotification.com:
+
+3 emails about a minute apart with different codes:
+
+The one-time emergency verification code below can be used for signing in to "SERVERNAME" and resetting your 2-factor authentication. Please enter the 6-digit code on the login page when prompted.
+
+Emergency verification code: "xxxxxxx".
+
+A 4th email came shortly after:
+
+DSM has detected a new login behavior on "SERVERNAME"
+
+DSM on "SERVERNAME" has detected that user "myprimaryaccount" has logged in with a different device or from a different place.You can log into DSM and go to Security Advisor &gt; Login Analysis for detail information.
+
+Immediately tried to login, incorrect password.  Tried again, incorrect password. Pulled the plug, disconnected from the network, and booted it back up.  Did the 10 second reset with a paperclip, connected to the network, logged in with default admin account (which had been disabled) and changed passwords, and enabled various security measures (lockout after 2 bad attempts, MFA, etc). I also found a scheduled task than runs at startup with a bunch of code (not savvy with this type of stuff) and deleted it immediately.  I noticed constant "IP address has been blocked" notifications so I  turned off UPNP and deleted any forwarded ports to my NAS on my router config.  The notices stopped.  Checked the security adviser log and it showed attempts from various countries trying to login and it was someone from Pakistan or VPN from there that finally got in.
+
+The server had all of our tax records, important documents, etc on it.  I have had it up and connected to the internet for 15 years (between 2 different models) with no issue.  I've now changed all banking logins, setup MFA, etc.  Credit has been frozen for 8 years now, so not worried about that.  When I changed my gmail password, I also checked the login logs/activity.  All the logins for the previous 2 days were me from my home or phone.
+
+So how did get they get the verification code to login if they weren't in my gmail?  Why is this "emergency verification" even a feature on the NAS when you can use the physical reset button to login?
+
+I was up to date on all the patches because of the recent ransomware stuff going on.  I know being connected to the internet was a risk, but it was really convenient to use the mobile DS app and Synology Drive to access my files when needed for work/personal reasons while on the go.</description>
+      <content:encoded><![CDATA[<p>After cooking all morning, I opened my email Thanksgiving afternoon and saw 4 messages in my inbox just after 5 am from synologynotification.com:</p>
+<p>3 emails about a minute apart with different codes:</p>
+<p>The one-time emergency verification code below can be used for signing in to &quot;SERVERNAME&quot; and resetting your 2-factor authentication. Please enter the 6-digit code on the login page when prompted.</p>
+<p>Emergency verification code: &quot;xxxxxxx&quot;.</p>
+<p>A 4th email came shortly after:</p>
+<p>DSM has detected a new login behavior on &quot;SERVERNAME&quot;</p>
+<p>DSM on &quot;SERVERNAME&quot; has detected that user &quot;myprimaryaccount&quot; has logged in with a different device or from a different place.You can log into DSM and go to Security Advisor &gt; Login Analysis for detail information.</p>
+<p>Immediately tried to login, incorrect password.  Tried again, incorrect password. Pulled the plug, disconnected from the network, and booted it back up.  Did the 10 second reset with a paperclip, connected to the network, logged in with default admin account (which had been disabled) and changed passwords, and enabled various security measures (lockout after 2 bad attempts, MFA, etc). I also found a scheduled task than runs at startup with a bunch of code (not savvy with this type of stuff) and deleted it immediately.  I noticed constant &quot;IP address has been blocked&quot; notifications so I  turned off UPNP and deleted any forwarded ports to my NAS on my router config.  The notices stopped.  Checked the security adviser log and it showed attempts from various countries trying to login and it was someone from Pakistan or VPN from there that finally got in.</p>
+<p>The server had all of our tax records, important documents, etc on it.  I have had it up and connected to the internet for 15 years (between 2 different models) with no issue.  I&#x27;ve now changed all banking logins, setup MFA, etc.  Credit has been frozen for 8 years now, so not worried about that.  When I changed my gmail password, I also checked the login logs/activity.  All the logins for the previous 2 days were me from my home or phone.</p>
+<p>So how did get they get the verification code to login if they weren&#x27;t in my gmail?  Why is this &quot;emergency verification&quot; even a feature on the NAS when you can use the physical reset button to login?</p>
+<p>I was up to date on all the patches because of the recent ransomware stuff going on.  I know being connected to the internet was a risk, but it was really convenient to use the mobile DS app and Synology Drive to access my files when needed for work/personal reasons while on the go.</p>
+<p><a href="https://www.reddit.com/r/synology/comments/1ybdb4f/after_15_years_my_nas_was_hacked_thanksgiving/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>PSA: fully patched DSM 7.3.2 (admin disabled) compromised Nov 27: hidden admin "rsyncAccount" + root webshell task "synoSelfCheck_*". Check your NAS</title>
+      <link>https://www.reddit.com/r/synology/comments/1ydom68/psa_fully_patched_dsm_732_admin_disabled/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/synology/comments/1ydom68/psa_fully_patched_dsm_732_admin_disabled/</guid>
+      <comments>https://www.reddit.com/r/synology/comments/1ydom68/psa_fully_patched_dsm_732_admin_disabled/</comments>
+      <pubDate>Sat, 05 Dec 2026 18:28:28 +0000</pubDate>
+      <dc:creator>u/sfgabe</dc:creator>
+      <category>Networking &amp; security</category>
+      <description>I'm sure this is related to some of the other attacks that came through last week but I don't see any exact matches. I found this on my NAS this week and I'm posting the indicators so others can check theirs. I've also reported it to Synology PSIRT.
+
+Setup at the time
+
+DSM 7.3.2-86009 Update 5 (installed Oct 23; Update 6 auto-installed the day after the break-in)
+
+DSM 7.3.2-86009 Update 5 (installed Oct 23; Update 6 auto-installed the day after the break-in)
+
+Built-in admin disabled since day one
+
+Built-in admin disabled since day one
+
+QuickConnect disabled; port-forwarding: 5000,5001 (my bad for wanting to use it as advertised while I was away for the holidays, I guess)
+
+QuickConnect disabled; port-forwarding: 5000,5001 (my bad for wanting to use it as advertised while I was away for the holidays, I guess)
+
+DSM's login page was under a constant botnet brute-force (~13 attempts/min, thousands of IPs, generic usernames)
+
+DSM's login page was under a constant botnet brute-force (~13 attempts/min, thousands of IPs, generic usernames)
+
+What I found
+
+A scheduled task running as root every minute, named synoSelfCheck_&lt;10 digits&gt;. The number is a Unix timestamp, which matched the break-in time to the second. The task:
+
+A scheduled task running as root every minute, named synoSelfCheck_&lt;10 digits&gt;. The number is a Unix timestamp, which matched the break-in time to the second. The task:
+
+- writes a base64-decoded script to /usr/syno/synoman/webapi/SYNOFinder.cgi and chmods it 750
+
+- then runs sqlite3 against /var/log/synolog/.SYNOSYSDB and .SYNOCONNDB to delete every log line mentioning rsyncAccount
+
+2. SYNOFinder.cgi is a webshell. It returns a fake 404 unless the request carries SYNOCHECKSUM and SYNOUSERTOKEN headers. If the MD5 of the checksum header matches a hard-coded value, it base64-decodes the token and evals it as root.
+
+3. A local user rsyncAccount in the administrators group, with shell /sbin/nologin and an empty home folder.
+
+4. Neither the user nor the task appears in Log Center, because the task scrubs them every minute.
+
+Timeline (auth.log, EST, Nov 27)
+
+15:27:52 synoscgi: ERROR: stat(/usr/syno/synoman/webapi/SYNOFinder.cgi) [No such file or directory], i.e. the attacker probing for their shell before it existed
+
+15:27:52 synoscgi: ERROR: stat(/usr/syno/synoman/webapi/SYNOFinder.cgi) [No such file or directory], i.e. the attacker probing for their shell before it existed
+
+15:27:58 synoscimprofile ... setresuid(-1, 0, -1) [Operation not permitted] (x14): the account being created
+
+15:27:58 synoscimprofile ... setresuid(-1, 0, -1) [Operation not permitted] (x14): the account being created
+
+15:28:08 task created (from its name)
+
+15:28:08 task created (from its name)
+
+15:28:17 a second probe for the CGI
+
+15:28:17 a second probe for the CGI
+
+no successful SSH login, and nothing for admin beyond the botnet's failed guesses
+
+no successful SSH login, and nothing for admin beyond the botnet's failed guesses
+
+I don't know the entry point yet. I was on Update 5, which per the advisory already contains the SA-26:19 fixes, including the rsync auth bypass. Possibly related: this Synology Community thread describes a new user created "by the deactivated admin account", with another report from Nov 26.
+
+How to check yours (SSH, sudo):
+
+ls -l /usr/syno/synoman/webapi/SYNOFinder.cgi
+
+sudo synoschedtask --get | grep -i synoselfcheck
+
+grep rsyncAccount /etc/passwd
+
+sudo sh -c 'xzcat -f /var/log/auth.log* | grep SYNOFinder'
+
+The last one catches the probe even if the logs were cleaned. Or just look in Task Scheduler for a root task you didn't create.
+
+If you find it:
+
+Disable or delete the task.
+
+Disable or delete the task.
+
+Delete the CGI.
+
+Delete the CGI.
+
+Disable the user.
+
+Disable the user.
+
+Rotate every admin password.
+
+Rotate every admin password.
+
+Take DSM off the internet: no QuickConnect or port-forwards, use a VPN or Tailscale.
+
+Take DSM off the internet: no QuickConnect or port-forwards, use a VPN or Tailscale.
+
+Enable Auto Block.
+
+Enable Auto Block.
+
+Consider a full DSM reset, since they had root.
+
+Consider a full DSM reset, since they had root.
+
+Happy to share more detail with anyone seeing the same thing
+
+Update: Jeez y'all, settle down about the ports. The reality of these consumer boxes is that even the fact that I had the brains to disable the admin account from the start means I was doing more than most users. It's still on Synology if someone with better-than-average security sense is getting hacked through a disabled account. It's a PSA, if I'm doing it lots of others are too, and they should know how to check for the intruder.</description>
+      <content:encoded><![CDATA[<p>I&#x27;m sure this is related to some of the other attacks that came through last week but I don&#x27;t see any exact matches. I found this on my NAS this week and I&#x27;m posting the indicators so others can check theirs. I&#x27;ve also reported it to Synology PSIRT.</p>
+<p>Setup at the time</p>
+<p>DSM 7.3.2-86009 Update 5 (installed Oct 23; Update 6 auto-installed the day after the break-in)</p>
+<p>DSM 7.3.2-86009 Update 5 (installed Oct 23; Update 6 auto-installed the day after the break-in)</p>
+<p>Built-in admin disabled since day one</p>
+<p>Built-in admin disabled since day one</p>
+<p>QuickConnect disabled; port-forwarding: 5000,5001 (my bad for wanting to use it as advertised while I was away for the holidays, I guess)</p>
+<p>QuickConnect disabled; port-forwarding: 5000,5001 (my bad for wanting to use it as advertised while I was away for the holidays, I guess)</p>
+<p>DSM&#x27;s login page was under a constant botnet brute-force (~13 attempts/min, thousands of IPs, generic usernames)</p>
+<p>DSM&#x27;s login page was under a constant botnet brute-force (~13 attempts/min, thousands of IPs, generic usernames)</p>
+<p>What I found</p>
+<p>A scheduled task running as root every minute, named synoSelfCheck_&lt;10 digits&gt;. The number is a Unix timestamp, which matched the break-in time to the second. The task:</p>
+<p>A scheduled task running as root every minute, named synoSelfCheck_&lt;10 digits&gt;. The number is a Unix timestamp, which matched the break-in time to the second. The task:</p>
+<p>- writes a base64-decoded script to /usr/syno/synoman/webapi/SYNOFinder.cgi and chmods it 750</p>
+<p>- then runs sqlite3 against /var/log/synolog/.SYNOSYSDB and .SYNOCONNDB to delete every log line mentioning rsyncAccount</p>
+<p>2. SYNOFinder.cgi is a webshell. It returns a fake 404 unless the request carries SYNOCHECKSUM and SYNOUSERTOKEN headers. If the MD5 of the checksum header matches a hard-coded value, it base64-decodes the token and evals it as root.</p>
+<p>3. A local user rsyncAccount in the administrators group, with shell /sbin/nologin and an empty home folder.</p>
+<p>4. Neither the user nor the task appears in Log Center, because the task scrubs them every minute.</p>
+<p>Timeline (auth.log, EST, Nov 27)</p>
+<p>15:27:52 synoscgi: ERROR: stat(/usr/syno/synoman/webapi/SYNOFinder.cgi) [No such file or directory], i.e. the attacker probing for their shell before it existed</p>
+<p>15:27:52 synoscgi: ERROR: stat(/usr/syno/synoman/webapi/SYNOFinder.cgi) [No such file or directory], i.e. the attacker probing for their shell before it existed</p>
+<p>15:27:58 synoscimprofile ... setresuid(-1, 0, -1) [Operation not permitted] (x14): the account being created</p>
+<p>15:27:58 synoscimprofile ... setresuid(-1, 0, -1) [Operation not permitted] (x14): the account being created</p>
+<p>15:28:08 task created (from its name)</p>
+<p>15:28:08 task created (from its name)</p>
+<p>15:28:17 a second probe for the CGI</p>
+<p>15:28:17 a second probe for the CGI</p>
+<p>no successful SSH login, and nothing for admin beyond the botnet&#x27;s failed guesses</p>
+<p>no successful SSH login, and nothing for admin beyond the botnet&#x27;s failed guesses</p>
+<p>I don&#x27;t know the entry point yet. I was on Update 5, which per the advisory already contains the SA-26:19 fixes, including the rsync auth bypass. Possibly related: this Synology Community thread describes a new user created &quot;by the deactivated admin account&quot;, with another report from Nov 26.</p>
+<p>How to check yours (SSH, sudo):</p>
+<p>ls -l /usr/syno/synoman/webapi/SYNOFinder.cgi</p>
+<p>sudo synoschedtask --get | grep -i synoselfcheck</p>
+<p>grep rsyncAccount /etc/passwd</p>
+<p>sudo sh -c &#x27;xzcat -f /var/log/auth.log* | grep SYNOFinder&#x27;</p>
+<p>The last one catches the probe even if the logs were cleaned. Or just look in Task Scheduler for a root task you didn&#x27;t create.</p>
+<p>If you find it:</p>
+<p>Disable or delete the task.</p>
+<p>Disable or delete the task.</p>
+<p>Delete the CGI.</p>
+<p>Delete the CGI.</p>
+<p>Disable the user.</p>
+<p>Disable the user.</p>
+<p>Rotate every admin password.</p>
+<p>Rotate every admin password.</p>
+<p>Take DSM off the internet: no QuickConnect or port-forwards, use a VPN or Tailscale.</p>
+<p>Take DSM off the internet: no QuickConnect or port-forwards, use a VPN or Tailscale.</p>
+<p>Enable Auto Block.</p>
+<p>Enable Auto Block.</p>
+<p>Consider a full DSM reset, since they had root.</p>
+<p>Consider a full DSM reset, since they had root.</p>
+<p>Happy to share more detail with anyone seeing the same thing</p>
+<p>Update: Jeez y&#x27;all, settle down about the ports. The reality of these consumer boxes is that even the fact that I had the brains to disable the admin account from the start means I was doing more than most users. It&#x27;s still on Synology if someone with better-than-average security sense is getting hacked through a disabled account. It&#x27;s a PSA, if I&#x27;m doing it lots of others are too, and they should know how to check for the intruder.</p>
+<p><a href="https://www.reddit.com/r/synology/comments/1ydom68/psa_fully_patched_dsm_732_admin_disabled/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>STOP POSTING about exposing your DS to the internet when Synology sells the DS as a Cloud replacement on the front page of their website. Inform people to enable auto update on DSM / Packages and have Snapshot and Offsite Backups ready with a disaster recovery plan.</title>
+      <link>https://www.reddit.com/r/synology/comments/1ybxr0n/stop_posting_about_exposing_your_ds_to_the/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/synology/comments/1ybxr0n/stop_posting_about_exposing_your_ds_to_the/</guid>
+      <comments>https://www.reddit.com/r/synology/comments/1ybxr0n/stop_posting_about_exposing_your_ds_to_the/</comments>
+      <pubDate>Thu, 03 Dec 2026 16:03:59 +0000</pubDate>
+      <dc:creator>u/Rubenel</dc:creator>
+      <category>DSM</category>
+      <description>And if you own a Synology and don't know or don't want to administer it, hire a professional. You have a server to maintain; this isn't Google Drive STaaS solution.</description>
+      <content:encoded><![CDATA[<p>And if you own a Synology and don&#x27;t know or don&#x27;t want to administer it, hire a professional. You have a server to maintain; this isn&#x27;t Google Drive STaaS solution.</p>
+<p><a href="https://www.reddit.com/r/synology/comments/1ybxr0n/stop_posting_about_exposing_your_ds_to_the/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Got almost everything back from the .nsm/.hrr ransomware without paying (Btrfs)</title>
+      <link>https://www.reddit.com/r/synology/comments/1yo47or/got_almost_everything_back_from_the_nsmhrr/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/synology/comments/1yo47or/got_almost_everything_back_from_the_nsmhrr/</guid>
+      <comments>https://www.reddit.com/r/synology/comments/1yo47or/got_almost_everything_back_from_the_nsmhrr/</comments>
+      <pubDate>Fri, 18 Dec 2026 19:34:28 +0000</pubDate>
+      <dc:creator>u/Janphr</dc:creator>
+      <category>Networking &amp; security</category>
+      <description>Got hit by the NSM/HRR ransomware in August (QuickConnect + leaked password, ~780k files renamed to .nsm).
+
+Good news if your volume is Btrfs: the files are still there. The ransomware only overwrites the first 4 KB of each file, and thanks to Btrfs copy-on-write the original bytes stay on disk. I wrote scripts that rebuild them, byte for byte with original names. Got back 397k files / 7.4 TB, only lost ~12k tiny files.
+
+Repo + guide: https://github.com/Janphr/nsm-btrfs-restore
+
+(Not a Linux person? Clone it and run Claude Code in the folder, the repo has instructions for it.)
+
+If you got hit: shut the NAS down now, it re-runs every night. Don't boot the old DSM online again, and don't pay "recovery" companies.</description>
+      <content:encoded><![CDATA[<p>Got hit by the NSM/HRR ransomware in August (QuickConnect + leaked password, ~780k files renamed to .nsm).</p>
+<p>Good news if your volume is Btrfs: the files are still there. The ransomware only overwrites the first 4 KB of each file, and thanks to Btrfs copy-on-write the original bytes stay on disk. I wrote scripts that rebuild them, byte for byte with original names. Got back 397k files / 7.4 TB, only lost ~12k tiny files.</p>
+<p>Repo + guide: https://github.com/Janphr/nsm-btrfs-restore</p>
+<p>(Not a Linux person? Clone it and run Claude Code in the folder, the repo has instructions for it.)</p>
+<p>If you got hit: shut the NAS down now, it re-runs every night. Don&#x27;t boot the old DSM online again, and don&#x27;t pay &quot;recovery&quot; companies.</p>
+<p><a href="https://www.reddit.com/r/synology/comments/1yo47or/got_almost_everything_back_from_the_nsmhrr/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Please can someone summarise all precautions we need to take to stop our NAS units from getting hacked (other than not exposing to the internet)</title>
+      <link>https://www.reddit.com/r/synology/comments/1ybeepw/please_can_someone_summarise_all_precautions_we/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/synology/comments/1ybeepw/please_can_someone_summarise_all_precautions_we/</guid>
+      <comments>https://www.reddit.com/r/synology/comments/1ybeepw/please_can_someone_summarise_all_precautions_we/</comments>
+      <pubDate>Wed, 02 Dec 2026 23:37:01 +0000</pubDate>
+      <dc:creator>u/toptoptopper</dc:creator>
+      <category>Networking &amp; security</category>
+      <description>My NAS serves as storage for my photography business, and on another shared folder, a Plex host (which relies on having ports forwarded to be accessible from outside my network).
+
+I'm seeing lots of 'I told you so' comments from people preaching that NAS units shouldn't be opened up to the internet, but surely this defeats the object of having a NAS. But, perhaps (as someone who isn't particularly technical) I'm missing the point and I'm taking this too literally.
+
+What I'd really appreciate is someone outlining practical steps I can take to stop my NAS being vulnerable to hacking attempts, while still having it accessible from beyond my network.
+
+Thanks!</description>
+      <content:encoded><![CDATA[<p>My NAS serves as storage for my photography business, and on another shared folder, a Plex host (which relies on having ports forwarded to be accessible from outside my network).</p>
+<p>I&#x27;m seeing lots of &#x27;I told you so&#x27; comments from people preaching that NAS units shouldn&#x27;t be opened up to the internet, but surely this defeats the object of having a NAS. But, perhaps (as someone who isn&#x27;t particularly technical) I&#x27;m missing the point and I&#x27;m taking this too literally.</p>
+<p>What I&#x27;d really appreciate is someone outlining practical steps I can take to stop my NAS being vulnerable to hacking attempts, while still having it accessible from beyond my network.</p>
+<p>Thanks!</p>
+<p><a href="https://www.reddit.com/r/synology/comments/1ybeepw/please_can_someone_summarise_all_precautions_we/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>So these things are useless except on my LAN now?</title>
+      <link>https://www.reddit.com/r/synology/comments/1yernyh/so_these_things_are_useless_except_on_my_lan_now/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/synology/comments/1yernyh/so_these_things_are_useless_except_on_my_lan_now/</guid>
+      <comments>https://www.reddit.com/r/synology/comments/1yernyh/so_these_things_are_useless_except_on_my_lan_now/</comments>
+      <pubDate>Mon, 07 Dec 2026 02:30:05 +0000</pubDate>
+      <dc:creator>u/ricardopa</dc:creator>
+      <category>DSM</category>
+      <description>Reading all the posts and comments makes it sound like my Synology is useless except for a local LAN backup, eh?
+
+Don’t open ports to it
+
+Don’t open ports to it
+
+Don’t use Quick Connect
+
+Don’t use Quick Connect
+
+Don’t use Synology Photos or Immich
+
+Don’t use Synology Photos or Immich
+
+Use Tailscale but only if it runs on your router
+
+Use Tailscale but only if it runs on your router
+
+Don’t trust the snapshots
+
+Don’t trust the snapshots
+
+Backup only to airgapped HDs or buy a second Synology
+
+Backup only to airgapped HDs or buy a second Synology
+
+How is a non network admin supposed to use it then?
+
+(I used to be a network SE and even a lot of the recommendations I see deep in the reply threads are beyond me anymore)</description>
+      <content:encoded><![CDATA[<p>Reading all the posts and comments makes it sound like my Synology is useless except for a local LAN backup, eh?</p>
+<p>Don’t open ports to it</p>
+<p>Don’t open ports to it</p>
+<p>Don’t use Quick Connect</p>
+<p>Don’t use Quick Connect</p>
+<p>Don’t use Synology Photos or Immich</p>
+<p>Don’t use Synology Photos or Immich</p>
+<p>Use Tailscale but only if it runs on your router</p>
+<p>Use Tailscale but only if it runs on your router</p>
+<p>Don’t trust the snapshots</p>
+<p>Don’t trust the snapshots</p>
+<p>Backup only to airgapped HDs or buy a second Synology</p>
+<p>Backup only to airgapped HDs or buy a second Synology</p>
+<p>How is a non network admin supposed to use it then?</p>
+<p>(I used to be a network SE and even a lot of the recommendations I see deep in the reply threads are beyond me anymore)</p>
+<p><a href="https://www.reddit.com/r/synology/comments/1yernyh/so_these_things_are_useless_except_on_my_lan_now/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Sanity check before I order: DS1825+ with 8 x 20 TB for a small video editing office</title>
+      <link>https://www.reddit.com/r/synology/comments/1ysmaq7/sanity_check_before_i_order_ds1825_with_8_x_20_tb/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/synology/comments/1ysmaq7/sanity_check_before_i_order_ds1825_with_8_x_20_tb/</guid>
+      <comments>https://www.reddit.com/r/synology/comments/1ysmaq7/sanity_check_before_i_order_ds1825_with_8_x_20_tb/</comments>
+      <pubDate>Thu, 24 Dec 2026 13:59:01 +0000</pubDate>
+      <dc:creator>u/we-might-kiss</dc:creator>
+      <category>NAS hardware</category>
+      <description>Sanity check before I order: DS1825+ with 8 x 20 TB for a small video editing office</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/8rbx9rcrji9i1.png" alt="Sanity check before I order: DS1825+ with 8 x 20 TB for a small video editing office"></p>
+<p><a href="https://www.reddit.com/r/synology/comments/1ysmaq7/sanity_check_before_i_order_ds1825_with_8_x_20_tb/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/8rbx9rcrji9i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/8rbx9rcrji9i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/8rbx9rcrji9i1.png"/>
+    </item>
+    <item>
+      <title>Synology SSH :|</title>
+      <link>https://www.reddit.com/r/synology/comments/1yce7ou/synology_ssh/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/synology/comments/1yce7ou/synology_ssh/</guid>
+      <comments>https://www.reddit.com/r/synology/comments/1yce7ou/synology_ssh/</comments>
+      <pubDate>Fri, 04 Dec 2026 03:47:29 +0000</pubDate>
+      <dc:creator>u/joshuamck</dc:creator>
+      <category>DSM</category>
+      <description>Synology SSH :|</description>
+      <content:encoded><![CDATA[<p><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">nsa.gov</a></p>
+<p><a href="https://www.reddit.com/r/synology/comments/1yce7ou/synology_ssh/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

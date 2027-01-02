@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/premiere: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/premiere/top/?t=week</link>
+    <description>The highest-scoring posts on r/premiere over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/premiere</category>
+    <lastBuildDate>Sat, 02 Jan 2027 12:06:34 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/premiere/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>14 years in Premiere and I just learned you can pick the audio track mid drag with Cmd+Shift</title>
+      <link>https://www.reddit.com/r/premiere/comments/1yxkhv3/14_years_in_premiere_and_i_just_learned_you_can/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/premiere/comments/1yxkhv3/14_years_in_premiere_and_i_just_learned_you_can/</guid>
+      <comments>https://www.reddit.com/r/premiere/comments/1yxkhv3/14_years_in_premiere_and_i_just_learned_you_can/</comments>
+      <pubDate>Wed, 30 Dec 2026 20:26:58 +0000</pubDate>
+      <dc:creator>u/RyanFromBKKD</dc:creator>
+      <category>How do I do this? / Workflow Advice / Looking for plugin</category>
+      <description>I've been cutting in Premiere since 2012 and somehow never knew this.
+
+The problem: you drag a linked clip over, and its audio lands on the same track as audio that's already there and overwrites it. My workaround this whole time was to select just the audio, pull it down a track, reselect the whole clip, then drag it where I wanted. Every time. For 14 years.
+
+The fix: start dragging the clip. While you're still holding the mouse button, hold Cmd+Shift (Ctrl+Shift on Windows) and move your cursor down into the audio tracks. The video stays on the track you picked and you choose where the audio lands. One
+
+A couple of notes from what I've read:
+
+On older versions the modifier was apparently just Shift, so try that if Cmd+Shift does nothing.
+
+On older versions the modifier was apparently just Shift, so try that if Cmd+Shift does nothing.
+
+It won't drop if the channel types don't match, like stereo audio onto a 5.1 track.
+
+It won't drop if the channel types don't match, like stereo audio onto a 5.1 track.
+
+Posting this in case anyone else has been doing it the long way. If you already knew, please tell me what else I'm missing, because clearly there's more.</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve been cutting in Premiere since 2012 and somehow never knew this.</p>
+<p>The problem: you drag a linked clip over, and its audio lands on the same track as audio that&#x27;s already there and overwrites it. My workaround this whole time was to select just the audio, pull it down a track, reselect the whole clip, then drag it where I wanted. Every time. For 14 years.</p>
+<p>The fix: start dragging the clip. While you&#x27;re still holding the mouse button, hold Cmd+Shift (Ctrl+Shift on Windows) and move your cursor down into the audio tracks. The video stays on the track you picked and you choose where the audio lands. One</p>
+<p>A couple of notes from what I&#x27;ve read:</p>
+<p>On older versions the modifier was apparently just Shift, so try that if Cmd+Shift does nothing.</p>
+<p>On older versions the modifier was apparently just Shift, so try that if Cmd+Shift does nothing.</p>
+<p>It won&#x27;t drop if the channel types don&#x27;t match, like stereo audio onto a 5.1 track.</p>
+<p>It won&#x27;t drop if the channel types don&#x27;t match, like stereo audio onto a 5.1 track.</p>
+<p>Posting this in case anyone else has been doing it the long way. If you already knew, please tell me what else I&#x27;m missing, because clearly there&#x27;s more.</p>
+<p><a href="https://www.reddit.com/r/premiere/comments/1yxkhv3/14_years_in_premiere_and_i_just_learned_you_can/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How often do you click on the Cmd + Save.</title>
+      <link>https://www.reddit.com/r/premiere/comments/1ywm2o4/how_often_do_you_click_on_the_cmd_save/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/premiere/comments/1ywm2o4/how_often_do_you_click_on_the_cmd_save/</guid>
+      <comments>https://www.reddit.com/r/premiere/comments/1ywm2o4/how_often_do_you_click_on_the_cmd_save/</comments>
+      <pubDate>Tue, 29 Dec 2026 17:39:35 +0000</pubDate>
+      <dc:creator>u/Melodic-Excitement-9</dc:creator>
+      <category>How do I do this? / Workflow Advice / Looking for plugin</category>
+      <description>Out of curiosity, how often do you hit Cmd + S? I think I've been traumatized to the point where I pretty much hit it after every little move. It's become second nature at this point. 😂</description>
+      <content:encoded><![CDATA[<p>Out of curiosity, how often do you hit Cmd + S? I think I&#x27;ve been traumatized to the point where I pretty much hit it after every little move. It&#x27;s become second nature at this point. 😂</p>
+<p><a href="https://www.reddit.com/r/premiere/comments/1ywm2o4/how_often_do_you_click_on_the_cmd_save/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Has Premiere Pro been running terribly the past few months for anyone else?</title>
+      <link>https://www.reddit.com/r/premiere/comments/1yuzgci/has_premiere_pro_been_running_terribly_the_past/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/premiere/comments/1yuzgci/has_premiere_pro_been_running_terribly_the_past/</guid>
+      <comments>https://www.reddit.com/r/premiere/comments/1yuzgci/has_premiere_pro_been_running_terribly_the_past/</comments>
+      <pubDate>Sun, 27 Dec 2026 18:36:03 +0000</pubDate>
+      <dc:creator>u/vvells</dc:creator>
+      <category>Premiere Pro Tech Support</category>
+      <description>I use Nvidia and keep Premiere pro and Nvidia both updated generally.
+
+Now, I've been encountering steady issues for the past few months since about October:
+
+- I can't export videos directly from Premiere Pro anymore; I have to use Media Encoder.
+
+- The masking randomly stops showing tracking lines until I restart
+
+- Sometimes the preview windows break (showing a frozen frame or black screen until I restart).
+
+My computer is pretty old I suppose (2019) but these are not humongous projects AND it used to run better just months ago, so I don't know what changed but it's seriously slowing down my work.</description>
+      <content:encoded><![CDATA[<p>I use Nvidia and keep Premiere pro and Nvidia both updated generally.</p>
+<p>Now, I&#x27;ve been encountering steady issues for the past few months since about October:</p>
+<p>- I can&#x27;t export videos directly from Premiere Pro anymore; I have to use Media Encoder.</p>
+<p>- The masking randomly stops showing tracking lines until I restart</p>
+<p>- Sometimes the preview windows break (showing a frozen frame or black screen until I restart).</p>
+<p>My computer is pretty old I suppose (2019) but these are not humongous projects AND it used to run better just months ago, so I don&#x27;t know what changed but it&#x27;s seriously slowing down my work.</p>
+<p><a href="https://www.reddit.com/r/premiere/comments/1yuzgci/has_premiere_pro_been_running_terribly_the_past/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Is Premiere 2027 safe to use yet?</title>
+      <link>https://www.reddit.com/r/premiere/comments/1yz9gom/is_premiere_2027_safe_to_use_yet/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/premiere/comments/1yz9gom/is_premiere_2027_safe_to_use_yet/</guid>
+      <comments>https://www.reddit.com/r/premiere/comments/1yz9gom/is_premiere_2027_safe_to_use_yet/</comments>
+      <pubDate>Sat, 02 Jan 2027 00:32:37 +0000</pubDate>
+      <dc:creator>u/Trelkovsky1979</dc:creator>
+      <category>Premiere Pro Tech Support</category>
+      <description>It's now been a few months since Premiere 2027 been released. I usually wait to upgrade to any new version for a few months. So, is it safe to go yet? Or should I still stick with 2026 for a while.</description>
+      <content:encoded><![CDATA[<p>It&#x27;s now been a few months since Premiere 2027 been released. I usually wait to upgrade to any new version for a few months. So, is it safe to go yet? Or should I still stick with 2026 for a while.</p>
+<p><a href="https://www.reddit.com/r/premiere/comments/1yz9gom/is_premiere_2027_safe_to_use_yet/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Stream Deck, macro pad or just the keyboard: what stayed on your desk?</title>
+      <link>https://www.reddit.com/r/premiere/comments/1yz0s4p/stream_deck_macro_pad_or_just_the_keyboard_what/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/premiere/comments/1yz0s4p/stream_deck_macro_pad_or_just_the_keyboard_what/</guid>
+      <comments>https://www.reddit.com/r/premiere/comments/1yz0s4p/stream_deck_macro_pad_or_just_the_keyboard_what/</comments>
+      <pubDate>Fri, 01 Jan 2027 18:15:12 +0000</pubDate>
+      <dc:creator>u/MrUnknown030</dc:creator>
+      <category>How do I do this? / Workflow Advice / Looking for plugin</category>
+      <description>For editors who tried a control device: do you still use it after a few months? What made it worth it, or what annoyed you?</description>
+      <content:encoded><![CDATA[<p>For editors who tried a control device: do you still use it after a few months? What made it worth it, or what annoyed you?</p>
+<p><a href="https://www.reddit.com/r/premiere/comments/1yz0s4p/stream_deck_macro_pad_or_just_the_keyboard_what/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Where do I change font type on a MOGRT?</title>
+      <link>https://www.reddit.com/r/premiere/comments/1yw0q88/where_do_i_change_font_type_on_a_mogrt/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/premiere/comments/1yw0q88/where_do_i_change_font_type_on_a_mogrt/</guid>
+      <comments>https://www.reddit.com/r/premiere/comments/1yw0q88/where_do_i_change_font_type_on_a_mogrt/</comments>
+      <pubDate>Mon, 28 Dec 2026 23:50:46 +0000</pubDate>
+      <dc:creator>u/LudicrousHans</dc:creator>
+      <category>Premiere Pro Tech Support</category>
+      <description>Where do I change font type on a MOGRT?</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/pou3g0hc1eai1.png" alt="Where do I change font type on a MOGRT?"></p>
+<p><a href="https://www.reddit.com/r/premiere/comments/1yw0q88/where_do_i_change_font_type_on_a_mogrt/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/pou3g0hc1eai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/pou3g0hc1eai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/pou3g0hc1eai1.png"/>
+    </item>
+    <item>
+      <title>Any ideas as to why Premiere 26 accepts the blue clip but not the red one? Both prores.mov. Windows 10, RTX 3070 Ti</title>
+      <link>https://www.reddit.com/r/premiere/comments/1yycnar/any_ideas_as_to_why_premiere_26_accepts_the_blue/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/premiere/comments/1yycnar/any_ideas_as_to_why_premiere_26_accepts_the_blue/</guid>
+      <comments>https://www.reddit.com/r/premiere/comments/1yycnar/any_ideas_as_to_why_premiere_26_accepts_the_blue/</comments>
+      <pubDate>Thu, 31 Dec 2026 19:56:07 +0000</pubDate>
+      <dc:creator>u/WarioWill</dc:creator>
+      <category>Premiere Pro Tech Support</category>
+      <description>Any ideas as to why Premiere 26 accepts the blue clip but not the red one? Both prores.mov. Windows 10, RTX 3070 Ti</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/any-ideas-as-to-why-premiere-26-accepts-the-blue-clip-but-v0-85jymez5ayai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=38551402b5b8cccc8b4828ffe96d2559ba6f4118" alt="Any ideas as to why Premiere 26 accepts the blue clip but not the red one? Both prores.mov. Windows 10, RTX 3070 Ti"></p>
+<p><a href="https://www.reddit.com/r/premiere/comments/1yycnar/any_ideas_as_to_why_premiere_26_accepts_the_blue/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/any-ideas-as-to-why-premiere-26-accepts-the-blue-clip-but-v0-85jymez5ayai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=38551402b5b8cccc8b4828ffe96d2559ba6f4118" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/any-ideas-as-to-why-premiere-26-accepts-the-blue-clip-but-v0-85jymez5ayai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=38551402b5b8cccc8b4828ffe96d2559ba6f4118" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/any-ideas-as-to-why-premiere-26-accepts-the-blue-clip-but-v0-85jymez5ayai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=38551402b5b8cccc8b4828ffe96d2559ba6f4118"/>
+    </item>
+    <item>
+      <title>Premiere Lagging with Images</title>
+      <link>https://www.reddit.com/r/premiere/comments/1yvcucd/premiere_lagging_with_images/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/premiere/comments/1yvcucd/premiere_lagging_with_images/</guid>
+      <comments>https://www.reddit.com/r/premiere/comments/1yvcucd/premiere_lagging_with_images/</comments>
+      <pubDate>Mon, 28 Dec 2026 04:59:40 +0000</pubDate>
+      <dc:creator>u/Striking_Top6431</dc:creator>
+      <category>Premiere Pro Tech Support</category>
+      <description>Does any one know how to fix , when i am importing images in the timeline , the cpu is getting spiked a lot and getting so laggy , the images are about 3000x5000 pixels and about 10 mb each, my specs are AMD Ryzen™ 9 9950X3D ,  RTX 5080 16 Gb , all the videos 4k and very high projects are doing fine , just these images of 4-5 whenever i use them its getting so laggy , any help , only fix i solved is i import the images in photoshop and save them in 1080x1920 , then there is no lag , is there any more fix for thishttps://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9950x3d.html</description>
+      <content:encoded><![CDATA[<p>Does any one know how to fix , when i am importing images in the timeline , the cpu is getting spiked a lot and getting so laggy , the images are about 3000x5000 pixels and about 10 mb each, my specs are AMD Ryzen™ 9 9950X3D ,  RTX 5080 16 Gb , all the videos 4k and very high projects are doing fine , just these images of 4-5 whenever i use them its getting so laggy , any help , only fix i solved is i import the images in photoshop and save them in 1080x1920 , then there is no lag , is there any more fix for thishttps://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9950x3d.html</p>
+<p><a href="https://www.reddit.com/r/premiere/comments/1yvcucd/premiere_lagging_with_images/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Effect replication help</title>
+      <link>https://www.reddit.com/r/premiere/comments/1yuxiyh/effect_replication_help/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/premiere/comments/1yuxiyh/effect_replication_help/</guid>
+      <comments>https://www.reddit.com/r/premiere/comments/1yuxiyh/effect_replication_help/</comments>
+      <pubDate>Sun, 27 Dec 2026 17:16:03 +0000</pubDate>
+      <dc:creator>u/Seabinic</dc:creator>
+      <category>How do I do this? / Workflow Advice / Looking for plugin</category>
+      <description>Effect replication help</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/effect-replication-help-v0-N2d1NWdyc3J4NGFpMeHUDzi4tFyka5_5oAdhFVkZpYHFChx1A9OttFSfbF7G.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=d88419f112e4651c1e9341306360d141eb185446" alt="Effect replication help"></p>
+<p><a href="https://www.reddit.com/r/premiere/comments/1yuxiyh/effect_replication_help/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/effect-replication-help-v0-N2d1NWdyc3J4NGFpMeHUDzi4tFyka5_5oAdhFVkZpYHFChx1A9OttFSfbF7G.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=d88419f112e4651c1e9341306360d141eb185446" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/effect-replication-help-v0-N2d1NWdyc3J4NGFpMeHUDzi4tFyka5_5oAdhFVkZpYHFChx1A9OttFSfbF7G.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=d88419f112e4651c1e9341306360d141eb185446" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/effect-replication-help-v0-N2d1NWdyc3J4NGFpMeHUDzi4tFyka5_5oAdhFVkZpYHFChx1A9OttFSfbF7G.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=d88419f112e4651c1e9341306360d141eb185446"/>
+    </item>
+    <item>
+      <title>What does project manager do with clips?</title>
+      <link>https://www.reddit.com/r/premiere/comments/1yut4gz/what_does_project_manager_do_with_clips/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/premiere/comments/1yut4gz/what_does_project_manager_do_with_clips/</guid>
+      <comments>https://www.reddit.com/r/premiere/comments/1yut4gz/what_does_project_manager_do_with_clips/</comments>
+      <pubDate>Sun, 27 Dec 2026 14:02:35 +0000</pubDate>
+      <dc:creator>u/gnar_shorts</dc:creator>
+      <category>Premiere Pro Tech Support</category>
+      <description>Hello sorry for the vague title but I didn’t really know how to word it.
+
+I don’t use PP in a professional setting, so I don’t know all the ins and outs like some of you might, but I’ve just had a thought.
+
+I like the use the project manager once I’ve finished an edit just to keep everything neat, tidy and together.
+
+I use the “exclude unused clips” option however, I’m guessing the project manager saves the whole clip, and not just the selection that is used in PP?
+
+It’s just gaming clips each are 5 minutes, but sometimes all I need is under a minute, and I’ve just thought about how much space this is taking up.
+
+If this is correct, can anyone recommend a simple editor so I can trim these clips down? I’m currently using vlc to review the clips, and making an actual video in PP. I don’t want to need to open the clips in PP to trim and re export, to then bring them into the master PP project.
+
+Thanks</description>
+      <content:encoded><![CDATA[<p>Hello sorry for the vague title but I didn’t really know how to word it.</p>
+<p>I don’t use PP in a professional setting, so I don’t know all the ins and outs like some of you might, but I’ve just had a thought.</p>
+<p>I like the use the project manager once I’ve finished an edit just to keep everything neat, tidy and together.</p>
+<p>I use the “exclude unused clips” option however, I’m guessing the project manager saves the whole clip, and not just the selection that is used in PP?</p>
+<p>It’s just gaming clips each are 5 minutes, but sometimes all I need is under a minute, and I’ve just thought about how much space this is taking up.</p>
+<p>If this is correct, can anyone recommend a simple editor so I can trim these clips down? I’m currently using vlc to review the clips, and making an actual video in PP. I don’t want to need to open the clips in PP to trim and re export, to then bring them into the master PP project.</p>
+<p>Thanks</p>
+<p><a href="https://www.reddit.com/r/premiere/comments/1yut4gz/what_does_project_manager_do_with_clips/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

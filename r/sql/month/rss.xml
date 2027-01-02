@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/SQL: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/SQL/top/?t=month</link>
+    <description>The highest-scoring posts on r/SQL over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/SQL</category>
+    <lastBuildDate>Fri, 01 Jan 2027 18:02:59 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/sql/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>A year ago, I shared a SQL detective game here. I don’t think you guys realise how much that post changed my life.</title>
+      <link>https://www.reddit.com/r/SQL/comments/1yr0u92/a_year_ago_i_shared_a_sql_detective_game_here_i/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SQL/comments/1yr0u92/a_year_ago_i_shared_a_sql_detective_game_here_i/</guid>
+      <comments>https://www.reddit.com/r/SQL/comments/1yr0u92/a_year_ago_i_shared_a_sql_detective_game_here_i/</comments>
+      <pubDate>Tue, 22 Dec 2026 13:53:52 +0000</pubDate>
+      <dc:creator>u/TurbulentCountry5901</dc:creator>
+      <category>Discussion</category>
+      <description>Hi everyone,
+
+Some of you might vaguely remember me posting about SQL Case Files here a year ago, a detective game where you solve cases to learn and practise SQL.
+
+I remember being absolutely terrified of posting it here because I was convinced I was going to get shit on by Reddit.
+
+Instead, you guys upvoted it, gave me some incredibly helpful feedback, reported bugs, shared it with others and some of you even went out of your way to support me through Buy Me a Coffee.
+
+I've been building random things since I was a kid, and this was the first time anything I'd made actually took off.
+
+A year later, over 48,000 learners worldwide have spent more than 25,000 hours on SQL Case Files and written over 250,000 SQL queries.
+
+For anyone unfamiliar with it, I made the game to brush up on my SQL while looking for a job. Credit once again to the creator of SQL Noir, whose approach to practising SQL inspired me to see if I could teach someone SQL from scratch through detective cases.
+
+The response here gave me enough confidence to pursue something I'd always wanted to do. We started a company called Centum Studios, with the goal of making learning technical skills as enjoyable as playing a game.
+
+Now, we do need to make money to keep doing this, and as some of you might remember, I promised to keep SQL Case Files free forever. I intend to honour that.
+
+So we've built something else I really wish I'd had back when I was looking for work.
+
+Interview Prep by SQL Case Files.
+
+When I was applying for data jobs, I could spend an entire day learning something and still go to bed wondering whether I'd spent my time on the right thing.
+
+That's what we're trying to solve.
+
+We help you find relevant data jobs worldwide, build a personalised roadmap with daily goals and check-ins, and tailor your practice questions to the actual roles and companies you're applying to.
+
+Once you land an interview, we work backwards from your interview date, taking into account your CV, the job description and your performance so far. You can practise everything from recruiter screenings and technical assessments to business case studies, take-home exercises and 3–6 rounds of mock interviews with an AI interviewer.
+
+The idea is to be useful from the day you start looking for a job right through to your final interview.
+
+We're opening up a few more free beta places for this community. There'll be free and paid plans once we launch.
+
+And if you've recently lost your job or have been looking for one for a while and money is tight, please feel free to message me. I'll happily sort out free access for you beyond the beta too.
+
+Anyways, I hope you guys find this useful. I'd love to hear your thoughts and criticism as always.
+
+It's quite funny thinking back to how nervous I was about making that first post. I'm really glad I did.
+
+Thank you, r/SQL.</description>
+      <content:encoded><![CDATA[<p>Hi everyone,</p>
+<p>Some of you might vaguely remember me posting about SQL Case Files here a year ago, a detective game where you solve cases to learn and practise SQL.</p>
+<p>I remember being absolutely terrified of posting it here because I was convinced I was going to get shit on by Reddit.</p>
+<p>Instead, you guys upvoted it, gave me some incredibly helpful feedback, reported bugs, shared it with others and some of you even went out of your way to support me through Buy Me a Coffee.</p>
+<p>I&#x27;ve been building random things since I was a kid, and this was the first time anything I&#x27;d made actually took off.</p>
+<p>A year later, over 48,000 learners worldwide have spent more than 25,000 hours on SQL Case Files and written over 250,000 SQL queries.</p>
+<p>For anyone unfamiliar with it, I made the game to brush up on my SQL while looking for a job. Credit once again to the creator of SQL Noir, whose approach to practising SQL inspired me to see if I could teach someone SQL from scratch through detective cases.</p>
+<p>The response here gave me enough confidence to pursue something I&#x27;d always wanted to do. We started a company called Centum Studios, with the goal of making learning technical skills as enjoyable as playing a game.</p>
+<p>Now, we do need to make money to keep doing this, and as some of you might remember, I promised to keep SQL Case Files free forever. I intend to honour that.</p>
+<p>So we&#x27;ve built something else I really wish I&#x27;d had back when I was looking for work.</p>
+<p>Interview Prep by SQL Case Files.</p>
+<p>When I was applying for data jobs, I could spend an entire day learning something and still go to bed wondering whether I&#x27;d spent my time on the right thing.</p>
+<p>That&#x27;s what we&#x27;re trying to solve.</p>
+<p>We help you find relevant data jobs worldwide, build a personalised roadmap with daily goals and check-ins, and tailor your practice questions to the actual roles and companies you&#x27;re applying to.</p>
+<p>Once you land an interview, we work backwards from your interview date, taking into account your CV, the job description and your performance so far. You can practise everything from recruiter screenings and technical assessments to business case studies, take-home exercises and 3–6 rounds of mock interviews with an AI interviewer.</p>
+<p>The idea is to be useful from the day you start looking for a job right through to your final interview.</p>
+<p>We&#x27;re opening up a few more free beta places for this community. There&#x27;ll be free and paid plans once we launch.</p>
+<p>And if you&#x27;ve recently lost your job or have been looking for one for a while and money is tight, please feel free to message me. I&#x27;ll happily sort out free access for you beyond the beta too.</p>
+<p>Anyways, I hope you guys find this useful. I&#x27;d love to hear your thoughts and criticism as always.</p>
+<p>It&#x27;s quite funny thinking back to how nervous I was about making that first post. I&#x27;m really glad I did.</p>
+<p>Thank you, r/SQL.</p>
+<p><a href="https://www.reddit.com/r/SQL/comments/1yr0u92/a_year_ago_i_shared_a_sql_detective_game_here_i/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I've finally done it. UPDATE and forgot WHERE. 170k rows. AMA</title>
+      <link>https://www.reddit.com/r/SQL/comments/1yi34wg/ive_finally_done_it_update_and_forgot_where_170k/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SQL/comments/1yi34wg/ive_finally_done_it_update_and_forgot_where_170k/</guid>
+      <comments>https://www.reddit.com/r/SQL/comments/1yi34wg/ive_finally_done_it_update_and_forgot_where_170k/</comments>
+      <pubDate>Fri, 11 Dec 2026 04:55:59 +0000</pubDate>
+      <dc:creator>u/dunnoes</dc:creator>
+      <category>MySQL</category>
+      <description>Thankfully this isn't a high traffic table. Fix is all done. I know what 'blood draining from one's face' feels like personally now.</description>
+      <content:encoded><![CDATA[<p>Thankfully this isn&#x27;t a high traffic table. Fix is all done. I know what &#x27;blood draining from one&#x27;s face&#x27; feels like personally now.</p>
+<p><a href="https://www.reddit.com/r/SQL/comments/1yi34wg/ive_finally_done_it_update_and_forgot_where_170k/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Why do we all do CAPS</title>
+      <link>https://www.reddit.com/r/SQL/comments/1yh1l8q/why_do_we_all_do_caps/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SQL/comments/1yh1l8q/why_do_we_all_do_caps/</guid>
+      <comments>https://www.reddit.com/r/SQL/comments/1yh1l8q/why_do_we_all_do_caps/</comments>
+      <pubDate>Wed, 09 Dec 2026 21:34:53 +0000</pubDate>
+      <dc:creator>u/ChefBigD1337</dc:creator>
+      <category>Discussion</category>
+      <description>I saw a meme about SQL and capitalization and after a giggle I was like yeah I even fix other people's queries by capitalizing everything. It doesn't matter as far as I know so why do we all do it lol</description>
+      <content:encoded><![CDATA[<p>I saw a meme about SQL and capitalization and after a giggle I was like yeah I even fix other people&#x27;s queries by capitalizing everything. It doesn&#x27;t matter as far as I know so why do we all do it lol</p>
+<p><a href="https://www.reddit.com/r/SQL/comments/1yh1l8q/why_do_we_all_do_caps/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I made a game where SQL queries become animated factories</title>
+      <link>https://www.reddit.com/r/SQL/comments/1yot8ag/i_made_a_game_where_sql_queries_become_animated/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SQL/comments/1yot8ag/i_made_a_game_where_sql_queries_become_animated/</guid>
+      <comments>https://www.reddit.com/r/SQL/comments/1yot8ag/i_made_a_game_where_sql_queries_become_animated/</comments>
+      <pubDate>Sat, 19 Dec 2026 17:41:25 +0000</pubDate>
+      <dc:creator>u/Otherwise-Rip-9842</dc:creator>
+      <category>Discussion</category>
+      <description>I made a game where SQL queries become animated factories</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/mg4jmu34zj8i1.gif" alt="I made a game where SQL queries become animated factories"></p>
+<p><a href="https://www.reddit.com/r/SQL/comments/1yot8ag/i_made_a_game_where_sql_queries_become_animated/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/mg4jmu34zj8i1.gif" length="0" type="image/gif"/>
+      <media:content url="https://i.redd.it/mg4jmu34zj8i1.gif" medium="image" type="image/gif"/>
+      <media:thumbnail url="https://i.redd.it/mg4jmu34zj8i1.gif"/>
+    </item>
+    <item>
+      <title>Teaching relational modeling beyond 3-table tutorials: the 12-table MySQL 8.0 capstone schema I built (EER diagram)</title>
+      <link>https://www.reddit.com/r/SQL/comments/1ys0xd7/teaching_relational_modeling_beyond_3table/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SQL/comments/1ys0xd7/teaching_relational_modeling_beyond_3table/</guid>
+      <comments>https://www.reddit.com/r/SQL/comments/1ys0xd7/teaching_relational_modeling_beyond_3table/</comments>
+      <pubDate>Wed, 23 Dec 2026 18:48:13 +0000</pubDate>
+      <dc:creator>u/Ok_Lingonberry3239</dc:creator>
+      <category>MySQL</category>
+      <description>Teaching relational modeling beyond 3-table tutorials: the 12-table MySQL 8.0 capstone schema I built (EER diagram)</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/94cu32nbuc9i1.png" alt="Teaching relational modeling beyond 3-table tutorials: the 12-table MySQL 8.0 capstone schema I built (EER diagram)"></p>
+<p><a href="https://www.reddit.com/r/SQL/comments/1ys0xd7/teaching_relational_modeling_beyond_3table/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/94cu32nbuc9i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/94cu32nbuc9i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/94cu32nbuc9i1.png"/>
+    </item>
+    <item>
+      <title>How difficult is this question?</title>
+      <link>https://www.reddit.com/r/SQL/comments/1yq7day/how_difficult_is_this_question/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SQL/comments/1yq7day/how_difficult_is_this_question/</guid>
+      <comments>https://www.reddit.com/r/SQL/comments/1yq7day/how_difficult_is_this_question/</comments>
+      <pubDate>Mon, 21 Dec 2026 13:53:00 +0000</pubDate>
+      <dc:creator>u/DixGee</dc:creator>
+      <category>Discussion</category>
+      <description>Last week I was interviewed for a job and I was asked to write down a SQL query for this problem. There are 3 tables - employees, machines and schedules. Find the employees who have overlapping schedules on the same machines. The "employees" table has a foreign key in the "schedules" table called employeeId and the "machines" table has a fk in the "schedules" table called machineId. I went completely blank during the interview as I had never solved this kind of question before.</description>
+      <content:encoded><![CDATA[<p>Last week I was interviewed for a job and I was asked to write down a SQL query for this problem. There are 3 tables - employees, machines and schedules. Find the employees who have overlapping schedules on the same machines. The &quot;employees&quot; table has a foreign key in the &quot;schedules&quot; table called employeeId and the &quot;machines&quot; table has a fk in the &quot;schedules&quot; table called machineId. I went completely blank during the interview as I had never solved this kind of question before.</p>
+<p><a href="https://www.reddit.com/r/SQL/comments/1yq7day/how_difficult_is_this_question/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>wondering if anyone still writes raw SQL at work</title>
+      <link>https://www.reddit.com/r/SQL/comments/1yfh1o6/wondering_if_anyone_still_writes_raw_sql_at_work/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SQL/comments/1yfh1o6/wondering_if_anyone_still_writes_raw_sql_at_work/</guid>
+      <comments>https://www.reddit.com/r/SQL/comments/1yfh1o6/wondering_if_anyone_still_writes_raw_sql_at_work/</comments>
+      <pubDate>Mon, 07 Dec 2026 22:49:27 +0000</pubDate>
+      <dc:creator>u/New-Attorney6816</dc:creator>
+      <category>Discussion</category>
+      <description>Longtime lurker here. Anyone else stick with plain SQL over an ORM at work? I moved from QA to dev a year ago and our internal tools are mostly stored procs, and every job posting seems to want Entity Framework instead. Is raw SQL still a normal thing to lean on?</description>
+      <content:encoded><![CDATA[<p>Longtime lurker here. Anyone else stick with plain SQL over an ORM at work? I moved from QA to dev a year ago and our internal tools are mostly stored procs, and every job posting seems to want Entity Framework instead. Is raw SQL still a normal thing to lean on?</p>
+<p><a href="https://www.reddit.com/r/SQL/comments/1yfh1o6/wondering_if_anyone_still_writes_raw_sql_at_work/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Advanced SQL Server stuff makes sense when I read it and is gone a few weeks later</title>
+      <link>https://www.reddit.com/r/SQL/comments/1yklegl/advanced_sql_server_stuff_makes_sense_when_i_read/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SQL/comments/1yklegl/advanced_sql_server_stuff_makes_sense_when_i_read/</guid>
+      <comments>https://www.reddit.com/r/SQL/comments/1yklegl/advanced_sql_server_stuff_makes_sense_when_i_read/</comments>
+      <pubDate>Mon, 14 Dec 2026 12:08:05 +0000</pubDate>
+      <dc:creator>u/Unlikely_Try_9406</dc:creator>
+      <category>SQL Server</category>
+      <description>I build reports all day in ssrs off our sql server warehouse a while back I read up on isolation levels and I totally got it if someone asked me today have nothing its the same with covering indexes and recursive ctes I keep a page of notes that I never open what do you do to remember the deeper sql server stuff a month later ?Thanks so much</description>
+      <content:encoded><![CDATA[<p>I build reports all day in ssrs off our sql server warehouse a while back I read up on isolation levels and I totally got it if someone asked me today have nothing its the same with covering indexes and recursive ctes I keep a page of notes that I never open what do you do to remember the deeper sql server stuff a month later ?Thanks so much</p>
+<p><a href="https://www.reddit.com/r/SQL/comments/1yklegl/advanced_sql_server_stuff_makes_sense_when_i_read/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>recommendation for understanding concepts</title>
+      <link>https://www.reddit.com/r/SQL/comments/1yli7nv/recommendation_for_understanding_concepts/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SQL/comments/1yli7nv/recommendation_for_understanding_concepts/</guid>
+      <comments>https://www.reddit.com/r/SQL/comments/1yli7nv/recommendation_for_understanding_concepts/</comments>
+      <pubDate>Tue, 15 Dec 2026 14:55:16 +0000</pubDate>
+      <dc:creator>u/seeking_north</dc:creator>
+      <category>Discussion</category>
+      <description>I know little bit of sql like the beginner level. AI writes the code and my managers encourages it to do that.. now what I am looking for something like a course where I can understand SQL, and data modelling etc all the major concepts related to data analysis i can understand it.</description>
+      <content:encoded><![CDATA[<p>I know little bit of sql like the beginner level. AI writes the code and my managers encourages it to do that.. now what I am looking for something like a course where I can understand SQL, and data modelling etc all the major concepts related to data analysis i can understand it.</p>
+<p><a href="https://www.reddit.com/r/SQL/comments/1yli7nv/recommendation_for_understanding_concepts/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Postgres extension that speeds up LIKE '%text%' and ILIKE</title>
+      <link>https://www.reddit.com/r/SQL/comments/1yy126d/postgres_extension_that_speeds_up_like_text_and/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/SQL/comments/1yy126d/postgres_extension_that_speeds_up_like_text_and/</guid>
+      <comments>https://www.reddit.com/r/SQL/comments/1yy126d/postgres_extension_that_speeds_up_like_text_and/</comments>
+      <pubDate>Thu, 31 Dec 2026 10:35:09 +0000</pubDate>
+      <dc:creator>u/Global-Apartment-872</dc:creator>
+      <category>PostgreSQL</category>
+      <description>A Postgres index that makes LIKE '%text%' and ILIKE '%text%' fast.
+
+CREATE EXTENSION pg_fmindex;CREATE INDEX ON reviews USING fmindex (body);
+
+SELECT * FROM reviews WHERE body ILIKE '%waste of time%';
+
+The usual answer is pg_trgm. It breaks text into 3-letter pieces, finds every row that contains all the pieces of your search, then reads those rows to see whether they really match. For phrases, common letters or long documents, that means reading a lot of rows for nothing.
+
+pg_fmindex looks up the whole search text at once, using a structure called an FM-index, so it goes straight to the rows that match. One index serves LIKE, ILIKE and =.
+
+50,000 movie reviews, median time, pg_trgm (GIN) vs pg_fmindex:
+
+ILIKE '%waste of time%': 119 ms vs 3.1 ms
+
+ILIKE '%waste of time%': 119 ms vs 3.1 ms
+
+LIKE '%waste of time%': 40 ms vs 2.5 ms
+
+LIKE '%waste of time%': 40 ms vs 2.5 ms
+
+LIKE '%popcorn%': 1.4 ms vs 1.5 ms
+
+LIKE '%popcorn%': 1.4 ms vs 1.5 ms
+
+It's a beta for Postgres 16-19. Feedback welcome!
+
+https://github.com/Vinnu124/pg_fmindex</description>
+      <content:encoded><![CDATA[<p>A Postgres index that makes LIKE &#x27;%text%&#x27; and ILIKE &#x27;%text%&#x27; fast.</p>
+<p>CREATE EXTENSION pg_fmindex;CREATE INDEX ON reviews USING fmindex (body);</p>
+<p>SELECT * FROM reviews WHERE body ILIKE &#x27;%waste of time%&#x27;;</p>
+<p>The usual answer is pg_trgm. It breaks text into 3-letter pieces, finds every row that contains all the pieces of your search, then reads those rows to see whether they really match. For phrases, common letters or long documents, that means reading a lot of rows for nothing.</p>
+<p>pg_fmindex looks up the whole search text at once, using a structure called an FM-index, so it goes straight to the rows that match. One index serves LIKE, ILIKE and =.</p>
+<p>50,000 movie reviews, median time, pg_trgm (GIN) vs pg_fmindex:</p>
+<p>ILIKE &#x27;%waste of time%&#x27;: 119 ms vs 3.1 ms</p>
+<p>ILIKE &#x27;%waste of time%&#x27;: 119 ms vs 3.1 ms</p>
+<p>LIKE &#x27;%waste of time%&#x27;: 40 ms vs 2.5 ms</p>
+<p>LIKE &#x27;%waste of time%&#x27;: 40 ms vs 2.5 ms</p>
+<p>LIKE &#x27;%popcorn%&#x27;: 1.4 ms vs 1.5 ms</p>
+<p>LIKE &#x27;%popcorn%&#x27;: 1.4 ms vs 1.5 ms</p>
+<p>It&#x27;s a beta for Postgres 16-19. Feedback welcome!</p>
+<p>https://github.com/Vinnu124/pg_fmindex</p>
+<p><a href="https://www.reddit.com/r/SQL/comments/1yy126d/postgres_extension_that_speeds_up_like_text_and/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

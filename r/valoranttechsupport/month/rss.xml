@@ -1,0 +1,422 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/ValorantTechSupport: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/ValorantTechSupport/top/?t=month</link>
+    <description>The highest-scoring posts on r/ValorantTechSupport over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/ValorantTechSupport</category>
+    <lastBuildDate>Sat, 02 Jan 2027 12:13:31 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/valoranttechsupport/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Any plans to bring Valorant and Vanguard to Linux?</title>
+      <link>https://www.reddit.com/r/ValorantTechSupport/comments/1ye8uuh/any_plans_to_bring_valorant_and_vanguard_to_linux/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ValorantTechSupport/comments/1ye8uuh/any_plans_to_bring_valorant_and_vanguard_to_linux/</guid>
+      <comments>https://www.reddit.com/r/ValorantTechSupport/comments/1ye8uuh/any_plans_to_bring_valorant_and_vanguard_to_linux/</comments>
+      <pubDate>Sun, 06 Dec 2026 12:22:03 +0000</pubDate>
+      <dc:creator>u/DarknessKinG</dc:creator>
+      <category>Technical Discussion</category>
+      <description>Epic has been making progress on Linux support for Easy Anti Cheat using security features like Secure Boot, TPM 2.0, signed kernels, and Kernel Lockdown. This makes it seem like Linux could eventually offer anti cheat security on par with Windows.
+
+Could Riot do something similar with Vanguard to bring Valorant to Linux without compromising anti cheat protection or competitive integrity?</description>
+      <content:encoded><![CDATA[<p>Epic has been making progress on Linux support for Easy Anti Cheat using security features like Secure Boot, TPM 2.0, signed kernels, and Kernel Lockdown. This makes it seem like Linux could eventually offer anti cheat security on par with Windows.</p>
+<p>Could Riot do something similar with Vanguard to bring Valorant to Linux without compromising anti cheat protection or competitive integrity?</p>
+<p><a href="https://www.reddit.com/r/ValorantTechSupport/comments/1ye8uuh/any_plans_to_bring_valorant_and_vanguard_to_linux/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Valorant server desync/clock drift caused by Vanguard on AM5/Asus mobos, Ryzen 7 9800x3d chips.</title>
+      <link>https://www.reddit.com/r/ValorantTechSupport/comments/1yyrxh3/valorant_server_desyncclock_drift_caused_by/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ValorantTechSupport/comments/1yyrxh3/valorant_server_desyncclock_drift_caused_by/</guid>
+      <comments>https://www.reddit.com/r/ValorantTechSupport/comments/1yyrxh3/valorant_server_desyncclock_drift_caused_by/</comments>
+      <pubDate>Fri, 01 Jan 2027 10:58:41 +0000</pubDate>
+      <dc:creator>u/DistantMemoryS4</dc:creator>
+      <category>Technical Discussion</category>
+      <description>Vanguard causes CPU game time stalls on round start, game start and whenever loading new agents in the range on AM5 boards and Ryzen 7 9800x3d chips.
+
+Vanguard is holding up the cpu because it pings the fTPM on 9800x3d chips which can cause hardware failures. This was proven to be true several months ago with no fix. The errors do not show up anymore in event viewer but the stalls continue and this causes clients to drift 200+ ms out of sync with the server.
+
+Symptoms include: headshots not registering, players moving extremely fast on your screen, being killed by people who don’t stop running on your screen, inputs being dropped by the server because it thinks you’re dead, dying behind walls. All of this is replicable and has been reproduced on a direct fiber connection to a riot edge router in Atlanta. The connection has 7ms stable ping, under 1ms rtt jitter, and an a+ buffer bloat score.
+
+The replay system shows an artificial ms discrepancy in the players ping throughout the match. The replay system shows double the latency of the players actual latency throughout the match as well as constant ping fluctuations irrespective of the player have under 1ms rtt jitter and no buffer bloat.
+
+This is caused by a vanguard conflict silently holding back packet receive rate and then bursting delayed player positions on the server timeline. This causes players to move abruptly fast while shooting and running with perfect accuracy. This also causes movement errors on the affected players client and causes accurate headshots while running, it also causes delayed kills and shots upwards of 100ms after the release of the fire button (left click) or any key it’s bound to.
+
+Frame rate capped or uncapped makes no difference.Anti-lag makes no difference.VSYNC makes no difference.Under-clock or overclock makes no difference.VPNs make no difference.
+
+A VPN was tested on an intentional 15ms route to a 7ms server. The VPN was turned off mid game. This caused a failed reconnection due to Vanguard snapshotting the players route. The player had to uninstall vanguard and clean local app data mid game, reinstall vanguard and restart their pc. Once reentering the game the player experienced zero server desync for the rest of the match on a new VPN route with 7ms.
+
+Further testing ensued. When switching routes before round three vanguard allowed successful reconnection however the desync continued.
+
+Restarting client with vanguard precheck enabled forces a vanguard restart. Upon entering the game the players desync vanished for exactly 60 seconds before returning for the rest of the game.
+
+This has been replicated across all game modes. Vanguard is causing client side clock drift from server timeline.
+
+Valorant isn’t the only game affected. This has been replicated in TFT and in League of Legends. The unknown vanguard conflict mirrors packet loss however there is no packet loss across any device owned by the player. The packets are being held back by Vanguard or Vanguard is stalling PCIE lanes or motherboard Ethernet controllers due to unknown conflicts.</description>
+      <content:encoded><![CDATA[<p>Vanguard causes CPU game time stalls on round start, game start and whenever loading new agents in the range on AM5 boards and Ryzen 7 9800x3d chips.</p>
+<p>Vanguard is holding up the cpu because it pings the fTPM on 9800x3d chips which can cause hardware failures. This was proven to be true several months ago with no fix. The errors do not show up anymore in event viewer but the stalls continue and this causes clients to drift 200+ ms out of sync with the server.</p>
+<p>Symptoms include: headshots not registering, players moving extremely fast on your screen, being killed by people who don’t stop running on your screen, inputs being dropped by the server because it thinks you’re dead, dying behind walls. All of this is replicable and has been reproduced on a direct fiber connection to a riot edge router in Atlanta. The connection has 7ms stable ping, under 1ms rtt jitter, and an a+ buffer bloat score.</p>
+<p>The replay system shows an artificial ms discrepancy in the players ping throughout the match. The replay system shows double the latency of the players actual latency throughout the match as well as constant ping fluctuations irrespective of the player have under 1ms rtt jitter and no buffer bloat.</p>
+<p>This is caused by a vanguard conflict silently holding back packet receive rate and then bursting delayed player positions on the server timeline. This causes players to move abruptly fast while shooting and running with perfect accuracy. This also causes movement errors on the affected players client and causes accurate headshots while running, it also causes delayed kills and shots upwards of 100ms after the release of the fire button (left click) or any key it’s bound to.</p>
+<p>Frame rate capped or uncapped makes no difference.Anti-lag makes no difference.VSYNC makes no difference.Under-clock or overclock makes no difference.VPNs make no difference.</p>
+<p>A VPN was tested on an intentional 15ms route to a 7ms server. The VPN was turned off mid game. This caused a failed reconnection due to Vanguard snapshotting the players route. The player had to uninstall vanguard and clean local app data mid game, reinstall vanguard and restart their pc. Once reentering the game the player experienced zero server desync for the rest of the match on a new VPN route with 7ms.</p>
+<p>Further testing ensued. When switching routes before round three vanguard allowed successful reconnection however the desync continued.</p>
+<p>Restarting client with vanguard precheck enabled forces a vanguard restart. Upon entering the game the players desync vanished for exactly 60 seconds before returning for the rest of the game.</p>
+<p>This has been replicated across all game modes. Vanguard is causing client side clock drift from server timeline.</p>
+<p>Valorant isn’t the only game affected. This has been replicated in TFT and in League of Legends. The unknown vanguard conflict mirrors packet loss however there is no packet loss across any device owned by the player. The packets are being held back by Vanguard or Vanguard is stalling PCIE lanes or motherboard Ethernet controllers due to unknown conflicts.</p>
+<p><a href="https://www.reddit.com/r/ValorantTechSupport/comments/1yyrxh3/valorant_server_desyncclock_drift_caused_by/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Vanguard User-mode Service (vgc.exe) using 30–65% CPU  causing severe lag</title>
+      <link>https://www.reddit.com/r/ValorantTechSupport/comments/1ymf5pw/vanguard_usermode_service_vgcexe_using_3065_cpu/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ValorantTechSupport/comments/1ymf5pw/vanguard_usermode_service_vgcexe_using_3065_cpu/</guid>
+      <comments>https://www.reddit.com/r/ValorantTechSupport/comments/1ymf5pw/vanguard_usermode_service_vgcexe_using_3065_cpu/</comments>
+      <pubDate>Wed, 16 Dec 2026 17:22:50 +0000</pubDate>
+      <dc:creator>u/Qwentz</dc:creator>
+      <category>Technical Support Request</category>
+      <description>Hey everyone, I’m running into a weird performance issue with Riot Vanguard and could use some help.
+
+In the lobby, CPU usage isn't too bad, and when VALORANT is closed vgc.exe sits at 0%. However, while playing a match, Vanguard User-mode Service (vgc.exe) periodically spikes up to 40–60% CPU (while VALORANT itself is around 20–30%). Whenever those spikes happen, the game lags and stutters heavily, then vgc.exe drops back down to 10–20% CPU and the game becomes playable again until the next spike.
+
+What I’ve already tried (nothing fixed it):
+
+Closed all background apps, browsers, and overlays (including Blitz) — only Riot Client, Vanguard, and VALORANT running.
+
+Closed all background apps, browsers, and overlays (including Blitz) — only Riot Client, Vanguard, and VALORANT running.
+
+Restarted the vgc service and rebooted Windows.
+
+Restarted the vgc service and rebooted Windows.
+
+Completely uninstalled Vanguard, VALORANT, and Riot Client, then did a clean reinstall on an SSD.
+
+Completely uninstalled Vanguard, VALORANT, and Riot Client, then did a clean reinstall on an SSD.
+
+Set all in-game graphics settings to minimum.
+
+Set all in-game graphics settings to minimum.
+
+Has anyone experienced these periodic vgc.exe CPU spikes during matches? Any ideas on how to fix it?</description>
+      <content:encoded><![CDATA[<p>Hey everyone, I’m running into a weird performance issue with Riot Vanguard and could use some help.</p>
+<p>In the lobby, CPU usage isn&#x27;t too bad, and when VALORANT is closed vgc.exe sits at 0%. However, while playing a match, Vanguard User-mode Service (vgc.exe) periodically spikes up to 40–60% CPU (while VALORANT itself is around 20–30%). Whenever those spikes happen, the game lags and stutters heavily, then vgc.exe drops back down to 10–20% CPU and the game becomes playable again until the next spike.</p>
+<p>What I’ve already tried (nothing fixed it):</p>
+<p>Closed all background apps, browsers, and overlays (including Blitz) — only Riot Client, Vanguard, and VALORANT running.</p>
+<p>Closed all background apps, browsers, and overlays (including Blitz) — only Riot Client, Vanguard, and VALORANT running.</p>
+<p>Restarted the vgc service and rebooted Windows.</p>
+<p>Restarted the vgc service and rebooted Windows.</p>
+<p>Completely uninstalled Vanguard, VALORANT, and Riot Client, then did a clean reinstall on an SSD.</p>
+<p>Completely uninstalled Vanguard, VALORANT, and Riot Client, then did a clean reinstall on an SSD.</p>
+<p>Set all in-game graphics settings to minimum.</p>
+<p>Set all in-game graphics settings to minimum.</p>
+<p>Has anyone experienced these periodic vgc.exe CPU spikes during matches? Any ideas on how to fix it?</p>
+<p><a href="https://www.reddit.com/r/ValorantTechSupport/comments/1ymf5pw/vanguard_usermode_service_vgcexe_using_3065_cpu/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ive tried literally everything. how do i fix the micro stutters. 150$ to whoever finds a fix</title>
+      <link>https://www.reddit.com/r/ValorantTechSupport/comments/1ypxyh4/ive_tried_literally_everything_how_do_i_fix_the/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ValorantTechSupport/comments/1ypxyh4/ive_tried_literally_everything_how_do_i_fix_the/</guid>
+      <comments>https://www.reddit.com/r/ValorantTechSupport/comments/1ypxyh4/ive_tried_literally_everything_how_do_i_fix_the/</comments>
+      <pubDate>Mon, 21 Dec 2026 04:34:35 +0000</pubDate>
+      <dc:creator>u/No-Citron5628</dc:creator>
+      <category>Technical Support Request</category>
+      <description>Everytime someone swings me, i teleport and its seriously making the game unplayable. Ive tried Ethernet, Ive disabled family controller, ive adjusted my bios, ive adjusted memory allotment, ive cleared my shader cache, ive updated all my drivers.the only fix ive found is factory resetting my PC, and it only works for  about 2 days
+
+here is a video for reference https://imgur.com/a/orVVZW4</description>
+      <content:encoded><![CDATA[<p>Everytime someone swings me, i teleport and its seriously making the game unplayable. Ive tried Ethernet, Ive disabled family controller, ive adjusted my bios, ive adjusted memory allotment, ive cleared my shader cache, ive updated all my drivers.the only fix ive found is factory resetting my PC, and it only works for  about 2 days</p>
+<p>here is a video for reference https://imgur.com/a/orVVZW4</p>
+<p><a href="https://www.reddit.com/r/ValorantTechSupport/comments/1ypxyh4/ive_tried_literally_everything_how_do_i_fix_the/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Valorant suddenly started micro-stuttering after patch 13.11 and a Windows update (ran fine for 3 years)</title>
+      <link>https://www.reddit.com/r/ValorantTechSupport/comments/1ygd30u/valorant_suddenly_started_microstuttering_after/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ValorantTechSupport/comments/1ygd30u/valorant_suddenly_started_microstuttering_after/</guid>
+      <comments>https://www.reddit.com/r/ValorantTechSupport/comments/1ygd30u/valorant_suddenly_started_microstuttering_after/</comments>
+      <pubDate>Wed, 09 Dec 2026 00:41:54 +0000</pubDate>
+      <dc:creator>u/Torle_</dc:creator>
+      <category>Technical Support Request</category>
+      <description>Hey, I've been playing Valorant for the past 3 years with zero issues, but recently—right after patch 13.11 and a Windows update—I started getting really annoying micro-stutters. It gets noticeably worse when there are more enemies around or a lot of stuff happening on screen.
+
+I've pretty much tried everything at this point (updating drivers, changing settings, reinstalling Vanguard, etc.). Earlier, clearing the cache and running Valorant as administrator actually fixed it, but it only lasted for one game and then went right back to stuttering.
+
+Also, it's definitely not my internet—I have good ping (around 22ms) and 0% packet loss. I've seen that fix about disabling the Realtek network adapter, but I play on wired Ethernet so I can't do that, and updating the Realtek driver didn't help either.
+
+My specs:
+
+CPU: AMD Ryzen 3 1200
+
+GPU: NVIDIA GeForce RTX 3060 12GB
+
+RAM: 16GB
+
+Motherboard: MSI A320M-A PRO MAX
+
+BIOS: v2.80 (2020)
+
+OS: Windows 11
+
+Has anyone else been having this issue since the new patch or Windows update? Any idea how to fix it?
+
+Could this caused by the outdated motherboard ?</description>
+      <content:encoded><![CDATA[<p>Hey, I&#x27;ve been playing Valorant for the past 3 years with zero issues, but recently—right after patch 13.11 and a Windows update—I started getting really annoying micro-stutters. It gets noticeably worse when there are more enemies around or a lot of stuff happening on screen.</p>
+<p>I&#x27;ve pretty much tried everything at this point (updating drivers, changing settings, reinstalling Vanguard, etc.). Earlier, clearing the cache and running Valorant as administrator actually fixed it, but it only lasted for one game and then went right back to stuttering.</p>
+<p>Also, it&#x27;s definitely not my internet—I have good ping (around 22ms) and 0% packet loss. I&#x27;ve seen that fix about disabling the Realtek network adapter, but I play on wired Ethernet so I can&#x27;t do that, and updating the Realtek driver didn&#x27;t help either.</p>
+<p>My specs:</p>
+<p>CPU: AMD Ryzen 3 1200</p>
+<p>GPU: NVIDIA GeForce RTX 3060 12GB</p>
+<p>RAM: 16GB</p>
+<p>Motherboard: MSI A320M-A PRO MAX</p>
+<p>BIOS: v2.80 (2020)</p>
+<p>OS: Windows 11</p>
+<p>Has anyone else been having this issue since the new patch or Windows update? Any idea how to fix it?</p>
+<p>Could this caused by the outdated motherboard ?</p>
+<p><a href="https://www.reddit.com/r/ValorantTechSupport/comments/1ygd30u/valorant_suddenly_started_microstuttering_after/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Valorant is suttering consistently.</title>
+      <link>https://www.reddit.com/r/ValorantTechSupport/comments/1ypun92/valorant_is_suttering_consistently/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ValorantTechSupport/comments/1ypun92/valorant_is_suttering_consistently/</guid>
+      <comments>https://www.reddit.com/r/ValorantTechSupport/comments/1ypun92/valorant_is_suttering_consistently/</comments>
+      <pubDate>Mon, 21 Dec 2026 01:36:56 +0000</pubDate>
+      <dc:creator>u/Swimming-Version8342</dc:creator>
+      <category>Technical Support Request</category>
+      <description>I have ran valorant and riotgames as administrator, I have always switched between full screen, windowed, and windowed full-screen, i have rx9060xt 16gb 9800x3d and 32gb ddr5 ram and I have discord and other things closed I'm not sure if it has to do something with the amd adrenaline app, and after 20 seconds of joining the shooting range it starts to stutter consistently. I also have everything on low setting and have the frame rate locked to 180 which is my monitor and it say i get over 1000 fps. What's your guys thoughts? I can add a video but I'm not sure how.</description>
+      <content:encoded><![CDATA[<p>I have ran valorant and riotgames as administrator, I have always switched between full screen, windowed, and windowed full-screen, i have rx9060xt 16gb 9800x3d and 32gb ddr5 ram and I have discord and other things closed I&#x27;m not sure if it has to do something with the amd adrenaline app, and after 20 seconds of joining the shooting range it starts to stutter consistently. I also have everything on low setting and have the frame rate locked to 180 which is my monitor and it say i get over 1000 fps. What&#x27;s your guys thoughts? I can add a video but I&#x27;m not sure how.</p>
+<p><a href="https://www.reddit.com/r/ValorantTechSupport/comments/1ypun92/valorant_is_suttering_consistently/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Fix] Whole PC hard-freezes 20 sec to 2 min after launching Valorant (MSI B650 / Ryzen 7000 / RTX 40) - BIOS update fixed it</title>
+      <link>https://www.reddit.com/r/ValorantTechSupport/comments/1yps3vy/fix_whole_pc_hardfreezes_20_sec_to_2_min_after/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ValorantTechSupport/comments/1yps3vy/fix_whole_pc_hardfreezes_20_sec_to_2_min_after/</guid>
+      <comments>https://www.reddit.com/r/ValorantTechSupport/comments/1yps3vy/fix_whole_pc_hardfreezes_20_sec_to_2_min_after/</comments>
+      <pubDate>Sun, 20 Dec 2026 23:30:57 +0000</pubDate>
+      <dc:creator>u/bstutt</dc:creator>
+      <category>Technical Solution</category>
+      <description>Posting this because I've now seen a couple of other reports that match mine, and it took me days to find the fix.
+
+**The problem**
+
+- Entire PC freezes 20 seconds to 2 minutes after launching Valorant, usually on the loading screen or in the main menu
+
+- All monitors frozen, no mouse, no audio, Ctrl+Alt+Del does nothing. Only holding the power button works
+
+- No blue screen, no crash dump, no Vanguard error message
+
+- Every other game runs fine
+
+- It started after a Vanguard update in late November and then happened on every single launch
+
+**My setup**
+
+- MSI MAG B650 Tomahawk WiFi
+
+- Ryzen 7 7800X3D
+
+- RTX 4070 Ti SUPER
+
+- 32 GB DDR5
+
+- Windows 11, with Secure Boot, TPM, VBS/HVCI and IOMMU all enabled and passing in the Vanguard tray panel
+
+**How to tell if you have the same thing**
+
+- Event Viewer &gt; Windows Logs &gt; System shows Kernel-Power Event ID 41 after each forced restart, with BugcheckCode 0
+
+- No minidump in C:\Windows\Minidump
+
+- You may also see nvlddmkm Event ID 14 or 153 from earlier freezes
+
+- Mine often had "The vgc service terminated with the following error: Incorrect function" right as the game launched
+
+**What did NOT fix it**
+
+- Reinstalling Vanguard
+
+- Upgrading Windows to a newer version
+
+- Updating the NVIDIA driver
+
+- DISM and sfc /scannow
+
+- A clean boot with all non-Microsoft services and startup apps disabled
+
+- Uninstalling MSI Center / Mystic Light, Overwolf and Ryzen Master
+
+- Shutting down WSL2 and Docker
+
+- Riot Support's standard steps (still waiting on an escalation)
+
+**What fixed it**
+
+Updating the motherboard BIOS. I went from 1.R3 to 1.R4 on my board; the release notes list AGESA PI 1.3.0.1f Patch A. The very first launch after the update I got into a match, and it hasn't frozen since.
+
+I turned off hardware-accelerated GPU scheduling at the same time, then turned it back on afterwards and Valorant still works, so the BIOS was the fix.
+
+**If you want to try it**
+
+- Get the latest BIOS for your exact board from the manufacturer's support page
+
+- Flash it with the board's built-in tool (M-Flash on MSI) from a FAT32 USB stick, and don't cut power during the flash
+
+- The update resets BIOS settings. Afterwards turn EXPO/XMP back on and confirm Secure Boot, fTPM and IOMMU are enabled, since Vanguard checks them
+
+- If you use BitLocker or device encryption, save your recovery key first
+
+- The first boot afterwards can sit on a black screen for a few minutes while memory retrains. Leave it alone
+
+**Caveats**
+
+I've only had a few sessions since the update, and I can only speak for my own board. But the other report I found was also an MSI B650 board with a Ryzen 7000 CPU and an RTX 4070 SUPER, so if you're on a similar AM5 setup and nothing else has worked, check your BIOS version before you reinstall Windows.
+
+If this fixes it for you (or doesn't), please comment with your board and BIOS version so others can compare.</description>
+      <content:encoded><![CDATA[<p>Posting this because I&#x27;ve now seen a couple of other reports that match mine, and it took me days to find the fix.</p>
+<p>**The problem**</p>
+<p>- Entire PC freezes 20 seconds to 2 minutes after launching Valorant, usually on the loading screen or in the main menu</p>
+<p>- All monitors frozen, no mouse, no audio, Ctrl+Alt+Del does nothing. Only holding the power button works</p>
+<p>- No blue screen, no crash dump, no Vanguard error message</p>
+<p>- Every other game runs fine</p>
+<p>- It started after a Vanguard update in late November and then happened on every single launch</p>
+<p>**My setup**</p>
+<p>- MSI MAG B650 Tomahawk WiFi</p>
+<p>- Ryzen 7 7800X3D</p>
+<p>- RTX 4070 Ti SUPER</p>
+<p>- 32 GB DDR5</p>
+<p>- Windows 11, with Secure Boot, TPM, VBS/HVCI and IOMMU all enabled and passing in the Vanguard tray panel</p>
+<p>**How to tell if you have the same thing**</p>
+<p>- Event Viewer &gt; Windows Logs &gt; System shows Kernel-Power Event ID 41 after each forced restart, with BugcheckCode 0</p>
+<p>- No minidump in C:\Windows\Minidump</p>
+<p>- You may also see nvlddmkm Event ID 14 or 153 from earlier freezes</p>
+<p>- Mine often had &quot;The vgc service terminated with the following error: Incorrect function&quot; right as the game launched</p>
+<p>**What did NOT fix it**</p>
+<p>- Reinstalling Vanguard</p>
+<p>- Upgrading Windows to a newer version</p>
+<p>- Updating the NVIDIA driver</p>
+<p>- DISM and sfc /scannow</p>
+<p>- A clean boot with all non-Microsoft services and startup apps disabled</p>
+<p>- Uninstalling MSI Center / Mystic Light, Overwolf and Ryzen Master</p>
+<p>- Shutting down WSL2 and Docker</p>
+<p>- Riot Support&#x27;s standard steps (still waiting on an escalation)</p>
+<p>**What fixed it**</p>
+<p>Updating the motherboard BIOS. I went from 1.R3 to 1.R4 on my board; the release notes list AGESA PI 1.3.0.1f Patch A. The very first launch after the update I got into a match, and it hasn&#x27;t frozen since.</p>
+<p>I turned off hardware-accelerated GPU scheduling at the same time, then turned it back on afterwards and Valorant still works, so the BIOS was the fix.</p>
+<p>**If you want to try it**</p>
+<p>- Get the latest BIOS for your exact board from the manufacturer&#x27;s support page</p>
+<p>- Flash it with the board&#x27;s built-in tool (M-Flash on MSI) from a FAT32 USB stick, and don&#x27;t cut power during the flash</p>
+<p>- The update resets BIOS settings. Afterwards turn EXPO/XMP back on and confirm Secure Boot, fTPM and IOMMU are enabled, since Vanguard checks them</p>
+<p>- If you use BitLocker or device encryption, save your recovery key first</p>
+<p>- The first boot afterwards can sit on a black screen for a few minutes while memory retrains. Leave it alone</p>
+<p>**Caveats**</p>
+<p>I&#x27;ve only had a few sessions since the update, and I can only speak for my own board. But the other report I found was also an MSI B650 board with a Ryzen 7000 CPU and an RTX 4070 SUPER, so if you&#x27;re on a similar AM5 setup and nothing else has worked, check your BIOS version before you reinstall Windows.</p>
+<p>If this fixes it for you (or doesn&#x27;t), please comment with your board and BIOS version so others can compare.</p>
+<p><a href="https://www.reddit.com/r/ValorantTechSupport/comments/1yps3vy/fix_whole_pc_hardfreezes_20_sec_to_2_min_after/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Anyone else getting stutters during fights?</title>
+      <link>https://www.reddit.com/r/ValorantTechSupport/comments/1yynm87/anyone_else_getting_stutters_during_fights/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ValorantTechSupport/comments/1yynm87/anyone_else_getting_stutters_during_fights/</guid>
+      <comments>https://www.reddit.com/r/ValorantTechSupport/comments/1yynm87/anyone_else_getting_stutters_during_fights/</comments>
+      <pubDate>Fri, 01 Jan 2027 06:12:23 +0000</pubDate>
+      <dc:creator>u/tomlinc3</dc:creator>
+      <category>Technical Support Request</category>
+      <description>I seem to get weird stutters sometimes when an enemy appears on my screen. My text chat is also delayed by a second, which may or may not be related to the stuttering.
+
+No issues whatsoever when I play CS2 so no idea why it only happens in Val. Anyone else getting stutters only in Valorant?</description>
+      <content:encoded><![CDATA[<p>I seem to get weird stutters sometimes when an enemy appears on my screen. My text chat is also delayed by a second, which may or may not be related to the stuttering.</p>
+<p>No issues whatsoever when I play CS2 so no idea why it only happens in Val. Anyone else getting stutters only in Valorant?</p>
+<p><a href="https://www.reddit.com/r/ValorantTechSupport/comments/1yynm87/anyone_else_getting_stutters_during_fights/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Valorant stutters at 240 FPS on a 7800X3D + RX 9060 XT. Frame time spikes from 4 ms to ~110 ms</title>
+      <link>https://www.reddit.com/r/ValorantTechSupport/comments/1yp266j/valorant_stutters_at_240_fps_on_a_7800x3d_rx_9060/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ValorantTechSupport/comments/1yp266j/valorant_stutters_at_240_fps_on_a_7800x3d_rx_9060/</guid>
+      <comments>https://www.reddit.com/r/ValorantTechSupport/comments/1yp266j/valorant_stutters_at_240_fps_on_a_7800x3d_rx_9060/</comments>
+      <pubDate>Sun, 20 Dec 2026 00:43:40 +0000</pubDate>
+      <dc:creator>u/Chemical-Bathroom396</dc:creator>
+      <category>Technical Support Request</category>
+      <description>Hey, I keep getting split-second freezes in Valorant, even when I’m standing still. The FPS counter usually sits around 240. I caught one hitch on the Total Frame Time graph where it jumped from about 4.2 ms to 110 ms. My ping was around 19 ms with 0% packet loss.
+
+My setupRyzen 7 7800X3D, Radeon RX 9060 XT 16 GB, 32 GB DDR5 rated for 6000 MT/s, Gigabyte B650M Gaming WiFi, Windows 11, and a 1080p Lenovo Legion monitor.
+
+What I’ve tried so far
+
+Switched from Wi-Fi to Ethernet. That fixed my packet loss and stabilized my ping, but the stutter continued.
+
+Switched from Wi-Fi to Ethernet. That fixed my packet loss and stabilized my ping, but the stutter continued.
+
+Disabled EXPO in BIOS. I still got the hitch with it off.
+
+Disabled EXPO in BIOS. I still got the hitch with it off.
+
+Played with Medal fully closed. I still caught a frame-time spike.
+
+Played with Medal fully closed. I still caught a frame-time spike.
+
+Connected the monitor directly to the RX 9060 XT and set Valorant’s Windows GPU preference to High Performance (RX 9060 XT).
+
+Connected the monitor directly to the RX 9060 XT and set Valorant’s Windows GPU preference to High Performance (RX 9060 XT).
+
+Tested a 240 FPS cap with VSync off. I also disabled Radeon Super Resolution. The Adrenalin in-game overlay was already off.
+
+Tested a 240 FPS cap with VSync off. I also disabled Radeon Super Resolution. The Adrenalin in-game overlay was already off.
+
+Tried Windowed and Windowed Fullscreen, and tested Windows’ Optimizations for windowed games both on and off. Exclusive fullscreen previously froze the picture while I could still hear the game.
+
+Tried Windowed and Windowed Fullscreen, and tested Windows’ Optimizations for windowed games both on and off. Exclusive fullscreen previously froze the picture while I could still hear the game.
+
+Has anyone with a similar setup tracked down spikes like this? What helped you identify the cause, and what actually fixed it?</description>
+      <content:encoded><![CDATA[<p>Hey, I keep getting split-second freezes in Valorant, even when I’m standing still. The FPS counter usually sits around 240. I caught one hitch on the Total Frame Time graph where it jumped from about 4.2 ms to 110 ms. My ping was around 19 ms with 0% packet loss.</p>
+<p>My setupRyzen 7 7800X3D, Radeon RX 9060 XT 16 GB, 32 GB DDR5 rated for 6000 MT/s, Gigabyte B650M Gaming WiFi, Windows 11, and a 1080p Lenovo Legion monitor.</p>
+<p>What I’ve tried so far</p>
+<p>Switched from Wi-Fi to Ethernet. That fixed my packet loss and stabilized my ping, but the stutter continued.</p>
+<p>Switched from Wi-Fi to Ethernet. That fixed my packet loss and stabilized my ping, but the stutter continued.</p>
+<p>Disabled EXPO in BIOS. I still got the hitch with it off.</p>
+<p>Disabled EXPO in BIOS. I still got the hitch with it off.</p>
+<p>Played with Medal fully closed. I still caught a frame-time spike.</p>
+<p>Played with Medal fully closed. I still caught a frame-time spike.</p>
+<p>Connected the monitor directly to the RX 9060 XT and set Valorant’s Windows GPU preference to High Performance (RX 9060 XT).</p>
+<p>Connected the monitor directly to the RX 9060 XT and set Valorant’s Windows GPU preference to High Performance (RX 9060 XT).</p>
+<p>Tested a 240 FPS cap with VSync off. I also disabled Radeon Super Resolution. The Adrenalin in-game overlay was already off.</p>
+<p>Tested a 240 FPS cap with VSync off. I also disabled Radeon Super Resolution. The Adrenalin in-game overlay was already off.</p>
+<p>Tried Windowed and Windowed Fullscreen, and tested Windows’ Optimizations for windowed games both on and off. Exclusive fullscreen previously froze the picture while I could still hear the game.</p>
+<p>Tried Windowed and Windowed Fullscreen, and tested Windows’ Optimizations for windowed games both on and off. Exclusive fullscreen previously froze the picture while I could still hear the game.</p>
+<p>Has anyone with a similar setup tracked down spikes like this? What helped you identify the cause, and what actually fixed it?</p>
+<p><a href="https://www.reddit.com/r/ValorantTechSupport/comments/1yp266j/valorant_stutters_at_240_fps_on_a_7800x3d_rx_9060/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Reinstalling Valorant after a year was the worst decision I could have made.</title>
+      <link>https://www.reddit.com/r/ValorantTechSupport/comments/1ylocmb/reinstalling_valorant_after_a_year_was_the_worst/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ValorantTechSupport/comments/1ylocmb/reinstalling_valorant_after_a_year_was_the_worst/</guid>
+      <comments>https://www.reddit.com/r/ValorantTechSupport/comments/1ylocmb/reinstalling_valorant_after_a_year_was_the_worst/</comments>
+      <pubDate>Tue, 15 Dec 2026 19:02:15 +0000</pubDate>
+      <dc:creator>u/ZXABVR</dc:creator>
+      <category>Technical Discussion</category>
+      <description>I just reinstalled Valorant after a year away, and holy shit, what a terrible experience.
+
+Every time I tried to launch the game, my monitor would suddenly lose signal. No image, absolutely nothing. Then my entire PC would restart.
+
+And that's not even the worst part: after rebooting, Windows had reset my monitor's refresh rate to 60Hz, and I couldn't even open AMD Adrenalin because I kept getting an error.
+
+For context, I'm running an RX 7600, and my PC has NEVER had random restarts with any other game. I can play other demanding titles without a single issue.
+
+I'm not saying Vanguard is definitely responsible, but the timing is VERY suspicious. (I KNOW THIS IS ALL VANGUARD'S FAULT).
+
+How is a game supposed to be enjoyable when launching it feels like a hardware stress test? (Literally, every time my PC restarted and I opened Task Manager, my CPU usage was at 100%).
+
+At this point, I'm uninstalling it again. WHAT A FUCKING SHIT GAME. (FUCKING SHIT RIOT GAMES)
+
+After uninstalling both Valorant and Vanguard, my PC is working perfectly again. No more issues.</description>
+      <content:encoded><![CDATA[<p>I just reinstalled Valorant after a year away, and holy shit, what a terrible experience.</p>
+<p>Every time I tried to launch the game, my monitor would suddenly lose signal. No image, absolutely nothing. Then my entire PC would restart.</p>
+<p>And that&#x27;s not even the worst part: after rebooting, Windows had reset my monitor&#x27;s refresh rate to 60Hz, and I couldn&#x27;t even open AMD Adrenalin because I kept getting an error.</p>
+<p>For context, I&#x27;m running an RX 7600, and my PC has NEVER had random restarts with any other game. I can play other demanding titles without a single issue.</p>
+<p>I&#x27;m not saying Vanguard is definitely responsible, but the timing is VERY suspicious. (I KNOW THIS IS ALL VANGUARD&#x27;S FAULT).</p>
+<p>How is a game supposed to be enjoyable when launching it feels like a hardware stress test? (Literally, every time my PC restarted and I opened Task Manager, my CPU usage was at 100%).</p>
+<p>At this point, I&#x27;m uninstalling it again. WHAT A FUCKING SHIT GAME. (FUCKING SHIT RIOT GAMES)</p>
+<p>After uninstalling both Valorant and Vanguard, my PC is working perfectly again. No more issues.</p>
+<p><a href="https://www.reddit.com/r/ValorantTechSupport/comments/1ylocmb/reinstalling_valorant_after_a_year_was_the_worst/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

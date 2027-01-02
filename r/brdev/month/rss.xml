@@ -1,0 +1,400 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/brdev: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/brdev/top/?t=month</link>
+    <description>The highest-scoring posts on r/brdev over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/brdev</category>
+    <lastBuildDate>Sat, 02 Jan 2027 19:47:26 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/brdev/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Bilionário co-founder da Anthropic diz pra pessoas descansarem bem no Natal, pois em 2027 as coisas vão ficar 10 vezes pior graças à IA</title>
+      <link>https://www.reddit.com/r/brdev/comments/1ype5my/bilionário_cofounder_da_anthropic_diz_pra_pessoas/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/brdev/comments/1ype5my/bilionário_cofounder_da_anthropic_diz_pra_pessoas/</guid>
+      <comments>https://www.reddit.com/r/brdev/comments/1ype5my/bilionário_cofounder_da_anthropic_diz_pra_pessoas/</comments>
+      <pubDate>Sun, 20 Dec 2026 12:55:02 +0000</pubDate>
+      <dc:creator>u/lghtdev</dc:creator>
+      <category>Carreira</category>
+      <description>Bilionário co-founder da Anthropic diz pra pessoas descansarem bem no Natal, pois em 2027 as coisas vão ficar 10 vezes pior graças à IA</description>
+      <content:encoded><![CDATA[<p><a href="https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/">fortune.com</a></p>
+<p><a href="https://www.reddit.com/r/brdev/comments/1ype5my/bilionário_cofounder_da_anthropic_diz_pra_pessoas/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>md5("240610708") == md5("QNKCDZO") retorna true em PHP.</title>
+      <link>https://www.reddit.com/r/brdev/comments/1yo83yg/md5240610708_md5qnkcdzo_retorna_true_em_php/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/brdev/comments/1yo83yg/md5240610708_md5qnkcdzo_retorna_true_em_php/</guid>
+      <comments>https://www.reddit.com/r/brdev/comments/1yo83yg/md5240610708_md5qnkcdzo_retorna_true_em_php/</comments>
+      <pubDate>Fri, 18 Dec 2026 22:28:55 +0000</pubDate>
+      <dc:creator>u/asasdodesconto</dc:creator>
+      <category>Conteudo Didático</category>
+      <description>Uma curiosidade bizarra do PHP que pode passar despercebida:
+
+md5("240610708") == md5("QNKCDZO"); // true
+
+Como essas duas strings completamente diferentes geram o mesmo resultado?
+
+Na verdade, os hashes são diferentes:
+
+0e462097431906509019562988736854
+0e830400451993494058024219903391
+
+O detalhe é que ambos começam com 0e e o restante contém apenas números.
+
+Quando usamos ==, o PHP interpreta esses valores como números em notação científica. E os dois acabam sendo interpretados como zero.
+
+Por isso a comparação retorna true.
+
+Agora imagine encontrar isso em um sistema de login que compara hashes usando ==. Dependendo da implementação, isso pode permitir autenticar com uma senha diferente da original.
+
+Um simples == em vez de === pode fazer uma diferença enorme.
+
+Sei que quase ninguém usa mais MD5 com esse próposito hoje em dia, mesmo assim achei legal compartilhar. Pessoalmente eu não sabia desse comportamento.
+
+Fonte: https://x.com/_ENKl/status/2134033197138633078</description>
+      <content:encoded><![CDATA[<p>Uma curiosidade bizarra do PHP que pode passar despercebida:</p>
+<p>md5(&quot;240610708&quot;) == md5(&quot;QNKCDZO&quot;); // true</p>
+<p>Como essas duas strings completamente diferentes geram o mesmo resultado?</p>
+<p>Na verdade, os hashes são diferentes:</p>
+<p>0e462097431906509019562988736854
+0e830400451993494058024219903391</p>
+<p>O detalhe é que ambos começam com 0e e o restante contém apenas números.</p>
+<p>Quando usamos ==, o PHP interpreta esses valores como números em notação científica. E os dois acabam sendo interpretados como zero.</p>
+<p>Por isso a comparação retorna true.</p>
+<p>Agora imagine encontrar isso em um sistema de login que compara hashes usando ==. Dependendo da implementação, isso pode permitir autenticar com uma senha diferente da original.</p>
+<p>Um simples == em vez de === pode fazer uma diferença enorme.</p>
+<p>Sei que quase ninguém usa mais MD5 com esse próposito hoje em dia, mesmo assim achei legal compartilhar. Pessoalmente eu não sabia desse comportamento.</p>
+<p>Fonte: https://x.com/_ENKl/status/2134033197138633078</p>
+<p><a href="https://www.reddit.com/r/brdev/comments/1yo83yg/md5240610708_md5qnkcdzo_retorna_true_em_php/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Coitado de quem não acompanha o AI slop de perto</title>
+      <link>https://www.reddit.com/r/brdev/comments/1yxtcnq/coitado_de_quem_não_acompanha_o_ai_slop_de_perto/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/brdev/comments/1yxtcnq/coitado_de_quem_não_acompanha_o_ai_slop_de_perto/</guid>
+      <comments>https://www.reddit.com/r/brdev/comments/1yxtcnq/coitado_de_quem_não_acompanha_o_ai_slop_de_perto/</comments>
+      <pubDate>Thu, 31 Dec 2026 03:08:11 +0000</pubDate>
+      <dc:creator>u/hegardian</dc:creator>
+      <category>Meu relato</category>
+      <description>Pessoal, na minha visão, infelizmente é o que o título diz
+
+Trabalho como dev senior e às vezes recebo convite de consultorias para um extra, geralmente projetos rapidos. Recebi um convite para dar um apoio para terminar algumas aplicações para um cliente, era um grupo de lojas de departamento, tava precisando da grana e aceitei
+
+Quando entrei estranhei que os tickets que descreviam as tasks tinham muita cara de requisitos vibe coded, até aí tudo bem, nos tempos de hoje se funcionar tá tudo certo
+
+O problema começou quando as aplicações que já estavam em produção começaram a oscilar, uma hora funcionava direito e outra não. O cliente rodava aplicações em locais externos, com acesso por VPN e começaram a culpar a conexão e outros fatores de infra local
+
+Eu não era o primeiro acionado por ser novo no time, então só cuidava de novas features para adiantar o projeto para terminar logo conforme tinham me pedido. Apesar disso, sou curioso e fui dar uma investigada, comecei a ver os repositorios mais a fundo e as metricas da AWS. O código era enorme para coisas simples, às vezes aninhado e sem sentido, feito por IA mas aparentemente sem modelos de fronteira ou sem supervisao, testes que não testavam o que de fato importa e documentação imprecisa do tamanho de um livro. Os logs e as metricas pareciam não se sustentar, uma aplicação derrubava a outra onde não deveria haver dependência e os custos eram ladeira cima, para segurar online iam aumentando as maquinas. O PM avisou que o orçamento estava no limite
+
+Não foi pedido para eu avaliar o que ja tava pronto então não me meti no trabalho dos outros. Segui meu trabalho até que implementei uma feature e coincidentemente a aplicação caiu no dia seguinte. Claro, quiseram jogar a culpa pra mim mas como eu já estava ciente das loucuras levantei as evidências que não teve relação com o que fiz, chamei o PM, ele marcou uma reuniao e joguei no ventilador. Me limitei a falar educadamente só sobre a parte tecnica, não falei mal de ninguem, mostrei na reuniao as evidências e joguei um relatorio em thread no slack para o PO também ver. Me deram razão porque era causa objetiva e não tinham como não dar, estava claro que o desenvolvimento foi feito de forma desordenada. Me pediram para criar tasks para correções que eu tinha identificado, criei e segui o jogo
+
+O problema agravou porque o prazo para entrega das aplicações pela consultoria estava chegando e disseram que não ia dar tempo de resolver, resolveram que iam seguir do jeito que estava, fazer algo pra colocar online e entregar assim mesmo. Pra piorar o time se desfez, havia um TL, três devs (contando comigo) e um estagiario. O tech leader desapareceu, não sei se pediu para sair, se desligaram ou se foi para outro projeto, e os outros devs foram movidos para outro projeto. Os outros devs que foram movidos eram efetivos da consultoria, eu era apenas freelancer externo. Restou eu e o estagiário. Pediram para eu tocar com ele as "correções finais" e o repasse para o cliente. Claro, não gostei de empurrarem a bucha e comecei a planejar minha saída
+
+Tive contato com o time do cliente e vi que eram pessoas esforçadas, que estavam pagando caro pela consultoria e esperando que daria certo, achei uma tremenda sacanagem o que a consultoria estava fazendo e estava claro que, nao importa a maquiagem que iria ser feita, nao ia durar 2 meses para voltar a cair e o orçamento que já estava no limite ja tinha estourado. O que percebi é que iam jogar alguma culpa para alguma circunstância do cliente (como rede, maquina local etc) e esperarem renovar o contrato para lucrarem mais em cima deles (estavam falando de renovação), gerando o problema e resolvendo o problema em loop. Dei uma desculpa ao PM que surgiu um imprevisto e pulei fora, não quis ser o front do cliente no repasse e correr o risco de me queimar
+
+Sou muito a favor do uso da IA, uso todos os dias e todos sabemos como ela ajuda, no entanto acho que isso tem ampliado a vigarice de algumas pessoas e empresas, que agora lucram mais rapido e parecem decidir por qualidade baixa independente do quanto recebem, não acredito que o contrato da consultoria com o cliente era de menos de 100 mil por mês. Infelizmente já é a terceira vez que vejo algo semelhante, apesar de ser a primeira em que pulei fora devido a gravidade. Claro, não acontece em todo lugar e ainda existem pessoas honestas, mas achei valido trazer esse relato porque infelizmente nem todo mundo que agora só abre o Herdr ou Orca de fato tem experiência real para fazer algo decente, ainda que pense que tem o que acho pior ainda...</description>
+      <content:encoded><![CDATA[<p>Pessoal, na minha visão, infelizmente é o que o título diz</p>
+<p>Trabalho como dev senior e às vezes recebo convite de consultorias para um extra, geralmente projetos rapidos. Recebi um convite para dar um apoio para terminar algumas aplicações para um cliente, era um grupo de lojas de departamento, tava precisando da grana e aceitei</p>
+<p>Quando entrei estranhei que os tickets que descreviam as tasks tinham muita cara de requisitos vibe coded, até aí tudo bem, nos tempos de hoje se funcionar tá tudo certo</p>
+<p>O problema começou quando as aplicações que já estavam em produção começaram a oscilar, uma hora funcionava direito e outra não. O cliente rodava aplicações em locais externos, com acesso por VPN e começaram a culpar a conexão e outros fatores de infra local</p>
+<p>Eu não era o primeiro acionado por ser novo no time, então só cuidava de novas features para adiantar o projeto para terminar logo conforme tinham me pedido. Apesar disso, sou curioso e fui dar uma investigada, comecei a ver os repositorios mais a fundo e as metricas da AWS. O código era enorme para coisas simples, às vezes aninhado e sem sentido, feito por IA mas aparentemente sem modelos de fronteira ou sem supervisao, testes que não testavam o que de fato importa e documentação imprecisa do tamanho de um livro. Os logs e as metricas pareciam não se sustentar, uma aplicação derrubava a outra onde não deveria haver dependência e os custos eram ladeira cima, para segurar online iam aumentando as maquinas. O PM avisou que o orçamento estava no limite</p>
+<p>Não foi pedido para eu avaliar o que ja tava pronto então não me meti no trabalho dos outros. Segui meu trabalho até que implementei uma feature e coincidentemente a aplicação caiu no dia seguinte. Claro, quiseram jogar a culpa pra mim mas como eu já estava ciente das loucuras levantei as evidências que não teve relação com o que fiz, chamei o PM, ele marcou uma reuniao e joguei no ventilador. Me limitei a falar educadamente só sobre a parte tecnica, não falei mal de ninguem, mostrei na reuniao as evidências e joguei um relatorio em thread no slack para o PO também ver. Me deram razão porque era causa objetiva e não tinham como não dar, estava claro que o desenvolvimento foi feito de forma desordenada. Me pediram para criar tasks para correções que eu tinha identificado, criei e segui o jogo</p>
+<p>O problema agravou porque o prazo para entrega das aplicações pela consultoria estava chegando e disseram que não ia dar tempo de resolver, resolveram que iam seguir do jeito que estava, fazer algo pra colocar online e entregar assim mesmo. Pra piorar o time se desfez, havia um TL, três devs (contando comigo) e um estagiario. O tech leader desapareceu, não sei se pediu para sair, se desligaram ou se foi para outro projeto, e os outros devs foram movidos para outro projeto. Os outros devs que foram movidos eram efetivos da consultoria, eu era apenas freelancer externo. Restou eu e o estagiário. Pediram para eu tocar com ele as &quot;correções finais&quot; e o repasse para o cliente. Claro, não gostei de empurrarem a bucha e comecei a planejar minha saída</p>
+<p>Tive contato com o time do cliente e vi que eram pessoas esforçadas, que estavam pagando caro pela consultoria e esperando que daria certo, achei uma tremenda sacanagem o que a consultoria estava fazendo e estava claro que, nao importa a maquiagem que iria ser feita, nao ia durar 2 meses para voltar a cair e o orçamento que já estava no limite ja tinha estourado. O que percebi é que iam jogar alguma culpa para alguma circunstância do cliente (como rede, maquina local etc) e esperarem renovar o contrato para lucrarem mais em cima deles (estavam falando de renovação), gerando o problema e resolvendo o problema em loop. Dei uma desculpa ao PM que surgiu um imprevisto e pulei fora, não quis ser o front do cliente no repasse e correr o risco de me queimar</p>
+<p>Sou muito a favor do uso da IA, uso todos os dias e todos sabemos como ela ajuda, no entanto acho que isso tem ampliado a vigarice de algumas pessoas e empresas, que agora lucram mais rapido e parecem decidir por qualidade baixa independente do quanto recebem, não acredito que o contrato da consultoria com o cliente era de menos de 100 mil por mês. Infelizmente já é a terceira vez que vejo algo semelhante, apesar de ser a primeira em que pulei fora devido a gravidade. Claro, não acontece em todo lugar e ainda existem pessoas honestas, mas achei valido trazer esse relato porque infelizmente nem todo mundo que agora só abre o Herdr ou Orca de fato tem experiência real para fazer algo decente, ainda que pense que tem o que acho pior ainda...</p>
+<p><a href="https://www.reddit.com/r/brdev/comments/1yxtcnq/coitado_de_quem_não_acompanha_o_ai_slop_de_perto/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Quase 15 anos programando e nao abro mais o editor. Vou mostrar como trabalho hoje</title>
+      <link>https://www.reddit.com/r/brdev/comments/1ywjpcl/quase_15_anos_programando_e_nao_abro_mais_o/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/brdev/comments/1ywjpcl/quase_15_anos_programando_e_nao_abro_mais_o/</guid>
+      <comments>https://www.reddit.com/r/brdev/comments/1ywjpcl/quase_15_anos_programando_e_nao_abro_mais_o/</comments>
+      <pubDate>Tue, 29 Dec 2026 16:05:12 +0000</pubDate>
+      <dc:creator>u/donkillkong</dc:creator>
+      <category>Meu relato</category>
+      <description>Sempre fui VICIADO em codigo, ficava 20 horas na frente do pc só codando
+
+Hoje nao abro mais vscode, cursor, nada disso. Só terminal
+
+O fluxo é: eu peço (audio ou texto), o agente planeja, faz, testa e avalia. Se nao passou, volta pro começo. Se passou, me manda o PR e eu aprovo ou mando refazer
+
+Sao umas 15 sessoes de terminal abertas no herdr, com claude code
+
+Cada sessao tem um agente cuidando de uma coisa, e eu só apareço no começo e no final
+
+O que faz funcionar de vdd é o teste. Unitario e e2e com playwright, SEMPRE
+
+E no final o agente me manda um video da feature rodando, isso mudou tudo pra mim, pq bato o olho e ja sei se ele entendeu o que eu pedi
+
+Quando quero ver o codigo eu vejo no git
+
+E nao, isso nao quer dizer que nao precisa mais saber programar. É o contrario, quem entende de arquitetura e de codigo pede melhor e percebe rapido quando o agente fez merda
+
+A IA mudou minha vida pra melhor, trabalho bem menos e ganho mais do que ganhava antes
+
+O que me preocupa sao as bigtechs. Meia duzia de empresa com o preço, os dados e o modelo na mao, e a gente dependendo delas (eu incluso). Por isso tento deixar tudo agnostico de modelo
+
+E vcs, como tao revisando o que a IA escreve? Ainda leem linha por linha?</description>
+      <content:encoded><![CDATA[<p>Sempre fui VICIADO em codigo, ficava 20 horas na frente do pc só codando</p>
+<p>Hoje nao abro mais vscode, cursor, nada disso. Só terminal</p>
+<p>O fluxo é: eu peço (audio ou texto), o agente planeja, faz, testa e avalia. Se nao passou, volta pro começo. Se passou, me manda o PR e eu aprovo ou mando refazer</p>
+<p>Sao umas 15 sessoes de terminal abertas no herdr, com claude code</p>
+<p>Cada sessao tem um agente cuidando de uma coisa, e eu só apareço no começo e no final</p>
+<p>O que faz funcionar de vdd é o teste. Unitario e e2e com playwright, SEMPRE</p>
+<p>E no final o agente me manda um video da feature rodando, isso mudou tudo pra mim, pq bato o olho e ja sei se ele entendeu o que eu pedi</p>
+<p>Quando quero ver o codigo eu vejo no git</p>
+<p>E nao, isso nao quer dizer que nao precisa mais saber programar. É o contrario, quem entende de arquitetura e de codigo pede melhor e percebe rapido quando o agente fez merda</p>
+<p>A IA mudou minha vida pra melhor, trabalho bem menos e ganho mais do que ganhava antes</p>
+<p>O que me preocupa sao as bigtechs. Meia duzia de empresa com o preço, os dados e o modelo na mao, e a gente dependendo delas (eu incluso). Por isso tento deixar tudo agnostico de modelo</p>
+<p>E vcs, como tao revisando o que a IA escreve? Ainda leem linha por linha?</p>
+<p><a href="https://www.reddit.com/r/brdev/comments/1ywjpcl/quase_15_anos_programando_e_nao_abro_mais_o/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Fiz engenharia reversa no firmware 8051 de um hub Baseus para virar dock 4K60 HDR do Nintendo Switch 2 (e hoje o projeto saiu no Tom's Hardware)</title>
+      <link>https://www.reddit.com/r/brdev/comments/1yy7rap/fiz_engenharia_reversa_no_firmware_8051_de_um_hub/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/brdev/comments/1yy7rap/fiz_engenharia_reversa_no_firmware_8051_de_um_hub/</guid>
+      <comments>https://www.reddit.com/r/brdev/comments/1yy7rap/fiz_engenharia_reversa_no_firmware_8051_de_um_hub/</comments>
+      <pubDate>Thu, 31 Dec 2026 16:17:52 +0000</pubDate>
+      <dc:creator>u/gabireze</dc:creator>
+      <category>Projetos</category>
+      <description>Fala pessoal, queria compartilhar um projeto pessoal open source que toquei nas últimas semanas e acabou virando matéria hoje no Tom's Hardware.
+
+Eu tinha um hub USB-C comum (Baseus StarJoy 8-in-1 / BS-OH102). Plugando no Nintendo Switch 2, ele carregava normal, mas a TV ficava sem sinal porque o console exige um handshake proprietário sobre USB-PD (identidade do dock + VDMs 0x057E) antes de liberar o vídeo.
+
+Pelo próprio USB (interface Billboard 2109:8818 + WinUSB) deu para extrair os 512 KiB da flash SPI compartilhada (Puya P25Q40H):
+
+VL822 (USB hub) + VL103 (controlador USB-PD / DP Alt Mode, arquitetura 8051, FW 138.81.2.38) + Realtek "Dp1.4" (conversor HDMI) + ASIX AX88179A (Gigabit).
+
+VL822 (USB hub) + VL103 (controlador USB-PD / DP Alt Mode, arquitetura 8051, FW 138.81.2.38) + Realtek "Dp1.4" (conversor HDMI) + ASIX AX88179A (Gigabit).
+
+A parte boa: o chip Realtek desse hub já entrega 4K@60Hz HDR10 com cores normais de fábrica, sem precisar mexer nele. Todo o bloqueio estava nos 32 KiB do VL103.
+
+A parte boa: o chip Realtek desse hub já entrega 4K@60Hz HDR10 com cores normais de fábrica, sem precisar mexer nele. Todo o bloqueio estava nos 32 KiB do VL103.
+
+Como não tenho equipamento de bancada (osciloscópio, analisador lógico ou CY4500), o jeito foi investir pesado em validação offline antes de encostar na flash:
+
+Baseado em pesquisas abertas da comunidade (principalmente os repos do mkopec e do sap6).
+
+Baseado em pesquisas abertas da comunidade (principalmente os repos do mkopec e do sap6).
+
+Escrevi montador + simulador 8051 em Python (zero dependências) e fiz verificação diferencial byte a byte contra o SDCC (sdas8051 + sdld + uCsim) para garantir que nenhum opcode/offset ia sair errado.
+
+Escrevi montador + simulador 8051 em Python (zero dependências) e fiz verificação diferencial byte a byte contra o SDCC (sdas8051 + sdld + uCsim) para garantir que nenhum opcode/offset ia sair errado.
+
+Fiz um gravador dual-bank via WinUSB que obriga backup de 512 KiB, espelha o stock no FW2 e audita a flash inteira depois (testado com 192 cenários simulados de falha de disco e Ctrl+C).
+
+Fiz um gravador dual-bank via WinUSB que obriga backup de 512 KiB, espelha o stock no FW2 e audita a flash inteira depois (testado com 192 cenários simulados de falha de disco e Ctrl+C).
+
+Usei Codex e Antigravity para acelerar o disassembly, auditoria cruzada e testes. E sendo bem sincero: simulador engana muito. Várias versões passavam em 100% dos testes offline e morriam na hora que eu plugava no Switch 2 real (ex: tentar sondar a identidade do console antes do DR_SWAP travava a negociação).
+
+Usei Codex e Antigravity para acelerar o disassembly, auditoria cruzada e testes. E sendo bem sincero: simulador engana muito. Várias versões passavam em 100% dos testes offline e morriam na hora que eu plugava no Switch 2 real (ex: tentar sondar a identidade do console antes do DR_SWAP travava a negociação).
+
+Depois de 7 gravações físicas, um patch de 1.907 bytes (11 hooks) na ROM do VL103 (V7-SF-HPD2) estabilizou:
+
+4K@60Hz HDR10 + áudio HDMI, Ethernet Gigabit e teclado USB-A ao mesmo tempo carregando o Switch 2 (testado com Baseus 100 W e fonte oficial Nintendo, Switch 2 OS 23.6.0).
+
+4K@60Hz HDR10 + áudio HDMI, Ethernet Gigabit e teclado USB-A ao mesmo tempo carregando o Switch 2 (testado com Baseus 100 W e fonte oficial Nintendo, Switch 2 OS 23.6.0).
+
+Windows 11 e macOS (M3) continuam funcionando normalmente sem precisar regravar o hub.
+
+Windows 11 e macOS (M3) continuam funcionando normalmente sem precisar regravar o hub.
+
+O que não faz / limitações:
+
+Sem VRR (o conversor Realtek do hub não suporta).
+
+Sem VRR (o conversor Realtek do hub não suporta).
+
+Plugar o console já em repouso: na v0.1.7 ainda pode exigir bloquear e desbloquear conectado na 1ª tentativa (já testei atraso no Timer 2 + gate de HPD físico que subiu de 0% para ~60%, mas fechar o resto precisa de sniffer CC).
+
+Plugar o console já em repouso: na v0.1.7 ainda pode exigir bloquear e desbloquear conectado na 1ª tentativa (já testei atraso no Timer 2 + gate de HPD físico que subiu de 0% para ~60%, mas fechar o resto precisa de sniffer CC).
+
+Risco real de brick: não distribuo dumps proprietários; o usuário precisa extrair o próprio backup para gerar o patch.
+
+Risco real de brick: não distribuo dumps proprietários; o usuário precisa extrair o próprio backup para gerar o patch.
+
+Dock Switch 2 (build/flash/restore): https://github.com/gabireze/baseus-bs-oh102-switch2-dock
+
+Dock Switch 2 (build/flash/restore): https://github.com/gabireze/baseus-bs-oh102-switch2-dock
+
+Pesquisa de hardware, SPI e 8051: https://github.com/gabireze/baseus-bs-oh102-research
+
+Pesquisa de hardware, SPI e 8051: https://github.com/gabireze/baseus-bs-oh102-research
+
+Post mais detalhado no TabNews: https://www.tabnews.com.br/gabireze/engenharia-reversa-em-um-hub-usb-c-baseus-para-rodar-4k60-hdr10-no-nintendo-switch-2-patch-de-1-907-bytes-em-8051
+
+Post mais detalhado no TabNews: https://www.tabnews.com.br/gabireze/engenharia-reversa-em-um-hub-usb-c-baseus-para-rodar-4k60-hdr10-no-nintendo-switch-2-patch-de-1-907-bytes-em-8051
+
+Se alguém tiver curiosidade sobre a parte de 8051, USB-PD, gravação via WinUSB ou sobre onde a IA ajudou e onde atrapalhou nesse tipo de código, manda aí nos comentários!</description>
+      <content:encoded><![CDATA[<p>Fala pessoal, queria compartilhar um projeto pessoal open source que toquei nas últimas semanas e acabou virando matéria hoje no Tom&#x27;s Hardware.</p>
+<p>Eu tinha um hub USB-C comum (Baseus StarJoy 8-in-1 / BS-OH102). Plugando no Nintendo Switch 2, ele carregava normal, mas a TV ficava sem sinal porque o console exige um handshake proprietário sobre USB-PD (identidade do dock + VDMs 0x057E) antes de liberar o vídeo.</p>
+<p>Pelo próprio USB (interface Billboard 2109:8818 + WinUSB) deu para extrair os 512 KiB da flash SPI compartilhada (Puya P25Q40H):</p>
+<p>VL822 (USB hub) + VL103 (controlador USB-PD / DP Alt Mode, arquitetura 8051, FW 138.81.2.38) + Realtek &quot;Dp1.4&quot; (conversor HDMI) + ASIX AX88179A (Gigabit).</p>
+<p>VL822 (USB hub) + VL103 (controlador USB-PD / DP Alt Mode, arquitetura 8051, FW 138.81.2.38) + Realtek &quot;Dp1.4&quot; (conversor HDMI) + ASIX AX88179A (Gigabit).</p>
+<p>A parte boa: o chip Realtek desse hub já entrega 4K@60Hz HDR10 com cores normais de fábrica, sem precisar mexer nele. Todo o bloqueio estava nos 32 KiB do VL103.</p>
+<p>A parte boa: o chip Realtek desse hub já entrega 4K@60Hz HDR10 com cores normais de fábrica, sem precisar mexer nele. Todo o bloqueio estava nos 32 KiB do VL103.</p>
+<p>Como não tenho equipamento de bancada (osciloscópio, analisador lógico ou CY4500), o jeito foi investir pesado em validação offline antes de encostar na flash:</p>
+<p>Baseado em pesquisas abertas da comunidade (principalmente os repos do mkopec e do sap6).</p>
+<p>Baseado em pesquisas abertas da comunidade (principalmente os repos do mkopec e do sap6).</p>
+<p>Escrevi montador + simulador 8051 em Python (zero dependências) e fiz verificação diferencial byte a byte contra o SDCC (sdas8051 + sdld + uCsim) para garantir que nenhum opcode/offset ia sair errado.</p>
+<p>Escrevi montador + simulador 8051 em Python (zero dependências) e fiz verificação diferencial byte a byte contra o SDCC (sdas8051 + sdld + uCsim) para garantir que nenhum opcode/offset ia sair errado.</p>
+<p>Fiz um gravador dual-bank via WinUSB que obriga backup de 512 KiB, espelha o stock no FW2 e audita a flash inteira depois (testado com 192 cenários simulados de falha de disco e Ctrl+C).</p>
+<p>Fiz um gravador dual-bank via WinUSB que obriga backup de 512 KiB, espelha o stock no FW2 e audita a flash inteira depois (testado com 192 cenários simulados de falha de disco e Ctrl+C).</p>
+<p>Usei Codex e Antigravity para acelerar o disassembly, auditoria cruzada e testes. E sendo bem sincero: simulador engana muito. Várias versões passavam em 100% dos testes offline e morriam na hora que eu plugava no Switch 2 real (ex: tentar sondar a identidade do console antes do DR_SWAP travava a negociação).</p>
+<p>Usei Codex e Antigravity para acelerar o disassembly, auditoria cruzada e testes. E sendo bem sincero: simulador engana muito. Várias versões passavam em 100% dos testes offline e morriam na hora que eu plugava no Switch 2 real (ex: tentar sondar a identidade do console antes do DR_SWAP travava a negociação).</p>
+<p>Depois de 7 gravações físicas, um patch de 1.907 bytes (11 hooks) na ROM do VL103 (V7-SF-HPD2) estabilizou:</p>
+<p>4K@60Hz HDR10 + áudio HDMI, Ethernet Gigabit e teclado USB-A ao mesmo tempo carregando o Switch 2 (testado com Baseus 100 W e fonte oficial Nintendo, Switch 2 OS 23.6.0).</p>
+<p>4K@60Hz HDR10 + áudio HDMI, Ethernet Gigabit e teclado USB-A ao mesmo tempo carregando o Switch 2 (testado com Baseus 100 W e fonte oficial Nintendo, Switch 2 OS 23.6.0).</p>
+<p>Windows 11 e macOS (M3) continuam funcionando normalmente sem precisar regravar o hub.</p>
+<p>Windows 11 e macOS (M3) continuam funcionando normalmente sem precisar regravar o hub.</p>
+<p>O que não faz / limitações:</p>
+<p>Sem VRR (o conversor Realtek do hub não suporta).</p>
+<p>Sem VRR (o conversor Realtek do hub não suporta).</p>
+<p>Plugar o console já em repouso: na v0.1.7 ainda pode exigir bloquear e desbloquear conectado na 1ª tentativa (já testei atraso no Timer 2 + gate de HPD físico que subiu de 0% para ~60%, mas fechar o resto precisa de sniffer CC).</p>
+<p>Plugar o console já em repouso: na v0.1.7 ainda pode exigir bloquear e desbloquear conectado na 1ª tentativa (já testei atraso no Timer 2 + gate de HPD físico que subiu de 0% para ~60%, mas fechar o resto precisa de sniffer CC).</p>
+<p>Risco real de brick: não distribuo dumps proprietários; o usuário precisa extrair o próprio backup para gerar o patch.</p>
+<p>Risco real de brick: não distribuo dumps proprietários; o usuário precisa extrair o próprio backup para gerar o patch.</p>
+<p>Dock Switch 2 (build/flash/restore): https://github.com/gabireze/baseus-bs-oh102-switch2-dock</p>
+<p>Dock Switch 2 (build/flash/restore): https://github.com/gabireze/baseus-bs-oh102-switch2-dock</p>
+<p>Pesquisa de hardware, SPI e 8051: https://github.com/gabireze/baseus-bs-oh102-research</p>
+<p>Pesquisa de hardware, SPI e 8051: https://github.com/gabireze/baseus-bs-oh102-research</p>
+<p>Post mais detalhado no TabNews: https://www.tabnews.com.br/gabireze/engenharia-reversa-em-um-hub-usb-c-baseus-para-rodar-4k60-hdr10-no-nintendo-switch-2-patch-de-1-907-bytes-em-8051</p>
+<p>Post mais detalhado no TabNews: https://www.tabnews.com.br/gabireze/engenharia-reversa-em-um-hub-usb-c-baseus-para-rodar-4k60-hdr10-no-nintendo-switch-2-patch-de-1-907-bytes-em-8051</p>
+<p>Se alguém tiver curiosidade sobre a parte de 8051, USB-PD, gravação via WinUSB ou sobre onde a IA ajudou e onde atrapalhou nesse tipo de código, manda aí nos comentários!</p>
+<p><a href="https://www.reddit.com/r/brdev/comments/1yy7rap/fiz_engenharia_reversa_no_firmware_8051_de_um_hub/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Fui demitido no final de novembro e to perdidasso kkkkkkkkkkkkk</title>
+      <link>https://www.reddit.com/r/brdev/comments/1yssp7n/fui_demitido_no_final_de_novembro_e_to_perdidasso/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/brdev/comments/1yssp7n/fui_demitido_no_final_de_novembro_e_to_perdidasso/</guid>
+      <comments>https://www.reddit.com/r/brdev/comments/1yssp7n/fui_demitido_no_final_de_novembro_e_to_perdidasso/</comments>
+      <pubDate>Thu, 24 Dec 2026 18:54:41 +0000</pubDate>
+      <dc:creator>u/Xavier2101</dc:creator>
+      <category>Meu relato</category>
+      <description>No meu último trampo eu usava IA pra tudo, todo santo dia. Já não escrevia nem uma linha de código, bem diferente de alguns anos atrás. Trabalhava no Cursor com uns plugins que a própria empresa fez: um /implement, que já puxava as regras de negócio, o código e o escopo da tarefa no Linear, e um /prepare-pr, que abria o PR no padrão deles. O code review tinha auxílio do Copilot, mas também tinha uns approves do time. Até os cards no Linear eram escritos com IA pelos PO/PM e pelo TL.
+
+Aí me vi no olho da rua. No meio do desespero, voltei a praticar e relembrar Clean Architecture em um projeto NestJS. Rendeu até dois posts no LinkedIn, pra ver se movimentava um pouco, porque ele estava meio parado há uns dois anos.
+
+Nesse tempo, vi muito post aqui no Reddit e vídeo no YouTube dizendo que a carreira dev terminou. Acho que tem bastante alarmismo nisso. Pra mim, o dev como a gente conhecia terminou sim, mas vai existir um novo, que não escreve mais código e fica mais perto do produto ou dos dados. O Lucas Montano falou disso no último vídeo dele, e concordo com essa visão.
+
+O problema é que saber disso não me ajuda muito agora. Tudo muda rápido demais, e pelo visto ninguém sabe o que os devs vão virar. Quero estudar pras vagas de hoje, mas não faço ideia de como estão as entrevistas. Não sei se preciso saber tudo de IA e de como orquestrar tudo, ou se é melhor ser especialista em uma linguagem.
+
+E aí me pergunto: pra que estudar alguma linguagem nova se a IA faz tudo hoje em dia? Nem sei por que as vagas ainda especificam na descrição que precisa saber Java, Rust, Python ou afins...
+
+No fim das contas, perdi o trampo que mantinha as contas pagas, não sei o que estudar e estou sem esperança de um futuro melhor.
+
+Só quero entender oq fazer agora pra manter minha mente em paz e conseguir algum trampo.
+
+OBS: Neste meio tempo descobri que vou ser pai (Estou muito feliz pelo filho(a) mas triste pela fase que estou passando)</description>
+      <content:encoded><![CDATA[<p>No meu último trampo eu usava IA pra tudo, todo santo dia. Já não escrevia nem uma linha de código, bem diferente de alguns anos atrás. Trabalhava no Cursor com uns plugins que a própria empresa fez: um /implement, que já puxava as regras de negócio, o código e o escopo da tarefa no Linear, e um /prepare-pr, que abria o PR no padrão deles. O code review tinha auxílio do Copilot, mas também tinha uns approves do time. Até os cards no Linear eram escritos com IA pelos PO/PM e pelo TL.</p>
+<p>Aí me vi no olho da rua. No meio do desespero, voltei a praticar e relembrar Clean Architecture em um projeto NestJS. Rendeu até dois posts no LinkedIn, pra ver se movimentava um pouco, porque ele estava meio parado há uns dois anos.</p>
+<p>Nesse tempo, vi muito post aqui no Reddit e vídeo no YouTube dizendo que a carreira dev terminou. Acho que tem bastante alarmismo nisso. Pra mim, o dev como a gente conhecia terminou sim, mas vai existir um novo, que não escreve mais código e fica mais perto do produto ou dos dados. O Lucas Montano falou disso no último vídeo dele, e concordo com essa visão.</p>
+<p>O problema é que saber disso não me ajuda muito agora. Tudo muda rápido demais, e pelo visto ninguém sabe o que os devs vão virar. Quero estudar pras vagas de hoje, mas não faço ideia de como estão as entrevistas. Não sei se preciso saber tudo de IA e de como orquestrar tudo, ou se é melhor ser especialista em uma linguagem.</p>
+<p>E aí me pergunto: pra que estudar alguma linguagem nova se a IA faz tudo hoje em dia? Nem sei por que as vagas ainda especificam na descrição que precisa saber Java, Rust, Python ou afins...</p>
+<p>No fim das contas, perdi o trampo que mantinha as contas pagas, não sei o que estudar e estou sem esperança de um futuro melhor.</p>
+<p>Só quero entender oq fazer agora pra manter minha mente em paz e conseguir algum trampo.</p>
+<p>OBS: Neste meio tempo descobri que vou ser pai (Estou muito feliz pelo filho(a) mas triste pela fase que estou passando)</p>
+<p><a href="https://www.reddit.com/r/brdev/comments/1yssp7n/fui_demitido_no_final_de_novembro_e_to_perdidasso/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>STONE está reclamando da quantidade de fraudes que tem sofrido</title>
+      <link>https://www.reddit.com/r/brdev/comments/1yr4xcn/stone_está_reclamando_da_quantidade_de_fraudes/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/brdev/comments/1yr4xcn/stone_está_reclamando_da_quantidade_de_fraudes/</guid>
+      <comments>https://www.reddit.com/r/brdev/comments/1yr4xcn/stone_está_reclamando_da_quantidade_de_fraudes/</comments>
+      <pubDate>Tue, 22 Dec 2026 16:44:50 +0000</pubDate>
+      <dc:creator>u/No-Alternative-4828</dc:creator>
+      <category>Ferramentas</category>
+      <description>É pessoal, a STONE que adotou IA como bala de prata dentro da empresa, que quer usar IA até para limpar a bunda, esqueceu que se eles podem usar IA para tudo, o fraudador também pode usar. Os big boss começaram a reclamar que houve um aumento de fraude fora do comum no ano de 2026. Mas vamos ficar tranquilos, é só deixar que a IA vai resolver tudo! 😆</description>
+      <content:encoded><![CDATA[<p>É pessoal, a STONE que adotou IA como bala de prata dentro da empresa, que quer usar IA até para limpar a bunda, esqueceu que se eles podem usar IA para tudo, o fraudador também pode usar. Os big boss começaram a reclamar que houve um aumento de fraude fora do comum no ano de 2026. Mas vamos ficar tranquilos, é só deixar que a IA vai resolver tudo! 😆</p>
+<p><a href="https://www.reddit.com/r/brdev/comments/1yr4xcn/stone_está_reclamando_da_quantidade_de_fraudes/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Vou ser extremamente sincero pela ultima vez</title>
+      <link>https://www.reddit.com/r/brdev/comments/1yh65to/vou_ser_extremamente_sincero_pela_ultima_vez/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/brdev/comments/1yh65to/vou_ser_extremamente_sincero_pela_ultima_vez/</guid>
+      <comments>https://www.reddit.com/r/brdev/comments/1yh65to/vou_ser_extremamente_sincero_pela_ultima_vez/</comments>
+      <pubDate>Thu, 10 Dec 2026 01:08:29 +0000</pubDate>
+      <dc:creator>u/Crazy-Cartoonist5649</dc:creator>
+      <category>Minha opinião</category>
+      <description>Hoje eu tive uma reunião de KT de 1 hora e meia com 14 pessoas de diversos segmentos da empresa conversando e jogando ideias sobre um produto que já está em produção e estávamos discutindo literalmente uma feature, um sub modulo ali na aplicação/produto.
+
+Cara eu posso garantir pra vocês assim com 110% de certeza, é impossível uma IA ou até mesmo um ‘Senior bem treinado que entende aliado de uma IA bullshit’ substituir de qualquer forma que seja um time de engenheiros de software, tipo 0 chances, eu não perderia nem uma noite de sono nisso.
+
+Cara eu acho que pouca gente realmente teve a oportunidade ou tem a oportunidade de trabalhar com software realmente complexo ou sei lá numa empresa mid size pra grande, em 1 ou 2 reuniões dessas você entende que o engenheiro de software é absolutamente necessário, tipo isso é muito bizarro por que o twitter, reddit, etc parecem muito alheios ao que realmente acontece no mundo corporativo de tech, é insano cara.
+
+Então se você é um aspirante a dev ou sei lá, ta aqui lendo isso e pensando que o mundo vai acabar por que a IA isso ou aquilo, eu te garanto aqui como 2 e 2 são 4, ainda existe espaço para engenheiros de software no mercado e realmente o mercado precisa de você, talvez tenha acabado o espaço para quem faz land page e aplicações web menos robustas, não vou mentir sobre isso, mas no mundo de software real, pode ter certeza que existe espaço, mas a régua subiu MUITO. Entenda isso como quiser, como motivação ou um sinal para você cair fora.</description>
+      <content:encoded><![CDATA[<p>Hoje eu tive uma reunião de KT de 1 hora e meia com 14 pessoas de diversos segmentos da empresa conversando e jogando ideias sobre um produto que já está em produção e estávamos discutindo literalmente uma feature, um sub modulo ali na aplicação/produto.</p>
+<p>Cara eu posso garantir pra vocês assim com 110% de certeza, é impossível uma IA ou até mesmo um ‘Senior bem treinado que entende aliado de uma IA bullshit’ substituir de qualquer forma que seja um time de engenheiros de software, tipo 0 chances, eu não perderia nem uma noite de sono nisso.</p>
+<p>Cara eu acho que pouca gente realmente teve a oportunidade ou tem a oportunidade de trabalhar com software realmente complexo ou sei lá numa empresa mid size pra grande, em 1 ou 2 reuniões dessas você entende que o engenheiro de software é absolutamente necessário, tipo isso é muito bizarro por que o twitter, reddit, etc parecem muito alheios ao que realmente acontece no mundo corporativo de tech, é insano cara.</p>
+<p>Então se você é um aspirante a dev ou sei lá, ta aqui lendo isso e pensando que o mundo vai acabar por que a IA isso ou aquilo, eu te garanto aqui como 2 e 2 são 4, ainda existe espaço para engenheiros de software no mercado e realmente o mercado precisa de você, talvez tenha acabado o espaço para quem faz land page e aplicações web menos robustas, não vou mentir sobre isso, mas no mundo de software real, pode ter certeza que existe espaço, mas a régua subiu MUITO. Entenda isso como quiser, como motivação ou um sinal para você cair fora.</p>
+<p><a href="https://www.reddit.com/r/brdev/comments/1yh65to/vou_ser_extremamente_sincero_pela_ultima_vez/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Passar em bigtech é igual estudar pra concurso, tem q levar a serio</title>
+      <link>https://www.reddit.com/r/brdev/comments/1ylykes/passar_em_bigtech_é_igual_estudar_pra_concurso/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/brdev/comments/1ylykes/passar_em_bigtech_é_igual_estudar_pra_concurso/</guid>
+      <comments>https://www.reddit.com/r/brdev/comments/1ylykes/passar_em_bigtech_é_igual_estudar_pra_concurso/</comments>
+      <pubDate>Wed, 16 Dec 2026 02:40:39 +0000</pubDate>
+      <dc:creator>u/AcceptableTadpole445</dc:creator>
+      <category>Carreira</category>
+      <description>Estudei pra vaga numa grande empresa e passei recentemente e encarei igual a concurso publico concorridos.Tinha plano de estudo e foquei igual um maluco.
+
+Sabia responder no metodo Star minha carreira toda.Sabia resolver a maioria dos leet codesabia montar arquitetura pra varias ocasiões e sabendo explicar todos os trade offsEspecializei meu ingles pra minha carreira
+
+E o mais importante, tem q ter passado umas vergonhas em outros processos nao sabendo responder coisas. Ai tu pega aquilo e se especializa só de raiva. Fui criando casca
+
+é isso</description>
+      <content:encoded><![CDATA[<p>Estudei pra vaga numa grande empresa e passei recentemente e encarei igual a concurso publico concorridos.Tinha plano de estudo e foquei igual um maluco.</p>
+<p>Sabia responder no metodo Star minha carreira toda.Sabia resolver a maioria dos leet codesabia montar arquitetura pra varias ocasiões e sabendo explicar todos os trade offsEspecializei meu ingles pra minha carreira</p>
+<p>E o mais importante, tem q ter passado umas vergonhas em outros processos nao sabendo responder coisas. Ai tu pega aquilo e se especializa só de raiva. Fui criando casca</p>
+<p>é isso</p>
+<p><a href="https://www.reddit.com/r/brdev/comments/1ylykes/passar_em_bigtech_é_igual_estudar_pra_concurso/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Visitei a sede da empresa na Europa com meu próprio dinheiro, conheci meu chefe e diretores pessoalmente e fui demitida assim que voltei ao Brasil. Agora estou repensando minha carreira em tech.</title>
+      <link>https://www.reddit.com/r/brdev/comments/1yu4oli/visitei_a_sede_da_empresa_na_europa_com_meu/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/brdev/comments/1yu4oli/visitei_a_sede_da_empresa_na_europa_com_meu/</guid>
+      <comments>https://www.reddit.com/r/brdev/comments/1yu4oli/visitei_a_sede_da_empresa_na_europa_com_meu/</comments>
+      <pubDate>Sat, 26 Dec 2026 16:49:11 +0000</pubDate>
+      <dc:creator>u/Kooky-Internet8806</dc:creator>
+      <category>Carreira trabalhando fora do Brasil</category>
+      <description>Oi gente, recentemente fui demitida por layoff, mas acredito que também tenha rolado bastante politicagem corporativa. Não tô exatamente triste porque ganhava mal, o seguro-desemprego representa quase 50% do que eu ganhava lá e a empresa não tinha um pingo de estabilidade. Mas a situação me fez repensar minha carreira.
+
+Tenho uns 5 anos de experiência entre BI, dados, comex e automação. Minha formação é em RI, então não venho tradicionalmente de STEM, mas acabei nesse mundo porque genuinamente gosto de desenvolver e criar produtos úteis. Inclusive desenvolvo várias engines e automações pra organizar minha própria vida.
+
+Antes de ser demitida, juntei dinheiro e tive a oportunidade de trabalhar remoto da Europa, participar de eventos de tech e conhecer alguns CEOs. Fui inclusive até o país sede da empresa, conheci meu ex-chefe e alguns diretores pessoalmente. Foi só pisar no Brasil que me demitiram. Acho que foi um grande livramento, mas até agora tô chocada com a conduta deles.
+
+Participei amplamente da transformação digital dessa empresa e ajudei a implementar IA lá. Minhas lideranças nem sabiam o que era Claude Code. No final, pegaram os projetos que desenvolvi, venderam pro CEO como conquistas da área e me demitiram.
+
+Uma coisa que venho percebendo é que meu perfil híbrido tem vantagens e desvantagens. Por conta da minha formação, tenho facilidade de transitar entre negócio e tecnologia, lidar com stakeholders internacionais e entender problemas de negócio que vão muito além do código. Também tenho uma trajetória acadêmica, publico artigos e tenho certa presença nas redes. Isso me aproxima das lideranças, mas sinto que em empresas menores essa visibilidade também acaba gerando comparação, fofoca e desgaste político.
+
+Além disso, tenho facilidade pra aprender, sou muito observadora e já tive validação das minhas competências em diferentes contextos profissionais e acadêmicos, inclusive aprovações em universidades grandes do UK. Não falo isso pra me vender, mas porque comecei a questionar se o problema é realmente falta de qualificação ou se estou me posicionando mal no mercado.
+
+Depois de trabalhar com estrangeiros e passar um tempo na Europa, percebi que não existe essa superioridade toda do profissional gringo. Conheci muita gente com menos capacidade técnica e iniciativa que eu, ganhando várias vezes o meu salário. Ao mesmo tempo, vejo algumas empresas estrangeiras desmerecendo o trabalho dos latino-americanos pra justificar remunerações cada vez menores, chegando a um nível de exploração mesmo.
+
+Também me preocupa o futuro da área. Tem empresa cortando pessoal sob a justificativa de substituir por IA, mesmo quando tecnicamente não faz sentido e os serviços estão uma merda, simplesmente pra preservar caixa no curto prazo.
+
+Enfim, não quero sair de tech. Gosto de estudar arquitetura, linguagens, REST APIs, webhooks, IA agêntica etc. Tenho interesse genuíno nisso. Já consegui algumas entrevistas e tô determinada a me recolocar, mas não quero continuar acumulando competências técnicas e responsabilidades sem que isso se traduza em remuneração e perspectivas melhores de carreira (para sua referência eu ganhava menos de 2K dol no meu ultimo emprego, sim, um absurdo. Eu fui na empresa tentar negociar um salario proximo disso e acabou em demissão).
+
+Minha dúvida hoje é se vale a pena investir numa segunda graduação em CC/EC pra consolidar minha formação técnica ou fazer um mestrado na interseção entre negócios e tecnologia e usar meu perfil híbrido como diferencial.
+
+Pra quem tem mais experiência e trabalha pro mercado internacional, como vocês se posicionariam profissionalmente no meu lugar? Quero construir uma carreira que tenha perspectiva de crescimento e remuneração decente, não simplesmente conseguir o próximo emprego.</description>
+      <content:encoded><![CDATA[<p>Oi gente, recentemente fui demitida por layoff, mas acredito que também tenha rolado bastante politicagem corporativa. Não tô exatamente triste porque ganhava mal, o seguro-desemprego representa quase 50% do que eu ganhava lá e a empresa não tinha um pingo de estabilidade. Mas a situação me fez repensar minha carreira.</p>
+<p>Tenho uns 5 anos de experiência entre BI, dados, comex e automação. Minha formação é em RI, então não venho tradicionalmente de STEM, mas acabei nesse mundo porque genuinamente gosto de desenvolver e criar produtos úteis. Inclusive desenvolvo várias engines e automações pra organizar minha própria vida.</p>
+<p>Antes de ser demitida, juntei dinheiro e tive a oportunidade de trabalhar remoto da Europa, participar de eventos de tech e conhecer alguns CEOs. Fui inclusive até o país sede da empresa, conheci meu ex-chefe e alguns diretores pessoalmente. Foi só pisar no Brasil que me demitiram. Acho que foi um grande livramento, mas até agora tô chocada com a conduta deles.</p>
+<p>Participei amplamente da transformação digital dessa empresa e ajudei a implementar IA lá. Minhas lideranças nem sabiam o que era Claude Code. No final, pegaram os projetos que desenvolvi, venderam pro CEO como conquistas da área e me demitiram.</p>
+<p>Uma coisa que venho percebendo é que meu perfil híbrido tem vantagens e desvantagens. Por conta da minha formação, tenho facilidade de transitar entre negócio e tecnologia, lidar com stakeholders internacionais e entender problemas de negócio que vão muito além do código. Também tenho uma trajetória acadêmica, publico artigos e tenho certa presença nas redes. Isso me aproxima das lideranças, mas sinto que em empresas menores essa visibilidade também acaba gerando comparação, fofoca e desgaste político.</p>
+<p>Além disso, tenho facilidade pra aprender, sou muito observadora e já tive validação das minhas competências em diferentes contextos profissionais e acadêmicos, inclusive aprovações em universidades grandes do UK. Não falo isso pra me vender, mas porque comecei a questionar se o problema é realmente falta de qualificação ou se estou me posicionando mal no mercado.</p>
+<p>Depois de trabalhar com estrangeiros e passar um tempo na Europa, percebi que não existe essa superioridade toda do profissional gringo. Conheci muita gente com menos capacidade técnica e iniciativa que eu, ganhando várias vezes o meu salário. Ao mesmo tempo, vejo algumas empresas estrangeiras desmerecendo o trabalho dos latino-americanos pra justificar remunerações cada vez menores, chegando a um nível de exploração mesmo.</p>
+<p>Também me preocupa o futuro da área. Tem empresa cortando pessoal sob a justificativa de substituir por IA, mesmo quando tecnicamente não faz sentido e os serviços estão uma merda, simplesmente pra preservar caixa no curto prazo.</p>
+<p>Enfim, não quero sair de tech. Gosto de estudar arquitetura, linguagens, REST APIs, webhooks, IA agêntica etc. Tenho interesse genuíno nisso. Já consegui algumas entrevistas e tô determinada a me recolocar, mas não quero continuar acumulando competências técnicas e responsabilidades sem que isso se traduza em remuneração e perspectivas melhores de carreira (para sua referência eu ganhava menos de 2K dol no meu ultimo emprego, sim, um absurdo. Eu fui na empresa tentar negociar um salario proximo disso e acabou em demissão).</p>
+<p>Minha dúvida hoje é se vale a pena investir numa segunda graduação em CC/EC pra consolidar minha formação técnica ou fazer um mestrado na interseção entre negócios e tecnologia e usar meu perfil híbrido como diferencial.</p>
+<p>Pra quem tem mais experiência e trabalha pro mercado internacional, como vocês se posicionariam profissionalmente no meu lugar? Quero construir uma carreira que tenha perspectiva de crescimento e remuneração decente, não simplesmente conseguir o próximo emprego.</p>
+<p><a href="https://www.reddit.com/r/brdev/comments/1yu4oli/visitei_a_sede_da_empresa_na_europa_com_meu/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

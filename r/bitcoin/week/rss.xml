@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/Bitcoin: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/Bitcoin/top/?t=week</link>
+    <description>The highest-scoring posts on r/Bitcoin over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/Bitcoin</category>
+    <lastBuildDate>Fri, 01 Jan 2027 21:46:30 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/bitcoin/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>I Cracked Satoshi's Original Whitepaper PDFs, the Last Cryptographic Shot at His Real Name</title>
+      <link>https://www.reddit.com/r/Bitcoin/comments/1yu7nlc/i_cracked_satoshis_original_whitepaper_pdfs_the/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Bitcoin/comments/1yu7nlc/i_cracked_satoshis_original_whitepaper_pdfs_the/</guid>
+      <comments>https://www.reddit.com/r/Bitcoin/comments/1yu7nlc/i_cracked_satoshis_original_whitepaper_pdfs_the/</comments>
+      <pubDate>Sat, 26 Dec 2026 18:57:47 +0000</pubDate>
+      <dc:creator>u/CapoDoFrango</dc:creator>
+      <description>TL;DR
+
+When Satoshi exported the Bitcoin whitepaper in OpenOffice 2.4, Windows XP normally buried the user's real account name (C:\Documents and Settings\&lt;Name&gt;\...) inside a scrambled 32-character PDF fingerprint.
+
+We cracked all three original whitepaper PDFs (Oct 3, 2008 draft, Nicholas Bohm's Nov 11, 2008 court copy, and Mar 24, 2009 final). All three resolved bit for bit to the exact same bare folder: file:///d:/tmp.
+
+Zero Windows username leaked, all three hit exact 64 Hz Windows XP clock ticks (strongly authenticating the Nov 2008 court copy), and anyone can verify all 384 bits offline in under a second here: https://github.com/jconorgrogan/bitcoin-whitepaper-pdf-id-verifier
+
+Satoshi was an opsec god. It's fitting that he covered his bases here, probably of the last true verifiable ways he could have tripped up. I have spent years tearing through every bit of evidence I could find, plus dozens of other unreleased findings I will not bore you with here. The discipline behind all of it was legit. After all of it, I still have no idea who Satoshi is. For the best!
+
+Context
+
+When Satoshi Nakamoto exported the original Bitcoin whitepaper in OpenOffice 2.4, the software stamped a hidden 32-character digital fingerprint into the bottom of every PDF.
+
+Unbeknownst to most people, Windows XP normally buried the computer owner's real account name inside that scrambled fingerprint.
+
+For years, cracking it was the last genuine cryptographic shot at finding Satoshi's real name. Had Satoshi left Windows XP defaults alone, reversing that hash could have revealed a path like:
+
+C:\Documents and Settings\JohnSmith\Local Settings\Temp\...
+
+We just cracked all three original Bitcoin whitepaper PDFs bit for bit. What came out was not a name at all.
+
+How OpenOffice 2.4 Buried the Folder Path
+
+When OpenOffice 2.4 exported a PDF on Windows XP, it saved a temporary copy on disk and generated a unique document ID (/ID) by running an MD5 hash over three things glued together:
+
+The exact export time, down to the millisecond.
+
+The exact local folder path of that temporary file.
+
+Basic document metadata (Writer, OpenOffice 2.4, and the creation date).
+
+You cannot mathematically "decrypt" an MD5 hash. The only way to recover the hidden inputs is to reconstruct OpenOffice's exact byte layout and brute-force candidate milliseconds, temp-file slot numbers, and folder paths until the output matches down to the last bit.
+
+What Came Out of All Three Originals
+
+There are three known authentic Satoshi whitepaper PDFs:
+
+October 3, 2008 (2008-10-03-nakamoto-bitcoindraft.pdf): The early pre-release draft.
+
+November 11, 2008 (bitcoin-nb1.pdf): The copy emailed to British lawyer Nicholas Bohm, later entered in court as COPA Exhibit NB1.
+
+March 24, 2009 (bitcoin.pdf): The canonical whitepaper hosted on Bitcoin's website.
+
+All three resolved bit for bit (384 out of 384 bits exact) to the exact same bare folder:
+
+Oct 3, 2008 draft: file:///d:/tmp/svi9d.tmp/svial.tmp (140 ms)
+
+Nov 11, 2008 court copy: file:///d:/tmp/svnpe.tmp/sv55.tmp (828 ms)
+
+Mar 24, 2009 final: file:///d:/tmp/sv32m.tmp/sv33g.tmp (203 ms)
+
+Every single one came out of d:\tmp.
+
+Three Things This Proves
+
+**1. Zero Windows username ever leaked.**Every byte that went into all three PDF identifiers is now accounted for, and there is no account name anywhere inside them. That door to Satoshi's real identity is closed for good.
+
+**2. All three drafts match the exact same Windows XP clock signature, strongly authenticating the November 2008 court copy.**Those three millisecond timestamps (140 ms, 828 ms, and 203 ms) are not random. Standard multiprocessor Windows XP machines ticked their system clock in exact 15.625 ms (64 Hz) steps.
+
+All three whitepaper exports land on exact truncated 64 Hz Windows XP ticks (9/64, 53/64, and 13/64), a 1-in-3,815 shot by chance, matching the same 64 Hz ticks found in the original Bitcoin 0.1.0 release archive. Paired with the identical lowercase d:\tmp path, identical blank author fields, and the November copy's slot wraparound (consistent with OpenOffice Quickstarter staying open, a habit Satoshi later mentioned in emails), Nicholas Bohm's court copy passes every single check alongside the October and March editions.
+
+3. Satoshi's environment leaked zero personal path data before Bitcoin even launched. To stay honest about intent, routing %TMP% to d:\tmp fits two explanations: an old-school Windows/Unix C++ habit (compilers like MinGW and DJGPP hated spaces in Documents and Settings), or deliberate isolation on a separate partition or encrypted container. Either way, across nearly six months of whitepaper exports, zero personal path data ever escaped.
+
+Verify All Three Yourself in 10 Seconds
+
+You do not need to trust a single claim here. I pushed a zero-dependency Python verifier to GitHub along with all three reference PDFs and their SHA-256 hashes:
+
+https://github.com/jconorgrogan/bitcoin-whitepaper-pdf-id-verifier
+
+Satoshi Was an OpSec Legend
+
+Zoom out at what Satoshi was doing before Bitcoin even had a single outside user:
+
+He was manually injecting fake Mac Mail headers into Windows Thunderbird, manually toggling his Windows XP timezone between whitepaper exports (-07, -08, -06), stripping author fields, scrubbing upload timestamps, registering domains through anonymous resellers, and exporting every single draft out of a username-free d:\tmp folder.
+
+Nearly two decades later, even after cracking the hidden cryptography inside all three original whitepapers, there is still not a single trace of his name inside. An absolute legend.
+
+I Cracked Satoshi's Original Whitepaper PDFs, the Last Cryptographic Shot at His Real Name | Conor (@jconorgrogan) on X
+
+Credits/Via: https://x.com/jconorgrogan/status/2136853014677733380</description>
+      <content:encoded><![CDATA[<p>TL;DR</p>
+<p>When Satoshi exported the Bitcoin whitepaper in OpenOffice 2.4, Windows XP normally buried the user&#x27;s real account name (C:\Documents and Settings\&lt;Name&gt;\...) inside a scrambled 32-character PDF fingerprint.</p>
+<p>We cracked all three original whitepaper PDFs (Oct 3, 2008 draft, Nicholas Bohm&#x27;s Nov 11, 2008 court copy, and Mar 24, 2009 final). All three resolved bit for bit to the exact same bare folder: file:///d:/tmp.</p>
+<p>Zero Windows username leaked, all three hit exact 64 Hz Windows XP clock ticks (strongly authenticating the Nov 2008 court copy), and anyone can verify all 384 bits offline in under a second here: https://github.com/jconorgrogan/bitcoin-whitepaper-pdf-id-verifier</p>
+<p>Satoshi was an opsec god. It&#x27;s fitting that he covered his bases here, probably of the last true verifiable ways he could have tripped up. I have spent years tearing through every bit of evidence I could find, plus dozens of other unreleased findings I will not bore you with here. The discipline behind all of it was legit. After all of it, I still have no idea who Satoshi is. For the best!</p>
+<p>Context</p>
+<p>When Satoshi Nakamoto exported the original Bitcoin whitepaper in OpenOffice 2.4, the software stamped a hidden 32-character digital fingerprint into the bottom of every PDF.</p>
+<p>Unbeknownst to most people, Windows XP normally buried the computer owner&#x27;s real account name inside that scrambled fingerprint.</p>
+<p>For years, cracking it was the last genuine cryptographic shot at finding Satoshi&#x27;s real name. Had Satoshi left Windows XP defaults alone, reversing that hash could have revealed a path like:</p>
+<p>C:\Documents and Settings\JohnSmith\Local Settings\Temp\...</p>
+<p>We just cracked all three original Bitcoin whitepaper PDFs bit for bit. What came out was not a name at all.</p>
+<p>How OpenOffice 2.4 Buried the Folder Path</p>
+<p>When OpenOffice 2.4 exported a PDF on Windows XP, it saved a temporary copy on disk and generated a unique document ID (/ID) by running an MD5 hash over three things glued together:</p>
+<p>The exact export time, down to the millisecond.</p>
+<p>The exact local folder path of that temporary file.</p>
+<p>Basic document metadata (Writer, OpenOffice 2.4, and the creation date).</p>
+<p>You cannot mathematically &quot;decrypt&quot; an MD5 hash. The only way to recover the hidden inputs is to reconstruct OpenOffice&#x27;s exact byte layout and brute-force candidate milliseconds, temp-file slot numbers, and folder paths until the output matches down to the last bit.</p>
+<p>What Came Out of All Three Originals</p>
+<p>There are three known authentic Satoshi whitepaper PDFs:</p>
+<p>October 3, 2008 (2008-10-03-nakamoto-bitcoindraft.pdf): The early pre-release draft.</p>
+<p>November 11, 2008 (bitcoin-nb1.pdf): The copy emailed to British lawyer Nicholas Bohm, later entered in court as COPA Exhibit NB1.</p>
+<p>March 24, 2009 (bitcoin.pdf): The canonical whitepaper hosted on Bitcoin&#x27;s website.</p>
+<p>All three resolved bit for bit (384 out of 384 bits exact) to the exact same bare folder:</p>
+<p>Oct 3, 2008 draft: file:///d:/tmp/svi9d.tmp/svial.tmp (140 ms)</p>
+<p>Nov 11, 2008 court copy: file:///d:/tmp/svnpe.tmp/sv55.tmp (828 ms)</p>
+<p>Mar 24, 2009 final: file:///d:/tmp/sv32m.tmp/sv33g.tmp (203 ms)</p>
+<p>Every single one came out of d:\tmp.</p>
+<p>Three Things This Proves</p>
+<p>**1. Zero Windows username ever leaked.**Every byte that went into all three PDF identifiers is now accounted for, and there is no account name anywhere inside them. That door to Satoshi&#x27;s real identity is closed for good.</p>
+<p>**2. All three drafts match the exact same Windows XP clock signature, strongly authenticating the November 2008 court copy.**Those three millisecond timestamps (140 ms, 828 ms, and 203 ms) are not random. Standard multiprocessor Windows XP machines ticked their system clock in exact 15.625 ms (64 Hz) steps.</p>
+<p>All three whitepaper exports land on exact truncated 64 Hz Windows XP ticks (9/64, 53/64, and 13/64), a 1-in-3,815 shot by chance, matching the same 64 Hz ticks found in the original Bitcoin 0.1.0 release archive. Paired with the identical lowercase d:\tmp path, identical blank author fields, and the November copy&#x27;s slot wraparound (consistent with OpenOffice Quickstarter staying open, a habit Satoshi later mentioned in emails), Nicholas Bohm&#x27;s court copy passes every single check alongside the October and March editions.</p>
+<p>3. Satoshi&#x27;s environment leaked zero personal path data before Bitcoin even launched. To stay honest about intent, routing %TMP% to d:\tmp fits two explanations: an old-school Windows/Unix C++ habit (compilers like MinGW and DJGPP hated spaces in Documents and Settings), or deliberate isolation on a separate partition or encrypted container. Either way, across nearly six months of whitepaper exports, zero personal path data ever escaped.</p>
+<p>Verify All Three Yourself in 10 Seconds</p>
+<p>You do not need to trust a single claim here. I pushed a zero-dependency Python verifier to GitHub along with all three reference PDFs and their SHA-256 hashes:</p>
+<p>https://github.com/jconorgrogan/bitcoin-whitepaper-pdf-id-verifier</p>
+<p>Satoshi Was an OpSec Legend</p>
+<p>Zoom out at what Satoshi was doing before Bitcoin even had a single outside user:</p>
+<p>He was manually injecting fake Mac Mail headers into Windows Thunderbird, manually toggling his Windows XP timezone between whitepaper exports (-07, -08, -06), stripping author fields, scrubbing upload timestamps, registering domains through anonymous resellers, and exporting every single draft out of a username-free d:\tmp folder.</p>
+<p>Nearly two decades later, even after cracking the hidden cryptography inside all three original whitepapers, there is still not a single trace of his name inside. An absolute legend.</p>
+<p>I Cracked Satoshi&#x27;s Original Whitepaper PDFs, the Last Cryptographic Shot at His Real Name | Conor (@jconorgrogan) on X</p>
+<p>Credits/Via: https://x.com/jconorgrogan/status/2136853014677733380</p>
+<p><a href="https://www.reddit.com/r/Bitcoin/comments/1yu7nlc/i_cracked_satoshis_original_whitepaper_pdfs_the/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bitcoin just did over 1,000,000 transactions in a single day for the first time ever, with average fees around $0.10</title>
+      <link>https://www.reddit.com/r/Bitcoin/comments/1ywwhdx/bitcoin_just_did_over_1000000_transactions_in_a/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Bitcoin/comments/1ywwhdx/bitcoin_just_did_over_1000000_transactions_in_a/</guid>
+      <comments>https://www.reddit.com/r/Bitcoin/comments/1ywwhdx/bitcoin_just_did_over_1000000_transactions_in_a/</comments>
+      <pubDate>Wed, 30 Dec 2026 00:50:56 +0000</pubDate>
+      <dc:creator>u/MedusaOnchain</dc:creator>
+      <description>Bitcoin just did over 1,000,000 transactions in a single day for the first time ever, with average fees around $0.10</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/aakuikd0hlai1.png" alt="Bitcoin just did over 1,000,000 transactions in a single day for the first time ever, with average fees around $0.10"></p>
+<p><a href="https://www.reddit.com/r/Bitcoin/comments/1ywwhdx/bitcoin_just_did_over_1000000_transactions_in_a/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/aakuikd0hlai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/aakuikd0hlai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/aakuikd0hlai1.png"/>
+    </item>
+    <item>
+      <title>Just found this from 2021 while cleaning my phone.</title>
+      <link>https://www.reddit.com/r/Bitcoin/comments/1yuagef/just_found_this_from_2021_while_cleaning_my_phone/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Bitcoin/comments/1yuagef/just_found_this_from_2021_while_cleaning_my_phone/</guid>
+      <comments>https://www.reddit.com/r/Bitcoin/comments/1yuagef/just_found_this_from_2021_while_cleaning_my_phone/</comments>
+      <pubDate>Sat, 26 Dec 2026 21:02:26 +0000</pubDate>
+      <dc:creator>u/PierCP</dc:creator>
+      <description>Just found this from 2021 while cleaning my phone.</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/just-found-this-from-2021-while-cleaning-my-phone-v0-dmtnd3Bvd2d4eTlpMSGoSnzxxiO9ArRZiRs-GXvcASQ7Gj_zlX1ddhbk6w5f.jpeg?format=pjpg&amp;auto=webp&amp;s=41b09653dcca32155e45277446e5678a38328f6c" alt="Just found this from 2021 while cleaning my phone."></p>
+<p><a href="https://www.reddit.com/r/Bitcoin/comments/1yuagef/just_found_this_from_2021_while_cleaning_my_phone/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/just-found-this-from-2021-while-cleaning-my-phone-v0-dmtnd3Bvd2d4eTlpMSGoSnzxxiO9ArRZiRs-GXvcASQ7Gj_zlX1ddhbk6w5f.jpeg?format=pjpg&amp;auto=webp&amp;s=41b09653dcca32155e45277446e5678a38328f6c" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/just-found-this-from-2021-while-cleaning-my-phone-v0-dmtnd3Bvd2d4eTlpMSGoSnzxxiO9ArRZiRs-GXvcASQ7Gj_zlX1ddhbk6w5f.jpeg?format=pjpg&amp;auto=webp&amp;s=41b09653dcca32155e45277446e5678a38328f6c" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/just-found-this-from-2021-while-cleaning-my-phone-v0-dmtnd3Bvd2d4eTlpMSGoSnzxxiO9ArRZiRs-GXvcASQ7Gj_zlX1ddhbk6w5f.jpeg?format=pjpg&amp;auto=webp&amp;s=41b09653dcca32155e45277446e5678a38328f6c"/>
+    </item>
+    <item>
+      <title>BREAKING: Mt. Gox moved 34,358 $BTC ($1.66B) in the past hour</title>
+      <link>https://www.reddit.com/r/Bitcoin/comments/1yvdxvf/breaking_mt_gox_moved_34358_btc_166b_in_the_past/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Bitcoin/comments/1yvdxvf/breaking_mt_gox_moved_34358_btc_166b_in_the_past/</guid>
+      <comments>https://www.reddit.com/r/Bitcoin/comments/1yvdxvf/breaking_mt_gox_moved_34358_btc_166b_in_the_past/</comments>
+      <pubDate>Mon, 28 Dec 2026 05:59:36 +0000</pubDate>
+      <dc:creator>u/MedusaOnchain</dc:creator>
+      <description>BREAKING: Mt. Gox moved 34,358 $BTC ($1.66B) in the past hour</description>
+      <content:encoded><![CDATA[<p><a href="https://x.com/MedusaOnchain/status/2137422649265619273?Ki=omfnbnsfVlvcR8t-gQQ&amp;s=19">x.com</a></p>
+<p><a href="https://www.reddit.com/r/Bitcoin/comments/1yvdxvf/breaking_mt_gox_moved_34358_btc_166b_in_the_past/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Fly me to the moon and Let me play among the stars</title>
+      <link>https://www.reddit.com/r/Bitcoin/comments/1yxqzw9/fly_me_to_the_moon_and_let_me_play_among_the_stars/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Bitcoin/comments/1yxqzw9/fly_me_to_the_moon_and_let_me_play_among_the_stars/</guid>
+      <comments>https://www.reddit.com/r/Bitcoin/comments/1yxqzw9/fly_me_to_the_moon_and_let_me_play_among_the_stars/</comments>
+      <pubDate>Thu, 31 Dec 2026 01:12:16 +0000</pubDate>
+      <dc:creator>u/imfriendlyvn</dc:creator>
+      <description>Fly me to the moon and Let me play among the stars</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/1gqybv3qpsai1.jpeg" alt="Fly me to the moon and Let me play among the stars"></p>
+<p><a href="https://www.reddit.com/r/Bitcoin/comments/1yxqzw9/fly_me_to_the_moon_and_let_me_play_among_the_stars/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/1gqybv3qpsai1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/1gqybv3qpsai1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/1gqybv3qpsai1.jpeg"/>
+    </item>
+    <item>
+      <title>My Bitcoin Strategy</title>
+      <link>https://www.reddit.com/r/Bitcoin/comments/1yweope/my_bitcoin_strategy/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Bitcoin/comments/1yweope/my_bitcoin_strategy/</guid>
+      <comments>https://www.reddit.com/r/Bitcoin/comments/1yweope/my_bitcoin_strategy/</comments>
+      <pubDate>Tue, 29 Dec 2026 12:19:02 +0000</pubDate>
+      <dc:creator>u/Financial-Nature5745</dc:creator>
+      <description>My Bitcoin Strategy</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/agtjkkbuqhai1.png" alt="My Bitcoin Strategy"></p>
+<p><a href="https://www.reddit.com/r/Bitcoin/comments/1yweope/my_bitcoin_strategy/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/agtjkkbuqhai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/agtjkkbuqhai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/agtjkkbuqhai1.png"/>
+    </item>
+    <item>
+      <title>Bitcoin is experiencing its longest bear market in history.</title>
+      <link>https://www.reddit.com/r/Bitcoin/comments/1yvwfbg/bitcoin_is_experiencing_its_longest_bear_market/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Bitcoin/comments/1yvwfbg/bitcoin_is_experiencing_its_longest_bear_market/</guid>
+      <comments>https://www.reddit.com/r/Bitcoin/comments/1yvwfbg/bitcoin_is_experiencing_its_longest_bear_market/</comments>
+      <pubDate>Mon, 28 Dec 2026 20:46:31 +0000</pubDate>
+      <dc:creator>u/RiverOfficial</dc:creator>
+      <description>Bitcoin is experiencing its longest bear market in history.</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/x2uwawze4dai1.png" alt="Bitcoin is experiencing its longest bear market in history."></p>
+<p><a href="https://www.reddit.com/r/Bitcoin/comments/1yvwfbg/bitcoin_is_experiencing_its_longest_bear_market/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/x2uwawze4dai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/x2uwawze4dai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/x2uwawze4dai1.png"/>
+    </item>
+    <item>
+      <title>Knock knock 50k</title>
+      <link>https://www.reddit.com/r/Bitcoin/comments/1yxppzr/knock_knock_50k/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Bitcoin/comments/1yxppzr/knock_knock_50k/</guid>
+      <comments>https://www.reddit.com/r/Bitcoin/comments/1yxppzr/knock_knock_50k/</comments>
+      <pubDate>Thu, 31 Dec 2026 00:12:27 +0000</pubDate>
+      <dc:creator>u/Seraph_2026</dc:creator>
+      <description>Knock knock 50k</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/xe3ncyqzesai1.png" alt="Knock knock 50k"></p>
+<p><a href="https://www.reddit.com/r/Bitcoin/comments/1yxppzr/knock_knock_50k/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/xe3ncyqzesai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/xe3ncyqzesai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/xe3ncyqzesai1.png"/>
+    </item>
+    <item>
+      <title>Bitcoin finally hit one million (daily transactions)!!!!!!!!!!</title>
+      <link>https://www.reddit.com/r/Bitcoin/comments/1yxvvnk/bitcoin_finally_hit_one_million_daily_transactions/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Bitcoin/comments/1yxvvnk/bitcoin_finally_hit_one_million_daily_transactions/</guid>
+      <comments>https://www.reddit.com/r/Bitcoin/comments/1yxvvnk/bitcoin_finally_hit_one_million_daily_transactions/</comments>
+      <pubDate>Thu, 31 Dec 2026 05:18:59 +0000</pubDate>
+      <dc:creator>u/lexicon_riot</dc:creator>
+      <description>Bitcoin finally hit one million (daily transactions)!!!!!!!!!!</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/bitcoin-finally-hit-one-million-daily-transactions-v0-Z2IwZXl0Ym54dGFpMV3V7JzH5BsIDVdyTz0QKrkYN-cXiw5qRcjVPUc85dSi.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=787c8b55c2e4a6cb64d539b08c5d3954f16f5327" alt="Bitcoin finally hit one million (daily transactions)!!!!!!!!!!"></p>
+<p><a href="https://www.reddit.com/r/Bitcoin/comments/1yxvvnk/bitcoin_finally_hit_one_million_daily_transactions/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/bitcoin-finally-hit-one-million-daily-transactions-v0-Z2IwZXl0Ym54dGFpMV3V7JzH5BsIDVdyTz0QKrkYN-cXiw5qRcjVPUc85dSi.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=787c8b55c2e4a6cb64d539b08c5d3954f16f5327" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/bitcoin-finally-hit-one-million-daily-transactions-v0-Z2IwZXl0Ym54dGFpMV3V7JzH5BsIDVdyTz0QKrkYN-cXiw5qRcjVPUc85dSi.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=787c8b55c2e4a6cb64d539b08c5d3954f16f5327" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/bitcoin-finally-hit-one-million-daily-transactions-v0-Z2IwZXl0Ym54dGFpMV3V7JzH5BsIDVdyTz0QKrkYN-cXiw5qRcjVPUc85dSi.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=787c8b55c2e4a6cb64d539b08c5d3954f16f5327"/>
+    </item>
+    <item>
+      <title>Not a single big 2026 prediction from industry leaders hit</title>
+      <link>https://www.reddit.com/r/Bitcoin/comments/1yuserw/not_a_single_big_2026_prediction_from_industry/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Bitcoin/comments/1yuserw/not_a_single_big_2026_prediction_from_industry/</guid>
+      <comments>https://www.reddit.com/r/Bitcoin/comments/1yuserw/not_a_single_big_2026_prediction_from_industry/</comments>
+      <pubDate>Sun, 27 Dec 2026 13:26:59 +0000</pubDate>
+      <dc:creator>u/MedusaOnchain</dc:creator>
+      <description>Not a single big 2026 prediction from industry leaders hit</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/ewwu61g4t3ai1.png" alt="Not a single big 2026 prediction from industry leaders hit"></p>
+<p><a href="https://www.reddit.com/r/Bitcoin/comments/1yuserw/not_a_single_big_2026_prediction_from_industry/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/ewwu61g4t3ai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/ewwu61g4t3ai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/ewwu61g4t3ai1.png"/>
+    </item>
+  </channel>
+</rss>

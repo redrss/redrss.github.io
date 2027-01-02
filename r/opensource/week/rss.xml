@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/opensource: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/opensource/top/?t=week</link>
+    <description>The highest-scoring posts on r/opensource over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/opensource</category>
+    <lastBuildDate>Fri, 01 Jan 2027 15:33:55 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/opensource/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Just discovered LibreOffice for the first time and I'm astonished</title>
+      <link>https://www.reddit.com/r/opensource/comments/1yufcmr/just_discovered_libreoffice_for_the_first_time/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/opensource/comments/1yufcmr/just_discovered_libreoffice_for_the_first_time/</guid>
+      <comments>https://www.reddit.com/r/opensource/comments/1yufcmr/just_discovered_libreoffice_for_the_first_time/</comments>
+      <pubDate>Sun, 27 Dec 2026 00:56:05 +0000</pubDate>
+      <dc:creator>u/ILoveDogs2142</dc:creator>
+      <description>Why aren't Windows programs designed like this? (or even Windows itself)
+
+Simple, straightforward, useful, no bloat, no account or live service requirement, no subscription (goes without saying) - it just works and it's open source, respects your privacy.
+
+What am I missing out on? Should I just go Linux? I know the biggest downside is gaming compatability but still.
+
+Any other suggested programs?</description>
+      <content:encoded><![CDATA[<p>Why aren&#x27;t Windows programs designed like this? (or even Windows itself)</p>
+<p>Simple, straightforward, useful, no bloat, no account or live service requirement, no subscription (goes without saying) - it just works and it&#x27;s open source, respects your privacy.</p>
+<p>What am I missing out on? Should I just go Linux? I know the biggest downside is gaming compatability but still.</p>
+<p>Any other suggested programs?</p>
+<p><a href="https://www.reddit.com/r/opensource/comments/1yufcmr/just_discovered_libreoffice_for_the_first_time/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Why use MIT over just public-domain? And why does MIT even have its one restriction?</title>
+      <link>https://www.reddit.com/r/opensource/comments/1yuzyy7/why_use_mit_over_just_publicdomain_and_why_does/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/opensource/comments/1yuzyy7/why_use_mit_over_just_publicdomain_and_why_does/</guid>
+      <comments>https://www.reddit.com/r/opensource/comments/1yuzyy7/why_use_mit_over_just_publicdomain_and_why_does/</comments>
+      <pubDate>Sun, 27 Dec 2026 18:57:37 +0000</pubDate>
+      <dc:creator>u/RadianceTower</dc:creator>
+      <description>From my understanding, MIT's only restriction is basically that you have to include the license text in some way. I don't fully really understand the point of this restriction tbf, how did it come to be?
+
+And if you are going for MIT, why not just go for public-domain?</description>
+      <content:encoded><![CDATA[<p>From my understanding, MIT&#x27;s only restriction is basically that you have to include the license text in some way. I don&#x27;t fully really understand the point of this restriction tbf, how did it come to be?</p>
+<p>And if you are going for MIT, why not just go for public-domain?</p>
+<p><a href="https://www.reddit.com/r/opensource/comments/1yuzyy7/why_use_mit_over_just_publicdomain_and_why_does/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How do other OSS maintainers deal with AI agent PR's?</title>
+      <link>https://www.reddit.com/r/opensource/comments/1yu4xwc/how_do_other_oss_maintainers_deal_with_ai_agent/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/opensource/comments/1yu4xwc/how_do_other_oss_maintainers_deal_with_ai_agent/</guid>
+      <comments>https://www.reddit.com/r/opensource/comments/1yu4xwc/how_do_other_oss_maintainers_deal_with_ai_agent/</comments>
+      <pubDate>Sat, 26 Dec 2026 17:00:21 +0000</pubDate>
+      <dc:creator>u/fullock</dc:creator>
+      <description>In the last 6 months or so, my OSS project, which is quite popular, has started receiving a lot of pull requests that I call "AI drive-by's".
+
+Agents crawl the OSS space, find things they can fix, and submit PR's. I don't think these have human oversight. The commits are associated with a human, so i think it's people trying to get some github cred (not that there's anything wrong with that).
+
+The problem is, that while these PR's are frequently an improvement, they often don't fit well, or aren't aligned with the goals of the project. They're very pedantic, short-sighted fixes. Some acknowledge that they've not run tests or even compiled the code.
+
+My project is is approaching 9k stars and thousands of forks, it's used a lot, so I get a lot of PR's, and I open sourced this tool because I think it could be useful to others, but it's taking me a LOT of time to fix these PR's, even though I use AI as well, because AI can't yet make the same kinds of decisions that I do.
+
+Is anyone else dealing with this? If I build some kind of AI automation to push back on some of these PR, it's going to cost me a lot of my own money to pay for tokens, as I'm not sponsored. If I just close them, it seems kinda rude, since I assume people genuinely are trying to help. Right now, I'm manually triaging all of these, but it's getting quite frustrating.</description>
+      <content:encoded><![CDATA[<p>In the last 6 months or so, my OSS project, which is quite popular, has started receiving a lot of pull requests that I call &quot;AI drive-by&#x27;s&quot;.</p>
+<p>Agents crawl the OSS space, find things they can fix, and submit PR&#x27;s. I don&#x27;t think these have human oversight. The commits are associated with a human, so i think it&#x27;s people trying to get some github cred (not that there&#x27;s anything wrong with that).</p>
+<p>The problem is, that while these PR&#x27;s are frequently an improvement, they often don&#x27;t fit well, or aren&#x27;t aligned with the goals of the project. They&#x27;re very pedantic, short-sighted fixes. Some acknowledge that they&#x27;ve not run tests or even compiled the code.</p>
+<p>My project is is approaching 9k stars and thousands of forks, it&#x27;s used a lot, so I get a lot of PR&#x27;s, and I open sourced this tool because I think it could be useful to others, but it&#x27;s taking me a LOT of time to fix these PR&#x27;s, even though I use AI as well, because AI can&#x27;t yet make the same kinds of decisions that I do.</p>
+<p>Is anyone else dealing with this? If I build some kind of AI automation to push back on some of these PR, it&#x27;s going to cost me a lot of my own money to pay for tokens, as I&#x27;m not sponsored. If I just close them, it seems kinda rude, since I assume people genuinely are trying to help. Right now, I&#x27;m manually triaging all of these, but it&#x27;s getting quite frustrating.</p>
+<p><a href="https://www.reddit.com/r/opensource/comments/1yu4xwc/how_do_other_oss_maintainers_deal_with_ai_agent/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>New Project Showcase (Weekly Thread)</title>
+      <link>https://www.reddit.com/r/opensource/comments/1yvg1mn/new_project_showcase_weekly_thread/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/opensource/comments/1yvg1mn/new_project_showcase_weekly_thread/</guid>
+      <comments>https://www.reddit.com/r/opensource/comments/1yvg1mn/new_project_showcase_weekly_thread/</comments>
+      <pubDate>Mon, 28 Dec 2026 08:01:53 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <description>Welcome to the New Project Showcase. Share and find new and interesting projects.
+
+If you’re looking for contributors or projects to contribute to, you should post in our “Contributors Wanted” monthly thread.
+
+If you’re looking for contributors or projects to contribute to, you should post in our “Contributors Wanted” monthly thread.
+
+Comment telling us about your cool new project.
+
+You should include:
+
+The name of the project
+
+The name of the project
+
+A link to the project - must include a direct link to the source
+
+A link to the project - must include a direct link to the source
+
+What licence it uses
+
+What licence it uses
+
+A description of what it does, the benefits it has, and how it compares to other similar projects.
+
+A description of what it does, the benefits it has, and how it compares to other similar projects.
+
+Be careful downloading unknown git repositories and software, they can be malicious!
+
+Be careful downloading unknown git repositories and software, they can be malicious!
+
+The normal rules of the sub still apply, in particular:
+
+Projects must be Open Source, for software this means using an OSI compatible licence.
+
+Projects must be Open Source, for software this means using an OSI compatible licence.
+
+No spamming, one comment per project.
+
+No spamming, one comment per project.
+
+Be respectful.
+
+Be respectful.
+
+Some rules are relaxed within this thread:
+
+No limits on project age or number of contributors.
+
+No limits on project age or number of contributors.
+
+No restrictions on AI assisted or vibe coded projects.
+
+No restrictions on AI assisted or vibe coded projects.
+
+FooBar is a tool for generating Lorem Ipsum in your web sites.
+
+It’s perfect for designers who don’t know what copy they’ll need but still need real looking text.
+
+It’s super flexible with support for multiple languages, lengths, and formatting such as lists.
+
+Unlike BarFoo which is purely client side JS, FooBar uses a client-server model to keep resource loading times realistic.
+
+FooBar is GPL licenced and written in COBOL and React.</description>
+      <content:encoded><![CDATA[<p>Welcome to the New Project Showcase. Share and find new and interesting projects.</p>
+<p>If you’re looking for contributors or projects to contribute to, you should post in our “Contributors Wanted” monthly thread.</p>
+<p>If you’re looking for contributors or projects to contribute to, you should post in our “Contributors Wanted” monthly thread.</p>
+<p>Comment telling us about your cool new project.</p>
+<p>You should include:</p>
+<p>The name of the project</p>
+<p>The name of the project</p>
+<p>A link to the project - must include a direct link to the source</p>
+<p>A link to the project - must include a direct link to the source</p>
+<p>What licence it uses</p>
+<p>What licence it uses</p>
+<p>A description of what it does, the benefits it has, and how it compares to other similar projects.</p>
+<p>A description of what it does, the benefits it has, and how it compares to other similar projects.</p>
+<p>Be careful downloading unknown git repositories and software, they can be malicious!</p>
+<p>Be careful downloading unknown git repositories and software, they can be malicious!</p>
+<p>The normal rules of the sub still apply, in particular:</p>
+<p>Projects must be Open Source, for software this means using an OSI compatible licence.</p>
+<p>Projects must be Open Source, for software this means using an OSI compatible licence.</p>
+<p>No spamming, one comment per project.</p>
+<p>No spamming, one comment per project.</p>
+<p>Be respectful.</p>
+<p>Be respectful.</p>
+<p>Some rules are relaxed within this thread:</p>
+<p>No limits on project age or number of contributors.</p>
+<p>No limits on project age or number of contributors.</p>
+<p>No restrictions on AI assisted or vibe coded projects.</p>
+<p>No restrictions on AI assisted or vibe coded projects.</p>
+<p>FooBar is a tool for generating Lorem Ipsum in your web sites.</p>
+<p>It’s perfect for designers who don’t know what copy they’ll need but still need real looking text.</p>
+<p>It’s super flexible with support for multiple languages, lengths, and formatting such as lists.</p>
+<p>Unlike BarFoo which is purely client side JS, FooBar uses a client-server model to keep resource loading times realistic.</p>
+<p>FooBar is GPL licenced and written in COBOL and React.</p>
+<p><a href="https://www.reddit.com/r/opensource/comments/1yvg1mn/new_project_showcase_weekly_thread/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Whats4Linux - A native WhatsApp desktop client built with Go and GTK 4</title>
+      <link>https://www.reddit.com/r/opensource/comments/1yypufz/whats4linux_a_native_whatsapp_desktop_client/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/opensource/comments/1yypufz/whats4linux_a_native_whatsapp_desktop_client/</guid>
+      <comments>https://www.reddit.com/r/opensource/comments/1yypufz/whats4linux_a_native_whatsapp_desktop_client/</comments>
+      <pubDate>Fri, 01 Jan 2027 08:38:32 +0000</pubDate>
+      <dc:creator>u/Kirito_0808</dc:creator>
+      <category>Promotional</category>
+      <description>We got tired of keeping a WhatsApp Web tab hogging ~1GB of our precious RAM just to reply to messages, only for it to still lag painfully. So, we started building Whats4Linux. The name is just a slightly dumb pun on asking Meta "What's for Linux?".
+
+Whats4linux is built with Go + GTK4 using whatsmeow under the hood, so there's no Electron. It currently averages around 200MB of RAM usage during normal use. It covers most of our daily use: media sharing, voice notes, polls, communities, channels, group admin tools, message search, notifications, tray integration, themes, and voice/video calls.
+
+Also supports Windows, because Meta decided to ditch its native Windows app in favour of a not so Progressive Web App. MacOS release is coming soon.
+
+it's unofficial and still rough around the edges, especially around edge cases in WhatsApp's protocol and UI/UX.
+
+We've just released our first beta and would love for you to give it a try. Bug reports, feedback, and contributions are very welcome!
+
+GitHub</description>
+      <content:encoded><![CDATA[<p>We got tired of keeping a WhatsApp Web tab hogging ~1GB of our precious RAM just to reply to messages, only for it to still lag painfully. So, we started building Whats4Linux. The name is just a slightly dumb pun on asking Meta &quot;What&#x27;s for Linux?&quot;.</p>
+<p>Whats4linux is built with Go + GTK4 using whatsmeow under the hood, so there&#x27;s no Electron. It currently averages around 200MB of RAM usage during normal use. It covers most of our daily use: media sharing, voice notes, polls, communities, channels, group admin tools, message search, notifications, tray integration, themes, and voice/video calls.</p>
+<p>Also supports Windows, because Meta decided to ditch its native Windows app in favour of a not so Progressive Web App. MacOS release is coming soon.</p>
+<p>it&#x27;s unofficial and still rough around the edges, especially around edge cases in WhatsApp&#x27;s protocol and UI/UX.</p>
+<p>We&#x27;ve just released our first beta and would love for you to give it a try. Bug reports, feedback, and contributions are very welcome!</p>
+<p>GitHub</p>
+<p><a href="https://www.reddit.com/r/opensource/comments/1yypufz/whats4linux_a_native_whatsapp_desktop_client/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Looking for an Android music player app</title>
+      <link>https://www.reddit.com/r/opensource/comments/1yy2095/looking_for_an_android_music_player_app/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/opensource/comments/1yy2095/looking_for_an_android_music_player_app/</guid>
+      <comments>https://www.reddit.com/r/opensource/comments/1yy2095/looking_for_an_android_music_player_app/</comments>
+      <pubDate>Thu, 31 Dec 2026 11:33:47 +0000</pubDate>
+      <dc:creator>u/HumungusDude</dc:creator>
+      <category>Alternatives</category>
+      <description>Over the last year, my phione has been updating the system music app, and of course enshitifying it
+
+The point of downloading my music is to not have fucking ads
+
+So im looking for some sort of music player, that works on an Android phone (Realme), that simply plays the audio files from my phone, and has playlist functionality
+
+I figured going for open source is the best option, as its the only surefire way to be certain it wont go into shit and actually be good and made for the consumers, just like Blender and Aseprite areand even if some update makes it crap, can always just revert to an older version with no forced updates
+
+edit: Musicolet and VLC are the two most mentioned, so i guess ill check those</description>
+      <content:encoded><![CDATA[<p>Over the last year, my phione has been updating the system music app, and of course enshitifying it</p>
+<p>The point of downloading my music is to not have fucking ads</p>
+<p>So im looking for some sort of music player, that works on an Android phone (Realme), that simply plays the audio files from my phone, and has playlist functionality</p>
+<p>I figured going for open source is the best option, as its the only surefire way to be certain it wont go into shit and actually be good and made for the consumers, just like Blender and Aseprite areand even if some update makes it crap, can always just revert to an older version with no forced updates</p>
+<p>edit: Musicolet and VLC are the two most mentioned, so i guess ill check those</p>
+<p><a href="https://www.reddit.com/r/opensource/comments/1yy2095/looking_for_an_android_music_player_app/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>is codeberg reliable for ci, and  open source submodule-heavy workflows?</title>
+      <link>https://www.reddit.com/r/opensource/comments/1yxgome/is_codeberg_reliable_for_ci_and_open_source/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/opensource/comments/1yxgome/is_codeberg_reliable_for_ci_and_open_source/</guid>
+      <comments>https://www.reddit.com/r/opensource/comments/1yxgome/is_codeberg_reliable_for_ci_and_open_source/</comments>
+      <pubDate>Wed, 30 Dec 2026 17:56:23 +0000</pubDate>
+      <dc:creator>u/ellicottvilleny</dc:creator>
+      <category>Promotional</category>
+      <description>Anyone here running a complex project with many submodules, built from a tree of dependencies mostly on codeberg?  Are you hitting a lot of 4xx/5xx errors and downtime, or is codeberg mostly stable for you?
+
+We get a lot of errors like this:
+
+fatal: unable to access ‘https://codeberg.org/libx/libx.git/’: The requested URL returned error: 504
+
+Note that this is not our actual url, we're a smallish group building open source components that depend on each other, and trying to use various CI tools as well as doing a lot of fresh clones for automated integration testing.  We have repos on github, and codeberg, and the uptime on codeberg is pretty spotty for us.
+
+Current codeberg status page;  degraded.
+
+https://status.codeberg.org/status/codeberg</description>
+      <content:encoded><![CDATA[<p>Anyone here running a complex project with many submodules, built from a tree of dependencies mostly on codeberg?  Are you hitting a lot of 4xx/5xx errors and downtime, or is codeberg mostly stable for you?</p>
+<p>We get a lot of errors like this:</p>
+<p>fatal: unable to access ‘https://codeberg.org/libx/libx.git/’: The requested URL returned error: 504</p>
+<p>Note that this is not our actual url, we&#x27;re a smallish group building open source components that depend on each other, and trying to use various CI tools as well as doing a lot of fresh clones for automated integration testing.  We have repos on github, and codeberg, and the uptime on codeberg is pretty spotty for us.</p>
+<p>Current codeberg status page;  degraded.</p>
+<p>https://status.codeberg.org/status/codeberg</p>
+<p><a href="https://www.reddit.com/r/opensource/comments/1yxgome/is_codeberg_reliable_for_ci_and_open_source/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What are your thoughts on accepting AI generated Security Advisories for open-source projects?</title>
+      <link>https://www.reddit.com/r/opensource/comments/1ywik2w/what_are_your_thoughts_on_accepting_ai_generated/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/opensource/comments/1ywik2w/what_are_your_thoughts_on_accepting_ai_generated/</guid>
+      <comments>https://www.reddit.com/r/opensource/comments/1ywik2w/what_are_your_thoughts_on_accepting_ai_generated/</comments>
+      <pubDate>Tue, 29 Dec 2026 15:18:47 +0000</pubDate>
+      <dc:creator>u/honourable_bot</dc:creator>
+      <description>I maintain an open-source project. It isn't extremely popular, and it is supposed to be run in small homelab setups.
+
+A few days ago, I received a report of a vulnerability, with a request to issue a Github Security Advisory when I fix it. I fixed the vulnerability and released a Github Advisory. Ever since then, I have started receiving multiple requests like this.
+
+All the requests are obviously AI generated; when you check out the profiles that are submitting them, you can see they are forking hundreds of repos everyday. Perhaps they are spamming other repos as well.
+
+I am guessing AI bots have figured out that maintainers are less likely to merge AI code, but they might accept these advisories that don't attempt to add any code.
+
+Maybe, it is a way for kids to build a porfolio. A few years ago, open-source repos used to be spammed with pull requests that only fixed typos in docs. Maybe this is just a way  for kids to make a "contribution".
+
+Or maybe it is worse. Maybe these bots are creating a portfolio so that when they do end up submitting a pull request to popular projects, they will be seen as a "trustworthy" source.
+
+What I am wondering is - should I accept these requests to issue these advisories? If i just quietly fix the vulnerability, but not issue an advisory, would that be regarded as scummy?</description>
+      <content:encoded><![CDATA[<p>I maintain an open-source project. It isn&#x27;t extremely popular, and it is supposed to be run in small homelab setups.</p>
+<p>A few days ago, I received a report of a vulnerability, with a request to issue a Github Security Advisory when I fix it. I fixed the vulnerability and released a Github Advisory. Ever since then, I have started receiving multiple requests like this.</p>
+<p>All the requests are obviously AI generated; when you check out the profiles that are submitting them, you can see they are forking hundreds of repos everyday. Perhaps they are spamming other repos as well.</p>
+<p>I am guessing AI bots have figured out that maintainers are less likely to merge AI code, but they might accept these advisories that don&#x27;t attempt to add any code.</p>
+<p>Maybe, it is a way for kids to build a porfolio. A few years ago, open-source repos used to be spammed with pull requests that only fixed typos in docs. Maybe this is just a way  for kids to make a &quot;contribution&quot;.</p>
+<p>Or maybe it is worse. Maybe these bots are creating a portfolio so that when they do end up submitting a pull request to popular projects, they will be seen as a &quot;trustworthy&quot; source.</p>
+<p>What I am wondering is - should I accept these requests to issue these advisories? If i just quietly fix the vulnerability, but not issue an advisory, would that be regarded as scummy?</p>
+<p><a href="https://www.reddit.com/r/opensource/comments/1ywik2w/what_are_your_thoughts_on_accepting_ai_generated/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>A playable Mahjong game in an OpenType font.</title>
+      <link>https://www.reddit.com/r/opensource/comments/1yutlc5/a_playable_mahjong_game_in_an_opentype_font/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/opensource/comments/1yutlc5/a_playable_mahjong_game_in_an_opentype_font/</guid>
+      <comments>https://www.reddit.com/r/opensource/comments/1yutlc5/a_playable_mahjong_game_in_an_opentype_font/</comments>
+      <pubDate>Sun, 27 Dec 2026 14:24:40 +0000</pubDate>
+      <dc:creator>u/tomyan112</dc:creator>
+      <category>Discussion</category>
+      <description>A playable Mahjong game in an OpenType font.</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/chocochu/maa4zoek3-font">github.com</a></p>
+<p><a href="https://www.reddit.com/r/opensource/comments/1yutlc5/a_playable_mahjong_game_in_an_opentype_font/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Meteocam: Self-hosted Docker app that turns RTSP, USB/RPi, HTTP, or YouTube cams into weather timelapses</title>
+      <link>https://www.reddit.com/r/opensource/comments/1yxywic/meteocam_selfhosted_docker_app_that_turns_rtsp/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/opensource/comments/1yxywic/meteocam_selfhosted_docker_app_that_turns_rtsp/</guid>
+      <comments>https://www.reddit.com/r/opensource/comments/1yxywic/meteocam_selfhosted_docker_app_that_turns_rtsp/</comments>
+      <pubDate>Thu, 31 Dec 2026 08:14:27 +0000</pubDate>
+      <dc:creator>u/Glittering_Glass3790</dc:creator>
+      <category>Promotional</category>
+      <description>Meteocam: Self-hosted Docker app that turns RTSP, USB/RPi, HTTP, or YouTube cams into weather timelapses</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/emfa-cz/meteocam">github.com</a></p>
+<p><a href="https://www.reddit.com/r/opensource/comments/1yxywic/meteocam_selfhosted_docker_app_that_turns_rtsp/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

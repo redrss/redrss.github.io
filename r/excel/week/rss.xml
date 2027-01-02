@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/excel: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/excel/top/?t=week</link>
+    <description>The highest-scoring posts on r/excel over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/excel</category>
+    <lastBuildDate>Sat, 02 Jan 2027 07:14:27 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/excel/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Learning Power Query is one of the best investments you can make if you use Excel regularly. The satisfaction of replacing an hour of manual work with a single refresh never gets old.</title>
+      <link>https://www.reddit.com/r/excel/comments/1yvohs7/learning_power_query_is_one_of_the_best/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/excel/comments/1yvohs7/learning_power_query_is_one_of_the_best/</guid>
+      <comments>https://www.reddit.com/r/excel/comments/1yvohs7/learning_power_query_is_one_of_the_best/</comments>
+      <pubDate>Mon, 28 Dec 2026 15:31:45 +0000</pubDate>
+      <dc:creator>u/ContributionHeavy488</dc:creator>
+      <category>Discussion</category>
+      <description>Learning Power Query is one of the best investments you can make if you use Excel regularly. The satisfaction of replacing an hour of manual work with a single refresh never gets old.</description>
+      <content:encoded><![CDATA[<p>Learning Power Query is one of the best investments you can make if you use Excel regularly. The satisfaction of replacing an hour of manual work with a single refresh never gets old.</p>
+<p><a href="https://www.reddit.com/r/excel/comments/1yvohs7/learning_power_query_is_one_of_the_best/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>You can turn off Excel stripping leading zeros when opening CSVs</title>
+      <link>https://www.reddit.com/r/excel/comments/1yyrifk/you_can_turn_off_excel_stripping_leading_zeros/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/excel/comments/1yyrifk/you_can_turn_off_excel_stripping_leading_zeros/</guid>
+      <comments>https://www.reddit.com/r/excel/comments/1yyrifk/you_can_turn_off_excel_stripping_leading_zeros/</comments>
+      <pubDate>Fri, 01 Jan 2027 10:30:59 +0000</pubDate>
+      <dc:creator>u/Born-Scheme6399</dc:creator>
+      <category>Pro Tip</category>
+      <description>I've been doing the Data &gt; From Text/CSV workaround for years so Excel wouldn't wipe leading zeros off zip codes and IDs or truncate 15+ digit numbers into scientific notation.
+
+Just noticed newer Excel actually has checkboxes for this now under File &gt; Options &gt; Data &gt; Automatic Data Conversion. You can turn off the leading-zero removal, 15-digit truncation, and even have it warn you before auto-converting when you open a CSV.
+
+Figured I'd mention it in case anyone else missed when they added this.</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve been doing the Data &gt; From Text/CSV workaround for years so Excel wouldn&#x27;t wipe leading zeros off zip codes and IDs or truncate 15+ digit numbers into scientific notation.</p>
+<p>Just noticed newer Excel actually has checkboxes for this now under File &gt; Options &gt; Data &gt; Automatic Data Conversion. You can turn off the leading-zero removal, 15-digit truncation, and even have it warn you before auto-converting when you open a CSV.</p>
+<p>Figured I&#x27;d mention it in case anyone else missed when they added this.</p>
+<p><a href="https://www.reddit.com/r/excel/comments/1yyrifk/you_can_turn_off_excel_stripping_leading_zeros/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>"I went to the Microsoft Excel World Championships"</title>
+      <link>https://www.reddit.com/r/excel/comments/1yv7wgi/i_went_to_the_microsoft_excel_world_championships/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/excel/comments/1yv7wgi/i_went_to_the_microsoft_excel_world_championships/</guid>
+      <comments>https://www.reddit.com/r/excel/comments/1yv7wgi/i_went_to_the_microsoft_excel_world_championships/</comments>
+      <pubDate>Mon, 28 Dec 2026 00:47:47 +0000</pubDate>
+      <dc:creator>u/CorndoggerYYC</dc:creator>
+      <category>Discussion</category>
+      <description>Video from Phil Edwards (formerly with Vox) on the 2026 Microsoft Excel World Championship.
+
+https://youtu.be/dGl-77kd014?si=EbnKeZYZgAwjANaj</description>
+      <content:encoded><![CDATA[<p>Video from Phil Edwards (formerly with Vox) on the 2026 Microsoft Excel World Championship.</p>
+<p>https://youtu.be/dGl-77kd014?si=EbnKeZYZgAwjANaj</p>
+<p><a href="https://www.reddit.com/r/excel/comments/1yv7wgi/i_went_to_the_microsoft_excel_world_championships/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How do you automatically enter the current date (fixed) when data is selected in another cell via dropdown?</title>
+      <link>https://www.reddit.com/r/excel/comments/1yxa9jt/how_do_you_automatically_enter_the_current_date/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/excel/comments/1yxa9jt/how_do_you_automatically_enter_the_current_date/</guid>
+      <comments>https://www.reddit.com/r/excel/comments/1yxa9jt/how_do_you_automatically_enter_the_current_date/</comments>
+      <pubDate>Wed, 30 Dec 2026 13:30:49 +0000</pubDate>
+      <dc:creator>u/Augstradus</dc:creator>
+      <category>solved</category>
+      <description>In this case I want a Date in column C when the Dropdown in column A is used.Probably less than 50 Data entries.
+
+I tried using VBA but as a surface level user I cannot wrap my head around implementing it.The file is already .xlsm.</description>
+      <content:encoded><![CDATA[<p>In this case I want a Date in column C when the Dropdown in column A is used.Probably less than 50 Data entries.</p>
+<p>I tried using VBA but as a surface level user I cannot wrap my head around implementing it.The file is already .xlsm.</p>
+<p><a href="https://www.reddit.com/r/excel/comments/1yxa9jt/how_do_you_automatically_enter_the_current_date/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How to make using Excel on a Macbook easier?</title>
+      <link>https://www.reddit.com/r/excel/comments/1yur4vx/how_to_make_using_excel_on_a_macbook_easier/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/excel/comments/1yur4vx/how_to_make_using_excel_on_a_macbook_easier/</guid>
+      <comments>https://www.reddit.com/r/excel/comments/1yur4vx/how_to_make_using_excel_on_a_macbook_easier/</comments>
+      <pubDate>Sun, 27 Dec 2026 12:17:07 +0000</pubDate>
+      <dc:creator>u/Blondeprincess7777</dc:creator>
+      <category>unsolved</category>
+      <description>So I have recently switched from a Dell laptop to a Macbook, and have noticed that I am much slower at using Excel and have encountered a lot of issues especially with shortcuts and layout.
+
+I've tried the web version and really did not like it, half of my workbooks were too big and wouldn't open or would not load properly.
+
+I've also tried downloading a software that imitates the windows excel on my macbook, and also encountered some issues.
+
+I'm wondering if buying an external keyboard would help? Most of my problems come from the fact that my macbook keyboard doesn't have an alt, windows or functioning F(1,2,3...) buttons.
+
+Has anyone had luck with this? Or do I just have to re learn to use Excel as fluently on my macbook?</description>
+      <content:encoded><![CDATA[<p>So I have recently switched from a Dell laptop to a Macbook, and have noticed that I am much slower at using Excel and have encountered a lot of issues especially with shortcuts and layout.</p>
+<p>I&#x27;ve tried the web version and really did not like it, half of my workbooks were too big and wouldn&#x27;t open or would not load properly.</p>
+<p>I&#x27;ve also tried downloading a software that imitates the windows excel on my macbook, and also encountered some issues.</p>
+<p>I&#x27;m wondering if buying an external keyboard would help? Most of my problems come from the fact that my macbook keyboard doesn&#x27;t have an alt, windows or functioning F(1,2,3...) buttons.</p>
+<p>Has anyone had luck with this? Or do I just have to re learn to use Excel as fluently on my macbook?</p>
+<p><a href="https://www.reddit.com/r/excel/comments/1yur4vx/how_to_make_using_excel_on_a_macbook_easier/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How can i match and copy the values of a column to another spreadsheet more efficiently?</title>
+      <link>https://www.reddit.com/r/excel/comments/1ywxzwh/how_can_i_match_and_copy_the_values_of_a_column/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/excel/comments/1ywxzwh/how_can_i_match_and_copy_the_values_of_a_column/</guid>
+      <comments>https://www.reddit.com/r/excel/comments/1ywxzwh/how_can_i_match_and_copy_the_values_of_a_column/</comments>
+      <pubDate>Wed, 30 Dec 2026 02:04:09 +0000</pubDate>
+      <dc:creator>u/Sensitive-Ad-4562</dc:creator>
+      <category>Waiting on OP</category>
+      <description>I have a database of around 300 items (for now) in Sheet A. There are only 2 columns in this database, an item description and it's corresponding code.
+
+Every other day I have a task where i receive excel files with only the description and my job is to find its corresponding code from the database. How i have been doing it so far is simply scrolling through the database, finding the description and then copy and pasting the code from one sheet to the other. Line by line, item by item - if there are 100 items means i have to do it 100 times. Is there a more efficient method to do this? Especially when the database grows i think there has to be a faster way of doing it other than manually copy and pasting each code. Any help would be appreciated.</description>
+      <content:encoded><![CDATA[<p>I have a database of around 300 items (for now) in Sheet A. There are only 2 columns in this database, an item description and it&#x27;s corresponding code.</p>
+<p>Every other day I have a task where i receive excel files with only the description and my job is to find its corresponding code from the database. How i have been doing it so far is simply scrolling through the database, finding the description and then copy and pasting the code from one sheet to the other. Line by line, item by item - if there are 100 items means i have to do it 100 times. Is there a more efficient method to do this? Especially when the database grows i think there has to be a faster way of doing it other than manually copy and pasting each code. Any help would be appreciated.</p>
+<p><a href="https://www.reddit.com/r/excel/comments/1ywxzwh/how_can_i_match_and_copy_the_values_of_a_column/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>White paper Excel in practice</title>
+      <link>https://www.reddit.com/r/excel/comments/1yyzdr0/white_paper_excel_in_practice/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/excel/comments/1yyzdr0/white_paper_excel_in_practice/</guid>
+      <comments>https://www.reddit.com/r/excel/comments/1yyzdr0/white_paper_excel_in_practice/</comments>
+      <pubDate>Fri, 01 Jan 2027 17:17:05 +0000</pubDate>
+      <dc:creator>u/Current_Analysis_212</dc:creator>
+      <category>Discussion</category>
+      <description>Can anyone recommend books that cover the leadership side of running an Excel-heavy team? I've searched far and wide, and while plenty of people have covered "how to use Excel the right way", I feel most of them get it wrong.
+
+They start with a huge framework and a long list of rules. Everybody knows that's not going to work, because the tool is flexible enough to let you do (almost) anything. That flexibility, and the speed at which you can build complex models, is exactly what makes Excel strong.
+
+So what am I on about? Basically, has anybody read a really good book, white paper or framework on Excel in practice? I'm looking for something on how senior leaders, managers and team members should relate to Excel, with realistic expectations and an acceptance that most users don't know any formulas except SUM. Yet Excel holds some of the companies most valuable data so a mistake can be very costly. Also some teams spend half their working hours in Excel so every day of underperformance is also costly.</description>
+      <content:encoded><![CDATA[<p>Can anyone recommend books that cover the leadership side of running an Excel-heavy team? I&#x27;ve searched far and wide, and while plenty of people have covered &quot;how to use Excel the right way&quot;, I feel most of them get it wrong.</p>
+<p>They start with a huge framework and a long list of rules. Everybody knows that&#x27;s not going to work, because the tool is flexible enough to let you do (almost) anything. That flexibility, and the speed at which you can build complex models, is exactly what makes Excel strong.</p>
+<p>So what am I on about? Basically, has anybody read a really good book, white paper or framework on Excel in practice? I&#x27;m looking for something on how senior leaders, managers and team members should relate to Excel, with realistic expectations and an acceptance that most users don&#x27;t know any formulas except SUM. Yet Excel holds some of the companies most valuable data so a mistake can be very costly. Also some teams spend half their working hours in Excel so every day of underperformance is also costly.</p>
+<p><a href="https://www.reddit.com/r/excel/comments/1yyzdr0/white_paper_excel_in_practice/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What's the worst Excel habit or workaround you inherited from a previous coworker's file?</title>
+      <link>https://www.reddit.com/r/excel/comments/1yv0sdz/whats_the_worst_excel_habit_or_workaround_you/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/excel/comments/1yv0sdz/whats_the_worst_excel_habit_or_workaround_you/</guid>
+      <comments>https://www.reddit.com/r/excel/comments/1yv0sdz/whats_the_worst_excel_habit_or_workaround_you/</comments>
+      <pubDate>Sun, 27 Dec 2026 19:32:09 +0000</pubDate>
+      <dc:creator>u/teenagerff</dc:creator>
+      <category>Discussion</category>
+      <description>Every team seems to have at least one weekly workbook held together by tape. The one that stuck with me was a pricing sheet where someone used merged cells inside the lookup table and typed numbers directly inside IF formulas so nothing could be updated without breaking three tabs.
+
+What's the weirdest or most painful setup you've opened in a handed-down file?</description>
+      <content:encoded><![CDATA[<p>Every team seems to have at least one weekly workbook held together by tape. The one that stuck with me was a pricing sheet where someone used merged cells inside the lookup table and typed numbers directly inside IF formulas so nothing could be updated without breaking three tabs.</p>
+<p>What&#x27;s the weirdest or most painful setup you&#x27;ve opened in a handed-down file?</p>
+<p><a href="https://www.reddit.com/r/excel/comments/1yv0sdz/whats_the_worst_excel_habit_or_workaround_you/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Text wrapping when English and Japanese are in the same sentence?</title>
+      <link>https://www.reddit.com/r/excel/comments/1yunozg/text_wrapping_when_english_and_japanese_are_in/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/excel/comments/1yunozg/text_wrapping_when_english_and_japanese_are_in/</guid>
+      <comments>https://www.reddit.com/r/excel/comments/1yunozg/text_wrapping_when_english_and_japanese_are_in/</comments>
+      <pubDate>Sun, 27 Dec 2026 08:43:14 +0000</pubDate>
+      <dc:creator>u/KaeruGaKaeru1</dc:creator>
+      <category>solved</category>
+      <description>In cell E8, the first line line breaks for no reason after the first "the" and I'm not sure how to fix it? The second image is how it looks when I select the cell, showing that theres no extra spaces or anything between the two "the's."  I've tried turning wrap text on and off, and the same for the text alignment as well.
+
+Is this just a weird interaction with having English and Japanese in the same sentence? Does anyone know how to fix it?
+
+EDIT SOLVED: ok sorry this is a really dumb solve but this whole issue was when I only had access to the free microsoft online excel viewer and when I got access to a paid excel program today the file had no formatting issues...</description>
+      <content:encoded><![CDATA[<p>In cell E8, the first line line breaks for no reason after the first &quot;the&quot; and I&#x27;m not sure how to fix it? The second image is how it looks when I select the cell, showing that theres no extra spaces or anything between the two &quot;the&#x27;s.&quot;  I&#x27;ve tried turning wrap text on and off, and the same for the text alignment as well.</p>
+<p>Is this just a weird interaction with having English and Japanese in the same sentence? Does anyone know how to fix it?</p>
+<p>EDIT SOLVED: ok sorry this is a really dumb solve but this whole issue was when I only had access to the free microsoft online excel viewer and when I got access to a paid excel program today the file had no formatting issues...</p>
+<p><a href="https://www.reddit.com/r/excel/comments/1yunozg/text_wrapping_when_english_and_japanese_are_in/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Excel mobile always defaults to 150% zoom</title>
+      <link>https://www.reddit.com/r/excel/comments/1yub9rm/excel_mobile_always_defaults_to_150_zoom/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/excel/comments/1yub9rm/excel_mobile_always_defaults_to_150_zoom/</guid>
+      <comments>https://www.reddit.com/r/excel/comments/1yub9rm/excel_mobile_always_defaults_to_150_zoom/</comments>
+      <pubDate>Sat, 26 Dec 2026 21:40:37 +0000</pubDate>
+      <dc:creator>u/Trionas</dc:creator>
+      <category>unsolved</category>
+      <description>For a couple of weeks now, Excel mobile (ios) opens every notebook, even new ones at 150% zoom.
+
+I can't save a different zoom level.
+
+Is there a way to fix this? Thx in advance</description>
+      <content:encoded><![CDATA[<p>For a couple of weeks now, Excel mobile (ios) opens every notebook, even new ones at 150% zoom.</p>
+<p>I can&#x27;t save a different zoom level.</p>
+<p>Is there a way to fix this? Thx in advance</p>
+<p><a href="https://www.reddit.com/r/excel/comments/1yub9rm/excel_mobile_always_defaults_to_150_zoom/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

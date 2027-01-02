@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/java: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/java/top/?t=week</link>
+    <description>The highest-scoring posts on r/java over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/java</category>
+    <lastBuildDate>Sat, 02 Jan 2027 12:58:28 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/java/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Bazel rustification goals achieved with pure Java, no rewrite needed</title>
+      <link>https://www.reddit.com/r/java/comments/1yy7x0h/bazel_rustification_goals_achieved_with_pure_java/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/java/comments/1yy7x0h/bazel_rustification_goals_achieved_with_pure_java/</guid>
+      <comments>https://www.reddit.com/r/java/comments/1yy7x0h/bazel_rustification_goals_achieved_with_pure_java/</comments>
+      <pubDate>Thu, 31 Dec 2026 16:24:43 +0000</pubDate>
+      <dc:creator>u/mukel90</dc:creator>
+      <description>Bazel rustification goals achieved with pure Java, no rewrite needed</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/elide-dev/banda">github.com</a></p>
+<p><a href="https://www.reddit.com/r/java/comments/1yy7x0h/bazel_rustification_goals_achieved_with_pure_java/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Running Java bytecode in hardware, like it's 1999</title>
+      <link>https://www.reddit.com/r/java/comments/1yuv98t/running_java_bytecode_in_hardware_like_its_1999/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/java/comments/1yuv98t/running_java_bytecode_in_hardware_like_its_1999/</guid>
+      <comments>https://www.reddit.com/r/java/comments/1yuv98t/running_java_bytecode_in_hardware_like_its_1999/</comments>
+      <pubDate>Sun, 27 Dec 2026 15:39:39 +0000</pubDate>
+      <dc:creator>u/FractalFir</dc:creator>
+      <description>Running Java bytecode in hardware, like it's 1999</description>
+      <content:encoded><![CDATA[<p><a href="https://fractalfir.github.io/generated_html/jazelle.html">fractalfir.github.io</a></p>
+<p><a href="https://www.reddit.com/r/java/comments/1yuv98t/running_java_bytecode_in_hardware_like_its_1999/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How Java Virtual Threads Simplify Reactor APIs</title>
+      <link>https://www.reddit.com/r/java/comments/1ywrkoa/how_java_virtual_threads_simplify_reactor_apis/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/java/comments/1ywrkoa/how_java_virtual_threads_simplify_reactor_apis/</guid>
+      <comments>https://www.reddit.com/r/java/comments/1ywrkoa/how_java_virtual_threads_simplify_reactor_apis/</comments>
+      <pubDate>Tue, 29 Dec 2026 21:16:44 +0000</pubDate>
+      <dc:creator>u/aisatsana__</dc:creator>
+      <description>How Java Virtual Threads Simplify Reactor APIs</description>
+      <content:encoded><![CDATA[<p><a href="https://shiftmag.dev/how-virtual-threads-saved-me-from-becoming-a-meme-7167/?utm_source=chatgpt.com">shiftmag.dev</a></p>
+<p><a href="https://www.reddit.com/r/java/comments/1ywrkoa/how_java_virtual_threads_simplify_reactor_apis/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Springboot 4.0 OSS support ends 31st Dec. How are you planning the upgrades?</title>
+      <link>https://www.reddit.com/r/java/comments/1yv0tsn/springboot_40_oss_support_ends_31st_dec_how_are/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/java/comments/1yv0tsn/springboot_40_oss_support_ends_31st_dec_how_are/</guid>
+      <comments>https://www.reddit.com/r/java/comments/1yv0tsn/springboot_40_oss_support_ends_31st_dec_how_are/</comments>
+      <pubDate>Sun, 27 Dec 2026 19:33:50 +0000</pubDate>
+      <dc:creator>u/pradeepngupta</dc:creator>
+      <description>Springboot 4.0 OSS support ends 31st Dec. How are you planning the upgrades?</description>
+      <content:encoded><![CDATA[<p><a href="https://beyondthestacknow.substack.com/p/java-weekly-news-roundup-dec-2226">beyondthestacknow.substack.com</a></p>
+<p><a href="https://www.reddit.com/r/java/comments/1yv0tsn/springboot_40_oss_support_ends_31st_dec_how_are/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Introducing @ImmutableInstance</title>
+      <link>https://www.reddit.com/r/java/comments/1ywzyqf/introducing_immutableinstance/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/java/comments/1ywzyqf/introducing_immutableinstance/</guid>
+      <comments>https://www.reddit.com/r/java/comments/1ywzyqf/introducing_immutableinstance/</comments>
+      <pubDate>Wed, 30 Dec 2026 03:41:22 +0000</pubDate>
+      <dc:creator>u/DelayLucky</dc:creator>
+      <description>In the past few days, I've been working on the @ImmutableInstance annotation and the ErrorProne compile-time plugin to enforce the contract.
+
+If you use ErrorProne and are familiar with ErrorProne's @Immutable annotation, you'd ask "how is @ImmutableInstance different?".
+
+Well, @Immutable is to annotate a class, so that ErrorProne can help prove that your immutability claim is sound - a mutable field, or a field of type StringBuilder will be flagged.
+
+In Java 17+, it's usually trivial to tack on @Immutable on a record and get compile-time enforcement of immutability and thread safety almost for free.
+
+But @Immutable doesn't know about JDK List.of(1, 2), or stream.toList(), or stream.collect(toUnmodifiableSet()). The JDK promises immutability of their return values, yet the compile-time type is still a mutable List or Set (insert centithread about collections and optional methods).
+
+So if you have a constructor that takes a List&lt;String&gt; parameter, and the class needs to be immutable or thread safe. The contract is no more enforceable than the javadoc:
+
+/** headers is expected to be immutable. don't pass in mutable! */
+record Request(List&lt;String&gt; headers) {}
+
+Someone in the team, or you yourself may have forgotten the contract in a month from now.
+
+One way to avoid such mistakes is with a defensive copy, as in:
+
+record Request(List&lt;String&gt; headers) {
+  Request {
+    headers = List.copyOf(headers);
+  }
+}
+
+It addresses the safety within the implementation of the record. Although immutability remains implicit to callers of request.headers() because they only see the List&lt;String&gt; type.
+
+So when you don't want to pay the cost of defensive copy, or when the list may contain nulls, or if a more explicit contract is valuable to you, you can use @ImmutableInstance to get compile-time enforcement of immutability:
+
+record Request(@ImmutableInstance List&lt;String&gt; headers) {}
+
+The callers can construct it with:
+
+new Request(List.of("a", "b"));                   // OK
+new Request(List.copyOf(headers));                // OK
+new Request(headerMap.values().stream().toList()) // OK
+new Request(anotherRequest.headers());            // OK, it's annotated
+
+And forgetting the contract reports compilation errors:
+
+new Request(mutableHeaderList);           // error
+new Request(new ArrayList&lt;&gt;(headers));    // error
+
+In addition, calling the mutator methods will also be flagged at compile-time:
+
+headers.clear();     // error
+headers.remove(foo); // error
+headers.add(bar);    // error
+
+What do you think of the feature? Any functionality you feel missing or not how you would expect it to work?
+
+github</description>
+      <content:encoded><![CDATA[<p>In the past few days, I&#x27;ve been working on the @ImmutableInstance annotation and the ErrorProne compile-time plugin to enforce the contract.</p>
+<p>If you use ErrorProne and are familiar with ErrorProne&#x27;s @Immutable annotation, you&#x27;d ask &quot;how is @ImmutableInstance different?&quot;.</p>
+<p>Well, @Immutable is to annotate a class, so that ErrorProne can help prove that your immutability claim is sound - a mutable field, or a field of type StringBuilder will be flagged.</p>
+<p>In Java 17+, it&#x27;s usually trivial to tack on @Immutable on a record and get compile-time enforcement of immutability and thread safety almost for free.</p>
+<p>But @Immutable doesn&#x27;t know about JDK List.of(1, 2), or stream.toList(), or stream.collect(toUnmodifiableSet()). The JDK promises immutability of their return values, yet the compile-time type is still a mutable List or Set (insert centithread about collections and optional methods).</p>
+<p>So if you have a constructor that takes a List&lt;String&gt; parameter, and the class needs to be immutable or thread safe. The contract is no more enforceable than the javadoc:</p>
+<p>/** headers is expected to be immutable. don&#x27;t pass in mutable! */
+record Request(List&lt;String&gt; headers) {}</p>
+<p>Someone in the team, or you yourself may have forgotten the contract in a month from now.</p>
+<p>One way to avoid such mistakes is with a defensive copy, as in:</p>
+<p>record Request(List&lt;String&gt; headers) {
+  Request {
+    headers = List.copyOf(headers);
+  }
+}</p>
+<p>It addresses the safety within the implementation of the record. Although immutability remains implicit to callers of request.headers() because they only see the List&lt;String&gt; type.</p>
+<p>So when you don&#x27;t want to pay the cost of defensive copy, or when the list may contain nulls, or if a more explicit contract is valuable to you, you can use @ImmutableInstance to get compile-time enforcement of immutability:</p>
+<p>record Request(@ImmutableInstance List&lt;String&gt; headers) {}</p>
+<p>The callers can construct it with:</p>
+<p>new Request(List.of(&quot;a&quot;, &quot;b&quot;));                   // OK
+new Request(List.copyOf(headers));                // OK
+new Request(headerMap.values().stream().toList()) // OK
+new Request(anotherRequest.headers());            // OK, it&#x27;s annotated</p>
+<p>And forgetting the contract reports compilation errors:</p>
+<p>new Request(mutableHeaderList);           // error
+new Request(new ArrayList&lt;&gt;(headers));    // error</p>
+<p>In addition, calling the mutator methods will also be flagged at compile-time:</p>
+<p>headers.clear();     // error
+headers.remove(foo); // error
+headers.add(bar);    // error</p>
+<p>What do you think of the feature? Any functionality you feel missing or not how you would expect it to work?</p>
+<p>github</p>
+<p><a href="https://www.reddit.com/r/java/comments/1ywzyqf/introducing_immutableinstance/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>String Templates Are Hard [AtA] Inside Java Podcast 79</title>
+      <link>https://www.reddit.com/r/java/comments/1yx0ckn/string_templates_are_hard_ata_inside_java_podcast/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/java/comments/1yx0ckn/string_templates_are_hard_ata_inside_java_podcast/</guid>
+      <comments>https://www.reddit.com/r/java/comments/1yx0ckn/string_templates_are_hard_ata_inside_java_podcast/</comments>
+      <pubDate>Wed, 30 Dec 2026 04:01:06 +0000</pubDate>
+      <dc:creator>u/davidalayachew</dc:creator>
+      <description>String Templates Are Hard [AtA] Inside Java Podcast 79</description>
+      <content:encoded><![CDATA[<p><a href="https://youtu.be/aReuzaGIhok?si=U8NR1uIdFpP3poHQ">youtu.be</a></p>
+<p><a href="https://www.reddit.com/r/java/comments/1yx0ckn/string_templates_are_hard_ata_inside_java_podcast/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Column-based multitenancy with Spring and Hibernate</title>
+      <link>https://www.reddit.com/r/java/comments/1yvfpyp/columnbased_multitenancy_with_spring_and_hibernate/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/java/comments/1yvfpyp/columnbased_multitenancy_with_spring_and_hibernate/</guid>
+      <comments>https://www.reddit.com/r/java/comments/1yvfpyp/columnbased_multitenancy_with_spring_and_hibernate/</comments>
+      <pubDate>Mon, 28 Dec 2026 07:43:04 +0000</pubDate>
+      <dc:creator>u/vladmihalceacom</dc:creator>
+      <description>Column-based multitenancy with Spring and Hibernate</description>
+      <content:encoded><![CDATA[<p><a href="https://vladmihalcea.com/column-based-multitenancy-spring-hibernate/">vladmihalcea.com</a></p>
+<p><a href="https://www.reddit.com/r/java/comments/1yvfpyp/columnbased_multitenancy_with_spring_and_hibernate/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What's happening with Project Amber?</title>
+      <link>https://www.reddit.com/r/java/comments/1yu03iz/whats_happening_with_project_amber/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/java/comments/1yu03iz/whats_happening_with_project_amber/</guid>
+      <comments>https://www.reddit.com/r/java/comments/1yu03iz/whats_happening_with_project_amber/</comments>
+      <pubDate>Sat, 26 Dec 2026 13:08:17 +0000</pubDate>
+      <dc:creator>u/davidalayachew</dc:creator>
+      <description>What's happening with Project Amber?</description>
+      <content:encoded><![CDATA[<p><a href="https://www.reddit.com/r/java/comments/1yu03iz/whats_happening_with_project_amber/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Running a Java Spring App with PostgreSQL in the Browser</title>
+      <link>https://www.reddit.com/r/java/comments/1yx755p/running_a_java_spring_app_with_postgresql_in_the/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/java/comments/1yx755p/running_a_java_spring_app_with_postgresql_in_the/</guid>
+      <comments>https://www.reddit.com/r/java/comments/1yx755p/running_a_java_spring_app_with_postgresql_in_the/</comments>
+      <pubDate>Wed, 30 Dec 2026 10:39:13 +0000</pubDate>
+      <dc:creator>u/celmaibunprieten</dc:creator>
+      <description>Running a Java Spring App with PostgreSQL in the Browser</description>
+      <content:encoded><![CDATA[<p><a href="https://adrian.md/2026/12/29/java-spring-in-browser/">adrian.md</a></p>
+<p><a href="https://www.reddit.com/r/java/comments/1yx755p/running_a_java_spring_app_with_postgresql_in_the/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>GlassFish 9.0.0-M5 released!</title>
+      <link>https://www.reddit.com/r/java/comments/1yubmz0/glassfish_900m5_released/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/java/comments/1yubmz0/glassfish_900m5_released/</guid>
+      <comments>https://www.reddit.com/r/java/comments/1yubmz0/glassfish_900m5_released/</comments>
+      <pubDate>Sat, 26 Dec 2026 21:58:04 +0000</pubDate>
+      <dc:creator>u/henk53</dc:creator>
+      <description>GlassFish 9.0.0-M5 released!</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/eclipse-ee4j/glassfish/releases/tag/9.0.0-M5">github.com</a></p>
+<p><a href="https://www.reddit.com/r/java/comments/1yubmz0/glassfish_900m5_released/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

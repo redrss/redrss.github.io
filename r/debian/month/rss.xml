@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/debian: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/debian/top/?t=month</link>
+    <description>The highest-scoring posts on r/debian over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/debian</category>
+    <lastBuildDate>Fri, 01 Jan 2027 16:59:31 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/debian/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>debian runs like a charm on any T-series thinkpad :)</title>
+      <link>https://www.reddit.com/r/debian/comments/1ykx9je/debian_runs_like_a_charm_on_any_tseries_thinkpad/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/debian/comments/1ykx9je/debian_runs_like_a_charm_on_any_tseries_thinkpad/</guid>
+      <comments>https://www.reddit.com/r/debian/comments/1ykx9je/debian_runs_like_a_charm_on_any_tseries_thinkpad/</comments>
+      <pubDate>Mon, 14 Dec 2026 20:27:51 +0000</pubDate>
+      <dc:creator>u/oceanmarsh</dc:creator>
+      <description>debian runs like a charm on any T-series thinkpad :)</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/al0raryr3l7i1.jpeg" alt="debian runs like a charm on any T-series thinkpad :)"></p>
+<p><a href="https://www.reddit.com/r/debian/comments/1ykx9je/debian_runs_like_a_charm_on_any_tseries_thinkpad/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/al0raryr3l7i1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/al0raryr3l7i1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/al0raryr3l7i1.jpeg"/>
+    </item>
+    <item>
+      <title>Is Debian supposed to be this easy?</title>
+      <link>https://www.reddit.com/r/debian/comments/1yhpchq/is_debian_supposed_to_be_this_easy/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/debian/comments/1yhpchq/is_debian_supposed_to_be_this_easy/</guid>
+      <comments>https://www.reddit.com/r/debian/comments/1yhpchq/is_debian_supposed_to_be_this_easy/</comments>
+      <pubDate>Thu, 10 Dec 2026 18:08:28 +0000</pubDate>
+      <dc:creator>u/DonVitality_92</dc:creator>
+      <category>General Debian Question</category>
+      <description>About 11 months ago, I started replacing Windows with Linux. I began with Ubuntu because, well, it’s Ubuntu. You hear everywhere that it’s great, so I figured I’d give it a go. Then Snap started giving me some odd problems, and I went looking for alternatives. That’s how I stumbled into the “I use Arch, btw” crowd. After some tinkering and a heroic amount of effort, I had an operating system that didn’t quite work. A triumph, really. So I kept searching and landed on Linux Mint: beginner-friendly like Ubuntu, but with the charming habit of just working.
+
+A few months later, after Mint had caused me exactly zero drama, I moved my Pi-hole mini PC and the mini PC hooked up to my TV from Ubuntu to Debian. Both are running Xfce because they’re not exactly powerhouses, and I manage them remotely with XRDP.
+
+Now Debian is running on both little machines, and I’m starting to suspect it’s working suspiciously well. I installed Debian, picked Xfce during setup, and… that was it. No mysterious rituals. No late-night troubleshooting marathon. Just a computer doing computer things.
+
+So, is Debian really this easy, or is the troubleshooting just waiting around the corner? It feels like I’ve forgotten a step, or that a wizard is about to appear and ask me to configure something.
+
+My main PC is still on Mint because I haven’t managed to get the NVIDIA driver working on Debian. The open-source driver hasn’t been too happy about my gaming habits, so for now, Mint and I are sticking together.
+
+And yes, I used AI to translate this into English, in case anyone was wondering :)</description>
+      <content:encoded><![CDATA[<p>About 11 months ago, I started replacing Windows with Linux. I began with Ubuntu because, well, it’s Ubuntu. You hear everywhere that it’s great, so I figured I’d give it a go. Then Snap started giving me some odd problems, and I went looking for alternatives. That’s how I stumbled into the “I use Arch, btw” crowd. After some tinkering and a heroic amount of effort, I had an operating system that didn’t quite work. A triumph, really. So I kept searching and landed on Linux Mint: beginner-friendly like Ubuntu, but with the charming habit of just working.</p>
+<p>A few months later, after Mint had caused me exactly zero drama, I moved my Pi-hole mini PC and the mini PC hooked up to my TV from Ubuntu to Debian. Both are running Xfce because they’re not exactly powerhouses, and I manage them remotely with XRDP.</p>
+<p>Now Debian is running on both little machines, and I’m starting to suspect it’s working suspiciously well. I installed Debian, picked Xfce during setup, and… that was it. No mysterious rituals. No late-night troubleshooting marathon. Just a computer doing computer things.</p>
+<p>So, is Debian really this easy, or is the troubleshooting just waiting around the corner? It feels like I’ve forgotten a step, or that a wizard is about to appear and ask me to configure something.</p>
+<p>My main PC is still on Mint because I haven’t managed to get the NVIDIA driver working on Debian. The open-source driver hasn’t been too happy about my gaming habits, so for now, Mint and I are sticking together.</p>
+<p>And yes, I used AI to translate this into English, in case anyone was wondering :)</p>
+<p><a href="https://www.reddit.com/r/debian/comments/1yhpchq/is_debian_supposed_to_be_this_easy/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Backdoor reportedly found in Debian's anacron 2.3-46 thru 2.3-53</title>
+      <link>https://www.reddit.com/r/debian/comments/1ysvo2b/backdoor_reportedly_found_in_debians_anacron_2346/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/debian/comments/1ysvo2b/backdoor_reportedly_found_in_debians_anacron_2346/</guid>
+      <comments>https://www.reddit.com/r/debian/comments/1ysvo2b/backdoor_reportedly_found_in_debians_anacron_2346/</comments>
+      <pubDate>Thu, 24 Dec 2026 21:19:05 +0000</pubDate>
+      <dc:creator>u/imakesawdust</dc:creator>
+      <category>Debian Sid Question</category>
+      <description>Link to announcement on OSS-Security list
+
+At 2.3-43 Trixie's version is too old to be affected but Sid is offering up 2.3-53 so Sid users might want to take steps to protect themselves until Debian pushes out a fix.
+
+Edit: Salvatore B. announced the offending changeset has been reverted and a new version has been released</description>
+      <content:encoded><![CDATA[<p>Link to announcement on OSS-Security list</p>
+<p>At 2.3-43 Trixie&#x27;s version is too old to be affected but Sid is offering up 2.3-53 so Sid users might want to take steps to protect themselves until Debian pushes out a fix.</p>
+<p>Edit: Salvatore B. announced the offending changeset has been reverted and a new version has been released</p>
+<p><a href="https://www.reddit.com/r/debian/comments/1ysvo2b/backdoor_reportedly_found_in_debians_anacron_2346/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Thank you guys for helping me out</title>
+      <link>https://www.reddit.com/r/debian/comments/1yk70sq/thank_you_guys_for_helping_me_out/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/debian/comments/1yk70sq/thank_you_guys_for_helping_me_out/</guid>
+      <comments>https://www.reddit.com/r/debian/comments/1yk70sq/thank_you_guys_for_helping_me_out/</comments>
+      <pubDate>Sun, 13 Dec 2026 22:27:44 +0000</pubDate>
+      <dc:creator>u/Illustrious-Fix-6661</dc:creator>
+      <description>Thank you guys for helping me out</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/pgi0jqhvke7i1.jpeg" alt="Thank you guys for helping me out"></p>
+<p><a href="https://www.reddit.com/r/debian/comments/1yk70sq/thank_you_guys_for_helping_me_out/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/pgi0jqhvke7i1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/pgi0jqhvke7i1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/pgi0jqhvke7i1.jpeg"/>
+    </item>
+    <item>
+      <title>I made this Debian wallpaper as I'm learning how to use Inkscape. Love Debian!</title>
+      <link>https://www.reddit.com/r/debian/comments/1ynfcap/i_made_this_debian_wallpaper_as_im_learning_how/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/debian/comments/1ynfcap/i_made_this_debian_wallpaper_as_im_learning_how/</guid>
+      <comments>https://www.reddit.com/r/debian/comments/1ynfcap/i_made_this_debian_wallpaper_as_im_learning_how/</comments>
+      <pubDate>Thu, 17 Dec 2026 22:20:34 +0000</pubDate>
+      <dc:creator>u/codegems</dc:creator>
+      <description>I made this Debian wallpaper as I'm learning how to use Inkscape. Love Debian!</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/os35lrk3378i1.png" alt="I made this Debian wallpaper as I&#x27;m learning how to use Inkscape. Love Debian!"></p>
+<p><a href="https://www.reddit.com/r/debian/comments/1ynfcap/i_made_this_debian_wallpaper_as_im_learning_how/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/os35lrk3378i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/os35lrk3378i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/os35lrk3378i1.png"/>
+    </item>
+    <item>
+      <title>is debian a good first distro?</title>
+      <link>https://www.reddit.com/r/debian/comments/1ybureb/is_debian_a_good_first_distro/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/debian/comments/1ybureb/is_debian_a_good_first_distro/</guid>
+      <comments>https://www.reddit.com/r/debian/comments/1ybureb/is_debian_a_good_first_distro/</comments>
+      <pubDate>Thu, 03 Dec 2026 13:59:18 +0000</pubDate>
+      <dc:creator>u/United_Pizza_6340</dc:creator>
+      <description>is debian a good first distro?</description>
+      <content:encoded><![CDATA[<p><a href="https://www.reddit.com/r/debian/comments/1ybureb/is_debian_a_good_first_distro/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>PSA: Latest kernel on Debian Stable has a bug that causes USB ports to stop working on ThinkPads</title>
+      <link>https://www.reddit.com/r/debian/comments/1yg82g1/psa_latest_kernel_on_debian_stable_has_a_bug_that/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/debian/comments/1yg82g1/psa_latest_kernel_on_debian_stable_has_a_bug_that/</guid>
+      <comments>https://www.reddit.com/r/debian/comments/1yg82g1/psa_latest_kernel_on_debian_stable_has_a_bug_that/</comments>
+      <pubDate>Tue, 08 Dec 2026 20:55:32 +0000</pubDate>
+      <dc:creator>u/monospacegames</dc:creator>
+      <category>News</category>
+      <description>PSA: Latest kernel on Debian Stable has a bug that causes USB ports to stop working on ThinkPads</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/wv51ip0lfe6i1.png" alt="PSA: Latest kernel on Debian Stable has a bug that causes USB ports to stop working on ThinkPads"></p>
+<p><a href="https://www.reddit.com/r/debian/comments/1yg82g1/psa_latest_kernel_on_debian_stable_has_a_bug_that/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/wv51ip0lfe6i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/wv51ip0lfe6i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/wv51ip0lfe6i1.png"/>
+    </item>
+    <item>
+      <title>Your first Linux 🐧</title>
+      <link>https://www.reddit.com/r/debian/comments/1yr3lj1/your_first_linux/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/debian/comments/1yr3lj1/your_first_linux/</guid>
+      <comments>https://www.reddit.com/r/debian/comments/1yr3lj1/your_first_linux/</comments>
+      <pubDate>Tue, 22 Dec 2026 15:51:54 +0000</pubDate>
+      <dc:creator>u/Traditional-Elk9412</dc:creator>
+      <description>I'd be interested in hearing your story about how you came to Linux, or how you first came into contact with it, and what your first installed Linux distribution actually was.</description>
+      <content:encoded><![CDATA[<p>I&#x27;d be interested in hearing your story about how you came to Linux, or how you first came into contact with it, and what your first installed Linux distribution actually was.</p>
+<p><a href="https://www.reddit.com/r/debian/comments/1yr3lj1/your_first_linux/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bits from the Release Team: forky freeze planning</title>
+      <link>https://www.reddit.com/r/debian/comments/1ylf7mp/bits_from_the_release_team_forky_freeze_planning/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/debian/comments/1ylf7mp/bits_from_the_release_team_forky_freeze_planning/</guid>
+      <comments>https://www.reddit.com/r/debian/comments/1ylf7mp/bits_from_the_release_team_forky_freeze_planning/</comments>
+      <pubDate>Tue, 15 Dec 2026 12:32:22 +0000</pubDate>
+      <dc:creator>u/Two-Of-Nine</dc:creator>
+      <category>News</category>
+      <description>Bits from the Release Team: forky freeze planning</description>
+      <content:encoded><![CDATA[<p><a href="https://lists.debian.org/debian-devel-announce/2026/12/msg00005.html">lists.debian.org</a></p>
+<p><a href="https://www.reddit.com/r/debian/comments/1ylf7mp/bits_from_the_release_team_forky_freeze_planning/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Going full time to Debian following an openSuSE introduction</title>
+      <link>https://www.reddit.com/r/debian/comments/1yqas4x/going_full_time_to_debian_following_an_opensuse/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/debian/comments/1yqas4x/going_full_time_to_debian_following_an_opensuse/</guid>
+      <comments>https://www.reddit.com/r/debian/comments/1yqas4x/going_full_time_to_debian_following_an_opensuse/</comments>
+      <pubDate>Mon, 21 Dec 2026 16:16:32 +0000</pubDate>
+      <dc:creator>u/Sudden_King_568</dc:creator>
+      <category>Community</category>
+      <description>Going full time to Debian following an openSuSE introduction</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/1ahzszqkhx8i1.png" alt="Going full time to Debian following an openSuSE introduction"></p>
+<p><a href="https://www.reddit.com/r/debian/comments/1yqas4x/going_full_time_to_debian_following_an_opensuse/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/1ahzszqkhx8i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/1ahzszqkhx8i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/1ahzszqkhx8i1.png"/>
+    </item>
+  </channel>
+</rss>

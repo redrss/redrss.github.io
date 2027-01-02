@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/synology: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/synology/top/?t=week</link>
+    <description>The highest-scoring posts on r/synology over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/synology</category>
+    <lastBuildDate>Sat, 02 Jan 2027 12:50:59 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/synology/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Best way to continuously back up iCloud Photos to a Synology NAS?</title>
+      <link>https://www.reddit.com/r/synology/comments/1ywc1xt/best_way_to_continuously_back_up_icloud_photos_to/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/synology/comments/1ywc1xt/best_way_to_continuously_back_up_icloud_photos_to/</guid>
+      <comments>https://www.reddit.com/r/synology/comments/1ywc1xt/best_way_to_continuously_back_up_icloud_photos_to/</comments>
+      <pubDate>Tue, 29 Dec 2026 09:44:02 +0000</pubDate>
+      <dc:creator>u/Squirrel-Excellent</dc:creator>
+      <category>NAS Apps</category>
+      <description>I have around 80,000 photos and videos in iCloud and want to back them up continuously to my Synology NAS. I realise Apple doesn’t make this particularly easy.
+
+Ideally, I want:
+
+A full download of existing photos in original quality.
+
+A full download of existing photos in original quality.
+
+Automatic downloading of new photos and videos.
+
+Automatic downloading of new photos and videos.
+
+A one-way backup, so deleting from iCloud never deletes the NAS copy.
+
+A one-way backup, so deleting from iCloud never deletes the NAS copy.
+
+Standard image/video files (HEIC, JPEG, MOV), not a proprietary format.
+
+Standard image/video files (HEIC, JPEG, MOV), not a proprietary format.
+
+I’ve considered a DS925+, BeeStation, Apple Photos on a Mac and icloudpd.
+
+What solution are people using successfully?</description>
+      <content:encoded><![CDATA[<p>I have around 80,000 photos and videos in iCloud and want to back them up continuously to my Synology NAS. I realise Apple doesn’t make this particularly easy.</p>
+<p>Ideally, I want:</p>
+<p>A full download of existing photos in original quality.</p>
+<p>A full download of existing photos in original quality.</p>
+<p>Automatic downloading of new photos and videos.</p>
+<p>Automatic downloading of new photos and videos.</p>
+<p>A one-way backup, so deleting from iCloud never deletes the NAS copy.</p>
+<p>A one-way backup, so deleting from iCloud never deletes the NAS copy.</p>
+<p>Standard image/video files (HEIC, JPEG, MOV), not a proprietary format.</p>
+<p>Standard image/video files (HEIC, JPEG, MOV), not a proprietary format.</p>
+<p>I’ve considered a DS925+, BeeStation, Apple Photos on a Mac and icloudpd.</p>
+<p>What solution are people using successfully?</p>
+<p><a href="https://www.reddit.com/r/synology/comments/1ywc1xt/best_way_to_continuously_back_up_icloud_photos_to/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Synology Photo's &amp; HEIC &amp; upgrade to DSM 7.2.2</title>
+      <link>https://www.reddit.com/r/synology/comments/1ywijhu/synology_photos_heic_upgrade_to_dsm_722/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/synology/comments/1ywijhu/synology_photos_heic_upgrade_to_dsm_722/</guid>
+      <comments>https://www.reddit.com/r/synology/comments/1ywijhu/synology_photos_heic_upgrade_to_dsm_722/</comments>
+      <pubDate>Tue, 29 Dec 2026 15:18:07 +0000</pubDate>
+      <dc:creator>u/10101010101010001001</dc:creator>
+      <category>DSM</category>
+      <description>Hey,
+
+With the upgrade to DSM 7.2.2 i see some warnings about DSM no longer supporting HEIC files (or something) Currently i have an extensive photo library, whihc also gets used a lot on TV, through the synology photos app. A lot of the photos are HEIC.
+
+So what will change with upgrading to DSM 7.2.2, cant i no longer see them on the TV ?
+
+(and i have been considering immich, but quite happy with Synology Photos reallly, it does what i need)</description>
+      <content:encoded><![CDATA[<p>Hey,</p>
+<p>With the upgrade to DSM 7.2.2 i see some warnings about DSM no longer supporting HEIC files (or something) Currently i have an extensive photo library, whihc also gets used a lot on TV, through the synology photos app. A lot of the photos are HEIC.</p>
+<p>So what will change with upgrading to DSM 7.2.2, cant i no longer see them on the TV ?</p>
+<p>(and i have been considering immich, but quite happy with Synology Photos reallly, it does what i need)</p>
+<p><a href="https://www.reddit.com/r/synology/comments/1ywijhu/synology_photos_heic_upgrade_to_dsm_722/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>first time deploying a synology rs1226+ nas with nvidia dgx spark over 10g need your feedback on my plan</title>
+      <link>https://www.reddit.com/r/synology/comments/1yvlqbh/first_time_deploying_a_synology_rs1226_nas_with/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/synology/comments/1yvlqbh/first_time_deploying_a_synology_rs1226_nas_with/</guid>
+      <comments>https://www.reddit.com/r/synology/comments/1yvlqbh/first_time_deploying_a_synology_rs1226_nas_with/</comments>
+      <pubDate>Mon, 28 Dec 2026 13:31:36 +0000</pubDate>
+      <dc:creator>u/DDOS_403</dc:creator>
+      <category>Tutorial</category>
+      <description>first time deploying a synology rs1226+ nas with nvidia dgx spark over 10g need your feedback on my plan</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/k3xrb4e5yaai1.jpeg" alt="first time deploying a synology rs1226+ nas with nvidia dgx spark over 10g need your feedback on my plan"></p>
+<p><a href="https://www.reddit.com/r/synology/comments/1yvlqbh/first_time_deploying_a_synology_rs1226_nas_with/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/k3xrb4e5yaai1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/k3xrb4e5yaai1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/k3xrb4e5yaai1.jpeg"/>
+    </item>
+    <item>
+      <title>Can you connect a synology nas to a router without internet access to automatically backup photos?</title>
+      <link>https://www.reddit.com/r/synology/comments/1yv9jc0/can_you_connect_a_synology_nas_to_a_router/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/synology/comments/1yv9jc0/can_you_connect_a_synology_nas_to_a_router/</guid>
+      <comments>https://www.reddit.com/r/synology/comments/1yv9jc0/can_you_connect_a_synology_nas_to_a_router/</comments>
+      <pubDate>Mon, 28 Dec 2026 02:08:04 +0000</pubDate>
+      <dc:creator>u/wapey</dc:creator>
+      <category>NAS hardware</category>
+      <description>My mom (who is the least tech savvy person) needs a way to backup her iphone photos. Its infuriating but she refuses to use any cloud service so she needs a local setup. My parents do not have home internet, they use a verizon jetpack since they live in the country when they need to do any internet work on their laptops. I'm wondering, would be possible to setup a router locally that her phone could connect to it and backup automatically still?</description>
+      <content:encoded><![CDATA[<p>My mom (who is the least tech savvy person) needs a way to backup her iphone photos. Its infuriating but she refuses to use any cloud service so she needs a local setup. My parents do not have home internet, they use a verizon jetpack since they live in the country when they need to do any internet work on their laptops. I&#x27;m wondering, would be possible to setup a router locally that her phone could connect to it and backup automatically still?</p>
+<p><a href="https://www.reddit.com/r/synology/comments/1yv9jc0/can_you_connect_a_synology_nas_to_a_router/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Synology Plex 1.43.6.11212 available (not bad)</title>
+      <link>https://www.reddit.com/r/synology/comments/1yvkrdb/synology_plex_143611212_available_not_bad/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/synology/comments/1yvkrdb/synology_plex_143611212_available_not_bad/</guid>
+      <comments>https://www.reddit.com/r/synology/comments/1yvkrdb/synology_plex_143611212_available_not_bad/</comments>
+      <pubDate>Mon, 28 Dec 2026 12:44:03 +0000</pubDate>
+      <dc:creator>u/312steel</dc:creator>
+      <category>NAS Apps</category>
+      <description>So Plex updated their own Plex server at the end of November.  And I am pleasantly surprised to see Synology follow on updating their own Plex Media Server package within a month.
+
+Anyways
+
+update if you run Plex Media Server and props to Synology
+
+separately does anyone use Release bot or some other tool to scrape the web for when updates are available?</description>
+      <content:encoded><![CDATA[<p>So Plex updated their own Plex server at the end of November.  And I am pleasantly surprised to see Synology follow on updating their own Plex Media Server package within a month.</p>
+<p>Anyways</p>
+<p>update if you run Plex Media Server and props to Synology</p>
+<p>separately does anyone use Release bot or some other tool to scrape the web for when updates are available?</p>
+<p><a href="https://www.reddit.com/r/synology/comments/1yvkrdb/synology_plex_143611212_available_not_bad/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Latch on drive trays</title>
+      <link>https://www.reddit.com/r/synology/comments/1yz7guy/latch_on_drive_trays/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/synology/comments/1yz7guy/latch_on_drive_trays/</guid>
+      <comments>https://www.reddit.com/r/synology/comments/1yz7guy/latch_on_drive_trays/</comments>
+      <pubDate>Fri, 01 Jan 2027 23:03:33 +0000</pubDate>
+      <dc:creator>u/rapier1</dc:creator>
+      <category>NAS hardware</category>
+      <description>I have a 1618+ and for some reason the latches on two of the drive trays won't close. It doesn't impact functionality but it's anytime to look at. Anyone else have this issue and come up with a solution.</description>
+      <content:encoded><![CDATA[<p>I have a 1618+ and for some reason the latches on two of the drive trays won&#x27;t close. It doesn&#x27;t impact functionality but it&#x27;s anytime to look at. Anyone else have this issue and come up with a solution.</p>
+<p><a href="https://www.reddit.com/r/synology/comments/1yz7guy/latch_on_drive_trays/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Synology  (DSM 7.4.1): Better looking emails</title>
+      <link>https://www.reddit.com/r/synology/comments/1yyq0l6/synology_dsm_741_better_looking_emails/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/synology/comments/1yyq0l6/synology_dsm_741_better_looking_emails/</guid>
+      <comments>https://www.reddit.com/r/synology/comments/1yyq0l6/synology_dsm_741_better_looking_emails/</comments>
+      <pubDate>Fri, 01 Jan 2027 08:50:19 +0000</pubDate>
+      <dc:creator>u/magicdude4eva</dc:creator>
+      <category>Solved</category>
+      <description>Over the holidays (and with some extra #Claude tokens) I finally got around analysing how DSM sends out emails and how I could make those emails more functional (clickable links in those monthly reports or notifications). For my DS1019+ running on DSM 7.4.1 I created this solution which takes a backup of the current templates and then restyles them.
+
+I have tested applying and undoing and all of this works at least on my DS1019+ with the installed DSM version. I would be curious about your experience. Since I also use Telegram hooks and Synology seems to send the same template message, I could not restyle all of them. I also noticed that DSM does some email-line truncation which might be different in newer DSM versions - unfortunately I can not test this and would like your feedback.
+
+Github Repo: https://github.com/magicdude4eva/dsm-mail-styler</description>
+      <content:encoded><![CDATA[<p>Over the holidays (and with some extra #Claude tokens) I finally got around analysing how DSM sends out emails and how I could make those emails more functional (clickable links in those monthly reports or notifications). For my DS1019+ running on DSM 7.4.1 I created this solution which takes a backup of the current templates and then restyles them.</p>
+<p>I have tested applying and undoing and all of this works at least on my DS1019+ with the installed DSM version. I would be curious about your experience. Since I also use Telegram hooks and Synology seems to send the same template message, I could not restyle all of them. I also noticed that DSM does some email-line truncation which might be different in newer DSM versions - unfortunately I can not test this and would like your feedback.</p>
+<p>Github Repo: https://github.com/magicdude4eva/dsm-mail-styler</p>
+<p><a href="https://www.reddit.com/r/synology/comments/1yyq0l6/synology_dsm_741_better_looking_emails/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>DS1019+ suddenly on "Welcome" screen and "Not Installed" status  — troubleshooting advice needed?</title>
+      <link>https://www.reddit.com/r/synology/comments/1yxdch5/ds1019_suddenly_on_welcome_screen_and_not/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/synology/comments/1yxdch5/ds1019_suddenly_on_welcome_screen_and_not/</guid>
+      <comments>https://www.reddit.com/r/synology/comments/1yxdch5/ds1019_suddenly_on_welcome_screen_and_not/</comments>
+      <pubDate>Wed, 30 Dec 2026 15:44:08 +0000</pubDate>
+      <dc:creator>u/bs617</dc:creator>
+      <category>DSM</category>
+      <description>Looking for advice on troubleshooting a hardware/power issue vs. HDD failure on a remote Synology DS1019+ (4 bays populated, Bay 5 empty) before I pull the drives for recovery or attempt any reinstall.
+
+What happened (email warning timeline):
+
+6:27 AM: System detected an abnormal power failure on Drive 1 in Volume 1.
+
+6:27 AM: System detected an abnormal power failure on Drive 1 in Volume 1.
+
+7:07 AM: Storage Pool 1 degraded (3 of 4 active drives). Flagged Drive 4 (WD4003FRYZ-01F0DB0, serial ####).
+
+7:07 AM: Storage Pool 1 degraded (3 of 4 active drives). Flagged Drive 4 (WD4003FRYZ-01F0DB0, serial ####).
+
+7:16 AM: One or more missing drives detected in Storage Pool 1.
+
+7:16 AM: One or more missing drives detected in Storage Pool 1.
+
+7:16 AM: Improper shutdown warning (the person on-site heard beeping, couldn't power it down with the button, and unplugged the unit twice to stop it).
+
+7:16 AM: Improper shutdown warning (the person on-site heard beeping, couldn't power it down with the button, and unplugged the unit twice to stop it).
+
+7:17 AM: DS1019+ connected to UPS device.  I suspect the second unplugging happened after this as this was the last informational email.
+
+7:17 AM: DS1019+ connected to UPS device.  I suspect the second unplugging happened after this as this was the last informational email.
+
+Later in the morning when I went to access it I was presented with the "Welcome" DSM install screen and the status being "Not Installed"
+
+Later in the morning when I went to access it I was presented with the "Welcome" DSM install screen and the status being "Not Installed"
+
+Current state &amp; what I've already checked:
+
+Status LED is solid green; Disks 1–4 LEDs are all solid green (even after a clean power-down and reseating all four trays).
+
+Status LED is solid green; Disks 1–4 LEDs are all solid green (even after a clean power-down and reseating all four trays).
+
+Both the Web UI and Synology Assistant report Status: Not Installed (not Migratable or Configuration Lost).
+
+Both the Web UI and Synology Assistant report Status: Not Installed (not Migratable or Configuration Lost).
+
+Stepping through the installer reaches the warning that Drives 1–4 will be erased, so I stopped there.
+
+Stepping through the installer reaches the warning that Drives 1–4 will be erased, so I stopped there.
+
+SSH is closed; only ports 80, 5000, and 5001 are open.
+
+SSH is closed; only ports 80, 5000, and 5001 are open.
+
+Questions:
+
+Given the initial Drive 1 abnormal power failure followed by Drive 4 dropping, does this lean more toward a failing external power brick / backplane / SATA rail or just coincidental drive issues compounded by the hard power pulls?
+
+Given the initial Drive 1 abnormal power failure followed by Drive 4 dropping, does this lean more toward a failing external power brick / backplane / SATA rail or just coincidental drive issues compounded by the hard power pulls?
+
+Is there any non-destructive way to check chassis/backplane health remotely without touching the original 4 drives—or is my best bet pulling them, imaging/recovering on Linux (mdadm/lvm2), and testing the DS1019+ with a spare scratch drive in Bay 1?
+
+Is there any non-destructive way to check chassis/backplane health remotely without touching the original 4 drives—or is my best bet pulling them, imaging/recovering on Linux (mdadm/lvm2), and testing the DS1019+ with a spare scratch drive in Bay 1?
+
+Has anyone successfully brought a pool back via spare-drive DSM bootstrap + Online Assemble after a Not Installed state caused by hard power pulls, and is it worth trying after imaging?
+
+Has anyone successfully brought a pool back via spare-drive DSM bootstrap + Online Assemble after a Not Installed state caused by hard power pulls, and is it worth trying after imaging?
+
+I had went with Synology with the hopes of avoiding catastrophic failures but now I'm concerned the hardware (NAS) is the issue as having 2 drives failing at the same time seems unlikely.  In the end I have used HyperBackup to backup key items to my local Synology, but I would like to troubleshoot first insteady of just assuming the whole thing is a loss and starting from scratch.</description>
+      <content:encoded><![CDATA[<p>Looking for advice on troubleshooting a hardware/power issue vs. HDD failure on a remote Synology DS1019+ (4 bays populated, Bay 5 empty) before I pull the drives for recovery or attempt any reinstall.</p>
+<p>What happened (email warning timeline):</p>
+<p>6:27 AM: System detected an abnormal power failure on Drive 1 in Volume 1.</p>
+<p>6:27 AM: System detected an abnormal power failure on Drive 1 in Volume 1.</p>
+<p>7:07 AM: Storage Pool 1 degraded (3 of 4 active drives). Flagged Drive 4 (WD4003FRYZ-01F0DB0, serial ####).</p>
+<p>7:07 AM: Storage Pool 1 degraded (3 of 4 active drives). Flagged Drive 4 (WD4003FRYZ-01F0DB0, serial ####).</p>
+<p>7:16 AM: One or more missing drives detected in Storage Pool 1.</p>
+<p>7:16 AM: One or more missing drives detected in Storage Pool 1.</p>
+<p>7:16 AM: Improper shutdown warning (the person on-site heard beeping, couldn&#x27;t power it down with the button, and unplugged the unit twice to stop it).</p>
+<p>7:16 AM: Improper shutdown warning (the person on-site heard beeping, couldn&#x27;t power it down with the button, and unplugged the unit twice to stop it).</p>
+<p>7:17 AM: DS1019+ connected to UPS device.  I suspect the second unplugging happened after this as this was the last informational email.</p>
+<p>7:17 AM: DS1019+ connected to UPS device.  I suspect the second unplugging happened after this as this was the last informational email.</p>
+<p>Later in the morning when I went to access it I was presented with the &quot;Welcome&quot; DSM install screen and the status being &quot;Not Installed&quot;</p>
+<p>Later in the morning when I went to access it I was presented with the &quot;Welcome&quot; DSM install screen and the status being &quot;Not Installed&quot;</p>
+<p>Current state &amp; what I&#x27;ve already checked:</p>
+<p>Status LED is solid green; Disks 1–4 LEDs are all solid green (even after a clean power-down and reseating all four trays).</p>
+<p>Status LED is solid green; Disks 1–4 LEDs are all solid green (even after a clean power-down and reseating all four trays).</p>
+<p>Both the Web UI and Synology Assistant report Status: Not Installed (not Migratable or Configuration Lost).</p>
+<p>Both the Web UI and Synology Assistant report Status: Not Installed (not Migratable or Configuration Lost).</p>
+<p>Stepping through the installer reaches the warning that Drives 1–4 will be erased, so I stopped there.</p>
+<p>Stepping through the installer reaches the warning that Drives 1–4 will be erased, so I stopped there.</p>
+<p>SSH is closed; only ports 80, 5000, and 5001 are open.</p>
+<p>SSH is closed; only ports 80, 5000, and 5001 are open.</p>
+<p>Questions:</p>
+<p>Given the initial Drive 1 abnormal power failure followed by Drive 4 dropping, does this lean more toward a failing external power brick / backplane / SATA rail or just coincidental drive issues compounded by the hard power pulls?</p>
+<p>Given the initial Drive 1 abnormal power failure followed by Drive 4 dropping, does this lean more toward a failing external power brick / backplane / SATA rail or just coincidental drive issues compounded by the hard power pulls?</p>
+<p>Is there any non-destructive way to check chassis/backplane health remotely without touching the original 4 drives—or is my best bet pulling them, imaging/recovering on Linux (mdadm/lvm2), and testing the DS1019+ with a spare scratch drive in Bay 1?</p>
+<p>Is there any non-destructive way to check chassis/backplane health remotely without touching the original 4 drives—or is my best bet pulling them, imaging/recovering on Linux (mdadm/lvm2), and testing the DS1019+ with a spare scratch drive in Bay 1?</p>
+<p>Has anyone successfully brought a pool back via spare-drive DSM bootstrap + Online Assemble after a Not Installed state caused by hard power pulls, and is it worth trying after imaging?</p>
+<p>Has anyone successfully brought a pool back via spare-drive DSM bootstrap + Online Assemble after a Not Installed state caused by hard power pulls, and is it worth trying after imaging?</p>
+<p>I had went with Synology with the hopes of avoiding catastrophic failures but now I&#x27;m concerned the hardware (NAS) is the issue as having 2 drives failing at the same time seems unlikely.  In the end I have used HyperBackup to backup key items to my local Synology, but I would like to troubleshoot first insteady of just assuming the whole thing is a loss and starting from scratch.</p>
+<p><a href="https://www.reddit.com/r/synology/comments/1yxdch5/ds1019_suddenly_on_welcome_screen_and_not/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>M2 slots</title>
+      <link>https://www.reddit.com/r/synology/comments/1yyac3d/m2_slots/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/synology/comments/1yyac3d/m2_slots/</guid>
+      <comments>https://www.reddit.com/r/synology/comments/1yyac3d/m2_slots/</comments>
+      <pubDate>Thu, 31 Dec 2026 18:10:38 +0000</pubDate>
+      <dc:creator>u/Financial_Vast_6340</dc:creator>
+      <category>NAS hardware</category>
+      <description>Hi. I have a ds725+, and i want to use the m2 slots for cache. I scrolled through the compatability list, and i only see them from synology themselves, does this mean any other disk won't do the job? Is there anyone who put a random brand in it and it worked?</description>
+      <content:encoded><![CDATA[<p>Hi. I have a ds725+, and i want to use the m2 slots for cache. I scrolled through the compatability list, and i only see them from synology themselves, does this mean any other disk won&#x27;t do the job? Is there anyone who put a random brand in it and it worked?</p>
+<p><a href="https://www.reddit.com/r/synology/comments/1yyac3d/m2_slots/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>After deleting backup versions, Hyper Backup reports that my source folder on the drive is 500 GB when it's really 1.7 TB on the drive and 1.7 TB on the remote cloud backup service</title>
+      <link>https://www.reddit.com/r/synology/comments/1yxsiai/after_deleting_backup_versions_hyper_backup/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/synology/comments/1yxsiai/after_deleting_backup_versions_hyper_backup/</guid>
+      <comments>https://www.reddit.com/r/synology/comments/1yxsiai/after_deleting_backup_versions_hyper_backup/</comments>
+      <pubDate>Thu, 31 Dec 2026 02:26:33 +0000</pubDate>
+      <dc:creator>u/aegrotatio</dc:creator>
+      <category>Solved</category>
+      <description>Is this a common problem?  I've tried verifying the backup but I don't want to redownload or reupload everything.
+
+I'm deleting all my versioned backups and disabling backup history it to see if it clears up.  I have my backup versions on an external hard drive so I don't need them in the cloud anymore.
+
+EDIT:  I found out what happened.  One of the folders that I moved into this folder turned out to be a BTRFS subvolume.  This subvolume was previously created by the Shared Folders control panel and I moved it into this folder manually.  As a result, all DSM apps (except File Explorer) couldn't see it when reporting data totals.  Hyper Backup appears to have still backed the data up, though.
+
+The Shared Folder control panel creates its shared folders as BTRFS subvolumes.  Parts of DSM and most of its apps cannot handle BTRFS subvolumes properly.</description>
+      <content:encoded><![CDATA[<p>Is this a common problem?  I&#x27;ve tried verifying the backup but I don&#x27;t want to redownload or reupload everything.</p>
+<p>I&#x27;m deleting all my versioned backups and disabling backup history it to see if it clears up.  I have my backup versions on an external hard drive so I don&#x27;t need them in the cloud anymore.</p>
+<p>EDIT:  I found out what happened.  One of the folders that I moved into this folder turned out to be a BTRFS subvolume.  This subvolume was previously created by the Shared Folders control panel and I moved it into this folder manually.  As a result, all DSM apps (except File Explorer) couldn&#x27;t see it when reporting data totals.  Hyper Backup appears to have still backed the data up, though.</p>
+<p>The Shared Folder control panel creates its shared folders as BTRFS subvolumes.  Parts of DSM and most of its apps cannot handle BTRFS subvolumes properly.</p>
+<p><a href="https://www.reddit.com/r/synology/comments/1yxsiai/after_deleting_backup_versions_hyper_backup/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

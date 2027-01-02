@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/premiere: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/premiere/top/?t=month</link>
+    <description>The highest-scoring posts on r/premiere over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/premiere</category>
+    <lastBuildDate>Sat, 02 Jan 2027 07:15:06 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/premiere/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>So, I tried for days, I swear. But I can't.</title>
+      <link>https://www.reddit.com/r/premiere/comments/1ygxxcm/so_i_tried_for_days_i_swear_but_i_cant/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/premiere/comments/1ygxxcm/so_i_tried_for_days_i_swear_but_i_cant/</guid>
+      <comments>https://www.reddit.com/r/premiere/comments/1ygxxcm/so_i_tried_for_days_i_swear_but_i_cant/</comments>
+      <pubDate>Wed, 09 Dec 2026 19:00:37 +0000</pubDate>
+      <dc:creator>u/fabioaa</dc:creator>
+      <category>Feedback/Critique/Pro Tip</category>
+      <description>So, I tried for days, I swear. But I can't.</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/snb4xa330l6i1.jpeg" alt="So, I tried for days, I swear. But I can&#x27;t."></p>
+<p><a href="https://www.reddit.com/r/premiere/comments/1ygxxcm/so_i_tried_for_days_i_swear_but_i_cant/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/snb4xa330l6i1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/snb4xa330l6i1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/snb4xa330l6i1.jpeg"/>
+    </item>
+    <item>
+      <title>14 years in Premiere and I just learned you can pick the audio track mid drag with Cmd+Shift</title>
+      <link>https://www.reddit.com/r/premiere/comments/1yxkhv3/14_years_in_premiere_and_i_just_learned_you_can/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/premiere/comments/1yxkhv3/14_years_in_premiere_and_i_just_learned_you_can/</guid>
+      <comments>https://www.reddit.com/r/premiere/comments/1yxkhv3/14_years_in_premiere_and_i_just_learned_you_can/</comments>
+      <pubDate>Wed, 30 Dec 2026 20:26:58 +0000</pubDate>
+      <dc:creator>u/RyanFromBKKD</dc:creator>
+      <category>How do I do this? / Workflow Advice / Looking for plugin</category>
+      <description>I've been cutting in Premiere since 2012 and somehow never knew this.
+
+The problem: you drag a linked clip over, and its audio lands on the same track as audio that's already there and overwrites it. My workaround this whole time was to select just the audio, pull it down a track, reselect the whole clip, then drag it where I wanted. Every time. For 14 years.
+
+The fix: start dragging the clip. While you're still holding the mouse button, hold Cmd+Shift (Ctrl+Shift on Windows) and move your cursor down into the audio tracks. The video stays on the track you picked and you choose where the audio lands. One
+
+A couple of notes from what I've read:
+
+On older versions the modifier was apparently just Shift, so try that if Cmd+Shift does nothing.
+
+On older versions the modifier was apparently just Shift, so try that if Cmd+Shift does nothing.
+
+It won't drop if the channel types don't match, like stereo audio onto a 5.1 track.
+
+It won't drop if the channel types don't match, like stereo audio onto a 5.1 track.
+
+Posting this in case anyone else has been doing it the long way. If you already knew, please tell me what else I'm missing, because clearly there's more.</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve been cutting in Premiere since 2012 and somehow never knew this.</p>
+<p>The problem: you drag a linked clip over, and its audio lands on the same track as audio that&#x27;s already there and overwrites it. My workaround this whole time was to select just the audio, pull it down a track, reselect the whole clip, then drag it where I wanted. Every time. For 14 years.</p>
+<p>The fix: start dragging the clip. While you&#x27;re still holding the mouse button, hold Cmd+Shift (Ctrl+Shift on Windows) and move your cursor down into the audio tracks. The video stays on the track you picked and you choose where the audio lands. One</p>
+<p>A couple of notes from what I&#x27;ve read:</p>
+<p>On older versions the modifier was apparently just Shift, so try that if Cmd+Shift does nothing.</p>
+<p>On older versions the modifier was apparently just Shift, so try that if Cmd+Shift does nothing.</p>
+<p>It won&#x27;t drop if the channel types don&#x27;t match, like stereo audio onto a 5.1 track.</p>
+<p>It won&#x27;t drop if the channel types don&#x27;t match, like stereo audio onto a 5.1 track.</p>
+<p>Posting this in case anyone else has been doing it the long way. If you already knew, please tell me what else I&#x27;m missing, because clearly there&#x27;s more.</p>
+<p><a href="https://www.reddit.com/r/premiere/comments/1yxkhv3/14_years_in_premiere_and_i_just_learned_you_can/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I am an idiot and I just figured something out.</title>
+      <link>https://www.reddit.com/r/premiere/comments/1yi5yx2/i_am_an_idiot_and_i_just_figured_something_out/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/premiere/comments/1yi5yx2/i_am_an_idiot_and_i_just_figured_something_out/</guid>
+      <comments>https://www.reddit.com/r/premiere/comments/1yi5yx2/i_am_an_idiot_and_i_just_figured_something_out/</comments>
+      <pubDate>Fri, 11 Dec 2026 07:48:48 +0000</pubDate>
+      <dc:creator>u/neonpostits</dc:creator>
+      <category>How do I do this?/Workflow Advice/Looking for plugin (Solved!)</category>
+      <description>I was today years old when I figured out you can export multiple selected sequences from the project tab.
+
+I was exporting 24 individual sequences every single week, one-at-a-time.
+
+Going on 15 years doing this gig. I feel like I have my life back.</description>
+      <content:encoded><![CDATA[<p>I was today years old when I figured out you can export multiple selected sequences from the project tab.</p>
+<p>I was exporting 24 individual sequences every single week, one-at-a-time.</p>
+<p>Going on 15 years doing this gig. I feel like I have my life back.</p>
+<p><a href="https://www.reddit.com/r/premiere/comments/1yi5yx2/i_am_an_idiot_and_i_just_figured_something_out/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Color Mode Tutorials, most average 4min or less (yes, made by me over the weekend)</title>
+      <link>https://www.reddit.com/r/premiere/comments/1yc244u/color_mode_tutorials_most_average_4min_or_less/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/premiere/comments/1yc244u/color_mode_tutorials_most_average_4min_or_less/</guid>
+      <comments>https://www.reddit.com/r/premiere/comments/1yc244u/color_mode_tutorials_most_average_4min_or_less/</comments>
+      <pubDate>Thu, 03 Dec 2026 18:53:11 +0000</pubDate>
+      <dc:creator>u/greenysmac</dc:creator>
+      <category>Tutorial (Not Asking for One!)</category>
+      <description>Disclaimer: In case you didn't know, I consult in this space (not just Adobe either). I did this for free, which I hate.
+
+Back in April, I actually taught Color Mode at NAB - but with a very non Adobe, non-scripted approach about color that is true for any/every tool.
+
+I don't see much strong tutorials - and watching the subreddit, I decided to record these over the weekend.
+
+I hope you find these practical, because I set out to actually teach the new tools; there's little that I'd go to Lumetri for.
+
+Getting oriented in your first 5 minutes: a crash course so you don't feel lost.
+
+Getting oriented in your first 5 minutes: a crash course so you don't feel lost.
+
+Working fast with keyboard shortcuts in Color Mode: Q W E R T and the arrow keys.
+
+Working fast with keyboard shortcuts in Color Mode: Q W E R T and the arrow keys.
+
+My strategy to approaching grading in Adobe Premiere 2027 Start big. Groups and a style for the whole timeline first, only touch clip effects when needed.
+
+My strategy to approaching grading in Adobe Premiere 2027 Start big. Groups and a style for the whole timeline first, only touch clip effects when needed.
+
+Working smart by making the interface yours:  There's a bunch of hidden good stuff here - including a horizontal timeline workspace.
+
+Working smart by making the interface yours:  There's a bunch of hidden good stuff here - including a horizontal timeline workspace.
+
+The basics of color management: it means less work per shot and yes, I think LUTs are a mistake because they're destructive. Color management is way better by far*.  But yes*, I can do good work with LUTs too.
+
+The basics of color management: it means less work per shot and yes, I think LUTs are a mistake because they're destructive. Color management is way better by far*.  But yes*, I can do good work with LUTs too.
+
+Thinking of Zones coming from a Curve Perspective: I've used curves since they came out in photoshop…but I've been working zonally for years - and want you to see what I see.
+
+Thinking of Zones coming from a Curve Perspective: I've used curves since they came out in photoshop…but I've been working zonally for years - and want you to see what I see.
+
+What's available for shot matching in 2027: Matching is hard - and I never liked Lumetris. So…I show how I work with exposure and an intuitive mindset. It's how I look at shots (luma first, then chroma). Yes, I use the AI assistant. But also an open source tool called ProMatch.
+
+What's available for shot matching in 2027: Matching is hard - and I never liked Lumetris. So…I show how I work with exposure and an intuitive mindset. It's how I look at shots (luma first, then chroma). Yes, I use the AI assistant. But also an open source tool called ProMatch.
+
+Getting the most out of Lumetri in 2027: Lumetri still works and I have a workspace for it. There's also the copy (with curves or wheels open) and paste attributes - meaning they're open when you get there.
+
+Getting the most out of Lumetri in 2027: Lumetri still works and I have a workspace for it. There's also the copy (with curves or wheels open) and paste attributes - meaning they're open when you get there.
+
+As I said when 2027 dropped - If you're mid project, stay where you are until it's finished. I'm hesitant to move versions anyway until the first point release (the major bugs get fixed then.</description>
+      <content:encoded><![CDATA[<p>Disclaimer: In case you didn&#x27;t know, I consult in this space (not just Adobe either). I did this for free, which I hate.</p>
+<p>Back in April, I actually taught Color Mode at NAB - but with a very non Adobe, non-scripted approach about color that is true for any/every tool.</p>
+<p>I don&#x27;t see much strong tutorials - and watching the subreddit, I decided to record these over the weekend.</p>
+<p>I hope you find these practical, because I set out to actually teach the new tools; there&#x27;s little that I&#x27;d go to Lumetri for.</p>
+<p>Getting oriented in your first 5 minutes: a crash course so you don&#x27;t feel lost.</p>
+<p>Getting oriented in your first 5 minutes: a crash course so you don&#x27;t feel lost.</p>
+<p>Working fast with keyboard shortcuts in Color Mode: Q W E R T and the arrow keys.</p>
+<p>Working fast with keyboard shortcuts in Color Mode: Q W E R T and the arrow keys.</p>
+<p>My strategy to approaching grading in Adobe Premiere 2027 Start big. Groups and a style for the whole timeline first, only touch clip effects when needed.</p>
+<p>My strategy to approaching grading in Adobe Premiere 2027 Start big. Groups and a style for the whole timeline first, only touch clip effects when needed.</p>
+<p>Working smart by making the interface yours:  There&#x27;s a bunch of hidden good stuff here - including a horizontal timeline workspace.</p>
+<p>Working smart by making the interface yours:  There&#x27;s a bunch of hidden good stuff here - including a horizontal timeline workspace.</p>
+<p>The basics of color management: it means less work per shot and yes, I think LUTs are a mistake because they&#x27;re destructive. Color management is way better by far*.  But yes*, I can do good work with LUTs too.</p>
+<p>The basics of color management: it means less work per shot and yes, I think LUTs are a mistake because they&#x27;re destructive. Color management is way better by far*.  But yes*, I can do good work with LUTs too.</p>
+<p>Thinking of Zones coming from a Curve Perspective: I&#x27;ve used curves since they came out in photoshop…but I&#x27;ve been working zonally for years - and want you to see what I see.</p>
+<p>Thinking of Zones coming from a Curve Perspective: I&#x27;ve used curves since they came out in photoshop…but I&#x27;ve been working zonally for years - and want you to see what I see.</p>
+<p>What&#x27;s available for shot matching in 2027: Matching is hard - and I never liked Lumetris. So…I show how I work with exposure and an intuitive mindset. It&#x27;s how I look at shots (luma first, then chroma). Yes, I use the AI assistant. But also an open source tool called ProMatch.</p>
+<p>What&#x27;s available for shot matching in 2027: Matching is hard - and I never liked Lumetris. So…I show how I work with exposure and an intuitive mindset. It&#x27;s how I look at shots (luma first, then chroma). Yes, I use the AI assistant. But also an open source tool called ProMatch.</p>
+<p>Getting the most out of Lumetri in 2027: Lumetri still works and I have a workspace for it. There&#x27;s also the copy (with curves or wheels open) and paste attributes - meaning they&#x27;re open when you get there.</p>
+<p>Getting the most out of Lumetri in 2027: Lumetri still works and I have a workspace for it. There&#x27;s also the copy (with curves or wheels open) and paste attributes - meaning they&#x27;re open when you get there.</p>
+<p>As I said when 2027 dropped - If you&#x27;re mid project, stay where you are until it&#x27;s finished. I&#x27;m hesitant to move versions anyway until the first point release (the major bugs get fixed then.</p>
+<p><a href="https://www.reddit.com/r/premiere/comments/1yc244u/color_mode_tutorials_most_average_4min_or_less/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How often do you click on the Cmd + Save.</title>
+      <link>https://www.reddit.com/r/premiere/comments/1ywm2o4/how_often_do_you_click_on_the_cmd_save/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/premiere/comments/1ywm2o4/how_often_do_you_click_on_the_cmd_save/</guid>
+      <comments>https://www.reddit.com/r/premiere/comments/1ywm2o4/how_often_do_you_click_on_the_cmd_save/</comments>
+      <pubDate>Tue, 29 Dec 2026 17:39:35 +0000</pubDate>
+      <dc:creator>u/Melodic-Excitement-9</dc:creator>
+      <category>How do I do this? / Workflow Advice / Looking for plugin</category>
+      <description>Out of curiosity, how often do you hit Cmd + S? I think I've been traumatized to the point where I pretty much hit it after every little move. It's become second nature at this point. 😂</description>
+      <content:encoded><![CDATA[<p>Out of curiosity, how often do you hit Cmd + S? I think I&#x27;ve been traumatized to the point where I pretty much hit it after every little move. It&#x27;s become second nature at this point. 😂</p>
+<p><a href="https://www.reddit.com/r/premiere/comments/1ywm2o4/how_often_do_you_click_on_the_cmd_save/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Color Presets? We can't be serious</title>
+      <link>https://www.reddit.com/r/premiere/comments/1ynfoue/color_presets_we_cant_be_serious/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/premiere/comments/1ynfoue/color_presets_we_cant_be_serious/</guid>
+      <comments>https://www.reddit.com/r/premiere/comments/1ynfoue/color_presets_we_cant_be_serious/</comments>
+      <pubDate>Thu, 17 Dec 2026 22:36:36 +0000</pubDate>
+      <dc:creator>u/Gjhobbs</dc:creator>
+      <category>Premiere Pro Tech Support</category>
+      <description>I just spent like 20 minutes doing a color clip adjustment that I need to use across multiple projects. Tweaking highlights and shadows to get it just right...And then I find out you can't save them as presets and they have to be a style?
+
+So I go check and apparently I have to copy every single parameter on their own individually to make it into a style...except styles don't support shadow and highlight zones? Is this a joke? Am I missing something?</description>
+      <content:encoded><![CDATA[<p>I just spent like 20 minutes doing a color clip adjustment that I need to use across multiple projects. Tweaking highlights and shadows to get it just right...And then I find out you can&#x27;t save them as presets and they have to be a style?</p>
+<p>So I go check and apparently I have to copy every single parameter on their own individually to make it into a style...except styles don&#x27;t support shadow and highlight zones? Is this a joke? Am I missing something?</p>
+<p><a href="https://www.reddit.com/r/premiere/comments/1ynfoue/color_presets_we_cant_be_serious/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How do I make music sound like it's being played at a live event?</title>
+      <link>https://www.reddit.com/r/premiere/comments/1yf0lar/how_do_i_make_music_sound_like_its_being_played/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/premiere/comments/1yf0lar/how_do_i_make_music_sound_like_its_being_played/</guid>
+      <comments>https://www.reddit.com/r/premiere/comments/1yf0lar/how_do_i_make_music_sound_like_its_being_played/</comments>
+      <pubDate>Mon, 07 Dec 2026 11:09:13 +0000</pubDate>
+      <dc:creator>u/Sho_2003</dc:creator>
+      <category>How do I do this? / Workflow Advice / Looking for plugin</category>
+      <description>How do I make music sound like it's being played at a live event?</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/how-do-i-make-music-sound-like-its-being-played-at-a-live-v0-YzR0cHpvdTBlNDZpMfyJnMljhaaz3pAngO8pOcc91pnz2iL87XOBLsJJ60Ix.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=914c01a8b29f8d40292fce2cbfcdac1c44b47229" alt="How do I make music sound like it&#x27;s being played at a live event?"></p>
+<p><a href="https://www.reddit.com/r/premiere/comments/1yf0lar/how_do_i_make_music_sound_like_its_being_played/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/how-do-i-make-music-sound-like-its-being-played-at-a-live-v0-YzR0cHpvdTBlNDZpMfyJnMljhaaz3pAngO8pOcc91pnz2iL87XOBLsJJ60Ix.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=914c01a8b29f8d40292fce2cbfcdac1c44b47229" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/how-do-i-make-music-sound-like-its-being-played-at-a-live-v0-YzR0cHpvdTBlNDZpMfyJnMljhaaz3pAngO8pOcc91pnz2iL87XOBLsJJ60Ix.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=914c01a8b29f8d40292fce2cbfcdac1c44b47229" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/how-do-i-make-music-sound-like-its-being-played-at-a-live-v0-YzR0cHpvdTBlNDZpMfyJnMljhaaz3pAngO8pOcc91pnz2iL87XOBLsJJ60Ix.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=914c01a8b29f8d40292fce2cbfcdac1c44b47229"/>
+    </item>
+    <item>
+      <title>Suggestions and improvements for the new color mode</title>
+      <link>https://www.reddit.com/r/premiere/comments/1yeya4q/suggestions_and_improvements_for_the_new_color/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/premiere/comments/1yeya4q/suggestions_and_improvements_for_the_new_color/</guid>
+      <comments>https://www.reddit.com/r/premiere/comments/1yeya4q/suggestions_and_improvements_for_the_new_color/</comments>
+      <pubDate>Mon, 07 Dec 2026 08:43:04 +0000</pubDate>
+      <dc:creator>u/aeronium</dc:creator>
+      <category>Feedback/Critique/Pro Tip</category>
+      <description>Tried color mode the past few days and I have a few suggestions for the Premiere team.
+
+Considering how the lumetri panel has been dropped, I hope the premiere team can consider implementing these suggestions promptly due to the gap it has left behind.
+
+1. Switching to color mode takes time.
+
+The bigger the project or more clips in it, the longer it seems to switch. This is a huge pain when jumping between the edit tab and color tab frequently. Even with my speeced out macbook pro or PC, the switch isn't seamless and instantaneous.
+
+A) Perhaps allow color mode to run in a panel in the edit tab?
+
+B) Or optimize it so that switching tabs won't take 3-7 seconds (I'm more skeptical about this is possible seeing how poorly optimized and bloated premiere is feeling in recent years).
+
+2. We need a fast and easy method to tweak the exposure and colors of clips. Switching to color mode just to do this is too cumbersome for fast turn around projects. How about letting basic adjustments from color mode available in the edit panel?
+
+3. Numerical values. Useful when you don't want to "eyeball" adjustments
+
+4. Ability to see timeline in the color tab. It's just such a weird UX exclusion. We're just scrubbing the play head blind now</description>
+      <content:encoded><![CDATA[<p>Tried color mode the past few days and I have a few suggestions for the Premiere team.</p>
+<p>Considering how the lumetri panel has been dropped, I hope the premiere team can consider implementing these suggestions promptly due to the gap it has left behind.</p>
+<p>1. Switching to color mode takes time.</p>
+<p>The bigger the project or more clips in it, the longer it seems to switch. This is a huge pain when jumping between the edit tab and color tab frequently. Even with my speeced out macbook pro or PC, the switch isn&#x27;t seamless and instantaneous.</p>
+<p>A) Perhaps allow color mode to run in a panel in the edit tab?</p>
+<p>B) Or optimize it so that switching tabs won&#x27;t take 3-7 seconds (I&#x27;m more skeptical about this is possible seeing how poorly optimized and bloated premiere is feeling in recent years).</p>
+<p>2. We need a fast and easy method to tweak the exposure and colors of clips. Switching to color mode just to do this is too cumbersome for fast turn around projects. How about letting basic adjustments from color mode available in the edit panel?</p>
+<p>3. Numerical values. Useful when you don&#x27;t want to &quot;eyeball&quot; adjustments</p>
+<p>4. Ability to see timeline in the color tab. It&#x27;s just such a weird UX exclusion. We&#x27;re just scrubbing the play head blind now</p>
+<p><a href="https://www.reddit.com/r/premiere/comments/1yeya4q/suggestions_and_improvements_for_the_new_color/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What’s a feature you took way too long to discover?</title>
+      <link>https://www.reddit.com/r/premiere/comments/1yicj0r/whats_a_feature_you_took_way_too_long_to_discover/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/premiere/comments/1yicj0r/whats_a_feature_you_took_way_too_long_to_discover/</guid>
+      <comments>https://www.reddit.com/r/premiere/comments/1yicj0r/whats_a_feature_you_took_way_too_long_to_discover/</comments>
+      <pubDate>Fri, 11 Dec 2026 14:15:16 +0000</pubDate>
+      <dc:creator>u/Schnitzenium</dc:creator>
+      <category>How do I do this? / Workflow Advice / Looking for plugin</category>
+      <description>It took me 2 years to discover masking existed, now I use it just about every second I’m editing
+
+Hopefully finding out there’s more here that I should’ve known about years ago</description>
+      <content:encoded><![CDATA[<p>It took me 2 years to discover masking existed, now I use it just about every second I’m editing</p>
+<p>Hopefully finding out there’s more here that I should’ve known about years ago</p>
+<p><a href="https://www.reddit.com/r/premiere/comments/1yicj0r/whats_a_feature_you_took_way_too_long_to_discover/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Thank you to all who recommended downgrading to Pr 2026, the LTS version of Pr.</title>
+      <link>https://www.reddit.com/r/premiere/comments/1ynebaf/thank_you_to_all_who_recommended_downgrading_to/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/premiere/comments/1ynebaf/thank_you_to_all_who_recommended_downgrading_to/</guid>
+      <comments>https://www.reddit.com/r/premiere/comments/1ynebaf/thank_you_to_all_who_recommended_downgrading_to/</comments>
+      <pubDate>Thu, 17 Dec 2026 21:34:55 +0000</pubDate>
+      <dc:creator>u/MLitty_UNCP</dc:creator>
+      <category>Premiere Pro Tech Support</category>
+      <description>I recently upgraded to Premiere 2027 for all of the new "features" and with the hope of a little more stability. What I found was a LOT less stability. The time spent in crash recovery was astoundingly frustrating. I normally don't upgrade to .0 versions but took the risk.
+
+After reading several threads on others' experiences with 2027, many recommending a downgrade, I scrapped the project I was working on, downgraded to 2026 and started over. I'm back to productivity again.
+
+During the downgrade process, I also noticed that Adobe refers to 2026 as the "Long-term Supported" release, reminding me of Debian Linux. Yeah, you can get the latest but the LTS version is going to be a lot more stable. In a production environment, stability trumps bells and whistles.
+
+After the downgrade, I revisited my graphics drivers and found that two driver upgrades had failed without error/warning. Fixing those seems to have resolved my issues with Pr 2026 that initially motivated the upgrade.
+
+I'll be sticking with 2026 until 2027 becomes the LTS version.</description>
+      <content:encoded><![CDATA[<p>I recently upgraded to Premiere 2027 for all of the new &quot;features&quot; and with the hope of a little more stability. What I found was a LOT less stability. The time spent in crash recovery was astoundingly frustrating. I normally don&#x27;t upgrade to .0 versions but took the risk.</p>
+<p>After reading several threads on others&#x27; experiences with 2027, many recommending a downgrade, I scrapped the project I was working on, downgraded to 2026 and started over. I&#x27;m back to productivity again.</p>
+<p>During the downgrade process, I also noticed that Adobe refers to 2026 as the &quot;Long-term Supported&quot; release, reminding me of Debian Linux. Yeah, you can get the latest but the LTS version is going to be a lot more stable. In a production environment, stability trumps bells and whistles.</p>
+<p>After the downgrade, I revisited my graphics drivers and found that two driver upgrades had failed without error/warning. Fixing those seems to have resolved my issues with Pr 2026 that initially motivated the upgrade.</p>
+<p>I&#x27;ll be sticking with 2026 until 2027 becomes the LTS version.</p>
+<p><a href="https://www.reddit.com/r/premiere/comments/1ynebaf/thank_you_to_all_who_recommended_downgrading_to/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,440 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/FlutterDev: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/FlutterDev/top/?t=week</link>
+    <description>The highest-scoring posts on r/FlutterDev over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/FlutterDev</category>
+    <lastBuildDate>Sat, 02 Jan 2027 06:29:44 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/flutterdev/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>pub.dev just passed 100k packages</title>
+      <link>https://www.reddit.com/r/FlutterDev/comments/1yxmrn2/pubdev_just_passed_100k_packages/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/FlutterDev/comments/1yxmrn2/pubdev_just_passed_100k_packages/</guid>
+      <comments>https://www.reddit.com/r/FlutterDev/comments/1yxmrn2/pubdev_just_passed_100k_packages/</comments>
+      <pubDate>Wed, 30 Dec 2026 22:04:56 +0000</pubDate>
+      <dc:creator>u/Rexios80</dc:creator>
+      <category>Tooling</category>
+      <description>pub.dev just passed 100k packages</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/just-passed-100k-packages-v0-ggGdAhiaP_t5av-RVqnvh4RGxXmZqrG6CZPgGIPG6EM.png?auto=webp&amp;s=0da8498ef7749d03ea13cea2d73bb46632d49fca" alt="pub.dev just passed 100k packages"></p>
+<p><a href="https://www.reddit.com/r/FlutterDev/comments/1yxmrn2/pubdev_just_passed_100k_packages/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/just-passed-100k-packages-v0-ggGdAhiaP_t5av-RVqnvh4RGxXmZqrG6CZPgGIPG6EM.png?auto=webp&amp;s=0da8498ef7749d03ea13cea2d73bb46632d49fca" length="0" type="image/png"/>
+      <media:content url="https://external-preview.redd.it/just-passed-100k-packages-v0-ggGdAhiaP_t5av-RVqnvh4RGxXmZqrG6CZPgGIPG6EM.png?auto=webp&amp;s=0da8498ef7749d03ea13cea2d73bb46632d49fca" medium="image" type="image/png"/>
+      <media:thumbnail url="https://external-preview.redd.it/just-passed-100k-packages-v0-ggGdAhiaP_t5av-RVqnvh4RGxXmZqrG6CZPgGIPG6EM.png?auto=webp&amp;s=0da8498ef7749d03ea13cea2d73bb46632d49fca"/>
+    </item>
+    <item>
+      <title>Flutter Motion Studio – Beautiful animations for Flutter apps</title>
+      <link>https://www.reddit.com/r/FlutterDev/comments/1yx5ibc/flutter_motion_studio_beautiful_animations_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/FlutterDev/comments/1yx5ibc/flutter_motion_studio_beautiful_animations_for/</guid>
+      <comments>https://www.reddit.com/r/FlutterDev/comments/1yx5ibc/flutter_motion_studio_beautiful_animations_for/</comments>
+      <pubDate>Wed, 30 Dec 2026 08:56:08 +0000</pubDate>
+      <dc:creator>u/TeachingFrequent8205</dc:creator>
+      <category>Plugin</category>
+      <description>I've recently published a Flutter package called Flutter Motion Studio.
+
+It provides a collection of beautiful, premium-looking animations that you can easily add to your Flutter applications.
+
+If you're looking to make your app UI more modern and interactive, feel free to give it a try!
+
+Package: https://pub.dev/packages/flutter_motion_studio
+
+Documentation &amp; demos: https://motion.sabinpoudel46.com.np/
+
+Would love to hear your feedback and suggestions!</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve recently published a Flutter package called Flutter Motion Studio.</p>
+<p>It provides a collection of beautiful, premium-looking animations that you can easily add to your Flutter applications.</p>
+<p>If you&#x27;re looking to make your app UI more modern and interactive, feel free to give it a try!</p>
+<p>Package: https://pub.dev/packages/flutter_motion_studio</p>
+<p>Documentation &amp; demos: https://motion.sabinpoudel46.com.np/</p>
+<p>Would love to hear your feedback and suggestions!</p>
+<p><a href="https://www.reddit.com/r/FlutterDev/comments/1yx5ibc/flutter_motion_studio_beautiful_animations_for/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>You probably don't need Rust for that Flutter plugin: a PDF engine in plain Dart, benchmarked against a Rust one</title>
+      <link>https://www.reddit.com/r/FlutterDev/comments/1yxf9s1/you_probably_dont_need_rust_for_that_flutter/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/FlutterDev/comments/1yxf9s1/you_probably_dont_need_rust_for_that_flutter/</guid>
+      <comments>https://www.reddit.com/r/FlutterDev/comments/1yxf9s1/you_probably_dont_need_rust_for_that_flutter/</comments>
+      <pubDate>Wed, 30 Dec 2026 17:00:34 +0000</pubDate>
+      <dc:creator>u/SwiftScoutSimon</dc:creator>
+      <category>Plugin</category>
+      <description>The usual advice for anything that has to be fast in Flutter is "write it in Rust and bind it with FFI". But how far does plain Dart get first? A PDF renderer sounds like the worst possible place to find out, and Lumide, my desktop code editor, happened to need one for its PDF preview.
+
+The result is fluffy_pdf. The parser, fonts, colors, JBIG2, encryption and so on are all Dart. It adds no native code of its own.
+
+Here's how it compares with flutter_pdfview's new Rust engine, on a Pixel 7 in release builds:
+
+This doesn't mean Dart is faster than Rust. For the same number crunching, I'd expect Rust to win. But most of the time in a plugin like this isn't spent on number crunching:
+
+Let Flutter draw. For most pages, the engine sends flat lists of numbers to the UI isolate, and Flutter draws them. There's no full-page bitmap to make and hand over.
+
+Let Flutter draw. For most pages, the engine sends flat lists of numbers to the UI isolate, and Flutter draws them. There's no full-page bitmap to make and hand over.
+
+Do less work. For a big JPEG scan, it only decodes the part you can see, at the size it's shown.
+
+Do less work. For a big JPEG scan, it only decodes the part you can see, at the size it's shown.
+
+Use isolates. The parsing never runs on the UI thread, except on the web, where the engine shares the main thread.
+
+Use isolates. The parsing never runs on the UI thread, except on the web, where the engine shares the main thread.
+
+You also skip the Rust toolchain, the binaries for every architecture and the FFI bindings, and it runs on the web.
+
+Where Rust still wins: it uses less memory on detailed drawings, and it opened the scan a little sooner. And if a great Rust or C++ library already exists and you just need it to work, bind it. That's a perfectly good reason.
+
+My point is only this: profile a Dart version before you reach for FFI.
+
+This isn't a one-off, by the way. fluffy_pdf is part of brown_fox, a set of rendering packages in plain Dart. The SVG, HTML and Markdown ones already run in production in Lumide.
+
+Disclosure: fluffy_pdf is my package, and you shouldn't take my word for the numbers. The benchmark, all the results and the cases where it loses are in the repo. It's been measured on one phone so far, and I'd love to see results from others.
+
+fluffy_pdf: https://pub.dev/packages/fluffy_pdf
+
+fluffy_pdf: https://pub.dev/packages/fluffy_pdf
+
+Results and how to run them: https://github.com/SoFluffyOS/brown_fox/blob/develop/benchmarks/pdf/RESULTS.md
+
+Results and how to run them: https://github.com/SoFluffyOS/brown_fox/blob/develop/benchmarks/pdf/RESULTS.md
+
+The other packages: https://github.com/SoFluffyOS/brown_fox
+
+The other packages: https://github.com/SoFluffyOS/brown_fox</description>
+      <content:encoded><![CDATA[<p>The usual advice for anything that has to be fast in Flutter is &quot;write it in Rust and bind it with FFI&quot;. But how far does plain Dart get first? A PDF renderer sounds like the worst possible place to find out, and Lumide, my desktop code editor, happened to need one for its PDF preview.</p>
+<p>The result is fluffy_pdf. The parser, fonts, colors, JBIG2, encryption and so on are all Dart. It adds no native code of its own.</p>
+<p>Here&#x27;s how it compares with flutter_pdfview&#x27;s new Rust engine, on a Pixel 7 in release builds:</p>
+<p>This doesn&#x27;t mean Dart is faster than Rust. For the same number crunching, I&#x27;d expect Rust to win. But most of the time in a plugin like this isn&#x27;t spent on number crunching:</p>
+<p>Let Flutter draw. For most pages, the engine sends flat lists of numbers to the UI isolate, and Flutter draws them. There&#x27;s no full-page bitmap to make and hand over.</p>
+<p>Let Flutter draw. For most pages, the engine sends flat lists of numbers to the UI isolate, and Flutter draws them. There&#x27;s no full-page bitmap to make and hand over.</p>
+<p>Do less work. For a big JPEG scan, it only decodes the part you can see, at the size it&#x27;s shown.</p>
+<p>Do less work. For a big JPEG scan, it only decodes the part you can see, at the size it&#x27;s shown.</p>
+<p>Use isolates. The parsing never runs on the UI thread, except on the web, where the engine shares the main thread.</p>
+<p>Use isolates. The parsing never runs on the UI thread, except on the web, where the engine shares the main thread.</p>
+<p>You also skip the Rust toolchain, the binaries for every architecture and the FFI bindings, and it runs on the web.</p>
+<p>Where Rust still wins: it uses less memory on detailed drawings, and it opened the scan a little sooner. And if a great Rust or C++ library already exists and you just need it to work, bind it. That&#x27;s a perfectly good reason.</p>
+<p>My point is only this: profile a Dart version before you reach for FFI.</p>
+<p>This isn&#x27;t a one-off, by the way. fluffy_pdf is part of brown_fox, a set of rendering packages in plain Dart. The SVG, HTML and Markdown ones already run in production in Lumide.</p>
+<p>Disclosure: fluffy_pdf is my package, and you shouldn&#x27;t take my word for the numbers. The benchmark, all the results and the cases where it loses are in the repo. It&#x27;s been measured on one phone so far, and I&#x27;d love to see results from others.</p>
+<p>fluffy_pdf: https://pub.dev/packages/fluffy_pdf</p>
+<p>fluffy_pdf: https://pub.dev/packages/fluffy_pdf</p>
+<p>Results and how to run them: https://github.com/SoFluffyOS/brown_fox/blob/develop/benchmarks/pdf/RESULTS.md</p>
+<p>Results and how to run them: https://github.com/SoFluffyOS/brown_fox/blob/develop/benchmarks/pdf/RESULTS.md</p>
+<p>The other packages: https://github.com/SoFluffyOS/brown_fox</p>
+<p>The other packages: https://github.com/SoFluffyOS/brown_fox</p>
+<p><a href="https://www.reddit.com/r/FlutterDev/comments/1yxf9s1/you_probably_dont_need_rust_for_that_flutter/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I ported 7 build_runner generators to Rust: 75.6 s → 3.9 s on 1,637 libraries, same output</title>
+      <link>https://www.reddit.com/r/FlutterDev/comments/1ytw0mq/i_ported_7_build_runner_generators_to_rust_756_s/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/FlutterDev/comments/1ytw0mq/i_ported_7_build_runner_generators_to_rust_756_s/</guid>
+      <comments>https://www.reddit.com/r/FlutterDev/comments/1ytw0mq/i_ported_7_build_runner_generators_to_rust_756_s/</comments>
+      <pubDate>Sat, 26 Dec 2026 08:44:17 +0000</pubDate>
+      <dc:creator>u/AmazingEntertainer77</dc:creator>
+      <category>Tooling</category>
+      <description>build_runner took too long, both on my machine and in CI/CD, so I built dartrunner_r. It generates freezed, json_serializable, retrofit, riverpod, mockito, injectable, envied and flutter_gen code, and aims for byte-for-byte identical files. In one real app's CI, the codegen step went from 761 s to 13.6 s.
+
+Try it safely: `dart pub add --dev dartrunner_r`, then `dart run dartrunner_r check` only compares and doesn't touch your generated files.
+
+**Update (1.4):**
+
+- **Newest generators:** freezed 4, json_serializable 6.15, riverpod_generator 4.0.10, mockito 5.9 and injectable_generator 3.1
+
+- **Flutter 3.3 to 3.50** (Dart 2.18 to 3.14)
+
+- **Windows x64**, next to macOS (Apple silicon) and Linux (x64 and arm64)
+
+- **flutter_gen** for assets, colors and fonts
+
+- **Works next to build_runner:** the README shows how to keep auto_route, drift and other builders without both tools writing the same files. Thanks to the comments here for pushing on this!
+
+I compared the output with the original generators on 300+ open source packages. With the newest versions, a package with 511 generated files went from 22.5 s to 0.6 s on my M1 Pro.
+
+Limits for now: no primary constructors yet (planned for 1.5), no watch mode, no Intel Macs or Windows on ARM. Other generators, like auto_route or drift, still need build_runner.
+
+Feedback welcome: https://github.com/lovekid1997/dartrunner_r | https://pub.dev/packages/dartrunner_r</description>
+      <content:encoded><![CDATA[<p>build_runner took too long, both on my machine and in CI/CD, so I built dartrunner_r. It generates freezed, json_serializable, retrofit, riverpod, mockito, injectable, envied and flutter_gen code, and aims for byte-for-byte identical files. In one real app&#x27;s CI, the codegen step went from 761 s to 13.6 s.</p>
+<p>Try it safely: `dart pub add --dev dartrunner_r`, then `dart run dartrunner_r check` only compares and doesn&#x27;t touch your generated files.</p>
+<p>**Update (1.4):**</p>
+<p>- **Newest generators:** freezed 4, json_serializable 6.15, riverpod_generator 4.0.10, mockito 5.9 and injectable_generator 3.1</p>
+<p>- **Flutter 3.3 to 3.50** (Dart 2.18 to 3.14)</p>
+<p>- **Windows x64**, next to macOS (Apple silicon) and Linux (x64 and arm64)</p>
+<p>- **flutter_gen** for assets, colors and fonts</p>
+<p>- **Works next to build_runner:** the README shows how to keep auto_route, drift and other builders without both tools writing the same files. Thanks to the comments here for pushing on this!</p>
+<p>I compared the output with the original generators on 300+ open source packages. With the newest versions, a package with 511 generated files went from 22.5 s to 0.6 s on my M1 Pro.</p>
+<p>Limits for now: no primary constructors yet (planned for 1.5), no watch mode, no Intel Macs or Windows on ARM. Other generators, like auto_route or drift, still need build_runner.</p>
+<p>Feedback welcome: https://github.com/lovekid1997/dartrunner_r | https://pub.dev/packages/dartrunner_r</p>
+<p><a href="https://www.reddit.com/r/FlutterDev/comments/1ytw0mq/i_ported_7_build_runner_generators_to_rust_756_s/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dox 3.3 is out: a Dart backend framework, now with its HTTP server and DB drivers in pure Dart</title>
+      <link>https://www.reddit.com/r/FlutterDev/comments/1yy2gai/dox_33_is_out_a_dart_backend_framework_now_with/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/FlutterDev/comments/1yy2gai/dox_33_is_out_a_dart_backend_framework_now_with/</guid>
+      <comments>https://www.reddit.com/r/FlutterDev/comments/1yy2gai/dox_33_is_out_a_dart_backend_framework_now_with/</comments>
+      <pubDate>Thu, 31 Dec 2026 12:00:46 +0000</pubDate>
+      <dc:creator>u/aj-zinkyaw</dc:creator>
+      <category>Dart</category>
+      <description>Dox Version 3.3 is out.
+
+Dox is a web backend framework for Dart. Here is what's new:
+
+Faster JSON
+
+In our tests, compared with 3.2:
+
+DTO request body: about 2x the requests
+
+DTO request body: about 2x the requests
+
+Writing a JSON answer: about 40% less time
+
+Writing a JSON answer: about 40% less time
+
+Forms: about 2.5x the requests
+
+Forms: about 2.5x the requests
+
+Tools for AI agents
+
+dox describe: your app as JSON
+
+dox describe: your app as JSON
+
+dox make:feature: a full feature from a short spec
+
+dox make:feature: a full feature from a short spec
+
+dox audit: finds security problems
+
+dox audit: finds security problems
+
+dox replay: sends a request again to check a fix
+
+dox replay: sends a request again to check a fix
+
+A typed API client
+
+dox client:generate writes a typed function for each of your routes. It works for Flutter, Dart and TypeScript.
+
+From Rust to Dart
+
+The HTTP server, HTTP client, Postgres and MySQL drivers are now written in Dart. In our tests:
+
+Server: about 2x the requests when the handler waits
+
+Server: about 2x the requests when the handler waits
+
+HTTP client: 3x to 11x package:http
+
+HTTP client: 3x to 11x package:http
+
+DB drivers: 6% to 10% more requests
+
+DB drivers: 6% to 10% more requests
+
+Details, all the numbers and how to update: https://dartondox.dev/blog/dox-3-3/</description>
+      <content:encoded><![CDATA[<p>Dox Version 3.3 is out.</p>
+<p>Dox is a web backend framework for Dart. Here is what&#x27;s new:</p>
+<p>Faster JSON</p>
+<p>In our tests, compared with 3.2:</p>
+<p>DTO request body: about 2x the requests</p>
+<p>DTO request body: about 2x the requests</p>
+<p>Writing a JSON answer: about 40% less time</p>
+<p>Writing a JSON answer: about 40% less time</p>
+<p>Forms: about 2.5x the requests</p>
+<p>Forms: about 2.5x the requests</p>
+<p>Tools for AI agents</p>
+<p>dox describe: your app as JSON</p>
+<p>dox describe: your app as JSON</p>
+<p>dox make:feature: a full feature from a short spec</p>
+<p>dox make:feature: a full feature from a short spec</p>
+<p>dox audit: finds security problems</p>
+<p>dox audit: finds security problems</p>
+<p>dox replay: sends a request again to check a fix</p>
+<p>dox replay: sends a request again to check a fix</p>
+<p>A typed API client</p>
+<p>dox client:generate writes a typed function for each of your routes. It works for Flutter, Dart and TypeScript.</p>
+<p>From Rust to Dart</p>
+<p>The HTTP server, HTTP client, Postgres and MySQL drivers are now written in Dart. In our tests:</p>
+<p>Server: about 2x the requests when the handler waits</p>
+<p>Server: about 2x the requests when the handler waits</p>
+<p>HTTP client: 3x to 11x package:http</p>
+<p>HTTP client: 3x to 11x package:http</p>
+<p>DB drivers: 6% to 10% more requests</p>
+<p>DB drivers: 6% to 10% more requests</p>
+<p>Details, all the numbers and how to update: https://dartondox.dev/blog/dox-3-3/</p>
+<p><a href="https://www.reddit.com/r/FlutterDev/comments/1yy2gai/dox_33_is_out_a_dart_backend_framework_now_with/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Beginner interested in Flutter for desktop apps. Is it a good choice if I’m not planning to build for mobile?</title>
+      <link>https://www.reddit.com/r/FlutterDev/comments/1ywrbcp/beginner_interested_in_flutter_for_desktop_apps/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/FlutterDev/comments/1ywrbcp/beginner_interested_in_flutter_for_desktop_apps/</guid>
+      <comments>https://www.reddit.com/r/FlutterDev/comments/1ywrbcp/beginner_interested_in_flutter_for_desktop_apps/</comments>
+      <pubDate>Tue, 29 Dec 2026 21:06:17 +0000</pubDate>
+      <dc:creator>u/Intelligent_Role_824</dc:creator>
+      <category>Discussion</category>
+      <description>Hello,
+
+I’m a beginner who’s currently trying to decide which direction to take with my programming journey.
+
+I’ve become quite interested in Flutter, mainly because I’d like to build desktop applications. Mobile development isn’t really a priority for me at the moment, and I don’t currently have any plans to develop iOS or Android apps.What interests me more is the backend side of development: working with APIs, databases, data processing, application logic and eventually building more complete software systems.However, I also want to be able to create a proper graphical interface and actually see something taking shape as I learn.
+
+One of the reasons Flutter caught my attention is that it seems to offer a way to build visually appealing applications without having to spend much time dealing with HTML and CSS. To be honest, web frontend development doesn’t particularly appeal to me.I understand that Flutter is primarily known for cross-platform mobile development, so I’m wondering whether using it mainly for desktop applications is a reasonable choice.
+
+A few questions:- How good is Flutter for Windows desktop applications in practice?
+
+- Is the desktop ecosystem mature enough for real-world projects?
+
+- Would you recommend learning Flutter even if desktop is the main goal?
+
+- How mature is Dart’s backend ecosystem?
+
+I’d especially appreciate feedback from people who actually use Flutter for desktop development.
+
+Thanks!</description>
+      <content:encoded><![CDATA[<p>Hello,</p>
+<p>I’m a beginner who’s currently trying to decide which direction to take with my programming journey.</p>
+<p>I’ve become quite interested in Flutter, mainly because I’d like to build desktop applications. Mobile development isn’t really a priority for me at the moment, and I don’t currently have any plans to develop iOS or Android apps.What interests me more is the backend side of development: working with APIs, databases, data processing, application logic and eventually building more complete software systems.However, I also want to be able to create a proper graphical interface and actually see something taking shape as I learn.</p>
+<p>One of the reasons Flutter caught my attention is that it seems to offer a way to build visually appealing applications without having to spend much time dealing with HTML and CSS. To be honest, web frontend development doesn’t particularly appeal to me.I understand that Flutter is primarily known for cross-platform mobile development, so I’m wondering whether using it mainly for desktop applications is a reasonable choice.</p>
+<p>A few questions:- How good is Flutter for Windows desktop applications in practice?</p>
+<p>- Is the desktop ecosystem mature enough for real-world projects?</p>
+<p>- Would you recommend learning Flutter even if desktop is the main goal?</p>
+<p>- How mature is Dart’s backend ecosystem?</p>
+<p>I’d especially appreciate feedback from people who actually use Flutter for desktop development.</p>
+<p>Thanks!</p>
+<p><a href="https://www.reddit.com/r/FlutterDev/comments/1ywrbcp/beginner_interested_in_flutter_for_desktop_apps/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>flutter_pdfview now supports all platforms</title>
+      <link>https://www.reddit.com/r/FlutterDev/comments/1yw795k/flutter_pdfview_now_supports_all_platforms/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/FlutterDev/comments/1yw795k/flutter_pdfview_now_supports_all_platforms/</guid>
+      <comments>https://www.reddit.com/r/FlutterDev/comments/1yw795k/flutter_pdfview_now_supports_all_platforms/</comments>
+      <pubDate>Tue, 29 Dec 2026 05:03:58 +0000</pubDate>
+      <dc:creator>u/realendigo</dc:creator>
+      <category>Plugin</category>
+      <description>flutter_pdfview now supports all platforms</description>
+      <content:encoded><![CDATA[<p><a href="https://pub.dev/packages/flutter_pdfview">pub.dev</a></p>
+<p><a href="https://www.reddit.com/r/FlutterDev/comments/1yw795k/flutter_pdfview_now_supports_all_platforms/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>BuildFlush – Free, open-source Flutter macOS app to safely clean Xcode, Android, and Flutter caches</title>
+      <link>https://www.reddit.com/r/FlutterDev/comments/1yu2niz/buildflush_free_opensource_flutter_macos_app_to/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/FlutterDev/comments/1yu2niz/buildflush_free_opensource_flutter_macos_app_to/</guid>
+      <comments>https://www.reddit.com/r/FlutterDev/comments/1yu2niz/buildflush_free_opensource_flutter_macos_app_to/</comments>
+      <pubDate>Sat, 26 Dec 2026 15:17:12 +0000</pubDate>
+      <dc:creator>u/tiger4th</dc:creator>
+      <category>Tooling</category>
+      <description>Developing Flutter apps on a 256GB Mac, I kept hitting low-disk warnings from Xcode DeviceSupport, Simulator runtimes, Gradle caches, CocoaPods, and old FVM versions. I built BuildFlush in Flutter for macOS to inspect and clean them safely — it freed ~50GB on my own machine.
+
+GitHub (MIT License, Free): https://github.com/tiger4th/build-flush
+
+Key features:
+
+Scans 28 cache targets across Xcode, iOS Simulator, CocoaPods, SPM, Gradle, Android SDK/AVD, Flutter/FVM, Homebrew, and Node.js
+
+Scans 28 cache targets across Xcode, iOS Simulator, CocoaPods, SPM, Gradle, Android SDK/AVD, Flutter/FVM, Homebrew, and Node.js
+
+4-level impact labels (Recommended, Rebuild, Redownload, Caution)
+
+4-level impact labels (Recommended, Rebuild, Redownload, Caution)
+
+Automatic latest-version protection (DeviceSupport, Gradle wrappers, NDK, FVM, Xcode Archives, Simulator runtimes)
+
+Automatic latest-version protection (DeviceSupport, Gradle wrappers, NDK, FVM, Xcode Archives, Simulator runtimes)
+
+Syntax-highlighted command preview before running any cleanup
+
+Syntax-highlighted command preview before running any cleanup
+
+Optional Trash Mode (~/.Trash) and warnings when Xcode / Android Studio / Gradle Daemon are running
+
+Optional Trash Mode (~/.Trash) and warnings when Xcode / Android Studio / Gradle Daemon are running
+
+Flutter macOS implementation notes:
+
+Heavy directory scanning, size calculation, and deletion run in Dart Isolates to keep the UI responsive
+
+Heavy directory scanning, size calculation, and deletion run in Dart Isolates to keep the UI responsive
+
+Resolves GUI-launched macOS PATH gaps so xcrun, brew, pod, and dart work reliably outside a login shell
+
+Resolves GUI-launched macOS PATH gaps so xcrun, brew, pod, and dart work reliably outside a login shell
+
+Abstracted external CLI execution via a ProcessRunner interface for unit testing without touching the real filesystem
+
+Abstracted external CLI execution via a ProcessRunner interface for unit testing without touching the real filesystem
+
+(Note: Because this is a free side project without an Apple Developer ID, the prebuilt DMG is unsigned—use xattr -cr / System Settings or build from source with flutter build macos --release*.)*
+
+A short demo recording is in the comments below (screenshots are in the GitHub README). Feedback and ideas for other dev cache targets are very welcome!</description>
+      <content:encoded><![CDATA[<p>Developing Flutter apps on a 256GB Mac, I kept hitting low-disk warnings from Xcode DeviceSupport, Simulator runtimes, Gradle caches, CocoaPods, and old FVM versions. I built BuildFlush in Flutter for macOS to inspect and clean them safely — it freed ~50GB on my own machine.</p>
+<p>GitHub (MIT License, Free): https://github.com/tiger4th/build-flush</p>
+<p>Key features:</p>
+<p>Scans 28 cache targets across Xcode, iOS Simulator, CocoaPods, SPM, Gradle, Android SDK/AVD, Flutter/FVM, Homebrew, and Node.js</p>
+<p>Scans 28 cache targets across Xcode, iOS Simulator, CocoaPods, SPM, Gradle, Android SDK/AVD, Flutter/FVM, Homebrew, and Node.js</p>
+<p>4-level impact labels (Recommended, Rebuild, Redownload, Caution)</p>
+<p>4-level impact labels (Recommended, Rebuild, Redownload, Caution)</p>
+<p>Automatic latest-version protection (DeviceSupport, Gradle wrappers, NDK, FVM, Xcode Archives, Simulator runtimes)</p>
+<p>Automatic latest-version protection (DeviceSupport, Gradle wrappers, NDK, FVM, Xcode Archives, Simulator runtimes)</p>
+<p>Syntax-highlighted command preview before running any cleanup</p>
+<p>Syntax-highlighted command preview before running any cleanup</p>
+<p>Optional Trash Mode (~/.Trash) and warnings when Xcode / Android Studio / Gradle Daemon are running</p>
+<p>Optional Trash Mode (~/.Trash) and warnings when Xcode / Android Studio / Gradle Daemon are running</p>
+<p>Flutter macOS implementation notes:</p>
+<p>Heavy directory scanning, size calculation, and deletion run in Dart Isolates to keep the UI responsive</p>
+<p>Heavy directory scanning, size calculation, and deletion run in Dart Isolates to keep the UI responsive</p>
+<p>Resolves GUI-launched macOS PATH gaps so xcrun, brew, pod, and dart work reliably outside a login shell</p>
+<p>Resolves GUI-launched macOS PATH gaps so xcrun, brew, pod, and dart work reliably outside a login shell</p>
+<p>Abstracted external CLI execution via a ProcessRunner interface for unit testing without touching the real filesystem</p>
+<p>Abstracted external CLI execution via a ProcessRunner interface for unit testing without touching the real filesystem</p>
+<p>(Note: Because this is a free side project without an Apple Developer ID, the prebuilt DMG is unsigned—use xattr -cr / System Settings or build from source with flutter build macos --release*.)*</p>
+<p>A short demo recording is in the comments below (screenshots are in the GitHub README). Feedback and ideas for other dev cache targets are very welcome!</p>
+<p><a href="https://www.reddit.com/r/FlutterDev/comments/1yu2niz/buildflush_free_opensource_flutter_macos_app_to/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Open source flutter app Roxum's v3.0.0 is out with alpine linux backend</title>
+      <link>https://www.reddit.com/r/FlutterDev/comments/1yy8gv2/open_source_flutter_app_roxums_v300_is_out_with/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/FlutterDev/comments/1yy8gv2/open_source_flutter_app_roxums_v300_is_out_with/</guid>
+      <comments>https://www.reddit.com/r/FlutterDev/comments/1yy8gv2/open_source_flutter_app_roxums_v300_is_out_with/</comments>
+      <pubDate>Thu, 31 Dec 2026 16:48:59 +0000</pubDate>
+      <dc:creator>u/NoBeginning2551</dc:creator>
+      <category>Discussion</category>
+      <description>Open source flutter app Roxum's v3.0.0 is out with alpine linux backend</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/heckmon/roxum-ide">github.com</a></p>
+<p><a href="https://www.reddit.com/r/FlutterDev/comments/1yy8gv2/open_source_flutter_app_roxums_v300_is_out_with/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Devs, what are you doing in 2027 apart from coding?</title>
+      <link>https://www.reddit.com/r/FlutterDev/comments/1yy5c2i/devs_what_are_you_doing_in_2027_apart_from_coding/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/FlutterDev/comments/1yy5c2i/devs_what_are_you_doing_in_2027_apart_from_coding/</guid>
+      <comments>https://www.reddit.com/r/FlutterDev/comments/1yy5c2i/devs_what_are_you_doing_in_2027_apart_from_coding/</comments>
+      <pubDate>Thu, 31 Dec 2026 14:30:31 +0000</pubDate>
+      <dc:creator>u/night-alien</dc:creator>
+      <category>Discussion</category>
+      <description>So 2027 is almost here and I am finally writing down my resolutions instead of just thinking about them
+
+main one is flutter, i really want to get good at it this year.
+
+the other one is content creation.
+
+X, youtube, linkedin. it's been on my mind for a while and i want to actually try it this year. no idea which one to start with tbh, doing all 3 together sounds like a bad plan lol.
+
+what about you guys? any hobby you follow in your free time, or something new you are learning on the side?
+
+also where do you even write your resolutions? notes app, notion, a diary?
+
+and if anyone here does content along with a dev job, lets connect.</description>
+      <content:encoded><![CDATA[<p>So 2027 is almost here and I am finally writing down my resolutions instead of just thinking about them</p>
+<p>main one is flutter, i really want to get good at it this year.</p>
+<p>the other one is content creation.</p>
+<p>X, youtube, linkedin. it&#x27;s been on my mind for a while and i want to actually try it this year. no idea which one to start with tbh, doing all 3 together sounds like a bad plan lol.</p>
+<p>what about you guys? any hobby you follow in your free time, or something new you are learning on the side?</p>
+<p>also where do you even write your resolutions? notes app, notion, a diary?</p>
+<p>and if anyone here does content along with a dev job, lets connect.</p>
+<p><a href="https://www.reddit.com/r/FlutterDev/comments/1yy5c2i/devs_what_are_you_doing_in_2027_apart_from_coding/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

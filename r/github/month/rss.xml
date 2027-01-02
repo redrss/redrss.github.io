@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/github: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/github/top/?t=month</link>
+    <description>The highest-scoring posts on r/github over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/github</category>
+    <lastBuildDate>Sat, 02 Jan 2027 14:39:09 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/github/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Someone sent us a pull request that replaced our open source license with "PROPRIETARY AND CONFIDENTIAL"</title>
+      <link>https://www.reddit.com/r/github/comments/1yq576p/someone_sent_us_a_pull_request_that_replaced_our/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/github/comments/1yq576p/someone_sent_us_a_pull_request_that_replaced_our/</guid>
+      <comments>https://www.reddit.com/r/github/comments/1yq576p/someone_sent_us_a_pull_request_that_replaced_our/</comments>
+      <pubDate>Mon, 21 Dec 2026 12:00:54 +0000</pubDate>
+      <dc:creator>u/Dizzy2046</dc:creator>
+      <category>Discussion</category>
+      <description>I maintain an open source voice AI project on GitHub. It's BSD-2, so you can fork it, rebrand it and sell it. The one thing the license asks is that you keep our copyright notice.
+
+In November a pull request came in from a fork. It changed 55 files. One of them was our LICENSE file, replaced with a new one that starts with "PROPRIETARY AND CONFIDENTIAL". It says nobody may copy the software without their written permission.
+
+It was our code. And they were asking us to merge it.
+
+They closed it about two minutes later, so I think it was meant for their own fork. When you open a PR from a fork, GitHub sets the base to the original repo. The branch name started with claude/, so maybe an AI agent opened it for them.
+
+It's not the only one.  Dograh received 367 PRs from forks. 128 were closed without merging, and 15 of the unmerged ones changed 50 or more files. A few are complete rebrands.
+
+Closing a PR doesn't hide it. The diff stays public on our repo, and only GitHub Support can remove it.
+
+So two questions for other maintainers. Is a swapped license in a private fork worth acting on, when it may never ship? And would you tell them their code is public on your repo?</description>
+      <content:encoded><![CDATA[<p>I maintain an open source voice AI project on GitHub. It&#x27;s BSD-2, so you can fork it, rebrand it and sell it. The one thing the license asks is that you keep our copyright notice.</p>
+<p>In November a pull request came in from a fork. It changed 55 files. One of them was our LICENSE file, replaced with a new one that starts with &quot;PROPRIETARY AND CONFIDENTIAL&quot;. It says nobody may copy the software without their written permission.</p>
+<p>It was our code. And they were asking us to merge it.</p>
+<p>They closed it about two minutes later, so I think it was meant for their own fork. When you open a PR from a fork, GitHub sets the base to the original repo. The branch name started with claude/, so maybe an AI agent opened it for them.</p>
+<p>It&#x27;s not the only one.  Dograh received 367 PRs from forks. 128 were closed without merging, and 15 of the unmerged ones changed 50 or more files. A few are complete rebrands.</p>
+<p>Closing a PR doesn&#x27;t hide it. The diff stays public on our repo, and only GitHub Support can remove it.</p>
+<p>So two questions for other maintainers. Is a swapped license in a private fork worth acting on, when it may never ship? And would you tell them their code is public on your repo?</p>
+<p><a href="https://www.reddit.com/r/github/comments/1yq576p/someone_sent_us_a_pull_request_that_replaced_our/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Be aware of fake "helpers" on GitHub.</title>
+      <link>https://www.reddit.com/r/github/comments/1yp9405/be_aware_of_fake_helpers_on_github/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/github/comments/1yp9405/be_aware_of_fake_helpers_on_github/</guid>
+      <comments>https://www.reddit.com/r/github/comments/1yp9405/be_aware_of_fake_helpers_on_github/</comments>
+      <pubDate>Sun, 20 Dec 2026 07:28:41 +0000</pubDate>
+      <dc:creator>u/SunshineAndBunnies</dc:creator>
+      <category>Discussion</category>
+      <description>Be aware of fake "helpers" on GitHub.</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/8e3yar4t2o8i1.png" alt="Be aware of fake &quot;helpers&quot; on GitHub."></p>
+<p><a href="https://www.reddit.com/r/github/comments/1yp9405/be_aware_of_fake_helpers_on_github/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/8e3yar4t2o8i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/8e3yar4t2o8i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/8e3yar4t2o8i1.png"/>
+    </item>
+    <item>
+      <title>GitHub Sponsors took a $1,000 fee on a $1,000 donation</title>
+      <link>https://www.reddit.com/r/github/comments/1yhib6q/github_sponsors_took_a_1000_fee_on_a_1000_donation/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/github/comments/1yhib6q/github_sponsors_took_a_1000_fee_on_a_1000_donation/</guid>
+      <comments>https://www.reddit.com/r/github/comments/1yhib6q/github_sponsors_took_a_1000_fee_on_a_1000_donation/</comments>
+      <pubDate>Thu, 10 Dec 2026 13:08:01 +0000</pubDate>
+      <dc:creator>u/hyperknot</dc:creator>
+      <category>Discussion</category>
+      <description>Update: GitHub fixed the bug and paid me the full $5,400. Thank you everyone for sharing this!
+
+Short version: every one-time sponsorship OpenFreeMap received since September 2024 was booked as GitHub's fee. From organization sponsors I got only the 6% fee; from personal sponsors, $0. About $5,400 missing in total.
+
+If you receive one-time sponsorships, could you check if your Sponsors activity feed matches your transaction export CSV? Reply here or reach me on the email in the article.
+
+Full write-up with the receipts: https://hyperknot.com/blog/github-sponsors-fee-bug/</description>
+      <content:encoded><![CDATA[<p>Update: GitHub fixed the bug and paid me the full $5,400. Thank you everyone for sharing this!</p>
+<p>Short version: every one-time sponsorship OpenFreeMap received since September 2024 was booked as GitHub&#x27;s fee. From organization sponsors I got only the 6% fee; from personal sponsors, $0. About $5,400 missing in total.</p>
+<p>If you receive one-time sponsorships, could you check if your Sponsors activity feed matches your transaction export CSV? Reply here or reach me on the email in the article.</p>
+<p>Full write-up with the receipts: https://hyperknot.com/blog/github-sponsors-fee-bug/</p>
+<p><a href="https://www.reddit.com/r/github/comments/1yhib6q/github_sponsors_took_a_1000_fee_on_a_1000_donation/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Companies that adopted Copilot cut technical hiring by 29% within a year</title>
+      <link>https://www.reddit.com/r/github/comments/1yfs9yy/companies_that_adopted_copilot_cut_technical/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/github/comments/1yfs9yy/companies_that_adopted_copilot_cut_technical/</guid>
+      <comments>https://www.reddit.com/r/github/comments/1yfs9yy/companies_that_adopted_copilot_cut_technical/</comments>
+      <pubDate>Tue, 08 Dec 2026 08:27:00 +0000</pubDate>
+      <dc:creator>u/OfficialLeadDev</dc:creator>
+      <category>Discussion</category>
+      <description>Companies that adopted Copilot cut technical hiring by 29% within a year</description>
+      <content:encoded><![CDATA[<p><a href="https://leaddev.com/ai/ai-coding-tools-broke-the-engineering-career-ladder">leaddev.com</a></p>
+<p><a href="https://www.reddit.com/r/github/comments/1yfs9yy/companies_that_adopted_copilot_cut_technical/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I got the github CD</title>
+      <link>https://www.reddit.com/r/github/comments/1yxt2sn/i_got_the_github_cd/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/github/comments/1yxt2sn/i_got_the_github_cd/</guid>
+      <comments>https://www.reddit.com/r/github/comments/1yxt2sn/i_got_the_github_cd/</comments>
+      <pubDate>Thu, 31 Dec 2026 02:54:49 +0000</pubDate>
+      <dc:creator>u/epelmewo</dc:creator>
+      <category>Showcase</category>
+      <description>I got the github CD</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/i-got-the-github-cd-v0-cyauv2a08tai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=2d1e74d5b70ad1cf57e04b6d637a09b230718abf" alt="I got the github CD"></p>
+<p><a href="https://www.reddit.com/r/github/comments/1yxt2sn/i_got_the_github_cd/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/i-got-the-github-cd-v0-cyauv2a08tai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=2d1e74d5b70ad1cf57e04b6d637a09b230718abf" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/i-got-the-github-cd-v0-cyauv2a08tai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=2d1e74d5b70ad1cf57e04b6d637a09b230718abf" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/i-got-the-github-cd-v0-cyauv2a08tai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=2d1e74d5b70ad1cf57e04b6d637a09b230718abf"/>
+    </item>
+    <item>
+      <title>GitHub has crippled our business for 11 days. Five projects affected. Zero human responses. Please help.</title>
+      <link>https://www.reddit.com/r/github/comments/1yxvtwl/github_has_crippled_our_business_for_11_days_five/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/github/comments/1yxvtwl/github_has_crippled_our_business_for_11_days_five/</guid>
+      <comments>https://www.reddit.com/r/github/comments/1yxvtwl/github_has_crippled_our_business_for_11_days_five/</comments>
+      <pubDate>Thu, 31 Dec 2026 05:16:32 +0000</pubDate>
+      <dc:creator>u/junglebro92</dc:creator>
+      <category>Question</category>
+      <description>We're a paying GitHub Enterprise customer, and we're desperate for help.
+
+GitHub Actions has stopped working across five of our projects. We can't deploy critical fixes, push completed improvements live or run production monitoring. Our customers are waiting, and it's actively hurting our business.
+
+• $0 past due.
+
+• Valid credit card with successful payments.
+
+• $1,500 spending budget.
+
+• Usage mysteriously stopped at $1,004.06.
+
+• Two support tickets, including one high priority.
+
+• 11 days without a single human response.
+
+Even a one-minute test workflow gets rejected.
+
+We've tried every billing setting we can find. We're now spending engineering resources migrating away from GitHub simply to keep our business operating.
+
+Has anyone experienced this $1,000 restriction and actually resolved it? How do we get a human at GitHub to help us?
+
+We're literally begging to pay for a service we already subscribe to.
+
+Any advice would be appreciated.</description>
+      <content:encoded><![CDATA[<p>We&#x27;re a paying GitHub Enterprise customer, and we&#x27;re desperate for help.</p>
+<p>GitHub Actions has stopped working across five of our projects. We can&#x27;t deploy critical fixes, push completed improvements live or run production monitoring. Our customers are waiting, and it&#x27;s actively hurting our business.</p>
+<p>• $0 past due.</p>
+<p>• Valid credit card with successful payments.</p>
+<p>• $1,500 spending budget.</p>
+<p>• Usage mysteriously stopped at $1,004.06.</p>
+<p>• Two support tickets, including one high priority.</p>
+<p>• 11 days without a single human response.</p>
+<p>Even a one-minute test workflow gets rejected.</p>
+<p>We&#x27;ve tried every billing setting we can find. We&#x27;re now spending engineering resources migrating away from GitHub simply to keep our business operating.</p>
+<p>Has anyone experienced this $1,000 restriction and actually resolved it? How do we get a human at GitHub to help us?</p>
+<p>We&#x27;re literally begging to pay for a service we already subscribe to.</p>
+<p>Any advice would be appreciated.</p>
+<p><a href="https://www.reddit.com/r/github/comments/1yxvtwl/github_has_crippled_our_business_for_11_days_five/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>GitHub has not processed our DMCA takedown in 42 days</title>
+      <link>https://www.reddit.com/r/github/comments/1ykvj71/github_has_not_processed_our_dmca_takedown_in_42/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/github/comments/1ykvj71/github_has_not_processed_our_dmca_takedown_in_42/</guid>
+      <comments>https://www.reddit.com/r/github/comments/1ykvj71/github_has_not_processed_our_dmca_takedown_in_42/</comments>
+      <pubDate>Mon, 14 Dec 2026 19:19:11 +0000</pubDate>
+      <dc:creator>u/kitsumed</dc:creator>
+      <category>Discussion</category>
+      <description>I'm ShizuCallRecorder author and main maintainer. Our project is licensed under GPLv3 with additional terms under section 7. In the last 2 months we have had several AI-assisted / vibe-coded forks that sometimes violate our licenses in different ways, some of them for monetary gains.
+
+Most of the forks had plausible deniability, in that I could infer that they tried to comply with the license but did it wrongly (could not prove it was made in an intended way) and so I contacted the authors and got them to fix the issues.
+
+However we recently had a fork fully strip out our licenses, removed our warnings about following the license, put an MIT license on all of the code and claimed full authorship. We decided we would file a DMCA as it showed bad faith and the commits showed a clear attempt at masking the source by replacing all of ShizuCallRecorder / kitsumed mentions.
+
+While a bit unrelated, that fork in its first week reached very quickly 1k+ stars before going back down to around 400 every 3 to 4 hours and then back up (doing that in a loop, same with forks count). To me, this seems like the GitHub repository was being botted for stats and some system on GitHub side detected that and removed them in large batches.
+
+It has now been 42 days since we have filed the DMCA and gotten GitHub automatic response, but we have no update. We have asked several times for a quick update but we receive nothing.
+
+In the meantime, we saw tons of DMCA being processed, Microsoft, Minecraft, Take Two (GTA 6) which are all events that happened after we filed our DMCA notice. I understand GitHub may be overloaded with requests and that big companies probably have a priority queue, but it would be nice of them to at least take 10 seconds and give me a quick status update and tell me the request is still beeing considered.
+
+In those 42 days, the infringing repository continued to make commits, made it less obvious they were infringing by mentioning the GPLv3 license by name along with other changes, started hosting the APK on their own website under the name of a dissolved LTD registered in the UK (not going to link directly since it has personal details of the person and I don't want this post taken down), kept trying to improve their SEO, and now seems to be in the process of adding their application to the Google Play Store according to that same website.
+
+Is 42 days normal? Does anyone has any experience with this?
+
+UPDATE: 2026-12-14
+
+Got my first response from Github since the last automated response 42 days ago. "We’re sorry for the time taken to get back to you; we really do appreciate your patience [...] Our team is reviewing and will reach back out to you soon". At the very least I am now aware my takedown request isn't lost in some backrooms. Will wait until they finish reviewing and update if I remember.
+
+UPDATE: 2026-12-21
+
+The user has deleted his Github account. Github replied at the start of the week to tell me they could no longer do anything. They told me to make a new takedown requests for leftover forks. I had to copy the url one by one since there was not 100 forks...
+
+FINAL UPDATE:
+
+The user that the DMCA was originally about deleted the repository. In the following day their Github account and websites where gone. I do not know if the user themself deleted their account or if Github did (because it did seems to me like there was stats/stars/forks botting involved which I would assume is a violation of Github terms). Github responded to the ticket telling me they could no longer do anything as the user was gone. They advised I could make a new request for left-over forks, and so I did. This request was proceeded very quickly in a single week and is now in the last waiting/last chance stage (as GPL allows). So no clue why the first request took Github 42+ days to react (to me, it seems to only have gotten activity when this post got noticed by staff, they did not provide me any explanation for the delay so this is only how I see it myself)</description>
+      <content:encoded><![CDATA[<p>I&#x27;m ShizuCallRecorder author and main maintainer. Our project is licensed under GPLv3 with additional terms under section 7. In the last 2 months we have had several AI-assisted / vibe-coded forks that sometimes violate our licenses in different ways, some of them for monetary gains.</p>
+<p>Most of the forks had plausible deniability, in that I could infer that they tried to comply with the license but did it wrongly (could not prove it was made in an intended way) and so I contacted the authors and got them to fix the issues.</p>
+<p>However we recently had a fork fully strip out our licenses, removed our warnings about following the license, put an MIT license on all of the code and claimed full authorship. We decided we would file a DMCA as it showed bad faith and the commits showed a clear attempt at masking the source by replacing all of ShizuCallRecorder / kitsumed mentions.</p>
+<p>While a bit unrelated, that fork in its first week reached very quickly 1k+ stars before going back down to around 400 every 3 to 4 hours and then back up (doing that in a loop, same with forks count). To me, this seems like the GitHub repository was being botted for stats and some system on GitHub side detected that and removed them in large batches.</p>
+<p>It has now been 42 days since we have filed the DMCA and gotten GitHub automatic response, but we have no update. We have asked several times for a quick update but we receive nothing.</p>
+<p>In the meantime, we saw tons of DMCA being processed, Microsoft, Minecraft, Take Two (GTA 6) which are all events that happened after we filed our DMCA notice. I understand GitHub may be overloaded with requests and that big companies probably have a priority queue, but it would be nice of them to at least take 10 seconds and give me a quick status update and tell me the request is still beeing considered.</p>
+<p>In those 42 days, the infringing repository continued to make commits, made it less obvious they were infringing by mentioning the GPLv3 license by name along with other changes, started hosting the APK on their own website under the name of a dissolved LTD registered in the UK (not going to link directly since it has personal details of the person and I don&#x27;t want this post taken down), kept trying to improve their SEO, and now seems to be in the process of adding their application to the Google Play Store according to that same website.</p>
+<p>Is 42 days normal? Does anyone has any experience with this?</p>
+<p>UPDATE: 2026-12-14</p>
+<p>Got my first response from Github since the last automated response 42 days ago. &quot;We’re sorry for the time taken to get back to you; we really do appreciate your patience [...] Our team is reviewing and will reach back out to you soon&quot;. At the very least I am now aware my takedown request isn&#x27;t lost in some backrooms. Will wait until they finish reviewing and update if I remember.</p>
+<p>UPDATE: 2026-12-21</p>
+<p>The user has deleted his Github account. Github replied at the start of the week to tell me they could no longer do anything. They told me to make a new takedown requests for leftover forks. I had to copy the url one by one since there was not 100 forks...</p>
+<p>FINAL UPDATE:</p>
+<p>The user that the DMCA was originally about deleted the repository. In the following day their Github account and websites where gone. I do not know if the user themself deleted their account or if Github did (because it did seems to me like there was stats/stars/forks botting involved which I would assume is a violation of Github terms). Github responded to the ticket telling me they could no longer do anything as the user was gone. They advised I could make a new request for left-over forks, and so I did. This request was proceeded very quickly in a single week and is now in the last waiting/last chance stage (as GPL allows). So no clue why the first request took Github 42+ days to react (to me, it seems to only have gotten activity when this post got noticed by staff, they did not provide me any explanation for the delay so this is only how I see it myself)</p>
+<p><a href="https://www.reddit.com/r/github/comments/1ykvj71/github_has_not_processed_our_dmca_takedown_in_42/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Find your GitHub twin: the developer whose projects are most like yours</title>
+      <link>https://www.reddit.com/r/github/comments/1ytwy4l/find_your_github_twin_the_developer_whose/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/github/comments/1ytwy4l/find_your_github_twin_the_developer_whose/</guid>
+      <comments>https://www.reddit.com/r/github/comments/1ytwy4l/find_your_github_twin_the_developer_whose/</comments>
+      <pubDate>Sat, 26 Dec 2026 09:48:02 +0000</pubDate>
+      <dc:creator>u/Manngostin</dc:creator>
+      <category>Showcase</category>
+      <description>Find your GitHub twin: the developer whose projects are most like yours</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/m2q1vh8bjv9i1.gif" alt="Find your GitHub twin: the developer whose projects are most like yours"></p>
+<p><a href="https://www.reddit.com/r/github/comments/1ytwy4l/find_your_github_twin_the_developer_whose/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/m2q1vh8bjv9i1.gif" length="0" type="image/gif"/>
+      <media:content url="https://i.redd.it/m2q1vh8bjv9i1.gif" medium="image" type="image/gif"/>
+      <media:thumbnail url="https://i.redd.it/m2q1vh8bjv9i1.gif"/>
+    </item>
+    <item>
+      <title>GitHub just responded to a support ticket from August 10th.</title>
+      <link>https://www.reddit.com/r/github/comments/1yczunn/github_just_responded_to_a_support_ticket_from/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/github/comments/1yczunn/github_just_responded_to_a_support_ticket_from/</guid>
+      <comments>https://www.reddit.com/r/github/comments/1yczunn/github_just_responded_to_a_support_ticket_from/</comments>
+      <pubDate>Fri, 04 Dec 2026 21:24:29 +0000</pubDate>
+      <dc:creator>u/Oxigenic</dc:creator>
+      <category>Discussion</category>
+      <description>GitHub just responded to a support ticket from August 10th.</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/l1koy8u41m5i1.png" alt="GitHub just responded to a support ticket from August 10th."></p>
+<p><a href="https://www.reddit.com/r/github/comments/1yczunn/github_just_responded_to_a_support_ticket_from/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/l1koy8u41m5i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/l1koy8u41m5i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/l1koy8u41m5i1.png"/>
+    </item>
+    <item>
+      <title>GitHub went down.</title>
+      <link>https://www.reddit.com/r/github/comments/1yo51u6/github_went_down/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/github/comments/1yo51u6/github_went_down/</guid>
+      <comments>https://www.reddit.com/r/github/comments/1yo51u6/github_went_down/</comments>
+      <pubDate>Fri, 18 Dec 2026 20:09:46 +0000</pubDate>
+      <dc:creator>u/speaknum</dc:creator>
+      <category>News / Announcements</category>
+      <description>GitHub went down.</description>
+      <content:encoded><![CDATA[<p><a href="https://www.reddit.com/r/github/comments/1yo51u6/github_went_down/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

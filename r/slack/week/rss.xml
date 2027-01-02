@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/Slack: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/Slack/top/?t=week</link>
+    <description>The highest-scoring posts on r/Slack over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/Slack</category>
+    <lastBuildDate>Fri, 01 Jan 2027 13:38:01 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/slack/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>I don't get channel mention notifications, but I do get direct mention notifications</title>
+      <link>https://www.reddit.com/r/Slack/comments/1ywqeww/i_dont_get_channel_mention_notifications_but_i_do/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Slack/comments/1ywqeww/i_dont_get_channel_mention_notifications_but_i_do/</guid>
+      <comments>https://www.reddit.com/r/Slack/comments/1ywqeww/i_dont_get_channel_mention_notifications_but_i_do/</comments>
+      <pubDate>Tue, 29 Dec 2026 20:29:43 +0000</pubDate>
+      <dc:creator>u/AvocadoOfDeath</dc:creator>
+      <category>👍Solved</category>
+      <description>I'm in a Slack channel with my team at work and I have the notifications set to "just mentions" and the advanced settings show that "get broadcast notifications - be notified anytime someone uses @channel or @here" is turned on. My team lead likes to @channel and ask for our current status, but I never get the notification pop up for this. If we don't respond in a reasonable time, he direct mentions us in the channel and I do get those as a pop up. Why is Slack only showing my direct mentions when the setting is worded to say that all mentions should be included? Is there anything that I can do to get the channel notification pop ups without turning on "all new posts" in the notifications setting (my team gets chatty and I don't want to get a notification every time they say something new in the channel)?</description>
+      <content:encoded><![CDATA[<p>I&#x27;m in a Slack channel with my team at work and I have the notifications set to &quot;just mentions&quot; and the advanced settings show that &quot;get broadcast notifications - be notified anytime someone uses @channel or @here&quot; is turned on. My team lead likes to @channel and ask for our current status, but I never get the notification pop up for this. If we don&#x27;t respond in a reasonable time, he direct mentions us in the channel and I do get those as a pop up. Why is Slack only showing my direct mentions when the setting is worded to say that all mentions should be included? Is there anything that I can do to get the channel notification pop ups without turning on &quot;all new posts&quot; in the notifications setting (my team gets chatty and I don&#x27;t want to get a notification every time they say something new in the channel)?</p>
+<p><a href="https://www.reddit.com/r/Slack/comments/1ywqeww/i_dont_get_channel_mention_notifications_but_i_do/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Sending a real thank-you card after a deal closes, without leaving Slack</title>
+      <link>https://www.reddit.com/r/Slack/comments/1yw8tl6/sending_a_real_thankyou_card_after_a_deal_closes/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Slack/comments/1yw8tl6/sending_a_real_thankyou_card_after_a_deal_closes/</guid>
+      <comments>https://www.reddit.com/r/Slack/comments/1yw8tl6/sending_a_real_thankyou_card_after_a_deal_closes/</comments>
+      <pubDate>Tue, 29 Dec 2026 06:28:48 +0000</pubDate>
+      <dc:creator>u/Born_Possible8226</dc:creator>
+      <description>Sending a real thank-you card after a deal closes, without leaving Slack</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/plf1539zzfai1.jpeg" alt="Sending a real thank-you card after a deal closes, without leaving Slack"></p>
+<p><a href="https://www.reddit.com/r/Slack/comments/1yw8tl6/sending_a_real_thankyou_card_after_a_deal_closes/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/plf1539zzfai1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/plf1539zzfai1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/plf1539zzfai1.jpeg"/>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/PowerBI: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/PowerBI/top/?t=month</link>
+    <description>The highest-scoring posts on r/PowerBI over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/PowerBI</category>
+    <lastBuildDate>Sat, 02 Jan 2027 11:21:56 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/powerbi/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Are companies moving from Power BI to custom HTML dashboards?</title>
+      <link>https://www.reddit.com/r/PowerBI/comments/1yjg5xk/are_companies_moving_from_power_bi_to_custom_html/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerBI/comments/1yjg5xk/are_companies_moving_from_power_bi_to_custom_html/</guid>
+      <comments>https://www.reddit.com/r/PowerBI/comments/1yjg5xk/are_companies_moving_from_power_bi_to_custom_html/</comments>
+      <pubDate>Sat, 12 Dec 2026 23:01:39 +0000</pubDate>
+      <dc:creator>u/jokerjuggernaut</dc:creator>
+      <category>Discussion</category>
+      <description>Lately I'm seeing more people and companies build their reports as custom HTML dashboards (often AI-generated) instead of using Power BI.
+
+I get the appeal: no licensing costs, full design freedom and Git version control. But what about governance, row-level security, data refresh, self-service and long-term maintenance?
+
+Is this a real trend where you work, or just hype? If you switched, was it worth it?</description>
+      <content:encoded><![CDATA[<p>Lately I&#x27;m seeing more people and companies build their reports as custom HTML dashboards (often AI-generated) instead of using Power BI.</p>
+<p>I get the appeal: no licensing costs, full design freedom and Git version control. But what about governance, row-level security, data refresh, self-service and long-term maintenance?</p>
+<p>Is this a real trend where you work, or just hype? If you switched, was it worth it?</p>
+<p><a href="https://www.reddit.com/r/PowerBI/comments/1yjg5xk/are_companies_moving_from_power_bi_to_custom_html/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Taught intro to PBI yesterday</title>
+      <link>https://www.reddit.com/r/PowerBI/comments/1ylg09z/taught_intro_to_pbi_yesterday/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerBI/comments/1ylg09z/taught_intro_to_pbi_yesterday/</guid>
+      <comments>https://www.reddit.com/r/PowerBI/comments/1ylg09z/taught_intro_to_pbi_yesterday/</comments>
+      <pubDate>Tue, 15 Dec 2026 13:13:05 +0000</pubDate>
+      <dc:creator>u/datawazo</dc:creator>
+      <category>Discussion</category>
+      <description>I've been a powerbi consultant and corporate trainer for 10 years.
+
+Like many of us ive spent the past months saying things like semantic model, copilot and html dashboard to a degree I wouldnt have thought remotely plausible even just last December.
+
+But yesterday I had the great thrill of teaching 26 people intro to PowerBI. In person. The basics. The stuff from a simpler time.
+
+Hearing ooos and ahs at data interactions and creating basic charts.
+
+I dont know. It was just so nice to do it again, without the ridiculous complexity of what our lives are now. Gave me some amount of hope too. We're all chronically online, trying to rapidly adapt to that next frontier of anytics.
+
+And thats great, but there are people who arent, yet, and that is equally lovely.
+
+Anyway. Sorry. Back to worshipping our new overlords.</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve been a powerbi consultant and corporate trainer for 10 years.</p>
+<p>Like many of us ive spent the past months saying things like semantic model, copilot and html dashboard to a degree I wouldnt have thought remotely plausible even just last December.</p>
+<p>But yesterday I had the great thrill of teaching 26 people intro to PowerBI. In person. The basics. The stuff from a simpler time.</p>
+<p>Hearing ooos and ahs at data interactions and creating basic charts.</p>
+<p>I dont know. It was just so nice to do it again, without the ridiculous complexity of what our lives are now. Gave me some amount of hope too. We&#x27;re all chronically online, trying to rapidly adapt to that next frontier of anytics.</p>
+<p>And thats great, but there are people who arent, yet, and that is equally lovely.</p>
+<p>Anyway. Sorry. Back to worshipping our new overlords.</p>
+<p><a href="https://www.reddit.com/r/PowerBI/comments/1ylg09z/taught_intro_to_pbi_yesterday/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What now?</title>
+      <link>https://www.reddit.com/r/PowerBI/comments/1yo6qz1/what_now/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerBI/comments/1yo6qz1/what_now/</guid>
+      <comments>https://www.reddit.com/r/PowerBI/comments/1yo6qz1/what_now/</comments>
+      <pubDate>Fri, 18 Dec 2026 21:25:49 +0000</pubDate>
+      <dc:creator>u/2Vegans_1Steak</dc:creator>
+      <category>Question</category>
+      <description>In my company basically they will fire most Power BI devs and keep a few with a lot of tokens to manage the few reports left.
+
+Why that department keeps the dev? They had a smarter fucking manager which gave them a lot of tokens and the required framework to go beyond Power Platform.
+
+It is genuinly grim and I have no hope left for this job. I wasted 5 years on Power BI, took all the certifications, now the hundreds of BI positions vanished to a handful. Many of the people fired in the last months are still unemployed. Some were hired and fired after one month.
+
+The change is crazy, I genuinly consider switching careers into something more AI related but that field is saturated with math genuises.
+
+And before some attack me, you can't deny that you still need 10 Power Bi developers instead of one with a lot of tokens and LLM expertise.</description>
+      <content:encoded><![CDATA[<p>In my company basically they will fire most Power BI devs and keep a few with a lot of tokens to manage the few reports left.</p>
+<p>Why that department keeps the dev? They had a smarter fucking manager which gave them a lot of tokens and the required framework to go beyond Power Platform.</p>
+<p>It is genuinly grim and I have no hope left for this job. I wasted 5 years on Power BI, took all the certifications, now the hundreds of BI positions vanished to a handful. Many of the people fired in the last months are still unemployed. Some were hired and fired after one month.</p>
+<p>The change is crazy, I genuinly consider switching careers into something more AI related but that field is saturated with math genuises.</p>
+<p>And before some attack me, you can&#x27;t deny that you still need 10 Power Bi developers instead of one with a lot of tokens and LLM expertise.</p>
+<p><a href="https://www.reddit.com/r/PowerBI/comments/1yo6qz1/what_now/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I have found Email PDF Scheduled Reports are more useful than Power BI Reports</title>
+      <link>https://www.reddit.com/r/PowerBI/comments/1ykoa1q/i_have_found_email_pdf_scheduled_reports_are_more/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerBI/comments/1ykoa1q/i_have_found_email_pdf_scheduled_reports_are_more/</guid>
+      <comments>https://www.reddit.com/r/PowerBI/comments/1ykoa1q/i_have_found_email_pdf_scheduled_reports_are_more/</comments>
+      <pubDate>Mon, 14 Dec 2026 14:29:24 +0000</pubDate>
+      <dc:creator>u/Jaapuchkeaa</dc:creator>
+      <category>Feedback</category>
+      <description>I am gonna keep this short, I made a Python script that converts a PBI dashboard into a PDF report that can be sent to any user via mail and scheduled at a specific time using a cron job, and I personally experimented with this on almost 100 users in my company and found out they are utilizing those pdf's more than the PBI report. Both reports are giving exact information
+
+Now my finding that I want to discuss,
+
+1- I feel reports are meant to be forced, and easy accessibility matters a lot: receiving them directly by mail, a friendly environment for non-technical stakeholders, and also easy to forward and share
+
+2- PBI sharing is a headache, sharing a PBI link and snippet screenshots. Plus external Tenant sharing is a big BS. Here, using mail, there is no issue
+
+3-Most people bookmark their PBI reports and forget to look at them more often, but by receiving mail they are forced to look at it
+
+4- basically subscribe to report and data alert but with better control over RLS and dynamic Subject body
+
+The only con is no filtering and static reports, but for most users it is more than enough
+
+Edit- The biggest advantage of this setup is it is FREE, No licensing bs, and also offers better control over reports like personalized attachments and Design using HTML
+
+Me personally using for backlog alerts, warehouse management, month-end reports to Department heads,
+
+hierarchy-wise Reports based on levels like VP -&gt; area manager-&gt;manager-&gt;salesman-&gt;supervisor, all receive byt just a single python run</description>
+      <content:encoded><![CDATA[<p>I am gonna keep this short, I made a Python script that converts a PBI dashboard into a PDF report that can be sent to any user via mail and scheduled at a specific time using a cron job, and I personally experimented with this on almost 100 users in my company and found out they are utilizing those pdf&#x27;s more than the PBI report. Both reports are giving exact information</p>
+<p>Now my finding that I want to discuss,</p>
+<p>1- I feel reports are meant to be forced, and easy accessibility matters a lot: receiving them directly by mail, a friendly environment for non-technical stakeholders, and also easy to forward and share</p>
+<p>2- PBI sharing is a headache, sharing a PBI link and snippet screenshots. Plus external Tenant sharing is a big BS. Here, using mail, there is no issue</p>
+<p>3-Most people bookmark their PBI reports and forget to look at them more often, but by receiving mail they are forced to look at it</p>
+<p>4- basically subscribe to report and data alert but with better control over RLS and dynamic Subject body</p>
+<p>The only con is no filtering and static reports, but for most users it is more than enough</p>
+<p>Edit- The biggest advantage of this setup is it is FREE, No licensing bs, and also offers better control over reports like personalized attachments and Design using HTML</p>
+<p>Me personally using for backlog alerts, warehouse management, month-end reports to Department heads,</p>
+<p>hierarchy-wise Reports based on levels like VP -&gt; area manager-&gt;manager-&gt;salesman-&gt;supervisor, all receive byt just a single python run</p>
+<p><a href="https://www.reddit.com/r/PowerBI/comments/1ykoa1q/i_have_found_email_pdf_scheduled_reports_are_more/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Why on earth is Microsoft enabling Power BI MCP endpoints by default?</title>
+      <link>https://www.reddit.com/r/PowerBI/comments/1ykzcj6/why_on_earth_is_microsoft_enabling_power_bi_mcp/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerBI/comments/1ykzcj6/why_on_earth_is_microsoft_enabling_power_bi_mcp/</guid>
+      <comments>https://www.reddit.com/r/PowerBI/comments/1ykzcj6/why_on_earth_is_microsoft_enabling_power_bi_mcp/</comments>
+      <pubDate>Mon, 14 Dec 2026 21:56:42 +0000</pubDate>
+      <dc:creator>u/MonkeyDDataHQ</dc:creator>
+      <category>Question</category>
+      <description>For anyone who missed MC1579698, Microsoft is changing the default tenant setting for Power BI MCP server endpoints to enabled in January 2027.
+
+Apparently we now need to proactively disable features we never asked for, never tested, never performed a security assessment on and never approved for production.
+
+Yes, I know existing permissions still apply. That's not the point.
+
+Imagine me going to a change advisory board and saying "I'm enabling a new mechanism for external AI applications to interact with our enterprise data, I'm just going to assume it's approved."
+
+That would go down well.
+
+But apparently when Microsoft does it, it's innovation.
+
+Seriously though. Why is this not opt-in? Who thought this was a sensible default for an enterprise platform?
+
+And why am I finding out about this on LinkedIn?
+
+For anyone administering a Fabric or Power BI tenant, go check your settings before January 15th. Explicitly configured settings shouldn't be affected.
+
+https://mc.merill.net/message/MC1579698
+
+Sigh. 😩</description>
+      <content:encoded><![CDATA[<p>For anyone who missed MC1579698, Microsoft is changing the default tenant setting for Power BI MCP server endpoints to enabled in January 2027.</p>
+<p>Apparently we now need to proactively disable features we never asked for, never tested, never performed a security assessment on and never approved for production.</p>
+<p>Yes, I know existing permissions still apply. That&#x27;s not the point.</p>
+<p>Imagine me going to a change advisory board and saying &quot;I&#x27;m enabling a new mechanism for external AI applications to interact with our enterprise data, I&#x27;m just going to assume it&#x27;s approved.&quot;</p>
+<p>That would go down well.</p>
+<p>But apparently when Microsoft does it, it&#x27;s innovation.</p>
+<p>Seriously though. Why is this not opt-in? Who thought this was a sensible default for an enterprise platform?</p>
+<p>And why am I finding out about this on LinkedIn?</p>
+<p>For anyone administering a Fabric or Power BI tenant, go check your settings before January 15th. Explicitly configured settings shouldn&#x27;t be affected.</p>
+<p>https://mc.merill.net/message/MC1579698</p>
+<p>Sigh. 😩</p>
+<p><a href="https://www.reddit.com/r/PowerBI/comments/1ykzcj6/why_on_earth_is_microsoft_enabling_power_bi_mcp/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>8 Power BI and Fabric features worth learning for 2027, and when you'd use each one</title>
+      <link>https://www.reddit.com/r/PowerBI/comments/1yvj1c8/8_power_bi_and_fabric_features_worth_learning_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerBI/comments/1yvj1c8/8_power_bi_and_fabric_features_worth_learning_for/</guid>
+      <comments>https://www.reddit.com/r/PowerBI/comments/1yvj1c8/8_power_bi_and_fabric_features_worth_learning_for/</comments>
+      <pubDate>Mon, 28 Dec 2026 11:06:26 +0000</pubDate>
+      <dc:creator>u/PowerBIBro</dc:creator>
+      <category>Community Share</category>
+      <description>8 Power BI and Fabric features worth learning for 2027, and when you'd use each one</description>
+      <content:encoded><![CDATA[<p><a href="https://youtu.be/0ot_bZ-i2Sg">youtu.be</a></p>
+<p><a href="https://www.reddit.com/r/PowerBI/comments/1yvj1c8/8_power_bi_and_fabric_features_worth_learning_for/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Stop sharing and using Custom visuals created using AI without proper auditing</title>
+      <link>https://www.reddit.com/r/PowerBI/comments/1ymssz5/stop_sharing_and_using_custom_visuals_created/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerBI/comments/1ymssz5/stop_sharing_and_using_custom_visuals_created/</guid>
+      <comments>https://www.reddit.com/r/PowerBI/comments/1ymssz5/stop_sharing_and_using_custom_visuals_created/</comments>
+      <pubDate>Thu, 17 Dec 2026 03:34:32 +0000</pubDate>
+      <dc:creator>u/Jaapuchkeaa</dc:creator>
+      <category>Discussion</category>
+      <description>In short, it is not that simple, just asking Claude to make a visual, compiling it as .pbiviz and using,
+
+There will be 100 bugs, with 0 user testing, Security issues, and much more
+
+Yes, making your own visual will give you a dopamine kick, but you can't make it production-ready unless you know TypeScript/coding properly, not just vibe coding without 0 codebase knowledge
+
+I myself made many custom visuals that are used by many users/orgs, and believe me, the stable release comes after at least 10-15 versions, that too with many edge cases left unexplored
+
+Focus more on testing and stability than on adding new feature sets
+
+Don't use unlicensed custom visuals in prod. env. Even if your org allows it
+
+Better to build on Deneb than from scratch
+
+A beautiful visual with wrong insights is meaningless to stakeholders
+
+A beautiful visual with wrong insights is meaningless to stakeholders</description>
+      <content:encoded><![CDATA[<p>In short, it is not that simple, just asking Claude to make a visual, compiling it as .pbiviz and using,</p>
+<p>There will be 100 bugs, with 0 user testing, Security issues, and much more</p>
+<p>Yes, making your own visual will give you a dopamine kick, but you can&#x27;t make it production-ready unless you know TypeScript/coding properly, not just vibe coding without 0 codebase knowledge</p>
+<p>I myself made many custom visuals that are used by many users/orgs, and believe me, the stable release comes after at least 10-15 versions, that too with many edge cases left unexplored</p>
+<p>Focus more on testing and stability than on adding new feature sets</p>
+<p>Don&#x27;t use unlicensed custom visuals in prod. env. Even if your org allows it</p>
+<p>Better to build on Deneb than from scratch</p>
+<p>A beautiful visual with wrong insights is meaningless to stakeholders</p>
+<p>A beautiful visual with wrong insights is meaningless to stakeholders</p>
+<p><a href="https://www.reddit.com/r/PowerBI/comments/1ymssz5/stop_sharing_and_using_custom_visuals_created/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Lost in the New Reality</title>
+      <link>https://www.reddit.com/r/PowerBI/comments/1yc1w9o/lost_in_the_new_reality/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerBI/comments/1yc1w9o/lost_in_the_new_reality/</guid>
+      <comments>https://www.reddit.com/r/PowerBI/comments/1yc1w9o/lost_in_the_new_reality/</comments>
+      <pubDate>Thu, 03 Dec 2026 18:44:39 +0000</pubDate>
+      <dc:creator>u/Icy-Measurement10</dc:creator>
+      <category>Discussion</category>
+      <description>I recently lost my job and I'm feeling a bit lost about my career direction and the current job market.
+
+My journey started with Excel, gradually progressing to Advanced Excel and Power Query, which eventually led me to Power BI. This is the area that genuinely excites me, and it's where I'd really like to build my career.
+
+In my previous roles, I built several dashboards. However, in my most recent role, which I expected to be more focused on Power BI, I only had the opportunity to create one dashboard. Most of my responsibilities involved project analysis, Excel-based reporting, attending meetings and presenting findings to stakeholders, rather than developing dashboards.
+
+Although I've been learning Power BI, I feel I haven't had enough practical experience to become confident in it. I've also studied SQL several times but haven't had many opportunities to use it in a real working environment. My experience with AI is currently limited to basic prompting.
+
+Looking at job advertisements today, I feel that the requirements have changed significantly and employers expect a much broader range of technical skills. I'm struggling to understand what I should focus on next.
+
+Ideally, I'd like to move into a more technical BI role, focusing on Power BI, dashboard development and reporting solutions rather than traditional data analysis.
+
+I'd really appreciate some honest advice:
+
+- What skills should I prioritise learning: Power BI, SQL, AI?
+
+- Is Power BI dashboard development still a good career direction?
+
+- What roles would you recommend for someone with my background?</description>
+      <content:encoded><![CDATA[<p>I recently lost my job and I&#x27;m feeling a bit lost about my career direction and the current job market.</p>
+<p>My journey started with Excel, gradually progressing to Advanced Excel and Power Query, which eventually led me to Power BI. This is the area that genuinely excites me, and it&#x27;s where I&#x27;d really like to build my career.</p>
+<p>In my previous roles, I built several dashboards. However, in my most recent role, which I expected to be more focused on Power BI, I only had the opportunity to create one dashboard. Most of my responsibilities involved project analysis, Excel-based reporting, attending meetings and presenting findings to stakeholders, rather than developing dashboards.</p>
+<p>Although I&#x27;ve been learning Power BI, I feel I haven&#x27;t had enough practical experience to become confident in it. I&#x27;ve also studied SQL several times but haven&#x27;t had many opportunities to use it in a real working environment. My experience with AI is currently limited to basic prompting.</p>
+<p>Looking at job advertisements today, I feel that the requirements have changed significantly and employers expect a much broader range of technical skills. I&#x27;m struggling to understand what I should focus on next.</p>
+<p>Ideally, I&#x27;d like to move into a more technical BI role, focusing on Power BI, dashboard development and reporting solutions rather than traditional data analysis.</p>
+<p>I&#x27;d really appreciate some honest advice:</p>
+<p>- What skills should I prioritise learning: Power BI, SQL, AI?</p>
+<p>- Is Power BI dashboard development still a good career direction?</p>
+<p>- What roles would you recommend for someone with my background?</p>
+<p><a href="https://www.reddit.com/r/PowerBI/comments/1yc1w9o/lost_in_the_new_reality/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dashboard p Telas 24 x 7</title>
+      <link>https://www.reddit.com/r/PowerBI/comments/1ytfiaz/dashboard_p_telas_24_x_7/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerBI/comments/1ytfiaz/dashboard_p_telas_24_x_7/</guid>
+      <comments>https://www.reddit.com/r/PowerBI/comments/1ytfiaz/dashboard_p_telas_24_x_7/</comments>
+      <pubDate>Fri, 25 Dec 2026 17:33:06 +0000</pubDate>
+      <dc:creator>u/kac_sausalito</dc:creator>
+      <category>Question</category>
+      <description>Dashboard p Telas 24 x 7</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/dashboard-p-telas-24-x-7-v0-aXFpczg3NjdycTlpMaafZBGJF2klTf7N03SEyIFJgeYeoDR6iXhnnqHGTJql.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=35a7f2c2cb14fa8b3d373a378e686ce3d5f9b360" alt="Dashboard p Telas 24 x 7"></p>
+<p><a href="https://www.reddit.com/r/PowerBI/comments/1ytfiaz/dashboard_p_telas_24_x_7/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/dashboard-p-telas-24-x-7-v0-aXFpczg3NjdycTlpMaafZBGJF2klTf7N03SEyIFJgeYeoDR6iXhnnqHGTJql.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=35a7f2c2cb14fa8b3d373a378e686ce3d5f9b360" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/dashboard-p-telas-24-x-7-v0-aXFpczg3NjdycTlpMaafZBGJF2klTf7N03SEyIFJgeYeoDR6iXhnnqHGTJql.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=35a7f2c2cb14fa8b3d373a378e686ce3d5f9b360" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/dashboard-p-telas-24-x-7-v0-aXFpczg3NjdycTlpMaafZBGJF2klTf7N03SEyIFJgeYeoDR6iXhnnqHGTJql.jpeg?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=35a7f2c2cb14fa8b3d373a378e686ce3d5f9b360"/>
+    </item>
+    <item>
+      <title>Pokémon Emerald running inside Power BI</title>
+      <link>https://www.reddit.com/r/PowerBI/comments/1ytfmnb/pokémon_emerald_running_inside_power_bi/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/PowerBI/comments/1ytfmnb/pokémon_emerald_running_inside_power_bi/</guid>
+      <comments>https://www.reddit.com/r/PowerBI/comments/1ytfmnb/pokémon_emerald_running_inside_power_bi/</comments>
+      <pubDate>Fri, 25 Dec 2026 17:38:51 +0000</pubDate>
+      <dc:creator>u/Expert_Fun839</dc:creator>
+      <category>Community Share</category>
+      <description>Pokémon Emerald running inside Power BI</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/pok%C3%A9mon-emerald-running-inside-power-bi-v0-cmVmM293c3dycTlpMbgU6GcwR8MRUH1DrLqq4Hsg3oOy-4k3vteAoAyB_FnY.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=fafc8a8ea843c28e44fb4cfc324e139f609b8f15" alt="Pokémon Emerald running inside Power BI"></p>
+<p><a href="https://www.reddit.com/r/PowerBI/comments/1ytfmnb/pokémon_emerald_running_inside_power_bi/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/pok%C3%A9mon-emerald-running-inside-power-bi-v0-cmVmM293c3dycTlpMbgU6GcwR8MRUH1DrLqq4Hsg3oOy-4k3vteAoAyB_FnY.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=fafc8a8ea843c28e44fb4cfc324e139f609b8f15" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/pok%C3%A9mon-emerald-running-inside-power-bi-v0-cmVmM293c3dycTlpMbgU6GcwR8MRUH1DrLqq4Hsg3oOy-4k3vteAoAyB_FnY.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=fafc8a8ea843c28e44fb4cfc324e139f609b8f15" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/pok%C3%A9mon-emerald-running-inside-power-bi-v0-cmVmM293c3dycTlpMbgU6GcwR8MRUH1DrLqq4Hsg3oOy-4k3vteAoAyB_FnY.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=fafc8a8ea843c28e44fb4cfc324e139f609b8f15"/>
+    </item>
+  </channel>
+</rss>

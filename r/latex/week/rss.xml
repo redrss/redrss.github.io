@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/LaTeX: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/LaTeX/top/?t=week</link>
+    <description>The highest-scoring posts on r/LaTeX over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/LaTeX</category>
+    <lastBuildDate>Sat, 02 Jan 2027 04:02:04 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/latex/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>TexFont: a font that typesets LaTeX</title>
+      <link>https://www.reddit.com/r/LaTeX/comments/1yww2a9/texfont_a_font_that_typesets_latex/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/LaTeX/comments/1yww2a9/texfont_a_font_that_typesets_latex/</guid>
+      <comments>https://www.reddit.com/r/LaTeX/comments/1yww2a9/texfont_a_font_that_typesets_latex/</comments>
+      <pubDate>Wed, 30 Dec 2026 00:31:35 +0000</pubDate>
+      <dc:creator>u/yoor_thiziri</dc:creator>
+      <description>TexFont: a font that typesets LaTeX</description>
+      <content:encoded><![CDATA[<p><a href="https://theblazehen.github.io/texfont/">theblazehen.github.io</a></p>
+<p><a href="https://www.reddit.com/r/LaTeX/comments/1yww2a9/texfont_a_font_that_typesets_latex/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What is the best long-term note-taking workflow for a physics student? Obsidian, LaTeX, Typst, or something else?</title>
+      <link>https://www.reddit.com/r/LaTeX/comments/1yu6env/what_is_the_best_longterm_notetaking_workflow_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/LaTeX/comments/1yu6env/what_is_the_best_longterm_notetaking_workflow_for/</guid>
+      <comments>https://www.reddit.com/r/LaTeX/comments/1yu6env/what_is_the_best_longterm_notetaking_workflow_for/</comments>
+      <pubDate>Sat, 26 Dec 2026 18:03:27 +0000</pubDate>
+      <dc:creator>u/RightIllustrator4650</dc:creator>
+      <category>Unanswered</category>
+      <description>I'm a physics undergraduate, and I've been struggling to settle on a sustainable note-taking and study workflow.
+
+I currently use Obsidian with Sync Plus. I really like having a central knowledge base with local files, backlinks, tags, search, and plugins. However, I find Markdown less comfortable for mathematics-heavy notes than LaTeX or Typst, especially when it comes to equation formatting, page layout, and producing clean PDFs.
+
+I also use an iPad with an Apple Pencil for handwritten derivations, solving problems, and annotating lecture PDFs. Ideally, I would like to keep everything in one environment rather than constantly switching between apps. Also I would prefer having all the file/folder trees in one app, even when accessing theough Mac, Ipad, Iphone (or android/windows but recently i only use apple products)
+
+My ideal setup would have:
+
+A clean editor for mathematical and scientific notes, preferably supporting native LaTeX or Typst.
+
+A clean editor for mathematical and scientific notes, preferably supporting native LaTeX or Typst.
+
+Handwritten notes and PDF annotation with Apple Pencil, ideally on A4-style pages.
+
+Handwritten notes and PDF annotation with Apple Pencil, ideally on A4-style pages.
+
+A unified library for typed notes, handwritten notes, textbooks, and lecture materials, with search, tags, and backlinks.
+
+A unified library for typed notes, handwritten notes, textbooks, and lecture materials, with search, tags, and backlinks.
+
+Reliable synchronization across Mac, iPad, and iPhone.
+
+Reliable synchronization across Mac, iPad, and iPhone.
+
+Local, portable files that I can access with other editors and AI coding agents.
+
+Local, portable files that I can access with other editors and AI coding agents.
+
+High-quality PDF export with control over page breaks and formatting.
+
+High-quality PDF export with control over page breaks and formatting.
+
+I've also started developing my own note-taking app, Notesian(not sure about the name yet thoough), partly because I haven't found an existing solution that brings all of these things together. However, I'd rather spend my time studying physics than constantly rebuilding my study environment.
+
+For those of you studying or working in physics, mathematics, or engineering or STEM:
+
+What does your actual day-to-day workflow look like?
+
+What does your actual day-to-day workflow look like?
+
+Do you prefer Obsidian, a LaTeX/Typst-based setup, or something else?
+
+Do you prefer Obsidian, a LaTeX/Typst-based setup, or something else?
+
+How do you integrate handwritten and typed notes?
+
+How do you integrate handwritten and typed notes?
+
+Have you found a setup that works reliably over several years?
+
+Have you found a setup that works reliably over several years?
+
+I'd especially appreciate firsthand experiences from people with similar needs rather than sponsored recommendations.
+
+Thanks!</description>
+      <content:encoded><![CDATA[<p>I&#x27;m a physics undergraduate, and I&#x27;ve been struggling to settle on a sustainable note-taking and study workflow.</p>
+<p>I currently use Obsidian with Sync Plus. I really like having a central knowledge base with local files, backlinks, tags, search, and plugins. However, I find Markdown less comfortable for mathematics-heavy notes than LaTeX or Typst, especially when it comes to equation formatting, page layout, and producing clean PDFs.</p>
+<p>I also use an iPad with an Apple Pencil for handwritten derivations, solving problems, and annotating lecture PDFs. Ideally, I would like to keep everything in one environment rather than constantly switching between apps. Also I would prefer having all the file/folder trees in one app, even when accessing theough Mac, Ipad, Iphone (or android/windows but recently i only use apple products)</p>
+<p>My ideal setup would have:</p>
+<p>A clean editor for mathematical and scientific notes, preferably supporting native LaTeX or Typst.</p>
+<p>A clean editor for mathematical and scientific notes, preferably supporting native LaTeX or Typst.</p>
+<p>Handwritten notes and PDF annotation with Apple Pencil, ideally on A4-style pages.</p>
+<p>Handwritten notes and PDF annotation with Apple Pencil, ideally on A4-style pages.</p>
+<p>A unified library for typed notes, handwritten notes, textbooks, and lecture materials, with search, tags, and backlinks.</p>
+<p>A unified library for typed notes, handwritten notes, textbooks, and lecture materials, with search, tags, and backlinks.</p>
+<p>Reliable synchronization across Mac, iPad, and iPhone.</p>
+<p>Reliable synchronization across Mac, iPad, and iPhone.</p>
+<p>Local, portable files that I can access with other editors and AI coding agents.</p>
+<p>Local, portable files that I can access with other editors and AI coding agents.</p>
+<p>High-quality PDF export with control over page breaks and formatting.</p>
+<p>High-quality PDF export with control over page breaks and formatting.</p>
+<p>I&#x27;ve also started developing my own note-taking app, Notesian(not sure about the name yet thoough), partly because I haven&#x27;t found an existing solution that brings all of these things together. However, I&#x27;d rather spend my time studying physics than constantly rebuilding my study environment.</p>
+<p>For those of you studying or working in physics, mathematics, or engineering or STEM:</p>
+<p>What does your actual day-to-day workflow look like?</p>
+<p>What does your actual day-to-day workflow look like?</p>
+<p>Do you prefer Obsidian, a LaTeX/Typst-based setup, or something else?</p>
+<p>Do you prefer Obsidian, a LaTeX/Typst-based setup, or something else?</p>
+<p>How do you integrate handwritten and typed notes?</p>
+<p>How do you integrate handwritten and typed notes?</p>
+<p>Have you found a setup that works reliably over several years?</p>
+<p>Have you found a setup that works reliably over several years?</p>
+<p>I&#x27;d especially appreciate firsthand experiences from people with similar needs rather than sponsored recommendations.</p>
+<p>Thanks!</p>
+<p><a href="https://www.reddit.com/r/LaTeX/comments/1yu6env/what_is_the_best_longterm_notetaking_workflow_for/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>TeX as a strange compiler (hobby engine...tangent)</title>
+      <link>https://www.reddit.com/r/LaTeX/comments/1yyb2lc/tex_as_a_strange_compiler_hobby_enginetangent/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/LaTeX/comments/1yyb2lc/tex_as_a_strange_compiler_hobby_enginetangent/</guid>
+      <comments>https://www.reddit.com/r/LaTeX/comments/1yyb2lc/tex_as_a_strange_compiler_hobby_enginetangent/</comments>
+      <pubDate>Thu, 31 Dec 2026 18:43:23 +0000</pubDate>
+      <dc:creator>u/DanielSussman</dc:creator>
+      <description>TeX as a strange compiler (hobby engine...tangent)</description>
+      <content:encoded><![CDATA[<p><a href="https://youtu.be/HgneuRYJSyg">youtu.be</a></p>
+<p><a href="https://www.reddit.com/r/LaTeX/comments/1yyb2lc/tex_as_a_strange_compiler_hobby_enginetangent/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I made a free, open source editor for annotated equations (exports PDF for \includegraphics)</title>
+      <link>https://www.reddit.com/r/LaTeX/comments/1yz821q/i_made_a_free_open_source_editor_for_annotated/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/LaTeX/comments/1yz821q/i_made_a_free_open_source_editor_for_annotated/</guid>
+      <comments>https://www.reddit.com/r/LaTeX/comments/1yz821q/i_made_a_free_open_source_editor_for_annotated/</comments>
+      <pubDate>Fri, 01 Jan 2027 23:30:25 +0000</pubDate>
+      <dc:creator>u/Itchy_Vehicle_7337</dc:creator>
+      <category>Self-Promotion</category>
+      <description>I made a free, open source editor for annotated equations (exports PDF for \includegraphics)</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/y0bwb6t2h6bi1.gif" alt="I made a free, open source editor for annotated equations (exports PDF for \includegraphics)"></p>
+<p><a href="https://www.reddit.com/r/LaTeX/comments/1yz821q/i_made_a_free_open_source_editor_for_annotated/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/y0bwb6t2h6bi1.gif" length="0" type="image/gif"/>
+      <media:content url="https://i.redd.it/y0bwb6t2h6bi1.gif" medium="image" type="image/gif"/>
+      <media:thumbnail url="https://i.redd.it/y0bwb6t2h6bi1.gif"/>
+    </item>
+    <item>
+      <title>Turning a CSV of benchmark results into a booktabs table without retyping the numbers</title>
+      <link>https://www.reddit.com/r/LaTeX/comments/1yty75s/turning_a_csv_of_benchmark_results_into_a/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/LaTeX/comments/1yty75s/turning_a_csv_of_benchmark_results_into_a/</guid>
+      <comments>https://www.reddit.com/r/LaTeX/comments/1yty75s/turning_a_csv_of_benchmark_results_into_a/</comments>
+      <pubDate>Sat, 26 Dec 2026 11:12:02 +0000</pubDate>
+      <dc:creator>u/AutoResearchMe</dc:creator>
+      <category>Self-Promotion</category>
+      <description>Retyping results into a LaTeX table is where transcription errors creep in, especially when each cell is a mean ± standard deviation over several seeds. This is the workflow I use instead:
+
+Keep results in a tidy CSV: one row per run, e.g. dataset, method, seed, accuracy, without pre-formatting the numbers.
+
+Keep results in a tidy CSV: one row per run, e.g. dataset, method, seed, accuracy, without pre-formatting the numbers.
+
+Aggregate per method and dataset: compute mean and standard deviation across seeds for each pair.
+
+Aggregate per method and dataset: compute mean and standard deviation across seeds for each pair.
+
+Use booktabs rules: load \usepackage{booktabs} and use \toprule, \midrule, and \bottomrule (no vertical lines).
+
+Use booktabs rules: load \usepackage{booktabs} and use \toprule, \midrule, and \bottomrule (no vertical lines).
+
+Mark best and second-best consistently: bold the best value per column, underline the second-best, and state the optimization direction (↑/↓) in the caption or column header.
+
+Mark best and second-best consistently: bold the best value per column, underline the second-best, and state the optimization direction (↑/↓) in the caption or column header.
+
+Align decimals: siunitx column types keep decimal points aligned for ± values.
+
+Align decimals: siunitx column types keep decimal points aligned for ± values.
+
+Compile and inspect the PDF rather than trusting the generated source alone.
+
+Compile and inspect the PDF rather than trusting the generated source alone.
+
+Example run on a synthetic multi-seed CSV (sample-project/results.csv, 2 datasets × 4 methods × 3 seeds):
+
+python3 scripts/results_to_latex_table.py --csv sample-project/results.csv --metric accuracy --caption "Accuracy on the synthetic benchmark" --label tab:acc
+
+Generated output:
+
+\begin{table}[t]
+\centering
+\caption{Accuracy on the synthetic benchmark}
+\label{tab:acc}
+\begin{tabular}{lcc}
+\toprule
+Method &amp; Bearing-A ($\uparrow$) &amp; Bearing-B ($\uparrow$) \\
+\midrule
+CNN-1D &amp; $89.77 \pm 0.35$ &amp; $81.50 \pm 0.30$ \\
+ResNet-1D &amp; $91.23 \pm 0.25$ &amp; $84.50 \pm 0.36$ \\
+PatchTST-Fault &amp; $\underline{93.63 \pm 0.25}$ &amp; $\underline{87.83 \pm 0.35}$ \\
+LiteDiagNet (Ours) &amp; $\mathbf{95.80 \pm 0.26}$ &amp; $\mathbf{90.20 \pm 0.30}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+When the CSV is already a summary table (one row per model), a 100% browser-local converter previews the booktabs layout and lets you toggle maximize/minimize per column without uploading data:
+
+Links (both free to use, no login):
+
+Python table script &amp; sample CSV: https://github.com/hakuitachi/autoresearch-me-research-agent-kit
+
+Python table script &amp; sample CSV: https://github.com/hakuitachi/autoresearch-me-research-agent-kit
+
+Browser-local CSV/Excel/Markdown to LaTeX booktabs generator: https://citeflow-web-hub.vercel.app/tools/csv-to-latex-booktabs
+
+Browser-local CSV/Excel/Markdown to LaTeX booktabs generator: https://citeflow-web-hub.vercel.app/tools/csv-to-latex-booktabs
+
+Disclosure: I am involved with the AutoResearch project behind these free utilities.</description>
+      <content:encoded><![CDATA[<p>Retyping results into a LaTeX table is where transcription errors creep in, especially when each cell is a mean ± standard deviation over several seeds. This is the workflow I use instead:</p>
+<p>Keep results in a tidy CSV: one row per run, e.g. dataset, method, seed, accuracy, without pre-formatting the numbers.</p>
+<p>Keep results in a tidy CSV: one row per run, e.g. dataset, method, seed, accuracy, without pre-formatting the numbers.</p>
+<p>Aggregate per method and dataset: compute mean and standard deviation across seeds for each pair.</p>
+<p>Aggregate per method and dataset: compute mean and standard deviation across seeds for each pair.</p>
+<p>Use booktabs rules: load \usepackage{booktabs} and use \toprule, \midrule, and \bottomrule (no vertical lines).</p>
+<p>Use booktabs rules: load \usepackage{booktabs} and use \toprule, \midrule, and \bottomrule (no vertical lines).</p>
+<p>Mark best and second-best consistently: bold the best value per column, underline the second-best, and state the optimization direction (↑/↓) in the caption or column header.</p>
+<p>Mark best and second-best consistently: bold the best value per column, underline the second-best, and state the optimization direction (↑/↓) in the caption or column header.</p>
+<p>Align decimals: siunitx column types keep decimal points aligned for ± values.</p>
+<p>Align decimals: siunitx column types keep decimal points aligned for ± values.</p>
+<p>Compile and inspect the PDF rather than trusting the generated source alone.</p>
+<p>Compile and inspect the PDF rather than trusting the generated source alone.</p>
+<p>Example run on a synthetic multi-seed CSV (sample-project/results.csv, 2 datasets × 4 methods × 3 seeds):</p>
+<p>python3 scripts/results_to_latex_table.py --csv sample-project/results.csv --metric accuracy --caption &quot;Accuracy on the synthetic benchmark&quot; --label tab:acc</p>
+<p>Generated output:</p>
+<p>\begin{table}[t]
+\centering
+\caption{Accuracy on the synthetic benchmark}
+\label{tab:acc}
+\begin{tabular}{lcc}
+\toprule
+Method &amp; Bearing-A ($\uparrow$) &amp; Bearing-B ($\uparrow$) \\
+\midrule
+CNN-1D &amp; $89.77 \pm 0.35$ &amp; $81.50 \pm 0.30$ \\
+ResNet-1D &amp; $91.23 \pm 0.25$ &amp; $84.50 \pm 0.36$ \\
+PatchTST-Fault &amp; $\underline{93.63 \pm 0.25}$ &amp; $\underline{87.83 \pm 0.35}$ \\
+LiteDiagNet (Ours) &amp; $\mathbf{95.80 \pm 0.26}$ &amp; $\mathbf{90.20 \pm 0.30}$ \\
+\bottomrule
+\end{tabular}
+\end{table}</p>
+<p>When the CSV is already a summary table (one row per model), a 100% browser-local converter previews the booktabs layout and lets you toggle maximize/minimize per column without uploading data:</p>
+<p>Links (both free to use, no login):</p>
+<p>Python table script &amp; sample CSV: https://github.com/hakuitachi/autoresearch-me-research-agent-kit</p>
+<p>Python table script &amp; sample CSV: https://github.com/hakuitachi/autoresearch-me-research-agent-kit</p>
+<p>Browser-local CSV/Excel/Markdown to LaTeX booktabs generator: https://citeflow-web-hub.vercel.app/tools/csv-to-latex-booktabs</p>
+<p>Browser-local CSV/Excel/Markdown to LaTeX booktabs generator: https://citeflow-web-hub.vercel.app/tools/csv-to-latex-booktabs</p>
+<p>Disclosure: I am involved with the AutoResearch project behind these free utilities.</p>
+<p><a href="https://www.reddit.com/r/LaTeX/comments/1yty75s/turning_a_csv_of_benchmark_results_into_a/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Could someone with YuJa Panorama check one sample Word file for me?</title>
+      <link>https://www.reddit.com/r/LaTeX/comments/1ywd8zp/could_someone_with_yuja_panorama_check_one_sample/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/LaTeX/comments/1ywd8zp/could_someone_with_yuja_panorama_check_one_sample/</guid>
+      <comments>https://www.reddit.com/r/LaTeX/comments/1ywd8zp/could_someone_with_yuja_panorama_check_one_sample/</comments>
+      <pubDate>Tue, 29 Dec 2026 10:57:23 +0000</pubDate>
+      <dc:creator>u/ship-build-repeat</dc:creator>
+      <category>Unanswered</category>
+      <description>Hi all, I'm testing how YuJa Panorama scores Word theses. Does someone have it in Canvas (or your school's LMS)?
+
+If so, could you upload one sample file I'll send you and screenshot the score and the list of issues? It takes about 5 minutes. The file is a made-up thesis, so there's no real research or personal data in it. You can crop your name and course details out of the screenshot, and keep the file between us.
+
+Totally fine if you can't. Thanks!</description>
+      <content:encoded><![CDATA[<p>Hi all, I&#x27;m testing how YuJa Panorama scores Word theses. Does someone have it in Canvas (or your school&#x27;s LMS)?</p>
+<p>If so, could you upload one sample file I&#x27;ll send you and screenshot the score and the list of issues? It takes about 5 minutes. The file is a made-up thesis, so there&#x27;s no real research or personal data in it. You can crop your name and course details out of the screenshot, and keep the file between us.</p>
+<p>Totally fine if you can&#x27;t. Thanks!</p>
+<p><a href="https://www.reddit.com/r/LaTeX/comments/1ywd8zp/could_someone_with_yuja_panorama_check_one_sample/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I built a pre-submission checker for .tex + .bib + .zip manuscripts that verifies references without breaking equations or citations</title>
+      <link>https://www.reddit.com/r/LaTeX/comments/1yw9exg/i_built_a_presubmission_checker_for_tex_bib_zip/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/LaTeX/comments/1yw9exg/i_built_a_presubmission_checker_for_tex_bib_zip/</guid>
+      <comments>https://www.reddit.com/r/LaTeX/comments/1yw9exg/i_built_a_presubmission_checker_for_tex_bib_zip/</comments>
+      <pubDate>Tue, 29 Dec 2026 07:02:31 +0000</pubDate>
+      <dc:creator>u/Significant-Cod8480</dc:creator>
+      <category>Self-Promotion</category>
+      <description>I built a small free pre-submission checker for LaTeX (.tex + .bib / Overleaf .zip) and PDF manuscripts because generic checkers kept breaking my equations, \cite{} commands, and tables.
+
+It checks references against CrossRef, OpenAlex, arXiv, and Europe PMC (flagging wrong DOIs, years, missing \label{} refs, and uncited entries), checks similarity against open indexes + your own uploaded PDFs, and has an optional AI-risk/clarity pass that leaves math and LaTeX markup untouched.
+
+Free during open beta (3 checks/day, no sign-up, nothing stored in a database): https://rigorproof.vercel.app
+
+If you only want to check a .bib file without uploading body text: https://rigorproof.vercel.app/bibtex-checker
+
+Happy to hear any bugs or edge cases it misses on your templates.</description>
+      <content:encoded><![CDATA[<p>I built a small free pre-submission checker for LaTeX (.tex + .bib / Overleaf .zip) and PDF manuscripts because generic checkers kept breaking my equations, \cite{} commands, and tables.</p>
+<p>It checks references against CrossRef, OpenAlex, arXiv, and Europe PMC (flagging wrong DOIs, years, missing \label{} refs, and uncited entries), checks similarity against open indexes + your own uploaded PDFs, and has an optional AI-risk/clarity pass that leaves math and LaTeX markup untouched.</p>
+<p>Free during open beta (3 checks/day, no sign-up, nothing stored in a database): https://rigorproof.vercel.app</p>
+<p>If you only want to check a .bib file without uploading body text: https://rigorproof.vercel.app/bibtex-checker</p>
+<p>Happy to hear any bugs or edge cases it misses on your templates.</p>
+<p><a href="https://www.reddit.com/r/LaTeX/comments/1yw9exg/i_built_a_presubmission_checker_for_tex_bib_zip/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Is overleafmcp.com safe?</title>
+      <link>https://www.reddit.com/r/LaTeX/comments/1yydbne/is_overleafmcpcom_safe/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/LaTeX/comments/1yydbne/is_overleafmcpcom_safe/</guid>
+      <comments>https://www.reddit.com/r/LaTeX/comments/1yydbne/is_overleafmcpcom_safe/</comments>
+      <pubDate>Thu, 31 Dec 2026 20:27:06 +0000</pubDate>
+      <dc:creator>u/Every_Crab5616</dc:creator>
+      <category>Unanswered</category>
+      <description>I tried to connect my local AI with Overleaf to support me writing. So i set up an MCP server on above URL which worked flawlessly.
+
+But i just realized, its nothing official and overleaf has its own MCP-Stuff, which costs money. Should i make the switch or can i just continue?</description>
+      <content:encoded><![CDATA[<p>I tried to connect my local AI with Overleaf to support me writing. So i set up an MCP server on above URL which worked flawlessly.</p>
+<p>But i just realized, its nothing official and overleaf has its own MCP-Stuff, which costs money. Should i make the switch or can i just continue?</p>
+<p><a href="https://www.reddit.com/r/LaTeX/comments/1yydbne/is_overleafmcpcom_safe/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>typst vs latex. which one is more beautiful？</title>
+      <link>https://www.reddit.com/r/LaTeX/comments/1yub5m3/typst_vs_latex_which_one_is_more_beautiful/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/LaTeX/comments/1yub5m3/typst_vs_latex_which_one_is_more_beautiful/</guid>
+      <comments>https://www.reddit.com/r/LaTeX/comments/1yub5m3/typst_vs_latex_which_one_is_more_beautiful/</comments>
+      <pubDate>Sat, 26 Dec 2026 21:35:09 +0000</pubDate>
+      <dc:creator>u/RightIllustrator4650</dc:creator>
+      <category>Discussion</category>
+      <description>typst vs latex. which one is more beautiful？</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/jv53y6fc3z9i1.png" alt="typst vs latex. which one is more beautiful？"></p>
+<p><a href="https://www.reddit.com/r/LaTeX/comments/1yub5m3/typst_vs_latex_which_one_is_more_beautiful/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/jv53y6fc3z9i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/jv53y6fc3z9i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/jv53y6fc3z9i1.png"/>
+    </item>
+    <item>
+      <title>Can LaTeX run Doom? Yes, it can, in a way...</title>
+      <link>https://www.reddit.com/r/LaTeX/comments/1yu4tvh/can_latex_run_doom_yes_it_can_in_a_way/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/LaTeX/comments/1yu4tvh/can_latex_run_doom_yes_it_can_in_a_way/</guid>
+      <comments>https://www.reddit.com/r/LaTeX/comments/1yu4tvh/can_latex_run_doom_yes_it_can_in_a_way/</comments>
+      <pubDate>Sat, 26 Dec 2026 16:55:37 +0000</pubDate>
+      <dc:creator>u/Uweauskoeln</dc:creator>
+      <category>PDF</category>
+      <description>Can LaTeX run Doom? Yes, it can, in a way...</description>
+      <content:encoded><![CDATA[<p><a href="https://www.uweziegenhagen.de/?p=4935">uweziegenhagen.de</a></p>
+<p><a href="https://www.reddit.com/r/LaTeX/comments/1yu4tvh/can_latex_run_doom_yes_it_can_in_a_way/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

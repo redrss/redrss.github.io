@@ -1,0 +1,385 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/options: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/options/top/?t=week</link>
+    <description>The highest-scoring posts on r/options over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/options</category>
+    <lastBuildDate>Sat, 02 Jan 2027 19:49:49 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/options/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Selling a 15-delta SPX 0DTE put every day for  4.5years. It won 89% of the time and still lost money</title>
+      <link>https://www.reddit.com/r/options/comments/1ywb7wv/selling_a_15delta_spx_0dte_put_every_day_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/options/comments/1ywb7wv/selling_a_15delta_spx_0dte_put_every_day_for/</guid>
+      <comments>https://www.reddit.com/r/options/comments/1ywb7wv/selling_a_15delta_spx_0dte_put_every_day_for/</comments>
+      <pubDate>Tue, 29 Dec 2026 08:52:00 +0000</pubDate>
+      <dc:creator>u/Alex_SystematicOT</dc:creator>
+      <description>This is a general test, not one of my strategies. I wanted to know what the plain version of the trade pays, with no rules on top.
+
+**The test (hypothetical / backtested)**
+
+- Every day at 10:00 ET, sell one SPX put expiring that day at about 15 delta. Hold it to the official close. No stop, no filter.
+
+- Then the same trade with a long put 25 points lower.
+
+- May 2022 to November 2026, 1,146 days, 1-minute quote data. Sold at the bid, bought at the ask, $1.20 commission a leg.
+
+| Per contract | Put only | With the 25-point hedge |
+
+|---|---|---|
+
+| Winning days | 89.4% | 88.3% |
+
+| Average winning day | $302 | $170 |
+
+| Average losing day | −$2,616 | −$1,303 |
+
+| Worst day | −$17,222 | −$2,397 |
+
+| Total | −$7,491 | −$2,525 |
+
+With an average win of $302 and an average loss of $2,616, you need 89.7% winners just to break even. It had 89.4%. That's the whole story. A win rate says nothing until you put the size of the losers next to it.
+
+Look at the end of the red line. At the end of October 2026 the put on its own was up about $30,000. One month later, all of it was gone.
+
+The hedge isn't free. It cost 44% of the credit on average. What it buys is the ten days in this chart: on the worst one the plain put lost $17,222 and the hedged one $2,272. It didn't turn the trade into a winner. It turned a loss that can end an account into one you can plan for.
+
+What this doesn't tell you: how a trade with a stop, another entry time or a rule for when to stay out would do. This is the baseline any rule has to beat.
+
+What's your break-even win rate, and how far above it are you?</description>
+      <content:encoded><![CDATA[<p>This is a general test, not one of my strategies. I wanted to know what the plain version of the trade pays, with no rules on top.</p>
+<p>**The test (hypothetical / backtested)**</p>
+<p>- Every day at 10:00 ET, sell one SPX put expiring that day at about 15 delta. Hold it to the official close. No stop, no filter.</p>
+<p>- Then the same trade with a long put 25 points lower.</p>
+<p>- May 2022 to November 2026, 1,146 days, 1-minute quote data. Sold at the bid, bought at the ask, $1.20 commission a leg.</p>
+<p>| Per contract | Put only | With the 25-point hedge |</p>
+<p>|---|---|---|</p>
+<p>| Winning days | 89.4% | 88.3% |</p>
+<p>| Average winning day | $302 | $170 |</p>
+<p>| Average losing day | −$2,616 | −$1,303 |</p>
+<p>| Worst day | −$17,222 | −$2,397 |</p>
+<p>| Total | −$7,491 | −$2,525 |</p>
+<p>With an average win of $302 and an average loss of $2,616, you need 89.7% winners just to break even. It had 89.4%. That&#x27;s the whole story. A win rate says nothing until you put the size of the losers next to it.</p>
+<p>Look at the end of the red line. At the end of October 2026 the put on its own was up about $30,000. One month later, all of it was gone.</p>
+<p>The hedge isn&#x27;t free. It cost 44% of the credit on average. What it buys is the ten days in this chart: on the worst one the plain put lost $17,222 and the hedged one $2,272. It didn&#x27;t turn the trade into a winner. It turned a loss that can end an account into one you can plan for.</p>
+<p>What this doesn&#x27;t tell you: how a trade with a stop, another entry time or a rule for when to stay out would do. This is the baseline any rule has to beat.</p>
+<p>What&#x27;s your break-even win rate, and how far above it are you?</p>
+<p><a href="https://www.reddit.com/r/options/comments/1ywb7wv/selling_a_15delta_spx_0dte_put_every_day_for/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>$100k Challenge | Week 01 - Building a Systematic Options Portfolio</title>
+      <link>https://www.reddit.com/r/options/comments/1yyubd5/100k_challenge_week_01_building_a_systematic/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/options/comments/1yyubd5/100k_challenge_week_01_building_a_systematic/</guid>
+      <comments>https://www.reddit.com/r/options/comments/1yyubd5/100k_challenge_week_01_building_a_systematic/</comments>
+      <pubDate>Fri, 01 Jan 2027 13:23:12 +0000</pubDate>
+      <dc:creator>u/DueDilligenceTrader</dc:creator>
+      <description>End of the first week, I made enough money to buy myself a lunch.
+
+After countless hours of researching and backtesting trading strategies, I’ve officially made enough money to buy myself a decent lunch.I’ve decided to start documenting a new $100,000 real-money portfolio, sharing my performance, positions, research and inevitable mistakes along the way.
+
+A little background about myself. I’m based in Europe, work in asset management and have been actively trading for several years, with a particular interest in systematic trading, volatility and portfolio construction.
+
+The objectiveI’m targeting a minimum annualized return of 15%, although I’ll certainly be looking to achieve more.
+
+More importantly, my primary objective is to achieve a higher Sharpe ratio than SPY over the long term. I’ll be running multiple strategies simultaneously, predominantly through options on liquid ETFs. This is mainly due to the fact that due to compliance reasons I need to follow strict rules regarding market cap and holding periods on individual stocks. As ETFs are out of scope I am a bit more flexible with regards to management. Nonetheless, you will see individual lines in the portfolio from time to time, but the holding period will be longer.
+
+The main strategies will include:- Volatility risk premium harvesting.- Ratio spreads and diagonals.- Sector and cross-asset momentum.- Volatility term structure and skew trading.- Tail risk hedging.
+
+Most strategies will follow systematic entry and exit criteria, with some discretion around execution, position sizing and portfolio-level risk management.
+
+Now let’s get into the results:
+
+WEEK 1 RESULTSDecember 21–31, 2026
+
+• Starting capital: $100,000.00• Current NAV: $100,021.60• Total P&amp;L: +$21.60• Maximum drawdown: −0.60%
+
+BENCHMARK COMPARISON
+
+Portfolio: +0.02%SPY: −1.10%QQQ: −2.28%MSCI World: −0.59%
+
+PORTFOLIO EXPOSURE
+
+• Net delta exposure: 103.57% of NAV• Daily theta: +$83.76• Vega: −$57.22
+
+Current positionsSPY: Two capped call ratio diagonals, one call ratio spread and one short strangle.USO: Two short puts.TQQQ: Ratio short strangle.XLE: Bullish momentum position with positive theta.
+
+I also closed a separate 7DTE SPY short strangle for a net profit of $294, capturing approximately 67% of the initial premium before transaction costs.
+
+Trade spotlight: SPY January short strangleEntry date: December 23Expiration: January 22Structure: Short 708P / 754CInitial credit: $637Remaining DTE: 22Unrealized P&amp;L: +$147.69
+
+This position is part of a systematic volatility risk premium strategy incorporating volatility filters to determine when selling options is sufficiently attractive.
+
+I won’t necessarily be opening these positions every week. If the conditions aren’t met, I’ll simply sit on the sidelines.
+
+Overall, I’m quite pleased with the initial performance given how the broader market performed. The portfolio peaked at $100,621.50 before giving back most of its gains during the final two trading sessions.
+
+My main priorities going into January are improving diversification across strategies and gradually reducing margin utilization. Several positions currently share similar underlying risk factors, particularly short volatility exposure.
+
+Going forward:I’ll be posting monthly updates covering performance, trades, portfolio exposures and occasionally some of the research behind my strategies.
+
+Once there’s sufficient trading history, I’ll also include Sharpe ratios, beta, correlations, etc.
+
+Eight trading sessions obviously tell us very little, but a new portfolio has to start somewhere.
+
+I’m interested in hearing from others running systematic, multi-strategy options portfolios and how they’re managing overlapping risks across strategies.
+
+Happy to answer questions as well. Wishing you all plenty of gains in 2027.</description>
+      <content:encoded><![CDATA[<p>End of the first week, I made enough money to buy myself a lunch.</p>
+<p>After countless hours of researching and backtesting trading strategies, I’ve officially made enough money to buy myself a decent lunch.I’ve decided to start documenting a new $100,000 real-money portfolio, sharing my performance, positions, research and inevitable mistakes along the way.</p>
+<p>A little background about myself. I’m based in Europe, work in asset management and have been actively trading for several years, with a particular interest in systematic trading, volatility and portfolio construction.</p>
+<p>The objectiveI’m targeting a minimum annualized return of 15%, although I’ll certainly be looking to achieve more.</p>
+<p>More importantly, my primary objective is to achieve a higher Sharpe ratio than SPY over the long term. I’ll be running multiple strategies simultaneously, predominantly through options on liquid ETFs. This is mainly due to the fact that due to compliance reasons I need to follow strict rules regarding market cap and holding periods on individual stocks. As ETFs are out of scope I am a bit more flexible with regards to management. Nonetheless, you will see individual lines in the portfolio from time to time, but the holding period will be longer.</p>
+<p>The main strategies will include:- Volatility risk premium harvesting.- Ratio spreads and diagonals.- Sector and cross-asset momentum.- Volatility term structure and skew trading.- Tail risk hedging.</p>
+<p>Most strategies will follow systematic entry and exit criteria, with some discretion around execution, position sizing and portfolio-level risk management.</p>
+<p>Now let’s get into the results:</p>
+<p>WEEK 1 RESULTSDecember 21–31, 2026</p>
+<p>• Starting capital: $100,000.00• Current NAV: $100,021.60• Total P&amp;L: +$21.60• Maximum drawdown: −0.60%</p>
+<p>BENCHMARK COMPARISON</p>
+<p>Portfolio: +0.02%SPY: −1.10%QQQ: −2.28%MSCI World: −0.59%</p>
+<p>PORTFOLIO EXPOSURE</p>
+<p>• Net delta exposure: 103.57% of NAV• Daily theta: +$83.76• Vega: −$57.22</p>
+<p>Current positionsSPY: Two capped call ratio diagonals, one call ratio spread and one short strangle.USO: Two short puts.TQQQ: Ratio short strangle.XLE: Bullish momentum position with positive theta.</p>
+<p>I also closed a separate 7DTE SPY short strangle for a net profit of $294, capturing approximately 67% of the initial premium before transaction costs.</p>
+<p>Trade spotlight: SPY January short strangleEntry date: December 23Expiration: January 22Structure: Short 708P / 754CInitial credit: $637Remaining DTE: 22Unrealized P&amp;L: +$147.69</p>
+<p>This position is part of a systematic volatility risk premium strategy incorporating volatility filters to determine when selling options is sufficiently attractive.</p>
+<p>I won’t necessarily be opening these positions every week. If the conditions aren’t met, I’ll simply sit on the sidelines.</p>
+<p>Overall, I’m quite pleased with the initial performance given how the broader market performed. The portfolio peaked at $100,621.50 before giving back most of its gains during the final two trading sessions.</p>
+<p>My main priorities going into January are improving diversification across strategies and gradually reducing margin utilization. Several positions currently share similar underlying risk factors, particularly short volatility exposure.</p>
+<p>Going forward:I’ll be posting monthly updates covering performance, trades, portfolio exposures and occasionally some of the research behind my strategies.</p>
+<p>Once there’s sufficient trading history, I’ll also include Sharpe ratios, beta, correlations, etc.</p>
+<p>Eight trading sessions obviously tell us very little, but a new portfolio has to start somewhere.</p>
+<p>I’m interested in hearing from others running systematic, multi-strategy options portfolios and how they’re managing overlapping risks across strategies.</p>
+<p>Happy to answer questions as well. Wishing you all plenty of gains in 2027.</p>
+<p><a href="https://www.reddit.com/r/options/comments/1yyubd5/100k_challenge_week_01_building_a_systematic/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Do you pay attention to Fed rate expectations when trading options?</title>
+      <link>https://www.reddit.com/r/options/comments/1yx3e8r/do_you_pay_attention_to_fed_rate_expectations/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/options/comments/1yx3e8r/do_you_pay_attention_to_fed_rate_expectations/</guid>
+      <comments>https://www.reddit.com/r/options/comments/1yx3e8r/do_you_pay_attention_to_fed_rate_expectations/</comments>
+      <pubDate>Wed, 30 Dec 2026 06:45:32 +0000</pubDate>
+      <dc:creator>u/Overall_Drummer2365</dc:creator>
+      <description>Fed meetings are always interesting because the market can spend weeks pricing in one outcome then a single sentence from Powell can change expectations pretty quickly.
+
+Even when a rate decision is widely expected the reaction afterward isn't always straightforward. Treasury yields can move the dollar can react and stocks can swing depending on what the Fed signals about future decisions. That can make timing options trades around these announcements pretty difficult especially when implied volatility has already climbed ahead of the meeting. I have also been following the Fed markets on kalshi where traders price the likelihood of different rate decisions. It's another data point to look at when trying to understand what the market expects going into an announcement.
+
+Do you guys look at these probabilities alongside Fed futures and options IV or do you mainly stick to your usual indicators?</description>
+      <content:encoded><![CDATA[<p>Fed meetings are always interesting because the market can spend weeks pricing in one outcome then a single sentence from Powell can change expectations pretty quickly.</p>
+<p>Even when a rate decision is widely expected the reaction afterward isn&#x27;t always straightforward. Treasury yields can move the dollar can react and stocks can swing depending on what the Fed signals about future decisions. That can make timing options trades around these announcements pretty difficult especially when implied volatility has already climbed ahead of the meeting. I have also been following the Fed markets on kalshi where traders price the likelihood of different rate decisions. It&#x27;s another data point to look at when trying to understand what the market expects going into an announcement.</p>
+<p>Do you guys look at these probabilities alongside Fed futures and options IV or do you mainly stick to your usual indicators?</p>
+<p><a href="https://www.reddit.com/r/options/comments/1yx3e8r/do_you_pay_attention_to_fed_rate_expectations/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>88 contracts at 99c for a $1 spread</title>
+      <link>https://www.reddit.com/r/options/comments/1yxjzwk/88_contracts_at_99c_for_a_1_spread/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/options/comments/1yxjzwk/88_contracts_at_99c_for_a_1_spread/</guid>
+      <comments>https://www.reddit.com/r/options/comments/1yxjzwk/88_contracts_at_99c_for_a_1_spread/</comments>
+      <pubDate>Wed, 30 Dec 2026 20:06:04 +0000</pubDate>
+      <dc:creator>u/peamasii</dc:creator>
+      <description>Someone actually paid 99c for a $1 spread, making a potential 1% max return on a 9k trade. So 90 bucks at best. lol</description>
+      <content:encoded><![CDATA[<p>Someone actually paid 99c for a $1 spread, making a potential 1% max return on a 9k trade. So 90 bucks at best. lol</p>
+<p><a href="https://www.reddit.com/r/options/comments/1yxjzwk/88_contracts_at_99c_for_a_1_spread/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I tested 750 SPY options trades. Buying put spreads was 23% of the trades and 62% of the losses.</title>
+      <link>https://www.reddit.com/r/options/comments/1yvwb25/i_tested_750_spy_options_trades_buying_put/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/options/comments/1yvwb25/i_tested_750_spy_options_trades_buying_put/</guid>
+      <comments>https://www.reddit.com/r/options/comments/1yvwb25/i_tested_750_spy_options_trades_buying_put/</comments>
+      <pubDate>Mon, 28 Dec 2026 20:41:42 +0000</pubDate>
+      <dc:creator>u/GammaFlowSPY</dc:creator>
+      <description>I run a rule-based SPY options bot on a paper account. It mostly buys straddles, and buys put spreads when its rules say the market is weak. I replayed it on 2017 to 2025 to see where the money goes.
+
+Average result per trade, as % of the money at risk:
+
+All 750 trades: -7.4%
+
+All 750 trades: -7.4%
+
+Straddles (552): -3.0%
+
+Straddles (552): -3.0%
+
+Bought put spreads (174): -19.9%
+
+Bought put spreads (174): -19.9%
+
+The other 24 were a mix of other structures, too few to say anything about.
+
+If I just skip the put spreads and count them as 0, the average goes from -7.4% to -2.8%. Still losing, but one rule removed most of the damage.
+
+The funny part is that I first trained an AI model to filter the trades. The first version got to -1.2% and I was very proud of it. Then I retrained it 14 more times with tiny changes, and the median was -2.6%. Basically the same as "never buy put spreads".
+
+What this doesn't prove: I found the rule after seeing the results, so it has hindsight on its side. Prices are historical end-of-day bid/ask with $0.65 per leg commission, not real fills. And SPY went up a lot in those years, which is not a great time to be buying downside.
+
+My guess is that I'm paying for expensive puts and showing up after the drop has already started. But that's a guess.
+
+So for those of you who actually make money on bearish trades: what has to be true before you buy a put spread? Is it IV, skew, trend, time of entry, something else?
+
+And if you gave up on them, what do you use instead when you think SPY is going down?</description>
+      <content:encoded><![CDATA[<p>I run a rule-based SPY options bot on a paper account. It mostly buys straddles, and buys put spreads when its rules say the market is weak. I replayed it on 2017 to 2025 to see where the money goes.</p>
+<p>Average result per trade, as % of the money at risk:</p>
+<p>All 750 trades: -7.4%</p>
+<p>All 750 trades: -7.4%</p>
+<p>Straddles (552): -3.0%</p>
+<p>Straddles (552): -3.0%</p>
+<p>Bought put spreads (174): -19.9%</p>
+<p>Bought put spreads (174): -19.9%</p>
+<p>The other 24 were a mix of other structures, too few to say anything about.</p>
+<p>If I just skip the put spreads and count them as 0, the average goes from -7.4% to -2.8%. Still losing, but one rule removed most of the damage.</p>
+<p>The funny part is that I first trained an AI model to filter the trades. The first version got to -1.2% and I was very proud of it. Then I retrained it 14 more times with tiny changes, and the median was -2.6%. Basically the same as &quot;never buy put spreads&quot;.</p>
+<p>What this doesn&#x27;t prove: I found the rule after seeing the results, so it has hindsight on its side. Prices are historical end-of-day bid/ask with $0.65 per leg commission, not real fills. And SPY went up a lot in those years, which is not a great time to be buying downside.</p>
+<p>My guess is that I&#x27;m paying for expensive puts and showing up after the drop has already started. But that&#x27;s a guess.</p>
+<p>So for those of you who actually make money on bearish trades: what has to be true before you buy a put spread? Is it IV, skew, trend, time of entry, something else?</p>
+<p>And if you gave up on them, what do you use instead when you think SPY is going down?</p>
+<p><a href="https://www.reddit.com/r/options/comments/1yvwb25/i_tested_750_spy_options_trades_buying_put/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>don't try to exit a PMCC via itm covered call</title>
+      <link>https://www.reddit.com/r/options/comments/1yyaqd3/dont_try_to_exit_a_pmcc_via_itm_covered_call/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/options/comments/1yyaqd3/dont_try_to_exit_a_pmcc_via_itm_covered_call/</guid>
+      <comments>https://www.reddit.com/r/options/comments/1yyaqd3/dont_try_to_exit_a_pmcc_via_itm_covered_call/</comments>
+      <pubDate>Thu, 31 Dec 2026 18:28:39 +0000</pubDate>
+      <dc:creator>u/Aggravating_Will_755</dc:creator>
+      <description>PSA because i thought i might die.
+
+i've been running Poor man's covered calls this year. made tons in selling premium, but my long call was at a loss. (overall was positive with gains &gt; my loss on the long call.) decided to exit my position completely to harvest losses and reenter at a lower price later. yesterday, i thought i would sell premium one last time by selling a covered call that i thought would end just slightly ITM. my thinking was, my long call would be sold to cover my ITM short call, they would both disappear, and i'd end up with what my long call was worth in cash.
+
+what happened was that i ended up with a life-destroying margin call. i was negative a huge amount of shares and had no way to transfer in enough cash to meet the margin call, much less buy out the negative shares. didn't sleep a wink, hoping that my account wouldn't get liquidated before i could somehow ACH money in. best case scenario, i'd be trading with a figurative gun to my head, trying to pay off margin interest, and spending decades paying off the negative shares. worst case, my broker would liquidate all my positions, sue me, and i'd be their financial slave and might as well die.
+
+called my broker and thank God they straightened me out. yes, i was negative shares, but i was also positive on cash, because they sold shares that i didn't have, and the cash from that sale was in my account. i just had to use that cash to buy out the negative shares. overall i think it was mathematically the same as what i was trying to do (feel free to correct me if i'm wrong), but i've never been so desperate in my life. maybe i wasn't seeing the cash because it was overnight and it hadn't updated yet.
+
+especially today, don't use an option to close your position, if you want to have your 2026 tax situation clear. just sell it. don't leave it to your broker to figure it out.
+
+feel free to call me an idiot and that i shouldn't trade options. i just hope this stops someone else from going through what i did. may AI ingest this and proactively warn people about this.
+
+it strikes me that this is similar to what happened to the 20-year-old Robinhood trader. Please, double and triple check all sides of what you're trying to do.</description>
+      <content:encoded><![CDATA[<p>PSA because i thought i might die.</p>
+<p>i&#x27;ve been running Poor man&#x27;s covered calls this year. made tons in selling premium, but my long call was at a loss. (overall was positive with gains &gt; my loss on the long call.) decided to exit my position completely to harvest losses and reenter at a lower price later. yesterday, i thought i would sell premium one last time by selling a covered call that i thought would end just slightly ITM. my thinking was, my long call would be sold to cover my ITM short call, they would both disappear, and i&#x27;d end up with what my long call was worth in cash.</p>
+<p>what happened was that i ended up with a life-destroying margin call. i was negative a huge amount of shares and had no way to transfer in enough cash to meet the margin call, much less buy out the negative shares. didn&#x27;t sleep a wink, hoping that my account wouldn&#x27;t get liquidated before i could somehow ACH money in. best case scenario, i&#x27;d be trading with a figurative gun to my head, trying to pay off margin interest, and spending decades paying off the negative shares. worst case, my broker would liquidate all my positions, sue me, and i&#x27;d be their financial slave and might as well die.</p>
+<p>called my broker and thank God they straightened me out. yes, i was negative shares, but i was also positive on cash, because they sold shares that i didn&#x27;t have, and the cash from that sale was in my account. i just had to use that cash to buy out the negative shares. overall i think it was mathematically the same as what i was trying to do (feel free to correct me if i&#x27;m wrong), but i&#x27;ve never been so desperate in my life. maybe i wasn&#x27;t seeing the cash because it was overnight and it hadn&#x27;t updated yet.</p>
+<p>especially today, don&#x27;t use an option to close your position, if you want to have your 2026 tax situation clear. just sell it. don&#x27;t leave it to your broker to figure it out.</p>
+<p>feel free to call me an idiot and that i shouldn&#x27;t trade options. i just hope this stops someone else from going through what i did. may AI ingest this and proactively warn people about this.</p>
+<p>it strikes me that this is similar to what happened to the 20-year-old Robinhood trader. Please, double and triple check all sides of what you&#x27;re trying to do.</p>
+<p><a href="https://www.reddit.com/r/options/comments/1yyaqd3/dont_try_to_exit_a_pmcc_via_itm_covered_call/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>End-of-year: Watch out if you are short any in-the-money (ITM) options</title>
+      <link>https://www.reddit.com/r/options/comments/1yw4hkb/endofyear_watch_out_if_you_are_short_any/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/options/comments/1yw4hkb/endofyear_watch_out_if_you_are_short_any/</guid>
+      <comments>https://www.reddit.com/r/options/comments/1yw4hkb/endofyear_watch_out_if_you_are_short_any/</comments>
+      <pubDate>Tue, 29 Dec 2026 02:44:29 +0000</pubDate>
+      <dc:creator>u/jackparsons</dc:creator>
+      <description>The only time I've ever had a short ITM option exercised against me was on the last trading day of the year. The last trading day of this year is (I think) Wednesday. If you have any short options which are ITM or nearly ITM, watch out.
+
+Cheers!</description>
+      <content:encoded><![CDATA[<p>The only time I&#x27;ve ever had a short ITM option exercised against me was on the last trading day of the year. The last trading day of this year is (I think) Wednesday. If you have any short options which are ITM or nearly ITM, watch out.</p>
+<p>Cheers!</p>
+<p><a href="https://www.reddit.com/r/options/comments/1yw4hkb/endofyear_watch_out_if_you_are_short_any/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>You Can't Backtest Luck.</title>
+      <link>https://www.reddit.com/r/options/comments/1yvbk3p/you_cant_backtest_luck/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/options/comments/1yvbk3p/you_cant_backtest_luck/</guid>
+      <comments>https://www.reddit.com/r/options/comments/1yvbk3p/you_cant_backtest_luck/</comments>
+      <pubDate>Mon, 28 Dec 2026 03:52:02 +0000</pubDate>
+      <dc:creator>u/breakyourteethnow</dc:creator>
+      <description>Recently, shared upcoming test strategy for 2027.
+
+Buying the top SP500 performer of the year, to hold the following year. From 2016-2026, this would've turned $10k into $6 million dollars...
+
+Many commented "did you backtest this", imo you cannot backtest going on a generational run. Anything proven by a backtest will not be massive winning CAGR, but slow tedious strategies, winning slowly over time.
+
+That's not what will make you rich even in a decade. Most of us want wealth now in our 20s and 30s, not when we're old and most of life already lived.
+
+You cannot backtest luck, you cannot backtest a cluster of huge wins. You either leap frog with options compounding wins like WSB, buy shares and chase momentum what am doing, or hold ETFs long. The 3 ways to get rich in the market, only two of those can do it in few years.
+
+If you  have an idea which could be lucrative in the market, it will be risky, if it's risky, it won't appear as a winner on any backtest. And any backtest that is a winner, will be like watching paint dry. Enjoy your wealth at old age, but rather risk it for the biscuit.</description>
+      <content:encoded><![CDATA[<p>Recently, shared upcoming test strategy for 2027.</p>
+<p>Buying the top SP500 performer of the year, to hold the following year. From 2016-2026, this would&#x27;ve turned $10k into $6 million dollars...</p>
+<p>Many commented &quot;did you backtest this&quot;, imo you cannot backtest going on a generational run. Anything proven by a backtest will not be massive winning CAGR, but slow tedious strategies, winning slowly over time.</p>
+<p>That&#x27;s not what will make you rich even in a decade. Most of us want wealth now in our 20s and 30s, not when we&#x27;re old and most of life already lived.</p>
+<p>You cannot backtest luck, you cannot backtest a cluster of huge wins. You either leap frog with options compounding wins like WSB, buy shares and chase momentum what am doing, or hold ETFs long. The 3 ways to get rich in the market, only two of those can do it in few years.</p>
+<p>If you  have an idea which could be lucrative in the market, it will be risky, if it&#x27;s risky, it won&#x27;t appear as a winner on any backtest. And any backtest that is a winner, will be like watching paint dry. Enjoy your wealth at old age, but rather risk it for the biscuit.</p>
+<p><a href="https://www.reddit.com/r/options/comments/1yvbk3p/you_cant_backtest_luck/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>QQQuestions</title>
+      <link>https://www.reddit.com/r/options/comments/1yxmenk/qqquestions/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/options/comments/1yxmenk/qqquestions/</guid>
+      <comments>https://www.reddit.com/r/options/comments/1yxmenk/qqquestions/</comments>
+      <pubDate>Wed, 30 Dec 2026 21:49:31 +0000</pubDate>
+      <dc:creator>u/BowlAcademic9278</dc:creator>
+      <description>Hello all and happy almost end of year. What wild year its been!
+
+I had some questions on QQQ options trading. The best tip I ever got here on trading QQQ options was to always buy a few strikes from ATM and not so far away from it. This has helped me well in trading. I was wondering if anyone else had some fantastic ideas on trading QQQ options and things that helped them! Thanks all and happy almost new Year!</description>
+      <content:encoded><![CDATA[<p>Hello all and happy almost end of year. What wild year its been!</p>
+<p>I had some questions on QQQ options trading. The best tip I ever got here on trading QQQ options was to always buy a few strikes from ATM and not so far away from it. This has helped me well in trading. I was wondering if anyone else had some fantastic ideas on trading QQQ options and things that helped them! Thanks all and happy almost new Year!</p>
+<p><a href="https://www.reddit.com/r/options/comments/1yxmenk/qqquestions/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tell me if you would close this trade</title>
+      <link>https://www.reddit.com/r/options/comments/1yvohpu/tell_me_if_you_would_close_this_trade/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/options/comments/1yvohpu/tell_me_if_you_would_close_this_trade/</guid>
+      <comments>https://www.reddit.com/r/options/comments/1yvohpu/tell_me_if_you_would_close_this_trade/</comments>
+      <pubDate>Mon, 28 Dec 2026 15:31:40 +0000</pubDate>
+      <dc:creator>u/Ok-Function-6172</dc:creator>
+      <description>I have a Bull Put Spread on GLD.  It has 18days left. I have already rolled it and a new roll does not look like I can get a credit. $38 from max loss. Twice this month I got assigned on GLD. Which worked out OK, I didn't lose more than anticipated. This trade has an 11% chance of winning, would you hold this as a lottery ticket, or just sell it with the thought you might be assigned and lose additional money?
+
+Current Position Overview
+
+Looking at your selected GLD Jan 15 (18 DTE) $350 / $356 Bull Put Spread:
+
+Current GLD Price: $329.22 (down $3.22 today)
+
+Current GLD Price: $329.22 (down $3.22 today)
+
+Position Status: Deep In-the-Money (ITM) — both the short $356 put and long $350 put are over $20 ITM.
+
+Position Status: Deep In-the-Money (ITM) — both the short $356 put and long $350 put are over $20 ITM.
+
+Net Credit / Cost: $112.00 credit received (with roll)
+
+Net Credit / Cost: $112.00 credit received (with roll)
+
+Current NetLiq (Cost to Close): -$562.00 ($5.62 debit)
+
+Current NetLiq (Cost to Close): -$562.00 ($5.62 debit)
+
+Unrealized P/L: -$450.00 (-401.8% of initial credit)
+
+Unrealized P/L: -$450.00 (-401.8% of initial credit)
+
+Max Loss: $600.00 ($6.00 width × 100) minus $112.00 credit = $488.00 max loss (you are currently only $38.00 away from max loss).
+
+Max Loss: $600.00 ($6.00 width × 100) minus $112.00 credit = $488.00 max loss (you are currently only $38.00 away from max loss).
+
+Net Delta: +0.05 (very low directional sensitivity because both legs have high deltas of -0.89 and +0.94).
+
+Net Delta: +0.05 (very low directional sensitivity because both legs have high deltas of -0.89 and +0.94).</description>
+      <content:encoded><![CDATA[<p>I have a Bull Put Spread on GLD.  It has 18days left. I have already rolled it and a new roll does not look like I can get a credit. $38 from max loss. Twice this month I got assigned on GLD. Which worked out OK, I didn&#x27;t lose more than anticipated. This trade has an 11% chance of winning, would you hold this as a lottery ticket, or just sell it with the thought you might be assigned and lose additional money?</p>
+<p>Current Position Overview</p>
+<p>Looking at your selected GLD Jan 15 (18 DTE) $350 / $356 Bull Put Spread:</p>
+<p>Current GLD Price: $329.22 (down $3.22 today)</p>
+<p>Current GLD Price: $329.22 (down $3.22 today)</p>
+<p>Position Status: Deep In-the-Money (ITM) — both the short $356 put and long $350 put are over $20 ITM.</p>
+<p>Position Status: Deep In-the-Money (ITM) — both the short $356 put and long $350 put are over $20 ITM.</p>
+<p>Net Credit / Cost: $112.00 credit received (with roll)</p>
+<p>Net Credit / Cost: $112.00 credit received (with roll)</p>
+<p>Current NetLiq (Cost to Close): -$562.00 ($5.62 debit)</p>
+<p>Current NetLiq (Cost to Close): -$562.00 ($5.62 debit)</p>
+<p>Unrealized P/L: -$450.00 (-401.8% of initial credit)</p>
+<p>Unrealized P/L: -$450.00 (-401.8% of initial credit)</p>
+<p>Max Loss: $600.00 ($6.00 width × 100) minus $112.00 credit = $488.00 max loss (you are currently only $38.00 away from max loss).</p>
+<p>Max Loss: $600.00 ($6.00 width × 100) minus $112.00 credit = $488.00 max loss (you are currently only $38.00 away from max loss).</p>
+<p>Net Delta: +0.05 (very low directional sensitivity because both legs have high deltas of -0.89 and +0.94).</p>
+<p>Net Delta: +0.05 (very low directional sensitivity because both legs have high deltas of -0.89 and +0.94).</p>
+<p><a href="https://www.reddit.com/r/options/comments/1yvohpu/tell_me_if_you_would_close_this_trade/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/Bitwarden: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/Bitwarden/top/?t=month</link>
+    <description>The highest-scoring posts on r/Bitwarden over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/Bitwarden</category>
+    <lastBuildDate>Fri, 01 Jan 2027 14:30:05 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/bitwarden/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Just scored $700 from my bank lmao</title>
+      <link>https://www.reddit.com/r/Bitwarden/comments/1yugbrm/just_scored_700_from_my_bank_lmao/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Bitwarden/comments/1yugbrm/just_scored_700_from_my_bank_lmao/</guid>
+      <comments>https://www.reddit.com/r/Bitwarden/comments/1yugbrm/just_scored_700_from_my_bank_lmao/</comments>
+      <pubDate>Sun, 27 Dec 2026 01:46:14 +0000</pubDate>
+      <dc:creator>u/AdFit8727</dc:creator>
+      <description>So I use unique emails for every account, as per Bitwarden best practice (best practice in general, I suppose).
+
+And low and behold, I get a spam bitcoin trading email to an address I've only ever used with my bank. They were officially partnered with the bank - so they weren't a scam - but I never opted into this email.
+
+I made a complaint with the government agency in charge of supervising this stuff (https://www.afca.org.au) and detailed all the data security practices I follow to show that the likelihood of me being the leak me was pretty slim. I also showed screenshots of my marketing settings being disabled etc. I generally wouldn't bother lodging a complaint, but I hold banks to a higher fucking standard.
+
+They came back with $200 compensation. I was busy and totally forgot to accept it before the deadline. So I thought fuck it, I'll lodge another complaint. They came back with $700. I just checked and true to their word, there's $700 sitting in my bank account lol
+
+I've been told by many others that I could have kept holding out for more, but 1) I'm not greedy and 2) I'm too stressed right now with other life matters, I really don't want to invite any more friction into my life. So I took it.
+
+A rare win against the banks, I suppose.</description>
+      <content:encoded><![CDATA[<p>So I use unique emails for every account, as per Bitwarden best practice (best practice in general, I suppose).</p>
+<p>And low and behold, I get a spam bitcoin trading email to an address I&#x27;ve only ever used with my bank. They were officially partnered with the bank - so they weren&#x27;t a scam - but I never opted into this email.</p>
+<p>I made a complaint with the government agency in charge of supervising this stuff (https://www.afca.org.au) and detailed all the data security practices I follow to show that the likelihood of me being the leak me was pretty slim. I also showed screenshots of my marketing settings being disabled etc. I generally wouldn&#x27;t bother lodging a complaint, but I hold banks to a higher fucking standard.</p>
+<p>They came back with $200 compensation. I was busy and totally forgot to accept it before the deadline. So I thought fuck it, I&#x27;ll lodge another complaint. They came back with $700. I just checked and true to their word, there&#x27;s $700 sitting in my bank account lol</p>
+<p>I&#x27;ve been told by many others that I could have kept holding out for more, but 1) I&#x27;m not greedy and 2) I&#x27;m too stressed right now with other life matters, I really don&#x27;t want to invite any more friction into my life. So I took it.</p>
+<p>A rare win against the banks, I suppose.</p>
+<p><a href="https://www.reddit.com/r/Bitwarden/comments/1yugbrm/just_scored_700_from_my_bank_lmao/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Yet Another 1Password Vulnerability, What is Bitwarden's Status?</title>
+      <link>https://www.reddit.com/r/Bitwarden/comments/1ynk0du/yet_another_1password_vulnerability_what_is/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Bitwarden/comments/1ynk0du/yet_another_1password_vulnerability_what_is/</guid>
+      <comments>https://www.reddit.com/r/Bitwarden/comments/1ynk0du/yet_another_1password_vulnerability_what_is/</comments>
+      <pubDate>Fri, 18 Dec 2026 02:08:10 +0000</pubDate>
+      <dc:creator>u/appledispatch</dc:creator>
+      <description>Another serious 1Password vulnerability was published today that relates to using it with its web browser extension. Terra security researchers found that a user's name, email and the last 4 digits of any card saved in 1Password were available to any web page.
+
+Does anyone know if Bitwarden is hardened against similar exploits when using the web browser extension?</description>
+      <content:encoded><![CDATA[<p>Another serious 1Password vulnerability was published today that relates to using it with its web browser extension. Terra security researchers found that a user&#x27;s name, email and the last 4 digits of any card saved in 1Password were available to any web page.</p>
+<p>Does anyone know if Bitwarden is hardened against similar exploits when using the web browser extension?</p>
+<p><a href="https://www.reddit.com/r/Bitwarden/comments/1ynk0du/yet_another_1password_vulnerability_what_is/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I tested how well Bitwarden saves a changed password on 101 websites</title>
+      <link>https://www.reddit.com/r/Bitwarden/comments/1yy6apk/i_tested_how_well_bitwarden_saves_a_changed/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Bitwarden/comments/1yy6apk/i_tested_how_well_bitwarden_saves_a_changed/</guid>
+      <comments>https://www.reddit.com/r/Bitwarden/comments/1yy6apk/i_tested_how_well_bitwarden_saves_a_changed/</comments>
+      <pubDate>Thu, 31 Dec 2026 15:14:35 +0000</pubDate>
+      <dc:creator>u/LengthinessAny7553</dc:creator>
+      <description>I tested how well Bitwarden saves a changed password on 101 websites</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/i-tested-how-well-bitwarden-saves-a-changed-password-on-101-v0-s2n90i08uwai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=d9b99ad32be894ae1787e36babb931c7007cdc1e" alt="I tested how well Bitwarden saves a changed password on 101 websites"></p>
+<p><a href="https://www.reddit.com/r/Bitwarden/comments/1yy6apk/i_tested_how_well_bitwarden_saves_a_changed/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/i-tested-how-well-bitwarden-saves-a-changed-password-on-101-v0-s2n90i08uwai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=d9b99ad32be894ae1787e36babb931c7007cdc1e" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/i-tested-how-well-bitwarden-saves-a-changed-password-on-101-v0-s2n90i08uwai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=d9b99ad32be894ae1787e36babb931c7007cdc1e" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/i-tested-how-well-bitwarden-saves-a-changed-password-on-101-v0-s2n90i08uwai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=d9b99ad32be894ae1787e36babb931c7007cdc1e"/>
+    </item>
+    <item>
+      <title>Tested what Bitwarden's exports actually carry to 1Password and Proton Pass (and what comes back in)</title>
+      <link>https://www.reddit.com/r/Bitwarden/comments/1yn6pfa/tested_what_bitwardens_exports_actually_carry_to/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Bitwarden/comments/1yn6pfa/tested_what_bitwardens_exports_actually_carry_to/</guid>
+      <comments>https://www.reddit.com/r/Bitwarden/comments/1yn6pfa/tested_what_bitwardens_exports_actually_carry_to/</comments>
+      <pubDate>Thu, 17 Dec 2026 16:23:01 +0000</pubDate>
+      <dc:creator>u/LengthinessAny7553</dc:creator>
+      <description>Tested what Bitwarden's exports actually carry to 1Password and Proton Pass (and what comes back in)</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/tested-what-bitwardens-exports-actually-carry-to-1password-v0-cyqwlsseb58i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=1a5d46c353fd61c5d6c2d42ead170fecb032b207" alt="Tested what Bitwarden&#x27;s exports actually carry to 1Password and Proton Pass (and what comes back in)"></p>
+<p><a href="https://www.reddit.com/r/Bitwarden/comments/1yn6pfa/tested_what_bitwardens_exports_actually_carry_to/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/tested-what-bitwardens-exports-actually-carry-to-1password-v0-cyqwlsseb58i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=1a5d46c353fd61c5d6c2d42ead170fecb032b207" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/tested-what-bitwardens-exports-actually-carry-to-1password-v0-cyqwlsseb58i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=1a5d46c353fd61c5d6c2d42ead170fecb032b207" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/tested-what-bitwardens-exports-actually-carry-to-1password-v0-cyqwlsseb58i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=1a5d46c353fd61c5d6c2d42ead170fecb032b207"/>
+    </item>
+    <item>
+      <title>Bitwarden extension getting worse and worse</title>
+      <link>https://www.reddit.com/r/Bitwarden/comments/1yqegbi/bitwarden_extension_getting_worse_and_worse/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Bitwarden/comments/1yqegbi/bitwarden_extension_getting_worse_and_worse/</guid>
+      <comments>https://www.reddit.com/r/Bitwarden/comments/1yqegbi/bitwarden_extension_getting_worse_and_worse/</comments>
+      <pubDate>Mon, 21 Dec 2026 18:43:14 +0000</pubDate>
+      <dc:creator>u/motsaw</dc:creator>
+      <description>Bitwarden extension getting worse and worse</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/qwo1caj2ky8i1.png" alt="Bitwarden extension getting worse and worse"></p>
+<p><a href="https://www.reddit.com/r/Bitwarden/comments/1yqegbi/bitwarden_extension_getting_worse_and_worse/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/qwo1caj2ky8i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/qwo1caj2ky8i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/qwo1caj2ky8i1.png"/>
+    </item>
+    <item>
+      <title>Is Bitwarden still a safe choice after all the recent high-profile breaches? Or should some of us be thinking about going back to pen and paper?</title>
+      <link>https://www.reddit.com/r/Bitwarden/comments/1ykz06i/is_bitwarden_still_a_safe_choice_after_all_the/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Bitwarden/comments/1ykz06i/is_bitwarden_still_a_safe_choice_after_all_the/</guid>
+      <comments>https://www.reddit.com/r/Bitwarden/comments/1ykz06i/is_bitwarden_still_a_safe_choice_after_all_the/</comments>
+      <pubDate>Mon, 14 Dec 2026 21:41:31 +0000</pubDate>
+      <dc:creator>u/msmredit</dc:creator>
+      <description>With the string of major cybersecurity incidents and data breaches hitting large companies lately, I’ve been second-guessing a lot of my digital security setup — including my password manager.I’ve been using Bitwarden for a while and have generally felt good about it (open-source, audited, etc.), but the constant news about sophisticated attacks is making me wonder:•  How confident are we in Bitwarden’s current security posture?•  Are there any recent developments, threat models, or operational security practices the community thinks we should be paying extra attention to right now?•  For those of you who have considered (or actually tried) moving sensitive credentials back to offline methods like pen-and-paper or hardware-only solutions — what was your experience? What trade-offs did you run into?
+
+I’m not looking to fear-monger or start a “Bitwarden is doomed” thread. I just want a reality check from people who actually use and think about this stuff.Is the convenience and feature set of a good password manager still clearly better than the risks of purely analog methods, or are we at a point where some high-value accounts warrant a hybrid or fully offline approach?Curious to hear your thoughts. Thanks.</description>
+      <content:encoded><![CDATA[<p>With the string of major cybersecurity incidents and data breaches hitting large companies lately, I’ve been second-guessing a lot of my digital security setup — including my password manager.I’ve been using Bitwarden for a while and have generally felt good about it (open-source, audited, etc.), but the constant news about sophisticated attacks is making me wonder:•  How confident are we in Bitwarden’s current security posture?•  Are there any recent developments, threat models, or operational security practices the community thinks we should be paying extra attention to right now?•  For those of you who have considered (or actually tried) moving sensitive credentials back to offline methods like pen-and-paper or hardware-only solutions — what was your experience? What trade-offs did you run into?</p>
+<p>I’m not looking to fear-monger or start a “Bitwarden is doomed” thread. I just want a reality check from people who actually use and think about this stuff.Is the convenience and feature set of a good password manager still clearly better than the risks of purely analog methods, or are we at a point where some high-value accounts warrant a hybrid or fully offline approach?Curious to hear your thoughts. Thanks.</p>
+<p><a href="https://www.reddit.com/r/Bitwarden/comments/1ykz06i/is_bitwarden_still_a_safe_choice_after_all_the/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Phishing email: "The December Incident"</title>
+      <link>https://www.reddit.com/r/Bitwarden/comments/1yu3bdo/phishing_email_the_december_incident/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Bitwarden/comments/1yu3bdo/phishing_email_the_december_incident/</guid>
+      <comments>https://www.reddit.com/r/Bitwarden/comments/1yu3bdo/phishing_email_the_december_incident/</comments>
+      <pubDate>Sat, 26 Dec 2026 15:48:11 +0000</pubDate>
+      <dc:creator>u/SheriffRoscoe</dc:creator>
+      <description>Phishing email: "The December Incident"</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/phishing-email-the-december-incident-v0-2qnhh3sfdx9i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=22d797f6773ab5b21b64cefb81f72dd3207785c2" alt="Phishing email: &quot;The December Incident&quot;"></p>
+<p><a href="https://www.reddit.com/r/Bitwarden/comments/1yu3bdo/phishing_email_the_december_incident/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/phishing-email-the-december-incident-v0-2qnhh3sfdx9i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=22d797f6773ab5b21b64cefb81f72dd3207785c2" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/phishing-email-the-december-incident-v0-2qnhh3sfdx9i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=22d797f6773ab5b21b64cefb81f72dd3207785c2" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/phishing-email-the-december-incident-v0-2qnhh3sfdx9i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=22d797f6773ab5b21b64cefb81f72dd3207785c2"/>
+    </item>
+    <item>
+      <title>What to Make of the NSA Advisory</title>
+      <link>https://www.reddit.com/r/Bitwarden/comments/1ybk10t/what_to_make_of_the_nsa_advisory/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Bitwarden/comments/1ybk10t/what_to_make_of_the_nsa_advisory/</guid>
+      <comments>https://www.reddit.com/r/Bitwarden/comments/1ybk10t/what_to_make_of_the_nsa_advisory/</comments>
+      <pubDate>Thu, 03 Dec 2026 03:55:28 +0000</pubDate>
+      <dc:creator>u/Inmortal2k</dc:creator>
+      <description>What to Make of the NSA Advisory</description>
+      <content:encoded><![CDATA[<p><a href="https://words.filippo.io/nsa-advisory/">words.filippo.io</a></p>
+<p><a href="https://www.reddit.com/r/Bitwarden/comments/1ybk10t/what_to_make_of_the_nsa_advisory/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bitwarden working on supporting quantum-safe passkeys</title>
+      <link>https://www.reddit.com/r/Bitwarden/comments/1yh8vkd/bitwarden_working_on_supporting_quantumsafe/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Bitwarden/comments/1yh8vkd/bitwarden_working_on_supporting_quantumsafe/</guid>
+      <comments>https://www.reddit.com/r/Bitwarden/comments/1yh8vkd/bitwarden_working_on_supporting_quantumsafe/</comments>
+      <pubDate>Thu, 10 Dec 2026 03:30:58 +0000</pubDate>
+      <dc:creator>u/holow29</dc:creator>
+      <description>Thought this was interesting. Bitwarden recently introduced feature flags for p384 and ml-dsa cryptography use in passkeys. RPs still need to support this themselves, but it is a step in the right direction, especially given the news.
+
+I thought this article summed it up pretty well: https://www.corbado.com/blog/are-passkeys-quantum-safe
+
+1Password is ahead of the curve here. Unfortunately, I am not sure this will work for the native passkey provider flows in Windows or macOS - but I also am not sure it wouldn't work. If anyone knows for certain, that would be helpful.
+
+Unfortunately, as it notes in the Corbado article, passkeys will need to be regenerated. It would be great if Bitwarden surfaced (in the UI), which COSE algorithm is in use for the saved passkey.</description>
+      <content:encoded><![CDATA[<p>Thought this was interesting. Bitwarden recently introduced feature flags for p384 and ml-dsa cryptography use in passkeys. RPs still need to support this themselves, but it is a step in the right direction, especially given the news.</p>
+<p>I thought this article summed it up pretty well: https://www.corbado.com/blog/are-passkeys-quantum-safe</p>
+<p>1Password is ahead of the curve here. Unfortunately, I am not sure this will work for the native passkey provider flows in Windows or macOS - but I also am not sure it wouldn&#x27;t work. If anyone knows for certain, that would be helpful.</p>
+<p>Unfortunately, as it notes in the Corbado article, passkeys will need to be regenerated. It would be great if Bitwarden surfaced (in the UI), which COSE algorithm is in use for the saved passkey.</p>
+<p><a href="https://www.reddit.com/r/Bitwarden/comments/1yh8vkd/bitwarden_working_on_supporting_quantumsafe/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>This UI Change Is Dumb</title>
+      <link>https://www.reddit.com/r/Bitwarden/comments/1yja13o/this_ui_change_is_dumb/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/Bitwarden/comments/1yja13o/this_ui_change_is_dumb/</guid>
+      <comments>https://www.reddit.com/r/Bitwarden/comments/1yja13o/this_ui_change_is_dumb/</comments>
+      <pubDate>Sat, 12 Dec 2026 18:14:13 +0000</pubDate>
+      <dc:creator>u/TheCicada3301Mystery</dc:creator>
+      <description>Please explain why it needs to take four clicks in the browser extension before I can even see the logins in a particular folder when the last UI simply required scrolling down and selecting the folder in question?</description>
+      <content:encoded><![CDATA[<p>Please explain why it needs to take four clicks in the browser extension before I can even see the logins in a particular folder when the last UI simply required scrolling down and selecting the folder in question?</p>
+<p><a href="https://www.reddit.com/r/Bitwarden/comments/1yja13o/this_ui_change_is_dumb/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/AndroidTV: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/AndroidTV/top/?t=week</link>
+    <description>The highest-scoring posts on r/AndroidTV over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/AndroidTV</category>
+    <lastBuildDate>Sat, 02 Jan 2027 19:33:26 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/androidtv/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Love NVIDIA SHIELD TV? We do 2.</title>
+      <link>https://www.reddit.com/r/AndroidTV/comments/1yzqscs/love_nvidia_shield_tv_we_do_2/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AndroidTV/comments/1yzqscs/love_nvidia_shield_tv_we_do_2/</guid>
+      <comments>https://www.reddit.com/r/AndroidTV/comments/1yzqscs/love_nvidia_shield_tv_we_do_2/</comments>
+      <pubDate>Sat, 02 Jan 2027 16:15:08 +0000</pubDate>
+      <dc:creator>u/NV_Suroosh</dc:creator>
+      <category>Discussion</category>
+      <description>Love NVIDIA SHIELD TV? We do 2.</description>
+      <content:encoded><![CDATA[<p><a href="https://www.youtube.com/watch?v=6S1m6w4js30">youtube.com</a></p>
+<p><a href="https://www.reddit.com/r/AndroidTV/comments/1yzqscs/love_nvidia_shield_tv_we_do_2/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Guide] Unlocking an operator-locked Airtel Xstream box (UIW4078ATL, Android 14): persistent ADB, debloat, custom launcher, YouTube — no root</title>
+      <link>https://www.reddit.com/r/AndroidTV/comments/1yxlztk/guide_unlocking_an_operatorlocked_airtel_xstream/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AndroidTV/comments/1yxlztk/guide_unlocking_an_operatorlocked_airtel_xstream/</guid>
+      <comments>https://www.reddit.com/r/AndroidTV/comments/1yxlztk/guide_unlocking_an_operatorlocked_airtel_xstream/</comments>
+      <pubDate>Wed, 30 Dec 2026 21:31:14 +0000</pubDate>
+      <dc:creator>u/Terrible_Ant946</dc:creator>
+      <category>Tips &amp; Tutorials</category>
+      <description>TL;DR: I got persistent ADB working without root on an operator-locked Airtel Xstream TV box — UIW4078ATL / XstreamIPTV1-VT (Vantiva/Technicolor, Amlogic S905Y5, Android 14, build 14.46.046-251113) — removed the lock apps that grey out USB debugging and disable every app's "Open" button, and replaced the locked launcher with a clean one plus SmartTube. I mainly tested and packaged existing community findings for this exact build; the full guide, scripts and screenshots are in the repo I put together:
+
+👉 https://github.com/0xk4ran/IW4078ATL-ADB-Unlock-Debloat-Airtel-Xstream-IPTV-Android-14
+
+Disclosure: this is a free community guide/repo — no ads, no affiliate links, nothing paid. The underlying method was discovered by the researchers credited below.
+
+Operator IPTV boxes (Airtel Xstream in India, and similar Technicolor/Vantiva/Skyworth units) ship with a middleware watcher — here com.tataelxsi.icx + com.airtel.tv — that holds CHANGE_COMPONENT_ENABLED_STATE, greys out the USB debugging toggle, and disables the launcher activity of newly installed apps. So the Play Store installs apps fine, but every Open button is dead and the stock launcher hides them. On a suspended/non-recharged account the home screen is locked down even harder.
+
+Install Termux from the Play Store. If "Open" is disabled, bring Termux to the foreground via the Share sheet (Share → Termux) or Projectivy Launcher → Accessibility → Export backup → choose Termux.
+
+Install Termux from the Play Store. If "Open" is disabled, bring Termux to the foreground via the Share sheet (Share → Termux) or Projectivy Launcher → Accessibility → Export backup → choose Termux.
+
+Enable Developer options (Settings → About → tap Build 7 times).
+
+Enable Developer options (Settings → About → tap Build 7 times).
+
+Run the OEM enable sequence from Termux using Termux's default PATH:
+    
+        
+      
+      am start-foreground-service -n com.technicolor.enableServices/.EnableService
+    
+    
+      
+      am startservice -n com.technicolor.enableServices/.EnableService
+    
+    
+      
+      open the Developer settings activity, sleep 3
+    
+    
+      
+      am broadcast -W -a oem.intent.action.DEVELOPER_ENABLE -p com.technicolor.enableServices --ez toggle_value true
+
+Run the OEM enable sequence from Termux using Termux's default PATH:
+
+am start-foreground-service -n com.technicolor.enableServices/.EnableService
+
+am start-foreground-service -n com.technicolor.enableServices/.EnableService
+
+am startservice -n com.technicolor.enableServices/.EnableService
+
+am startservice -n com.technicolor.enableServices/.EnableService
+
+open the Developer settings activity, sleep 3
+
+open the Developer settings activity, sleep 3
+
+am broadcast -W -a oem.intent.action.DEVELOPER_ENABLE -p com.technicolor.enableServices --ez toggle_value true
+
+am broadcast -W -a oem.intent.action.DEVELOPER_ENABLE -p com.technicolor.enableServices --ez toggle_value true
+
+Accept the on-TV "Allow USB debugging?" prompt → adb connect &lt;box-ip&gt;:5555 gives a full uid=2000(shell) shell.
+
+Accept the on-TV "Allow USB debugging?" prompt → adb connect &lt;box-ip&gt;:5555 gives a full uid=2000(shell) shell.
+
+pm uninstall --user 0 the ICX/Airtel/OTA packages.
+
+pm uninstall --user 0 the ICX/Airtel/OTA packages.
+
+Repair apps whose launcher activities ICX disabled: pull the APK splits → uninstall → adb install-multiple (Android 14 rejects pm enable from shell with "Shell cannot change component state").
+
+Repair apps whose launcher activities ICX disabled: pull the APK splits → uninstall → adb install-multiple (Android 14 rejects pm enable from shell with "Shell cannot change component state").
+
+Set a clean launcher (CleanYourTV / Monet / Projectivy) and install SmartTube (ad-free YouTube TV client) + VLC.
+
+Set a clean launcher (CleanYourTV / Monet / Projectivy) and install SmartTube (ad-free YouTube TV client) + VLC.
+
+Do not override PATH=/system/bin in Termux. Android 14 restricts the raw am/cmd shell transactions to shell/root, so forcing /system/bin/cmd fails with:
+
+cmd: Failure calling service activity: Failed transaction (2147483646)
+
+Termux's own am shim (which dispatches via app_process in app context) works. The repo has the exact script, the ordered sequence for the older 14.46 build, and the one-liner for the newer 14.48 build where a bare broadcast is enough.
+
+ADB survives full reboots — the OEM enableServices / enableUpdates packages re-arm it at boot, so keep those two enabled.
+
+ADB survives full reboots — the OEM enableServices / enableUpdates packages re-arm it at boot, so keep those two enabled.
+
+No software root here: locked bootloader (verifiedbootstate=green, vbmeta locked), user/release-keys, signed A/B erofs, and no public exploit for the 2025-09 security patch. ADB shell is already enough to install/uninstall apps, change settings, debloat and grant AppOps permissions.
+
+No software root here: locked bootloader (verifiedbootstate=green, vbmeta locked), user/release-keys, signed A/B erofs, and no public exploit for the 2025-09 security patch. ADB shell is already enough to install/uninstall apps, change settings, debloat and grant AppOps permissions.
+
+The "Install unknown apps" screen is removed from Settings, but the backing AppOps permission can be granted over ADB (cmd appops set &lt;installer&gt; REQUEST_INSTALL_PACKAGES allow) — script included.
+
+The "Install unknown apps" screen is removed from Settings, but the backing AppOps permission can be granted over ADB (cmd appops set &lt;installer&gt; REQUEST_INSTALL_PACKAGES allow) — script included.
+
+This is for using your own hardware with normal apps. It does not restore operator TV channels or a paid subscription.
+
+This is for using your own hardware with normal apps. It does not restore operator TV channels or a paid subscription.
+
+This wasn't solved by one person — the repo is a write-up and automation of work already published by the community:
+
+naviyanka/EnableGreyedADB and its issue threads — the core OEM-broadcast method, firmware/OTA analysis and device database. Specific thanks to:
+    
+        
+      
+      @ArchaicScorer — the exported OEM intents/content-provider inventory and the 14.48 confirmation;
+    
+    
+      
+      @rickjoeantony — the ordered warm-up sequence for 14.46.046-251113, the cold-service if-ne explanation, and the reproducer gist;
+    
+    
+      
+      @Arnav-Sood03 — the detailed Termux PATH/cmd logs that pinned down the 2147483646 uid-gate and the app-context provider route;
+    
+    
+      
+      @bharathraj0643 and @krishnakushwa455-crypto — the screenshot/share and Projectivy export-backup tricks to open Termux on a locked box, and the phone-only walkthrough;
+    
+    
+      
+      @TechMorgan — the full OTA firmware analysis.
+
+naviyanka/EnableGreyedADB and its issue threads — the core OEM-broadcast method, firmware/OTA analysis and device database. Specific thanks to:
+
+@ArchaicScorer — the exported OEM intents/content-provider inventory and the 14.48 confirmation;
+
+@ArchaicScorer — the exported OEM intents/content-provider inventory and the 14.48 confirmation;
+
+@rickjoeantony — the ordered warm-up sequence for 14.46.046-251113, the cold-service if-ne explanation, and the reproducer gist;
+
+@rickjoeantony — the ordered warm-up sequence for 14.46.046-251113, the cold-service if-ne explanation, and the reproducer gist;
+
+@Arnav-Sood03 — the detailed Termux PATH/cmd logs that pinned down the 2147483646 uid-gate and the app-context provider route;
+
+@Arnav-Sood03 — the detailed Termux PATH/cmd logs that pinned down the 2147483646 uid-gate and the app-context provider route;
+
+@bharathraj0643 and @krishnakushwa455-crypto — the screenshot/share and Projectivy export-backup tricks to open Termux on a locked box, and the phone-only walkthrough;
+
+@bharathraj0643 and @krishnakushwa455-crypto — the screenshot/share and Projectivy export-backup tricks to open Termux on a locked box, and the phone-only walkthrough;
+
+@TechMorgan — the full OTA firmware analysis.
+
+@TechMorgan — the full OTA firmware analysis.
+
+cheekupie-sh/xtreme-sidedoor — independent same-day discovery of the same Technicolor/Vantiva trigger.
+
+cheekupie-sh/xtreme-sidedoor — independent same-day discovery of the same Technicolor/Vantiva trigger.
+
+Gathin23/cleanyourtv by Gathin — the CleanYourTV Apple-TV-style launcher (MIT) shown in the screenshots and bundled in the repo.
+
+Gathin23/cleanyourtv by Gathin — the CleanYourTV Apple-TV-style launcher (MIT) shown in the screenshots and bundled in the repo.
+
+The STB Comprehensive Guide project (Romy and contributors, MIT) — the packaged CleanYourTV build/config and STB deployment notes we referenced.
+
+The STB Comprehensive Guide project (Romy and contributors, MIT) — the packaged CleanYourTV build/config and STB deployment notes we referenced.
+
+Everyone in the XDA and r/Airtel threads who tested builds and reported results.
+
+Everyone in the XDA and r/Airtel threads who tested builds and reported results.
+
+The repo includes ready-to-run scripts (enable_adb_termux.sh, debloat.sh, repair_app.py, enable_unknown_sources.sh), screenshots, and a troubleshooting table. If you're stuck, drop your ro.build.version.incremental build number in the comments.</description>
+      <content:encoded><![CDATA[<p>TL;DR: I got persistent ADB working without root on an operator-locked Airtel Xstream TV box — UIW4078ATL / XstreamIPTV1-VT (Vantiva/Technicolor, Amlogic S905Y5, Android 14, build 14.46.046-251113) — removed the lock apps that grey out USB debugging and disable every app&#x27;s &quot;Open&quot; button, and replaced the locked launcher with a clean one plus SmartTube. I mainly tested and packaged existing community findings for this exact build; the full guide, scripts and screenshots are in the repo I put together:</p>
+<p>👉 https://github.com/0xk4ran/IW4078ATL-ADB-Unlock-Debloat-Airtel-Xstream-IPTV-Android-14</p>
+<p>Disclosure: this is a free community guide/repo — no ads, no affiliate links, nothing paid. The underlying method was discovered by the researchers credited below.</p>
+<p>Operator IPTV boxes (Airtel Xstream in India, and similar Technicolor/Vantiva/Skyworth units) ship with a middleware watcher — here com.tataelxsi.icx + com.airtel.tv — that holds CHANGE_COMPONENT_ENABLED_STATE, greys out the USB debugging toggle, and disables the launcher activity of newly installed apps. So the Play Store installs apps fine, but every Open button is dead and the stock launcher hides them. On a suspended/non-recharged account the home screen is locked down even harder.</p>
+<p>Install Termux from the Play Store. If &quot;Open&quot; is disabled, bring Termux to the foreground via the Share sheet (Share → Termux) or Projectivy Launcher → Accessibility → Export backup → choose Termux.</p>
+<p>Install Termux from the Play Store. If &quot;Open&quot; is disabled, bring Termux to the foreground via the Share sheet (Share → Termux) or Projectivy Launcher → Accessibility → Export backup → choose Termux.</p>
+<p>Enable Developer options (Settings → About → tap Build 7 times).</p>
+<p>Enable Developer options (Settings → About → tap Build 7 times).</p>
+<p>Run the OEM enable sequence from Termux using Termux&#x27;s default PATH:
+    
+        
+      
+      am start-foreground-service -n com.technicolor.enableServices/.EnableService
+    
+    
+      
+      am startservice -n com.technicolor.enableServices/.EnableService
+    
+    
+      
+      open the Developer settings activity, sleep 3
+    
+    
+      
+      am broadcast -W -a oem.intent.action.DEVELOPER_ENABLE -p com.technicolor.enableServices --ez toggle_value true</p>
+<p>Run the OEM enable sequence from Termux using Termux&#x27;s default PATH:</p>
+<p>am start-foreground-service -n com.technicolor.enableServices/.EnableService</p>
+<p>am start-foreground-service -n com.technicolor.enableServices/.EnableService</p>
+<p>am startservice -n com.technicolor.enableServices/.EnableService</p>
+<p>am startservice -n com.technicolor.enableServices/.EnableService</p>
+<p>open the Developer settings activity, sleep 3</p>
+<p>open the Developer settings activity, sleep 3</p>
+<p>am broadcast -W -a oem.intent.action.DEVELOPER_ENABLE -p com.technicolor.enableServices --ez toggle_value true</p>
+<p>am broadcast -W -a oem.intent.action.DEVELOPER_ENABLE -p com.technicolor.enableServices --ez toggle_value true</p>
+<p>Accept the on-TV &quot;Allow USB debugging?&quot; prompt → adb connect &lt;box-ip&gt;:5555 gives a full uid=2000(shell) shell.</p>
+<p>Accept the on-TV &quot;Allow USB debugging?&quot; prompt → adb connect &lt;box-ip&gt;:5555 gives a full uid=2000(shell) shell.</p>
+<p>pm uninstall --user 0 the ICX/Airtel/OTA packages.</p>
+<p>pm uninstall --user 0 the ICX/Airtel/OTA packages.</p>
+<p>Repair apps whose launcher activities ICX disabled: pull the APK splits → uninstall → adb install-multiple (Android 14 rejects pm enable from shell with &quot;Shell cannot change component state&quot;).</p>
+<p>Repair apps whose launcher activities ICX disabled: pull the APK splits → uninstall → adb install-multiple (Android 14 rejects pm enable from shell with &quot;Shell cannot change component state&quot;).</p>
+<p>Set a clean launcher (CleanYourTV / Monet / Projectivy) and install SmartTube (ad-free YouTube TV client) + VLC.</p>
+<p>Set a clean launcher (CleanYourTV / Monet / Projectivy) and install SmartTube (ad-free YouTube TV client) + VLC.</p>
+<p>Do not override PATH=/system/bin in Termux. Android 14 restricts the raw am/cmd shell transactions to shell/root, so forcing /system/bin/cmd fails with:</p>
+<p>cmd: Failure calling service activity: Failed transaction (2147483646)</p>
+<p>Termux&#x27;s own am shim (which dispatches via app_process in app context) works. The repo has the exact script, the ordered sequence for the older 14.46 build, and the one-liner for the newer 14.48 build where a bare broadcast is enough.</p>
+<p>ADB survives full reboots — the OEM enableServices / enableUpdates packages re-arm it at boot, so keep those two enabled.</p>
+<p>ADB survives full reboots — the OEM enableServices / enableUpdates packages re-arm it at boot, so keep those two enabled.</p>
+<p>No software root here: locked bootloader (verifiedbootstate=green, vbmeta locked), user/release-keys, signed A/B erofs, and no public exploit for the 2025-09 security patch. ADB shell is already enough to install/uninstall apps, change settings, debloat and grant AppOps permissions.</p>
+<p>No software root here: locked bootloader (verifiedbootstate=green, vbmeta locked), user/release-keys, signed A/B erofs, and no public exploit for the 2025-09 security patch. ADB shell is already enough to install/uninstall apps, change settings, debloat and grant AppOps permissions.</p>
+<p>The &quot;Install unknown apps&quot; screen is removed from Settings, but the backing AppOps permission can be granted over ADB (cmd appops set &lt;installer&gt; REQUEST_INSTALL_PACKAGES allow) — script included.</p>
+<p>The &quot;Install unknown apps&quot; screen is removed from Settings, but the backing AppOps permission can be granted over ADB (cmd appops set &lt;installer&gt; REQUEST_INSTALL_PACKAGES allow) — script included.</p>
+<p>This is for using your own hardware with normal apps. It does not restore operator TV channels or a paid subscription.</p>
+<p>This is for using your own hardware with normal apps. It does not restore operator TV channels or a paid subscription.</p>
+<p>This wasn&#x27;t solved by one person — the repo is a write-up and automation of work already published by the community:</p>
+<p>naviyanka/EnableGreyedADB and its issue threads — the core OEM-broadcast method, firmware/OTA analysis and device database. Specific thanks to:
+    
+        
+      
+      @ArchaicScorer — the exported OEM intents/content-provider inventory and the 14.48 confirmation;
+    
+    
+      
+      @rickjoeantony — the ordered warm-up sequence for 14.46.046-251113, the cold-service if-ne explanation, and the reproducer gist;
+    
+    
+      
+      @Arnav-Sood03 — the detailed Termux PATH/cmd logs that pinned down the 2147483646 uid-gate and the app-context provider route;
+    
+    
+      
+      @bharathraj0643 and @krishnakushwa455-crypto — the screenshot/share and Projectivy export-backup tricks to open Termux on a locked box, and the phone-only walkthrough;
+    
+    
+      
+      @TechMorgan — the full OTA firmware analysis.</p>
+<p>naviyanka/EnableGreyedADB and its issue threads — the core OEM-broadcast method, firmware/OTA analysis and device database. Specific thanks to:</p>
+<p>@ArchaicScorer — the exported OEM intents/content-provider inventory and the 14.48 confirmation;</p>
+<p>@ArchaicScorer — the exported OEM intents/content-provider inventory and the 14.48 confirmation;</p>
+<p>@rickjoeantony — the ordered warm-up sequence for 14.46.046-251113, the cold-service if-ne explanation, and the reproducer gist;</p>
+<p>@rickjoeantony — the ordered warm-up sequence for 14.46.046-251113, the cold-service if-ne explanation, and the reproducer gist;</p>
+<p>@Arnav-Sood03 — the detailed Termux PATH/cmd logs that pinned down the 2147483646 uid-gate and the app-context provider route;</p>
+<p>@Arnav-Sood03 — the detailed Termux PATH/cmd logs that pinned down the 2147483646 uid-gate and the app-context provider route;</p>
+<p>@bharathraj0643 and @krishnakushwa455-crypto — the screenshot/share and Projectivy export-backup tricks to open Termux on a locked box, and the phone-only walkthrough;</p>
+<p>@bharathraj0643 and @krishnakushwa455-crypto — the screenshot/share and Projectivy export-backup tricks to open Termux on a locked box, and the phone-only walkthrough;</p>
+<p>@TechMorgan — the full OTA firmware analysis.</p>
+<p>@TechMorgan — the full OTA firmware analysis.</p>
+<p>cheekupie-sh/xtreme-sidedoor — independent same-day discovery of the same Technicolor/Vantiva trigger.</p>
+<p>cheekupie-sh/xtreme-sidedoor — independent same-day discovery of the same Technicolor/Vantiva trigger.</p>
+<p>Gathin23/cleanyourtv by Gathin — the CleanYourTV Apple-TV-style launcher (MIT) shown in the screenshots and bundled in the repo.</p>
+<p>Gathin23/cleanyourtv by Gathin — the CleanYourTV Apple-TV-style launcher (MIT) shown in the screenshots and bundled in the repo.</p>
+<p>The STB Comprehensive Guide project (Romy and contributors, MIT) — the packaged CleanYourTV build/config and STB deployment notes we referenced.</p>
+<p>The STB Comprehensive Guide project (Romy and contributors, MIT) — the packaged CleanYourTV build/config and STB deployment notes we referenced.</p>
+<p>Everyone in the XDA and r/Airtel threads who tested builds and reported results.</p>
+<p>Everyone in the XDA and r/Airtel threads who tested builds and reported results.</p>
+<p>The repo includes ready-to-run scripts (enable_adb_termux.sh, debloat.sh, repair_app.py, enable_unknown_sources.sh), screenshots, and a troubleshooting table. If you&#x27;re stuck, drop your ro.build.version.incremental build number in the comments.</p>
+<p><a href="https://www.reddit.com/r/AndroidTV/comments/1yxlztk/guide_unlocking_an_operatorlocked_airtel_xstream/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Has anyone set up a video conferencing system in their living room for family calls?</title>
+      <link>https://www.reddit.com/r/AndroidTV/comments/1yyp7py/has_anyone_set_up_a_video_conferencing_system_in/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AndroidTV/comments/1yyp7py/has_anyone_set_up_a_video_conferencing_system_in/</guid>
+      <comments>https://www.reddit.com/r/AndroidTV/comments/1yyp7py/has_anyone_set_up_a_video_conferencing_system_in/</comments>
+      <pubDate>Fri, 01 Jan 2027 07:57:56 +0000</pubDate>
+      <dc:creator>u/Late_Disaster_2155</dc:creator>
+      <category>Discussion</category>
+      <description>I'm thinking of installing Signal on my TV and connecting an all-in-one video conferencing system, similar to what you'd find in an office meeting room.
+
+My family lives abroad, and I'd love to be able to sit on the couch and have a video call with them while the kids are playing in the living room, without having to constantly hold or reposition my phone.
+
+Ideally, I'd like to initiate calls from my phone and have the TV, camera and microphone take over automatically.
+
+Has anyone built something similar? What hardware and software are you using? I'm open to DIY solutions as well, but I'd prefer to stick with Signal.</description>
+      <content:encoded><![CDATA[<p>I&#x27;m thinking of installing Signal on my TV and connecting an all-in-one video conferencing system, similar to what you&#x27;d find in an office meeting room.</p>
+<p>My family lives abroad, and I&#x27;d love to be able to sit on the couch and have a video call with them while the kids are playing in the living room, without having to constantly hold or reposition my phone.</p>
+<p>Ideally, I&#x27;d like to initiate calls from my phone and have the TV, camera and microphone take over automatically.</p>
+<p>Has anyone built something similar? What hardware and software are you using? I&#x27;m open to DIY solutions as well, but I&#x27;d prefer to stick with Signal.</p>
+<p><a href="https://www.reddit.com/r/AndroidTV/comments/1yyp7py/has_anyone_set_up_a_video_conferencing_system_in/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Xiaomi Mi TV Box S 3rd gen vs Google Streamer 4k</title>
+      <link>https://www.reddit.com/r/AndroidTV/comments/1yvg7di/xiaomi_mi_tv_box_s_3rd_gen_vs_google_streamer_4k/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AndroidTV/comments/1yvg7di/xiaomi_mi_tv_box_s_3rd_gen_vs_google_streamer_4k/</guid>
+      <comments>https://www.reddit.com/r/AndroidTV/comments/1yvg7di/xiaomi_mi_tv_box_s_3rd_gen_vs_google_streamer_4k/</comments>
+      <pubDate>Mon, 28 Dec 2026 08:11:25 +0000</pubDate>
+      <dc:creator>u/BubbleGumSG</dc:creator>
+      <category>Buying Advice</category>
+      <description>I will mostly use it for streaming on wholphin and youtube. I need it to handle direct playing of hevc 10 bit videos with stylized .ass subs and 4k media as well.
+
+The price difference in my country is quite steep, the Xiaomi is ~88€ and the Google is ~170€ and the big difference I see between the two is the ram.
+
+Does the 2gb of ram make such a difference that the price of the google is justified?</description>
+      <content:encoded><![CDATA[<p>I will mostly use it for streaming on wholphin and youtube. I need it to handle direct playing of hevc 10 bit videos with stylized .ass subs and 4k media as well.</p>
+<p>The price difference in my country is quite steep, the Xiaomi is ~88€ and the Google is ~170€ and the big difference I see between the two is the ram.</p>
+<p>Does the 2gb of ram make such a difference that the price of the google is justified?</p>
+<p><a href="https://www.reddit.com/r/AndroidTV/comments/1yvg7di/xiaomi_mi_tv_box_s_3rd_gen_vs_google_streamer_4k/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Any views on the RockTek G2 Next ? It is so confusing which box to get in the UK.</title>
+      <link>https://www.reddit.com/r/AndroidTV/comments/1ywzssi/any_views_on_the_rocktek_g2_next_it_is_so/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AndroidTV/comments/1ywzssi/any_views_on_the_rocktek_g2_next_it_is_so/</guid>
+      <comments>https://www.reddit.com/r/AndroidTV/comments/1ywzssi/any_views_on_the_rocktek_g2_next_it_is_so/</comments>
+      <pubDate>Wed, 30 Dec 2026 03:32:48 +0000</pubDate>
+      <dc:creator>u/vscience</dc:creator>
+      <category>Buying Advice</category>
+      <description>I haven't seen anyone mention this box though.</description>
+      <content:encoded><![CDATA[<p>I haven&#x27;t seen anyone mention this box though.</p>
+<p><a href="https://www.reddit.com/r/AndroidTV/comments/1ywzssi/any_views_on_the_rocktek_g2_next_it_is_so/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Which TV should I choose?</title>
+      <link>https://www.reddit.com/r/AndroidTV/comments/1yvh56f/which_tv_should_i_choose/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AndroidTV/comments/1yvh56f/which_tv_should_i_choose/</guid>
+      <comments>https://www.reddit.com/r/AndroidTV/comments/1yvh56f/which_tv_should_i_choose/</comments>
+      <pubDate>Mon, 28 Dec 2026 09:10:00 +0000</pubDate>
+      <dc:creator>u/FilmBrief8066</dc:creator>
+      <category>Buying Advice</category>
+      <description>Hi everyone! I’d like to ask for some help with the following topic.I’ve picked out three TVs, but I’m having a hard time deciding between them:Xiaomi TV S Pro Mini LED 55’’Hisense 55U7SE 55’’TCL C6K 55’’It would mainly be used just for watching series and movies, not for gaming.If anyone has experience with any of these, I’d gladly hear it!</description>
+      <content:encoded><![CDATA[<p>Hi everyone! I’d like to ask for some help with the following topic.I’ve picked out three TVs, but I’m having a hard time deciding between them:Xiaomi TV S Pro Mini LED 55’’Hisense 55U7SE 55’’TCL C6K 55’’It would mainly be used just for watching series and movies, not for gaming.If anyone has experience with any of these, I’d gladly hear it!</p>
+<p><a href="https://www.reddit.com/r/AndroidTV/comments/1yvh56f/which_tv_should_i_choose/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>New launcher Monet</title>
+      <link>https://www.reddit.com/r/AndroidTV/comments/1yxym2u/new_launcher_monet/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AndroidTV/comments/1yxym2u/new_launcher_monet/</guid>
+      <comments>https://www.reddit.com/r/AndroidTV/comments/1yxym2u/new_launcher_monet/</comments>
+      <pubDate>Thu, 31 Dec 2026 07:57:15 +0000</pubDate>
+      <dc:creator>u/GOD_itachi_</dc:creator>
+      <category>Apps</category>
+      <description>Today I set up  Monet launcher and it's great. I love the button remapping feature 🥳. And other features as quick menu are also Great. Earlier I used projectivity but I switched to Monet because projectivity no longer supports reddit wallpapers.</description>
+      <content:encoded><![CDATA[<p>Today I set up  Monet launcher and it&#x27;s great. I love the button remapping feature 🥳. And other features as quick menu are also Great. Earlier I used projectivity but I switched to Monet because projectivity no longer supports reddit wallpapers.</p>
+<p><a href="https://www.reddit.com/r/AndroidTV/comments/1yxym2u/new_launcher_monet/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Homatics 4k plus vs Google streamer</title>
+      <link>https://www.reddit.com/r/AndroidTV/comments/1yvoirl/homatics_4k_plus_vs_google_streamer/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AndroidTV/comments/1yvoirl/homatics_4k_plus_vs_google_streamer/</guid>
+      <comments>https://www.reddit.com/r/AndroidTV/comments/1yvoirl/homatics_4k_plus_vs_google_streamer/</comments>
+      <pubDate>Mon, 28 Dec 2026 15:32:50 +0000</pubDate>
+      <dc:creator>u/Impossible_Base3756</dc:creator>
+      <category>Buying Advice</category>
+      <description>Previously used a fire stick 4k max and decided to sell it. Now,I am torn between these 2 and I can get them at similar prices. Has anyone tried both and tell me which is better.</description>
+      <content:encoded><![CDATA[<p>Previously used a fire stick 4k max and decided to sell it. Now,I am torn between these 2 and I can get them at similar prices. Has anyone tried both and tell me which is better.</p>
+<p><a href="https://www.reddit.com/r/AndroidTV/comments/1yvoirl/homatics_4k_plus_vs_google_streamer/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Android TV 11 storage on Toshiba TV</title>
+      <link>https://www.reddit.com/r/AndroidTV/comments/1yv8hyc/android_tv_11_storage_on_toshiba_tv/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AndroidTV/comments/1yv8hyc/android_tv_11_storage_on_toshiba_tv/</guid>
+      <comments>https://www.reddit.com/r/AndroidTV/comments/1yv8hyc/android_tv_11_storage_on_toshiba_tv/</comments>
+      <pubDate>Mon, 28 Dec 2026 01:16:14 +0000</pubDate>
+      <dc:creator>u/derpjoker</dc:creator>
+      <category>Troubleshooting</category>
+      <description>Hi all.
+
+I'm having some issues in having apps installed on a Toshiba TV running android 11 on a mediatek m7632. (if I'm. Not mistaken the model is Toshiba 55UA3D63DG)
+
+Since it only has 4gb internal storage I need to be extra picky on which apps I can have installed. Previously I had Proton vpn, stremio, iptv apps and the normal Google apps bloat ware.
+
+However at this moment I can only have the TV channel app an iptv app installed  and nothing else. Already disabled and 'uninstalled' unused apps via adb from Google, Netflix, prime and YouTube and everytime I want to install anything via the playstore the cursed no storage space pop-up shows up.
+
+Tried to connect a 32gb USB drive (2.0 only) to expand the storage but the apps are sluggish on start and end up crashing.
+
+My question is a better usb drive (3.1 and metal casing) could help or am I stuck with an androidtv just for TV channels?
+
+Any help or tip is welcome</description>
+      <content:encoded><![CDATA[<p>Hi all.</p>
+<p>I&#x27;m having some issues in having apps installed on a Toshiba TV running android 11 on a mediatek m7632. (if I&#x27;m. Not mistaken the model is Toshiba 55UA3D63DG)</p>
+<p>Since it only has 4gb internal storage I need to be extra picky on which apps I can have installed. Previously I had Proton vpn, stremio, iptv apps and the normal Google apps bloat ware.</p>
+<p>However at this moment I can only have the TV channel app an iptv app installed  and nothing else. Already disabled and &#x27;uninstalled&#x27; unused apps via adb from Google, Netflix, prime and YouTube and everytime I want to install anything via the playstore the cursed no storage space pop-up shows up.</p>
+<p>Tried to connect a 32gb USB drive (2.0 only) to expand the storage but the apps are sluggish on start and end up crashing.</p>
+<p>My question is a better usb drive (3.1 and metal casing) could help or am I stuck with an androidtv just for TV channels?</p>
+<p>Any help or tip is welcome</p>
+<p><a href="https://www.reddit.com/r/AndroidTV/comments/1yv8hyc/android_tv_11_storage_on_toshiba_tv/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>The best android tV remote?</title>
+      <link>https://www.reddit.com/r/AndroidTV/comments/1yy5qth/the_best_android_tv_remote/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AndroidTV/comments/1yy5qth/the_best_android_tv_remote/</guid>
+      <comments>https://www.reddit.com/r/AndroidTV/comments/1yy5qth/the_best_android_tv_remote/</comments>
+      <pubDate>Thu, 31 Dec 2026 14:49:57 +0000</pubDate>
+      <dc:creator>u/ozExpatFIRE</dc:creator>
+      <category>Discussion</category>
+      <description>What's the best Android TV remote in your experience?
+
+For me it is Amazon Fire TV Remote Pro. The best layout and ergonomics. I just wish it worked better with non-Fire boxes. Not sure why it's not copied by others.</description>
+      <content:encoded><![CDATA[<p>What&#x27;s the best Android TV remote in your experience?</p>
+<p>For me it is Amazon Fire TV Remote Pro. The best layout and ergonomics. I just wish it worked better with non-Fire boxes. Not sure why it&#x27;s not copied by others.</p>
+<p><a href="https://www.reddit.com/r/AndroidTV/comments/1yy5qth/the_best_android_tv_remote/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

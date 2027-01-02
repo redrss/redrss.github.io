@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/linux: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/linux/top/?t=week</link>
+    <description>The highest-scoring posts on r/linux over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/linux</category>
+    <lastBuildDate>Sat, 02 Jan 2027 13:11:04 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/linux/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Happy birthday Linus Torvalds!</title>
+      <link>https://www.reddit.com/r/linux/comments/1yv42w4/happy_birthday_linus_torvalds/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/linux/comments/1yv42w4/happy_birthday_linus_torvalds/</guid>
+      <comments>https://www.reddit.com/r/linux/comments/1yv42w4/happy_birthday_linus_torvalds/</comments>
+      <pubDate>Sun, 27 Dec 2026 21:55:51 +0000</pubDate>
+      <dc:creator>u/ilovenintendo69</dc:creator>
+      <category>Discussion</category>
+      <description>Happy birthday Linus Torvalds!</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/happy-birthday-linus-torvalds-v0-u4h57k8ub6ai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=ae2f2242b749459bf9362ac2e7ee14436a4a0f0a" alt="Happy birthday Linus Torvalds!"></p>
+<p><a href="https://www.reddit.com/r/linux/comments/1yv42w4/happy_birthday_linus_torvalds/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/happy-birthday-linus-torvalds-v0-u4h57k8ub6ai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=ae2f2242b749459bf9362ac2e7ee14436a4a0f0a" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/happy-birthday-linus-torvalds-v0-u4h57k8ub6ai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=ae2f2242b749459bf9362ac2e7ee14436a4a0f0a" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/happy-birthday-linus-torvalds-v0-u4h57k8ub6ai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=ae2f2242b749459bf9362ac2e7ee14436a4a0f0a"/>
+    </item>
+    <item>
+      <title>Linux man-pages project is no longer maintained due to a lack of funding</title>
+      <link>https://www.reddit.com/r/linux/comments/1yvxfr8/linux_manpages_project_is_no_longer_maintained/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/linux/comments/1yvxfr8/linux_manpages_project_is_no_longer_maintained/</guid>
+      <comments>https://www.reddit.com/r/linux/comments/1yvxfr8/linux_manpages_project_is_no_longer_maintained/</comments>
+      <pubDate>Mon, 28 Dec 2026 21:27:46 +0000</pubDate>
+      <dc:creator>u/WineGunsAndRadio</dc:creator>
+      <category>Popular Application</category>
+      <description>Linux man-pages project is no longer maintained due to a lack of funding</description>
+      <content:encoded><![CDATA[<p><a href="https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/">lwn.net</a></p>
+<p><a href="https://www.reddit.com/r/linux/comments/1yvxfr8/linux_manpages_project_is_no_longer_maintained/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Microsoft Engineer Nearly Halves Linux's SMP Init Time With 3 Lines Of Code</title>
+      <link>https://www.reddit.com/r/linux/comments/1yvym3o/microsoft_engineer_nearly_halves_linuxs_smp_init/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/linux/comments/1yvym3o/microsoft_engineer_nearly_halves_linuxs_smp_init/</guid>
+      <comments>https://www.reddit.com/r/linux/comments/1yvym3o/microsoft_engineer_nearly_halves_linuxs_smp_init/</comments>
+      <pubDate>Mon, 28 Dec 2026 22:17:54 +0000</pubDate>
+      <dc:creator>u/unixbhaskar</dc:creator>
+      <category>Kernel</category>
+      <description>Microsoft Engineer Nearly Halves Linux's SMP Init Time With 3 Lines Of Code</description>
+      <content:encoded><![CDATA[<p><a href="https://www.phoronix.com/news/Linux-Init-SMP-Half-Microsoft">phoronix.com</a></p>
+<p><a href="https://www.reddit.com/r/linux/comments/1yvym3o/microsoft_engineer_nearly_halves_linuxs_smp_init/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Multiple AMD Ryzen generations get faster memory operations by removing 67 lines of Linux code</title>
+      <link>https://www.reddit.com/r/linux/comments/1yu1ilr/multiple_amd_ryzen_generations_get_faster_memory/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/linux/comments/1yu1ilr/multiple_amd_ryzen_generations_get_faster_memory/</guid>
+      <comments>https://www.reddit.com/r/linux/comments/1yu1ilr/multiple_amd_ryzen_generations_get_faster_memory/</comments>
+      <pubDate>Sat, 26 Dec 2026 14:21:31 +0000</pubDate>
+      <dc:creator>u/RenatsMC</dc:creator>
+      <category>Development</category>
+      <description>Multiple AMD Ryzen generations get faster memory operations by removing 67 lines of Linux code</description>
+      <content:encoded><![CDATA[<p><a href="https://videocardz.com/newz/multiple-amd-ryzen-generations-get-faster-memory-operations-by-removing-67-lines-of-linux-code">videocardz.com</a></p>
+<p><a href="https://www.reddit.com/r/linux/comments/1yu1ilr/multiple_amd_ryzen_generations_get_faster_memory/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Linux on MacBooks now offers excellent battery life - up to 2.8× longer on the M4 Max</title>
+      <link>https://www.reddit.com/r/linux/comments/1yvcthu/linux_on_macbooks_now_offers_excellent_battery/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/linux/comments/1yvcthu/linux_on_macbooks_now_offers_excellent_battery/</guid>
+      <comments>https://www.reddit.com/r/linux/comments/1yvcthu/linux_on_macbooks_now_offers_excellent_battery/</comments>
+      <pubDate>Mon, 28 Dec 2026 04:58:28 +0000</pubDate>
+      <dc:creator>u/Slava_Tr</dc:creator>
+      <category>Distro News</category>
+      <description>Linux on MacBooks now offers excellent battery life - up to 2.8× longer on the M4 Max</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/y45prlqke8ai1.png" alt="Linux on MacBooks now offers excellent battery life - up to 2.8× longer on the M4 Max"></p>
+<p><a href="https://www.reddit.com/r/linux/comments/1yvcthu/linux_on_macbooks_now_offers_excellent_battery/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/y45prlqke8ai1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/y45prlqke8ai1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/y45prlqke8ai1.png"/>
+    </item>
+    <item>
+      <title>Good news open source fans — nearly all Apple Silicon Macs can now run Linux in some form</title>
+      <link>https://www.reddit.com/r/linux/comments/1yydemw/good_news_open_source_fans_nearly_all_apple/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/linux/comments/1yydemw/good_news_open_source_fans_nearly_all_apple/</guid>
+      <comments>https://www.reddit.com/r/linux/comments/1yydemw/good_news_open_source_fans_nearly_all_apple/</comments>
+      <pubDate>Thu, 31 Dec 2026 20:31:17 +0000</pubDate>
+      <dc:creator>u/Qpac18</dc:creator>
+      <category>Desktop Environment / WM News</category>
+      <description>Good news open source fans — nearly all Apple Silicon Macs can now run Linux in some form</description>
+      <content:encoded><![CDATA[<p><a href="https://www.techradar.com/pro/good-news-open-source-fans-nearly-all-apple-silicon-macs-can-now-run-linux-in-some-form">techradar.com</a></p>
+<p><a href="https://www.reddit.com/r/linux/comments/1yydemw/good_news_open_source_fans_nearly_all_apple/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>PlayStation 5 gains Linux multi-boot support and M.2 booting without USB</title>
+      <link>https://www.reddit.com/r/linux/comments/1yvne1a/playstation_5_gains_linux_multiboot_support_and/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/linux/comments/1yvne1a/playstation_5_gains_linux_multiboot_support_and/</guid>
+      <comments>https://www.reddit.com/r/linux/comments/1yvne1a/playstation_5_gains_linux_multiboot_support_and/</comments>
+      <pubDate>Mon, 28 Dec 2026 14:46:28 +0000</pubDate>
+      <dc:creator>u/RenatsMC</dc:creator>
+      <category>Software Release</category>
+      <description>PlayStation 5 gains Linux multi-boot support and M.2 booting without USB</description>
+      <content:encoded><![CDATA[<p><a href="https://videocardz.com/newz/playstation-5-gains-linux-multi-boot-support-and-m-2-booting-without-usb">videocardz.com</a></p>
+<p><a href="https://www.reddit.com/r/linux/comments/1yvne1a/playstation_5_gains_linux_multiboot_support_and/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>My First Linux Kernel Contribution? NTFS Developer Reviewed My Fix and Asked Me to Submit It to the Mailing List!</title>
+      <link>https://www.reddit.com/r/linux/comments/1yyfpqu/my_first_linux_kernel_contribution_ntfs_developer/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/linux/comments/1yyfpqu/my_first_linux_kernel_contribution_ntfs_developer/</guid>
+      <comments>https://www.reddit.com/r/linux/comments/1yyfpqu/my_first_linux_kernel_contribution_ntfs_developer/</comments>
+      <pubDate>Thu, 31 Dec 2026 22:26:16 +0000</pubDate>
+      <dc:creator>u/ogunm61</dc:creator>
+      <category>Discussion</category>
+      <description>My First Linux Kernel Contribution? NTFS Developer Reviewed My Fix and Asked Me to Submit It to the Mailing List!</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/my-first-linux-kernel-contribution-ntfs-developer-reviewed-v0-qddijzsjfxai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=701898a5aaf0da48ec940705748898a9a5cf2148" alt="My First Linux Kernel Contribution? NTFS Developer Reviewed My Fix and Asked Me to Submit It to the Mailing List!"></p>
+<p><a href="https://www.reddit.com/r/linux/comments/1yyfpqu/my_first_linux_kernel_contribution_ntfs_developer/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/my-first-linux-kernel-contribution-ntfs-developer-reviewed-v0-qddijzsjfxai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=701898a5aaf0da48ec940705748898a9a5cf2148" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/my-first-linux-kernel-contribution-ntfs-developer-reviewed-v0-qddijzsjfxai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=701898a5aaf0da48ec940705748898a9a5cf2148" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/my-first-linux-kernel-contribution-ntfs-developer-reviewed-v0-qddijzsjfxai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=701898a5aaf0da48ec940705748898a9a5cf2148"/>
+    </item>
+    <item>
+      <title>Systemd(?) revealing system password in plain text after timeout</title>
+      <link>https://www.reddit.com/r/linux/comments/1yueo87/systemd_revealing_system_password_in_plain_text/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/linux/comments/1yueo87/systemd_revealing_system_password_in_plain_text/</guid>
+      <comments>https://www.reddit.com/r/linux/comments/1yueo87/systemd_revealing_system_password_in_plain_text/</comments>
+      <pubDate>Sun, 27 Dec 2026 00:21:47 +0000</pubDate>
+      <dc:creator>u/Secure_Trash_17</dc:creator>
+      <category>Privacy</category>
+      <description>Systemd(?) revealing system password in plain text after timeout</description>
+      <content:encoded><![CDATA[<p><a href="https://streamable.com/pocc3t">streamable.com</a></p>
+<p><a href="https://www.reddit.com/r/linux/comments/1yueo87/systemd_revealing_system_password_in_plain_text/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>NVIDIA Develops Open-Source VA-API Driver Built Atop Vulkan Video</title>
+      <link>https://www.reddit.com/r/linux/comments/1yxouz3/nvidia_develops_opensource_vaapi_driver_built/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/linux/comments/1yxouz3/nvidia_develops_opensource_vaapi_driver_built/</guid>
+      <comments>https://www.reddit.com/r/linux/comments/1yxouz3/nvidia_develops_opensource_vaapi_driver_built/</comments>
+      <pubDate>Wed, 30 Dec 2026 23:37:42 +0000</pubDate>
+      <dc:creator>u/sensitivecrocodile</dc:creator>
+      <category>Software Release</category>
+      <description>NVIDIA Develops Open-Source VA-API Driver Built Atop Vulkan Video</description>
+      <content:encoded><![CDATA[<p><a href="https://www.phoronix.com/news/NVIDIA-VA-API-On-Vulkan">phoronix.com</a></p>
+<p><a href="https://www.reddit.com/r/linux/comments/1yxouz3/nvidia_develops_opensource_vaapi_driver_built/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

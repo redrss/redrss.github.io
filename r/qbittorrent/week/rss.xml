@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/qBittorrent: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/qBittorrent/top/?t=week</link>
+    <description>The highest-scoring posts on r/qBittorrent over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/qBittorrent</category>
+    <lastBuildDate>Fri, 01 Jan 2027 21:01:00 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/qbittorrent/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Why doesn't qBittorrent update automatically?</title>
+      <link>https://www.reddit.com/r/qBittorrent/comments/1yuxnzd/why_doesnt_qbittorrent_update_automatically/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/qBittorrent/comments/1yuxnzd/why_doesnt_qbittorrent_update_automatically/</guid>
+      <comments>https://www.reddit.com/r/qBittorrent/comments/1yuxnzd/why_doesnt_qbittorrent_update_automatically/</comments>
+      <pubDate>Sun, 27 Dec 2026 17:22:01 +0000</pubDate>
+      <dc:creator>u/MidnightRose616</dc:creator>
+      <category>Install &amp; Updates</category>
+      <description>Get the new update jumpscare then feel like a caveman going to the website, download the latest version and install over the older version, then delete the installer, It's almost 2027 and this hasn't been fixed?</description>
+      <content:encoded><![CDATA[<p>Get the new update jumpscare then feel like a caveman going to the website, download the latest version and install over the older version, then delete the installer, It&#x27;s almost 2027 and this hasn&#x27;t been fixed?</p>
+<p><a href="https://www.reddit.com/r/qBittorrent/comments/1yuxnzd/why_doesnt_qbittorrent_update_automatically/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I made Lunair — light and dark themes for qBittorrent on macOS</title>
+      <link>https://www.reddit.com/r/qBittorrent/comments/1yuu7vw/i_made_lunair_light_and_dark_themes_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/qBittorrent/comments/1yuu7vw/i_made_lunair_light_and_dark_themes_for/</guid>
+      <comments>https://www.reddit.com/r/qBittorrent/comments/1yuu7vw/i_made_lunair_light_and_dark_themes_for/</comments>
+      <pubDate>Sun, 27 Dec 2026 14:53:53 +0000</pubDate>
+      <dc:creator>u/xsupp</dc:creator>
+      <category>Tool / Project</category>
+      <description>I made Lunair — light and dark themes for qBittorrent on macOS</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/i-made-lunair-light-and-dark-themes-for-qbittorrent-on-macos-v0-l3clw9qc84ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=b728f107538cfbd5b065a672b8181b5e938881d8" alt="I made Lunair — light and dark themes for qBittorrent on macOS"></p>
+<p><a href="https://www.reddit.com/r/qBittorrent/comments/1yuu7vw/i_made_lunair_light_and_dark_themes_for/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/i-made-lunair-light-and-dark-themes-for-qbittorrent-on-macos-v0-l3clw9qc84ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=b728f107538cfbd5b065a672b8181b5e938881d8" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/i-made-lunair-light-and-dark-themes-for-qbittorrent-on-macos-v0-l3clw9qc84ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=b728f107538cfbd5b065a672b8181b5e938881d8" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/i-made-lunair-light-and-dark-themes-for-qbittorrent-on-macos-v0-l3clw9qc84ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=b728f107538cfbd5b065a672b8181b5e938881d8"/>
+    </item>
+    <item>
+      <title>[SOLVED] qBittorrent freezing exactly 15 minutes after launch (Windows 10)</title>
+      <link>https://www.reddit.com/r/qBittorrent/comments/1yu481f/solved_qbittorrent_freezing_exactly_15_minutes/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/qBittorrent/comments/1yu481f/solved_qbittorrent_freezing_exactly_15_minutes/</guid>
+      <comments>https://www.reddit.com/r/qBittorrent/comments/1yu481f/solved_qbittorrent_freezing_exactly_15_minutes/</comments>
+      <pubDate>Sat, 26 Dec 2026 16:28:23 +0000</pubDate>
+      <dc:creator>u/Pooch76</dc:creator>
+      <description>Sharing this in case it helps someone else. qBittorrent suddenly started freezing, forcing me to kill it via task manager. i found it was exactly 15 minutes after launching, even with zero torrents loaded. It also wouldn't terminate properly when exiting. Updating &amp; rebooting didn't help.
+
+I discovered that the default "save statistics interval" is 15 minutes. Changing it to three minutes caused it to freeze after exactly three minutes, confirming the trigger.
+
+The fix (aside from disabling that setting altogether):
+
+- Completely terminate qBittorrent
+
+- go to %APPDATA%\qBittorrent (you might see a bunch of qBittorrent-data.ini.lock files for each time you had to kill it)
+
+- rename qBittorrent-data.ini to qBittorrent-data.ini.bak.
+
+Relaunch qBittorrent.
+
+This resets lifetime transfer statistics while preserving your preferences. Hopefully this saves someone else some troubleshooting time!</description>
+      <content:encoded><![CDATA[<p>Sharing this in case it helps someone else. qBittorrent suddenly started freezing, forcing me to kill it via task manager. i found it was exactly 15 minutes after launching, even with zero torrents loaded. It also wouldn&#x27;t terminate properly when exiting. Updating &amp; rebooting didn&#x27;t help.</p>
+<p>I discovered that the default &quot;save statistics interval&quot; is 15 minutes. Changing it to three minutes caused it to freeze after exactly three minutes, confirming the trigger.</p>
+<p>The fix (aside from disabling that setting altogether):</p>
+<p>- Completely terminate qBittorrent</p>
+<p>- go to %APPDATA%\qBittorrent (you might see a bunch of qBittorrent-data.ini.lock files for each time you had to kill it)</p>
+<p>- rename qBittorrent-data.ini to qBittorrent-data.ini.bak.</p>
+<p>Relaunch qBittorrent.</p>
+<p>This resets lifetime transfer statistics while preserving your preferences. Hopefully this saves someone else some troubleshooting time!</p>
+<p><a href="https://www.reddit.com/r/qBittorrent/comments/1yu481f/solved_qbittorrent_freezing_exactly_15_minutes/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>qBittorrent + gluetun working in docker</title>
+      <link>https://www.reddit.com/r/qBittorrent/comments/1yui945/qbittorrent_gluetun_working_in_docker/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/qBittorrent/comments/1yui945/qbittorrent_gluetun_working_in_docker/</guid>
+      <comments>https://www.reddit.com/r/qBittorrent/comments/1yui945/qbittorrent_gluetun_working_in_docker/</comments>
+      <pubDate>Sun, 27 Dec 2026 03:28:04 +0000</pubDate>
+      <dc:creator>u/djandiek</dc:creator>
+      <category>Solved</category>
+      <description>Hi All,
+
+I thought I'd post this here as I finally got my gluetun + qBittorrent setup working with auto restart when the VPN connection is lost. I also added a delay startup script to delay qbittorrent until gluetun has a valid connection. Make sure to change the timezone, VPN settings, ports and volumes where necessary.
+
+Also, in the qBittorrent Advanced settings tab, make sure that Network interface is set to tun0 so that qbittorrent only connects though the VPN.
+
+services:
+  gluetun:
+    image: qmcgaw/gluetun:latest
+    container_name: gluetun
+    cap_add:
+      - NET_ADMIN
+    ports:
+      - 18181:18181   # WebUI port
+      - 6881:6881/tcp   # Torrent TCP
+      - 6881:6881/udp   # Torrent UDP
+    environment:
+      - TZ=&lt;Your Timezone&gt;
+      - VPN_SERVICE_PROVIDER=surfshark
+      - VPN_TYPE=openvpn
+      - OPENVPN_USER=&lt;username&gt;
+      - OPENVPN_PASSWORD=&lt;password&gt;
+      - SERVER_COUNTRIES=Australia
+      - DNS_UPSTREAM_RESOLVERS="cloudflare security"
+      - BLOCK_SURVEILLANCE=on
+      - UPDATER_PERIOD=24h
+      - UPDATER_MIN_RATIO=0.5
+    volumes:
+      - /volume1/Docker/gluetun:/gluetun
+    labels:
+      - autoheal=true
+    healthcheck:
+      test: ["CMD", "/gluetun-entrypoint", "healthcheck"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+    restart: unless-stopped
+
+
+  qbittorrent:
+    image: lscr.io/linuxserver/qbittorrent:latest
+    container_name: qbittorrent
+    environment:
+      - PUID=1000
+      - PGID=100
+      - UMASK=002
+      - TZ=Asia/Kuala_Lumpur
+      - WEBUI_PORT=18181
+      - TORRENTING_PORT=6881
+    network_mode: "service:gluetun"
+    depends_on:
+      gluetun:
+        condition: service_healthy
+    volumes:
+      - /volume1/Docker/qBittorrent/config:/config
+      - /volume2/Download:/downloads #optional
+      - /volume1/Docker/qBittorrent/custom-cont-init.d:/custom-cont-init.d:ro
+    labels:
+      - autoheal=true
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost:18181 &gt;/dev/null &amp;&amp; curl -fsS https://ipinfo.io &gt;/dev/null || exit 1"]
+      interval: 10m
+      timeout: 15s
+      retries: 3
+      start_period: 60s
+    restart: unless-stopped
+
+
+  autoheal:
+    image: willfarrell/autoheal:latest
+    container_name: autoheal
+    environment:
+      - AUTOHEAL_CONTAINER_LABEL=autoheal
+      - AUTOHEAL_INTERVAL=30
+      - AUTOHEAL_START_PERIOD=60
+      - DOCKER_SOCK=/var/run/docker.sock
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    restart: unless-stopped
+
+#!/bin/sh
+
+URL="https://ipify.org/"
+
+INTERVAL=10s
+TIMEOUT=6h
+
+timeout ${TIMEOUT} sh -c '
+    target="$1"
+    interval="$2"
+    idx=1
+    # Keep checking the URL response until we get a clean response
+
+    while true; do
+      STATUS=$(curl -s -o /dev/null -w "%{http_code}" "$target")
+      if [[ "$STATUS" =~ ^[23][0-9]{2}$ ]]; then
+          echo "Received status $STATUS!"
+          break
+      fi
+      echo "Got $STATUS, waiting for 2xx or 3xx... Retry in ${interval} (Attempt ${idx})"
+      idx=$((idx + 1))
+      sleep "$interval"
+    done
+ ' _ "$URL" "$INTERVAL" || { echo "Timed out!"; exit 1; }
+
+echo "Endpoint is up!"</description>
+      <content:encoded><![CDATA[<p>Hi All,</p>
+<p>I thought I&#x27;d post this here as I finally got my gluetun + qBittorrent setup working with auto restart when the VPN connection is lost. I also added a delay startup script to delay qbittorrent until gluetun has a valid connection. Make sure to change the timezone, VPN settings, ports and volumes where necessary.</p>
+<p>Also, in the qBittorrent Advanced settings tab, make sure that Network interface is set to tun0 so that qbittorrent only connects though the VPN.</p>
+<p>services:
+  gluetun:
+    image: qmcgaw/gluetun:latest
+    container_name: gluetun
+    cap_add:
+      - NET_ADMIN
+    ports:
+      - 18181:18181   # WebUI port
+      - 6881:6881/tcp   # Torrent TCP
+      - 6881:6881/udp   # Torrent UDP
+    environment:
+      - TZ=&lt;Your Timezone&gt;
+      - VPN_SERVICE_PROVIDER=surfshark
+      - VPN_TYPE=openvpn
+      - OPENVPN_USER=&lt;username&gt;
+      - OPENVPN_PASSWORD=&lt;password&gt;
+      - SERVER_COUNTRIES=Australia
+      - DNS_UPSTREAM_RESOLVERS=&quot;cloudflare security&quot;
+      - BLOCK_SURVEILLANCE=on
+      - UPDATER_PERIOD=24h
+      - UPDATER_MIN_RATIO=0.5
+    volumes:
+      - /volume1/Docker/gluetun:/gluetun
+    labels:
+      - autoheal=true
+    healthcheck:
+      test: [&quot;CMD&quot;, &quot;/gluetun-entrypoint&quot;, &quot;healthcheck&quot;]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+    restart: unless-stopped</p>
+<p>qbittorrent:
+    image: lscr.io/linuxserver/qbittorrent:latest
+    container_name: qbittorrent
+    environment:
+      - PUID=1000
+      - PGID=100
+      - UMASK=002
+      - TZ=Asia/Kuala_Lumpur
+      - WEBUI_PORT=18181
+      - TORRENTING_PORT=6881
+    network_mode: &quot;service:gluetun&quot;
+    depends_on:
+      gluetun:
+        condition: service_healthy
+    volumes:
+      - /volume1/Docker/qBittorrent/config:/config
+      - /volume2/Download:/downloads #optional
+      - /volume1/Docker/qBittorrent/custom-cont-init.d:/custom-cont-init.d:ro
+    labels:
+      - autoheal=true
+    healthcheck:
+      test: [&quot;CMD-SHELL&quot;, &quot;curl -fsS http://localhost:18181 &gt;/dev/null &amp;&amp; curl -fsS https://ipinfo.io &gt;/dev/null || exit 1&quot;]
+      interval: 10m
+      timeout: 15s
+      retries: 3
+      start_period: 60s
+    restart: unless-stopped</p>
+<p>autoheal:
+    image: willfarrell/autoheal:latest
+    container_name: autoheal
+    environment:
+      - AUTOHEAL_CONTAINER_LABEL=autoheal
+      - AUTOHEAL_INTERVAL=30
+      - AUTOHEAL_START_PERIOD=60
+      - DOCKER_SOCK=/var/run/docker.sock
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    restart: unless-stopped</p>
+<p>#!/bin/sh</p>
+<p>URL=&quot;https://ipify.org/&quot;</p>
+<p>INTERVAL=10s
+TIMEOUT=6h</p>
+<p>timeout ${TIMEOUT} sh -c &#x27;
+    target=&quot;$1&quot;
+    interval=&quot;$2&quot;
+    idx=1
+    # Keep checking the URL response until we get a clean response</p>
+<p>while true; do
+      STATUS=$(curl -s -o /dev/null -w &quot;%{http_code}&quot; &quot;$target&quot;)
+      if [[ &quot;$STATUS&quot; =~ ^[23][0-9]{2}$ ]]; then
+          echo &quot;Received status $STATUS!&quot;
+          break
+      fi
+      echo &quot;Got $STATUS, waiting for 2xx or 3xx... Retry in ${interval} (Attempt ${idx})&quot;
+      idx=$((idx + 1))
+      sleep &quot;$interval&quot;
+    done
+ &#x27; _ &quot;$URL&quot; &quot;$INTERVAL&quot; || { echo &quot;Timed out!&quot;; exit 1; }</p>
+<p>echo &quot;Endpoint is up!&quot;</p>
+<p><a href="https://www.reddit.com/r/qBittorrent/comments/1yui945/qbittorrent_gluetun_working_in_docker/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Libtorrent 2.1.x 12/24/26 update.</title>
+      <link>https://www.reddit.com/r/qBittorrent/comments/1yub2gn/libtorrent_21x_122426_update/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/qBittorrent/comments/1yub2gn/libtorrent_21x_122426_update/</guid>
+      <comments>https://www.reddit.com/r/qBittorrent/comments/1yub2gn/libtorrent_21x_122426_update/</comments>
+      <pubDate>Sat, 26 Dec 2026 21:31:08 +0000</pubDate>
+      <dc:creator>u/OddRobotics</dc:creator>
+      <description>Are the seeding issues for heavy seeders fixed in this new update? any confirmation? they state it's supposed to be fixed. just wondering before i upgrade</description>
+      <content:encoded><![CDATA[<p>Are the seeding issues for heavy seeders fixed in this new update? any confirmation? they state it&#x27;s supposed to be fixed. just wondering before i upgrade</p>
+<p><a href="https://www.reddit.com/r/qBittorrent/comments/1yub2gn/libtorrent_21x_122426_update/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I updated the pok theme by superpok for v5.x</title>
+      <link>https://www.reddit.com/r/qBittorrent/comments/1yu37a9/i_updated_the_pok_theme_by_superpok_for_v5x/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/qBittorrent/comments/1yu37a9/i_updated_the_pok_theme_by_superpok_for_v5x/</guid>
+      <comments>https://www.reddit.com/r/qBittorrent/comments/1yu37a9/i_updated_the_pok_theme_by_superpok_for_v5x/</comments>
+      <pubDate>Sat, 26 Dec 2026 15:42:56 +0000</pubDate>
+      <dc:creator>u/Inprobamur</dc:creator>
+      <category>Tool / Project</category>
+      <description>I updated the pok theme by superpok for v5.x</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/SmaugTD/qbittorrent-theme-pok-v5.x-update">github.com</a></p>
+<p><a href="https://www.reddit.com/r/qBittorrent/comments/1yu37a9/i_updated_the_pok_theme_by_superpok_for_v5x/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Unable to search on qbitorrent after updating to 5.3.2 (Macbook)</title>
+      <link>https://www.reddit.com/r/qBittorrent/comments/1yxdiqw/unable_to_search_on_qbitorrent_after_updating_to/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/qBittorrent/comments/1yxdiqw/unable_to_search_on_qbitorrent_after_updating_to/</guid>
+      <comments>https://www.reddit.com/r/qBittorrent/comments/1yxdiqw/unable_to_search_on_qbitorrent_after_updating_to/</comments>
+      <pubDate>Wed, 30 Dec 2026 15:50:52 +0000</pubDate>
+      <dc:creator>u/throwmetom</dc:creator>
+      <description>I have redownloaded the latest version of python and checked for updates for my search plugins and they are all fine, can anyone help?</description>
+      <content:encoded><![CDATA[<p>I have redownloaded the latest version of python and checked for updates for my search plugins and they are all fine, can anyone help?</p>
+<p><a href="https://www.reddit.com/r/qBittorrent/comments/1yxdiqw/unable_to_search_on_qbitorrent_after_updating_to/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Newest Qbit 5.3.2 caused seizing issues with Proton VPN - resolved by downgrading to old version</title>
+      <link>https://www.reddit.com/r/qBittorrent/comments/1yyw113/newest_qbit_532_caused_seizing_issues_with_proton/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/qBittorrent/comments/1yyw113/newest_qbit_532_caused_seizing_issues_with_proton/</guid>
+      <comments>https://www.reddit.com/r/qBittorrent/comments/1yyw113/newest_qbit_532_caused_seizing_issues_with_proton/</comments>
+      <pubDate>Fri, 01 Jan 2027 14:50:15 +0000</pubDate>
+      <dc:creator>u/Little_Star_114</dc:creator>
+      <category>Solved</category>
+      <description>I was away for 3 days and when I got home I decided to launch Proton VPN (latest version) and Qbit. When I launched Qbit it stated a newer version is available. And of course I always update to latest. Well all of the sudden PVPN would drop Active Port and then seize my Internet connection. Internet would not work - and Qbit DL/ULs would just slowly decay to zero MiB/S. So the only thing that changed was updating Qbit. It's been a day since I upgraded and had this issue. So I downgraded to older version 5.2.3 and wouldn't you know - things with PVPN seem to have been resolved. 1-2 hours of Qbit 5.2.3 and PVPN and internet activity are going strong. Where as it would take 5-10 minutes on 5.3.2 to freeze the internet - now going strong.
+
+I hadn't changed any settings - just downloaded and overwrote older version and launched.
+
+Proton CS was good to respond to my bud report - and stated they felt it was a DDOS issue - that PVPN sensed that incoming traffic was an attack or attempt to overload my connection. So Qbit CS can you explain the difference between 5.2.3 and the newer 5.3.2 that would cause this issue? Again no changes on my end - same settings - just overwrote older version and launched.</description>
+      <content:encoded><![CDATA[<p>I was away for 3 days and when I got home I decided to launch Proton VPN (latest version) and Qbit. When I launched Qbit it stated a newer version is available. And of course I always update to latest. Well all of the sudden PVPN would drop Active Port and then seize my Internet connection. Internet would not work - and Qbit DL/ULs would just slowly decay to zero MiB/S. So the only thing that changed was updating Qbit. It&#x27;s been a day since I upgraded and had this issue. So I downgraded to older version 5.2.3 and wouldn&#x27;t you know - things with PVPN seem to have been resolved. 1-2 hours of Qbit 5.2.3 and PVPN and internet activity are going strong. Where as it would take 5-10 minutes on 5.3.2 to freeze the internet - now going strong.</p>
+<p>I hadn&#x27;t changed any settings - just downloaded and overwrote older version and launched.</p>
+<p>Proton CS was good to respond to my bud report - and stated they felt it was a DDOS issue - that PVPN sensed that incoming traffic was an attack or attempt to overload my connection. So Qbit CS can you explain the difference between 5.2.3 and the newer 5.3.2 that would cause this issue? Again no changes on my end - same settings - just overwrote older version and launched.</p>
+<p><a href="https://www.reddit.com/r/qBittorrent/comments/1yyw113/newest_qbit_532_caused_seizing_issues_with_proton/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Seeding without a vpn</title>
+      <link>https://www.reddit.com/r/qBittorrent/comments/1ywxvk0/seeding_without_a_vpn/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/qBittorrent/comments/1ywxvk0/seeding_without_a_vpn/</guid>
+      <comments>https://www.reddit.com/r/qBittorrent/comments/1ywxvk0/seeding_without_a_vpn/</comments>
+      <pubDate>Wed, 30 Dec 2026 01:58:26 +0000</pubDate>
+      <dc:creator>u/Tasty_Importance876</dc:creator>
+      <category>Discussion</category>
+      <description>About two weeks ago, I downloaded the GTA torrent and left it downloading overnight. However, I’m new to torrenting, so I didn’t know that it would automatically start seeding afterward. I turned off my VPN, and it turns out I ended up seeding for about an hour without a vpn.How likely is it that I’ll have to pay something?</description>
+      <content:encoded><![CDATA[<p>About two weeks ago, I downloaded the GTA torrent and left it downloading overnight. However, I’m new to torrenting, so I didn’t know that it would automatically start seeding afterward. I turned off my VPN, and it turns out I ended up seeding for about an hour without a vpn.How likely is it that I’ll have to pay something?</p>
+<p><a href="https://www.reddit.com/r/qBittorrent/comments/1ywxvk0/seeding_without_a_vpn/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>qBittorrent on Mac stuck downloading metadata: 0 peers and DHT nodes</title>
+      <link>https://www.reddit.com/r/qBittorrent/comments/1yxte3t/qbittorrent_on_mac_stuck_downloading_metadata_0/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/qBittorrent/comments/1yxte3t/qbittorrent_on_mac_stuck_downloading_metadata_0/</guid>
+      <comments>https://www.reddit.com/r/qBittorrent/comments/1yxte3t/qbittorrent_on_mac_stuck_downloading_metadata_0/</comments>
+      <pubDate>Thu, 31 Dec 2026 03:10:05 +0000</pubDate>
+      <dc:creator>u/Longjumping_Fun9023</dc:creator>
+      <category>Connectivity</category>
+      <description>I’ve never managed to get a torrent downloading in qBittorrent on this Mac. I’ve just updated from 5.2.3 to 5.3.2, running macOS 26.7.3 on Apple Silicon.
+
+Search works after updating the search plugins, but the download stays at “Downloading metadata”, 0 B, zero seeds and zero peers. DHT shows 0 nodes. Trackers show “timed out”, “unreachable” or “host not found”.
+
+It failed on hotel Wi-Fi, and switching to my phone hotspot hasn’t helped either. I’ve added an official Debian torrent as a control, but haven’t verified an active test with it yet.
+
+What settings or logs should I check first to distinguish a network restriction from a qBittorrent setup problem?</description>
+      <content:encoded><![CDATA[<p>I’ve never managed to get a torrent downloading in qBittorrent on this Mac. I’ve just updated from 5.2.3 to 5.3.2, running macOS 26.7.3 on Apple Silicon.</p>
+<p>Search works after updating the search plugins, but the download stays at “Downloading metadata”, 0 B, zero seeds and zero peers. DHT shows 0 nodes. Trackers show “timed out”, “unreachable” or “host not found”.</p>
+<p>It failed on hotel Wi-Fi, and switching to my phone hotspot hasn’t helped either. I’ve added an official Debian torrent as a control, but haven’t verified an active test with it yet.</p>
+<p>What settings or logs should I check first to distinguish a network restriction from a qBittorrent setup problem?</p>
+<p><a href="https://www.reddit.com/r/qBittorrent/comments/1yxte3t/qbittorrent_on_mac_stuck_downloading_metadata_0/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

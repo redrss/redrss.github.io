@@ -1,0 +1,422 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/StremioAddons: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/StremioAddons/top/?t=week</link>
+    <description>The highest-scoring posts on r/StremioAddons over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/StremioAddons</category>
+    <lastBuildDate>Fri, 01 Jan 2027 23:52:17 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/stremioaddons/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[UPDATE] Recommendr V2, a Netflix-style recommendation system for Stremio, new model and new features</title>
+      <link>https://www.reddit.com/r/StremioAddons/comments/1ywv2l6/update_recommendr_v2_a_netflixstyle/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/StremioAddons/comments/1ywv2l6/update_recommendr_v2_a_netflixstyle/</guid>
+      <comments>https://www.reddit.com/r/StremioAddons/comments/1ywv2l6/update_recommendr_v2_a_netflixstyle/</comments>
+      <pubDate>Tue, 29 Dec 2026 23:50:51 +0000</pubDate>
+      <dc:creator>u/LizaineIPTV</dc:creator>
+      <category>Addon Announcement</category>
+      <description>[UPDATE] Recommendr V2, a Netflix-style recommendation system for Stremio, new model and new features</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/update-recommendr-v2-a-netflix-style-recommendation-system-v0-cGlrZGQxaTM2bGFpMWslEVRhGkp-ASUAr05d0SahNNy2OQaxtI5XjU-mWiYc.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=ad3d6b660fb5f3429b27f28d5bae6774405ed848" alt="[UPDATE] Recommendr V2, a Netflix-style recommendation system for Stremio, new model and new features"></p>
+<p><a href="https://www.reddit.com/r/StremioAddons/comments/1ywv2l6/update_recommendr_v2_a_netflixstyle/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/update-recommendr-v2-a-netflix-style-recommendation-system-v0-cGlrZGQxaTM2bGFpMWslEVRhGkp-ASUAr05d0SahNNy2OQaxtI5XjU-mWiYc.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=ad3d6b660fb5f3429b27f28d5bae6774405ed848" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/update-recommendr-v2-a-netflix-style-recommendation-system-v0-cGlrZGQxaTM2bGFpMWslEVRhGkp-ASUAr05d0SahNNy2OQaxtI5XjU-mWiYc.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=ad3d6b660fb5f3429b27f28d5bae6774405ed848" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/update-recommendr-v2-a-netflix-style-recommendation-system-v0-cGlrZGQxaTM2bGFpMWslEVRhGkp-ASUAr05d0SahNNy2OQaxtI5XjU-mWiYc.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=ad3d6b660fb5f3429b27f28d5bae6774405ed848"/>
+    </item>
+    <item>
+      <title>No, using Stremio doesn't mean you're affected by the EZTV hack</title>
+      <link>https://www.reddit.com/r/StremioAddons/comments/1yusytk/no_using_stremio_doesnt_mean_youre_affected_by/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/StremioAddons/comments/1yusytk/no_using_stremio_doesnt_mean_youre_affected_by/</guid>
+      <comments>https://www.reddit.com/r/StremioAddons/comments/1yusytk/no_using_stremio_doesnt_mean_youre_affected_by/</comments>
+      <pubDate>Sun, 27 Dec 2026 13:55:24 +0000</pubDate>
+      <dc:creator>u/midnightignite</dc:creator>
+      <category>Miscellaneous</category>
+      <description>Been seeing a lot of inaccurate info spreading around that if you use Stremio you are affected by the EZTV hack. You're not.
+
+EZTV's magnet/torrent links simply got swapped to a different infohash, one that leads to a ZIP with malware in it instead of the episode. That does nothing unless you open it and run it yourself. Stremio and other related apps don't run files, they just try to play video, as there's no video in the torrent it fails to load. That's it.
+
+To further my point, I went ahead and reviewed Stremio's server source (server.js). Simply put, if the addon doesn't say which file to play, Stremio falls back to looking for one of these file types. Feel free to check this yourself should you have any doubts.
+
+/\.(mkv|avi|mp4|wmv|vp8|mov|mpg|ts|m3u8|webm|flac|mp3|wav|wma|aac|ogg)$/i
+
+If there's nothing it can play, you just get a 404 with the returned error;
+
+Torrent does not contain file with index -1
+
+Even if the addon does point Stremio straight at the ZIP, it just gets passed along to the video player, which has no clue what to do with it. At no point does anything run it, ever...
+
+The original torrents are still safe. Every torrent has an infohash, basically a unique fingerprint of what's in it, as such you cannot change the files without ending up with a different hash. All they did was swap the links on EZTV itself, the torrents were never touched.
+
+Debrid or no debrid, you won't get infected from this just by using Stremio ; don't fall for the scare tactics.</description>
+      <content:encoded><![CDATA[<p>Been seeing a lot of inaccurate info spreading around that if you use Stremio you are affected by the EZTV hack. You&#x27;re not.</p>
+<p>EZTV&#x27;s magnet/torrent links simply got swapped to a different infohash, one that leads to a ZIP with malware in it instead of the episode. That does nothing unless you open it and run it yourself. Stremio and other related apps don&#x27;t run files, they just try to play video, as there&#x27;s no video in the torrent it fails to load. That&#x27;s it.</p>
+<p>To further my point, I went ahead and reviewed Stremio&#x27;s server source (server.js). Simply put, if the addon doesn&#x27;t say which file to play, Stremio falls back to looking for one of these file types. Feel free to check this yourself should you have any doubts.</p>
+<p>/\.(mkv|avi|mp4|wmv|vp8|mov|mpg|ts|m3u8|webm|flac|mp3|wav|wma|aac|ogg)$/i</p>
+<p>If there&#x27;s nothing it can play, you just get a 404 with the returned error;</p>
+<p>Torrent does not contain file with index -1</p>
+<p>Even if the addon does point Stremio straight at the ZIP, it just gets passed along to the video player, which has no clue what to do with it. At no point does anything run it, ever...</p>
+<p>The original torrents are still safe. Every torrent has an infohash, basically a unique fingerprint of what&#x27;s in it, as such you cannot change the files without ending up with a different hash. All they did was swap the links on EZTV itself, the torrents were never touched.</p>
+<p>Debrid or no debrid, you won&#x27;t get infected from this just by using Stremio ; don&#x27;t fall for the scare tactics.</p>
+<p><a href="https://www.reddit.com/r/StremioAddons/comments/1yusytk/no_using_stremio_doesnt_mean_youre_affected_by/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Sports Streaming Service</title>
+      <link>https://www.reddit.com/r/StremioAddons/comments/1yvgbxe/sports_streaming_service/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/StremioAddons/comments/1yvgbxe/sports_streaming_service/</guid>
+      <comments>https://www.reddit.com/r/StremioAddons/comments/1yvgbxe/sports_streaming_service/</comments>
+      <pubDate>Mon, 28 Dec 2026 08:18:54 +0000</pubDate>
+      <dc:creator>u/holy_maccaroni</dc:creator>
+      <category>Help needed</category>
+      <description>Hi,
+
+someone posted something about a sport streaming service for a few bucks a couple of days ago, but I can't find the post anymore through search. Could someone please point me in the right direction?</description>
+      <content:encoded><![CDATA[<p>Hi,</p>
+<p>someone posted something about a sport streaming service for a few bucks a couple of days ago, but I can&#x27;t find the post anymore through search. Could someone please point me in the right direction?</p>
+<p><a href="https://www.reddit.com/r/StremioAddons/comments/1yvgbxe/sports_streaming_service/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>More long-awaited features released to end the year!</title>
+      <link>https://www.reddit.com/r/StremioAddons/comments/1yy7dy5/more_longawaited_features_released_to_end_the_year/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/StremioAddons/comments/1yy7dy5/more_longawaited_features_released_to_end_the_year/</guid>
+      <comments>https://www.reddit.com/r/StremioAddons/comments/1yy7dy5/more_longawaited_features_released_to_end_the_year/</comments>
+      <pubDate>Thu, 31 Dec 2026 16:01:57 +0000</pubDate>
+      <dc:creator>u/Sleeyax1</dc:creator>
+      <category>Community Project Announcement</category>
+      <description>More long-awaited features released to end the year!</description>
+      <content:encoded><![CDATA[<p><a href="https://docs.stremio-addons.net/blog/2026-12-31-language-filters-addon-reports-and-more">docs.stremio-addons.net</a></p>
+<p><a href="https://www.reddit.com/r/StremioAddons/comments/1yy7dy5/more_longawaited_features_released_to_end_the_year/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>This is for my nordic fellows, any source for nordic (Swe,Nor,Den primary) shows?</title>
+      <link>https://www.reddit.com/r/StremioAddons/comments/1yuojrh/this_is_for_my_nordic_fellows_any_source_for/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/StremioAddons/comments/1yuojrh/this_is_for_my_nordic_fellows_any_source_for/</guid>
+      <comments>https://www.reddit.com/r/StremioAddons/comments/1yuojrh/this_is_for_my_nordic_fellows_any_source_for/</comments>
+      <pubDate>Sun, 27 Dec 2026 09:37:51 +0000</pubDate>
+      <dc:creator>u/Moos3-2</dc:creator>
+      <category>Question</category>
+      <description>Im looking for a good source (not private tracker) for nordic shows. So far ive found none. Hoping anyone know here if there is one for stremio perhaps?
+
+Thanks in advance even if there are none.</description>
+      <content:encoded><![CDATA[<p>Im looking for a good source (not private tracker) for nordic shows. So far ive found none. Hoping anyone know here if there is one for stremio perhaps?</p>
+<p>Thanks in advance even if there are none.</p>
+<p><a href="https://www.reddit.com/r/StremioAddons/comments/1yuojrh/this_is_for_my_nordic_fellows_any_source_for/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Stremio Community Subtitles - v0.9.5</title>
+      <link>https://www.reddit.com/r/StremioAddons/comments/1yviv7s/stremio_community_subtitles_v095/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/StremioAddons/comments/1yviv7s/stremio_community_subtitles_v095/</guid>
+      <comments>https://www.reddit.com/r/StremioAddons/comments/1yviv7s/stremio_community_subtitles_v095/</comments>
+      <pubDate>Mon, 28 Dec 2026 10:57:00 +0000</pubDate>
+      <dc:creator>u/skoruppa</dc:creator>
+      <category>Addon Announcement (Built by AI)</category>
+      <description>First of all - sorry for the silence! The last announcement was about 0.6.0, almost a year ago. The addon was getting updates the whole time, I just never got around to writing about them &gt;&lt;
+
+So this one covers everything since then, up to version 0.9
+
+🎨 Completely new look
+
+Every page is redesigned, and it finally works well on phones
+
+Every page is redesigned, and it finally works well on phones
+
+Light, dark and system themes
+
+Light, dark and system themes
+
+You can clearly see which subtitles are selected, where they come from, and if they were picked automatically or by you
+
+You can clearly see which subtitles are selected, where they come from, and if they were picked automatically or by you
+
+📤 New upload page
+
+Search for a movie, series or anime by title, no more hunting for IDs
+
+Search for a movie, series or anime by title, no more hunting for IDs
+
+Upload a whole season at once - as a ZIP, a RAR or just a bunch of files. Episodes are matched automatically and you can correct them by hand
+
+Upload a whole season at once - as a ZIP, a RAR or just a bunch of files. Episodes are matched automatically and you can correct them by hand
+
+Encoding is detected for you
+
+Encoding is detected for you
+
+🍥 Much better anime support
+
+Long series are now searched by both the continuous and the season numbering, so there are a lot more results
+
+Long series are now searched by both the continuous and the season numbering, so there are a lot more results
+
+Subtitles for the wrong episode are filtered out
+
+Subtitles for the wrong episode are filtered out
+
+Community subtitles are shared between Kitsu, MyAnimeList and IMDb IDs
+
+Community subtitles are shared between Kitsu, MyAnimeList and IMDb IDs
+
+🔌 Providers
+
+Two new ones: TheSubtitleDB (no account needed) and Subs.ro
+
+Two new ones: TheSubtitleDB (no account needed) and Subs.ro
+
+You can pause a provider without disconnecting it
+
+You can pause a provider without disconnecting it
+
+Slow providers no longer block the whole list
+
+Slow providers no longer block the whole list
+
+⚙️ New options
+
+Return all found subtitles to the player, not only the best match
+
+Return all found subtitles to the player, not only the best match
+
+Ignore AI-translated subtitles
+
+Ignore AI-translated subtitles
+
+Prioritize forced subtitles
+
+Prioritize forced subtitles
+
+Download the selected subtitles straight from the website
+
+Download the selected subtitles straight from the website
+
+And also:
+
+The website is available in 16 languages
+
+The website is available in 16 languages
+
+New subtitle languages: Pashto, Sinhala, Mongolian, Bosnian and Malayalam
+
+New subtitle languages: Pashto, Sinhala, Mongolian, Bosnian and Malayalam
+
+TVDB IDs are supported
+
+TVDB IDs are supported
+
+Faster pages, subtitle lists and downloads
+
+Faster pages, subtitle lists and downloads
+
+For self-hosters: a ready Docker image and an option to turn off registration
+
+For self-hosters: a ready Docker image and an option to turn off registration
+
+⚠️ If you use SubDL, take a look at your account settings. Some API keys have stopped working, and until now the addon didn't tell you about it. Now it does.
+
+Stremio on mobile, TV, and VR cannot load external subtitle files. This addon solves that - and does much more
+
+With Stremio Community Subtitles, you can:
+
+Upload subtitles for the video you're watching or are about to watch
+
+Upload subtitles for the video you're watching or are about to watch
+
+Use them instantly on web, mobile, TV, VR, and desktop
+
+Use them instantly on web, mobile, TV, VR, and desktop
+
+Access subtitles uploaded by other users
+
+Access subtitles uploaded by other users
+
+Connect to OpenSubtitles.com, SubDL, Subsource, Subs.ro, Napisy24 and TheSubtitleDB
+
+Connect to OpenSubtitles.com, SubDL, Subsource, Subs.ro, Napisy24 and TheSubtitleDB
+
+Manually pick the correct subtitles from any provider
+
+Manually pick the correct subtitles from any provider
+
+Link subtitles to a specific video version so future users get the correct one automatically
+
+Link subtitles to a specific video version so future users get the correct one automatically
+
+🌐 Website: https://stremio-community-subtitles.top 💻 Source Code: https://github.com/skoruppa/stremio-community-subtitles
+
+If you want to thank me for the addon, you can buy me a coffee ☕
+
+Bugs, ideas, complaints - let me know in the comments. And I promise the next update won't take a year ;)</description>
+      <content:encoded><![CDATA[<p>First of all - sorry for the silence! The last announcement was about 0.6.0, almost a year ago. The addon was getting updates the whole time, I just never got around to writing about them &gt;&lt;</p>
+<p>So this one covers everything since then, up to version 0.9</p>
+<p>🎨 Completely new look</p>
+<p>Every page is redesigned, and it finally works well on phones</p>
+<p>Every page is redesigned, and it finally works well on phones</p>
+<p>Light, dark and system themes</p>
+<p>Light, dark and system themes</p>
+<p>You can clearly see which subtitles are selected, where they come from, and if they were picked automatically or by you</p>
+<p>You can clearly see which subtitles are selected, where they come from, and if they were picked automatically or by you</p>
+<p>📤 New upload page</p>
+<p>Search for a movie, series or anime by title, no more hunting for IDs</p>
+<p>Search for a movie, series or anime by title, no more hunting for IDs</p>
+<p>Upload a whole season at once - as a ZIP, a RAR or just a bunch of files. Episodes are matched automatically and you can correct them by hand</p>
+<p>Upload a whole season at once - as a ZIP, a RAR or just a bunch of files. Episodes are matched automatically and you can correct them by hand</p>
+<p>Encoding is detected for you</p>
+<p>Encoding is detected for you</p>
+<p>🍥 Much better anime support</p>
+<p>Long series are now searched by both the continuous and the season numbering, so there are a lot more results</p>
+<p>Long series are now searched by both the continuous and the season numbering, so there are a lot more results</p>
+<p>Subtitles for the wrong episode are filtered out</p>
+<p>Subtitles for the wrong episode are filtered out</p>
+<p>Community subtitles are shared between Kitsu, MyAnimeList and IMDb IDs</p>
+<p>Community subtitles are shared between Kitsu, MyAnimeList and IMDb IDs</p>
+<p>🔌 Providers</p>
+<p>Two new ones: TheSubtitleDB (no account needed) and Subs.ro</p>
+<p>Two new ones: TheSubtitleDB (no account needed) and Subs.ro</p>
+<p>You can pause a provider without disconnecting it</p>
+<p>You can pause a provider without disconnecting it</p>
+<p>Slow providers no longer block the whole list</p>
+<p>Slow providers no longer block the whole list</p>
+<p>⚙️ New options</p>
+<p>Return all found subtitles to the player, not only the best match</p>
+<p>Return all found subtitles to the player, not only the best match</p>
+<p>Ignore AI-translated subtitles</p>
+<p>Ignore AI-translated subtitles</p>
+<p>Prioritize forced subtitles</p>
+<p>Prioritize forced subtitles</p>
+<p>Download the selected subtitles straight from the website</p>
+<p>Download the selected subtitles straight from the website</p>
+<p>And also:</p>
+<p>The website is available in 16 languages</p>
+<p>The website is available in 16 languages</p>
+<p>New subtitle languages: Pashto, Sinhala, Mongolian, Bosnian and Malayalam</p>
+<p>New subtitle languages: Pashto, Sinhala, Mongolian, Bosnian and Malayalam</p>
+<p>TVDB IDs are supported</p>
+<p>TVDB IDs are supported</p>
+<p>Faster pages, subtitle lists and downloads</p>
+<p>Faster pages, subtitle lists and downloads</p>
+<p>For self-hosters: a ready Docker image and an option to turn off registration</p>
+<p>For self-hosters: a ready Docker image and an option to turn off registration</p>
+<p>⚠️ If you use SubDL, take a look at your account settings. Some API keys have stopped working, and until now the addon didn&#x27;t tell you about it. Now it does.</p>
+<p>Stremio on mobile, TV, and VR cannot load external subtitle files. This addon solves that - and does much more</p>
+<p>With Stremio Community Subtitles, you can:</p>
+<p>Upload subtitles for the video you&#x27;re watching or are about to watch</p>
+<p>Upload subtitles for the video you&#x27;re watching or are about to watch</p>
+<p>Use them instantly on web, mobile, TV, VR, and desktop</p>
+<p>Use them instantly on web, mobile, TV, VR, and desktop</p>
+<p>Access subtitles uploaded by other users</p>
+<p>Access subtitles uploaded by other users</p>
+<p>Connect to OpenSubtitles.com, SubDL, Subsource, Subs.ro, Napisy24 and TheSubtitleDB</p>
+<p>Connect to OpenSubtitles.com, SubDL, Subsource, Subs.ro, Napisy24 and TheSubtitleDB</p>
+<p>Manually pick the correct subtitles from any provider</p>
+<p>Manually pick the correct subtitles from any provider</p>
+<p>Link subtitles to a specific video version so future users get the correct one automatically</p>
+<p>Link subtitles to a specific video version so future users get the correct one automatically</p>
+<p>🌐 Website: https://stremio-community-subtitles.top 💻 Source Code: https://github.com/skoruppa/stremio-community-subtitles</p>
+<p>If you want to thank me for the addon, you can buy me a coffee ☕</p>
+<p>Bugs, ideas, complaints - let me know in the comments. And I promise the next update won&#x27;t take a year ;)</p>
+<p><a href="https://www.reddit.com/r/StremioAddons/comments/1yviv7s/stremio_community_subtitles_v095/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>ReDalia and Dalia: Italian-language movies and TV shows on Stremio</title>
+      <link>https://www.reddit.com/r/StremioAddons/comments/1yx8pe4/redalia_and_dalia_italianlanguage_movies_and_tv/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/StremioAddons/comments/1yx8pe4/redalia_and_dalia_italianlanguage_movies_and_tv/</guid>
+      <comments>https://www.reddit.com/r/StremioAddons/comments/1yx8pe4/redalia_and_dalia_italianlanguage_movies_and_tv/</comments>
+      <pubDate>Wed, 30 Dec 2026 12:10:57 +0000</pubDate>
+      <dc:creator>u/Estassera</dc:creator>
+      <category>Addon Announcement (Built by AI)</category>
+      <description>Hi everyone,
+
+I've built two free, open source projects with a single goal: an ecosystem for movies and TV shows exclusively in Italian.
+
+ReDalia: a Stremio addon that uses Dalia as its source for results. Use it with your TorBox or Real-Debrid key, or via P2P without a debrid service. Choose how you want results displayed and install it in Stremio.
+
+ReDalia: a Stremio addon that uses Dalia as its source for results. Use it with your TorBox or Real-Debrid key, or via P2P without a debrid service. Choose how you want results displayed and install it in Stremio.
+
+Dalia: the database behind ReDalia, with around 200,000 torrents, all exclusively in Italian and matched to their IMDb IDs. It's public, so you can use it for your own addons too.
+
+Dalia: the database behind ReDalia, with around 200,000 torrents, all exclusively in Italian and matched to their IMDb IDs. It's public, so you can use it for your own addons too.
+
+A note on the public instance: it's only a proof of concept, so you can see how the addon works before setting it up. The project is designed to be self-hosted, and that's the recommended way to use it.
+
+Try it here: https://redalia.stream/configure
+
+Feedback is welcome!</description>
+      <content:encoded><![CDATA[<p>Hi everyone,</p>
+<p>I&#x27;ve built two free, open source projects with a single goal: an ecosystem for movies and TV shows exclusively in Italian.</p>
+<p>ReDalia: a Stremio addon that uses Dalia as its source for results. Use it with your TorBox or Real-Debrid key, or via P2P without a debrid service. Choose how you want results displayed and install it in Stremio.</p>
+<p>ReDalia: a Stremio addon that uses Dalia as its source for results. Use it with your TorBox or Real-Debrid key, or via P2P without a debrid service. Choose how you want results displayed and install it in Stremio.</p>
+<p>Dalia: the database behind ReDalia, with around 200,000 torrents, all exclusively in Italian and matched to their IMDb IDs. It&#x27;s public, so you can use it for your own addons too.</p>
+<p>Dalia: the database behind ReDalia, with around 200,000 torrents, all exclusively in Italian and matched to their IMDb IDs. It&#x27;s public, so you can use it for your own addons too.</p>
+<p>A note on the public instance: it&#x27;s only a proof of concept, so you can see how the addon works before setting it up. The project is designed to be self-hosted, and that&#x27;s the recommended way to use it.</p>
+<p>Try it here: https://redalia.stream/configure</p>
+<p>Feedback is welcome!</p>
+<p><a href="https://www.reddit.com/r/StremioAddons/comments/1yx8pe4/redalia_and_dalia_italianlanguage_movies_and_tv/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Newbie here, new to stremio, got a Question or two</title>
+      <link>https://www.reddit.com/r/StremioAddons/comments/1ytv52j/newbie_here_new_to_stremio_got_a_question_or_two/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/StremioAddons/comments/1ytv52j/newbie_here_new_to_stremio_got_a_question_or_two/</guid>
+      <comments>https://www.reddit.com/r/StremioAddons/comments/1ytv52j/newbie_here_new_to_stremio_got_a_question_or_two/</comments>
+      <pubDate>Sat, 26 Dec 2026 07:46:57 +0000</pubDate>
+      <dc:creator>u/socialgnom</dc:creator>
+      <category>Question</category>
+      <description>Hi guys.... I'm new to the world of stremio. Just got it 2 days ago — and already love it.
+
+I keep seeing people putting lots of adds-on and stuff, so I was wondering....
+
+I got Torentio and it seems to have pretty much everything in it.
+
+Is there a reason people get anything extra apart from it?
+
+And if there is - I'd like to know what that is.So please educate me.
+
+Why you get extra (libraries I guess), what exactly those are, (I'd appreciate a link or better an installation guide on how to put it), and even if there are any other adds-on I MUST consider adding to my stremio.
+
+For context, I haven't noticed torentio to NOT have a certain movie or something, but o haven't search super deep either....
+
+However, I feel for some reason that I'm missing something and I'd like to use stremio to its full capacity and capability.
+
+Any help is welcomed and appreciated</description>
+      <content:encoded><![CDATA[<p>Hi guys.... I&#x27;m new to the world of stremio. Just got it 2 days ago — and already love it.</p>
+<p>I keep seeing people putting lots of adds-on and stuff, so I was wondering....</p>
+<p>I got Torentio and it seems to have pretty much everything in it.</p>
+<p>Is there a reason people get anything extra apart from it?</p>
+<p>And if there is - I&#x27;d like to know what that is.So please educate me.</p>
+<p>Why you get extra (libraries I guess), what exactly those are, (I&#x27;d appreciate a link or better an installation guide on how to put it), and even if there are any other adds-on I MUST consider adding to my stremio.</p>
+<p>For context, I haven&#x27;t noticed torentio to NOT have a certain movie or something, but o haven&#x27;t search super deep either....</p>
+<p>However, I feel for some reason that I&#x27;m missing something and I&#x27;d like to use stremio to its full capacity and capability.</p>
+<p>Any help is welcomed and appreciated</p>
+<p><a href="https://www.reddit.com/r/StremioAddons/comments/1ytv52j/newbie_here_new_to_stremio_got_a_question_or_two/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>A new look for the site and your dashboard</title>
+      <link>https://www.reddit.com/r/StremioAddons/comments/1yu7yvc/a_new_look_for_the_site_and_your_dashboard/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/StremioAddons/comments/1yu7yvc/a_new_look_for_the_site_and_your_dashboard/</guid>
+      <comments>https://www.reddit.com/r/StremioAddons/comments/1yu7yvc/a_new_look_for_the_site_and_your_dashboard/</comments>
+      <pubDate>Sat, 26 Dec 2026 19:11:00 +0000</pubDate>
+      <dc:creator>u/Sleeyax1</dc:creator>
+      <category>Mod News</category>
+      <description>A new look for the site and your dashboard</description>
+      <content:encoded><![CDATA[<p><a href="https://docs.stremio-addons.net/blog/2026-12-26-a-new-look-for-the-site">docs.stremio-addons.net</a></p>
+<p><a href="https://www.reddit.com/r/StremioAddons/comments/1yu7yvc/a_new_look_for_the_site_and_your_dashboard/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Best Stremio player for iOS</title>
+      <link>https://www.reddit.com/r/StremioAddons/comments/1yw5q2l/best_stremio_player_for_ios/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/StremioAddons/comments/1yw5q2l/best_stremio_player_for_ios/</guid>
+      <comments>https://www.reddit.com/r/StremioAddons/comments/1yw5q2l/best_stremio_player_for_ios/</comments>
+      <pubDate>Tue, 29 Dec 2026 03:45:31 +0000</pubDate>
+      <dc:creator>u/TheFieldEngineer</dc:creator>
+      <category>Question</category>
+      <description>I use Stremio Origin on my LG TV but it works surprisingly awful on iPad and iOS (super slow and laggy). I'm using dx(.)bi as of now but it has some UX/UI issues I'd prefer not to deal with. I have to admit it's a good option tho.
+
+Which other players compatible with iOS would you recommend to try?</description>
+      <content:encoded><![CDATA[<p>I use Stremio Origin on my LG TV but it works surprisingly awful on iPad and iOS (super slow and laggy). I&#x27;m using dx(.)bi as of now but it has some UX/UI issues I&#x27;d prefer not to deal with. I have to admit it&#x27;s a good option tho.</p>
+<p>Which other players compatible with iOS would you recommend to try?</p>
+<p><a href="https://www.reddit.com/r/StremioAddons/comments/1yw5q2l/best_stremio_player_for_ios/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,416 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/medicalschoolanki: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/medicalschoolanki/top/?t=week</link>
+    <description>The highest-scoring posts on r/medicalschoolanki over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/medicalschoolanki</category>
+    <lastBuildDate>Sat, 02 Jan 2027 11:53:46 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/medicalschoolanki/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Kioku appreciation. Thank you.</title>
+      <link>https://www.reddit.com/r/medicalschoolanki/comments/1yw1rfu/kioku_appreciation_thank_you/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/medicalschoolanki/comments/1yw1rfu/kioku_appreciation_thank_you/</guid>
+      <comments>https://www.reddit.com/r/medicalschoolanki/comments/1yw1rfu/kioku_appreciation_thank_you/</comments>
+      <pubDate>Tue, 29 Dec 2026 00:32:38 +0000</pubDate>
+      <dc:creator>u/AstonMartinVanquishh</dc:creator>
+      <category>Discussion</category>
+      <description>Kioku appreciation. Thank you.</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/f3io91pt8eai1.jpeg" alt="Kioku appreciation. Thank you."></p>
+<p><a href="https://www.reddit.com/r/medicalschoolanki/comments/1yw1rfu/kioku_appreciation_thank_you/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/f3io91pt8eai1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/f3io91pt8eai1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/f3io91pt8eai1.jpeg"/>
+    </item>
+    <item>
+      <title>I made a free, open-source tool to crop lecture PDFs and your own notes into Anki cards</title>
+      <link>https://www.reddit.com/r/medicalschoolanki/comments/1yv51k6/i_made_a_free_opensource_tool_to_crop_lecture/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/medicalschoolanki/comments/1yv51k6/i_made_a_free_opensource_tool_to_crop_lecture/</guid>
+      <comments>https://www.reddit.com/r/medicalschoolanki/comments/1yv51k6/i_made_a_free_opensource_tool_to_crop_lecture/</comments>
+      <pubDate>Sun, 27 Dec 2026 22:39:20 +0000</pubDate>
+      <dc:creator>u/Comfortable-Share812</dc:creator>
+      <category>Discussion</category>
+      <description>I made a free, open-source tool to crop lecture PDFs and your own notes into Anki cards</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/5mocdn24g6ai1.gif" alt="I made a free, open-source tool to crop lecture PDFs and your own notes into Anki cards"></p>
+<p><a href="https://www.reddit.com/r/medicalschoolanki/comments/1yv51k6/i_made_a_free_opensource_tool_to_crop_lecture/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/5mocdn24g6ai1.gif" length="0" type="image/gif"/>
+      <media:content url="https://i.redd.it/5mocdn24g6ai1.gif" medium="image" type="image/gif"/>
+      <media:thumbnail url="https://i.redd.it/5mocdn24g6ai1.gif"/>
+    </item>
+    <item>
+      <title>Ward Round: a free Anki add-on where your cards are patients and you're the doctor</title>
+      <link>https://www.reddit.com/r/medicalschoolanki/comments/1yunrt3/ward_round_a_free_anki_addon_where_your_cards_are/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/medicalschoolanki/comments/1yunrt3/ward_round_a_free_anki_addon_where_your_cards_are/</guid>
+      <comments>https://www.reddit.com/r/medicalschoolanki/comments/1yunrt3/ward_round_a_free_anki_addon_where_your_cards_are/</comments>
+      <pubDate>Sun, 27 Dec 2026 08:48:18 +0000</pubDate>
+      <dc:creator>u/tartar_sorse</dc:creator>
+      <category>Addon</category>
+      <description>Your due cards are now patients. Good luck, doctor.
+
+(There's a playable demo, so you don't need to install anything.)
+
+Ward Round is a free add-on that puts a tiny pixel-art hospital under your cards. Every five cards you get right, you've seen a patient, the curtain closes and you shuffle along to the next bed.
+
+How a shift goes
+
+🚑 New cards turn up in ED by ambulance. Whoever you see today is on your ward tomorrow, because of course they are.
+
+🛏️ Press Again and your patient waits until you get it right. Nobody dies. I promise.
+
+☕ Every ten patients, your doctor stops for a coffee. Take the hint.
+
+🌙 Dark mode is the night shift.
+
+📋 Clear your reviews and you get a handover sheet stamped WARD CLEAR, with confetti, which is more than any real hospital has offered.
+
+The career ladder
+
+You start as a Med Student and work up to Consultant by clearing your reviews. Slack off and you get demoted. Mashing Easy won't save you.
+
+If you're in review hell
+
+Days where you did some cards but didn't finish show up yellow, not red. Chipping away at a 900-card backlog still counts for something.
+
+It never touches your cards or scheduling, and W hides the whole hospital when you need to concentrate.
+
+▶️ Try it or watch the trailer
+
+💾 Install code: 202740243 (AnkiWeb page)
+
+🛠️ Code: GitHub
+
+Free and open source (AGPL), for Anki 24.11 or later on a computer. I designed it, and most of the code was written with Claude, Anthropic's AI.
+
+It's brand new, so tell me what breaks. Also taking suggestions for what the patients should be in for.</description>
+      <content:encoded><![CDATA[<p>Your due cards are now patients. Good luck, doctor.</p>
+<p>(There&#x27;s a playable demo, so you don&#x27;t need to install anything.)</p>
+<p>Ward Round is a free add-on that puts a tiny pixel-art hospital under your cards. Every five cards you get right, you&#x27;ve seen a patient, the curtain closes and you shuffle along to the next bed.</p>
+<p>How a shift goes</p>
+<p>🚑 New cards turn up in ED by ambulance. Whoever you see today is on your ward tomorrow, because of course they are.</p>
+<p>🛏️ Press Again and your patient waits until you get it right. Nobody dies. I promise.</p>
+<p>☕ Every ten patients, your doctor stops for a coffee. Take the hint.</p>
+<p>🌙 Dark mode is the night shift.</p>
+<p>📋 Clear your reviews and you get a handover sheet stamped WARD CLEAR, with confetti, which is more than any real hospital has offered.</p>
+<p>The career ladder</p>
+<p>You start as a Med Student and work up to Consultant by clearing your reviews. Slack off and you get demoted. Mashing Easy won&#x27;t save you.</p>
+<p>If you&#x27;re in review hell</p>
+<p>Days where you did some cards but didn&#x27;t finish show up yellow, not red. Chipping away at a 900-card backlog still counts for something.</p>
+<p>It never touches your cards or scheduling, and W hides the whole hospital when you need to concentrate.</p>
+<p>▶️ Try it or watch the trailer</p>
+<p>💾 Install code: 202740243 (AnkiWeb page)</p>
+<p>🛠️ Code: GitHub</p>
+<p>Free and open source (AGPL), for Anki 24.11 or later on a computer. I designed it, and most of the code was written with Claude, Anthropic&#x27;s AI.</p>
+<p>It&#x27;s brand new, so tell me what breaks. Also taking suggestions for what the patients should be in for.</p>
+<p><a href="https://www.reddit.com/r/medicalschoolanki/comments/1yunrt3/ward_round_a_free_anki_addon_where_your_cards_are/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>M2 approaching 1,000+ daily Anki reviews and 300 new cards/day before dedicated — am I being inefficient or is this just the reality of Step prep?</title>
+      <link>https://www.reddit.com/r/medicalschoolanki/comments/1yv9kml/m2_approaching_1000_daily_anki_reviews_and_300/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/medicalschoolanki/comments/1yv9kml/m2_approaching_1000_daily_anki_reviews_and_300/</guid>
+      <comments>https://www.reddit.com/r/medicalschoolanki/comments/1yv9kml/m2_approaching_1000_daily_anki_reviews_and_300/</comments>
+      <pubDate>Mon, 28 Dec 2026 02:09:54 +0000</pubDate>
+      <dc:creator>u/Plenty_Swim_2843</dc:creator>
+      <category>newbie</category>
+      <description>Currently an M2 at a mid-tier US MD school. Dedicated starts in April and lasts six weeks. We have 2 chiller systems and a multisystems block left before dedicated. Our school uses NBME exams throughout preclinical, and our remaining content is relatively manageable compared to some of our previous blocks.
+
+Background:
+
+My biggest regret from M1 is not keeping up with Anki. I used it to study for individual blocks but didn't consistently maintain my reviews after finishing them. I've been much more consistent throughout M2 and have continued reviewing content from previous M2 systems while keeping up with whatever we're currently learning in school.
+
+I've also been doing UWorld questions corresponding to the systems I've been consistently maintaining through Anki. Obviously, there's still a considerable amount of M1 material that I need to revisit.
+
+I wanted to use winter break to start addressing those gaps instead of leaving everything for dedicated.
+
+Current Step 1 preparation:
+
+Completed Pathoma chapters 1–5 over winter break.
+
+Completed Pathoma chapters 1–5 over winter break.
+
+Have approximately eight more Pathoma chapters that I want to complete.
+
+Have approximately eight more Pathoma chapters that I want to complete.
+
+Haven't started Sketchy Micro or Sketchy Pharm.
+
+Haven't started Sketchy Micro or Sketchy Pharm.
+
+Between Sketchy Micro and Pharm, there appear to be roughly 8,000 AnKing cards. I'm hoping to reduce that to approximately 6,000 by limiting myself to the High Yield, Relatively High Yield, and Temporary High Yield tags (yield 1–3).
+
+Between Sketchy Micro and Pharm, there appear to be roughly 8,000 AnKing cards. I'm hoping to reduce that to approximately 6,000 by limiting myself to the High Yield, Relatively High Yield, and Temporary High Yield tags (yield 1–3).
+
+Working through UWorld alongside the systems I've maintained through M2.
+
+Working through UWorld alongside the systems I've maintained through M2.
+
+Ideally, I want to enter dedicated having already covered most of the foundational content, so dedicated can be spent primarily doing practice questions, reviewing weaknesses, and taking NBMEs rather than learning or relearning entire subjects.
+
+Ideally, I want to enter dedicated having already covered most of the foundational content, so dedicated can be spent primarily doing practice questions, reviewing weaknesses, and taking NBMEs rather than learning or relearning entire subjects.
+
+My current Anki settings:
+
+I'm using FSRS with different desired retention settings:
+
+92% desired retention: Current school block/system.
+
+92% desired retention: Current school block/system.
+
+85% desired retention: Previous M2 systems and newly introduced Step 1 content, including Pathoma, Sketchy Micro, and Sketchy Pharm.
+
+85% desired retention: Previous M2 systems and newly introduced Step 1 content, including Pathoma, Sketchy Micro, and Sketchy Pharm.
+
+The reasoning behind keeping my current block at 92% is that I still need to perform well on our school's NBME exams. I'm less concerned about maintaining that level of retention for previously tested material, provided I'm still consistently reviewing it.
+
+My planned daily workload once school resumes:
+
+Current school content:
+
+Approximately 150 new cards per day.
+
+Approximately 150 new cards per day.
+
+92% desired retention.
+
+92% desired retention.
+
+Maintaining reviews from previous M2 blocks.
+
+Maintaining reviews from previous M2 blocks.
+
+Step 1 preparation:
+
+Approximately one Pathoma chapter per week.
+
+Approximately one Pathoma chapter per week.
+
+At least two Sketchy videos per day, integrating Micro and Pharm where possible.
+
+At least two Sketchy videos per day, integrating Micro and Pharm where possible.
+
+Approximately 150 additional new cards per day between these resources.
+
+Approximately 150 additional new cards per day between these resources.
+
+85% desired retention.
+
+85% desired retention.
+
+This would put me at roughly 300 new cards per day, on top of my existing reviews, school obligations, and UWorld questions.
+
+Where I'm struggling:
+
+I'm already waking up to around 1,000 Anki reviews before even touching new content for the day. This is while I'm still on winter break and haven't introduced the bulk of Sketchy Micro or Pharm yet.
+
+It's manageable right now, but I can see it gradually consuming a larger portion of my day once school resumes. I'm concerned about how much that review burden will grow once I'm consistently introducing another 300 cards per day, particularly with half of those being at 92% desired retention.
+
+I also don't want to get into a situation where Anki is taking up so much of my time that I'm sacrificing UWorld, actually understanding the material, or keeping up with school responsibilities just to clear my reviews every day.
+
+At the same time, I feel somewhat obligated to revisit the M1 material because I didn't do myself any favors by letting those cards go. I don't want to pretend that simply doing practice questions will magically compensate for every gap in my foundational knowledge, especially for things like micro and pharm, where there is a substantial memorization component.
+
+I know Step 1 is supposed to be a grind, and I don't expect studying for it to be particularly enjoyable or convenient. I also don't want to take it lightly just because it's pass/fail. A strong preclinical foundation seems like it would pay dividends during rotations and eventually Step 2, so I'd rather put in the work now than repeatedly encounter the same knowledge gaps later.
+
+Questions for people who have been through this:
+
+Is approximately 1,000 daily reviews plus 300 new cards an unreasonable workload during the months leading up to dedicated, or is this fairly typical for someone catching up on M1 content while maintaining M2 material?
+
+Is approximately 1,000 daily reviews plus 300 new cards an unreasonable workload during the months leading up to dedicated, or is this fairly typical for someone catching up on M1 content while maintaining M2 material?
+
+Does keeping my current block at 92% desired retention and everything else at 85% make sense? Would lowering my current block to around 88–90% meaningfully reduce the workload without compromising school performance too much?
+
+Does keeping my current block at 92% desired retention and everything else at 85% make sense? Would lowering my current block to around 88–90% meaningfully reduce the workload without compromising school performance too much?
+
+For those who used AnKing for Step 1, did you find that limiting yourself to yield 1–3 cards was sufficient? Are there subjects where you would recommend ignoring the yield tags and unsuspending everything associated with a resource?
+
+For those who used AnKing for Step 1, did you find that limiting yourself to yield 1–3 cards was sufficient? Are there subjects where you would recommend ignoring the yield tags and unsuspending everything associated with a resource?
+
+Would you still recommend completing Sketchy Micro, Sketchy Pharm, and the relevant Pathoma chapters before dedicated in my position, or would you start being more selective and use UWorld to identify which content actually needs reviewing?
+
+Would you still recommend completing Sketchy Micro, Sketchy Pharm, and the relevant Pathoma chapters before dedicated in my position, or would you start being more selective and use UWorld to identify which content actually needs reviewing?
+
+How did you balance keeping up with mandatory school content, maintaining previous systems, catching up on forgotten material, and doing practice questions without Anki completely dominating your schedule?
+
+How did you balance keeping up with mandatory school content, maintaining previous systems, catching up on forgotten material, and doing practice questions without Anki completely dominating your schedule?
+
+At what point does the opportunity cost of doing more Anki cards outweigh the benefit? Is there a point where I should stop introducing so many new cards and allocate that time toward UWorld instead?
+
+At what point does the opportunity cost of doing more Anki cards outweigh the benefit? Is there a point where I should stop introducing so many new cards and allocate that time toward UWorld instead?
+
+For anyone who didn't consistently maintain AnKing throughout M1 but caught up during M2, what did your approach look like? Was there anything you would have done differently?
+
+For anyone who didn't consistently maintain AnKing throughout M1 but caught up during M2, what did your approach look like? Was there anything you would have done differently?
+
+Is my expectation of entering dedicated with most of Pathoma, Sketchy Micro, and Sketchy Pharm completed unrealistic given my remaining school obligations, or is it worth pushing through the workload for the next few months?
+
+Is my expectation of entering dedicated with most of Pathoma, Sketchy Micro, and Sketchy Pharm completed unrealistic given my remaining school obligations, or is it worth pushing through the workload for the next few months?
+
+Part of me feels like I'm just complaining about something that's an inevitable part of medical school. I wouldn't necessarily describe my current workload as impossible, but I'm starting to question whether I'm studying efficiently or just creating more work for myself in the name of being thorough.
+
+I'm willing to grind for the next few months if that's genuinely what's necessary. I just don't want to confuse working harder with studying smarter.
+
+Am I overlooking something obvious in my approach, or am I just being soft and need to accept that this is going to be my reality until Step?
+
+Would appreciate any advice, especially from people who were in a similar position before dedicated.
+
+TL;DR: M2 at an NBME-based MD school with six weeks of dedicated starting in April. Didn't maintain Anki during M1 but have maintained it throughout M2. Currently averaging around 1,000 reviews daily, planning to introduce approximately 150 school cards and 150 Step cards per day. Trying to finish Pathoma, Sketchy Micro, and Sketchy Pharm before dedicated while balancing UWorld and school. Wondering whether my approach is inefficient or whether I just need to embrace the grind.</description>
+      <content:encoded><![CDATA[<p>Currently an M2 at a mid-tier US MD school. Dedicated starts in April and lasts six weeks. We have 2 chiller systems and a multisystems block left before dedicated. Our school uses NBME exams throughout preclinical, and our remaining content is relatively manageable compared to some of our previous blocks.</p>
+<p>Background:</p>
+<p>My biggest regret from M1 is not keeping up with Anki. I used it to study for individual blocks but didn&#x27;t consistently maintain my reviews after finishing them. I&#x27;ve been much more consistent throughout M2 and have continued reviewing content from previous M2 systems while keeping up with whatever we&#x27;re currently learning in school.</p>
+<p>I&#x27;ve also been doing UWorld questions corresponding to the systems I&#x27;ve been consistently maintaining through Anki. Obviously, there&#x27;s still a considerable amount of M1 material that I need to revisit.</p>
+<p>I wanted to use winter break to start addressing those gaps instead of leaving everything for dedicated.</p>
+<p>Current Step 1 preparation:</p>
+<p>Completed Pathoma chapters 1–5 over winter break.</p>
+<p>Completed Pathoma chapters 1–5 over winter break.</p>
+<p>Have approximately eight more Pathoma chapters that I want to complete.</p>
+<p>Have approximately eight more Pathoma chapters that I want to complete.</p>
+<p>Haven&#x27;t started Sketchy Micro or Sketchy Pharm.</p>
+<p>Haven&#x27;t started Sketchy Micro or Sketchy Pharm.</p>
+<p>Between Sketchy Micro and Pharm, there appear to be roughly 8,000 AnKing cards. I&#x27;m hoping to reduce that to approximately 6,000 by limiting myself to the High Yield, Relatively High Yield, and Temporary High Yield tags (yield 1–3).</p>
+<p>Between Sketchy Micro and Pharm, there appear to be roughly 8,000 AnKing cards. I&#x27;m hoping to reduce that to approximately 6,000 by limiting myself to the High Yield, Relatively High Yield, and Temporary High Yield tags (yield 1–3).</p>
+<p>Working through UWorld alongside the systems I&#x27;ve maintained through M2.</p>
+<p>Working through UWorld alongside the systems I&#x27;ve maintained through M2.</p>
+<p>Ideally, I want to enter dedicated having already covered most of the foundational content, so dedicated can be spent primarily doing practice questions, reviewing weaknesses, and taking NBMEs rather than learning or relearning entire subjects.</p>
+<p>Ideally, I want to enter dedicated having already covered most of the foundational content, so dedicated can be spent primarily doing practice questions, reviewing weaknesses, and taking NBMEs rather than learning or relearning entire subjects.</p>
+<p>My current Anki settings:</p>
+<p>I&#x27;m using FSRS with different desired retention settings:</p>
+<p>92% desired retention: Current school block/system.</p>
+<p>92% desired retention: Current school block/system.</p>
+<p>85% desired retention: Previous M2 systems and newly introduced Step 1 content, including Pathoma, Sketchy Micro, and Sketchy Pharm.</p>
+<p>85% desired retention: Previous M2 systems and newly introduced Step 1 content, including Pathoma, Sketchy Micro, and Sketchy Pharm.</p>
+<p>The reasoning behind keeping my current block at 92% is that I still need to perform well on our school&#x27;s NBME exams. I&#x27;m less concerned about maintaining that level of retention for previously tested material, provided I&#x27;m still consistently reviewing it.</p>
+<p>My planned daily workload once school resumes:</p>
+<p>Current school content:</p>
+<p>Approximately 150 new cards per day.</p>
+<p>Approximately 150 new cards per day.</p>
+<p>92% desired retention.</p>
+<p>92% desired retention.</p>
+<p>Maintaining reviews from previous M2 blocks.</p>
+<p>Maintaining reviews from previous M2 blocks.</p>
+<p>Step 1 preparation:</p>
+<p>Approximately one Pathoma chapter per week.</p>
+<p>Approximately one Pathoma chapter per week.</p>
+<p>At least two Sketchy videos per day, integrating Micro and Pharm where possible.</p>
+<p>At least two Sketchy videos per day, integrating Micro and Pharm where possible.</p>
+<p>Approximately 150 additional new cards per day between these resources.</p>
+<p>Approximately 150 additional new cards per day between these resources.</p>
+<p>85% desired retention.</p>
+<p>85% desired retention.</p>
+<p>This would put me at roughly 300 new cards per day, on top of my existing reviews, school obligations, and UWorld questions.</p>
+<p>Where I&#x27;m struggling:</p>
+<p>I&#x27;m already waking up to around 1,000 Anki reviews before even touching new content for the day. This is while I&#x27;m still on winter break and haven&#x27;t introduced the bulk of Sketchy Micro or Pharm yet.</p>
+<p>It&#x27;s manageable right now, but I can see it gradually consuming a larger portion of my day once school resumes. I&#x27;m concerned about how much that review burden will grow once I&#x27;m consistently introducing another 300 cards per day, particularly with half of those being at 92% desired retention.</p>
+<p>I also don&#x27;t want to get into a situation where Anki is taking up so much of my time that I&#x27;m sacrificing UWorld, actually understanding the material, or keeping up with school responsibilities just to clear my reviews every day.</p>
+<p>At the same time, I feel somewhat obligated to revisit the M1 material because I didn&#x27;t do myself any favors by letting those cards go. I don&#x27;t want to pretend that simply doing practice questions will magically compensate for every gap in my foundational knowledge, especially for things like micro and pharm, where there is a substantial memorization component.</p>
+<p>I know Step 1 is supposed to be a grind, and I don&#x27;t expect studying for it to be particularly enjoyable or convenient. I also don&#x27;t want to take it lightly just because it&#x27;s pass/fail. A strong preclinical foundation seems like it would pay dividends during rotations and eventually Step 2, so I&#x27;d rather put in the work now than repeatedly encounter the same knowledge gaps later.</p>
+<p>Questions for people who have been through this:</p>
+<p>Is approximately 1,000 daily reviews plus 300 new cards an unreasonable workload during the months leading up to dedicated, or is this fairly typical for someone catching up on M1 content while maintaining M2 material?</p>
+<p>Is approximately 1,000 daily reviews plus 300 new cards an unreasonable workload during the months leading up to dedicated, or is this fairly typical for someone catching up on M1 content while maintaining M2 material?</p>
+<p>Does keeping my current block at 92% desired retention and everything else at 85% make sense? Would lowering my current block to around 88–90% meaningfully reduce the workload without compromising school performance too much?</p>
+<p>Does keeping my current block at 92% desired retention and everything else at 85% make sense? Would lowering my current block to around 88–90% meaningfully reduce the workload without compromising school performance too much?</p>
+<p>For those who used AnKing for Step 1, did you find that limiting yourself to yield 1–3 cards was sufficient? Are there subjects where you would recommend ignoring the yield tags and unsuspending everything associated with a resource?</p>
+<p>For those who used AnKing for Step 1, did you find that limiting yourself to yield 1–3 cards was sufficient? Are there subjects where you would recommend ignoring the yield tags and unsuspending everything associated with a resource?</p>
+<p>Would you still recommend completing Sketchy Micro, Sketchy Pharm, and the relevant Pathoma chapters before dedicated in my position, or would you start being more selective and use UWorld to identify which content actually needs reviewing?</p>
+<p>Would you still recommend completing Sketchy Micro, Sketchy Pharm, and the relevant Pathoma chapters before dedicated in my position, or would you start being more selective and use UWorld to identify which content actually needs reviewing?</p>
+<p>How did you balance keeping up with mandatory school content, maintaining previous systems, catching up on forgotten material, and doing practice questions without Anki completely dominating your schedule?</p>
+<p>How did you balance keeping up with mandatory school content, maintaining previous systems, catching up on forgotten material, and doing practice questions without Anki completely dominating your schedule?</p>
+<p>At what point does the opportunity cost of doing more Anki cards outweigh the benefit? Is there a point where I should stop introducing so many new cards and allocate that time toward UWorld instead?</p>
+<p>At what point does the opportunity cost of doing more Anki cards outweigh the benefit? Is there a point where I should stop introducing so many new cards and allocate that time toward UWorld instead?</p>
+<p>For anyone who didn&#x27;t consistently maintain AnKing throughout M1 but caught up during M2, what did your approach look like? Was there anything you would have done differently?</p>
+<p>For anyone who didn&#x27;t consistently maintain AnKing throughout M1 but caught up during M2, what did your approach look like? Was there anything you would have done differently?</p>
+<p>Is my expectation of entering dedicated with most of Pathoma, Sketchy Micro, and Sketchy Pharm completed unrealistic given my remaining school obligations, or is it worth pushing through the workload for the next few months?</p>
+<p>Is my expectation of entering dedicated with most of Pathoma, Sketchy Micro, and Sketchy Pharm completed unrealistic given my remaining school obligations, or is it worth pushing through the workload for the next few months?</p>
+<p>Part of me feels like I&#x27;m just complaining about something that&#x27;s an inevitable part of medical school. I wouldn&#x27;t necessarily describe my current workload as impossible, but I&#x27;m starting to question whether I&#x27;m studying efficiently or just creating more work for myself in the name of being thorough.</p>
+<p>I&#x27;m willing to grind for the next few months if that&#x27;s genuinely what&#x27;s necessary. I just don&#x27;t want to confuse working harder with studying smarter.</p>
+<p>Am I overlooking something obvious in my approach, or am I just being soft and need to accept that this is going to be my reality until Step?</p>
+<p>Would appreciate any advice, especially from people who were in a similar position before dedicated.</p>
+<p>TL;DR: M2 at an NBME-based MD school with six weeks of dedicated starting in April. Didn&#x27;t maintain Anki during M1 but have maintained it throughout M2. Currently averaging around 1,000 reviews daily, planning to introduce approximately 150 school cards and 150 Step cards per day. Trying to finish Pathoma, Sketchy Micro, and Sketchy Pharm before dedicated while balancing UWorld and school. Wondering whether my approach is inefficient or whether I just need to embrace the grind.</p>
+<p><a href="https://www.reddit.com/r/medicalschoolanki/comments/1yv9kml/m2_approaching_1000_daily_anki_reviews_and_300/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Can we please do something about “I made an Add-On”?</title>
+      <link>https://www.reddit.com/r/medicalschoolanki/comments/1ywbvrh/can_we_please_do_something_about_i_made_an_addon/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/medicalschoolanki/comments/1ywbvrh/can_we_please_do_something_about_i_made_an_addon/</guid>
+      <comments>https://www.reddit.com/r/medicalschoolanki/comments/1ywbvrh/can_we_please_do_something_about_i_made_an_addon/</comments>
+      <pubDate>Tue, 29 Dec 2026 09:33:01 +0000</pubDate>
+      <dc:creator>u/Savings_Language_498</dc:creator>
+      <category>Addon</category>
+      <description>This has become pretty much the only thing I see. I understand megathreads get less visibility but I’m getting annoyed by these vibe codes add-ons.
+
+edit: Maybe once a week?</description>
+      <content:encoded><![CDATA[<p>This has become pretty much the only thing I see. I understand megathreads get less visibility but I’m getting annoyed by these vibe codes add-ons.</p>
+<p>edit: Maybe once a week?</p>
+<p><a href="https://www.reddit.com/r/medicalschoolanki/comments/1ywbvrh/can_we_please_do_something_about_i_made_an_addon/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Med Anki Trivia] Krillion-like game for med students: get an Anki card for each round you answer!</title>
+      <link>https://www.reddit.com/r/medicalschoolanki/comments/1yv3es4/med_anki_trivia_krillionlike_game_for_med/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/medicalschoolanki/comments/1yv3es4/med_anki_trivia_krillionlike_game_for_med/</guid>
+      <comments>https://www.reddit.com/r/medicalschoolanki/comments/1yv3es4/med_anki_trivia_krillionlike_game_for_med/</comments>
+      <pubDate>Sun, 27 Dec 2026 21:25:52 +0000</pubDate>
+      <dc:creator>u/barndooooor</dc:creator>
+      <category>Discussion</category>
+      <description>[Med Anki Trivia] Krillion-like game for med students: get an Anki card for each round you answer!</description>
+      <content:encoded><![CDATA[<p><a href="https://ankillion.io">ankillion.io</a></p>
+<p><a href="https://www.reddit.com/r/medicalschoolanki/comments/1yv3es4/med_anki_trivia_krillionlike_game_for_med/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Has anyone used the “Only EKG deck you’ll ever need”</title>
+      <link>https://www.reddit.com/r/medicalschoolanki/comments/1yubsv9/has_anyone_used_the_only_ekg_deck_youll_ever_need/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/medicalschoolanki/comments/1yubsv9/has_anyone_used_the_only_ekg_deck_youll_ever_need/</guid>
+      <comments>https://www.reddit.com/r/medicalschoolanki/comments/1yubsv9/has_anyone_used_the_only_ekg_deck_youll_ever_need/</comments>
+      <pubDate>Sat, 26 Dec 2026 22:05:23 +0000</pubDate>
+      <dc:creator>u/lJustNol</dc:creator>
+      <category>Clinical Question</category>
+      <description>Just wondering if it’s worth it. Never been great at EKG and starting clinical soon. I’m been a big ANKing guy since the beginning of M1, but the ekg stuff in there is pretty small.</description>
+      <content:encoded><![CDATA[<p>Just wondering if it’s worth it. Never been great at EKG and starting clinical soon. I’m been a big ANKing guy since the beginning of M1, but the ekg stuff in there is pretty small.</p>
+<p><a href="https://www.reddit.com/r/medicalschoolanki/comments/1yubsv9/has_anyone_used_the_only_ekg_deck_youll_ever_need/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>ClinSym - a free and open source Anki add-on that turns your selected flashcards into interactive clinical cases [665532096]</title>
+      <link>https://www.reddit.com/r/medicalschoolanki/comments/1yy8dgh/clinsym_a_free_and_open_source_anki_addon_that/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/medicalschoolanki/comments/1yy8dgh/clinsym_a_free_and_open_source_anki_addon_that/</guid>
+      <comments>https://www.reddit.com/r/medicalschoolanki/comments/1yy8dgh/clinsym_a_free_and_open_source_anki_addon_that/</comments>
+      <pubDate>Thu, 31 Dec 2026 16:44:44 +0000</pubDate>
+      <dc:creator>u/FilCristallo</dc:creator>
+      <category>Addon</category>
+      <description>ClinSym - a free and open source Anki add-on that turns your selected flashcards into interactive clinical cases [665532096]</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/clinsym-a-free-and-open-source-anki-add-on-that-turns-your-v0-qwakxqrnbxai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=12a032272dfe564df1dca100797fde37c4773426" alt="ClinSym - a free and open source Anki add-on that turns your selected flashcards into interactive clinical cases [665532096]"></p>
+<p><a href="https://www.reddit.com/r/medicalschoolanki/comments/1yy8dgh/clinsym_a_free_and_open_source_anki_addon_that/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/clinsym-a-free-and-open-source-anki-add-on-that-turns-your-v0-qwakxqrnbxai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=12a032272dfe564df1dca100797fde37c4773426" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/clinsym-a-free-and-open-source-anki-add-on-that-turns-your-v0-qwakxqrnbxai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=12a032272dfe564df1dca100797fde37c4773426" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/clinsym-a-free-and-open-source-anki-add-on-that-turns-your-v0-qwakxqrnbxai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=12a032272dfe564df1dca100797fde37c4773426"/>
+    </item>
+    <item>
+      <title>Made an Anki add-on with UWorld Med Library built in + auto-creates UWorld tests from missed cards</title>
+      <link>https://www.reddit.com/r/medicalschoolanki/comments/1yvw8xg/made_an_anki_addon_with_uworld_med_library_built/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/medicalschoolanki/comments/1yvw8xg/made_an_anki_addon_with_uworld_med_library_built/</guid>
+      <comments>https://www.reddit.com/r/medicalschoolanki/comments/1yvw8xg/made_an_anki_addon_with_uworld_med_library_built/</comments>
+      <pubDate>Mon, 28 Dec 2026 20:39:15 +0000</pubDate>
+      <dc:creator>u/Siddhartha-0</dc:creator>
+      <category>Addon</category>
+      <description>Made an Anki add-on with UWorld Med Library built in + auto-creates UWorld tests from missed cards</description>
+      <content:encoded><![CDATA[<p><a href="https://ankiweb.net/shared/info/1774917853">ankiweb.net</a></p>
+<p><a href="https://www.reddit.com/r/medicalschoolanki/comments/1yvw8xg/made_an_anki_addon_with_uworld_med_library_built/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I kept failing the same cards over and over, so I made an add-on that rewrites them</title>
+      <link>https://www.reddit.com/r/medicalschoolanki/comments/1yw5duc/i_kept_failing_the_same_cards_over_and_over_so_i/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/medicalschoolanki/comments/1yw5duc/i_kept_failing_the_same_cards_over_and_over_so_i/</guid>
+      <comments>https://www.reddit.com/r/medicalschoolanki/comments/1yw5duc/i_kept_failing_the_same_cards_over_and_over_so_i/</comments>
+      <pubDate>Tue, 29 Dec 2026 03:28:32 +0000</pubDate>
+      <dc:creator>u/BuyEfficient6938</dc:creator>
+      <category>Addon</category>
+      <description>I kept failing the same cards over and over, so I made an add-on that rewrites them</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/i-kept-failing-the-same-cards-over-and-over-so-i-made-an-v0-dv6hal544fai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=58d270efc94196806644fa72427f58780dceee09" alt="I kept failing the same cards over and over, so I made an add-on that rewrites them"></p>
+<p><a href="https://www.reddit.com/r/medicalschoolanki/comments/1yw5duc/i_kept_failing_the_same_cards_over_and_over_so_i/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/i-kept-failing-the-same-cards-over-and-over-so-i-made-an-v0-dv6hal544fai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=58d270efc94196806644fa72427f58780dceee09" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/i-kept-failing-the-same-cards-over-and-over-so-i-made-an-v0-dv6hal544fai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=58d270efc94196806644fa72427f58780dceee09" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/i-kept-failing-the-same-cards-over-and-over-so-i-made-an-v0-dv6hal544fai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=58d270efc94196806644fa72427f58780dceee09"/>
+    </item>
+  </channel>
+</rss>

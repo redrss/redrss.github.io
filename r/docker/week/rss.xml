@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/docker: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/docker/top/?t=week</link>
+    <description>The highest-scoring posts on r/docker over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/docker</category>
+    <lastBuildDate>Fri, 01 Jan 2027 18:54:51 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/docker/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>No audio in sbx: how do you use TTS/STT?</title>
+      <link>https://www.reddit.com/r/docker/comments/1yyr5bt/no_audio_in_sbx_how_do_you_use_ttsstt/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/docker/comments/1yyr5bt/no_audio_in_sbx_how_do_you_use_ttsstt/</guid>
+      <comments>https://www.reddit.com/r/docker/comments/1yyr5bt/no_audio_in_sbx_how_do_you_use_ttsstt/</comments>
+      <pubDate>Fri, 01 Jan 2027 10:06:27 +0000</pubDate>
+      <dc:creator>u/Flimsy_Buddy3485</dc:creator>
+      <description>Audio doesn't work inside Docker Sandboxes (sbx). How do you use TTS and STT with it?
+
+Also, do you know any terminal with both TTS and STT built in?
+
+Thanks!</description>
+      <content:encoded><![CDATA[<p>Audio doesn&#x27;t work inside Docker Sandboxes (sbx). How do you use TTS and STT with it?</p>
+<p>Also, do you know any terminal with both TTS and STT built in?</p>
+<p>Thanks!</p>
+<p><a href="https://www.reddit.com/r/docker/comments/1yyr5bt/no_audio_in_sbx_how_do_you_use_ttsstt/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Meteocam: Self-hosted Docker app that turns RTSP, USB/RPi, HTTP, or YouTube cams into weather timelapses</title>
+      <link>https://www.reddit.com/r/docker/comments/1yxz5my/meteocam_selfhosted_docker_app_that_turns_rtsp/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/docker/comments/1yxz5my/meteocam_selfhosted_docker_app_that_turns_rtsp/</guid>
+      <comments>https://www.reddit.com/r/docker/comments/1yxz5my/meteocam_selfhosted_docker_app_that_turns_rtsp/</comments>
+      <pubDate>Thu, 31 Dec 2026 08:30:56 +0000</pubDate>
+      <dc:creator>u/Glittering_Glass3790</dc:creator>
+      <description>I built Meteocam, an open-source (MIT) self-hosted web app for turning cameras into unattended weather timelapses. Point a camera at the sky, set a schedule, and it captures snapshots and compiles them into timelapse videos automatically.
+
+GitHub: https://github.com/emfa-cz/meteocam
+
+Everything runs in a single Docker container (linux/amd64 and linux/arm64) with no external database, no cloud services, no external accounts, and no telemetry.
+
+While it was built primarily for weather webcams, nothing is locked to weather—it handles gardens, 3D printers, construction sites, weather radar endpoints, or long-term seasonal shots from a security camera the same way.
+
+Sources: RTSP/RTSPS streams, HTTP/HTTPS image endpoints, local USB and Raspberry Pi cameras, and public or unlisted YouTube live streams via bundled yt-dlp.
+
+Sources: RTSP/RTSPS streams, HTTP/HTTPS image endpoints, local USB and Raspberry Pi cameras, and public or unlisted YouTube live streams via bundled yt-dlp.
+
+Flexible intervals: From 0.1 seconds up to hours, with optional daily time windows and start/end dates.
+
+Flexible intervals: From 0.1 seconds up to hours, with optional daily time windows and start/end dates.
+
+Daylight-only mode: Follows sunrise and sunset for your location so you don't fill up storage with black night frames.
+
+Daylight-only mode: Follows sunrise and sunset for your location so you don't fill up storage with black night frames.
+
+Static-image detection: Prevents HTTP snapshot URLs from saving identical frames twice.
+
+Static-image detection: Prevents HTTP snapshot URLs from saving identical frames twice.
+
+Open-Meteo integration (free, no API key required): Store current weather conditions with every snapshot—temperature, feels-like, humidity, dew point, wind, gusts, pressure, cloud cover, estimated cloud base, precipitation, UV, and visibility (metric or imperial).
+
+Open-Meteo integration (free, no API key required): Store current weather conditions with every snapshot—temperature, feels-like, humidity, dew point, wind, gusts, pressure, cloud cover, estimated cloud base, precipitation, UV, and visibility (metric or imperial).
+
+Sunsethue support: Optional sunrise and sunset quality forecasts (bring your own API key).
+
+Sunsethue support: Optional sunrise and sunset quality forecasts (bring your own API key).
+
+Overlays &amp; watermarks: Dynamic per-frame text overlays (job name, timestamp, frame counter, weather variables) and an optional watermark can be burned into the video at build time, baked directly into snapshots, or saved in both variants.
+
+Overlays &amp; watermarks: Dynamic per-frame text overlays (job name, timestamp, frame counter, weather variables) and an optional watermark can be burned into the video at build time, baked directly into snapshots, or saved in both variants.
+
+Rendering options: Native resolution with no stretching, target-length mode (ask for a 60-second video and framerate is computed automatically), GIF export, and self-calibrating build-time estimates.
+
+Rendering options: Native resolution with no stretching, target-length mode (ask for a 60-second video and framerate is computed automatically), GIF export, and self-calibrating build-time estimates.
+
+Hardware acceleration: NVENC, Intel Quick Sync, VAAPI, and V4L2 are probed with a real test encode at runtime, falling back to software x264.
+
+Hardware acceleration: NVENC, Intel Quick Sync, VAAPI, and V4L2 are probed with a real test encode at runtime, falling back to software x264.
+
+Automation: Scheduled builds on an interval or at a specific time of day, with optional auto-upload to YouTube.
+
+Automation: Scheduled builds on an interval or at a specific time of day, with optional auto-upload to YouTube.
+
+Browsing &amp; management: Calendar view with per-day counts to spot capture gaps, tags, favourites, bulk actions, side-by-side capture comparison, and full archive import/export (ZIP, TAR, GZ, RAR, 7Z).
+
+Browsing &amp; management: Calendar view with per-day counts to spot capture gaps, tags, favourites, bulk actions, side-by-side capture comparison, and full archive import/export (ZIP, TAR, GZ, RAR, 7Z).
+
+Display &amp; embedding: Fullscreen Camera Wall at /wall built for TVs and kiosks, plus a stable live JPEG snapshot URL for every job.
+
+Display &amp; embedding: Fullscreen Camera Wall at /wall built for TVs and kiosks, plus a stable live JPEG snapshot URL for every job.
+
+Bounded disk usage: Automatic snapshot retention (protecting favourites and pending build frames), per-job MB quotas, and a storage guard that pauses captures when free disk space drops too low.
+
+Bounded disk usage: Automatic snapshot retention (protecting favourites and pending build frames), per-job MB quotas, and a storage guard that pauses captures when free disk space drops too low.
+
+Notifications: Home Assistant-compatible webhooks and ntfy, including stale-camera and failure/recovery alerts.
+
+Notifications: Home Assistant-compatible webhooks and ntfy, including stale-camera and failure/recovery alerts.
+
+Tech stack: Python, FastAPI (REST API with Swagger UI at /docs), Alpine.js, SQLite, and FFmpeg.
+
+Tech stack: Python, FastAPI (REST API with Swagger UI at /docs), Alpine.js, SQLite, and FFmpeg.
+
+UI: Installable PWA with dark/light mode and six theme presets.
+
+UI: Installable PWA with dark/light mode and six theme presets.
+
+Auth &amp; backups: Server-side sessions with HttpOnly cookies, admin and read-only viewer roles, API key access, login rate limiting, CSRF protection, and database/watermark backup &amp; restore from the Settings page.
+
+Auth &amp; backups: Server-side sessions with HttpOnly cookies, admin and read-only viewer roles, API key access, login rate limiting, CSRF protection, and database/watermark backup &amp; restore from the Settings page.
+
+Clone the repo, create the data directories, and run:
+
+docker compose up -d --build
+
+Happy to hear any feedback, bug reports, or ideas for features you would want in a self-hosted timelapse setup.
+
+Full disclosure: AI-assisted development was used on this project — see the AI-Assisted Development section in the README for details.</description>
+      <content:encoded><![CDATA[<p>I built Meteocam, an open-source (MIT) self-hosted web app for turning cameras into unattended weather timelapses. Point a camera at the sky, set a schedule, and it captures snapshots and compiles them into timelapse videos automatically.</p>
+<p>GitHub: https://github.com/emfa-cz/meteocam</p>
+<p>Everything runs in a single Docker container (linux/amd64 and linux/arm64) with no external database, no cloud services, no external accounts, and no telemetry.</p>
+<p>While it was built primarily for weather webcams, nothing is locked to weather—it handles gardens, 3D printers, construction sites, weather radar endpoints, or long-term seasonal shots from a security camera the same way.</p>
+<p>Sources: RTSP/RTSPS streams, HTTP/HTTPS image endpoints, local USB and Raspberry Pi cameras, and public or unlisted YouTube live streams via bundled yt-dlp.</p>
+<p>Sources: RTSP/RTSPS streams, HTTP/HTTPS image endpoints, local USB and Raspberry Pi cameras, and public or unlisted YouTube live streams via bundled yt-dlp.</p>
+<p>Flexible intervals: From 0.1 seconds up to hours, with optional daily time windows and start/end dates.</p>
+<p>Flexible intervals: From 0.1 seconds up to hours, with optional daily time windows and start/end dates.</p>
+<p>Daylight-only mode: Follows sunrise and sunset for your location so you don&#x27;t fill up storage with black night frames.</p>
+<p>Daylight-only mode: Follows sunrise and sunset for your location so you don&#x27;t fill up storage with black night frames.</p>
+<p>Static-image detection: Prevents HTTP snapshot URLs from saving identical frames twice.</p>
+<p>Static-image detection: Prevents HTTP snapshot URLs from saving identical frames twice.</p>
+<p>Open-Meteo integration (free, no API key required): Store current weather conditions with every snapshot—temperature, feels-like, humidity, dew point, wind, gusts, pressure, cloud cover, estimated cloud base, precipitation, UV, and visibility (metric or imperial).</p>
+<p>Open-Meteo integration (free, no API key required): Store current weather conditions with every snapshot—temperature, feels-like, humidity, dew point, wind, gusts, pressure, cloud cover, estimated cloud base, precipitation, UV, and visibility (metric or imperial).</p>
+<p>Sunsethue support: Optional sunrise and sunset quality forecasts (bring your own API key).</p>
+<p>Sunsethue support: Optional sunrise and sunset quality forecasts (bring your own API key).</p>
+<p>Overlays &amp; watermarks: Dynamic per-frame text overlays (job name, timestamp, frame counter, weather variables) and an optional watermark can be burned into the video at build time, baked directly into snapshots, or saved in both variants.</p>
+<p>Overlays &amp; watermarks: Dynamic per-frame text overlays (job name, timestamp, frame counter, weather variables) and an optional watermark can be burned into the video at build time, baked directly into snapshots, or saved in both variants.</p>
+<p>Rendering options: Native resolution with no stretching, target-length mode (ask for a 60-second video and framerate is computed automatically), GIF export, and self-calibrating build-time estimates.</p>
+<p>Rendering options: Native resolution with no stretching, target-length mode (ask for a 60-second video and framerate is computed automatically), GIF export, and self-calibrating build-time estimates.</p>
+<p>Hardware acceleration: NVENC, Intel Quick Sync, VAAPI, and V4L2 are probed with a real test encode at runtime, falling back to software x264.</p>
+<p>Hardware acceleration: NVENC, Intel Quick Sync, VAAPI, and V4L2 are probed with a real test encode at runtime, falling back to software x264.</p>
+<p>Automation: Scheduled builds on an interval or at a specific time of day, with optional auto-upload to YouTube.</p>
+<p>Automation: Scheduled builds on an interval or at a specific time of day, with optional auto-upload to YouTube.</p>
+<p>Browsing &amp; management: Calendar view with per-day counts to spot capture gaps, tags, favourites, bulk actions, side-by-side capture comparison, and full archive import/export (ZIP, TAR, GZ, RAR, 7Z).</p>
+<p>Browsing &amp; management: Calendar view with per-day counts to spot capture gaps, tags, favourites, bulk actions, side-by-side capture comparison, and full archive import/export (ZIP, TAR, GZ, RAR, 7Z).</p>
+<p>Display &amp; embedding: Fullscreen Camera Wall at /wall built for TVs and kiosks, plus a stable live JPEG snapshot URL for every job.</p>
+<p>Display &amp; embedding: Fullscreen Camera Wall at /wall built for TVs and kiosks, plus a stable live JPEG snapshot URL for every job.</p>
+<p>Bounded disk usage: Automatic snapshot retention (protecting favourites and pending build frames), per-job MB quotas, and a storage guard that pauses captures when free disk space drops too low.</p>
+<p>Bounded disk usage: Automatic snapshot retention (protecting favourites and pending build frames), per-job MB quotas, and a storage guard that pauses captures when free disk space drops too low.</p>
+<p>Notifications: Home Assistant-compatible webhooks and ntfy, including stale-camera and failure/recovery alerts.</p>
+<p>Notifications: Home Assistant-compatible webhooks and ntfy, including stale-camera and failure/recovery alerts.</p>
+<p>Tech stack: Python, FastAPI (REST API with Swagger UI at /docs), Alpine.js, SQLite, and FFmpeg.</p>
+<p>Tech stack: Python, FastAPI (REST API with Swagger UI at /docs), Alpine.js, SQLite, and FFmpeg.</p>
+<p>UI: Installable PWA with dark/light mode and six theme presets.</p>
+<p>UI: Installable PWA with dark/light mode and six theme presets.</p>
+<p>Auth &amp; backups: Server-side sessions with HttpOnly cookies, admin and read-only viewer roles, API key access, login rate limiting, CSRF protection, and database/watermark backup &amp; restore from the Settings page.</p>
+<p>Auth &amp; backups: Server-side sessions with HttpOnly cookies, admin and read-only viewer roles, API key access, login rate limiting, CSRF protection, and database/watermark backup &amp; restore from the Settings page.</p>
+<p>Clone the repo, create the data directories, and run:</p>
+<p>docker compose up -d --build</p>
+<p>Happy to hear any feedback, bug reports, or ideas for features you would want in a self-hosted timelapse setup.</p>
+<p>Full disclosure: AI-assisted development was used on this project — see the AI-Assisted Development section in the README for details.</p>
+<p><a href="https://www.reddit.com/r/docker/comments/1yxz5my/meteocam_selfhosted_docker_app_that_turns_rtsp/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>ITZG Minecraft local server time outs</title>
+      <link>https://www.reddit.com/r/docker/comments/1yucy5u/itzg_minecraft_local_server_time_outs/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/docker/comments/1yucy5u/itzg_minecraft_local_server_time_outs/</guid>
+      <comments>https://www.reddit.com/r/docker/comments/1yucy5u/itzg_minecraft_local_server_time_outs/</comments>
+      <pubDate>Sat, 26 Dec 2026 23:00:28 +0000</pubDate>
+      <dc:creator>u/Relative_Profile_470</dc:creator>
+      <description>I have a ITGZ server locally on a UGREEN DXP4800 Pro for the wife and I to play without running each others PC as a host so we can both play without each other if our time doesn't line up.
+
+I have an issue when exploring the in game world (on horse back so not loading heaps at a time). a time out will happen and boot me off at particular spots on the map. I have tried reloading and hanging around for a bit before moving back to that spot, but I still get a time out. the arrow on my map will stop moving and braking blocks yield no drops. shortly after, I get the time out.
+
+I am mapping ports to the local NAS IP and the port it has automatically chosen to link to 25565. I have no idea how to change this anyhow.
+
+the CPU runs about 30-40% load on start up then 5% when running. RAM run about 1.5/7.5GB consistently.
+
+its quite annoying and I have very little idea how to even further diagnose the issue.
+
+any help or advice would be greatly appreciated.</description>
+      <content:encoded><![CDATA[<p>I have a ITGZ server locally on a UGREEN DXP4800 Pro for the wife and I to play without running each others PC as a host so we can both play without each other if our time doesn&#x27;t line up.</p>
+<p>I have an issue when exploring the in game world (on horse back so not loading heaps at a time). a time out will happen and boot me off at particular spots on the map. I have tried reloading and hanging around for a bit before moving back to that spot, but I still get a time out. the arrow on my map will stop moving and braking blocks yield no drops. shortly after, I get the time out.</p>
+<p>I am mapping ports to the local NAS IP and the port it has automatically chosen to link to 25565. I have no idea how to change this anyhow.</p>
+<p>the CPU runs about 30-40% load on start up then 5% when running. RAM run about 1.5/7.5GB consistently.</p>
+<p>its quite annoying and I have very little idea how to even further diagnose the issue.</p>
+<p>any help or advice would be greatly appreciated.</p>
+<p><a href="https://www.reddit.com/r/docker/comments/1yucy5u/itzg_minecraft_local_server_time_outs/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>PSA for Windows users: a reboot can take your container's port away</title>
+      <link>https://www.reddit.com/r/docker/comments/1yvfiiv/psa_for_windows_users_a_reboot_can_take_your/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/docker/comments/1yvfiiv/psa_for_windows_users_a_reboot_can_take_your/</guid>
+      <comments>https://www.reddit.com/r/docker/comments/1yvfiiv/psa_for_windows_users_a_reboot_can_take_your/</comments>
+      <pubDate>Mon, 28 Dec 2026 07:30:26 +0000</pubDate>
+      <dc:creator>u/Great-Street2</dc:creator>
+      <description>postgres container was fine for weeks. restarted the laptop and docker says "ports are not available" for 55432.
+
+turns out windows had reserved 55398 to 55497 for itself, and my port was sitting right in the middle. you can see what it's holding with:
+
+netsh interface ipv4 show excludedportrange protocol=tcp
+
+as far as i can tell it's hyper-v / winnat grabbing blocks out of the dynamic range (49152 and up), and the blocks can move after a reboot. so it works until one day it doesn't.
+
+i moved all my local ports below 49152 and haven't had it since. it's only been a day though, so if someone knows a better fix i'd like to hear it</description>
+      <content:encoded><![CDATA[<p>postgres container was fine for weeks. restarted the laptop and docker says &quot;ports are not available&quot; for 55432.</p>
+<p>turns out windows had reserved 55398 to 55497 for itself, and my port was sitting right in the middle. you can see what it&#x27;s holding with:</p>
+<p>netsh interface ipv4 show excludedportrange protocol=tcp</p>
+<p>as far as i can tell it&#x27;s hyper-v / winnat grabbing blocks out of the dynamic range (49152 and up), and the blocks can move after a reboot. so it works until one day it doesn&#x27;t.</p>
+<p>i moved all my local ports below 49152 and haven&#x27;t had it since. it&#x27;s only been a day though, so if someone knows a better fix i&#x27;d like to hear it</p>
+<p><a href="https://www.reddit.com/r/docker/comments/1yvfiiv/psa_for_windows_users_a_reboot_can_take_your/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

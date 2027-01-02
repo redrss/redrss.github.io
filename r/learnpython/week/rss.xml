@@ -1,0 +1,659 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/learnpython: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/learnpython/top/?t=week</link>
+    <description>The highest-scoring posts on r/learnpython over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/learnpython</category>
+    <lastBuildDate>Sat, 02 Jan 2027 11:35:55 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/learnpython/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Best way to learn python if you already know basics</title>
+      <link>https://www.reddit.com/r/learnpython/comments/1ywezao/best_way_to_learn_python_if_you_already_know/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnpython/comments/1ywezao/best_way_to_learn_python_if_you_already_know/</guid>
+      <comments>https://www.reddit.com/r/learnpython/comments/1ywezao/best_way_to_learn_python_if_you_already_know/</comments>
+      <pubDate>Tue, 29 Dec 2026 12:35:03 +0000</pubDate>
+      <dc:creator>u/Powerful-Tear-6856</dc:creator>
+      <description>Should i go for youtube tutorials learning python or just read the python documentation and practice code.</description>
+      <content:encoded><![CDATA[<p>Should i go for youtube tutorials learning python or just read the python documentation and practice code.</p>
+<p><a href="https://www.reddit.com/r/learnpython/comments/1ywezao/best_way_to_learn_python_if_you_already_know/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Been learning python for a few months using Boot.dev (13 yr old)</title>
+      <link>https://www.reddit.com/r/learnpython/comments/1yygovh/been_learning_python_for_a_few_months_using/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnpython/comments/1yygovh/been_learning_python_for_a_few_months_using/</guid>
+      <comments>https://www.reddit.com/r/learnpython/comments/1yygovh/been_learning_python_for_a_few_months_using/</comments>
+      <pubDate>Thu, 31 Dec 2026 23:19:54 +0000</pubDate>
+      <dc:creator>u/Gamer_optimised</dc:creator>
+      <description>What do you guys think about this project I decided to make in 5 or so minutes, I have been practicing functions with parameters and arguments, so I decided to make this to have a break from that.
+
+Please leave suggestions on what I should learn and what you think about the calculator app!
+
+Would like to hear suggestions on learning parameters tho since I'm not too confident in them yet.
+
+def main():
+    number1 = float(input("Enter the first number: "))
+    number2 = float(input("Enter the second number: "))
+    operation = input("Enter the operation (+, -, *, /): ")
+
+
+    if operation == "+":
+        result = number1 + number2
+        print(result)
+    elif operation == "-":
+        result = number1 - number2
+        print(result)
+    elif operation == "*":
+        result = number1 * number2
+        print(result)
+    elif operation == "/":
+        if number2 != 0:
+            result = number1 / number2
+            print(result)
+        else:
+            print("Division by zero is forbidden.")
+    else:
+        print("Invalid operation.")
+
+
+    restart = input("Do you want todo another calculation? (yes/no): ")
+    if restart.lower() == "yes":
+        main()
+    elif restart.lower() == "Yes":
+        main()
+    elif restart.lower() == "no":
+        print("Bye!")
+    elif restart.lower() == "No":
+        print("Bye!")
+    else:
+        print("Invalid Input")
+        return None
+main()</description>
+      <content:encoded><![CDATA[<p>What do you guys think about this project I decided to make in 5 or so minutes, I have been practicing functions with parameters and arguments, so I decided to make this to have a break from that.</p>
+<p>Please leave suggestions on what I should learn and what you think about the calculator app!</p>
+<p>Would like to hear suggestions on learning parameters tho since I&#x27;m not too confident in them yet.</p>
+<p>def main():
+    number1 = float(input(&quot;Enter the first number: &quot;))
+    number2 = float(input(&quot;Enter the second number: &quot;))
+    operation = input(&quot;Enter the operation (+, -, *, /): &quot;)</p>
+<p>if operation == &quot;+&quot;:
+        result = number1 + number2
+        print(result)
+    elif operation == &quot;-&quot;:
+        result = number1 - number2
+        print(result)
+    elif operation == &quot;*&quot;:
+        result = number1 * number2
+        print(result)
+    elif operation == &quot;/&quot;:
+        if number2 != 0:
+            result = number1 / number2
+            print(result)
+        else:
+            print(&quot;Division by zero is forbidden.&quot;)
+    else:
+        print(&quot;Invalid operation.&quot;)</p>
+<p>restart = input(&quot;Do you want todo another calculation? (yes/no): &quot;)
+    if restart.lower() == &quot;yes&quot;:
+        main()
+    elif restart.lower() == &quot;Yes&quot;:
+        main()
+    elif restart.lower() == &quot;no&quot;:
+        print(&quot;Bye!&quot;)
+    elif restart.lower() == &quot;No&quot;:
+        print(&quot;Bye!&quot;)
+    else:
+        print(&quot;Invalid Input&quot;)
+        return None
+main()</p>
+<p><a href="https://www.reddit.com/r/learnpython/comments/1yygovh/been_learning_python_for_a_few_months_using/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Econ major starting Python from zero, what should I focus on?</title>
+      <link>https://www.reddit.com/r/learnpython/comments/1yvqzvy/econ_major_starting_python_from_zero_what_should/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnpython/comments/1yvqzvy/econ_major_starting_python_from_zero_what_should/</guid>
+      <comments>https://www.reddit.com/r/learnpython/comments/1yvqzvy/econ_major_starting_python_from_zero_what_should/</comments>
+      <pubDate>Mon, 28 Dec 2026 17:10:27 +0000</pubDate>
+      <dc:creator>u/Glum-Complaint-3187</dc:creator>
+      <description>Hi Ladies, and Gents,
+
+I'm a senior studying economics and graduating next year. I have an internship coming up this summer and want to get ready for it, plus give my resume a little boost. I'm thinking about learning the basics through CS50P and getting the certificate.
+
+For anyone who's taken it:
+
+How long did it take you to finish?
+
+How long did it take you to finish?
+
+What could you actually do with Python afterward?
+
+What could you actually do with Python afterward?
+
+Would you pick Python or C++ for someone headed toward finance?
+
+Would you pick Python or C++ for someone headed toward finance?
+
+Thanks for your time!</description>
+      <content:encoded><![CDATA[<p>Hi Ladies, and Gents,</p>
+<p>I&#x27;m a senior studying economics and graduating next year. I have an internship coming up this summer and want to get ready for it, plus give my resume a little boost. I&#x27;m thinking about learning the basics through CS50P and getting the certificate.</p>
+<p>For anyone who&#x27;s taken it:</p>
+<p>How long did it take you to finish?</p>
+<p>How long did it take you to finish?</p>
+<p>What could you actually do with Python afterward?</p>
+<p>What could you actually do with Python afterward?</p>
+<p>Would you pick Python or C++ for someone headed toward finance?</p>
+<p>Would you pick Python or C++ for someone headed toward finance?</p>
+<p>Thanks for your time!</p>
+<p><a href="https://www.reddit.com/r/learnpython/comments/1yvqzvy/econ_major_starting_python_from_zero_what_should/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Learning python total beginner</title>
+      <link>https://www.reddit.com/r/learnpython/comments/1yyxzrd/learning_python_total_beginner/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnpython/comments/1yyxzrd/learning_python_total_beginner/</guid>
+      <comments>https://www.reddit.com/r/learnpython/comments/1yyxzrd/learning_python_total_beginner/</comments>
+      <pubDate>Fri, 01 Jan 2027 16:18:30 +0000</pubDate>
+      <dc:creator>u/PassEducational9592</dc:creator>
+      <description>So i am interested in learning programming and decided to start with python, first of all would y'all suggest that language to begin? and if so what is a good resource to learn that? I heard CS50P is a good resource but would love some input! thank you!</description>
+      <content:encoded><![CDATA[<p>So i am interested in learning programming and decided to start with python, first of all would y&#x27;all suggest that language to begin? and if so what is a good resource to learn that? I heard CS50P is a good resource but would love some input! thank you!</p>
+<p><a href="https://www.reddit.com/r/learnpython/comments/1yyxzrd/learning_python_total_beginner/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Flask API Lib with Doc auto gen</title>
+      <link>https://www.reddit.com/r/learnpython/comments/1yxukr8/flask_api_lib_with_doc_auto_gen/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnpython/comments/1yxukr8/flask_api_lib_with_doc_auto_gen/</guid>
+      <comments>https://www.reddit.com/r/learnpython/comments/1yxukr8/flask_api_lib_with_doc_auto_gen/</comments>
+      <pubDate>Thu, 31 Dec 2026 04:10:42 +0000</pubDate>
+      <dc:creator>u/FreshBlackberryPie</dc:creator>
+      <description>Good day
+
+Been looking into adding APIs onto existing intranet flask applications we manage at work. I want to be able to have automatic document generation (eg swagger) instead of trying to roll our own. After some research, I have narrowed down to the following three libraries:
+
+- Flask-Smorest
+
+- APIFlask
+
+- Flask-OpenApi
+
+--
+
+Libraries such as Flask-RESTX and the variant(s) seem to be on a slow dying hill and only supporting OpenAPI 2.0 so I'm not including those into consideration. Are there any strong opinions for choosing one over the other? Some things that I considered:
+
+1.  We have plans to use Pydantic for input validation for any user input as the apps are currently hand-rolling their own.
+
+2.  We have no existing APIs yet, as these apps have been mainly serving reports and pages, so it's a blank slate.
+
+It seems like APIFlask or Flask-OpenAPI would suit my needs, but is there anything else that I should consider that may have me choose flask-smorest instead?
+
+Thanks</description>
+      <content:encoded><![CDATA[<p>Good day</p>
+<p>Been looking into adding APIs onto existing intranet flask applications we manage at work. I want to be able to have automatic document generation (eg swagger) instead of trying to roll our own. After some research, I have narrowed down to the following three libraries:</p>
+<p>- Flask-Smorest</p>
+<p>- APIFlask</p>
+<p>- Flask-OpenApi</p>
+<p>--</p>
+<p>Libraries such as Flask-RESTX and the variant(s) seem to be on a slow dying hill and only supporting OpenAPI 2.0 so I&#x27;m not including those into consideration. Are there any strong opinions for choosing one over the other? Some things that I considered:</p>
+<p>1.  We have plans to use Pydantic for input validation for any user input as the apps are currently hand-rolling their own.</p>
+<p>2.  We have no existing APIs yet, as these apps have been mainly serving reports and pages, so it&#x27;s a blank slate.</p>
+<p>It seems like APIFlask or Flask-OpenAPI would suit my needs, but is there anything else that I should consider that may have me choose flask-smorest instead?</p>
+<p>Thanks</p>
+<p><a href="https://www.reddit.com/r/learnpython/comments/1yxukr8/flask_api_lib_with_doc_auto_gen/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cryptography Hazmat</title>
+      <link>https://www.reddit.com/r/learnpython/comments/1yvumny/cryptography_hazmat/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnpython/comments/1yvumny/cryptography_hazmat/</guid>
+      <comments>https://www.reddit.com/r/learnpython/comments/1yvumny/cryptography_hazmat/</comments>
+      <pubDate>Mon, 28 Dec 2026 19:34:04 +0000</pubDate>
+      <dc:creator>u/Financial-Yoghurt387</dc:creator>
+      <description>Trying to use cryptography.hazmat.primitives.ciphers.aead, it’s showing as a problem saying it could not be resolved. The file and no others on my device are called cryptography, I’ve downloaded the cryptography library through the terminal in vscode and my python is on the latest version. I’m unsure if hazmat has to be downloaded separately or if I’m making another obvious mistake! Any help is much appreciated! ☺️</description>
+      <content:encoded><![CDATA[<p>Trying to use cryptography.hazmat.primitives.ciphers.aead, it’s showing as a problem saying it could not be resolved. The file and no others on my device are called cryptography, I’ve downloaded the cryptography library through the terminal in vscode and my python is on the latest version. I’m unsure if hazmat has to be downloaded separately or if I’m making another obvious mistake! Any help is much appreciated! ☺️</p>
+<p><a href="https://www.reddit.com/r/learnpython/comments/1yvumny/cryptography_hazmat/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>any code tips?</title>
+      <link>https://www.reddit.com/r/learnpython/comments/1yu92n0/any_code_tips/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnpython/comments/1yu92n0/any_code_tips/</guid>
+      <comments>https://www.reddit.com/r/learnpython/comments/1yu92n0/any_code_tips/</comments>
+      <pubDate>Sat, 26 Dec 2026 20:00:11 +0000</pubDate>
+      <dc:creator>u/SweatyMortgage5243</dc:creator>
+      <description>I don't know what it is I feel like I could have made it more shorter ?  It's working perfectly like I wanted it to but I feel like I could have done it more better does anyone have any tips or anything that I could fix to make it better ?
+
+import os
+from collections import deque
+from dataclasses import dataclass
+ 
+# Constant: name of the file that keeps the menu between sessions
+DATA_FILE = "restaurant_py.txt"
+LOW_STOCK = 5      # items with fewer portions than this need restocking
+ 
+ 
+
+class MenuItem:
+    """One dish on the menu."""
+    name: str
+    price: float
+    portions: int      # portions the kitchen can still prepare
+    sold: int = 0      # portions sold so far
+ 
+ 
+(frozen=True)
+class Order:
+    """One customer order: a read-only record, similar to a struct."""
+    item_id: str
+    quantity: int
+ 
+ 
+# Dictionary: Item ID -&gt; MenuItem
+menu = {}
+ 
+# Queue (FIFO): orders waiting for the kitchen to restock
+waiting_orders = deque()
+ 
+# Stack (LIFO): completed orders, the newest is at the end of the list
+order_history = []
+ 
+ 
+def read_text(prompt):
+    try:
+        return input(prompt).strip()
+    except EOFError:
+        raise SystemExit   # input stream closed
+ 
+ 
+def read_int(prompt, low, high):
+    """Read a whole number and repeat until it is between low and high."""
+    while True:
+        text = read_text(prompt)
+        if text.isdigit() and low &lt;= int(text) &lt;= high:
+            return int(text)
+        print(f"Please enter a number between {low} and {high}.")
+ 
+ 
+def read_price(prompt):
+    """Read a positive price."""
+    while True:
+        try:
+            value = float(read_text(prompt))
+            if 0 &lt; value &lt; 100000:                 # also rejects "nan" and "inf"
+                return value
+        except ValueError:
+            pass
+        print("Please enter a price greater than 0.")
+ 
+ 
+def serve_order(order):
+    """Take portions from stock and push the order on the history stack."""
+    item = menu[order.item_id]
+    item.portions -= order.quantity
+    item.sold += order.quantity
+    order_history.append(order)
+    print(f"Served {order.quantity} x {item.name}.")
+ 
+ 
+def is_valid_id(text):
+    """String handling: check the ID character by character
+    (2-10 characters, starts with a letter, letters and digits only)."""
+    if not 2 &lt;= len(text) &lt;= 10 or not text[0].isalpha():
+        return False
+    for ch in text:
+        if not ch.isalnum():
+            return False
+    return True
+ 
+ 
+def add_menu_item():
+    item_id = read_text("Item ID: ")
+    if not is_valid_id(item_id) or item_id in menu:
+        print("Invalid or duplicate item ID (2-10 letters/digits).")
+        return
+    name = read_text("Item Name: ")
+    if name == "" or "|" in name:
+        print("Name cannot be empty or contain '|'.")
+        return
+    price = read_price("Price: ")
+    portions = read_int("Portions available: ", 0, 1000)
+    menu[item_id] = MenuItem(name, price, portions)
+    print("Menu item added.")
+ 
+ 
+def place_order():
+    item_id = read_text("Item ID: ")
+    if item_id not in menu:
+        print("Item not found.")
+        return
+    order = Order(item_id, read_int("Quantity: ", 1, 100))
+ 
+    if menu[item_id].portions &lt; order.quantity:
+        print("Not enough portions. Order added to the waiting queue.")
+        waiting_orders.append(order)
+        return
+    serve_order(order)
+ 
+ 
+def restock_item():
+    item_id = read_text("Item ID: ")
+    if item_id not in menu:
+        print("Item not found.")
+        return
+    item = menu[item_id]
+    item.portions += read_int("Portions to add: ", 1, 1000)
+    print(f"Stock updated: {item.name} now has {item.portions} portions.")
+ 
+    # Serve waiting orders in arrival order while there is enough stock
+    while waiting_orders:
+        next_order = waiting_orders[0]
+        if menu[next_order.item_id].portions &lt; next_order.quantity:
+            break                                  # keep FIFO order
+        waiting_orders.popleft()
+        print("Waiting order: ", end="")
+        serve_order(next_order)
+ 
+ 
+def sales_report():
+    total_revenue = 0.0
+    print(f"\n{'ID':&lt;8}{'Name':&lt;20}{'Portions':&lt;10}{'Sold':&lt;8}Revenue")
+    for item_id in sorted(menu):
+        item = menu[item_id]
+        revenue = item.sold * item.price
+        total_revenue += revenue
+        print(f"{item_id:&lt;8}{item.name:&lt;20}{item.portions:&lt;10}{item.sold:&lt;8}{revenue:.2f}")
+    print(f"Total revenue: {total_revenue:.2f}")
+    print(f"Orders waiting: {len(waiting_orders)}")
+ 
+    # Filtering with a list comprehension: only the items below LOW_STOCK
+    low_stock = [f"{item.name} ({item.portions})"
+                 for item in menu.values() if item.portions &lt; LOW_STOCK]
+    print("Items to restock: " + (", ".join(low_stock) if low_stock else "none"))
+ 
+ 
+def undo_last_order():
+    if not order_history:
+        print("No orders to undo.")
+        return
+    last = order_history.pop()                     # remove the most recent order
+    item = menu[last.item_id]
+    item.portions += last.quantity
+    item.sold -= last.quantity
+    print(f"Cancelled {last.quantity} x {item.name}.")
+ 
+ 
+def save_data():
+    """Each line in the file: ID|Name|Price|Portions|Sold"""
+    with open(DATA_FILE, "w", encoding="utf-8") as file:
+        for item_id, item in menu.items():
+            file.write(f"{item_id}|{item.name}|{item.price}|{item.portions}|{item.sold}\n")
+    print("Data saved.")
+ 
+ 
+def load_data():
+    if not os.path.exists(DATA_FILE):
+        return
+    with open(DATA_FILE, encoding="utf-8") as file:
+        for line in file:
+            parts = line.rstrip("\n").split("|")
+            try:
+                item_id, name, price, portions, sold = parts
+                menu[item_id] = MenuItem(name, float(price), int(portions), int(sold))
+            except ValueError:
+                continue                           # skip a damaged line
+ 
+ 
+def main():
+    load_data()
+    actions = {1: add_menu_item, 2: place_order, 3: restock_item,
+               4: sales_report, 5: undo_last_order}
+    while True:
+        print("\n1 Add Menu Item\n2 Place Order\n3 Restock Item (serves Queue)"
+              "\n4 Sales Report\n5 Undo Last Order (Stack)\n6 Save and Exit")
+        choice = read_int("Choice: ", 1, 6)
+        if choice == 6:
+            save_data()
+            break
+        actions[choice]()                          # call the function chosen from the menu
+ 
+ 
+if __name__ == "__main__":
+    main()</description>
+      <content:encoded><![CDATA[<p>I don&#x27;t know what it is I feel like I could have made it more shorter ?  It&#x27;s working perfectly like I wanted it to but I feel like I could have done it more better does anyone have any tips or anything that I could fix to make it better ?</p>
+<p>import os
+from collections import deque
+from dataclasses import dataclass
+ 
+# Constant: name of the file that keeps the menu between sessions
+DATA_FILE = &quot;restaurant_py.txt&quot;
+LOW_STOCK = 5      # items with fewer portions than this need restocking</p>
+<p>class MenuItem:
+    &quot;&quot;&quot;One dish on the menu.&quot;&quot;&quot;
+    name: str
+    price: float
+    portions: int      # portions the kitchen can still prepare
+    sold: int = 0      # portions sold so far
+ 
+ 
+(frozen=True)
+class Order:
+    &quot;&quot;&quot;One customer order: a read-only record, similar to a struct.&quot;&quot;&quot;
+    item_id: str
+    quantity: int
+ 
+ 
+# Dictionary: Item ID -&gt; MenuItem
+menu = {}
+ 
+# Queue (FIFO): orders waiting for the kitchen to restock
+waiting_orders = deque()
+ 
+# Stack (LIFO): completed orders, the newest is at the end of the list
+order_history = []
+ 
+ 
+def read_text(prompt):
+    try:
+        return input(prompt).strip()
+    except EOFError:
+        raise SystemExit   # input stream closed
+ 
+ 
+def read_int(prompt, low, high):
+    &quot;&quot;&quot;Read a whole number and repeat until it is between low and high.&quot;&quot;&quot;
+    while True:
+        text = read_text(prompt)
+        if text.isdigit() and low &lt;= int(text) &lt;= high:
+            return int(text)
+        print(f&quot;Please enter a number between {low} and {high}.&quot;)
+ 
+ 
+def read_price(prompt):
+    &quot;&quot;&quot;Read a positive price.&quot;&quot;&quot;
+    while True:
+        try:
+            value = float(read_text(prompt))
+            if 0 &lt; value &lt; 100000:                 # also rejects &quot;nan&quot; and &quot;inf&quot;
+                return value
+        except ValueError:
+            pass
+        print(&quot;Please enter a price greater than 0.&quot;)
+ 
+ 
+def serve_order(order):
+    &quot;&quot;&quot;Take portions from stock and push the order on the history stack.&quot;&quot;&quot;
+    item = menu[order.item_id]
+    item.portions -= order.quantity
+    item.sold += order.quantity
+    order_history.append(order)
+    print(f&quot;Served {order.quantity} x {item.name}.&quot;)
+ 
+ 
+def is_valid_id(text):
+    &quot;&quot;&quot;String handling: check the ID character by character
+    (2-10 characters, starts with a letter, letters and digits only).&quot;&quot;&quot;
+    if not 2 &lt;= len(text) &lt;= 10 or not text[0].isalpha():
+        return False
+    for ch in text:
+        if not ch.isalnum():
+            return False
+    return True
+ 
+ 
+def add_menu_item():
+    item_id = read_text(&quot;Item ID: &quot;)
+    if not is_valid_id(item_id) or item_id in menu:
+        print(&quot;Invalid or duplicate item ID (2-10 letters/digits).&quot;)
+        return
+    name = read_text(&quot;Item Name: &quot;)
+    if name == &quot;&quot; or &quot;|&quot; in name:
+        print(&quot;Name cannot be empty or contain &#x27;|&#x27;.&quot;)
+        return
+    price = read_price(&quot;Price: &quot;)
+    portions = read_int(&quot;Portions available: &quot;, 0, 1000)
+    menu[item_id] = MenuItem(name, price, portions)
+    print(&quot;Menu item added.&quot;)
+ 
+ 
+def place_order():
+    item_id = read_text(&quot;Item ID: &quot;)
+    if item_id not in menu:
+        print(&quot;Item not found.&quot;)
+        return
+    order = Order(item_id, read_int(&quot;Quantity: &quot;, 1, 100))
+ 
+    if menu[item_id].portions &lt; order.quantity:
+        print(&quot;Not enough portions. Order added to the waiting queue.&quot;)
+        waiting_orders.append(order)
+        return
+    serve_order(order)
+ 
+ 
+def restock_item():
+    item_id = read_text(&quot;Item ID: &quot;)
+    if item_id not in menu:
+        print(&quot;Item not found.&quot;)
+        return
+    item = menu[item_id]
+    item.portions += read_int(&quot;Portions to add: &quot;, 1, 1000)
+    print(f&quot;Stock updated: {item.name} now has {item.portions} portions.&quot;)
+ 
+    # Serve waiting orders in arrival order while there is enough stock
+    while waiting_orders:
+        next_order = waiting_orders[0]
+        if menu[next_order.item_id].portions &lt; next_order.quantity:
+            break                                  # keep FIFO order
+        waiting_orders.popleft()
+        print(&quot;Waiting order: &quot;, end=&quot;&quot;)
+        serve_order(next_order)
+ 
+ 
+def sales_report():
+    total_revenue = 0.0
+    print(f&quot;\n{&#x27;ID&#x27;:&lt;8}{&#x27;Name&#x27;:&lt;20}{&#x27;Portions&#x27;:&lt;10}{&#x27;Sold&#x27;:&lt;8}Revenue&quot;)
+    for item_id in sorted(menu):
+        item = menu[item_id]
+        revenue = item.sold * item.price
+        total_revenue += revenue
+        print(f&quot;{item_id:&lt;8}{item.name:&lt;20}{item.portions:&lt;10}{item.sold:&lt;8}{revenue:.2f}&quot;)
+    print(f&quot;Total revenue: {total_revenue:.2f}&quot;)
+    print(f&quot;Orders waiting: {len(waiting_orders)}&quot;)
+ 
+    # Filtering with a list comprehension: only the items below LOW_STOCK
+    low_stock = [f&quot;{item.name} ({item.portions})&quot;
+                 for item in menu.values() if item.portions &lt; LOW_STOCK]
+    print(&quot;Items to restock: &quot; + (&quot;, &quot;.join(low_stock) if low_stock else &quot;none&quot;))
+ 
+ 
+def undo_last_order():
+    if not order_history:
+        print(&quot;No orders to undo.&quot;)
+        return
+    last = order_history.pop()                     # remove the most recent order
+    item = menu[last.item_id]
+    item.portions += last.quantity
+    item.sold -= last.quantity
+    print(f&quot;Cancelled {last.quantity} x {item.name}.&quot;)
+ 
+ 
+def save_data():
+    &quot;&quot;&quot;Each line in the file: ID|Name|Price|Portions|Sold&quot;&quot;&quot;
+    with open(DATA_FILE, &quot;w&quot;, encoding=&quot;utf-8&quot;) as file:
+        for item_id, item in menu.items():
+            file.write(f&quot;{item_id}|{item.name}|{item.price}|{item.portions}|{item.sold}\n&quot;)
+    print(&quot;Data saved.&quot;)
+ 
+ 
+def load_data():
+    if not os.path.exists(DATA_FILE):
+        return
+    with open(DATA_FILE, encoding=&quot;utf-8&quot;) as file:
+        for line in file:
+            parts = line.rstrip(&quot;\n&quot;).split(&quot;|&quot;)
+            try:
+                item_id, name, price, portions, sold = parts
+                menu[item_id] = MenuItem(name, float(price), int(portions), int(sold))
+            except ValueError:
+                continue                           # skip a damaged line
+ 
+ 
+def main():
+    load_data()
+    actions = {1: add_menu_item, 2: place_order, 3: restock_item,
+               4: sales_report, 5: undo_last_order}
+    while True:
+        print(&quot;\n1 Add Menu Item\n2 Place Order\n3 Restock Item (serves Queue)&quot;
+              &quot;\n4 Sales Report\n5 Undo Last Order (Stack)\n6 Save and Exit&quot;)
+        choice = read_int(&quot;Choice: &quot;, 1, 6)
+        if choice == 6:
+            save_data()
+            break
+        actions[choice]()                          # call the function chosen from the menu
+ 
+ 
+if __name__ == &quot;__main__&quot;:
+    main()</p>
+<p><a href="https://www.reddit.com/r/learnpython/comments/1yu92n0/any_code_tips/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Advice on resource management when building LLMs from scratch and post training models</title>
+      <link>https://www.reddit.com/r/learnpython/comments/1yxxo93/advice_on_resource_management_when_building_llms/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnpython/comments/1yxxo93/advice_on_resource_management_when_building_llms/</guid>
+      <comments>https://www.reddit.com/r/learnpython/comments/1yxxo93/advice_on_resource_management_when_building_llms/</comments>
+      <pubDate>Thu, 31 Dec 2026 07:00:05 +0000</pubDate>
+      <dc:creator>u/firydreams</dc:creator>
+      <description>Hi! Beginner question here, I was wondering if anyone here has any advice on how to quickly estimate the amount of RAM, CPU, time needed etc. any other metrics that can bw helpful when i build LLMs from scratch and post train models? This is something that i struggle greatly with - i previously built simpler applications such as telegram bots and games, but I struggle immensely with LLMs because I always underestimate the time that certain processes take and am unable to scope my project appropriately
+
+Any advice would be much appreciated, thank you very much</description>
+      <content:encoded><![CDATA[<p>Hi! Beginner question here, I was wondering if anyone here has any advice on how to quickly estimate the amount of RAM, CPU, time needed etc. any other metrics that can bw helpful when i build LLMs from scratch and post train models? This is something that i struggle greatly with - i previously built simpler applications such as telegram bots and games, but I struggle immensely with LLMs because I always underestimate the time that certain processes take and am unable to scope my project appropriately</p>
+<p>Any advice would be much appreciated, thank you very much</p>
+<p><a href="https://www.reddit.com/r/learnpython/comments/1yxxo93/advice_on_resource_management_when_building_llms/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Question about importing functions into functions</title>
+      <link>https://www.reddit.com/r/learnpython/comments/1yxwsd0/question_about_importing_functions_into_functions/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnpython/comments/1yxwsd0/question_about_importing_functions_into_functions/</guid>
+      <comments>https://www.reddit.com/r/learnpython/comments/1yxwsd0/question_about_importing_functions_into_functions/</comments>
+      <pubDate>Thu, 31 Dec 2026 06:08:32 +0000</pubDate>
+      <dc:creator>u/jefflj98735</dc:creator>
+      <description>If I have a program that calls a function ‘func_a’ from a library (from library_1 import func_a’) and that function requires a function ‘func_b’ from another library, do I import the function (from library_2 import func_b) in library_1 or in my main program, or both?</description>
+      <content:encoded><![CDATA[<p>If I have a program that calls a function ‘func_a’ from a library (from library_1 import func_a’) and that function requires a function ‘func_b’ from another library, do I import the function (from library_2 import func_b) in library_1 or in my main program, or both?</p>
+<p><a href="https://www.reddit.com/r/learnpython/comments/1yxwsd0/question_about_importing_functions_into_functions/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>i am trying to clean up old python versions from my computer and wanting to install 3.15 but for some reason 3 pythons don't appear in the uninstall window</title>
+      <link>https://www.reddit.com/r/learnpython/comments/1yyn6q2/i_am_trying_to_clean_up_old_python_versions_from/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/learnpython/comments/1yyn6q2/i_am_trying_to_clean_up_old_python_versions_from/</guid>
+      <comments>https://www.reddit.com/r/learnpython/comments/1yyn6q2/i_am_trying_to_clean_up_old_python_versions_from/</comments>
+      <pubDate>Fri, 01 Jan 2027 05:45:03 +0000</pubDate>
+      <dc:creator>u/Top-Information-5319</dc:creator>
+      <description>i have fiddled around with various python versions but when i finally wanted to uninstall old versions for some reason 3.11 3.13 and 3.14 don't appear in the 'uninstall program' window from windows 10 and i was wondering if i can just delete their folders?
+
+p.s. they are all installed in a folder inside of 'program files' folder, and those 3 are the only ones that didn't appear on the uninstall window</description>
+      <content:encoded><![CDATA[<p>i have fiddled around with various python versions but when i finally wanted to uninstall old versions for some reason 3.11 3.13 and 3.14 don&#x27;t appear in the &#x27;uninstall program&#x27; window from windows 10 and i was wondering if i can just delete their folders?</p>
+<p>p.s. they are all installed in a folder inside of &#x27;program files&#x27; folder, and those 3 are the only ones that didn&#x27;t appear on the uninstall window</p>
+<p><a href="https://www.reddit.com/r/learnpython/comments/1yyn6q2/i_am_trying_to_clean_up_old_python_versions_from/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

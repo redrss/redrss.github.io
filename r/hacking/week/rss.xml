@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/hacking: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/hacking/top/?t=week</link>
+    <description>The highest-scoring posts on r/hacking over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/hacking</category>
+    <lastBuildDate>Sat, 02 Jan 2027 14:41:28 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/hacking/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google confirms hackers stole Gemini 4 AI model code in breach</title>
+      <link>https://www.reddit.com/r/hacking/comments/1yx5b5w/google_confirms_hackers_stole_gemini_4_ai_model/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/hacking/comments/1yx5b5w/google_confirms_hackers_stole_gemini_4_ai_model/</guid>
+      <comments>https://www.reddit.com/r/hacking/comments/1yx5b5w/google_confirms_hackers_stole_gemini_4_ai_model/</comments>
+      <pubDate>Wed, 30 Dec 2026 08:43:37 +0000</pubDate>
+      <dc:creator>u/CyberMasterV</dc:creator>
+      <category>News</category>
+      <description>Google confirms hackers stole Gemini 4 AI model code in breach</description>
+      <content:encoded><![CDATA[<p><a href="https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/">bleepingcomputer.com</a></p>
+<p><a href="https://www.reddit.com/r/hacking/comments/1yx5b5w/google_confirms_hackers_stole_gemini_4_ai_model/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Anthropic removes Claude app system scanner after privacy backlash</title>
+      <link>https://www.reddit.com/r/hacking/comments/1ywamzb/anthropic_removes_claude_app_system_scanner_after/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/hacking/comments/1ywamzb/anthropic_removes_claude_app_system_scanner_after/</guid>
+      <comments>https://www.reddit.com/r/hacking/comments/1ywamzb/anthropic_removes_claude_app_system_scanner_after/</comments>
+      <pubDate>Tue, 29 Dec 2026 08:15:30 +0000</pubDate>
+      <dc:creator>u/CyberMasterV</dc:creator>
+      <category>News</category>
+      <description>Anthropic removes Claude app system scanner after privacy backlash</description>
+      <content:encoded><![CDATA[<p><a href="https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/">bleepingcomputer.com</a></p>
+<p><a href="https://www.reddit.com/r/hacking/comments/1ywamzb/anthropic_removes_claude_app_system_scanner_after/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>CVE-2026-99284 for Android - Get root shell on Android (Kernel 4.11 to latest - patched versions excluded)</title>
+      <link>https://www.reddit.com/r/hacking/comments/1yvncm5/cve202699284_for_android_get_root_shell_on/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/hacking/comments/1yvncm5/cve202699284_for_android_get_root_shell_on/</guid>
+      <comments>https://www.reddit.com/r/hacking/comments/1yvncm5/cve202699284_for_android_get_root_shell_on/</comments>
+      <pubDate>Mon, 28 Dec 2026 14:44:44 +0000</pubDate>
+      <dc:creator>u/Direct_Quail45</dc:creator>
+      <category>great user hack</category>
+      <description>Hello,
+
+There's a rooting tool surfacing on the rooting community called DFRoot - exploiting Dirty Frag vulnerability (CVE-2026-43284 and CVE-2026-43500)  to get root shell on Android. Unfortunately it doesn't work for certain kernel versions - like 6.1, and kernel versions below 5.10
+
+So for security research, I created an exploit for CVE-2026-99284 on Android
+
+https://gitlab.com/vanshsantoshi/cve-2026-99284-android
+
+It gives root shell over termux on kernel version above 4.11 up to latest - as long as Android Security Level is not too high - like November 2026 Android Security Patch Level.
+
+It's not a full fledged root manager but good for security research - I hope people find it useful
+
+Please let me know if it works or doesn't work on your device, so that I can know ratio of working vs not working. Thank you!
+
+Apk here: https://gitlab.com/vanshsantoshi/cve-2026-99284-android/-/blob/main/app/build/outputs/apk/debug/app-debug.apk?ref_type=heads
+
+Btw, I'm the author of DirtyCloneAndroid, and it's very similar: https://gitlab.com/vanshsantoshi/DirtyCloneAndroid</description>
+      <content:encoded><![CDATA[<p>Hello,</p>
+<p>There&#x27;s a rooting tool surfacing on the rooting community called DFRoot - exploiting Dirty Frag vulnerability (CVE-2026-43284 and CVE-2026-43500)  to get root shell on Android. Unfortunately it doesn&#x27;t work for certain kernel versions - like 6.1, and kernel versions below 5.10</p>
+<p>So for security research, I created an exploit for CVE-2026-99284 on Android</p>
+<p>https://gitlab.com/vanshsantoshi/cve-2026-99284-android</p>
+<p>It gives root shell over termux on kernel version above 4.11 up to latest - as long as Android Security Level is not too high - like November 2026 Android Security Patch Level.</p>
+<p>It&#x27;s not a full fledged root manager but good for security research - I hope people find it useful</p>
+<p>Please let me know if it works or doesn&#x27;t work on your device, so that I can know ratio of working vs not working. Thank you!</p>
+<p>Apk here: https://gitlab.com/vanshsantoshi/cve-2026-99284-android/-/blob/main/app/build/outputs/apk/debug/app-debug.apk?ref_type=heads</p>
+<p>Btw, I&#x27;m the author of DirtyCloneAndroid, and it&#x27;s very similar: https://gitlab.com/vanshsantoshi/DirtyCloneAndroid</p>
+<p><a href="https://www.reddit.com/r/hacking/comments/1yvncm5/cve202699284_for_android_get_root_shell_on/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Self-hosted intelligence fusion and operational awareness; living operational twin (v0.2)</title>
+      <link>https://www.reddit.com/r/hacking/comments/1yyn6cg/selfhosted_intelligence_fusion_and_operational/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/hacking/comments/1yyn6cg/selfhosted_intelligence_fusion_and_operational/</guid>
+      <comments>https://www.reddit.com/r/hacking/comments/1yyn6cg/selfhosted_intelligence_fusion_and_operational/</comments>
+      <pubDate>Fri, 01 Jan 2027 05:44:21 +0000</pubDate>
+      <dc:creator>u/Distinct-Pie2389</dc:creator>
+      <category>Resources</category>
+      <description>Self-hosted intelligence fusion and operational awareness; living operational twin (v0.2)</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/Phrourios/Watchpost">github.com</a></p>
+<p><a href="https://www.reddit.com/r/hacking/comments/1yyn6cg/selfhosted_intelligence_fusion_and_operational/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

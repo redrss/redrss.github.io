@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/uBlockOrigin: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/uBlockOrigin/top/?t=week</link>
+    <description>The highest-scoring posts on r/uBlockOrigin over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/uBlockOrigin</category>
+    <lastBuildDate>Fri, 01 Jan 2027 18:42:36 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/ublockorigin/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Is there a way to block AI-tagged videos to come up in my parents' YouTube feed on the computer?</title>
+      <link>https://www.reddit.com/r/uBlockOrigin/comments/1yuufk7/is_there_a_way_to_block_aitagged_videos_to_come/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/uBlockOrigin/comments/1yuufk7/is_there_a_way_to_block_aitagged_videos_to_come/</guid>
+      <comments>https://www.reddit.com/r/uBlockOrigin/comments/1yuufk7/is_there_a_way_to_block_aitagged_videos_to_come/</comments>
+      <pubDate>Sun, 27 Dec 2026 15:02:56 +0000</pubDate>
+      <dc:creator>u/SeanKilpatrickFan</dc:creator>
+      <category>Answered</category>
+      <description>I got a glimpse of their YouTube feed over the holidays and they're plagued with the no name AI text to speech slop videos or AI stories.
+
+When I tell a specific video is AI they tune it out but they still keep clicking. Those videos have the AI tag below the title but it's too small for them to always see it.
+
+Can I block it for their greater good. It's mostly just slop content or fearmongering about the war</description>
+      <content:encoded><![CDATA[<p>I got a glimpse of their YouTube feed over the holidays and they&#x27;re plagued with the no name AI text to speech slop videos or AI stories.</p>
+<p>When I tell a specific video is AI they tune it out but they still keep clicking. Those videos have the AI tag below the title but it&#x27;s too small for them to always see it.</p>
+<p>Can I block it for their greater good. It&#x27;s mostly just slop content or fearmongering about the war</p>
+<p><a href="https://www.reddit.com/r/uBlockOrigin/comments/1yuufk7/is_there_a_way_to_block_aitagged_videos_to_come/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>My Twitch filters + ads block</title>
+      <link>https://www.reddit.com/r/uBlockOrigin/comments/1yxci80/my_twitch_filters_ads_block/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/uBlockOrigin/comments/1yxci80/my_twitch_filters_ads_block/</guid>
+      <comments>https://www.reddit.com/r/uBlockOrigin/comments/1yxci80/my_twitch_filters_ads_block/</comments>
+      <pubDate>Wed, 30 Dec 2026 15:09:49 +0000</pubDate>
+      <dc:creator>u/Onion_Cutter_ninja</dc:creator>
+      <category>Other</category>
+      <description>What these filters do:
+
+Hide recommended channels and discovery sections.
+
+Hide recommended channels and discovery sections.
+
+Hide recommended categories.
+
+Hide recommended categories.
+
+Hide Viewers Also Watch sections.
+
+Hide Viewers Also Watch sections.
+
+Remove Community Highlights.
+
+Remove Community Highlights.
+
+Hide Picture-in-Picture interface elements.
+
+Hide Picture-in-Picture interface elements.
+
+Remove selected buttons and other unnecessary interface components.
+
+Remove selected buttons and other unnecessary interface components.
+
+Clean up various additional Twitch layout elements.
+
+Clean up various additional Twitch layout elements.
+
+How they work:
+
+These are cosmetic filters (##), meaning they hide elements visually rather than blocking Twitch requests or interfering with video playback.
+
+www.twitch.tv##.kCBkGE.InjectLayout-sc-1i43xsx-0 &gt; div
+www.twitch.tv##.gWaIYG.Layout-sc-1xcs6mc-0
+www.twitch.tv##div.VxLcr.Layout-sc-1xcs6mc-0:nth-of-type(5)
+www.twitch.tv##.gmbpwB.Layout-sc-1xcs6mc-0
+www.twitch.tv##div.VxLcr.Layout-sc-1xcs6mc-0:nth-of-type(6)
+www.twitch.tv##.iDMNUO.InjectLayout-sc-1i43xsx-0 &gt; .yezmM.ScCoreButton-sc-ocjdkq-0
+www.twitch.tv##.tw-title.lbYztg.gLhlNG.ScTitleText-sc-d9mj2s-0.CoreText-sc-1txzju1-0
+www.twitch.tv##.fDCFaY.Layout-sc-1xcs6mc-0 &gt; .ihSefD.Layout-sc-1xcs6mc-0
+www.twitch.tv##[aria-label="Recommended Channels"]
+www.twitch.tv##[aria-label="Live Channels"]
+www.twitch.tv##[aria-label="Recommended Categories"]
+www.twitch.tv##.dKitkM.Layout-sc-1xcs6mc-0
+www.twitch.tv##[aria-label$=" Viewers Also Watch"]
+www.twitch.tv##.picture-by-picture-player.dBhdkn.Layout-sc-1xcs6mc-0
+www.twitch.tv##.cmEeWB.Layout-sc-1xcs6mc-0
+www.twitch.tv##.eZTUAV.Layout-sc-1xcs6mc-0
+www.twitch.tv##.community-highlight.bYZMRh.Layout-sc-1xcs6mc-0
+www.twitch.tv##.dbwBNW.Layout-sc-1xcs6mc-0
+www.twitch.tv##.hcTowp.Layout-sc-1xcs6mc-0
+www.twitch.tv##.iXVlMj.Layout-sc-1xcs6mc-0
+www.twitch.tv##.bohlnR.InjectLayout-sc-1i43xsx-0 &gt; .jRpFkX.ScCoreButton-sc-ocjdkq-0
+www.twitch.tv##div.fHcEag.Layout-sc-1xcs6mc-0:nth-of-type(5)
+www.twitch.tv##.bfySpM.Layout-sc-1xcs6mc-0
+www.twitch.tv##.dZXbCw.Layout-sc-1xcs6mc-0 &gt; .Layout-sc-1xcs6mc-0
+www.twitch.tv##.cTbXER.Layout-sc-1xcs6mc-0
+www.twitch.tv##.frplMf.Layout-sc-1xcs6mc-0 &gt; .iSRtqO.Layout-sc-1xcs6mc-0 &gt; div &gt; .bohlnR.InjectLayout-sc-1i43xsx-0 &gt; .jcYIUn.ScButtonIcon-sc-9yap0r-0.eBQIRH.ScCoreButton-sc-ocjdkq-0
+www.twitch.tv##div.fHcEag.Layout-sc-1xcs6mc-0:nth-of-type(6)
+www.twitch.tv##.jDHZxa.InjectLayout-sc-1i43xsx-0 &gt; .jNwJCo.Layout-sc-1xcs6mc-0 &gt; .Layout-sc-1xcs6mc-0
+
+||twitch.tv/r/ts^$script</description>
+      <content:encoded><![CDATA[<p>What these filters do:</p>
+<p>Hide recommended channels and discovery sections.</p>
+<p>Hide recommended channels and discovery sections.</p>
+<p>Hide recommended categories.</p>
+<p>Hide recommended categories.</p>
+<p>Hide Viewers Also Watch sections.</p>
+<p>Hide Viewers Also Watch sections.</p>
+<p>Remove Community Highlights.</p>
+<p>Remove Community Highlights.</p>
+<p>Hide Picture-in-Picture interface elements.</p>
+<p>Hide Picture-in-Picture interface elements.</p>
+<p>Remove selected buttons and other unnecessary interface components.</p>
+<p>Remove selected buttons and other unnecessary interface components.</p>
+<p>Clean up various additional Twitch layout elements.</p>
+<p>Clean up various additional Twitch layout elements.</p>
+<p>How they work:</p>
+<p>These are cosmetic filters (##), meaning they hide elements visually rather than blocking Twitch requests or interfering with video playback.</p>
+<p>www.twitch.tv##.kCBkGE.InjectLayout-sc-1i43xsx-0 &gt; div
+www.twitch.tv##.gWaIYG.Layout-sc-1xcs6mc-0
+www.twitch.tv##div.VxLcr.Layout-sc-1xcs6mc-0:nth-of-type(5)
+www.twitch.tv##.gmbpwB.Layout-sc-1xcs6mc-0
+www.twitch.tv##div.VxLcr.Layout-sc-1xcs6mc-0:nth-of-type(6)
+www.twitch.tv##.iDMNUO.InjectLayout-sc-1i43xsx-0 &gt; .yezmM.ScCoreButton-sc-ocjdkq-0
+www.twitch.tv##.tw-title.lbYztg.gLhlNG.ScTitleText-sc-d9mj2s-0.CoreText-sc-1txzju1-0
+www.twitch.tv##.fDCFaY.Layout-sc-1xcs6mc-0 &gt; .ihSefD.Layout-sc-1xcs6mc-0
+www.twitch.tv##[aria-label=&quot;Recommended Channels&quot;]
+www.twitch.tv##[aria-label=&quot;Live Channels&quot;]
+www.twitch.tv##[aria-label=&quot;Recommended Categories&quot;]
+www.twitch.tv##.dKitkM.Layout-sc-1xcs6mc-0
+www.twitch.tv##[aria-label$=&quot; Viewers Also Watch&quot;]
+www.twitch.tv##.picture-by-picture-player.dBhdkn.Layout-sc-1xcs6mc-0
+www.twitch.tv##.cmEeWB.Layout-sc-1xcs6mc-0
+www.twitch.tv##.eZTUAV.Layout-sc-1xcs6mc-0
+www.twitch.tv##.community-highlight.bYZMRh.Layout-sc-1xcs6mc-0
+www.twitch.tv##.dbwBNW.Layout-sc-1xcs6mc-0
+www.twitch.tv##.hcTowp.Layout-sc-1xcs6mc-0
+www.twitch.tv##.iXVlMj.Layout-sc-1xcs6mc-0
+www.twitch.tv##.bohlnR.InjectLayout-sc-1i43xsx-0 &gt; .jRpFkX.ScCoreButton-sc-ocjdkq-0
+www.twitch.tv##div.fHcEag.Layout-sc-1xcs6mc-0:nth-of-type(5)
+www.twitch.tv##.bfySpM.Layout-sc-1xcs6mc-0
+www.twitch.tv##.dZXbCw.Layout-sc-1xcs6mc-0 &gt; .Layout-sc-1xcs6mc-0
+www.twitch.tv##.cTbXER.Layout-sc-1xcs6mc-0
+www.twitch.tv##.frplMf.Layout-sc-1xcs6mc-0 &gt; .iSRtqO.Layout-sc-1xcs6mc-0 &gt; div &gt; .bohlnR.InjectLayout-sc-1i43xsx-0 &gt; .jcYIUn.ScButtonIcon-sc-9yap0r-0.eBQIRH.ScCoreButton-sc-ocjdkq-0
+www.twitch.tv##div.fHcEag.Layout-sc-1xcs6mc-0:nth-of-type(6)
+www.twitch.tv##.jDHZxa.InjectLayout-sc-1i43xsx-0 &gt; .jNwJCo.Layout-sc-1xcs6mc-0 &gt; .Layout-sc-1xcs6mc-0</p>
+<p>||twitch.tv/r/ts^$script</p>
+<p><a href="https://www.reddit.com/r/uBlockOrigin/comments/1yxci80/my_twitch_filters_ads_block/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How do i stop AI channels showing up on the sidebar recommendation?</title>
+      <link>https://www.reddit.com/r/uBlockOrigin/comments/1yxkv2i/how_do_i_stop_ai_channels_showing_up_on_the/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/uBlockOrigin/comments/1yxkv2i/how_do_i_stop_ai_channels_showing_up_on_the/</guid>
+      <comments>https://www.reddit.com/r/uBlockOrigin/comments/1yxkv2i/how_do_i_stop_ai_channels_showing_up_on_the/</comments>
+      <pubDate>Wed, 30 Dec 2026 20:42:35 +0000</pubDate>
+      <dc:creator>u/bobalazs69</dc:creator>
+      <category>Answered</category>
+      <description>This one for example. Weirdward Bound. 97K subs, 225 videos, all comments written by bots I don't want AI content at all.</description>
+      <content:encoded><![CDATA[<p>This one for example. Weirdward Bound. 97K subs, 225 videos, all comments written by bots I don&#x27;t want AI content at all.</p>
+<p><a href="https://www.reddit.com/r/uBlockOrigin/comments/1yxkv2i/how_do_i_stop_ai_channels_showing_up_on_the/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>my filter to remove shorts from youtube</title>
+      <link>https://www.reddit.com/r/uBlockOrigin/comments/1yubav3/my_filter_to_remove_shorts_from_youtube/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/uBlockOrigin/comments/1yubav3/my_filter_to_remove_shorts_from_youtube/</guid>
+      <comments>https://www.reddit.com/r/uBlockOrigin/comments/1yubav3/my_filter_to_remove_shorts_from_youtube/</comments>
+      <pubDate>Sat, 26 Dec 2026 21:42:07 +0000</pubDate>
+      <dc:creator>u/Great_Baby9745</dc:creator>
+      <category>YouTube Tweaks</category>
+      <description>So, I personally hate seeing shorts. their thumbnails look stupid, their content is stupid, just overall hate. I have an extension that fixes dumb thumbnails, but just can't deal with shorts.
+
+I use the following filters to remove shorts:
+
+the second item is to remove normal shorts, on homepagebut not remove normal videos from youtube searches.the third item is to remove shorts from searches.
+
+```
+
+www.youtube.com##[title="Shorts"]
+
+www.youtube.com##:matches-path(/^(?!\/results)/) #dismissible
+
+www.youtube.com##grid-shelf-view-model.grid-shelf-with-top-margin.ytd-item-section-renderer.ytGridShelfViewModelHost
+
+```
+
+don't know how relevant this is for this sub, maybe it helps somebody</description>
+      <content:encoded><![CDATA[<p>So, I personally hate seeing shorts. their thumbnails look stupid, their content is stupid, just overall hate. I have an extension that fixes dumb thumbnails, but just can&#x27;t deal with shorts.</p>
+<p>I use the following filters to remove shorts:</p>
+<p>the second item is to remove normal shorts, on homepagebut not remove normal videos from youtube searches.the third item is to remove shorts from searches.</p>
+<p>```</p>
+<p>www.youtube.com##[title=&quot;Shorts&quot;]</p>
+<p>www.youtube.com##:matches-path(/^(?!\/results)/) #dismissible</p>
+<p>www.youtube.com##grid-shelf-view-model.grid-shelf-with-top-margin.ytd-item-section-renderer.ytGridShelfViewModelHost</p>
+<p>```</p>
+<p>don&#x27;t know how relevant this is for this sub, maybe it helps somebody</p>
+<p><a href="https://www.reddit.com/r/uBlockOrigin/comments/1yubav3/my_filter_to_remove_shorts_from_youtube/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What's up with this Claude commit?</title>
+      <link>https://www.reddit.com/r/uBlockOrigin/comments/1yyfmh4/whats_up_with_this_claude_commit/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/uBlockOrigin/comments/1yyfmh4/whats_up_with_this_claude_commit/</guid>
+      <comments>https://www.reddit.com/r/uBlockOrigin/comments/1yyfmh4/whats_up_with_this_claude_commit/</comments>
+      <pubDate>Thu, 31 Dec 2026 22:21:22 +0000</pubDate>
+      <dc:creator>u/AndyGates2268</dc:creator>
+      <category>Answered</category>
+      <description>Abandoning fast light and supportable? Say it's not so!
+
+github    com/gorhill/uBlock/commit/29cec9eb02039e25e8477f98292c6b29d2020e15</description>
+      <content:encoded><![CDATA[<p>Abandoning fast light and supportable? Say it&#x27;s not so!</p>
+<p>github    com/gorhill/uBlock/commit/29cec9eb02039e25e8477f98292c6b29d2020e15</p>
+<p><a href="https://www.reddit.com/r/uBlockOrigin/comments/1yyfmh4/whats_up_with_this_claude_commit/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cloudflare Verification screen</title>
+      <link>https://www.reddit.com/r/uBlockOrigin/comments/1yx7cp3/cloudflare_verification_screen/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/uBlockOrigin/comments/1yx7cp3/cloudflare_verification_screen/</guid>
+      <comments>https://www.reddit.com/r/uBlockOrigin/comments/1yx7cp3/cloudflare_verification_screen/</comments>
+      <pubDate>Wed, 30 Dec 2026 10:52:23 +0000</pubDate>
+      <dc:creator>u/nathanieloffer</dc:creator>
+      <category>Answered</category>
+      <description>I'm wondering if there is a way to setup a filter so these site verification things pass but at the same time my normal settings aren't compromised for the site itself?
+
+I feel like I have to lift my block level to get past the Cloudflare stuff which leaves my Ublock more open than I want it.
+
+Has anyone got something to work for this?</description>
+      <content:encoded><![CDATA[<p>I&#x27;m wondering if there is a way to setup a filter so these site verification things pass but at the same time my normal settings aren&#x27;t compromised for the site itself?</p>
+<p>I feel like I have to lift my block level to get past the Cloudflare stuff which leaves my Ublock more open than I want it.</p>
+<p>Has anyone got something to work for this?</p>
+<p><a href="https://www.reddit.com/r/uBlockOrigin/comments/1yx7cp3/cloudflare_verification_screen/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>uBO Detected as NoScript or Ghostery</title>
+      <link>https://www.reddit.com/r/uBlockOrigin/comments/1yvwy3s/ubo_detected_as_noscript_or_ghostery/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/uBlockOrigin/comments/1yvwy3s/ubo_detected_as_noscript_or_ghostery/</guid>
+      <comments>https://www.reddit.com/r/uBlockOrigin/comments/1yvwy3s/ubo_detected_as_noscript_or_ghostery/</comments>
+      <pubDate>Mon, 28 Dec 2026 21:07:31 +0000</pubDate>
+      <dc:creator>u/maltanarchy</dc:creator>
+      <category>Need Troubleshooting Info</category>
+      <description>Trying to login, and site won't login. It says disable NoScript or Ghostery. Any fix other than just turning off uBO on that site?
+
+This is on Edge with uBO, not uBOL.
+
+https://www.expertpay.com/employerapp/
+
+Thanks</description>
+      <content:encoded><![CDATA[<p>Trying to login, and site won&#x27;t login. It says disable NoScript or Ghostery. Any fix other than just turning off uBO on that site?</p>
+<p>This is on Edge with uBO, not uBOL.</p>
+<p>https://www.expertpay.com/employerapp/</p>
+<p>Thanks</p>
+<p><a href="https://www.reddit.com/r/uBlockOrigin/comments/1yvwy3s/ubo_detected_as_noscript_or_ghostery/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>cbs sports adblock detection</title>
+      <link>https://www.reddit.com/r/uBlockOrigin/comments/1yv0qkh/cbs_sports_adblock_detection/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/uBlockOrigin/comments/1yv0qkh/cbs_sports_adblock_detection/</guid>
+      <comments>https://www.reddit.com/r/uBlockOrigin/comments/1yv0qkh/cbs_sports_adblock_detection/</comments>
+      <pubDate>Sun, 27 Dec 2026 19:30:01 +0000</pubDate>
+      <dc:creator>u/Ravenlorde</dc:creator>
+      <category>Waiting for feedback (admiral)</category>
+      <description>cbssports.com detects adblock, and trying to use the element picker on the notice makes scrolling and navigating inoperable.
+
+uBlock Origin 1.78.2 FireFox 162.0.2 https://www.cbssports.com/nfl/scoreboard/</description>
+      <content:encoded><![CDATA[<p>cbssports.com detects adblock, and trying to use the element picker on the notice makes scrolling and navigating inoperable.</p>
+<p>uBlock Origin 1.78.2 FireFox 162.0.2 https://www.cbssports.com/nfl/scoreboard/</p>
+<p><a href="https://www.reddit.com/r/uBlockOrigin/comments/1yv0qkh/cbs_sports_adblock_detection/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Paramount+ in Firefox — Why filtering on dclk_video_ads alone can break playback</title>
+      <link>https://www.reddit.com/r/uBlockOrigin/comments/1yu6hqy/paramount_in_firefox_why_filtering_on_dclk_video/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/uBlockOrigin/comments/1yu6hqy/paramount_in_firefox_why_filtering_on_dclk_video/</guid>
+      <comments>https://www.reddit.com/r/uBlockOrigin/comments/1yu6hqy/paramount_in_firefox_why_filtering_on_dclk_video/</comments>
+      <pubDate>Sat, 26 Dec 2026 18:06:58 +0000</pubDate>
+      <dc:creator>u/Soggy_Elevator_7358</dc:creator>
+      <category>Other</category>
+      <description>I spent part of Christmas Eve teaching uBlock Origin to distinguish between commercials and actual programming on Paramount+.
+
+I even went to the trouble of writing up my results on our blog - which is probably why my post here got blocked two days ago.
+
+Anyway, here's the upshot. You can always find the full story at doctorwyrm.com if you want the entertaining version.
+
+Apparently, Paramount was kind enough to label the commercials for me. ^_^
+
+I was watching on-demand episodes of Avatar: Seven Havens on the U.S. ad-supported plan, using Firefox on Windows.
+
+The first filter I tried was one that had already been shared by another user.
+
+||dai.google.com^$domain=paramountplus.com
+
+What caught my attention while examining the uBO logger was that all 68 requests to Google Video in my capture contained source=dclk_video_ads in the URL.
+
+Well, that oughta make writing a filter ridiculously easy, right?
+
+Except eight requests for pieces of the actual episode also contained that identifier.
+
+-_-
+
+It was embedded in the nor (next object request) field of Common Media Client Data (CMCD), which was telling the server what the player expected to request next.
+
+The actual programming was coming from vod.pplus.paramount.tech.
+
+Consequently, I came up with this additional filter.
+
+||googlevideo.com/videoplayback?*source=dclk_video_ads^$xhr,domain=paramountplus.com
+
+To try these yourself, open the uBO dashboard, select My filters, paste the rules on separate lines and click Apply changes.
+
+With both rules present and uBO enabled, I initially encountered error 3005. After refreshing, the commercial break markers disappeared from the playback bar and I was able to watch without commercials.
+
+Full disclosure, I also discovered that I'd somehow managed to disable uBO for Paramount+ during my earlier testing. So much for my scientific methodology. Lmao.
+
+I haven't established whether both custom filters are necessary, or whether the default lists would have handled everything independently.
+
+If you're experimenting, I'd suggest checking the logger before adding either rule. Clicking a matched filter will tell you which list supplied it.
+
+I'm particularly interested in whether anyone has found a more elegant way to distinguish between the actual advertising requests and references to upcoming advertising segments embedded in legitimate requests.
+
+Also, if anyone has tested this configuration and retained their watch history and playback position, I'd love to hear about it.
+
+— Vivian</description>
+      <content:encoded><![CDATA[<p>I spent part of Christmas Eve teaching uBlock Origin to distinguish between commercials and actual programming on Paramount+.</p>
+<p>I even went to the trouble of writing up my results on our blog - which is probably why my post here got blocked two days ago.</p>
+<p>Anyway, here&#x27;s the upshot. You can always find the full story at doctorwyrm.com if you want the entertaining version.</p>
+<p>Apparently, Paramount was kind enough to label the commercials for me. ^_^</p>
+<p>I was watching on-demand episodes of Avatar: Seven Havens on the U.S. ad-supported plan, using Firefox on Windows.</p>
+<p>The first filter I tried was one that had already been shared by another user.</p>
+<p>||dai.google.com^$domain=paramountplus.com</p>
+<p>What caught my attention while examining the uBO logger was that all 68 requests to Google Video in my capture contained source=dclk_video_ads in the URL.</p>
+<p>Well, that oughta make writing a filter ridiculously easy, right?</p>
+<p>Except eight requests for pieces of the actual episode also contained that identifier.</p>
+<p>-_-</p>
+<p>It was embedded in the nor (next object request) field of Common Media Client Data (CMCD), which was telling the server what the player expected to request next.</p>
+<p>The actual programming was coming from vod.pplus.paramount.tech.</p>
+<p>Consequently, I came up with this additional filter.</p>
+<p>||googlevideo.com/videoplayback?*source=dclk_video_ads^$xhr,domain=paramountplus.com</p>
+<p>To try these yourself, open the uBO dashboard, select My filters, paste the rules on separate lines and click Apply changes.</p>
+<p>With both rules present and uBO enabled, I initially encountered error 3005. After refreshing, the commercial break markers disappeared from the playback bar and I was able to watch without commercials.</p>
+<p>Full disclosure, I also discovered that I&#x27;d somehow managed to disable uBO for Paramount+ during my earlier testing. So much for my scientific methodology. Lmao.</p>
+<p>I haven&#x27;t established whether both custom filters are necessary, or whether the default lists would have handled everything independently.</p>
+<p>If you&#x27;re experimenting, I&#x27;d suggest checking the logger before adding either rule. Clicking a matched filter will tell you which list supplied it.</p>
+<p>I&#x27;m particularly interested in whether anyone has found a more elegant way to distinguish between the actual advertising requests and references to upcoming advertising segments embedded in legitimate requests.</p>
+<p>Also, if anyone has tested this configuration and retained their watch history and playback position, I&#x27;d love to hear about it.</p>
+<p>— Vivian</p>
+<p><a href="https://www.reddit.com/r/uBlockOrigin/comments/1yu6hqy/paramount_in_firefox_why_filtering_on_dclk_video/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Every single filter on twitter just stopped working at once?</title>
+      <link>https://www.reddit.com/r/uBlockOrigin/comments/1yy8eze/every_single_filter_on_twitter_just_stopped/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/uBlockOrigin/comments/1yy8eze/every_single_filter_on_twitter_just_stopped/</guid>
+      <comments>https://www.reddit.com/r/uBlockOrigin/comments/1yy8eze/every_single_filter_on_twitter_just_stopped/</comments>
+      <pubDate>Thu, 31 Dec 2026 16:46:37 +0000</pubDate>
+      <dc:creator>u/Tas_the_Thing</dc:creator>
+      <category>Waiting for feedback</category>
+      <description>Grok buttons, sponsored trends, and pop-ups advertising premium all suddenly came back at once. If I try to use the picker to reblock them, most of them just reappear. What on earth is going on?</description>
+      <content:encoded><![CDATA[<p>Grok buttons, sponsored trends, and pop-ups advertising premium all suddenly came back at once. If I try to use the picker to reblock them, most of them just reappear. What on earth is going on?</p>
+<p><a href="https://www.reddit.com/r/uBlockOrigin/comments/1yy8eze/every_single_filter_on_twitter_just_stopped/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

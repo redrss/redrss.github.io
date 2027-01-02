@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/rails: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/rails/top/?t=week</link>
+    <description>The highest-scoring posts on r/rails over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/rails</category>
+    <lastBuildDate>Sat, 02 Jan 2027 03:57:21 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/rails/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Cambrian Explosion of Compiled Rails</title>
+      <link>https://www.reddit.com/r/rails/comments/1yw9ocl/the_cambrian_explosion_of_compiled_rails/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rails/comments/1yw9ocl/the_cambrian_explosion_of_compiled_rails/</guid>
+      <comments>https://www.reddit.com/r/rails/comments/1yw9ocl/the_cambrian_explosion_of_compiled_rails/</comments>
+      <pubDate>Tue, 29 Dec 2026 07:17:42 +0000</pubDate>
+      <dc:creator>u/lulalala_anime</dc:creator>
+      <description>The Cambrian Explosion of Compiled Rails</description>
+      <content:encoded><![CDATA[<p><a href="https://code.lulalala.com/2026/1229-0001.html">code.lulalala.com</a></p>
+<p><a href="https://www.reddit.com/r/rails/comments/1yw9ocl/the_cambrian_explosion_of_compiled_rails/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I built Railsbox — run a real Rails application entirely in the browser, without hosting a Rails server</title>
+      <link>https://www.reddit.com/r/rails/comments/1yuql9r/i_built_railsbox_run_a_real_rails_application/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rails/comments/1yuql9r/i_built_railsbox_run_a_real_rails_application/</guid>
+      <comments>https://www.reddit.com/r/rails/comments/1yuql9r/i_built_railsbox_run_a_real_rails_application/</comments>
+      <pubDate>Sun, 27 Dec 2026 11:44:55 +0000</pubDate>
+      <dc:creator>u/pinfada</dc:creator>
+      <category>Open source</category>
+      <description>Hey everyone,
+
+I wanted a way to let people try a Rails project straight from GitHub without installing anything or maintaining a demo server.
+
+So I built Railsbox.
+
+It runs a real Rails app inside a Linux VM in the browser (Ruby, Puma, and SQLite or PostgreSQL), powered by v86/Wasm, and the whole thing can be hosted statically on GitHub Pages.
+
+The main downside right now is startup time (~30–60s, sometimes more). I'd love to hear any ideas on how to bring that down.
+
+GitHub
+
+GitHub
+
+Live demos
+
+Live demos
+
+Would you find this useful for your own projects?</description>
+      <content:encoded><![CDATA[<p>Hey everyone,</p>
+<p>I wanted a way to let people try a Rails project straight from GitHub without installing anything or maintaining a demo server.</p>
+<p>So I built Railsbox.</p>
+<p>It runs a real Rails app inside a Linux VM in the browser (Ruby, Puma, and SQLite or PostgreSQL), powered by v86/Wasm, and the whole thing can be hosted statically on GitHub Pages.</p>
+<p>The main downside right now is startup time (~30–60s, sometimes more). I&#x27;d love to hear any ideas on how to bring that down.</p>
+<p>GitHub</p>
+<p>GitHub</p>
+<p>Live demos</p>
+<p>Live demos</p>
+<p>Would you find this useful for your own projects?</p>
+<p><a href="https://www.reddit.com/r/rails/comments/1yuql9r/i_built_railsbox_run_a_real_rails_application/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I built Cabby, an open-source Rust WebSocket server for Action Cable and Hotwire</title>
+      <link>https://www.reddit.com/r/rails/comments/1yx2423/i_built_cabby_an_opensource_rust_websocket_server/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rails/comments/1yx2423/i_built_cabby_an_opensource_rust_websocket_server/</guid>
+      <comments>https://www.reddit.com/r/rails/comments/1yx2423/i_built_cabby_an_opensource_rust_websocket_server/</comments>
+      <pubDate>Wed, 30 Dec 2026 05:32:47 +0000</pubDate>
+      <dc:creator>u/DaniG2k</dc:creator>
+      <description>I've been building Cabby, an open-source (MIT) Rust WebSocket server for Rails apps using Action Cable and Hotwire/Turbo Streams, along with a small companion gem (cabby-rails).
+
+Like AnyCable, it keeps long-lived WebSocket connections out of Puma and only calls your Rails app over RPC when someone connects, subscribes, or sends a message. Your existing channels and turbo_stream_from helpers stay the same.
+
+A few things I focused on:
+
+Simple setup with bundle add cabby-rails and bin/rails g cabby:setup
+
+Simple setup with bundle add cabby-rails and bin/rails g cabby:setup
+
+No Redis required on a single node (uses SQLite for durable stream history and reconnect catch-up, or Postgres/Redis/NATS for multi-node)
+
+No Redis required on a single node (uses SQLite for durable stream history and reconnect catch-up, or Postgres/Redis/NATS for multi-node)
+
+Everything is MIT, including presence, whispers, binary formats, and HTTP long-polling fallback
+
+Everything is MIT, including presence, whispers, binary formats, and HTTP long-polling fallback
+
+Uses about 58 MB RAM for 10k idle connections (also speaks AnyCable's RPC protocol if you're already using anycable-rails)
+
+Uses about 58 MB RAM for 10k idle connections (also speaks AnyCable's RPC protocol if you're already using anycable-rails)
+
+Site, benchmarks, and Rails guide: https://cabbyhq.com GitHub (MIT): https://github.com/cabbyhq/cabby
+
+Everything is open source to self-host, and there's also a managed option on the site if you'd rather skip running the server yourself.
+
+Would love feedback from anyone using Action Cable, Solid Cable, or AnyCable in production!</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve been building Cabby, an open-source (MIT) Rust WebSocket server for Rails apps using Action Cable and Hotwire/Turbo Streams, along with a small companion gem (cabby-rails).</p>
+<p>Like AnyCable, it keeps long-lived WebSocket connections out of Puma and only calls your Rails app over RPC when someone connects, subscribes, or sends a message. Your existing channels and turbo_stream_from helpers stay the same.</p>
+<p>A few things I focused on:</p>
+<p>Simple setup with bundle add cabby-rails and bin/rails g cabby:setup</p>
+<p>Simple setup with bundle add cabby-rails and bin/rails g cabby:setup</p>
+<p>No Redis required on a single node (uses SQLite for durable stream history and reconnect catch-up, or Postgres/Redis/NATS for multi-node)</p>
+<p>No Redis required on a single node (uses SQLite for durable stream history and reconnect catch-up, or Postgres/Redis/NATS for multi-node)</p>
+<p>Everything is MIT, including presence, whispers, binary formats, and HTTP long-polling fallback</p>
+<p>Everything is MIT, including presence, whispers, binary formats, and HTTP long-polling fallback</p>
+<p>Uses about 58 MB RAM for 10k idle connections (also speaks AnyCable&#x27;s RPC protocol if you&#x27;re already using anycable-rails)</p>
+<p>Uses about 58 MB RAM for 10k idle connections (also speaks AnyCable&#x27;s RPC protocol if you&#x27;re already using anycable-rails)</p>
+<p>Site, benchmarks, and Rails guide: https://cabbyhq.com GitHub (MIT): https://github.com/cabbyhq/cabby</p>
+<p>Everything is open source to self-host, and there&#x27;s also a managed option on the site if you&#x27;d rather skip running the server yourself.</p>
+<p>Would love feedback from anyone using Action Cable, Solid Cable, or AnyCable in production!</p>
+<p><a href="https://www.reddit.com/r/rails/comments/1yx2423/i_built_cabby_an_opensource_rust_websocket_server/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How do I resist the thought that learning programming is useless because of AI? should I even?</title>
+      <link>https://www.reddit.com/r/rails/comments/1yyka2z/how_do_i_resist_the_thought_that_learning/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rails/comments/1yyka2z/how_do_i_resist_the_thought_that_learning/</guid>
+      <comments>https://www.reddit.com/r/rails/comments/1yyka2z/how_do_i_resist_the_thought_that_learning/</comments>
+      <pubDate>Fri, 01 Jan 2027 02:45:03 +0000</pubDate>
+      <dc:creator>u/iou810</dc:creator>
+      <description>I want to build and run a SaaS by my self and I'm learning RoR and enjoying it but on the other side of my mind there's this thought that I might be wasting my time because of the posts everywhere saying that even professional programmers are not even looking at codes anymore.
+
+But if that was true, anyone would be able to replace them which is not true so should I think of those posts as half exaggerations and keep learning it? I'd appreciate any inputs from you guys. thanks for reading.</description>
+      <content:encoded><![CDATA[<p>I want to build and run a SaaS by my self and I&#x27;m learning RoR and enjoying it but on the other side of my mind there&#x27;s this thought that I might be wasting my time because of the posts everywhere saying that even professional programmers are not even looking at codes anymore.</p>
+<p>But if that was true, anyone would be able to replace them which is not true so should I think of those posts as half exaggerations and keep learning it? I&#x27;d appreciate any inputs from you guys. thanks for reading.</p>
+<p><a href="https://www.reddit.com/r/rails/comments/1yyka2z/how_do_i_resist_the_thought_that_learning/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>What changed in Rails in 2026?</title>
+      <link>https://www.reddit.com/r/rails/comments/1yy6iam/what_changed_in_rails_in_2026/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rails/comments/1yy6iam/what_changed_in_rails_in_2026/</guid>
+      <comments>https://www.reddit.com/r/rails/comments/1yy6iam/what_changed_in_rails_in_2026/</comments>
+      <pubDate>Thu, 31 Dec 2026 15:23:52 +0000</pubDate>
+      <dc:creator>u/gregmolnar</dc:creator>
+      <description>What changed in Rails in 2026?</description>
+      <content:encoded><![CDATA[<p><a href="https://greg.molnar.io/blog/what-changed-in-rails-in-2026/">greg.molnar.io</a></p>
+<p><a href="https://www.reddit.com/r/rails/comments/1yy6iam/what_changed_in_rails_in_2026/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>This Year in Rails</title>
+      <link>https://www.reddit.com/r/rails/comments/1yyzkoi/this_year_in_rails/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rails/comments/1yyzkoi/this_year_in_rails/</guid>
+      <comments>https://www.reddit.com/r/rails/comments/1yyzkoi/this_year_in_rails/</comments>
+      <pubDate>Fri, 01 Jan 2027 17:25:09 +0000</pubDate>
+      <dc:creator>u/gregmolnar</dc:creator>
+      <description>This Year in Rails</description>
+      <content:encoded><![CDATA[<p><a href="https://rubyonrails.org/2026/12/31/this-week-in-rails">rubyonrails.org</a></p>
+<p><a href="https://www.reddit.com/r/rails/comments/1yyzkoi/this_year_in_rails/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>On Rails — David Sojevic &amp; Josef Strzibny: One Search Model, 160 Engines</title>
+      <link>https://www.reddit.com/r/rails/comments/1yvzdxz/on_rails_david_sojevic_josef_strzibny_one_search/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rails/comments/1yvzdxz/on_rails_david_sojevic_josef_strzibny_one_search/</guid>
+      <comments>https://www.reddit.com/r/rails/comments/1yvzdxz/on_rails_david_sojevic_josef_strzibny_one_search/</comments>
+      <pubDate>Mon, 28 Dec 2026 22:51:53 +0000</pubDate>
+      <dc:creator>u/robbyrussell</dc:creator>
+      <category>Podcast</category>
+      <description>On Rails — David Sojevic &amp; Josef Strzibny: One Search Model, 160 Engines</description>
+      <content:encoded><![CDATA[<p><a href="https://rubyonrails.org/2026/12/17/on-rails-david-sojevic-josef-strzibny-serpapi">rubyonrails.org</a></p>
+<p><a href="https://www.reddit.com/r/rails/comments/1yvzdxz/on_rails_david_sojevic_josef_strzibny_one_search/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Before I Could Shut Down 80 Rails Servers, I Had to Fix My Test Suite</title>
+      <link>https://www.reddit.com/r/rails/comments/1yy5uw1/before_i_could_shut_down_80_rails_servers_i_had/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rails/comments/1yy5uw1/before_i_could_shut_down_80_rails_servers_i_had/</guid>
+      <comments>https://www.reddit.com/r/rails/comments/1yy5uw1/before_i_could_shut_down_80_rails_servers_i_had/</comments>
+      <pubDate>Thu, 31 Dec 2026 14:55:11 +0000</pubDate>
+      <dc:creator>u/badtothebones88</dc:creator>
+      <category>Discussion</category>
+      <description>After I posted Part 1 about upgrading three Rails apps to Ruby 4.0.10 + Rails 8.1.4.1, a few people here asked how I stripped out background queues and cache servers later without breaking things for paying customers.
+
+Before touching production servers, I ran into a boring blocker. My sequential Minitest suites took 38 to 110 seconds per run (and up to two minutes when a cold run rebuilt CSS). Those were just my own apps; a friend with a much bigger app saw his 35-minute suite drop to 17 minutes after switching (I didn't include that in the article since he just told me after I showed him the draft, and I only put numbers I measured myself in the table). When coding agents and I were changing code 20 to 30 times a day, slow tests made everyone take shortcuts.
+
+While checking the same state_machines maintainer's other repos, I found padded_cell, a Rust-core forked Minitest runner with built-in line + branch coverage and flaky-test isolation (--asylum). I almost skipped it since Rails already has parallelize, then tried it across all three apps.
+
+After Part 1 went live, the maintainer saw my first App 1 test numbers (where I had mixed two Ruby versions and two different test counts) and called me out:
+
+"This is slop, if you want to benchmark, you need to benchmark the same tests/Ruby version. The % you showed will be called out by anyone who knows how to benchmark. And you will learn nothing. I'm confident that it will be faster, but not at the rate you showed."
+
+"This is slop, if you want to benchmark, you need to benchmark the same tests/Ruby version. The % you showed will be called out by anyone who knows how to benchmark. And you will learn nothing. I'm confident that it will be faster, but not at the rate you showed."
+
+At first I thought he was making a big deal out of nothing, because faster is faster, right? Just to be sure, I reran bin/rails test (sequential, parallelize, and parallelize + SimpleCov 1.4.0) against padded_cell 0.5.1 on the exact same git commit per app on Ruby 4.0.10 + Rails 8.1.4.1 (Apple M1 Max, n = 5 warm runs, n = 3 seq, 0 failures/errors/skips across 69 runs):
+
+Beat Rails parallelize on all three apps (padded_cell --no-coverage): App 1 (1,353 tests) 18.18s -&gt; 14.03s (-22.9%), App 2 (353 tests) 14.07s -&gt; 9.74s (-30.8%), App 3 (239 tests) 35.41s -&gt; 21.78s (-38.5%). Most of that came from startup overhead dropping from 4.99–10.73s down to 1.99–3.01s, plus slow-first scheduling from saved timings.
+
+Beat Rails parallelize on all three apps (padded_cell --no-coverage): App 1 (1,353 tests) 18.18s -&gt; 14.03s (-22.9%), App 2 (353 tests) 14.07s -&gt; 9.74s (-30.8%), App 3 (239 tests) 35.41s -&gt; 21.78s (-38.5%). Most of that came from startup overhead dropping from 4.99–10.73s down to 1.99–3.01s, plus slow-first scheduling from saved timings.
+
+Full line and branch coverage (padded_cell --coverage) still beat bin/rails test with parallelize and zero coverage on all three apps (17.89s vs. 18.18s, 11.63s vs. 14.07s, 23.27s vs. 35.41s), and beat parallelize + SimpleCov 1.4.0 by 10.9% to 32.4% with zero parallel worker hook glue.
+
+Full line and branch coverage (padded_cell --coverage) still beat bin/rails test with parallelize and zero coverage on all three apps (17.89s vs. 18.18s, 11.63s vs. 14.07s, 23.27s vs. 35.41s), and beat parallelize + SimpleCov 1.4.0 by 10.9% to 32.4% with zero parallel worker hook glue.
+
+Static Rust AST discovery (padded_cell --list) listed all 1,353 tests on App 1 in 0.37s without booting Rails, and --asylum=2 retried failing tests alone in a clean fork to separate broken 2024/2025 scaffold tests from flaky ones.
+
+Static Rust AST discovery (padded_cell --list) listed all 1,353 tests on App 1 in 0.37s without booting Rails, and --asylum=2 retried failing tests alone in a clean fork to separate broken 2024/2025 scaffold tests from flaky ones.
+
+Setting minimum line/branch coverage floors in test/test_helper.rb stopped coding agents from silently dropping tests. App 1 grew from 791 tests in Part 1 to 1,353 tests at 94.3% line coverage, and App 3 went from 22% to 59.6%.
+
+Setting minimum line/branch coverage floors in test/test_helper.rb stopped coding agents from silently dropping tests. App 1 grew from 791 tests in Part 1 to 1,353 tests at 94.3% line coverage, and App 3 went from 22% to 59.6%.
+
+Not everything was free: forked workers on macOS hit Postgres SIGSEGV until I added ENV["PGGSSENCMODE"] ||= "disable", turning --coverage on still adds +6.8% to +27.6% CPU over --no-coverage, App 3 SimpleCov (34.40s) sat within ±3s noise of parallelize (35.41s), and skipping Rails's rake wrapper means running bin/rails db:test:prepare yourself after migrations.
+
+Not everything was free: forked workers on macOS hit Postgres SIGSEGV until I added ENV["PGGSSENCMODE"] ||= "disable", turning --coverage on still adds +6.8% to +27.6% CPU over --no-coverage, App 3 SimpleCov (34.40s) sat within ±3s noise of parallelize (35.41s), and skipping Rails's rake wrapper means running bin/rails db:test:prepare yourself after migrations.
+
+Changing the test runner did not shut down any servers by itself. What it gave me was an 11 to 23 second test run with coverage floors across all three apps so I could start ripping out Sidekiq, Redis, and 40 GB of dead Postgres rows next without guessing.
+
+Full write-up with the options matrix, 5-mode benchmark table, and terminal screenshots (no paywall): https://drewdan.substack.com/p/before-i-could-shut-down-80-rails</description>
+      <content:encoded><![CDATA[<p>After I posted Part 1 about upgrading three Rails apps to Ruby 4.0.10 + Rails 8.1.4.1, a few people here asked how I stripped out background queues and cache servers later without breaking things for paying customers.</p>
+<p>Before touching production servers, I ran into a boring blocker. My sequential Minitest suites took 38 to 110 seconds per run (and up to two minutes when a cold run rebuilt CSS). Those were just my own apps; a friend with a much bigger app saw his 35-minute suite drop to 17 minutes after switching (I didn&#x27;t include that in the article since he just told me after I showed him the draft, and I only put numbers I measured myself in the table). When coding agents and I were changing code 20 to 30 times a day, slow tests made everyone take shortcuts.</p>
+<p>While checking the same state_machines maintainer&#x27;s other repos, I found padded_cell, a Rust-core forked Minitest runner with built-in line + branch coverage and flaky-test isolation (--asylum). I almost skipped it since Rails already has parallelize, then tried it across all three apps.</p>
+<p>After Part 1 went live, the maintainer saw my first App 1 test numbers (where I had mixed two Ruby versions and two different test counts) and called me out:</p>
+<p>&quot;This is slop, if you want to benchmark, you need to benchmark the same tests/Ruby version. The % you showed will be called out by anyone who knows how to benchmark. And you will learn nothing. I&#x27;m confident that it will be faster, but not at the rate you showed.&quot;</p>
+<p>&quot;This is slop, if you want to benchmark, you need to benchmark the same tests/Ruby version. The % you showed will be called out by anyone who knows how to benchmark. And you will learn nothing. I&#x27;m confident that it will be faster, but not at the rate you showed.&quot;</p>
+<p>At first I thought he was making a big deal out of nothing, because faster is faster, right? Just to be sure, I reran bin/rails test (sequential, parallelize, and parallelize + SimpleCov 1.4.0) against padded_cell 0.5.1 on the exact same git commit per app on Ruby 4.0.10 + Rails 8.1.4.1 (Apple M1 Max, n = 5 warm runs, n = 3 seq, 0 failures/errors/skips across 69 runs):</p>
+<p>Beat Rails parallelize on all three apps (padded_cell --no-coverage): App 1 (1,353 tests) 18.18s -&gt; 14.03s (-22.9%), App 2 (353 tests) 14.07s -&gt; 9.74s (-30.8%), App 3 (239 tests) 35.41s -&gt; 21.78s (-38.5%). Most of that came from startup overhead dropping from 4.99–10.73s down to 1.99–3.01s, plus slow-first scheduling from saved timings.</p>
+<p>Beat Rails parallelize on all three apps (padded_cell --no-coverage): App 1 (1,353 tests) 18.18s -&gt; 14.03s (-22.9%), App 2 (353 tests) 14.07s -&gt; 9.74s (-30.8%), App 3 (239 tests) 35.41s -&gt; 21.78s (-38.5%). Most of that came from startup overhead dropping from 4.99–10.73s down to 1.99–3.01s, plus slow-first scheduling from saved timings.</p>
+<p>Full line and branch coverage (padded_cell --coverage) still beat bin/rails test with parallelize and zero coverage on all three apps (17.89s vs. 18.18s, 11.63s vs. 14.07s, 23.27s vs. 35.41s), and beat parallelize + SimpleCov 1.4.0 by 10.9% to 32.4% with zero parallel worker hook glue.</p>
+<p>Full line and branch coverage (padded_cell --coverage) still beat bin/rails test with parallelize and zero coverage on all three apps (17.89s vs. 18.18s, 11.63s vs. 14.07s, 23.27s vs. 35.41s), and beat parallelize + SimpleCov 1.4.0 by 10.9% to 32.4% with zero parallel worker hook glue.</p>
+<p>Static Rust AST discovery (padded_cell --list) listed all 1,353 tests on App 1 in 0.37s without booting Rails, and --asylum=2 retried failing tests alone in a clean fork to separate broken 2024/2025 scaffold tests from flaky ones.</p>
+<p>Static Rust AST discovery (padded_cell --list) listed all 1,353 tests on App 1 in 0.37s without booting Rails, and --asylum=2 retried failing tests alone in a clean fork to separate broken 2024/2025 scaffold tests from flaky ones.</p>
+<p>Setting minimum line/branch coverage floors in test/test_helper.rb stopped coding agents from silently dropping tests. App 1 grew from 791 tests in Part 1 to 1,353 tests at 94.3% line coverage, and App 3 went from 22% to 59.6%.</p>
+<p>Setting minimum line/branch coverage floors in test/test_helper.rb stopped coding agents from silently dropping tests. App 1 grew from 791 tests in Part 1 to 1,353 tests at 94.3% line coverage, and App 3 went from 22% to 59.6%.</p>
+<p>Not everything was free: forked workers on macOS hit Postgres SIGSEGV until I added ENV[&quot;PGGSSENCMODE&quot;] ||= &quot;disable&quot;, turning --coverage on still adds +6.8% to +27.6% CPU over --no-coverage, App 3 SimpleCov (34.40s) sat within ±3s noise of parallelize (35.41s), and skipping Rails&#x27;s rake wrapper means running bin/rails db:test:prepare yourself after migrations.</p>
+<p>Not everything was free: forked workers on macOS hit Postgres SIGSEGV until I added ENV[&quot;PGGSSENCMODE&quot;] ||= &quot;disable&quot;, turning --coverage on still adds +6.8% to +27.6% CPU over --no-coverage, App 3 SimpleCov (34.40s) sat within ±3s noise of parallelize (35.41s), and skipping Rails&#x27;s rake wrapper means running bin/rails db:test:prepare yourself after migrations.</p>
+<p>Changing the test runner did not shut down any servers by itself. What it gave me was an 11 to 23 second test run with coverage floors across all three apps so I could start ripping out Sidekiq, Redis, and 40 GB of dead Postgres rows next without guessing.</p>
+<p>Full write-up with the options matrix, 5-mode benchmark table, and terminal screenshots (no paywall): https://drewdan.substack.com/p/before-i-could-shut-down-80-rails</p>
+<p><a href="https://www.reddit.com/r/rails/comments/1yy5uw1/before_i_could_shut_down_80_rails_servers_i_had/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Rails Retry Storms: Why Backoff Needs Jitter</title>
+      <link>https://www.reddit.com/r/rails/comments/1yulw4y/rails_retry_storms_why_backoff_needs_jitter/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rails/comments/1yulw4y/rails_retry_storms_why_backoff_needs_jitter/</guid>
+      <comments>https://www.reddit.com/r/rails/comments/1yulw4y/rails_retry_storms_why_backoff_needs_jitter/</comments>
+      <pubDate>Sun, 27 Dec 2026 06:52:20 +0000</pubDate>
+      <dc:creator>u/KevinSaison</dc:creator>
+      <description>Rails Retry Storms: Why Backoff Needs Jitter</description>
+      <content:encoded><![CDATA[<p><a href="https://kevinsaison.wordpress.com/2026/12/26/rails-retry-storms-backoff-jitter/">kevinsaison.wordpress.com</a></p>
+<p><a href="https://www.reddit.com/r/rails/comments/1yulw4y/rails_retry_storms_why_backoff_needs_jitter/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Work it Wednesday: Who is hiring? Who is looking?</title>
+      <link>https://www.reddit.com/r/rails/comments/1yxdrmg/work_it_wednesday_who_is_hiring_who_is_looking/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/rails/comments/1yxdrmg/work_it_wednesday_who_is_hiring_who_is_looking/</guid>
+      <comments>https://www.reddit.com/r/rails/comments/1yxdrmg/work_it_wednesday_who_is_hiring_who_is_looking/</comments>
+      <pubDate>Wed, 30 Dec 2026 16:00:34 +0000</pubDate>
+      <dc:creator>u/AutoModerator</dc:creator>
+      <category>💼 jobs megathread</category>
+      <description>FORMAT HAS CHANGED PLEASE READ FULL DESCRIPTION
+
+This thread will be periodically stickied to the top of the sub for improved visibility.
+
+You can also find older posts again via the Megathreads" list, which is a dropdown at the top of the page on new Reddit, and a section in the sidebar under "Useful Links" on old Reddit.
+
+Please adhere to the following rules when posting: Rules for individuals:
+
+Don't create top-level comments; those are for employers.
+
+Don't create top-level comments; those are for employers.
+
+Feel free to reply to top-level comments with on-topic questions.
+
+Feel free to reply to top-level comments with on-topic questions.
+
+Anyone seeking work should reply to my stickied top-level comment.
+
+Anyone seeking work should reply to my stickied top-level comment.
+
+Meta-discussion should be reserved for the distinguished comment at the very bottom.
+
+Meta-discussion should be reserved for the distinguished comment at the very bottom.
+
+You don't need to follow a strict template, but consider the relevant sections of the employer template. As an example:
+
+TYPE: [Full time, part time, internship, contract, etc.]
+    
+    LOCATION: [Mention whether you care about location/remote/visa]
+    
+    LINKS: [LinkedIn, GitHub, blog, etc.]
+
+    DESCRIPTION: [Briefly describe your experience. Not a full resume; send that after you've been contacted)]
+
+    Contact: [How can someone get in touch with you?]
+
+The ordering of fields in the template has been revised to make postings easier to read.
+
+The ordering of fields in the template has been revised to make postings easier to read.
+
+To make a top-level comment, you must be hiring directly; no third-party recruiters.
+
+To make a top-level comment, you must be hiring directly; no third-party recruiters.
+
+One top-level comment per employer. If you have multiple job openings, please consolidate their descriptions or mention them in replies to your own top-level comment.
+
+One top-level comment per employer. If you have multiple job openings, please consolidate their descriptions or mention them in replies to your own top-level comment.
+
+Proofread your comment after posting it and edit it if necessary to correct mistakes.
+
+Proofread your comment after posting it and edit it if necessary to correct mistakes.
+
+To share the space fairly with other postings and keep the thread pleasant to browse, we ask that you try to limit your posting to either 50 lines or 500 words, whichever comes first.
+
+To share the space fairly with other postings and keep the thread pleasant to browse, we ask that you try to limit your posting to either 50 lines or 500 words, whichever comes first.
+
+We reserve the right to remove egregiously long postings. However, this only applies to the content of this thread; you can link to a job page elsewhere with more detail if you like.
+
+We reserve the right to remove egregiously long postings. However, this only applies to the content of this thread; you can link to a job page elsewhere with more detail if you like.
+
+Please base your comment on the following template:
+
+COMPANY: [Company name; optionally link to your company's website or careers page.]
+
+    TYPE: [Full-time, part-time, internship, contract, etc.]
+
+    LOCATION: [Where are your office or offices located? If your workplace language isn't English-speaking, please specify it.]
+
+    REMOTE: [Do you offer the option of working remotely? Please state clearly if remote work is restricted to certain regions or time zones, or if availability within a certain time of day is expected or required.]
+
+    VISA: [Does your company sponsor visas?]
+
+    DESCRIPTION: [What does your company do, and what are you using Rust for? How much experience are you seeking, and what seniority levels are you hiring for? The more details, the better. If you are listing several positions in the "Description" field above, then feel free to include this information inline above, and put "See above" in this field.]
+
+    ESTIMATED COMPENSATION: [Be courteous to your potential future colleagues by attempting to provide at least a rough expectation of wages/salary. See section below for more information.]
+
+    CONTACT: [How can someone get in touch with you?]
+
+If compensation is negotiable, please attempt to provide at least a base estimate from which to begin negotiations. If compensation is highly variable, then feel free to provide a range.
+
+If compensation is expected to be offset by other benefits, then please include that information here as well. If you don't have firm numbers but do have relative expectations of candidate expertise (e.g. entry-level, senior), then you may include that here. If you truly have no information, then put "Uncertain" here.
+
+Note that many jurisdictions (including several U.S. states) require salary ranges on job postings by law. If your company is based in one of these locations or you plan to hire employees who reside in any of these locations, you are likely subject to these laws. Other jurisdictions may require salary information to be available upon request or be provided after the first interview. To avoid issues, we recommend that all postings provide salary information.
+
+You must state clearly in your posting if you are planning to compensate employees partially or fully in something other than fiat currency (e.g., cryptocurrency, stock options, equity, etc). Do not put just "Uncertain" in this case, as the default assumption is that the compensation will be 100% fiat. Postings that fail to comply will be removed. Thank you.</description>
+      <content:encoded><![CDATA[<p>FORMAT HAS CHANGED PLEASE READ FULL DESCRIPTION</p>
+<p>This thread will be periodically stickied to the top of the sub for improved visibility.</p>
+<p>You can also find older posts again via the Megathreads&quot; list, which is a dropdown at the top of the page on new Reddit, and a section in the sidebar under &quot;Useful Links&quot; on old Reddit.</p>
+<p>Please adhere to the following rules when posting: Rules for individuals:</p>
+<p>Don&#x27;t create top-level comments; those are for employers.</p>
+<p>Don&#x27;t create top-level comments; those are for employers.</p>
+<p>Feel free to reply to top-level comments with on-topic questions.</p>
+<p>Feel free to reply to top-level comments with on-topic questions.</p>
+<p>Anyone seeking work should reply to my stickied top-level comment.</p>
+<p>Anyone seeking work should reply to my stickied top-level comment.</p>
+<p>Meta-discussion should be reserved for the distinguished comment at the very bottom.</p>
+<p>Meta-discussion should be reserved for the distinguished comment at the very bottom.</p>
+<p>You don&#x27;t need to follow a strict template, but consider the relevant sections of the employer template. As an example:</p>
+<p>TYPE: [Full time, part time, internship, contract, etc.]
+    
+    LOCATION: [Mention whether you care about location/remote/visa]
+    
+    LINKS: [LinkedIn, GitHub, blog, etc.]</p>
+<p>DESCRIPTION: [Briefly describe your experience. Not a full resume; send that after you&#x27;ve been contacted)]</p>
+<p>Contact: [How can someone get in touch with you?]</p>
+<p>The ordering of fields in the template has been revised to make postings easier to read.</p>
+<p>The ordering of fields in the template has been revised to make postings easier to read.</p>
+<p>To make a top-level comment, you must be hiring directly; no third-party recruiters.</p>
+<p>To make a top-level comment, you must be hiring directly; no third-party recruiters.</p>
+<p>One top-level comment per employer. If you have multiple job openings, please consolidate their descriptions or mention them in replies to your own top-level comment.</p>
+<p>One top-level comment per employer. If you have multiple job openings, please consolidate their descriptions or mention them in replies to your own top-level comment.</p>
+<p>Proofread your comment after posting it and edit it if necessary to correct mistakes.</p>
+<p>Proofread your comment after posting it and edit it if necessary to correct mistakes.</p>
+<p>To share the space fairly with other postings and keep the thread pleasant to browse, we ask that you try to limit your posting to either 50 lines or 500 words, whichever comes first.</p>
+<p>To share the space fairly with other postings and keep the thread pleasant to browse, we ask that you try to limit your posting to either 50 lines or 500 words, whichever comes first.</p>
+<p>We reserve the right to remove egregiously long postings. However, this only applies to the content of this thread; you can link to a job page elsewhere with more detail if you like.</p>
+<p>We reserve the right to remove egregiously long postings. However, this only applies to the content of this thread; you can link to a job page elsewhere with more detail if you like.</p>
+<p>Please base your comment on the following template:</p>
+<p>COMPANY: [Company name; optionally link to your company&#x27;s website or careers page.]</p>
+<p>TYPE: [Full-time, part-time, internship, contract, etc.]</p>
+<p>LOCATION: [Where are your office or offices located? If your workplace language isn&#x27;t English-speaking, please specify it.]</p>
+<p>REMOTE: [Do you offer the option of working remotely? Please state clearly if remote work is restricted to certain regions or time zones, or if availability within a certain time of day is expected or required.]</p>
+<p>VISA: [Does your company sponsor visas?]</p>
+<p>DESCRIPTION: [What does your company do, and what are you using Rust for? How much experience are you seeking, and what seniority levels are you hiring for? The more details, the better. If you are listing several positions in the &quot;Description&quot; field above, then feel free to include this information inline above, and put &quot;See above&quot; in this field.]</p>
+<p>ESTIMATED COMPENSATION: [Be courteous to your potential future colleagues by attempting to provide at least a rough expectation of wages/salary. See section below for more information.]</p>
+<p>CONTACT: [How can someone get in touch with you?]</p>
+<p>If compensation is negotiable, please attempt to provide at least a base estimate from which to begin negotiations. If compensation is highly variable, then feel free to provide a range.</p>
+<p>If compensation is expected to be offset by other benefits, then please include that information here as well. If you don&#x27;t have firm numbers but do have relative expectations of candidate expertise (e.g. entry-level, senior), then you may include that here. If you truly have no information, then put &quot;Uncertain&quot; here.</p>
+<p>Note that many jurisdictions (including several U.S. states) require salary ranges on job postings by law. If your company is based in one of these locations or you plan to hire employees who reside in any of these locations, you are likely subject to these laws. Other jurisdictions may require salary information to be available upon request or be provided after the first interview. To avoid issues, we recommend that all postings provide salary information.</p>
+<p>You must state clearly in your posting if you are planning to compensate employees partially or fully in something other than fiat currency (e.g., cryptocurrency, stock options, equity, etc). Do not put just &quot;Uncertain&quot; in this case, as the default assumption is that the compensation will be 100% fiat. Postings that fail to comply will be removed. Thank you.</p>
+<p><a href="https://www.reddit.com/r/rails/comments/1yxdrmg/work_it_wednesday_who_is_hiring_who_is_looking/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

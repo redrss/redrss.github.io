@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/golang: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/golang/top/?t=month</link>
+    <description>The highest-scoring posts on r/golang over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/golang</category>
+    <lastBuildDate>Sat, 02 Jan 2027 03:29:54 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/golang/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Go 1.28 Release Notes - The Go Programming Language</title>
+      <link>https://www.reddit.com/r/golang/comments/1yncylj/go_128_release_notes_the_go_programming_language/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/golang/comments/1yncylj/go_128_release_notes_the_go_programming_language/</guid>
+      <comments>https://www.reddit.com/r/golang/comments/1yncylj/go_128_release_notes_the_go_programming_language/</comments>
+      <pubDate>Thu, 17 Dec 2026 20:36:56 +0000</pubDate>
+      <dc:creator>u/Brilliant-Sky2969</dc:creator>
+      <description>Go 1.28 Release Notes - The Go Programming Language</description>
+      <content:encoded><![CDATA[<p><a href="https://go.dev/doc/go1.28">go.dev</a></p>
+<p><a href="https://www.reddit.com/r/golang/comments/1yncylj/go_128_release_notes_the_go_programming_language/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>go-ape generates a single executable that runs on MacOS, Linux, Windows, and BSD natively + any arch!</title>
+      <link>https://www.reddit.com/r/golang/comments/1yrjvv5/goape_generates_a_single_executable_that_runs_on/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/golang/comments/1yrjvv5/goape_generates_a_single_executable_that_runs_on/</guid>
+      <comments>https://www.reddit.com/r/golang/comments/1yrjvv5/goape_generates_a_single_executable_that_runs_on/</comments>
+      <pubDate>Wed, 23 Dec 2026 04:01:39 +0000</pubDate>
+      <dc:creator>u/JairusSW</dc:creator>
+      <category>show &amp; tell</category>
+      <description>go-ape generates a single executable that runs on MacOS, Linux, Windows, and BSD natively + any arch!</description>
+      <content:encoded><![CDATA[<p><a href="https://go-ape.jairus.dev/">go-ape.jairus.dev</a></p>
+<p><a href="https://www.reddit.com/r/golang/comments/1yrjvv5/goape_generates_a_single_executable_that_runs_on/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How I spend my Christmas Holidays</title>
+      <link>https://www.reddit.com/r/golang/comments/1yrpkub/how_i_spend_my_christmas_holidays/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/golang/comments/1yrpkub/how_i_spend_my_christmas_holidays/</guid>
+      <comments>https://www.reddit.com/r/golang/comments/1yrpkub/how_i_spend_my_christmas_holidays/</comments>
+      <pubDate>Wed, 23 Dec 2026 09:49:25 +0000</pubDate>
+      <dc:creator>u/Winterkirschenmann</dc:creator>
+      <description>It's been a dull year. LLMs have removed the very thing I became a Software Engineer for: Solving Problems by Writing Code.
+
+As I sit next to the Christmas Tree, I contemplate my future career and life's purpose.
+
+I open the lid of my Laptop and go to this year's Advent of Code which I've ignored for the past 2-3 years. Perhaps this is the intellectual stimulation I need.
+
+As I begin to remember the syntax of a Struct, an old feeling that I all but forgot about captures me. My surroundings are starting to fade away and I develop tunnel vision.
+
+I'm reading docs on Go generics. I build interfaces to generalise testing and loading lines from a file into a [][]T. I write a CLI agr parser that branches out into 50 different execution paths.
+
+After 3 hours I have written 1500 lines of code and haven't even solved the first puzzle yet.
+
+My wife is solving Sudokus, my In-Laws watch French day time TV. My son draws airplanes onto the walls with permanent marker. The coffee is getting cold and I write abstractions that no one asked for.
+
+I'm happy!</description>
+      <content:encoded><![CDATA[<p>It&#x27;s been a dull year. LLMs have removed the very thing I became a Software Engineer for: Solving Problems by Writing Code.</p>
+<p>As I sit next to the Christmas Tree, I contemplate my future career and life&#x27;s purpose.</p>
+<p>I open the lid of my Laptop and go to this year&#x27;s Advent of Code which I&#x27;ve ignored for the past 2-3 years. Perhaps this is the intellectual stimulation I need.</p>
+<p>As I begin to remember the syntax of a Struct, an old feeling that I all but forgot about captures me. My surroundings are starting to fade away and I develop tunnel vision.</p>
+<p>I&#x27;m reading docs on Go generics. I build interfaces to generalise testing and loading lines from a file into a [][]T. I write a CLI agr parser that branches out into 50 different execution paths.</p>
+<p>After 3 hours I have written 1500 lines of code and haven&#x27;t even solved the first puzzle yet.</p>
+<p>My wife is solving Sudokus, my In-Laws watch French day time TV. My son draws airplanes onto the walls with permanent marker. The coffee is getting cold and I write abstractions that no one asked for.</p>
+<p>I&#x27;m happy!</p>
+<p><a href="https://www.reddit.com/r/golang/comments/1yrpkub/how_i_spend_my_christmas_holidays/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>My experience with laravel (go) so far.</title>
+      <link>https://www.reddit.com/r/golang/comments/1yeb8rm/my_experience_with_laravel_go_so_far/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/golang/comments/1yeb8rm/my_experience_with_laravel_go_so_far/</guid>
+      <comments>https://www.reddit.com/r/golang/comments/1yeb8rm/my_experience_with_laravel_go_so_far/</comments>
+      <pubDate>Sun, 06 Dec 2026 14:23:49 +0000</pubDate>
+      <dc:creator>u/DeerPuzzleheaded417</dc:creator>
+      <category>discussion</category>
+      <description>Disclaimer: I may get down voted to oblivion, but i won't care but here are my take so far.
+
+I have been a go developer for well about 10 years now and i have shipped some projects in go in various scenarios being monolith, micro service, whatever you name it that was trending in go space.
+
+But this time, laravel go. I think it will stick with me after being so tired of the verbosity of go projects i had to deal with.
+
+Listen, here me out!!!
+
+I had followed a basic ritual in my go applications i developed as follows.
+
+Write contract first openapi schemas of how my apis need to be. Whose endpoints were then compiled using my trusty tool oapi-codegen. See Link
+
+Write contract first openapi schemas of how my apis need to be. Whose endpoints were then compiled using my trusty tool oapi-codegen. See Link
+
+What then followed after converting into my go code. I prefer between net/http standard library or gin framework if i am feeling lucky.
+
+What then followed after converting into my go code. I prefer between net/http standard library or gin framework if i am feeling lucky.
+
+I then proceeded to create my migration files using goose (Link) tooling to do the job as well as wiring it to the main function to run migration when i passed flag such as -migrate to do the goose migrations from the generated binary. I prefered SQL statements to go with it due to another cli tool used sqlc that listened to the migration schemas from the goose migrations file
+
+I then proceeded to create my migration files using goose (Link) tooling to do the job as well as wiring it to the main function to run migration when i passed flag such as -migrate to do the goose migrations from the generated binary. I prefered SQL statements to go with it due to another cli tool used sqlc that listened to the migration schemas from the goose migrations file
+
+Then wrote my SQL query statements using sqlc (Link) which migrated my repository schemas into go functions with context support and transactions interface.
+
+Then wrote my SQL query statements using sqlc (Link) which migrated my repository schemas into go functions with context support and transactions interface.
+
+Logs were collected using the slog standard library that were versioned with lumberjack library.
+
+Logs were collected using the slog standard library that were versioned with lumberjack library.
+
+I am not done yet.
+
+Now these were optional because sometimes the api requirements were very specific to use support grpc api which required an extra plumbing of proto files and buf cli.
+
+NOTE: I really did not want to use some tools like connectrpc if the api requirements required to have both grpc and rest running, because it would generate like some kind of rest api that looked kind of like grpc and really not according to api standards.
+
+That does not include connecting to external legacy applications that speak soap, corba for god's sake. And any other horror stories i would like not to share.
+
+Eventually after some time i had to adopt hexagonal architecture also known as Adapters and ports pattern which the application logic had to specify what set of ports i.e interface methods the adapter had to implement and that brought a lot of boilerplate code because we wrote repository files as if we would ever change the database, turns out after years the database stayed the same. Or upstream services really never changes, or afraid to change to avoid breaking some other application.To this day i really never enjoyed the successes of that pattern but i still use it everyday, just in case so that i would not regret it in the future.
+
+Now, coming accross the laravel go pattern here, even though it is most anti - go pattern we are used to, i really have become comfortable on how it handles a lot of heavy lifting for me, even though i may become hated for saying that but i can't wait to see what version 1.0 will look like, maybe i will write an application and benchmark it myself.
+
+But so far all the hate i see here is:
+
+This library is against go patterns
+
+This library is against go patterns
+
+It was vibecoded, (fair point). But before you judge have you used it first to make that claim
+
+It was vibecoded, (fair point). But before you judge have you used it first to make that claim
+
+Denial
+
+Denial
+
+There is a potential performance drop. (At the expense of what, a project that could take months could be narrowed down now)
+
+There is a potential performance drop. (At the expense of what, a project that could take months could be narrowed down now)
+
+So far all the things i ranted above are actually solved in the framework.
+
+I am not sponsored nor affiliated with the project i am just a dev who likes to try out new things and i would like to share it with you here.
+
+Though i have seen the documentation and so far it has been a great experience coming from the documentation i am used to seeing in the go space, perhaps this is a hint of fresh breath i need to encounter to escape from this misery.
+
+Other features that i passed just by scheeming include tracing, logging, even connection with grafana and many other features that really come with the framework i really don't see where the hate is coming from.
+
+What do you guys think?
+
+TL;DR: I just think laravel go is awesome and you are just overreacting.</description>
+      <content:encoded><![CDATA[<p>Disclaimer: I may get down voted to oblivion, but i won&#x27;t care but here are my take so far.</p>
+<p>I have been a go developer for well about 10 years now and i have shipped some projects in go in various scenarios being monolith, micro service, whatever you name it that was trending in go space.</p>
+<p>But this time, laravel go. I think it will stick with me after being so tired of the verbosity of go projects i had to deal with.</p>
+<p>Listen, here me out!!!</p>
+<p>I had followed a basic ritual in my go applications i developed as follows.</p>
+<p>Write contract first openapi schemas of how my apis need to be. Whose endpoints were then compiled using my trusty tool oapi-codegen. See Link</p>
+<p>Write contract first openapi schemas of how my apis need to be. Whose endpoints were then compiled using my trusty tool oapi-codegen. See Link</p>
+<p>What then followed after converting into my go code. I prefer between net/http standard library or gin framework if i am feeling lucky.</p>
+<p>What then followed after converting into my go code. I prefer between net/http standard library or gin framework if i am feeling lucky.</p>
+<p>I then proceeded to create my migration files using goose (Link) tooling to do the job as well as wiring it to the main function to run migration when i passed flag such as -migrate to do the goose migrations from the generated binary. I prefered SQL statements to go with it due to another cli tool used sqlc that listened to the migration schemas from the goose migrations file</p>
+<p>I then proceeded to create my migration files using goose (Link) tooling to do the job as well as wiring it to the main function to run migration when i passed flag such as -migrate to do the goose migrations from the generated binary. I prefered SQL statements to go with it due to another cli tool used sqlc that listened to the migration schemas from the goose migrations file</p>
+<p>Then wrote my SQL query statements using sqlc (Link) which migrated my repository schemas into go functions with context support and transactions interface.</p>
+<p>Then wrote my SQL query statements using sqlc (Link) which migrated my repository schemas into go functions with context support and transactions interface.</p>
+<p>Logs were collected using the slog standard library that were versioned with lumberjack library.</p>
+<p>Logs were collected using the slog standard library that were versioned with lumberjack library.</p>
+<p>I am not done yet.</p>
+<p>Now these were optional because sometimes the api requirements were very specific to use support grpc api which required an extra plumbing of proto files and buf cli.</p>
+<p>NOTE: I really did not want to use some tools like connectrpc if the api requirements required to have both grpc and rest running, because it would generate like some kind of rest api that looked kind of like grpc and really not according to api standards.</p>
+<p>That does not include connecting to external legacy applications that speak soap, corba for god&#x27;s sake. And any other horror stories i would like not to share.</p>
+<p>Eventually after some time i had to adopt hexagonal architecture also known as Adapters and ports pattern which the application logic had to specify what set of ports i.e interface methods the adapter had to implement and that brought a lot of boilerplate code because we wrote repository files as if we would ever change the database, turns out after years the database stayed the same. Or upstream services really never changes, or afraid to change to avoid breaking some other application.To this day i really never enjoyed the successes of that pattern but i still use it everyday, just in case so that i would not regret it in the future.</p>
+<p>Now, coming accross the laravel go pattern here, even though it is most anti - go pattern we are used to, i really have become comfortable on how it handles a lot of heavy lifting for me, even though i may become hated for saying that but i can&#x27;t wait to see what version 1.0 will look like, maybe i will write an application and benchmark it myself.</p>
+<p>But so far all the hate i see here is:</p>
+<p>This library is against go patterns</p>
+<p>This library is against go patterns</p>
+<p>It was vibecoded, (fair point). But before you judge have you used it first to make that claim</p>
+<p>It was vibecoded, (fair point). But before you judge have you used it first to make that claim</p>
+<p>Denial</p>
+<p>Denial</p>
+<p>There is a potential performance drop. (At the expense of what, a project that could take months could be narrowed down now)</p>
+<p>There is a potential performance drop. (At the expense of what, a project that could take months could be narrowed down now)</p>
+<p>So far all the things i ranted above are actually solved in the framework.</p>
+<p>I am not sponsored nor affiliated with the project i am just a dev who likes to try out new things and i would like to share it with you here.</p>
+<p>Though i have seen the documentation and so far it has been a great experience coming from the documentation i am used to seeing in the go space, perhaps this is a hint of fresh breath i need to encounter to escape from this misery.</p>
+<p>Other features that i passed just by scheeming include tracing, logging, even connection with grafana and many other features that really come with the framework i really don&#x27;t see where the hate is coming from.</p>
+<p>What do you guys think?</p>
+<p>TL;DR: I just think laravel go is awesome and you are just overreacting.</p>
+<p><a href="https://www.reddit.com/r/golang/comments/1yeb8rm/my_experience_with_laravel_go_so_far/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Wails v3.2.0: FluidUI, a GPU-drawn UI toolkit for Wails</title>
+      <link>https://www.reddit.com/r/golang/comments/1ys4m5n/wails_v320_fluidui_a_gpudrawn_ui_toolkit_for_wails/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/golang/comments/1ys4m5n/wails_v320_fluidui_a_gpudrawn_ui_toolkit_for_wails/</guid>
+      <comments>https://www.reddit.com/r/golang/comments/1ys4m5n/wails_v320_fluidui_a_gpudrawn_ui_toolkit_for_wails/</comments>
+      <pubDate>Wed, 23 Dec 2026 21:27:42 +0000</pubDate>
+      <dc:creator>u/HogynCymraeg</dc:creator>
+      <category>show &amp; tell</category>
+      <description>Wails v3.2.0: FluidUI, a GPU-drawn UI toolkit for Wails</description>
+      <content:encoded><![CDATA[<p><a href="https://v3.wails.io/blog/wails-v3-2-released/">v3.wails.io</a></p>
+<p><a href="https://www.reddit.com/r/golang/comments/1ys4m5n/wails_v320_fluidui_a_gpudrawn_ui_toolkit_for_wails/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>A Linux machine inside a Go process</title>
+      <link>https://www.reddit.com/r/golang/comments/1yh44b5/a_linux_machine_inside_a_go_process/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/golang/comments/1yh44b5/a_linux_machine_inside_a_go_process/</guid>
+      <comments>https://www.reddit.com/r/golang/comments/1yh44b5/a_linux_machine_inside_a_go_process/</comments>
+      <pubDate>Wed, 09 Dec 2026 23:31:10 +0000</pubDate>
+      <dc:creator>u/FourSigma</dc:creator>
+      <description>I have been following the unkernel.dev like a hawk. I needed some simple disposable Linux environments for a project that I'm working on and didn't want to go down the microVM route.  I was hoping someone would so magic and make the unkernel easily embedded into a Go process.  Lo and behold go-linux in pure Go!  It can even do OCI images.
+
+A Linux machine inside a Go process: a real Linux kernel translated to Go that runs Linux programs and OCI container images, with no daemon, root, hypervisor or cgo
+
+A Linux machine inside a Go process: a real Linux kernel translated to Go that runs Linux programs and OCI container images, with no daemon, root, hypervisor or cgo
+
+Hoping this project gets some additional attention and traction so posting it here.
+
+GitHub: https://github.com/goccy/go-linux</description>
+      <content:encoded><![CDATA[<p>I have been following the unkernel.dev like a hawk. I needed some simple disposable Linux environments for a project that I&#x27;m working on and didn&#x27;t want to go down the microVM route.  I was hoping someone would so magic and make the unkernel easily embedded into a Go process.  Lo and behold go-linux in pure Go!  It can even do OCI images.</p>
+<p>A Linux machine inside a Go process: a real Linux kernel translated to Go that runs Linux programs and OCI container images, with no daemon, root, hypervisor or cgo</p>
+<p>A Linux machine inside a Go process: a real Linux kernel translated to Go that runs Linux programs and OCI container images, with no daemon, root, hypervisor or cgo</p>
+<p>Hoping this project gets some additional attention and traction so posting it here.</p>
+<p>GitHub: https://github.com/goccy/go-linux</p>
+<p><a href="https://www.reddit.com/r/golang/comments/1yh44b5/a_linux_machine_inside_a_go_process/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I'm coming to peace with more lines of code in Go vs Python / Ruby</title>
+      <link>https://www.reddit.com/r/golang/comments/1yu6ntw/im_coming_to_peace_with_more_lines_of_code_in_go/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/golang/comments/1yu6ntw/im_coming_to_peace_with_more_lines_of_code_in_go/</guid>
+      <comments>https://www.reddit.com/r/golang/comments/1yu6ntw/im_coming_to_peace_with_more_lines_of_code_in_go/</comments>
+      <pubDate>Sat, 26 Dec 2026 18:14:00 +0000</pubDate>
+      <dc:creator>u/nickjj_</dc:creator>
+      <description>I've used Python and Ruby for nearly 20 years and started learning Go for the last few days. I'm a firm believer humans reading and writing code is not going away anytime soon.
+
+Every time I wrote some Go code, I thought to myself "yeah but this would be almost half the lines in Ruby or somewhere in between with Python".
+
+Then I wrote my first "real" tool in Go which is a CLI. It's about 1,000 lines of code and another 1,000 lines of tests with pretty extensive comments since I'm new to the language. Overall 20% of the lines are comments since I'm so new. I found myself explaining the "why" and sometimes the "how" so I don't forget.
+
+With that said, I'm noticing on average I probably end up with 50-100% more code with Go vs Python or Ruby not counting comments. This is using hand written code and the latest versions of each language.
+
+But, the Go code has a lot more error handling. Instead of just letting an exception get thrown, it's handled with friendly error messages and also joining them together. If you add that type of error handling to the Python or Ruby code bases, instead of 50-100%, maybe it's closer to 30-50% more code with Go. For quite a few types of problems it's about the same, it really depends.
+
+So I've been starting to internally measure based on that.
+
+Lines of code is not a great metric to measure things holistically, but after having worked on dozens of big code bases over the years, usually shorter code bases are easier to maintain as long as that code isn't made short on purpose to reduce lines. This isn't about code golf, it's being able to skim 1 page of code and getting the gist of it instead of needing to look at 2 pages. This does make a difference.
+
+But then I look at what Go provides. There's too many good things to list but anyone reading this probably has an idea. Small statically linked binaries, excellent performance, fantastic memory efficiency, the compiler, goroutines for concurrency and awesome editor support with Neovim's LSP are hard to pass up.
+
+One thing I'm noticing is how pleasant it is to read code from other people in Go. Trying to read the Rails code base for me was nothing but an endless sea of frustration. With Python, it's always a crap shoot. Some people go wild with list comprehensions, some code bases are strictly typed which almost feels like a different language, etc..
+
+I can look at pretty big open source Go projects and trace things without issues for the most part. That says a lot about what the language has accomplished.
+
+What are some things that led you into using and sticking with Go?</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve used Python and Ruby for nearly 20 years and started learning Go for the last few days. I&#x27;m a firm believer humans reading and writing code is not going away anytime soon.</p>
+<p>Every time I wrote some Go code, I thought to myself &quot;yeah but this would be almost half the lines in Ruby or somewhere in between with Python&quot;.</p>
+<p>Then I wrote my first &quot;real&quot; tool in Go which is a CLI. It&#x27;s about 1,000 lines of code and another 1,000 lines of tests with pretty extensive comments since I&#x27;m new to the language. Overall 20% of the lines are comments since I&#x27;m so new. I found myself explaining the &quot;why&quot; and sometimes the &quot;how&quot; so I don&#x27;t forget.</p>
+<p>With that said, I&#x27;m noticing on average I probably end up with 50-100% more code with Go vs Python or Ruby not counting comments. This is using hand written code and the latest versions of each language.</p>
+<p>But, the Go code has a lot more error handling. Instead of just letting an exception get thrown, it&#x27;s handled with friendly error messages and also joining them together. If you add that type of error handling to the Python or Ruby code bases, instead of 50-100%, maybe it&#x27;s closer to 30-50% more code with Go. For quite a few types of problems it&#x27;s about the same, it really depends.</p>
+<p>So I&#x27;ve been starting to internally measure based on that.</p>
+<p>Lines of code is not a great metric to measure things holistically, but after having worked on dozens of big code bases over the years, usually shorter code bases are easier to maintain as long as that code isn&#x27;t made short on purpose to reduce lines. This isn&#x27;t about code golf, it&#x27;s being able to skim 1 page of code and getting the gist of it instead of needing to look at 2 pages. This does make a difference.</p>
+<p>But then I look at what Go provides. There&#x27;s too many good things to list but anyone reading this probably has an idea. Small statically linked binaries, excellent performance, fantastic memory efficiency, the compiler, goroutines for concurrency and awesome editor support with Neovim&#x27;s LSP are hard to pass up.</p>
+<p>One thing I&#x27;m noticing is how pleasant it is to read code from other people in Go. Trying to read the Rails code base for me was nothing but an endless sea of frustration. With Python, it&#x27;s always a crap shoot. Some people go wild with list comprehensions, some code bases are strictly typed which almost feels like a different language, etc..</p>
+<p>I can look at pretty big open source Go projects and trace things without issues for the most part. That says a lot about what the language has accomplished.</p>
+<p>What are some things that led you into using and sticking with Go?</p>
+<p><a href="https://www.reddit.com/r/golang/comments/1yu6ntw/im_coming_to_peace_with_more_lines_of_code_in_go/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I got tired of gopls eating my RAM, so I forked it and cut memory usage by 41%</title>
+      <link>https://www.reddit.com/r/golang/comments/1ymkrpn/i_got_tired_of_gopls_eating_my_ram_so_i_forked_it/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/golang/comments/1ymkrpn/i_got_tired_of_gopls_eating_my_ram_so_i_forked_it/</guid>
+      <comments>https://www.reddit.com/r/golang/comments/1ymkrpn/i_got_tired_of_gopls_eating_my_ram_so_i_forked_it/</comments>
+      <pubDate>Wed, 16 Dec 2026 21:11:17 +0000</pubDate>
+      <dc:creator>u/IntentionJolly2730</dc:creator>
+      <category>show &amp; tell</category>
+      <description>I've been using git worktree quite a lot lately, mostly to run several coding agents in parallel on the same Go project. Each of them has its own worktree, plus I have one open in my editor. Usually the branches differ by a few files at most. And also I have 36 GiB of RAM, I'm often facing OOM issues on my laptop.
+
+Initially I tried to solve this using existing gopls daemon mode. It already allows multiple clients to share one process, but each worktree still keeps much of its own analysis state. So having ten copies of basically same repository open can still consume quite a lot of memory.
+
+It's how I came up with an idea of goplsd. I wanted one service managing all my Go worktrees, editor sessions and coding agents, with MCP access and ability to reuse as much analysis as possible between them.
+
+At first it was mostly a broker around gopls. Later I added a shared semantic index, and eventually went as far as forking gopls itself to share type-checked packages between worktrees.
+
+And well... in one early benchmark I did save 4.9% of RAM compared to using the daemon directly. As a bonus, median query time went from 674 ms to 1,516 ms.
+
+I wanted to understand where does all this memory go, so I started looking into the gopls cache.
+
+Say you have two worktrees of golang.org/x/tools, both on exactly the same commit.
+
+/tmp/a/go/packages/packages.go
+/tmp/b/go/packages/packages.go
+
+What I didn't take into account initially is that the URI is part of the file identity in gopls, together with the hash of the contents. And the file identity goes into the package cache key. So this one letter in the path is already enough to get two different keys!
+
+I ended up forking gopls and embedding it in goplsd. For packages that can be shared I use paths relative to the module, along with file hashes, build settings and the cache keys of the imports. The last part is quite important as you can easily break a package without changing a single line in it.
+
+Now suppose I type-checked a package in /tmp/a and reused it in /tmp/b. I ask the editor to rename a function in /tmp/b. It can find all the references correctly and happily rename the function in /tmp/a.
+
+I particularly like these two lines from the fix.
+
+twin := fset.AddFile(name, f.Base(), f.Size())
+twin.SetLines(f.Lines())
+
+Here name is the path in the second checkout. As long as I keep the same base and line offsets in the new token.FileSet, I don't have to change a single token.Pos in the shared syntax tree.
+
+I've been testing this on x/tools on Linux with ten worktrees, each with a simulated agent and editor. They edit files, request completions, look up references and check diagnostics. I ran each setup five times for ten minutes, alternating which went first.
+
+Memory went from 3.51 GB with a single shared gopls process to 2.06 GB with the fork (median PSS for the whole process tree). CPU time went from 267 to 204 seconds. Completion p95 went from 13.5 to 9.7 ms, although Go to Definition with eight requests in flight got a bit slower (5.6 to 6 ms).
+
+On Kubernetes I had quite a funny case. I changed a comment and had to wait 17 seconds for diagnostics. Turned out three symlinks pointing to the same directory were enough to make three agents queue up to redo package discovery. After the fix in goplsd the same edit took about half a second on my Mac. Opening the repo still took 24 seconds.
+
+With Ptah I was mostly interested how much extra CPU it takes to connect one more agent when ten are already busy. I ran the same background queries with and without the new agent and subtracted the CPU time. Even with an exported API change in the new worktree, the extra CPU time to get the first definition and references was down about 70% on both Linux and macOS.
+
+goplsd isn't ready for real use yet - I'd like to do a bit more testing. In one experiment keeping packages around for reuse cost me 91 MiB of heap up front and saved me 63 MiB on the second checkout. So at two checkouts I was still 28 MiB worse off with that cache enabled.
+
+If you know of a public Go repo where just opening a second worktree in your editor eats up a noticeable amount of RAM, please post a link. I'd like to try it on my side.</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve been using git worktree quite a lot lately, mostly to run several coding agents in parallel on the same Go project. Each of them has its own worktree, plus I have one open in my editor. Usually the branches differ by a few files at most. And also I have 36 GiB of RAM, I&#x27;m often facing OOM issues on my laptop.</p>
+<p>Initially I tried to solve this using existing gopls daemon mode. It already allows multiple clients to share one process, but each worktree still keeps much of its own analysis state. So having ten copies of basically same repository open can still consume quite a lot of memory.</p>
+<p>It&#x27;s how I came up with an idea of goplsd. I wanted one service managing all my Go worktrees, editor sessions and coding agents, with MCP access and ability to reuse as much analysis as possible between them.</p>
+<p>At first it was mostly a broker around gopls. Later I added a shared semantic index, and eventually went as far as forking gopls itself to share type-checked packages between worktrees.</p>
+<p>And well... in one early benchmark I did save 4.9% of RAM compared to using the daemon directly. As a bonus, median query time went from 674 ms to 1,516 ms.</p>
+<p>I wanted to understand where does all this memory go, so I started looking into the gopls cache.</p>
+<p>Say you have two worktrees of golang.org/x/tools, both on exactly the same commit.</p>
+<p>/tmp/a/go/packages/packages.go
+/tmp/b/go/packages/packages.go</p>
+<p>What I didn&#x27;t take into account initially is that the URI is part of the file identity in gopls, together with the hash of the contents. And the file identity goes into the package cache key. So this one letter in the path is already enough to get two different keys!</p>
+<p>I ended up forking gopls and embedding it in goplsd. For packages that can be shared I use paths relative to the module, along with file hashes, build settings and the cache keys of the imports. The last part is quite important as you can easily break a package without changing a single line in it.</p>
+<p>Now suppose I type-checked a package in /tmp/a and reused it in /tmp/b. I ask the editor to rename a function in /tmp/b. It can find all the references correctly and happily rename the function in /tmp/a.</p>
+<p>I particularly like these two lines from the fix.</p>
+<p>twin := fset.AddFile(name, f.Base(), f.Size())
+twin.SetLines(f.Lines())</p>
+<p>Here name is the path in the second checkout. As long as I keep the same base and line offsets in the new token.FileSet, I don&#x27;t have to change a single token.Pos in the shared syntax tree.</p>
+<p>I&#x27;ve been testing this on x/tools on Linux with ten worktrees, each with a simulated agent and editor. They edit files, request completions, look up references and check diagnostics. I ran each setup five times for ten minutes, alternating which went first.</p>
+<p>Memory went from 3.51 GB with a single shared gopls process to 2.06 GB with the fork (median PSS for the whole process tree). CPU time went from 267 to 204 seconds. Completion p95 went from 13.5 to 9.7 ms, although Go to Definition with eight requests in flight got a bit slower (5.6 to 6 ms).</p>
+<p>On Kubernetes I had quite a funny case. I changed a comment and had to wait 17 seconds for diagnostics. Turned out three symlinks pointing to the same directory were enough to make three agents queue up to redo package discovery. After the fix in goplsd the same edit took about half a second on my Mac. Opening the repo still took 24 seconds.</p>
+<p>With Ptah I was mostly interested how much extra CPU it takes to connect one more agent when ten are already busy. I ran the same background queries with and without the new agent and subtracted the CPU time. Even with an exported API change in the new worktree, the extra CPU time to get the first definition and references was down about 70% on both Linux and macOS.</p>
+<p>goplsd isn&#x27;t ready for real use yet - I&#x27;d like to do a bit more testing. In one experiment keeping packages around for reuse cost me 91 MiB of heap up front and saved me 63 MiB on the second checkout. So at two checkouts I was still 28 MiB worse off with that cache enabled.</p>
+<p>If you know of a public Go repo where just opening a second worktree in your editor eats up a noticeable amount of RAM, please post a link. I&#x27;d like to try it on my side.</p>
+<p><a href="https://www.reddit.com/r/golang/comments/1ymkrpn/i_got_tired_of_gopls_eating_my_ram_so_i_forked_it/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>When is Go not worth it for a new backend in 2027?</title>
+      <link>https://www.reddit.com/r/golang/comments/1yxrecp/when_is_go_not_worth_it_for_a_new_backend_in_2027/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/golang/comments/1yxrecp/when_is_go_not_worth_it_for_a_new_backend_in_2027/</guid>
+      <comments>https://www.reddit.com/r/golang/comments/1yxrecp/when_is_go_not_worth_it_for_a_new_backend_in_2027/</comments>
+      <pubDate>Thu, 31 Dec 2026 01:32:06 +0000</pubDate>
+      <dc:creator>u/Separate_Finding3762</dc:creator>
+      <description>People often recommend Go for speed and simple deployments, so I'm trying to balance the hype before committing time to it. If you're starting a new service in 2027, what constraints make you pick Go—and what constraints make you skip it?</description>
+      <content:encoded><![CDATA[<p>People often recommend Go for speed and simple deployments, so I&#x27;m trying to balance the hype before committing time to it. If you&#x27;re starting a new service in 2027, what constraints make you pick Go—and what constraints make you skip it?</p>
+<p><a href="https://www.reddit.com/r/golang/comments/1yxrecp/when_is_go_not_worth_it_for_a_new_backend_in_2027/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Is xsync.Map still worth it after Go's sync.Map rewrite? (Go 1.27 benchmarks: string/int keys, 16–100k entries, memory footprint &amp; Range)</title>
+      <link>https://www.reddit.com/r/golang/comments/1yjwlj7/is_xsyncmap_still_worth_it_after_gos_syncmap/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/golang/comments/1yjwlj7/is_xsyncmap_still_worth_it_after_gos_syncmap/</guid>
+      <comments>https://www.reddit.com/r/golang/comments/1yjwlj7/is_xsyncmap_still_worth_it_after_gos_syncmap/</comments>
+      <pubDate>Sun, 13 Dec 2026 14:48:06 +0000</pubDate>
+      <dc:creator>u/puzpuzpuz</dc:creator>
+      <description>Is xsync.Map still worth it after Go's sync.Map rewrite? (Go 1.27 benchmarks: string/int keys, 16–100k entries, memory footprint &amp; Range)</description>
+      <content:encoded><![CDATA[<p><a href="https://puzpuzpuz.dev/is-xsync-map-still-worth-it-after-go-s-sync-map-rewrite">puzpuzpuz.dev</a></p>
+<p><a href="https://www.reddit.com/r/golang/comments/1yjwlj7/is_xsyncmap_still_worth_it_after_gos_syncmap/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

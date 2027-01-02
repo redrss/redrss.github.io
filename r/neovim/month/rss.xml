@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/neovim: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/neovim/top/?t=month</link>
+    <description>The highest-scoring posts on r/neovim over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/neovim</category>
+    <lastBuildDate>Sat, 02 Jan 2027 05:12:55 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/neovim/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>I have *tested* whatapp in NeoVim extensively!</title>
+      <link>https://www.reddit.com/r/neovim/comments/1yickwk/i_have_tested_whatapp_in_neovim_extensively/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/neovim/comments/1yickwk/i_have_tested_whatapp_in_neovim_extensively/</guid>
+      <comments>https://www.reddit.com/r/neovim/comments/1yickwk/i_have_tested_whatapp_in_neovim_extensively/</comments>
+      <pubDate>Fri, 11 Dec 2026 14:17:34 +0000</pubDate>
+      <dc:creator>u/dwmkerr</dc:creator>
+      <category>Plugin</category>
+      <description>I have *tested* whatapp in NeoVim extensively!</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/c7g7dyrdvx6i1.png" alt="I have *tested* whatapp in NeoVim extensively!"></p>
+<p><a href="https://www.reddit.com/r/neovim/comments/1yickwk/i_have_tested_whatapp_in_neovim_extensively/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/c7g7dyrdvx6i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/c7g7dyrdvx6i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/c7g7dyrdvx6i1.png"/>
+    </item>
+    <item>
+      <title>Nvim v0.13.0</title>
+      <link>https://www.reddit.com/r/neovim/comments/1ygwwxl/nvim_v0130/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/neovim/comments/1ygwwxl/nvim_v0130/</guid>
+      <comments>https://www.reddit.com/r/neovim/comments/1ygwwxl/nvim_v0130/</comments>
+      <pubDate>Wed, 09 Dec 2026 18:19:08 +0000</pubDate>
+      <dc:creator>u/chapeupreto</dc:creator>
+      <category>Discussion</category>
+      <description>Nvim v0.13.0</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/neovim/neovim/releases/tag/v0.13.0">github.com</a></p>
+<p><a href="https://www.reddit.com/r/neovim/comments/1ygwwxl/nvim_v0130/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>VSCode's Ctrl+D on native 0.13 multicursor</title>
+      <link>https://www.reddit.com/r/neovim/comments/1yi0odl/vscodes_ctrld_on_native_013_multicursor/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/neovim/comments/1yi0odl/vscodes_ctrld_on_native_013_multicursor/</guid>
+      <comments>https://www.reddit.com/r/neovim/comments/1yi0odl/vscodes_ctrld_on_native_013_multicursor/</comments>
+      <pubDate>Fri, 11 Dec 2026 02:44:06 +0000</pubDate>
+      <dc:creator>u/jakovfreund</dc:creator>
+      <category>Tips and Tricks</category>
+      <description>VSCode's Ctrl+D on native 0.13 multicursor</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/vscodes-ctrl-d-on-native-0-13-multicursor-v0-bWV2NzMwNjZldTZpMXz4b7InkXTkxFo7-uNMoNrbTb9RndMDQK1-3gee5j3y.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=aa8673e4439b8b62b331a4232d584bf134f8cd3e" alt="VSCode&#x27;s Ctrl+D on native 0.13 multicursor"></p>
+<p><a href="https://www.reddit.com/r/neovim/comments/1yi0odl/vscodes_ctrld_on_native_013_multicursor/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/vscodes-ctrl-d-on-native-0-13-multicursor-v0-bWV2NzMwNjZldTZpMXz4b7InkXTkxFo7-uNMoNrbTb9RndMDQK1-3gee5j3y.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=aa8673e4439b8b62b331a4232d584bf134f8cd3e" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/vscodes-ctrl-d-on-native-0-13-multicursor-v0-bWV2NzMwNjZldTZpMXz4b7InkXTkxFo7-uNMoNrbTb9RndMDQK1-3gee5j3y.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=aa8673e4439b8b62b331a4232d584bf134f8cd3e" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/vscodes-ctrl-d-on-native-0-13-multicursor-v0-bWV2NzMwNjZldTZpMXz4b7InkXTkxFo7-uNMoNrbTb9RndMDQK1-3gee5j3y.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=aa8673e4439b8b62b331a4232d584bf134f8cd3e"/>
+    </item>
+    <item>
+      <title>Neovim 0.13 with Justin Keyes: multicursor, libghostty terminal, :restart, remote SSH, WebAssembly and more</title>
+      <link>https://www.reddit.com/r/neovim/comments/1yl08cl/neovim_013_with_justin_keyes_multicursor/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/neovim/comments/1yl08cl/neovim_013_with_justin_keyes_multicursor/</guid>
+      <comments>https://www.reddit.com/r/neovim/comments/1yl08cl/neovim_013_with_justin_keyes_multicursor/</comments>
+      <pubDate>Mon, 14 Dec 2026 22:35:36 +0000</pubDate>
+      <dc:creator>u/linkarzu</dc:creator>
+      <category>Video</category>
+      <description>I had Justin M. Keyes, the Neovim lead maintainer, on to demo the new 0.13 features one by one and explain why they changed.
+
+Multicursor with Q, restoring cursors with gQ, real cursor shapes in kitty, and why Q no longer replays macros
+
+Multicursor with Q, restoring cursors with gQ, real cursor shapes in kitty, and why Q no longer replays macros
+
+:restart and ZR, and the built-in terminal moving from libvterm to libghostty
+
+:restart and ZR, and the built-in terminal moving from libvterm to libghostty
+
+Remote SSH with session restore, built-in images, autoread with OS file watchers, and , repeating the last action
+
+Remote SSH with session restore, built-in images, autoread with OS file watchers, and , repeating the last action
+
+Ex mode rebuilt as a REPL, dir.lua replacing netrw, and the WebAssembly build running Neovim in the browser
+
+Ex mode rebuilt as a REPL, dir.lua replacing netrw, and the WebAssembly build running Neovim in the browser
+
+guh, Justin's GitHub plugin, and why he blocks AI slop PRs but welcomes contributors he can trust
+
+guh, Justin's GitHub plugin, and why he blocks AI slop PRs but welcomes contributors he can trust
+
+Video: https://youtu.be/1qQlpeeY_FY
+
+Chapters:
+
+00:00 Highlights
+
+00:00 Highlights
+
+01:10 Agenda and meet Justin Keyes
+
+01:10 Agenda and meet Justin Keyes
+
+05:41 Who pays for Neovim, and AI PRs
+
+05:41 Who pays for Neovim, and AI PRs
+
+10:25 Multicursor demo with uppercase Q
+
+10:25 Multicursor demo with uppercase Q
+
+12:19 Ctrl-L vs window management keys
+
+12:19 Ctrl-L vs window management keys
+
+13:47 Q no longer replays macros
+
+13:47 Q no longer replays macros
+
+15:13 Kitty's multi-cursor protocol
+
+15:13 Kitty's multi-cursor protocol
+
+17:34 Command atoms behind multicursor
+
+17:34 Command atoms behind multicursor
+
+20:17 Multicursor follow mode and restore
+
+20:17 Multicursor follow mode and restore
+
+21:59 Multicursors as super marks and macros
+
+21:59 Multicursors as super marks and macros
+
+23:27 Cleaning a jagged list with cursors
+
+23:27 Cleaning a jagged list with cursors
+
+26:16 Per-buffer cursors and :marks
+
+26:16 Per-buffer cursors and :marks
+
+28:26 :restart keeps your session
+
+28:26 :restart keeps your session
+
+31:09 Neovim terminal on libghostty
+
+31:09 Neovim terminal on libghostty
+
+34:18 Neorex: Neovim windows as Rex splits
+
+34:18 Neorex: Neovim windows as Rex splits
+
+36:43 Neovim on the phone and Rex mobile
+
+36:43 Neovim on the phone and Rex mobile
+
+39:18 Remote SSH security questions
+
+39:18 Remote SSH security questions
+
+42:08 Remote SSH demo: connect and restart
+
+42:08 Remote SSH demo: connect and restart
+
+48:05 Built-in images in Neovim
+
+48:05 Built-in images in Neovim
+
+52:50 Autoread with OS file watchers
+
+52:50 Autoread with OS file watchers
+
+55:25 Comma repeats the last action
+
+55:25 Comma repeats the last action
+
+57:01 Ex mode reborn as a REPL
+
+57:01 Ex mode reborn as a REPL
+
+59:48 dir.lua replaces netrw
+
+59:48 dir.lua replaces netrw
+
+1:05:27 Undo restores the cursor
+
+1:05:27 Undo restores the cursor
+
+1:06:36 Dot repeats the whole insert
+
+1:06:36 Dot repeats the whole insert
+
+1:08:30 New update and remove commands
+
+1:08:30 New update and remove commands
+
+1:11:29 Neovim WebAssembly build
+
+1:11:29 Neovim WebAssembly build
+
+1:15:15 Demo: Neovim in the browser
+
+1:15:15 Demo: Neovim in the browser
+
+1:17:42 Is relying on libghostty risky?
+
+1:17:42 Is relying on libghostty risky?
+
+1:20:24 guh: GitHub plugin vs Octo
+
+1:20:24 guh: GitHub plugin vs Octo
+
+1:23:17 guh PR view and diff comments
+
+1:23:17 guh PR view and diff comments
+
+1:29:14 guh navigation and buffer cache
+
+1:29:14 guh navigation and buffer cache
+
+1:33:29 Big markdown headings in 0.14
+
+1:33:29 Big markdown headings in 0.14
+
+1:34:39 linkarzu's agent workflow in Neovim
+
+1:34:39 linkarzu's agent workflow in Neovim
+
+1:36:12 Agents: session discovery, remote API
+
+1:36:12 Agents: session discovery, remote API
+
+1:39:46 Why libghostty replaced libvterm
+
+1:39:46 Why libghostty replaced libvterm
+
+1:42:36 Multi-buffer, Quilt, Hacker News reactions
+
+1:42:36 Multi-buffer, Quilt, Hacker News reactions
+
+1:44:15 Romacs and Neovim for agents
+
+1:44:15 Romacs and Neovim for agents
+
+1:50:18 Holy Grail art and capybara approach
+
+1:50:18 Holy Grail art and capybara approach
+
+1:52:46 Agent workflows without the cringe
+
+1:52:46 Agent workflows without the cringe
+
+1:54:42 Neovim contributors in the age of AI
+
+1:54:42 Neovim contributors in the age of AI
+
+1:57:53 Why Justin blocks AI slop PRs
+
+1:57:53 Why Justin blocks AI slop PRs
+
+1:59:43 Wrap-up: ideas, not AI code
+
+1:59:43 Wrap-up: ideas, not AI code</description>
+      <content:encoded><![CDATA[<p>I had Justin M. Keyes, the Neovim lead maintainer, on to demo the new 0.13 features one by one and explain why they changed.</p>
+<p>Multicursor with Q, restoring cursors with gQ, real cursor shapes in kitty, and why Q no longer replays macros</p>
+<p>Multicursor with Q, restoring cursors with gQ, real cursor shapes in kitty, and why Q no longer replays macros</p>
+<p>:restart and ZR, and the built-in terminal moving from libvterm to libghostty</p>
+<p>:restart and ZR, and the built-in terminal moving from libvterm to libghostty</p>
+<p>Remote SSH with session restore, built-in images, autoread with OS file watchers, and , repeating the last action</p>
+<p>Remote SSH with session restore, built-in images, autoread with OS file watchers, and , repeating the last action</p>
+<p>Ex mode rebuilt as a REPL, dir.lua replacing netrw, and the WebAssembly build running Neovim in the browser</p>
+<p>Ex mode rebuilt as a REPL, dir.lua replacing netrw, and the WebAssembly build running Neovim in the browser</p>
+<p>guh, Justin&#x27;s GitHub plugin, and why he blocks AI slop PRs but welcomes contributors he can trust</p>
+<p>guh, Justin&#x27;s GitHub plugin, and why he blocks AI slop PRs but welcomes contributors he can trust</p>
+<p>Video: https://youtu.be/1qQlpeeY_FY</p>
+<p>Chapters:</p>
+<p>00:00 Highlights</p>
+<p>00:00 Highlights</p>
+<p>01:10 Agenda and meet Justin Keyes</p>
+<p>01:10 Agenda and meet Justin Keyes</p>
+<p>05:41 Who pays for Neovim, and AI PRs</p>
+<p>05:41 Who pays for Neovim, and AI PRs</p>
+<p>10:25 Multicursor demo with uppercase Q</p>
+<p>10:25 Multicursor demo with uppercase Q</p>
+<p>12:19 Ctrl-L vs window management keys</p>
+<p>12:19 Ctrl-L vs window management keys</p>
+<p>13:47 Q no longer replays macros</p>
+<p>13:47 Q no longer replays macros</p>
+<p>15:13 Kitty&#x27;s multi-cursor protocol</p>
+<p>15:13 Kitty&#x27;s multi-cursor protocol</p>
+<p>17:34 Command atoms behind multicursor</p>
+<p>17:34 Command atoms behind multicursor</p>
+<p>20:17 Multicursor follow mode and restore</p>
+<p>20:17 Multicursor follow mode and restore</p>
+<p>21:59 Multicursors as super marks and macros</p>
+<p>21:59 Multicursors as super marks and macros</p>
+<p>23:27 Cleaning a jagged list with cursors</p>
+<p>23:27 Cleaning a jagged list with cursors</p>
+<p>26:16 Per-buffer cursors and :marks</p>
+<p>26:16 Per-buffer cursors and :marks</p>
+<p>28:26 :restart keeps your session</p>
+<p>28:26 :restart keeps your session</p>
+<p>31:09 Neovim terminal on libghostty</p>
+<p>31:09 Neovim terminal on libghostty</p>
+<p>34:18 Neorex: Neovim windows as Rex splits</p>
+<p>34:18 Neorex: Neovim windows as Rex splits</p>
+<p>36:43 Neovim on the phone and Rex mobile</p>
+<p>36:43 Neovim on the phone and Rex mobile</p>
+<p>39:18 Remote SSH security questions</p>
+<p>39:18 Remote SSH security questions</p>
+<p>42:08 Remote SSH demo: connect and restart</p>
+<p>42:08 Remote SSH demo: connect and restart</p>
+<p>48:05 Built-in images in Neovim</p>
+<p>48:05 Built-in images in Neovim</p>
+<p>52:50 Autoread with OS file watchers</p>
+<p>52:50 Autoread with OS file watchers</p>
+<p>55:25 Comma repeats the last action</p>
+<p>55:25 Comma repeats the last action</p>
+<p>57:01 Ex mode reborn as a REPL</p>
+<p>57:01 Ex mode reborn as a REPL</p>
+<p>59:48 dir.lua replaces netrw</p>
+<p>59:48 dir.lua replaces netrw</p>
+<p>1:05:27 Undo restores the cursor</p>
+<p>1:05:27 Undo restores the cursor</p>
+<p>1:06:36 Dot repeats the whole insert</p>
+<p>1:06:36 Dot repeats the whole insert</p>
+<p>1:08:30 New update and remove commands</p>
+<p>1:08:30 New update and remove commands</p>
+<p>1:11:29 Neovim WebAssembly build</p>
+<p>1:11:29 Neovim WebAssembly build</p>
+<p>1:15:15 Demo: Neovim in the browser</p>
+<p>1:15:15 Demo: Neovim in the browser</p>
+<p>1:17:42 Is relying on libghostty risky?</p>
+<p>1:17:42 Is relying on libghostty risky?</p>
+<p>1:20:24 guh: GitHub plugin vs Octo</p>
+<p>1:20:24 guh: GitHub plugin vs Octo</p>
+<p>1:23:17 guh PR view and diff comments</p>
+<p>1:23:17 guh PR view and diff comments</p>
+<p>1:29:14 guh navigation and buffer cache</p>
+<p>1:29:14 guh navigation and buffer cache</p>
+<p>1:33:29 Big markdown headings in 0.14</p>
+<p>1:33:29 Big markdown headings in 0.14</p>
+<p>1:34:39 linkarzu&#x27;s agent workflow in Neovim</p>
+<p>1:34:39 linkarzu&#x27;s agent workflow in Neovim</p>
+<p>1:36:12 Agents: session discovery, remote API</p>
+<p>1:36:12 Agents: session discovery, remote API</p>
+<p>1:39:46 Why libghostty replaced libvterm</p>
+<p>1:39:46 Why libghostty replaced libvterm</p>
+<p>1:42:36 Multi-buffer, Quilt, Hacker News reactions</p>
+<p>1:42:36 Multi-buffer, Quilt, Hacker News reactions</p>
+<p>1:44:15 Romacs and Neovim for agents</p>
+<p>1:44:15 Romacs and Neovim for agents</p>
+<p>1:50:18 Holy Grail art and capybara approach</p>
+<p>1:50:18 Holy Grail art and capybara approach</p>
+<p>1:52:46 Agent workflows without the cringe</p>
+<p>1:52:46 Agent workflows without the cringe</p>
+<p>1:54:42 Neovim contributors in the age of AI</p>
+<p>1:54:42 Neovim contributors in the age of AI</p>
+<p>1:57:53 Why Justin blocks AI slop PRs</p>
+<p>1:57:53 Why Justin blocks AI slop PRs</p>
+<p>1:59:43 Wrap-up: ideas, not AI code</p>
+<p>1:59:43 Wrap-up: ideas, not AI code</p>
+<p><a href="https://www.reddit.com/r/neovim/comments/1yl08cl/neovim_013_with_justin_keyes_multicursor/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I spent 11 months building a Neovim GUI in Zig. Here's what multigrid makes possible</title>
+      <link>https://www.reddit.com/r/neovim/comments/1yyzsmi/i_spent_11_months_building_a_neovim_gui_in_zig/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/neovim/comments/1yyzsmi/i_spent_11_months_building_a_neovim_gui_in_zig/</guid>
+      <comments>https://www.reddit.com/r/neovim/comments/1yyzsmi/i_spent_11_months_building_a_neovim_gui_in_zig/</comments>
+      <pubDate>Fri, 01 Jan 2027 17:34:24 +0000</pubDate>
+      <dc:creator>u/akiyosi</dc:creator>
+      <category>Plugin</category>
+      <description>I spent 11 months building a Neovim GUI in Zig. Here's what multigrid makes possible</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/i-spent-11-months-building-a-neovim-gui-in-zig-heres-what-v0-ODN2ZjE1bHNoNGJpMZclujV0yfIcFzyxJXlLMlNSCy62JrSOnlIxUxJY86Q_.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=918eaa61d89155c9a46ea8c5518281acb71519a3" alt="I spent 11 months building a Neovim GUI in Zig. Here&#x27;s what multigrid makes possible"></p>
+<p><a href="https://www.reddit.com/r/neovim/comments/1yyzsmi/i_spent_11_months_building_a_neovim_gui_in_zig/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/i-spent-11-months-building-a-neovim-gui-in-zig-heres-what-v0-ODN2ZjE1bHNoNGJpMZclujV0yfIcFzyxJXlLMlNSCy62JrSOnlIxUxJY86Q_.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=918eaa61d89155c9a46ea8c5518281acb71519a3" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/i-spent-11-months-building-a-neovim-gui-in-zig-heres-what-v0-ODN2ZjE1bHNoNGJpMZclujV0yfIcFzyxJXlLMlNSCy62JrSOnlIxUxJY86Q_.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=918eaa61d89155c9a46ea8c5518281acb71519a3" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/i-spent-11-months-building-a-neovim-gui-in-zig-heres-what-v0-ODN2ZjE1bHNoNGJpMZclujV0yfIcFzyxJXlLMlNSCy62JrSOnlIxUxJY86Q_.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=918eaa61d89155c9a46ea8c5518281acb71519a3"/>
+    </item>
+    <item>
+      <title>crease.nvim: folds that read like the code they hide</title>
+      <link>https://www.reddit.com/r/neovim/comments/1yo2is7/creasenvim_folds_that_read_like_the_code_they_hide/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/neovim/comments/1yo2is7/creasenvim_folds_that_read_like_the_code_they_hide/</guid>
+      <comments>https://www.reddit.com/r/neovim/comments/1yo2is7/creasenvim_folds_that_read_like_the_code_they_hide/</comments>
+      <pubDate>Fri, 18 Dec 2026 18:22:57 +0000</pubDate>
+      <dc:creator>u/Weary-Ad3401</dc:creator>
+      <category>Plugin</category>
+      <description>crease.nvim: folds that read like the code they hide</description>
+      <content:encoded><![CDATA[<p><img src="https://external-preview.redd.it/folds-that-read-like-the-code-they-hide-v0-ZHFncGV0NXAxZDhpMT-Xi5vN4abjWeNIM3ESYePunWxOdFWw7N3RfeWWZrXR.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=c172e2c69087c9acd53a2167e80eb7bc53da5fba" alt="crease.nvim: folds that read like the code they hide"></p>
+<p><a href="https://www.reddit.com/r/neovim/comments/1yo2is7/creasenvim_folds_that_read_like_the_code_they_hide/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://external-preview.redd.it/folds-that-read-like-the-code-they-hide-v0-ZHFncGV0NXAxZDhpMT-Xi5vN4abjWeNIM3ESYePunWxOdFWw7N3RfeWWZrXR.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=c172e2c69087c9acd53a2167e80eb7bc53da5fba" length="0" type="image/jpeg"/>
+      <media:content url="https://external-preview.redd.it/folds-that-read-like-the-code-they-hide-v0-ZHFncGV0NXAxZDhpMT-Xi5vN4abjWeNIM3ESYePunWxOdFWw7N3RfeWWZrXR.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=c172e2c69087c9acd53a2167e80eb7bc53da5fba" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://external-preview.redd.it/folds-that-read-like-the-code-they-hide-v0-ZHFncGV0NXAxZDhpMT-Xi5vN4abjWeNIM3ESYePunWxOdFWw7N3RfeWWZrXR.png?width=640&amp;crop=smart&amp;format=pjpg&amp;auto=webp&amp;s=c172e2c69087c9acd53a2167e80eb7bc53da5fba"/>
+    </item>
+    <item>
+      <title>VimTeX v3</title>
+      <link>https://www.reddit.com/r/neovim/comments/1ywgwzo/vimtex_v3/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/neovim/comments/1ywgwzo/vimtex_v3/</guid>
+      <comments>https://www.reddit.com/r/neovim/comments/1ywgwzo/vimtex_v3/</comments>
+      <pubDate>Tue, 29 Dec 2026 14:09:07 +0000</pubDate>
+      <dc:creator>u/lervag</dc:creator>
+      <category>Plugin</category>
+      <description>I've released VimTeX v3. VimTeX is a Vim and Neovim plugin for writing LaTeX.
+
+The new release brings a lot of improvements. Better performance, bug fixes, support for the Lektra PDF viewer, and more. See release notes for more info: https://github.com/NvimTeX/vimtex/releases/tag/v3.0.
+
+A couple of important announcements:
+
+I've moved VimTeX into an organisation on GitHub. This makes it possible to invite more people to help maintain it.
+
+I've moved VimTeX into an organisation on GitHub. This makes it possible to invite more people to help maintain it.
+
+I'm going to work on building NvimTeX. It's going to be a fresh plugin, not a fork, because I will base it on tree-sitter. I'm getting help from clason for this (thanks!), and I will make an announcement when the first version is ready for users. I hope it will allow for a more modern and better experience for LaTeX users - and at least I think it will be fun building it.
+
+I'm going to work on building NvimTeX. It's going to be a fresh plugin, not a fork, because I will base it on tree-sitter. I'm getting help from clason for this (thanks!), and I will make an announcement when the first version is ready for users. I hope it will allow for a more modern and better experience for LaTeX users - and at least I think it will be fun building it.</description>
+      <content:encoded><![CDATA[<p>I&#x27;ve released VimTeX v3. VimTeX is a Vim and Neovim plugin for writing LaTeX.</p>
+<p>The new release brings a lot of improvements. Better performance, bug fixes, support for the Lektra PDF viewer, and more. See release notes for more info: https://github.com/NvimTeX/vimtex/releases/tag/v3.0.</p>
+<p>A couple of important announcements:</p>
+<p>I&#x27;ve moved VimTeX into an organisation on GitHub. This makes it possible to invite more people to help maintain it.</p>
+<p>I&#x27;ve moved VimTeX into an organisation on GitHub. This makes it possible to invite more people to help maintain it.</p>
+<p>I&#x27;m going to work on building NvimTeX. It&#x27;s going to be a fresh plugin, not a fork, because I will base it on tree-sitter. I&#x27;m getting help from clason for this (thanks!), and I will make an announcement when the first version is ready for users. I hope it will allow for a more modern and better experience for LaTeX users - and at least I think it will be fun building it.</p>
+<p>I&#x27;m going to work on building NvimTeX. It&#x27;s going to be a fresh plugin, not a fork, because I will base it on tree-sitter. I&#x27;m getting help from clason for this (thanks!), and I will make an announcement when the first version is ready for users. I hope it will allow for a more modern and better experience for LaTeX users - and at least I think it will be fun building it.</p>
+<p><a href="https://www.reddit.com/r/neovim/comments/1ywgwzo/vimtex_v3/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>kitty is currently running a RFC about smooth scrolling for TUI apps</title>
+      <link>https://www.reddit.com/r/neovim/comments/1ym4jqt/kitty_is_currently_running_a_rfc_about_smooth/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/neovim/comments/1ym4jqt/kitty_is_currently_running_a_rfc_about_smooth/</guid>
+      <comments>https://www.reddit.com/r/neovim/comments/1ym4jqt/kitty_is_currently_running_a_rfc_about_smooth/</comments>
+      <pubDate>Wed, 16 Dec 2026 08:19:44 +0000</pubDate>
+      <dc:creator>u/emmanueltouzery</dc:creator>
+      <category>Discussion</category>
+      <description>kitty is currently running a RFC about smooth scrolling for TUI apps</description>
+      <content:encoded><![CDATA[<p><a href="https://github.com/kovidgoyal/kitty/issues/10936">github.com</a></p>
+<p><a href="https://www.reddit.com/r/neovim/comments/1ym4jqt/kitty_is_currently_running_a_rfc_about_smooth/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>libghostty is here (but not softwrap)</title>
+      <link>https://www.reddit.com/r/neovim/comments/1yjf2k6/libghostty_is_here_but_not_softwrap/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/neovim/comments/1yjf2k6/libghostty_is_here_but_not_softwrap/</guid>
+      <comments>https://www.reddit.com/r/neovim/comments/1yjf2k6/libghostty_is_here_but_not_softwrap/</comments>
+      <pubDate>Sat, 12 Dec 2026 22:07:31 +0000</pubDate>
+      <dc:creator>u/Kind_Bonus9887</dc:creator>
+      <category>Discussion</category>
+      <description>https://github.com/neovim/neovim/pull/43184
+
+It finally happened. Terminal is now libghostty. The build now hard-requires zig (correction). Installing with brew install --HEAD no longer works for now, but will probably be fixed eventually.
+
+I tested it a bit, and can confirm that terminal resize problems are indeed gone. You can now resize to zero and back, and all the text is preserved.
+
+Softwrap is still not solved, however. But there is hope: https://github.com/neovim/neovim/issues/43207</description>
+      <content:encoded><![CDATA[<p>https://github.com/neovim/neovim/pull/43184</p>
+<p>It finally happened. Terminal is now libghostty. The build now hard-requires zig (correction). Installing with brew install --HEAD no longer works for now, but will probably be fixed eventually.</p>
+<p>I tested it a bit, and can confirm that terminal resize problems are indeed gone. You can now resize to zero and back, and all the text is preserved.</p>
+<p>Softwrap is still not solved, however. But there is hope: https://github.com/neovim/neovim/issues/43207</p>
+<p><a href="https://www.reddit.com/r/neovim/comments/1yjf2k6/libghostty_is_here_but_not_softwrap/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Neovim development stats in 2026</title>
+      <link>https://www.reddit.com/r/neovim/comments/1yy89ef/neovim_development_stats_in_2026/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/neovim/comments/1yy89ef/neovim_development_stats_in_2026/</guid>
+      <comments>https://www.reddit.com/r/neovim/comments/1yy89ef/neovim_development_stats_in_2026/</comments>
+      <pubDate>Thu, 31 Dec 2026 16:39:40 +0000</pubDate>
+      <dc:creator>u/echasnovski</dc:creator>
+      <category>Meta</category>
+      <description>Neovim development stats in 2026</description>
+      <content:encoded><![CDATA[<p><a href="https://bsky.app/profile/neovim.io/post/3n5y4m6mdhk2p">bsky.app</a></p>
+<p><a href="https://www.reddit.com/r/neovim/comments/1yy89ef/neovim_development_stats_in_2026/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

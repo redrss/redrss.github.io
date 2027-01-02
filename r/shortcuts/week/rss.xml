@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/shortcuts: Top Posts of the Week</title>
+    <link>https://www.reddit.com/r/shortcuts/top/?t=week</link>
+    <description>The highest-scoring posts on r/shortcuts over the past week, ranked by score.</description>
+    <language>en</language>
+    <category>r/shortcuts</category>
+    <lastBuildDate>Sat, 02 Jan 2027 13:56:41 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/shortcuts/week/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>System Dashboard 🛠️ v9.0 — Major Update! ❤</title>
+      <link>https://www.reddit.com/r/shortcuts/comments/1yugkpf/system_dashboard_v90_major_update/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/shortcuts/comments/1yugkpf/system_dashboard_v90_major_update/</guid>
+      <comments>https://www.reddit.com/r/shortcuts/comments/1yugkpf/system_dashboard_v90_major_update/</comments>
+      <pubDate>Sun, 27 Dec 2026 01:59:02 +0000</pubDate>
+      <dc:creator>u/According-Math7783</dc:creator>
+      <category>Shortcut Sharing</category>
+      <description>System Dashboard 🛠️ v9.0 — Major Update! ❤</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/system-dashboard-v9-0-major-update-v0-bzmhvx1fe0ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=a4096ad9dac937b379ebd9a5337f28546643c08d" alt="System Dashboard 🛠️ v9.0 — Major Update! ❤"></p>
+<p><a href="https://www.reddit.com/r/shortcuts/comments/1yugkpf/system_dashboard_v90_major_update/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/system-dashboard-v9-0-major-update-v0-bzmhvx1fe0ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=a4096ad9dac937b379ebd9a5337f28546643c08d" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/system-dashboard-v9-0-major-update-v0-bzmhvx1fe0ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=a4096ad9dac937b379ebd9a5337f28546643c08d" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/system-dashboard-v9-0-major-update-v0-bzmhvx1fe0ai1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=a4096ad9dac937b379ebd9a5337f28546643c08d"/>
+    </item>
+    <item>
+      <title>I built a coding harness for Apple Intelligence running entirely inside Apple Shortcuts (1,965 actions, open source)</title>
+      <link>https://www.reddit.com/r/shortcuts/comments/1yv26xw/i_built_a_coding_harness_for_apple_intelligence/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/shortcuts/comments/1yv26xw/i_built_a_coding_harness_for_apple_intelligence/</guid>
+      <comments>https://www.reddit.com/r/shortcuts/comments/1yv26xw/i_built_a_coding_harness_for_apple_intelligence/</comments>
+      <pubDate>Sun, 27 Dec 2026 20:32:02 +0000</pubDate>
+      <dc:creator>u/NnDNnN</dc:creator>
+      <category>Shortcut Sharing</category>
+      <description>I wanted to see how far I could push Apple Intelligence using nothing but the native capabilities of iOS.
+
+1,965 shortcut actions later, here's Shortcuts-harness — what I believe is the first coding harness for Apple Intelligence running entirely inside Apple Shortcuts.
+
+You can describe a project in plain English and get an AI coding agent on your iPhone that can:
+
+Plan and structure multi-file projects
+
+Plan and structure multi-file projects
+
+Generate and modify code
+
+Generate and modify code
+
+Review its own work
+
+Review its own work
+
+Save progress and resume interrupted sessions
+
+Save progress and resume interrupted sessions
+
+Export entire projects as ZIP files
+
+Export entire projects as ZIP files
+
+It supports on-device Apple Intelligence, Private Cloud Compute, and optional ChatGPT integration.
+
+No API keys. No dedicated backend. No additional apps. Everything is orchestrated natively through Apple Shortcuts.
+
+The project is completely free and open source under the MIT license.
+
+GitHub &amp; installation instructions
+
+Add to shortcuts
+
+Curious to hear how far you think we can push native Shortcuts orchestration — and happy to answer any questions about the architecture or the pain of managing nearly 2,000 actions.</description>
+      <content:encoded><![CDATA[<p>I wanted to see how far I could push Apple Intelligence using nothing but the native capabilities of iOS.</p>
+<p>1,965 shortcut actions later, here&#x27;s Shortcuts-harness — what I believe is the first coding harness for Apple Intelligence running entirely inside Apple Shortcuts.</p>
+<p>You can describe a project in plain English and get an AI coding agent on your iPhone that can:</p>
+<p>Plan and structure multi-file projects</p>
+<p>Plan and structure multi-file projects</p>
+<p>Generate and modify code</p>
+<p>Generate and modify code</p>
+<p>Review its own work</p>
+<p>Review its own work</p>
+<p>Save progress and resume interrupted sessions</p>
+<p>Save progress and resume interrupted sessions</p>
+<p>Export entire projects as ZIP files</p>
+<p>Export entire projects as ZIP files</p>
+<p>It supports on-device Apple Intelligence, Private Cloud Compute, and optional ChatGPT integration.</p>
+<p>No API keys. No dedicated backend. No additional apps. Everything is orchestrated natively through Apple Shortcuts.</p>
+<p>The project is completely free and open source under the MIT license.</p>
+<p>GitHub &amp; installation instructions</p>
+<p>Add to shortcuts</p>
+<p>Curious to hear how far you think we can push native Shortcuts orchestration — and happy to answer any questions about the architecture or the pain of managing nearly 2,000 actions.</p>
+<p><a href="https://www.reddit.com/r/shortcuts/comments/1yv26xw/i_built_a_coding_harness_for_apple_intelligence/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tips: use backtap/action button to remind yourself of what's on screen</title>
+      <link>https://www.reddit.com/r/shortcuts/comments/1yul9ma/tips_use_backtapaction_button_to_remind_yourself/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/shortcuts/comments/1yul9ma/tips_use_backtapaction_button_to_remind_yourself/</guid>
+      <comments>https://www.reddit.com/r/shortcuts/comments/1yul9ma/tips_use_backtapaction_button_to_remind_yourself/</comments>
+      <pubDate>Sun, 27 Dec 2026 06:15:28 +0000</pubDate>
+      <dc:creator>u/billza7</dc:creator>
+      <category>Tip/Guide</category>
+      <description>Just a quick tip for one of my most used shortcut. This will create a reminder with relevant title of what's on screen and add it to Today's list on reminders. It will also attach the screenshot so you always have the context of what's on screen, but the screenshot will not clutter up your album.
+
+I linked this shortcut to the back tap gesture (tapping the back of your phone 2-3 times) and it's honestly a game-changer since it's so stupidly simple, I don't have to speak to Siri aloud, and I don't even have to think about what the reminder should say.</description>
+      <content:encoded><![CDATA[<p>Just a quick tip for one of my most used shortcut. This will create a reminder with relevant title of what&#x27;s on screen and add it to Today&#x27;s list on reminders. It will also attach the screenshot so you always have the context of what&#x27;s on screen, but the screenshot will not clutter up your album.</p>
+<p>I linked this shortcut to the back tap gesture (tapping the back of your phone 2-3 times) and it&#x27;s honestly a game-changer since it&#x27;s so stupidly simple, I don&#x27;t have to speak to Siri aloud, and I don&#x27;t even have to think about what the reminder should say.</p>
+<p><a href="https://www.reddit.com/r/shortcuts/comments/1yul9ma/tips_use_backtapaction_button_to_remind_yourself/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Guide: Replacing 3 paid iOS apps with native Shortcuts + strict JSON prompts (Receipt/Card OCR, Action Button AI, Share Sheet Summarizer)</title>
+      <link>https://www.reddit.com/r/shortcuts/comments/1yxzl3i/guide_replacing_3_paid_ios_apps_with_native/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/shortcuts/comments/1yxzl3i/guide_replacing_3_paid_ios_apps_with_native/</guid>
+      <comments>https://www.reddit.com/r/shortcuts/comments/1yxzl3i/guide_replacing_3_paid_ios_apps_with_native/</comments>
+      <pubDate>Thu, 31 Dec 2026 08:59:52 +0000</pubDate>
+      <dc:creator>u/soka71</dc:creator>
+      <category>Tip/Guide</category>
+      <description>I got tired of paying separate subscriptions for receipt scanners, voice wrappers, and read-it-later summarizers, so I put together a 3-part native iOS Shortcuts guide using OpenAI-compatible /v1/chat/completions endpoints (works with OpenAI, Gemini's OpenAI-compatible URL, or a self-hosted local LLM over private VPN).
+
+Key patterns that fixed the usual Shortcuts breakages:
+
+Escape quotes &amp; newlines before POST: Replace Text " -&gt; ' and newlines -&gt; spaces before inserting OCR or article text into JSON, plus response_format: {"type": "json_object"}.
+
+Escape quotes &amp; newlines before POST: Replace Text " -&gt; ' and newlines -&gt; spaces before inserting OCR or article text into JSON, plus response_format: {"type": "json_object"}.
+
+On-device OCR first (~10x cheaper): Run Apple's free Extract Text from Image and only send the extracted text instead of raw images unless the scan is unreadable.
+
+On-device OCR first (~10x cheaper): Run Apple's free Extract Text from Image and only send the extracted text instead of raw images unless the scan is unreadable.
+
+Pre-API deduplication: Strip tracking params (utm_*, si, fbclid) and check iOS Storage (or an iCloud text log) before spending tokens, writing the URL only after Notion returns a page id.
+
+Pre-API deduplication: Strip tracking params (utm_*, si, fbclid) and check iOS Storage (or an iCloud text log) before spending tokens, writing the URL only after Notion returns a page id.
+
+Full 10-step block breakdowns, copy-paste system prompts, Notion/CSV payloads, and troubleshooting tables:
+
+Receipt / Business Card / Doc Auto-Sorter -&gt; Notion or Excel CSV: https://hisoka.blog/iphone-shortcuts-ai-receipt-business-card-notion-excel-en/
+
+Receipt / Business Card / Doc Auto-Sorter -&gt; Notion or Excel CSV: https://hisoka.blog/iphone-shortcuts-ai-receipt-business-card-notion-excel-en/
+
+Action Button 1-Second 4-Way AI Voice Launcher (Apps -&gt; REST API -&gt; Local PC LLM): https://hisoka.blog/iphone-action-button-ai-voice-assistant-local-llm-shortcut-en/
+
+Action Button 1-Second 4-Way AI Voice Launcher (Apps -&gt; REST API -&gt; Local PC LLM): https://hisoka.blog/iphone-action-button-ai-voice-assistant-local-llm-shortcut-en/
+
+Share Sheet 3-Line AI Summary + 3 Auto-Tags -&gt; Notion Reading Inbox: https://hisoka.blog/iphone-shortcuts-share-sheet-ai-summary-youtube-notion-en/
+
+Share Sheet 3-Line AI Summary + 3 Auto-Tags -&gt; Notion Reading Inbox: https://hisoka.blog/iphone-shortcuts-share-sheet-ai-summary-youtube-notion-en/
+
+Happy to answer questions on dictionary parsing or setting up the CSV / Storage deduplication flow!</description>
+      <content:encoded><![CDATA[<p>I got tired of paying separate subscriptions for receipt scanners, voice wrappers, and read-it-later summarizers, so I put together a 3-part native iOS Shortcuts guide using OpenAI-compatible /v1/chat/completions endpoints (works with OpenAI, Gemini&#x27;s OpenAI-compatible URL, or a self-hosted local LLM over private VPN).</p>
+<p>Key patterns that fixed the usual Shortcuts breakages:</p>
+<p>Escape quotes &amp; newlines before POST: Replace Text &quot; -&gt; &#x27; and newlines -&gt; spaces before inserting OCR or article text into JSON, plus response_format: {&quot;type&quot;: &quot;json_object&quot;}.</p>
+<p>Escape quotes &amp; newlines before POST: Replace Text &quot; -&gt; &#x27; and newlines -&gt; spaces before inserting OCR or article text into JSON, plus response_format: {&quot;type&quot;: &quot;json_object&quot;}.</p>
+<p>On-device OCR first (~10x cheaper): Run Apple&#x27;s free Extract Text from Image and only send the extracted text instead of raw images unless the scan is unreadable.</p>
+<p>On-device OCR first (~10x cheaper): Run Apple&#x27;s free Extract Text from Image and only send the extracted text instead of raw images unless the scan is unreadable.</p>
+<p>Pre-API deduplication: Strip tracking params (utm_*, si, fbclid) and check iOS Storage (or an iCloud text log) before spending tokens, writing the URL only after Notion returns a page id.</p>
+<p>Pre-API deduplication: Strip tracking params (utm_*, si, fbclid) and check iOS Storage (or an iCloud text log) before spending tokens, writing the URL only after Notion returns a page id.</p>
+<p>Full 10-step block breakdowns, copy-paste system prompts, Notion/CSV payloads, and troubleshooting tables:</p>
+<p>Receipt / Business Card / Doc Auto-Sorter -&gt; Notion or Excel CSV: https://hisoka.blog/iphone-shortcuts-ai-receipt-business-card-notion-excel-en/</p>
+<p>Receipt / Business Card / Doc Auto-Sorter -&gt; Notion or Excel CSV: https://hisoka.blog/iphone-shortcuts-ai-receipt-business-card-notion-excel-en/</p>
+<p>Action Button 1-Second 4-Way AI Voice Launcher (Apps -&gt; REST API -&gt; Local PC LLM): https://hisoka.blog/iphone-action-button-ai-voice-assistant-local-llm-shortcut-en/</p>
+<p>Action Button 1-Second 4-Way AI Voice Launcher (Apps -&gt; REST API -&gt; Local PC LLM): https://hisoka.blog/iphone-action-button-ai-voice-assistant-local-llm-shortcut-en/</p>
+<p>Share Sheet 3-Line AI Summary + 3 Auto-Tags -&gt; Notion Reading Inbox: https://hisoka.blog/iphone-shortcuts-share-sheet-ai-summary-youtube-notion-en/</p>
+<p>Share Sheet 3-Line AI Summary + 3 Auto-Tags -&gt; Notion Reading Inbox: https://hisoka.blog/iphone-shortcuts-share-sheet-ai-summary-youtube-notion-en/</p>
+<p>Happy to answer questions on dictionary parsing or setting up the CSV / Storage deduplication flow!</p>
+<p><a href="https://www.reddit.com/r/shortcuts/comments/1yxzl3i/guide_replacing_3_paid_ios_apps_with_native/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>I made a free iPhone shortcut that logs your BP monitor reading to Apple Health from a photo</title>
+      <link>https://www.reddit.com/r/shortcuts/comments/1yx7eb0/i_made_a_free_iphone_shortcut_that_logs_your_bp/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/shortcuts/comments/1yx7eb0/i_made_a_free_iphone_shortcut_that_logs_your_bp/</guid>
+      <comments>https://www.reddit.com/r/shortcuts/comments/1yx7eb0/i_made_a_free_iphone_shortcut_that_logs_your_bp/</comments>
+      <pubDate>Wed, 30 Dec 2026 10:55:05 +0000</pubDate>
+      <dc:creator>u/vadaszgergo</dc:creator>
+      <category>Tip/Guide</category>
+      <description>If your blood pressure monitor doesn't have Bluetooth, getting readings into Apple Health means typing them in every time. I made a free Apple Shortcut to skip that step.
+
+How it works
+
+Take your blood pressure as usual
+
+Take your blood pressure as usual
+
+Run the shortcut and photograph the monitor's screen
+
+Run the shortcut and photograph the monitor's screen
+
+After confirmation, Systolic, diastolic and pulse are logged to Apple Health
+
+After confirmation, Systolic, diastolic and pulse are logged to Apple Health
+
+Good to know
+
+Free, with no subscription (Gumroad shows "$0+", so you can enter 0, but i appreciate any amount)
+
+Free, with no subscription (Gumroad shows "$0+", so you can enter 0, but i appreciate any amount)
+
+No Bluetooth or pairing, so you can keep the monitor you already have
+
+No Bluetooth or pairing, so you can keep the monitor you already have
+
+Can be started from the Home Screen or the Action Button
+
+Can be started from the Home Screen or the Action Button
+
+The photo is read by Apple Intelligence, not a third-party AI service
+
+The photo is read by Apple Intelligence, not a third-party AI service
+
+Limitations
+
+You need an iPhone that supports Apple Intelligence: iPhone 15 Pro or newer. The standard iPhone 15 won't work.
+
+You need an iPhone that supports Apple Intelligence: iPhone 15 Pro or newer. The standard iPhone 15 won't work.
+
+It doesn't measure blood pressure. It only reads the number on your monitor.
+
+It doesn't measure blood pressure. It only reads the number on your monitor.
+
+AI can misread a display, so check the saved numbers against your monitor, especially before sharing them with your doctor.
+
+AI can misread a display, so check the saved numbers against your monitor, especially before sharing them with your doctor.
+
+Link: CuffLens on Gumroad
+
+I'm the developer, so feedback is very welcome. If it misreads your monitor, tell me the brand and model and I'll look into it.</description>
+      <content:encoded><![CDATA[<p>If your blood pressure monitor doesn&#x27;t have Bluetooth, getting readings into Apple Health means typing them in every time. I made a free Apple Shortcut to skip that step.</p>
+<p>How it works</p>
+<p>Take your blood pressure as usual</p>
+<p>Take your blood pressure as usual</p>
+<p>Run the shortcut and photograph the monitor&#x27;s screen</p>
+<p>Run the shortcut and photograph the monitor&#x27;s screen</p>
+<p>After confirmation, Systolic, diastolic and pulse are logged to Apple Health</p>
+<p>After confirmation, Systolic, diastolic and pulse are logged to Apple Health</p>
+<p>Good to know</p>
+<p>Free, with no subscription (Gumroad shows &quot;$0+&quot;, so you can enter 0, but i appreciate any amount)</p>
+<p>Free, with no subscription (Gumroad shows &quot;$0+&quot;, so you can enter 0, but i appreciate any amount)</p>
+<p>No Bluetooth or pairing, so you can keep the monitor you already have</p>
+<p>No Bluetooth or pairing, so you can keep the monitor you already have</p>
+<p>Can be started from the Home Screen or the Action Button</p>
+<p>Can be started from the Home Screen or the Action Button</p>
+<p>The photo is read by Apple Intelligence, not a third-party AI service</p>
+<p>The photo is read by Apple Intelligence, not a third-party AI service</p>
+<p>Limitations</p>
+<p>You need an iPhone that supports Apple Intelligence: iPhone 15 Pro or newer. The standard iPhone 15 won&#x27;t work.</p>
+<p>You need an iPhone that supports Apple Intelligence: iPhone 15 Pro or newer. The standard iPhone 15 won&#x27;t work.</p>
+<p>It doesn&#x27;t measure blood pressure. It only reads the number on your monitor.</p>
+<p>It doesn&#x27;t measure blood pressure. It only reads the number on your monitor.</p>
+<p>AI can misread a display, so check the saved numbers against your monitor, especially before sharing them with your doctor.</p>
+<p>AI can misread a display, so check the saved numbers against your monitor, especially before sharing them with your doctor.</p>
+<p>Link: CuffLens on Gumroad</p>
+<p>I&#x27;m the developer, so feedback is very welcome. If it misreads your monitor, tell me the brand and model and I&#x27;ll look into it.</p>
+<p><a href="https://www.reddit.com/r/shortcuts/comments/1yx7eb0/i_made_a_free_iphone_shortcut_that_logs_your_bp/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Fixed SW-DLT (unofficially)</title>
+      <link>https://www.reddit.com/r/shortcuts/comments/1yx1rqv/fixed_swdlt_unofficially/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/shortcuts/comments/1yx1rqv/fixed_swdlt_unofficially/</guid>
+      <comments>https://www.reddit.com/r/shortcuts/comments/1yx1rqv/fixed_swdlt_unofficially/</comments>
+      <pubDate>Wed, 30 Dec 2026 05:14:24 +0000</pubDate>
+      <dc:creator>u/bishiee-bishhh</dc:creator>
+      <category>Shortcut Sharing</category>
+      <description>Fixed SW-DLT (unofficially)</description>
+      <content:encoded><![CDATA[<p><a href="https://www.icloud.com/shortcuts/be7ccd4efcd74f80ac681f1ee27636bc">icloud.com</a></p>
+<p><a href="https://www.reddit.com/r/shortcuts/comments/1yx1rqv/fixed_swdlt_unofficially/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Reminder to take shopping bags inside</title>
+      <link>https://www.reddit.com/r/shortcuts/comments/1yv25fh/reminder_to_take_shopping_bags_inside/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/shortcuts/comments/1yv25fh/reminder_to_take_shopping_bags_inside/</guid>
+      <comments>https://www.reddit.com/r/shortcuts/comments/1yv25fh/reminder_to_take_shopping_bags_inside/</comments>
+      <pubDate>Sun, 27 Dec 2026 20:30:11 +0000</pubDate>
+      <dc:creator>u/Historical-daffodil</dc:creator>
+      <category>Help</category>
+      <description>Hi all. First of all I’m kind of dumb so be kind. I’m trying to make a shortcut that triggers when I arrive at local grocery stores to remind me to take my bags in with me. I’ve got it set up but it triggers too early - like blocks away. So now when I’m just driving down the road near a grocery store it tells me to remember by bags. How can I get it to be more exact? I tried to get it to wait until I park but it said it can’t do that. But maps knows when I park and when I arrive.
+
+What can I tweak?</description>
+      <content:encoded><![CDATA[<p>Hi all. First of all I’m kind of dumb so be kind. I’m trying to make a shortcut that triggers when I arrive at local grocery stores to remind me to take my bags in with me. I’ve got it set up but it triggers too early - like blocks away. So now when I’m just driving down the road near a grocery store it tells me to remember by bags. How can I get it to be more exact? I tried to get it to wait until I park but it said it can’t do that. But maps knows when I park and when I arrive.</p>
+<p>What can I tweak?</p>
+<p><a href="https://www.reddit.com/r/shortcuts/comments/1yv25fh/reminder_to_take_shopping_bags_inside/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Is there any other useful apps similar to Actions?</title>
+      <link>https://www.reddit.com/r/shortcuts/comments/1yudek3/is_there_any_other_useful_apps_similar_to_actions/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/shortcuts/comments/1yudek3/is_there_any_other_useful_apps_similar_to_actions/</guid>
+      <comments>https://www.reddit.com/r/shortcuts/comments/1yudek3/is_there_any_other_useful_apps_similar_to_actions/</comments>
+      <pubDate>Sat, 26 Dec 2026 23:22:12 +0000</pubDate>
+      <dc:creator>u/The_King_Of_Boredom</dc:creator>
+      <category>Discussion</category>
+      <description>The Actions app adds many useful features to the Shortcuts app. Anyone have any recommendations for apps similar to it?</description>
+      <content:encoded><![CDATA[<p>The Actions app adds many useful features to the Shortcuts app. Anyone have any recommendations for apps similar to it?</p>
+<p><a href="https://www.reddit.com/r/shortcuts/comments/1yudek3/is_there_any_other_useful_apps_similar_to_actions/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>My Live Context widget and Shortcuts updates</title>
+      <link>https://www.reddit.com/r/shortcuts/comments/1yx9skr/my_live_context_widget_and_shortcuts_updates/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/shortcuts/comments/1yx9skr/my_live_context_widget_and_shortcuts_updates/</guid>
+      <comments>https://www.reddit.com/r/shortcuts/comments/1yx9skr/my_live_context_widget_and_shortcuts_updates/</comments>
+      <pubDate>Wed, 30 Dec 2026 13:07:58 +0000</pubDate>
+      <dc:creator>u/TyCox</dc:creator>
+      <category>Shortcut Sharing</category>
+      <description>My Live Context widget and Shortcuts updates</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/my-live-context-widget-and-shortcuts-updates-v0-y4lu1xzc4pai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=4386726254e401393e6601ba6b925a9b7fcd7cb5" alt="My Live Context widget and Shortcuts updates"></p>
+<p><a href="https://www.reddit.com/r/shortcuts/comments/1yx9skr/my_live_context_widget_and_shortcuts_updates/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/my-live-context-widget-and-shortcuts-updates-v0-y4lu1xzc4pai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=4386726254e401393e6601ba6b925a9b7fcd7cb5" length="0" type="image/jpeg"/>
+      <media:content url="https://preview.redd.it/my-live-context-widget-and-shortcuts-updates-v0-y4lu1xzc4pai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=4386726254e401393e6601ba6b925a9b7fcd7cb5" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://preview.redd.it/my-live-context-widget-and-shortcuts-updates-v0-y4lu1xzc4pai1.jpeg?width=640&amp;crop=smart&amp;auto=webp&amp;s=4386726254e401393e6601ba6b925a9b7fcd7cb5"/>
+    </item>
+    <item>
+      <title>Shortcut for opening MyQ garage upon arrival.</title>
+      <link>https://www.reddit.com/r/shortcuts/comments/1ywgo4y/shortcut_for_opening_myq_garage_upon_arrival/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/shortcuts/comments/1ywgo4y/shortcut_for_opening_myq_garage_upon_arrival/</guid>
+      <comments>https://www.reddit.com/r/shortcuts/comments/1ywgo4y/shortcut_for_opening_myq_garage_upon_arrival/</comments>
+      <pubDate>Tue, 29 Dec 2026 13:58:41 +0000</pubDate>
+      <dc:creator>u/xA1RGU1TAR1STx</dc:creator>
+      <category>Help</category>
+      <description>Hey all, I know from extensive searching that this has been a hot topic from time to time since Chamberlain  is greedy and removed home kit compatibility. I’ve come up with a bit of a workaround, but I’m hoping the smarter people here can help me fine-tune it. Here’s what I have:
+
+I created a custom voice control command called “open” that launches the MyQ app, shows the grid, and taps the grid on the corresponding opener button.
+
+I created a custom voice control command called “open” that launches the MyQ app, shows the grid, and taps the grid on the corresponding opener button.
+
+My shortcut begins playing when I arrive home. Siri prompts with “Open garage door?” at which point voice control turns on. Voice control then listens for me to say “open” which then runs the custom command. ￼ After a 30- second wait, voice control turns off.
+
+My shortcut begins playing when I arrive home. Siri prompts with “Open garage door?” at which point voice control turns on. Voice control then listens for me to say “open” which then runs the custom command. ￼ After a 30- second wait, voice control turns off.
+
+A couple hiccups here. The first is that I don’t believe the command will properly run if I am in driving focus. The second is that I don’t think it will run if my phone is locked. I’ve only used it twice so far and have had my phone and my hand both times to make sure it runs correctly.</description>
+      <content:encoded><![CDATA[<p>Hey all, I know from extensive searching that this has been a hot topic from time to time since Chamberlain  is greedy and removed home kit compatibility. I’ve come up with a bit of a workaround, but I’m hoping the smarter people here can help me fine-tune it. Here’s what I have:</p>
+<p>I created a custom voice control command called “open” that launches the MyQ app, shows the grid, and taps the grid on the corresponding opener button.</p>
+<p>I created a custom voice control command called “open” that launches the MyQ app, shows the grid, and taps the grid on the corresponding opener button.</p>
+<p>My shortcut begins playing when I arrive home. Siri prompts with “Open garage door?” at which point voice control turns on. Voice control then listens for me to say “open” which then runs the custom command. ￼ After a 30- second wait, voice control turns off.</p>
+<p>My shortcut begins playing when I arrive home. Siri prompts with “Open garage door?” at which point voice control turns on. Voice control then listens for me to say “open” which then runs the custom command. ￼ After a 30- second wait, voice control turns off.</p>
+<p>A couple hiccups here. The first is that I don’t believe the command will properly run if I am in driving focus. The second is that I don’t think it will run if my phone is locked. I’ve only used it twice so far and have had my phone and my hand both times to make sure it runs correctly.</p>
+<p><a href="https://www.reddit.com/r/shortcuts/comments/1ywgo4y/shortcut_for_opening_myq_garage_upon_arrival/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

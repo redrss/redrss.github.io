@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>r/webdev: Top Posts of the Month</title>
+    <link>https://www.reddit.com/r/webdev/top/?t=month</link>
+    <description>The highest-scoring posts on r/webdev over the past month, ranked by score.</description>
+    <language>en</language>
+    <category>r/webdev</category>
+    <lastBuildDate>Fri, 01 Jan 2027 23:48:27 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <atom:link href="https://redrss.github.io/r/webdev/month/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>I miss the frontend era of 2010 - 2017</title>
+      <link>https://www.reddit.com/r/webdev/comments/1yj72x2/i_miss_the_frontend_era_of_2010_2017/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/webdev/comments/1yj72x2/i_miss_the_frontend_era_of_2010_2017/</guid>
+      <comments>https://www.reddit.com/r/webdev/comments/1yj72x2/i_miss_the_frontend_era_of_2010_2017/</comments>
+      <pubDate>Sat, 12 Dec 2026 16:02:28 +0000</pubDate>
+      <dc:creator>u/doing_something_new</dc:creator>
+      <category>Discussion</category>
+      <description>I miss the frontend era of 2010 - 2017</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/s1b5iyr3j57i1.jpeg" alt="I miss the frontend era of 2010 - 2017"></p>
+<p><a href="https://www.reddit.com/r/webdev/comments/1yj72x2/i_miss_the_frontend_era_of_2010_2017/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/s1b5iyr3j57i1.jpeg" length="0" type="image/jpeg"/>
+      <media:content url="https://i.redd.it/s1b5iyr3j57i1.jpeg" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://i.redd.it/s1b5iyr3j57i1.jpeg"/>
+    </item>
+    <item>
+      <title>Doomer devs are talking themselves out of a job</title>
+      <link>https://www.reddit.com/r/webdev/comments/1yp38d4/doomer_devs_are_talking_themselves_out_of_a_job/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/webdev/comments/1yp38d4/doomer_devs_are_talking_themselves_out_of_a_job/</guid>
+      <comments>https://www.reddit.com/r/webdev/comments/1yp38d4/doomer_devs_are_talking_themselves_out_of_a_job/</comments>
+      <pubDate>Sun, 20 Dec 2026 01:41:38 +0000</pubDate>
+      <dc:creator>u/Born_Entrepreneur581</dc:creator>
+      <category>Discussion</category>
+      <description>Lately Reddit keeps pushing the same narrative: AI writes all the code, and devs feel useless. It's stupid. A lot of it comes from devs themselves, and from non-tech people who are happy to hype the narrative.
+
+Yes, the job changed. Some of us write less code, some write almost none. But someone still has to design the system, catch the security holes, handle the edge cases, and own it when it breaks in production. One prompt won't build you a real product.
+
+Doomer devs keep saying AI does all their work. Maybe that's their reality, but it's not everyone's.
+
+The worst part is that young people trying to break into the field read this stuff and give up before they even start. Stop spreading that.
+
+If you're a dev, stop complaining and adapt. Keep learning, and keep building.</description>
+      <content:encoded><![CDATA[<p>Lately Reddit keeps pushing the same narrative: AI writes all the code, and devs feel useless. It&#x27;s stupid. A lot of it comes from devs themselves, and from non-tech people who are happy to hype the narrative.</p>
+<p>Yes, the job changed. Some of us write less code, some write almost none. But someone still has to design the system, catch the security holes, handle the edge cases, and own it when it breaks in production. One prompt won&#x27;t build you a real product.</p>
+<p>Doomer devs keep saying AI does all their work. Maybe that&#x27;s their reality, but it&#x27;s not everyone&#x27;s.</p>
+<p>The worst part is that young people trying to break into the field read this stuff and give up before they even start. Stop spreading that.</p>
+<p>If you&#x27;re a dev, stop complaining and adapt. Keep learning, and keep building.</p>
+<p><a href="https://www.reddit.com/r/webdev/comments/1yp38d4/doomer_devs_are_talking_themselves_out_of_a_job/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>7 companies accidentally made their private code public by opening a pull request to our open source repo</title>
+      <link>https://www.reddit.com/r/webdev/comments/1yj3ahq/7_companies_accidentally_made_their_private_code/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/webdev/comments/1yj3ahq/7_companies_accidentally_made_their_private_code/</guid>
+      <comments>https://www.reddit.com/r/webdev/comments/1yj3ahq/7_companies_accidentally_made_their_private_code/</comments>
+      <pubDate>Sat, 12 Dec 2026 12:58:30 +0000</pubDate>
+      <dc:creator>u/Slight_Republic_4242</dc:creator>
+      <category>Discussion</category>
+      <description>I maintain an open source project. People fork it and build private products on it, which the license allows.
+
+This year seven of them sent those private versions back to our public repo as pull requests.
+
+A full rebrand with 110 changed files.A paid version with credits and online top-ups, 251 files.A white-label build.A PR from a branch called "master" that added subscription plans.One branch was named claude/..., which is how Claude Code names its branches.
+
+The cause is boring. When you open a PR from a fork, GitHub sets the target to the original repo unless you change it Most were closed within minutes.
+
+That doesn't help. A closed PR stays public with every file in its diff, the commits stay reachable in our repo under refs/pull, and only GitHub support can delete it.
+
+Deleting the fork doesn't remove them either. If you build on a fork, check the base repo before you click create.
+
+as a maintainer, should I tell them or leave it?</description>
+      <content:encoded><![CDATA[<p>I maintain an open source project. People fork it and build private products on it, which the license allows.</p>
+<p>This year seven of them sent those private versions back to our public repo as pull requests.</p>
+<p>A full rebrand with 110 changed files.A paid version with credits and online top-ups, 251 files.A white-label build.A PR from a branch called &quot;master&quot; that added subscription plans.One branch was named claude/..., which is how Claude Code names its branches.</p>
+<p>The cause is boring. When you open a PR from a fork, GitHub sets the target to the original repo unless you change it Most were closed within minutes.</p>
+<p>That doesn&#x27;t help. A closed PR stays public with every file in its diff, the commits stay reachable in our repo under refs/pull, and only GitHub support can delete it.</p>
+<p>Deleting the fork doesn&#x27;t remove them either. If you build on a fork, check the base repo before you click create.</p>
+<p>as a maintainer, should I tell them or leave it?</p>
+<p><a href="https://www.reddit.com/r/webdev/comments/1yj3ahq/7_companies_accidentally_made_their_private_code/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Client sent us 16 pages of AI slop as website feedback. How would you handle (or prevent) this?</title>
+      <link>https://www.reddit.com/r/webdev/comments/1ynz9t4/client_sent_us_16_pages_of_ai_slop_as_website/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/webdev/comments/1ynz9t4/client_sent_us_16_pages_of_ai_slop_as_website/</guid>
+      <comments>https://www.reddit.com/r/webdev/comments/1ynz9t4/client_sent_us_16_pages_of_ai_slop_as_website/</comments>
+      <pubDate>Fri, 18 Dec 2026 16:11:35 +0000</pubDate>
+      <dc:creator>u/tainvie</dc:creator>
+      <description>We built a website for a client, and it's now pretty much finished. We've reached the stage where we usually ask the client to review the entire website, make sure everything aligns with what we agreed on, and provide feedback on anything they'd like us to change as part of a revision round.
+
+Well, they sent us back the "Revision Requests" document containing 16 pages of dense, straight-up AI slop. There are, of course, some genuinely useful points in there, but honestly, 90% of it is nothing but AI-generated nonsense.
+
+The level of nitpicking is equivalent to buying a new car, opening the hood, and complaining that the Bosch logo printed on some tiny plastic component is slightly crooked.
+
+I'm curious about two things:
+
+How would you respond to a document like this?
+
+How would you respond to a document like this?
+
+How do you prevent clients from submitting this kind of feedback?
+
+How do you prevent clients from submitting this kind of feedback?
+
+-----
+
+EDIT1:
+
+From one of my comments: The problem is that a revision round is included in the agreed scope, and we've never had an issue with that before. I'm fully aware that it's my fault for not defining the boundaries more clearly, but until now, we've always received genuine feedback from our clients.
+
+Because of the above, I actually decided to read through the entire document, flagged the genuinely useful points as "TODO," and wrote short (or sometimes longer) notes on everything else. It took me four hours. I might go through my notes once more to make sure I kept my cool while writing them.
+
+-----
+
+EDIT2:
+
+Thank you guys for all the comments, ideas and recommendations. I've also read all of your responses and decided to send the client the following email:
+
+Hi XXX!
+
+We've reviewed the feedback and read all 16 pages.It was quite a task, and to be honest, we've never dealt with anything like this before.
+
+First of all, I'd like to emphasize that we fully recognize how useful and time-saving a tool artificial intelligence can be. However, I must admit that we would have much preferred to read your own or your team's personal feedback rather than an AI-generated analysis — how you feel about the website and what you might like to change. Nevertheless, we've accepted this approach as well, and the AI has indeed highlighted a few things in this document that we will definitely look into and address.
+
+A significant portion of the document, however, concerns technical and development-related matters that fall directly within our area of expertise, and there are reasons why we implemented them the way we did. We are also well aware, based on our many years of experience, that there are numerous ways to solve any given problem. With this in mind, we've manually categorized the feedback using the following labels: "TODO": Tasks to be completed based on the feedback, "CONTENT": Items concerning missing final written content, "NOTE": Items where we've provided a comment or explanation, and "NEW": Items we consider suitable for a subsequent development phase.
+
+I'd be more than happy to discuss the reasoning behind the items we haven't marked as "TODO" with you on Monday. However, if you feel this is necessary, please be prepared for this discussion alone to take several hours. When considering this, please also bear in mind that throughout the development process, we've acted solely in your and your project's best interests, and I can assure you that the work we've carried out "behind the scenes" has been of the highest possible standard, as confirmed by Google's measurements.
+
+Please get back to me regarding Monday's meeting.
+
+Best regards,YYY</description>
+      <content:encoded><![CDATA[<p>We built a website for a client, and it&#x27;s now pretty much finished. We&#x27;ve reached the stage where we usually ask the client to review the entire website, make sure everything aligns with what we agreed on, and provide feedback on anything they&#x27;d like us to change as part of a revision round.</p>
+<p>Well, they sent us back the &quot;Revision Requests&quot; document containing 16 pages of dense, straight-up AI slop. There are, of course, some genuinely useful points in there, but honestly, 90% of it is nothing but AI-generated nonsense.</p>
+<p>The level of nitpicking is equivalent to buying a new car, opening the hood, and complaining that the Bosch logo printed on some tiny plastic component is slightly crooked.</p>
+<p>I&#x27;m curious about two things:</p>
+<p>How would you respond to a document like this?</p>
+<p>How would you respond to a document like this?</p>
+<p>How do you prevent clients from submitting this kind of feedback?</p>
+<p>How do you prevent clients from submitting this kind of feedback?</p>
+<p>-----</p>
+<p>EDIT1:</p>
+<p>From one of my comments: The problem is that a revision round is included in the agreed scope, and we&#x27;ve never had an issue with that before. I&#x27;m fully aware that it&#x27;s my fault for not defining the boundaries more clearly, but until now, we&#x27;ve always received genuine feedback from our clients.</p>
+<p>Because of the above, I actually decided to read through the entire document, flagged the genuinely useful points as &quot;TODO,&quot; and wrote short (or sometimes longer) notes on everything else. It took me four hours. I might go through my notes once more to make sure I kept my cool while writing them.</p>
+<p>-----</p>
+<p>EDIT2:</p>
+<p>Thank you guys for all the comments, ideas and recommendations. I&#x27;ve also read all of your responses and decided to send the client the following email:</p>
+<p>Hi XXX!</p>
+<p>We&#x27;ve reviewed the feedback and read all 16 pages.It was quite a task, and to be honest, we&#x27;ve never dealt with anything like this before.</p>
+<p>First of all, I&#x27;d like to emphasize that we fully recognize how useful and time-saving a tool artificial intelligence can be. However, I must admit that we would have much preferred to read your own or your team&#x27;s personal feedback rather than an AI-generated analysis — how you feel about the website and what you might like to change. Nevertheless, we&#x27;ve accepted this approach as well, and the AI has indeed highlighted a few things in this document that we will definitely look into and address.</p>
+<p>A significant portion of the document, however, concerns technical and development-related matters that fall directly within our area of expertise, and there are reasons why we implemented them the way we did. We are also well aware, based on our many years of experience, that there are numerous ways to solve any given problem. With this in mind, we&#x27;ve manually categorized the feedback using the following labels: &quot;TODO&quot;: Tasks to be completed based on the feedback, &quot;CONTENT&quot;: Items concerning missing final written content, &quot;NOTE&quot;: Items where we&#x27;ve provided a comment or explanation, and &quot;NEW&quot;: Items we consider suitable for a subsequent development phase.</p>
+<p>I&#x27;d be more than happy to discuss the reasoning behind the items we haven&#x27;t marked as &quot;TODO&quot; with you on Monday. However, if you feel this is necessary, please be prepared for this discussion alone to take several hours. When considering this, please also bear in mind that throughout the development process, we&#x27;ve acted solely in your and your project&#x27;s best interests, and I can assure you that the work we&#x27;ve carried out &quot;behind the scenes&quot; has been of the highest possible standard, as confirmed by Google&#x27;s measurements.</p>
+<p>Please get back to me regarding Monday&#x27;s meeting.</p>
+<p>Best regards,YYY</p>
+<p><a href="https://www.reddit.com/r/webdev/comments/1ynz9t4/client_sent_us_16_pages_of_ai_slop_as_website/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>My clients started using claude code</title>
+      <link>https://www.reddit.com/r/webdev/comments/1ylg0j3/my_clients_started_using_claude_code/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/webdev/comments/1ylg0j3/my_clients_started_using_claude_code/</guid>
+      <comments>https://www.reddit.com/r/webdev/comments/1ylg0j3/my_clients_started_using_claude_code/</comments>
+      <pubDate>Tue, 15 Dec 2026 13:13:28 +0000</pubDate>
+      <dc:creator>u/Fishbro001</dc:creator>
+      <category>Question</category>
+      <description>When I see it on their screen my heart drops..
+
+How you guys deal with it?
+
+I know its a matter of time before im fired :(
+
+Idk what I can offer better than web dev cause the bar is so low for web dev nowadays and AI can code it so much faster
+
+Today my client showed that he is building an internal tool for their work. And bro im wrecked, why does he even need me? I mean i can offer some exp but all the same AI can do it. I think I cant compete anymore and ill need to change careers...</description>
+      <content:encoded><![CDATA[<p>When I see it on their screen my heart drops..</p>
+<p>How you guys deal with it?</p>
+<p>I know its a matter of time before im fired :(</p>
+<p>Idk what I can offer better than web dev cause the bar is so low for web dev nowadays and AI can code it so much faster</p>
+<p>Today my client showed that he is building an internal tool for their work. And bro im wrecked, why does he even need me? I mean i can offer some exp but all the same AI can do it. I think I cant compete anymore and ill need to change careers...</p>
+<p><a href="https://www.reddit.com/r/webdev/comments/1ylg0j3/my_clients_started_using_claude_code/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>How can I use html/css to wrap text around an image?</title>
+      <link>https://www.reddit.com/r/webdev/comments/1yrhq50/how_can_i_use_htmlcss_to_wrap_text_around_an_image/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/webdev/comments/1yrhq50/how_can_i_use_htmlcss_to_wrap_text_around_an_image/</guid>
+      <comments>https://www.reddit.com/r/webdev/comments/1yrhq50/how_can_i_use_htmlcss_to_wrap_text_around_an_image/</comments>
+      <pubDate>Wed, 23 Dec 2026 02:07:19 +0000</pubDate>
+      <dc:creator>u/TrustWorthyGoodGuy</dc:creator>
+      <category>Question</category>
+      <description>How can I use html/css to wrap text around an image?</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/blbog5c0w79i1.png" alt="How can I use html/css to wrap text around an image?"></p>
+<p><a href="https://www.reddit.com/r/webdev/comments/1yrhq50/how_can_i_use_htmlcss_to_wrap_text_around_an_image/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/blbog5c0w79i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/blbog5c0w79i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/blbog5c0w79i1.png"/>
+    </item>
+    <item>
+      <title>Is the fireship channel getting paid to post fake benchmarks?</title>
+      <link>https://www.reddit.com/r/webdev/comments/1ykzaip/is_the_fireship_channel_getting_paid_to_post_fake/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/webdev/comments/1ykzaip/is_the_fireship_channel_getting_paid_to_post_fake/</guid>
+      <comments>https://www.reddit.com/r/webdev/comments/1ykzaip/is_the_fireship_channel_getting_paid_to_post_fake/</comments>
+      <pubDate>Mon, 14 Dec 2026 21:54:13 +0000</pubDate>
+      <dc:creator>u/Distinct_Bowl8566</dc:creator>
+      <category>Discussion</category>
+      <description>Is the fireship channel getting paid to post fake benchmarks?</description>
+      <content:encoded><![CDATA[<p><img src="https://preview.redd.it/is-the-fireship-channel-getting-paid-to-post-fake-benchmarks-v0-p4iuntshjl7i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=e105a61f940d5c3fa829d618400272971adad7a7" alt="Is the fireship channel getting paid to post fake benchmarks?"></p>
+<p><a href="https://www.reddit.com/r/webdev/comments/1ykzaip/is_the_fireship_channel_getting_paid_to_post_fake/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://preview.redd.it/is-the-fireship-channel-getting-paid-to-post-fake-benchmarks-v0-p4iuntshjl7i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=e105a61f940d5c3fa829d618400272971adad7a7" length="0" type="image/png"/>
+      <media:content url="https://preview.redd.it/is-the-fireship-channel-getting-paid-to-post-fake-benchmarks-v0-p4iuntshjl7i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=e105a61f940d5c3fa829d618400272971adad7a7" medium="image" type="image/png"/>
+      <media:thumbnail url="https://preview.redd.it/is-the-fireship-channel-getting-paid-to-post-fake-benchmarks-v0-p4iuntshjl7i1.png?width=640&amp;crop=smart&amp;auto=webp&amp;s=e105a61f940d5c3fa829d618400272971adad7a7"/>
+    </item>
+    <item>
+      <title>Does this "layered" design style have a specific name?</title>
+      <link>https://www.reddit.com/r/webdev/comments/1ydv0ew/does_this_layered_design_style_have_a_specific/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/webdev/comments/1ydv0ew/does_this_layered_design_style_have_a_specific/</guid>
+      <comments>https://www.reddit.com/r/webdev/comments/1ydv0ew/does_this_layered_design_style_have_a_specific/</comments>
+      <pubDate>Sat, 05 Dec 2026 23:16:37 +0000</pubDate>
+      <dc:creator>u/nopeac</dc:creator>
+      <category>Question</category>
+      <description>Does this "layered" design style have a specific name?</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/9w2cm6e7nt5i1.png" alt="Does this &quot;layered&quot; design style have a specific name?"></p>
+<p><a href="https://www.reddit.com/r/webdev/comments/1ydv0ew/does_this_layered_design_style_have_a_specific/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/9w2cm6e7nt5i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/9w2cm6e7nt5i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/9w2cm6e7nt5i1.png"/>
+    </item>
+    <item>
+      <title>Do you still inspect element on random sites just to see how they built something?</title>
+      <link>https://www.reddit.com/r/webdev/comments/1yh487r/do_you_still_inspect_element_on_random_sites_just/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/webdev/comments/1yh487r/do_you_still_inspect_element_on_random_sites_just/</guid>
+      <comments>https://www.reddit.com/r/webdev/comments/1yh487r/do_you_still_inspect_element_on_random_sites_just/</comments>
+      <pubDate>Wed, 09 Dec 2026 23:36:19 +0000</pubDate>
+      <dc:creator>u/sawayfighter</dc:creator>
+      <description>I still hit inspect element on random sites when I see a layout I like. Most of the time its way simpler than I thought it was going to be.</description>
+      <content:encoded><![CDATA[<p>I still hit inspect element on random sites when I see a layout I like. Most of the time its way simpler than I thought it was going to be.</p>
+<p><a href="https://www.reddit.com/r/webdev/comments/1yh487r/do_you_still_inspect_element_on_random_sites_just/">View on Reddit</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>In CS they teach this, do you guys use all thsee 3 in reality wheen coding? I just use only time complexity and that's it.</title>
+      <link>https://www.reddit.com/r/webdev/comments/1yjrpbz/in_cs_they_teach_this_do_you_guys_use_all_thsee_3/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/webdev/comments/1yjrpbz/in_cs_they_teach_this_do_you_guys_use_all_thsee_3/</guid>
+      <comments>https://www.reddit.com/r/webdev/comments/1yjrpbz/in_cs_they_teach_this_do_you_guys_use_all_thsee_3/</comments>
+      <pubDate>Sun, 13 Dec 2026 10:11:32 +0000</pubDate>
+      <dc:creator>u/YouAreMyFire00</dc:creator>
+      <description>In CS they teach this, do you guys use all thsee 3 in reality wheen coding? I just use only time complexity and that's it.</description>
+      <content:encoded><![CDATA[<p><img src="https://i.redd.it/pzvl5jqdxa7i1.png" alt="In CS they teach this, do you guys use all thsee 3 in reality wheen coding? I just use only time complexity and that&#x27;s it."></p>
+<p><a href="https://www.reddit.com/r/webdev/comments/1yjrpbz/in_cs_they_teach_this_do_you_guys_use_all_thsee_3/">View on Reddit</a></p>]]></content:encoded>
+      <enclosure url="https://i.redd.it/pzvl5jqdxa7i1.png" length="0" type="image/png"/>
+      <media:content url="https://i.redd.it/pzvl5jqdxa7i1.png" medium="image" type="image/png"/>
+      <media:thumbnail url="https://i.redd.it/pzvl5jqdxa7i1.png"/>
+    </item>
+  </channel>
+</rss>
